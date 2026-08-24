@@ -2,10 +2,10 @@
 ;	text strings for the diplomacy screen
 ;	Created: S.J.
 
-
-
 ; $AI0 = AI 的名称
 ; $CIVNAME1 = AI 的文明
+; $CIVADJ2 = AI 的人民(形容词)
+; $CIVADJ3 = AI 的人民(名词)
 ; $CIVADJ2 = AI 的人民(形容词)
 ; $CIVADJ3 = AI 的人民(名词)
 #AIFIRSTCONTACT
