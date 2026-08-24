@@ -112,32 +112,32 @@
 「想清楚,$PLAYER0:若您进贡,我们的友谊将延续。若不,我们将不得不认真重新评估我们的关系。」
 「$CIVADJ7 文化令世界艳羡。我们希望您略尽绵薄,以确保它的持续昌盛……」
 「$CIVADJ7 的传统智慧建议您把某些财物遗赠给我们,或者被毁灭。」
-"$PLAYER0, it's $GET3 or I send in my heavies and crush your panzie-ass!"
-"The delegates of $CIVNAME6 demand tribute. There is no negotitating either."
-"$PLAYER0, would you like to volunteer a small donation to the cause of world peace?"
-"$CIVNAME6 requires tribute from pathetic nation-states such as yours. Comply or become known as the 'Man Who Started The Great War'."
-"The $CIVADJ7 Folk have put up with your insults long enough! Pay us the following or we go medieval on your ass!"
-"Do not let foolish pride cause the downfall of your people, $PLAYER0. Fork it over - or I cover your nation in blood!"
-"Mighty $CIVNAME6 demands that you acknowledge her superiority with this small token of respect!"
-"Mother $CIVNAME6 requires from you a token of friendship. Or would you prefer that we wipe $CIVNAME1 from the face of the planet?"
-"If you wish your pathetic nation to survive, $PLAYER0, you had better comply with our demands!"
-"I wonder if you would consider giving us a small gift, $PLAYER0, in honor of the timeless friendship between Mighty $CIVNAME6 and your weak and defenseless people?"
-"As the tree raises its branches to honor the clouds, so must YOU show respect to those above you. Pay us tribute or risk our displeasure."
-"It is said that when one meets a hungry tiger, one should give it a meal or risk becoming a meal. $CIVNAME6 awaits your tribute, $PLAYER0."
-"A wise man is one who knows who to bully - and who to grovel to. It is time for us to clarify OUR relationship, $PLAYER0. Will you pay us our due?"
-"$PLAYER0, don't you think it's time that you repaid the generous $CIVADJ7 people with a small gift?"
-"$CIVNAME6 is the sole hope for world peace, $PLAYER0. It is time that you rewarded our efforts."
-"Don't think of this as a demand for tribute, $PLAYER0. Think of it as an offer for you to invest in world peace."
-"Given the many concessions we have granted you previously, is it not time for you to give us something in return?"
-"For the sake of friendship, you might want to consider giving us a small gift."
-"Fork it over, $PLAYER0, or we send in the heavies."
-"Would you care to take part in our share-the-wealth program, $PLAYER0?"
-"The honor of $CIVNAME6 requires that we ask you to give us a small donation."
-"$CIVNAME6 demands that you give us the following tribute. Our $UNIT4 await your response."
-"Peace and brotherhood requires sacrifice, $PLAYER0. From you."
-"Furnish $CIVNAME6 with these gifts and we will tolerate your existence for a little while longer."
-"Know that $CIVNAME6 stands by $CIVNAME1's side, as wise friend and strong protector. Now - about our fee..."
-"Know that $CIVNAME6 is ever-merciful to those who exhibit the proper amount of respect to her. I recommend a paltry gift of, say, $GET3."
+「$PLAYER0,要么交出 $GET3,要么我派我的打手碾碎您那娘娘腔!」
+「$CIVNAME6 的代表们要求贡品。没有商量余地。」
+「$PLAYER0,您愿意为世界和平事业自愿捐献一份小礼物吗?」
+「$CIVNAME6 要求像您这样可悲的城邦进贡。服从,否则您将被称为『掀起大战之人』。」
+「$CIVADJ7 人民受够您的侮辱了!向我们缴纳以下贡品,否则我们让您好看!」
+「别让愚蠢的骄傲毁掉您的人民,$PLAYER0。交出来——否则我让您的国家血染山河!」
+「强大的 $CIVNAME6 要求您以这份小小的敬意认可它的优越地位!」
+「$CIVNAME6 母亲需要您献上友谊的信物。还是您更愿意我们把 $CIVNAME1 从地球上抹去?」
+「若您希望您那可悲的国家存活,$PLAYER0,您最好服从我们的要求!」
+「不知您是否愿意送我们一份小礼物,$PLAYER0,以纪念强大的 $CIVNAME6 与您那弱小无防的人民之间永恒的友谊?」
+「正如树木伸展枝叶以敬云天,您也必须向居于您之上的强者表达敬意。向我们进贡,否则招致我们的不悦。」
+「据说遇到饥饿的老虎时,人应当给它一餐,否则便有沦为盘中餐之虞。$CIVNAME6 等候您的贡品,$PLAYER0。」
+「智者深知该欺凌谁——又该向谁屈膝。现在是我们澄清你我关系的时候了,$PLAYER0。您愿意偿还我们应得之物吗?」
+「$PLAYER0,您不觉得是时候以一份小礼物回报慷慨的 $CIVADJ7 人民了吗?」
+「$CIVNAME6 是世界和平的唯一希望,$PLAYER0。您该回报我们的努力了。」
+「别把这当成索要贡品,$PLAYER0。把它当成让您投资世界和平的机会。」
+「鉴于我们此前已对您做出诸多让步,难道不是您回报我们一些东西的时候吗?」
+「看在友谊的份上,您或许可以考虑送我们一份小礼物。」
+「交出来,$PLAYER0,否则我们就派打手上门。」
+「您愿意参加我们的『共同富裕』计划吗,$PLAYER0?」
+「$CIVNAME6 的荣誉要求我们请您捐一份小款。」
+「$CIVNAME6 要求您给我们以下贡品。我们的 $UNIT4 正等候您的答复。」
+「和平与友爱需要牺牲,$PLAYER0。牺牲您。」
+「向 $CIVNAME6 呈上这些礼物,我们将容忍您的存在再久一点。」
+「要知道 $CIVNAME6 始终站在 $CIVNAME1 身边,作为智慧之友和强有力的保护者。现在——谈谈我们的酬金……」
+「要知道 $CIVNAME6 对那些对她表现出应有敬意的人永远仁慈。我建议送一份薄礼,比如,$GET3。」
 "A small gift - say, $GET3 - to mighty $AI5 will ensure your puny civilization's survival."
 "I am offering you a one-time only deal, $PLAYER0. Give us what we want and we will not destroy you."
 "Dickneck! Give us tribute or suffer our wrath!"
