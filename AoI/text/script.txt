@@ -902,52 +902,52 @@ $RULER_TITLE0,$CITY1 城市的卫生条件不足以支持更大的人口。它需要
 
 #CONFIRMREVOLUTION
 #advisor Domestic
-You say you want a Revolution?
+您说要革命？
 #itemlist
-Yes. You know it's gonna be alright.
-No. You can count me out.
+是的。您知道会没事的。
+不。我不参加。
 
 #CONFIRMSWITCH
 #advisor Domestic Happy
-Are you aware that switching to $IMPROVEMENT_WONDER_OR_UNIT0 will waste $NUM0 $<#0:shield:shields>.
+您知道切换到 $IMPROVEMENT_WONDER_OR_UNIT0 将浪费 $NUM0 $<#0:点生产力:点生产力>。
 #itemlist
-Do it!!
-No way...We should reconsider.
+照办！
+不可能……我们该三思。
 
 #HURRY_PEOPLE
 #advisor Domestic Sad
 #text
-Hurrying $IMPROVEMENT_WONDER_OR_UNIT0 could cost the lives of $NUM0 citizens...
+加速 $IMPROVEMENT_WONDER_OR_UNIT0 可能会牺牲 $NUM0 名市民的生命……
 #itemlist
-What?! Get crackin'!
-No, no, no.
+什么？！快动手！
+不,不行,绝对不行。
 
 #HURRY_NOT_ENOUGH_GOLD
 #advisor Domestic Angry
-Umm.. sir. We'd need at least $NUM0 gold to do that.
+呃……长官。我们至少需要 $NUM0 金币才能办到。
 
 #HURRY_GOLD
 #advisor Domestic Surprised
 #text
-Are you sure? Hurrying $IMPROVEMENT_WONDER_OR_UNIT0 will cost $NUM0 gold...
+您确定吗？加速 $IMPROVEMENT_WONDER_OR_UNIT0 将花费 $NUM0 金币……
 #itemlist
-Don't argue with me. Start counting!
-Oh, I see. Never mind.
+别跟我争。开始数钱！
+哦,我明白了。算了。
 
 #CONFIRMCANCELTERRAFORM
 #advisor Domestic
-This worker has been ordered to $ORDERS0 and will be done in $NUM0 turns.
-^Do you want them to stop?
+此工人已接到 $ORDERS0 指令,将在 $NUM0 回合后完成。
+^您想让他们停下来吗？
 #itemlist
-Yes. There is more important work to do.
-No. Carry on.
+是。有更重要的工作要做。
+不。继续。
 
 #CANCELGOVCITIZENS
 #advisor Domestic
-Are you sure you want to stop the governor from managing this city's citizens?
+您确定要停止总督管理此城市的市民吗？
 #itemlist
-Yes.
-No.
+是。
+不。
 #active 1
 
 #comment _______________________________________________________________DOMESTIC Civil Disorder Reports
@@ -957,31 +957,31 @@ No.
 #advisor Domestic Angry
 #wave 1
 #text
-[$CITY1 has lost all productivity, due to demonstrations and general unrest!]
-^The people want entertainment, luxuries, and city improvements...
-^What shall we do?
+[[$CITY1]已因示威和普遍动乱而失去所有生产力！]
+^人民需要娱乐、奢侈品和城市改良设施……
+^我们该怎么办？
 #itemlist
-I'll deal with "the people" of $CITY1, later.
-Give them some entertainment.
-Zoom to $CITY1.
+我稍后再处理 $CITY1 「的市民」。
+给他们一些娱乐。
+放大到 $CITY1。
 #active 1
 
 #DISORDERNEWS
 #advisor Sad
-$CITY0 in flames. Film at eleven.
+$CITY0 陷入火海。新闻 １１ 点播出。
 
 #DISORDER_REPORT
 #map_center 1
 #advisor Domestic Angry
 #wave 1
 #text
-$CITY1 has basically [Shut Down].
-^The people are rioting!
-^What shall we do?
+$CITY1 基本[已瘫痪]。
+^人民正在暴动！
+^我们该怎么办？
 #itemlist
-Don't worry about it. I'll tend to $CITY1 later.
+别担心。我稍后会处理 $CITY1。
 #itemindex 2
-Zoom to $CITY1.
+放大到 $CITY1。
 #active 0
 
 #DISORDER_REPORT_ENTERTAINERS_WAR
@@ -989,13 +989,13 @@ Zoom to $CITY1.
 #advisor Domestic Angry
 #wave 1
 #text
-[$CITY1 has lost all productivity!]
-^The people are rioting because of the war.
-^What shall we do?
+[[$CITY1 已失去所有生产力！]
+^人民因战争而暴动。
+^我们该怎么办？
 #itemlist
-Let them riot! I don't care.
-Give them some entertainment.
-Zoom to $CITY1.
+让他们暴动！我不在乎。
+给他们一些娱乐。
+放大到 $CITY1。
 #active 1
 
 #DISORDER_REPORT_WAR
@@ -1003,100 +1003,100 @@ Zoom to $CITY1.
 #advisor Domestic Sad
 #wave 1
 #text
-I am sorry to report that [$CITY1 has lost all productivity.]
-^The people are rioting because of the war.
-^What shall we do?
+很抱歉地报告,[$CITY1 已失去所有生产力。]
+^人民因战争而暴动。
+^我们该怎么办？
 #itemlist
-Let them demonstrate for all I care!
+让他们示威吧,我不在乎！
 #itemindex 2
-Zoom to $CITY1.
+放大到 $CITY1。
 #active 0
 
 #NOSUPPORT
 #xs 320
 #wave 24
 #advisor Military Angry
-We have insufficient gold to continue supporting all our units.
-^One $UNIT1 unit will be disbanded. (Someone should be looking after our treasury!)
+我们的金币不足以继续维持所有部队。
+^将有一支 $UNIT1 部队被解散。（应该有人关注我们的国库！）
 
 #WHICHICON
-#caption Which Action?
-What would you like to do?
+#caption 哪个动作？
+您想做什么？
 
 #comment ___________________________________________________________________________MILITARY STATEMENTS
 #comment __________________________________________________Barbarians
 
 #SUMMARY_BARBARIAN_EXPLOSION_CITY
 #advisor Military Surprised
-We have heard reports of a massive barbarian uprising near $CITY0!
+我们收到报告,$CITY0 附近发生了大规模蛮族起义！
 
 
 #BARBARIAN_CAPTURE_CITY_PRODUCTION
 #map_center 0
 #advisor Military Angry
 #wave 0
-$CITY0 has been $LINK<pillaged=GCON_Barbarians> by the $BARBARIAN1s!
-Our work on $IMPROVEMENT_WONDER_OR_UNIT2 has been destroyed!
+$CITY0 已被 $BARBARIAN1 $LINK<洗劫=GCON_Barbarians>！
+我们对 $IMPROVEMENT_WONDER_OR_UNIT2 的工程已被摧毁！
 
 
 #BARBARIAN_CAPTURE_CITY_POPULATION
 #map_center 0
 #advisor Military Angry
 #wave 0
-$CITY0 has been $LINK<pillaged=GCON_Barbarians> by the $BARBARIAN1 tribe!
-Some of our people were lost!
+$CITY0 已被 $BARBARIAN1 部落 $LINK<洗劫=GCON_Barbarians>！
+我们的一些人民也失踪了！
 
 
 #BARBARIAN_CAPTURE_CITY_GOLD
 #map_center 0
 #advisor Military Angry
 #wave 0
-$CITY0 was $LINK<ransacked=GCON_Barbarians> by $BARBARIAN1 tribe!
-They have carried away $NUM0 gold! We [must build] our military!
+$CITY0 已被 $BARBARIAN1 部落 $LINK<劫掠=GCON_Barbarians>！
+他们带走了 $NUM0 金币！我们[必须建立]军队！
 
 
 #BARBARIAN_DESTROY_WALLS
 #map_center 1
 #advisor Military Angry
 #wave 0
-$CITY1 has been attacked by $BARBARIAN2s! They have destroyed the $WALLS3!
-Let us build up our army, $TITLE0. Please!
+$CITY1 遭 $BARBARIAN2 攻击！他们摧毁了 $WALLS3！
+$TITLE0,让我们加强军队吧。拜托！
 
 
 #COLONY_BARBS
 #advisor Military Angry
-Our $RESOURCE0 colony was overrun by a tribe of $BARBARIAN1s. We should be protecting our colonies better!
+我们的 $RESOURCE0 殖民地被一个 $BARBARIAN1 部落所蹂躏。我们应该更好地保护殖民地...
 
 
 #COLONY_CIV
 #advisor Military Angry
-Our $RESOURCE0 colony near $CITY2 was overrun by the evil $CIVNOUN1. We should be protecting our colonies!;
+我们的 $RESOURCE0 殖民地在 $CITY2 附近被邪恶的 $CIVNOUN1 所蹂躏。我们应该更好地保护殖民地...
 
 #comment ______________________________________________________________________________________Conquest and Loss
 
 #WE_CONVERT_CITY
 #map_center 1
 #advisor Military Happy
-$RULER_TITLE0, the loyal citizens of $CITY1 have $LINK<overthrown=GCON_Conversion> their oppressors and have pledged allegiance to us!
-They yearn to be with us.
+$RULER_TITLE0,$CITY1 的忠诚市民已 $LINK<推翻=GCON_Conversion> 他们的压迫者...
+他们渴望加入我们。
 #itemlist
-Great! Install a new governor.
-We don't want $CITY1. Rebuff the rebels.
+太好了！任命一位新总督。
+我们不想要 $CITY1。拒绝这些叛军。
 
 #WE_CAPTURE_FLAG
 #map_center 0
 #advisor Military Happy
-We have captured $CITY0's raw materials!
+我们夺得了 $CITY0 的原材料！
 
 #THEY_CAPTURE_FLAG
 #map_center 0
 #advisor Military Angry
-$CITY0 has captured our raw materials!
+$CITY0 夺走了我们的原材料！
 
 #THEY_TOOK_FLAG
 #map_center 0
 #advisor Military Angry
-$CITY0 has taken our raw materials!  Let's get them back!
+$CITY0 拿走了我们的原材料！我们去夺回来！
 
 #WE_RETURNED_FLAG
 #map_center 0
