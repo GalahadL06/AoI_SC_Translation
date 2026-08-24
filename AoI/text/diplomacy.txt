@@ -1388,76 +1388,76 @@ $PLAYER0,$CIVNAME3 谁都认识。我们将让您那孤立的文明接入 $CIVNAME5,以换取 $GET6。
 啊,$PLAYER0。您终于意识到抵抗是徒劳的。我们会给您和平……
 在我们互相毁灭时,我们的敌人正变得强大。让我们现在就结束这一切。战争的所有受害者……
 $PLAYER0,$GET3 是为和平付出的小小代价,您不这么认为吗?
-"We will end this conflict as soon as you fork over $GET3."
-"You are correct. $CIVNAME5 too is eager for peace. Give us $GET3 and let's call it a day."
-"Hmmm. You wish peace, eh? Well, $GET3 would help us to forget our many grievances against your outlaw civilization..."
-"If you wish to end this war, you must pay us $GET3. End of discussion."
-"Come. Let us end this unfortunate conflict. All we ask in return is $GET3."
-"At last you have come to your senses. Give us $GET3 and you'll have peace with $CIVNAME5."
-"Mighty $CIVNAME5 will refrain from eradicating $CIVNAME1 for the paltry fee of $GET3."
-"We shall forget our grievances against $CIVNAME1 for $GET3. Surely peace is worth that price to you?"
-"So. You come begging Mighty $CIVNAME5 for peace, eh? Well, you shall have it - for a fee."
-"If you wish to extend your pathetic existence, you'll give us what we want. Now!"
-"$CIVNAME5 will agree to peace with Mighty $CIVNAME1. All we ask is a small token of respect and friendship."
-"We will end this war, but you must make reparations for your many crimes."
-"$CIVNAME5 will forgive your many insults against her people, but only if you'll meet her price."
-"Peace? I too long for peace! Will you agree to pay this paltry fee to assuage the feelings of the $CIVADJ6 people?"
-"At last you have come to realize that resistance is futile. Will you accept this price?"
-"Ah. It was only a matter of time before you realized the superiority of the $CIVADJ6 people. We will give you peace in exchange for $GET3."
-"The $CIVADJ6 people are always ready for peace. We will end this conflict in exchange for a small goodwill gift."
-"Have you come to your senses at last, then? Excellent. This war has cost my people a lot, $PLAYER0. We demand that you pay reparations."
-"If you wish to end this war, $PLAYER0, you'll have to pay for it."
-"My people have suffered much at your hands, $PLAYER0. If you want peace, you'll have to help make good their suffering."
-"So you finally admit defeat! Peace will cost you $GET3. Pay it or continue suffering."
-"Why should we stop fighting? We are destroying you! If you want peace, you must meet our price!"
-"Blessed are the peacemakers, $PLAYER0. Give us $GET3, and we will once more resume our long and happy friendship!"
-"So you think you can just buy off the righteous anger of the $CIVADJ6 people, eh? Congratulations: you are correct. Here's our price."
-"You humble yourself before us, pleading for the survival of your vanquished civilization? We will be merciful - if you'll pay us what we are due."
-"We both must be willing to make sacrifices for peace, $PLAYER0. Will you sacrifice, say, $GET3?"
-"After all that you have done to us, peace will cost you."
-"$GET3 will purchase the survival of your beaten people, $PLAYER0."
-"Well, if it were up to me, I'd continue fighting until the bitter end. But, for the sake of both our people, I'll end this war in exchange for a small bribe."
-"If you wish peace with $CIVNAME5, you'll have to pay for it. Frankly, I hope you'll refuse."
-"This will cost you, $PLAYER0. We've got the upper hand and you know it!"
-"The gods demand a sacrifice from you, $PLAYER0, if you wish to make peace with the Mighty $CIVADJ7."
-"We $CIVADJ7 live for war! Peace will cost you plenty."
-"The Mighty $CIVADJ7 have triumphed over you! Admit it, pay our war reparations, and survive for another day. Refuse and perish."
-"This war is an insult to the gods, $PLAYER0. Meet my price and we can have peace!"
-"Peace with the $CIVADJ7 will cost you, $PLAYER0. Pay up or die."
-"Bootlicking dog! You will meet my price, or your entire civilization will perish at the end of $CIVADJ6 spears!"
-"The war between the $CIVADJ7 and $CIVNAME1 will end, if you will pay our very reasonable price."
-"We are not quite yet ready for peace, $PLAYER0. You'll have to make it worth my people's while."
-"At last the cowardly $CIVADJ2 people come begging for their lives! I am mightily pleased. Here is the price for sparing your pathetic civilization."
-"The $CIVADJ7 will happily sign a peace treaty with you, $PLAYER0. Now, about our very reasonable fee..."
-"You want peace, eh? Well, here are our demands..."
-"We will spare your pathetic civilization in return for the following concessions:"
-"Wisdom is not a characteristic the $CIVNAME1 have demonstrated in the past, but things can change. Deliver $GET3 and we shall stay our horde."
-"Many battles have demonstrated an almost $CIVADJ6-like ability to wage war. This we respect and offer you a chance to live another day."
-"Taking the lives of your $CIVADJ2 warriors have begun to bore us. Can we not end this hostility so that the $CIVADJ7 might find a more worthy foe?"
-"You are correct, this war is dull and pointless, $PLAYER0. Shall we kiss and make up? First, I require $GET3."
-"Why do we fight so? This war is so unbecoming a person of my stature. Let us end it now with this peace treaty."
-"Do you admit defeat, $PLAYER0? Will you accept the following treaty based on these terms?"
-"You offer sage advice, $PLAYER0. We could guarantee peace if we were to receive $GET3."
-"I agree, it is time to end this strife between us. Are you willing to part with $GET3 to accomplish this?"
-"Your actions prove that even fools can make wise decisions, $PLAYER0. Concede $GET3 to us and we will agree to a truce."
-"The $CIVADJ6 tire of this war, $PLAYER0. This conflict renders both of us blind to others who might plot against us. Let us cease this petty scuffle and focus on more nefarious enemies."
-"Our vaults bleed money, and the families of our troops lament their absence. Let us call a truce and begin the rebuilding process in both of our empires. Join me in this treaty."
-"While the $CIVADJ6 people have profited from this war, we feel that it is time for this conflict to end. Peace comes at a price, and that price is: $GET3."
-"It is a shame that you wish to end our ritual combat so soon, $PLAYER0. You have been an admirable opponent."
-"$PLAYER0, we will forgive your insults, in exchange for $GET3. I look forward to our next bout."
-"It offends me how you give up so easily, $PLAYER0! I demand that you provide a more formidable challenge next time! Until then, I require $GET3 to forget about all of this."
-"Yes, you are right... I beg for your forgiveness in this matter. We have wronged you and the $CIVADJ2 people. Shall we seal this treaty with $GET3?"
-"Your mercy is prized, dear $PLAYER0. We will tell our forces to stand down at once, once we receive $GET3."
-"The lamb speaks of peace to the lion? Well then! The lion requires $GET3 to sate his appetite in spite of the lamb's succulent chops."
-"You have been a worthy opponent, $PLAYER0. I admire your determination. Perhaps we can reconcile our differences?"
-"Let it not be said that I am without mercy, $PLAYER0. This is your one and only chance to end this war. I suggest that you take it."
-"$PLAYER0! The lion is upon your throat. You must ask yourself: 'Do I want to live to fight another day, or be crushed in its jaws?'"
-"Let us end this foolish war once and for all. Sign this treaty and we will try to put the past behind us."
-"I tire of this pointless war... let us agree to disagree; how about a truce?"
-"While we do enjoy stomping upon the heads of the misguided $CIVADJ2 people, we tire of their wailing. Accept this treaty and remove yourself from my sight."
-"Indeed, perhaps peace WOULD be in the best interest of both of our peoples. As a gesture of good faith I humbly ask that you grant the $CIVADJ6 people $GET3."
-"You wish peace? Much $CIVADJ6 blood has been shed. Perhaps $GET3 will help us forget the transgressions of your war dogs."
-"So, you have at last seen the futility of waging war against the powerful $CIVADJ6 empire? Immediately dispatch $GET3 and I will mercifully allow your sad civilization to live - for now."
+只要您交出 $GET3,我们就会结束这场冲突。
+您是对的。$CIVNAME5 也渴望和平。给我们 $GET3,我们就当作平局收场。
+嗯。您想要和平,嗯?好,$GET3 会帮助我们忘记我们诸多不满……
+如果您希望结束这场战争,您必须付给我们 $GET3。讨论到此为止。
+来吧。让我们结束这场不幸的冲突。我们索要的只是 $GET3。
+您终于清醒了。给我们 $GET3,您就能与 $CIVNAME5 享有和平。
+强大的 $CIVNAME5 将克制自己,不为区区 $GET3 的薄酬而消灭 $CIVNAME1。
+我们将忘记对 $CIVNAME1 的诸多不满,$GET3 了事。当然,和平值得……
+哦。您是来乞求强大的 $CIVNAME5 赐予和平的,嗯?好吧,您会得到的——以我的条件!
+如果您想延长您那可悲的存在,您得给我们想要的东西。马上。
+$CIVNAME5 将同意与强大的 $CIVNAME1 议和。我们索要的只是小小的信物……
+我们会结束这场战争,但您必须为您的多重罪行作出赔偿。
+$CIVNAME5 会原谅您对她人民的多重侮辱,但只有当您愿意……
+和平?我也渴望和平!您愿意付这点小小的费用,以平息 $CIVADJ6 人民的怒火吗?
+您终于意识到抵抗是徒劳的。您愿意接受……
+啊。这只是迟早的事,在您意识到 $CIVADJ6 的优越性之后……
+$CIVADJ6 人民随时准备好和平。我们将以……结束这场冲突。
+您终于清醒了,嗯?太好了。这场战争让我的人民付出了……
+$PLAYER0,如果您想结束这场战争,您就得付出代价。
+$PLAYER0,我的人民在您手下受尽苦难。如果您想要和平,您得……
+所以您终于承认失败了!和平将花费您 $GET3。付钱或继续受苦!
+我们为什么要停战?我们正在毁灭您!如果您想要和平,您必须……
+$PLAYER0,使人和睦的人有福了。给我们 $GET3,我们将再次……
+所以您以为您可以收买 $CIVADJ6 人民的正义愤怒,嗯?好,这就是……
+您在我们面前卑躬屈膝,恳求您那被征服的文明得以存续……
+$PLAYER0,我们双方都必须愿意为和平做出牺牲。您愿意牺牲……
+在您对我们所做的一切之后,和平会让您付出代价。
+$PLAYER0,$GET3 将买下您那被击败的人民的存续。
+嗯,如果由我做主,我会继续战斗到底。但是,为了……
+如果您想与 $CIVNAME5 议和,您得付出代价。坦白说,我希望您……
+这会让您付出代价,$PLAYER0。我们占了上风,您心知肚明!
+$PLAYER0,如果您想与 $CIVNAME5 议和,众神要求您做出牺牲。
+我们 $CIVADJ7 为战而生!和平会让您付出沉重代价。
+强大的 $CIVADJ7 已战胜您!承认吧,付我们的战争赔偿,……
+$PLAYER0,这场战争侮辱了众神。满足我的价格,我们就能拥有和平。
+$PLAYER0,与 $CIVADJ7 的和平会让您付出代价。付钱或灭亡。
+摇尾乞怜的狗!您得满足我的价格,否则您的整个文明将灭亡。
+$CIVADJ7 与 $CIVNAME1 之间的战争将会结束,如果您愿意付出我们的合理……
+$PLAYER0,我们还没准备好和平。您得让它值得我的时间。
+怯懦的 $CIVADJ2 人民终于来乞求活命了!我极其……
+$CIVADJ7 乐于与您签署和平条约,$PLAYER0。现在,关于我们的……
+您想要和平,嗯?好,这是我们的要求……
+我们将以以下让步为交换,放过您那可悲的文明。
+智慧不是 $CIVNAME1 过去表现出的特质,但……
+许多战斗展现出近乎 $CIVADJ6 般的作战能力。这是……
+夺走您的 $CIVADJ2 战士的生命已令我们感到厌烦。我们能不能……
+您是对的,这场战争无聊且毫无意义,$PLAYER0。我们要不要和好……
+我们为何而战?这场战争与我的身份如此不相称。让我们结束……
+$PLAYER0,您承认失败了吗?您愿意接受基于……的以下条约吗?
+$PLAYER0,您提出了明智的建议。如果我们能收到……
+我同意,我们之间的争执该结束了。您愿意付出……
+$PLAYER0,您的行为证明,即使是傻瓜也能做出明智的决定。让出 $GET3,……
+$PLAYER0,$CIVADJ6 已厌倦这场战争。这场冲突令我们双方……
+我们的金库在流血,我们士兵的家人悲悼他们的缺席。让我们……
+虽然 $CIVADJ6 人民从这场战争中获利,但我们觉得是时候……
+$PLAYER0,您真遗憾这么快就想结束我们的仪式斗技。您已经……
+$PLAYER0,我们会原谅您的侮辱,作为交换,给我们 $GET3。我期待……
+$PLAYER0,您这么轻易就放弃,真令我冒犯!我要求您提供……
+是的,您是对的……我恳求您在这件事上原谅我们。我们错了……
+亲爱的 $PLAYER0,您的仁慈令人珍视。我们将立即命令我们的部队停火。
+羔羊对狮子谈起和平?那好吧!狮子要求 $GET3 来满足……
+$PLAYER0,您一直是个值得尊敬的对手。我钦佩您的决心。也许……
+$PLAYER0,可别说我没有怜悯。这是您唯一的机会……
+$PLAYER0!狮子已扼住您的喉咙。您必须扪心自问:『我想活……』
+让我们一劳永逸地结束这场愚蠢的战争。签署这份条约,我们将……
+我厌倦了这场毫无意义的战争……让我们求同存异:休战如何?
+虽然我们乐于践踏误入歧途的 $CIVADJ2 人民的头颅,我们……
+确实,和平也许符合我们两国人民的最佳利益。作为……
+您想要和平?大量 $CIVADJ6 鲜血已经流尽。也许 $GET3 会帮助我们……
+所以,您终于看到了与强大的 $CIVADJ6 作战的徒劳。
 "The people of $CIVNAME5 also grow weary of this war. I have consulted my council, and it is agreed that we will accept peace in exchange for $GET3."
 "You make war upon the $CIVADJ6 civilization and then ask for terms? Well, here are my terms. Accept them or the bloodletting will continue!"
 "The lions of $CIVNAME5 are at your gates, thirsty for $CIVADJ2 blood, and now you seek peace? I will recall my warriors, $PLAYER0 - IF you agree to these terms."
