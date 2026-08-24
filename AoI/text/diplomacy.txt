@@ -2,10 +2,10 @@
 ;	text strings for the diplomacy screen
 ;	Created: S.J.
 
-; $AI0 = AI ╣дцШЁф
-; $CIVNAME1 = AI ╣дндцВ
-; $CIVADJ2 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ3 = AI ╣дхкцЯ(цШ╢й)
+; $AI0 = AI's name
+; $CIVNAME1 = AI's Civ
+; $CIVADJ2 = AI's people (ADJ)
+; $CIVADJ3 = AI's people (NOUN)
 #AIFIRSTCONTACT
 #civ 1
 #power 0
@@ -44,14 +44,14 @@ C╗╕ad M╗╙le F╗╒ilte!й╝мР╦Ж╩╤с╜!нА $AI0 сКдЗоЮсЖ,уБйгги╨обП?нр©╢╡╩йг!
 жб╬╢!нА,г©╢С╣д $CIVNAME1 ж╝жВ $AI0,╤тдЗ╣дма╣ь╨мхкцЯкЫж╙иУиы║╜║╜╣╚нрвэйгюжсзя╖о╟пбйбнО║ё
 ©╢дд,$AI0 сКиЗ╬Цю╢╣дмЧяо;нАю╢втбЙяе╣двП╧Сма╣ь,рт╬╩к╝н╙дЗо╢х╔╥ГЁ╬║╒ртцюжч╠╙ф╓оЮтЫ,оРдЗжбрБ║ёиф╢Щнр╨мнр╣дхкцЯ,нр╫╚цБдЗЁпйэнрюШЁщж╝м╢║ё
 
-; $GIVE0 = AI ╣д╫╩рвлАрИ
-; $GET1 = AI оК╢смФ╪р╢╕╩Я╣ц╣д╤╚нВ
-; $PLAYER2 = мФ╪р╣дцШЁф
-; $CIVNAME3 = мФ╪р╣дндцВ
-; $AI4 = AI ╣дцШЁф
-; $CIVNAME5 = AI ╣дндцВ
-; $CIVADJ6 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ7 = AI ╣дхкцЯ(цШ╢й)
+; $GIVE0 = AI's trade offer.
+; $GET1 = what AI wants from player.
+; $PLAYER2 = Player's name.
+; $CIVNAME3 = Player's Civilization.
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AIFIRSTDEAL
 #civ 1
 #power 0
@@ -90,15 +90,15 @@ $PLAYER2,$CIVADJ7 ©А╟╝ртнОрвнО║ёрР╢кнрлАрИдЗ╦Ьнрцг $GET1║ёвВн╙╩ь╠╗,нр╫╚х╥╠ёдЗ╩Я╣
 нА,$CIVNAME5 ╣д $AI4,иН╦пхыпр╣ьоРдЗлАЁЖуБ╠й©╤©╝╣д╫╩рв║╙║╙ж╩спнчвЦгАжьж╝хк╡е╩А╬э╬Ь║ёдЗйгдгжжнчвЦгАжь╣дхкбП?
 $PLAYER2,гК©╪бгуБ╦ЖуЩрЕ╣длАрИ,кЭйэнр╣д╪юк╬цгвё╦ё║ёгК©╪бг╦ЬсХнрцг $GET1║ёвВн╙╫╩╩╩,нрцг╫╚сКдЗ╫╩рв $GIVE0║ё
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $GET3 = AI оКр╙╣д╤╚нВ
-; $UNIT4 = AI ндцВ╣двНг©╬Эйб╣╔н╩
-; $AI5 = AI ╣дцШЁф
-; $CIVNAME6 = AI ╣дндцВ
-; $CIVADJ7 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ8 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's peoples' adjective
+; $GET3 = What the AI wants. 
+; $UNIT4 = AI civ's best military units.
+; $AI5 = AI's name
+; $CIVNAME6 = AI's Civ
+; $CIVADJ7 = AI's people (ADJ)
+; $CIVADJ8 = AI's people (NOUN)
 #AIDEMANDTRIBUTE
 #civ 1
 #power 0
@@ -201,11 +201,11 @@ $PLAYER0,йзсХнр $GET3,нр╫╚оРн╟╢С╣дцюжч╠╙фМ╣╩,хцкШ╥е╧Щ $CIVADJ2 ╣дма╣ь,╡╩йэкШюШяю
 $PLAYER0,йзсХ $CIVADJ6 хкцЯ $GET3,нр╫╚вХж╧нр╣д╠Йг╧йжоРдЗ╨мдЗ╣двсцЯ╥╒п╧е╜╩П║╜║╜жаиытщй╠хГ╢к║ё
 цюжч╠╙╤тнрк╣╩╟ак,$AI5,$CIVADJ8 ╣дн╟╢СмЁжнуъ,кШ╪АЁжхон╙ожтзйг $CIVADJ2 хкцЯм╗╧ЩйзсХ $GET3 у╧й╬сярЙ╣д╨цй╠╩З║ёцюжч╠╙сют╤йгуЩх╥╣д║ё
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $AI1 = AI ╣дцШЁф
-; $CIVNAME2 = AI ╣дндцВ
-; $CIVADJ3 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ4 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $AI1 = AI's name
+; $CIVNAME2 = AI's Civ
+; $CIVADJ3 = AI's people (ADJ)
+; $CIVADJ4 = AI's people (NOUN)
 #AIACCEPTTRIBUTE 
 #civ 1
 #power 0
@@ -309,14 +309,14 @@ $PLAYER0,м╗╧ЩоРнрцг╫Ь╧╠,дЗу╬╣╫акаНхк╬╢н╥╣д $CIVNAME2 р╩╠ъ,сКр╟бЫснда╡©бД╩╝гЕак╫Г
 нр╨э╦ъпкдЗвЯйьакнр╧╚уЩ╣др╙гС,$PLAYER0║ёдЗ╡╩в║тз $CIVNAME2 ╣дма╣ьиор╡╨э╨ц║╙║╙еЁ╥РтзнрцгуБюОйыцЭ╨э╤л║ёю╢,хцнроРдЗу╧й╬нр╣дхк╪юлЁ║╜║╜
 
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNOUN3 = мФ╪р╣дхкцЯ(цШ╢й)
-; $AI4 = AI ╣дцШЁф
-; $CIVNAME5 = AI ╣дндцВ
-; $CIVADJ6 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ7 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNOUN3 = Player's people (NOUN)
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AIBLUFFISCALLED
 #civ 1
 #power 0
@@ -425,11 +425,11 @@ $PLAYER0,╦ЬдЗр╩╦ЖцБ╥я╫╗рИ:╡╩р╙нчйсцюжч╠╙╨м $CIVADJ6 хкцЯ╣др╙гС,╥ЯтР╢З╪ш╫╚йгпМ╤Юн
 
 
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $LEADER3 = AI ╣даЛпД
-; $CIVNAME4 = AI ╣дндцВ
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $LEADER3 = AI's leader.
+; $CIVNAME4 = AI's civ.
 #AIRENEGOTIATE
 #civ 0
 #power 0
@@ -454,13 +454,13 @@ $CIVNAME4 сК $CIVNAME1 ж╝╪Д╣дуБоН╟╡ее╪╢╫╚╫АйЬ║ёнр©╢╡╩ЁЖнрцгспй╡ц╢юМсиоКясЁ╓кЭ║ё
 уБ╠й╫╩рв╫АйЬак║ёясЁ╓кЭ╣дйбоК╤╪╠ПоК║ё
 уБоН╟╡ее╫АйЬак,нрцг╡╩╢РкЦясЁ╓кЭ║ё╫сйэожй╣╟и║ё
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $AI3 = AI ╣дцШЁф
-; $CIVNAME4 = AI ╣дндцВ
-; $CIVADJ5 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ6 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $AI3 = AI's name
+; $CIVNAME4 = AI's Civ
+; $CIVADJ5 = AI's people (ADJ)
+; $CIVADJ6 = AI's people (NOUN)
 #AIRENEGOTIATEPEACE
 #civ 1
 #power 1
@@ -563,14 +563,14 @@ $PLAYER0,хТнчйснр╪Аг©╣дсярЙж╝йж,дЗдг©и╠╞╣д╣ш╧З╫╚цФаы©иеб╣днёоу║ёнрйг╢С╣ьуП╨Ёуъ║ё
 $CIVNAME4 ╣д╠Йг╧у╫й©цг©ймШ╦Э╤Юе╚а╔║ёкШцг╦цх╔дЗ╣дма╣ья╟ур,╩╧йгнрцгпЬг╘лУт╪?
 нрцгйгпЬг╘╨мф╫лУт╪,╩╧йгхцнр╫╬╟а╣д╠Йг╧у╫й©Ё╒Ё╒дЗойя╙╣двлн╤,$PLAYER0?
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CITY3 = AI ╣дЁгйп
-; $AI4 = AI ╣дцШЁф
-; $CIVNAME5 = AI ╣дндцВ
-; $CIVADJ6 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ7 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $CITY3 = The AI's city
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AIBORDERWARNING
 #civ 1
 #power 0
@@ -673,9 +673,9 @@ $PLAYER0,нрв╒рБ╣╫дЗ╣др╩п╘╡©╤суЩтз╠ф╫Э $CIVADJ6 ╣дЁгйп $CITY3║ёрт╨мф╫сКсярЙж╝цШ,н
 $PLAYER0,иМве $CIVADJ2 ╩╙юЖжф╥Ч╣дбЁц╖╡©╤смЧп╡ве $CIVADJ6 ╣дЁгйп $CITY3║ёхГ╧ШдЗожтзоРнр╠ёж╓кШцг╪╢╫╚Ё╥юК,пМ╤ЮиЗцЭ╫╚╣црт╠ёх╚║ё
 уБйгтзйтл╫цюжч╠╙бП?а╒╪╢╢с $CITY3 ╦╫╫Эуы╩ьдЗдг©и╠╞╣д╩Ж╨╕║╙║╙╥ЯтРдЗ╫╚цФаы╣дбИ╥Ё,т╤╥гдЗдг©еп║дт╢ЭкЫдэоКоС!
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = AI ╣дндцВ
-; $CIVADJ2 = AI ╣дхкцЯ(пнхщ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = AI's civ
+; $CIVADJ2 = The AI's people (ADJ)
 #AIBORDERWAR
 #civ 0
 #power 0
@@ -685,14 +685,14 @@ $PLAYER0,иМве $CIVADJ2 ╩╙юЖжф╥Ч╣дбЁц╖╡©╤смЧп╡ве $CIVADJ6 ╣дЁгйп $CITY3║ёхГ╧ШдЗож
 нр╣джгдрме╦Фж╙нр,дЗ╣д╡©╤стзнрцг╣даЛмадз║ёуБотх╩йг╤т $CIVNAME1 ╣дпШу╫║ёа╒╪╢Ё╥въкШцг,╥ЯтРнрцгг©╢С╣д╬Э╤с╫╚╥шкИдЗ╣д╡©╤с!
 дЗтз╦Знр©╙мФп╕бП?!р╙ж╙╣ю,дЗдгвтртн╙йг╣д╡©╤стзнрцгаЛмадз╧╧Ёиак╤т $CIVNAME1 ╣дпШу╫!гК╨цвтн╙ж╝║ё
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNOUN3 = мФ╪р╣дхкцЯ(цШ╢й)
-; $AI4 = AI ╣дцШЁф
-; $CIVNAME5 = AI ╣дндцВ
-; $CIVADJ6 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ7 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNOUN3 = player's people (NOUN)
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AIDONTTEST
 #civ 1
 #power 0
@@ -797,7 +797,7 @@ $PLAYER0,нр╦пп╩дЗ╤т╢кйб╣дя╦кы╨м╪мбияоцВ╣д╢╕юМ║ё
 
 
 ; $PLAYER0 = player's name
-; $PLAYER0 = мФ╪р╣дцШЁф
+; $CIVNAME1 = AI's civ.
 #AIOVERLOOK
 #civ 0
 #power 0
@@ -816,7 +816,7 @@ $PLAYER0,дЗц╟ак╨э╢С╥Гоу║ё╡╩╧Щн╙акнрцг╣дсярЙ,$CIVNAME1 ╫╚╨ЖйсуБр╩йб╪Ч║ё
 нрцгт╦рБ╟╢т╜яЫ╫сйэуБ╠й╫╩рв║ё
 хГ╧ШдЗлАЁЖ,нрцг╬м╫сйэ║ё
 
-; $PLAYER0 = мФ╪р╣дцШЁф
+; $PLAYER0 = player's name
 #AICOUNTERWAR
 #civ 0
 #power 1
@@ -859,7 +859,7 @@ $PLAYER0,уБ╬мйг╨мф╫╤тдЗкЫ╦╤ЁЖ╣д╢З╪ш║ё
 уБйгнр╨мф╫╣длУ╪Ч║ёдЗвН╨ц╫сйэ║ё
 $PLAYER0,дЗц╩сплж╪ш╩╧╪ш╣дсЮ╣ь║ёуБйгнр╨мф╫╣длУ╪Ч║ё
 
-; $PLAYER0 = мФ╪р╣дцШЁф
+; $PLAYER0 = player's name
 #AICOUNTERPEACE
 #civ 0
 #power 0
@@ -902,11 +902,11 @@ $PLAYER0,уБ╠й╫╩рвхГ╨н?
 уБйгнр╣длАрИ║ё╫сйэкЭйгцВжг╣д║ё
 уБйгнр╣длАрИ║ёр╩╠й╧╚ф╫╣д╫╩рв║ёдцвъкЭ,╠Птыхцнр©╢╪ШдЦ║ё
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNAME3 = AI ╣дндцВ
-; $CIVADJ4 = AI ╣дхкцЯ(пнхщ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNAME3 = AI's civ 
+; $CIVADJ4 = AI's people (ADJ)
 #AINOCOUNTERWAR
 #civ 0
 #power 1
@@ -949,13 +949,13 @@ $CIVADJ4 хкцЯ╡╩╩Алжбш╨мф╫лУ©Н║ёвъ╟и║ё
 ╣х $CIVNAME1 ╠╩уВ╥Чй╠,нрцг╡есп╨мф╫║ёлжбш╣╫╢кн╙ж╧║ё
 ╢РдЗ╠х╨мдЗк╣╩╟спх╓╣ц╤Ю║ёвъ©╙║ё
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNOUN5 = мФ╪р╣дхкцЯ(цШ╢й)
-; $CIVNAME3 = AI ╣дндцВ
-; $CIVADJ4 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVNOUN6 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNOUN5 = player's people (NOUN)
+; $CIVNAME3 = AI's civ
+; $CIVADJ4 = AI's people (ADJ)
+; $CIVNOUN6 = AI's people (NOUN)
 #AINOCOUNTERPEACE
 #civ 0
 #power 0
@@ -998,13 +998,13 @@ $PLAYER0,$CIVNAME3 ц╩сппкх╓╡нсКхн╨н╢кюЮ╫╩рв║ё
 ц╩це║ё╥ефЗ╟и║ё
 ц╩╩З╩А║ёр╩╣Цр╡ц╩сп║ё
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNAME3 = AI ╣дндцВ
-; $CIVADJ4 = AI ╣дхкцЯ(пнхщ╢й)
-; $TECH5 = AI ╣д©ф╪╪лАрИ
-; $GET6 = AI оКр╙╣д╤╚нВ
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNAME3 = AI's civ
+; $CIVADJ4 = AI's people (ADJ)
+; $TECH5 = AI's Tech offer
+; $GET6 = What AI wants 
 #AITECHTRADE
 #civ 0
 #power 0
@@ -1029,13 +1029,13 @@ $PLAYER0,нрцг╣днд╩╞рт©ф╪╪ $TECH5 нецШ║ёнрцгт╦ЁЖйш╢кж╙й╤рт╩╩х║ $GET6║ё
 $CIVNAME3 я╖уъцг╪╠гп╣ьоёмШ╥жоМкШцг╣джг╩ш $TECH5║╙║╙сцдЗ╣д $GET6 ю╢ж╖╦╤║ё
 $PLAYER0,нрцг╫╬╟а╣дндцВс╣сп $TECH5 ╣дцьцэ║ёнрцгт╦ЁЖйш,рт $GET6 Ёи╫╩║ё
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNAME3 = AI ╣дндцВ
-; $CIVADJ4 = AI ╣дхкцЯ(пнхщ╢й)
-; $LUXURY5 = AI ╣дищЁчф╥лАрИ
-; $GET6 = AI оКр╙╣д╤╚нВ
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNAME3 = AI's civ
+; $CIVADJ4 = AI's people (ADJ)
+; $LUXURY5 = AI's Luxury offer.
+; $GET6 = What AI wants 
 #AILUXURYTRADE
 #civ 0
 #power 0
@@ -1060,13 +1060,13 @@ $PLAYER0,$CIVADJ4 хкцЯс╣спйю╫ГиовНсепЦ╣д $LUXURY5║ёхГ╧ШдЗ╦Ьнрцг $GET6,нрцг╫╚ртуБ
 отх╩дЗдгф╤гН╣дндцВнч╥╗н╙дЗдг╡╩©Люж╣дхкцЯлА╧╘кШцг©ймШ╣дищЁчф╥║ёдЗт╦рБ╫╩рвр╩п╘бП?
 нрцгспп╘оёмШсКдЗ╫╩рв╣дищЁчф╥║ёдЗ╫сйэуБ╦ЖлАрИбП?
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $AI3 = AI ╣дцШЁф
-; $CIVNAME4 = AI ╣дндцВ
-; $CIVADJ5 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ6 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $AI3 = AI's name
+; $CIVNAME4 = AI's Civ
+; $CIVADJ5 = AI's people (ADJ)
+; $CIVADJ6 = AI's people (NOUN)
 #AILOANOFFER
 #civ 1
 #power 0
@@ -1170,15 +1170,15 @@ $PLAYER0,╧ЦыС╣д $CIVADJ5 ╧З©Б╪╦╨У╡Л╬У╡╩╣╫уБгЬгЬп║г╝╢Э╣дкПй╖║╜║╜
 нрцг╩Ас╕тйдЗ╣дт╦мШ,╣╚уБ╬мйгнрцг╣длУ╪Ч║ё╫сйэ╩Р╡╩р╙║╜║╜
 
 
-; AI ╬э╬ЬйзсХмФ╪р╢Ш©Н║ё
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNOUN3 = мФ╪р╣дхкцЯ(цШ╢й)
-; $AI4 = AI ╣дцШЁф
-; $CIVNAME5 = AI ╣дндцВ
-; $CIVADJ6 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ7 = AI ╣дхкцЯ(цШ╢й)
+; AI refuses to grant player a loan.
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNOUN3 = player's people (NOUN)
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AINOLOANOFFER
 #civ 1
 #power 0
@@ -1281,11 +1281,11 @@ $PLAYER0,дЗп║фЬаъьдй╧дЗ╨мдЗ╣дхкцЯципъ,уФаНхкдя╧Щ║ёуБ║╜║╜
 ╠╖г╦,╣╚ $CIVNAME5 ╢кй╠╦╨╣ё╡╩фПхн╨н╢Ш©Н║ё
 уБйг©╙мФп╕?дЗ,оРнр╫Хг╝?╡╩!╪╢й╧дЗйгн╟╢С╣дцюжч╠╙нрр╡╡╩║╜║╜
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNAME3 = AI ╣дндцВ
-; $CIVADJ4 = AI ╣дхкцЯ(пнхщ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $CIVNAME3 = AI's civ
+; $CIVADJ4 = AI's people (ADJ))
 #AIMAPTRADE
 #civ 0
 #power 0
@@ -1310,11 +1310,11 @@ $CIVNAME1 т╦рБ╫╩╩╩йю╫Г╣ьм╪бП?
 дЗт╦рБсК $CIVNAME3 ╥жоМйю╫Г╣ьм╪бП?
 $CIVNAME3 т╦рБ╥жоМнрцг╣дйю╫Г╣ьм╪╦Ь $CIVNAME1,рт║╜║╜
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNAME3 = AI ╣дндцВ
-; $CIVADJ4 = AI ╣дхкцЯ(пнхщ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNAME3 = AI's Civ
+; $CIVADJ4 = AI's people (ADJ)
 #AINOMAPTRADE
 #civ 0
 #power 0
@@ -1339,13 +1339,13 @@ $CIVNAME3 ╢кй╠╡╩дэ╫╩╩╩╣ьм╪║ё
 н╙й╡ц╢?╨цхцдЗуЛ╡ЛЁЖхКгж $CIVNAME3 ╣двН╪яб╥оъбП?кЦак╟и║ё
 ╡╩©идэ║ёнрцгря╬╜й╡ц╢╤╪ж╙╣юак!
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNAME3 = AI ╣дндцВ
-; $CIVADJ4 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVNAME5 = AI ╣дм╗я╤лАрИ
-; $GET6 = AI оКр╙╣д╤╚нВ
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNAME3 = AI's Civ
+; $CIVADJ4 = AI's people (ADJ)
+; $CIVNAME5 = AI's communications offer
+; $GET6 = What AI wants
 #AICOMMUNICATIONS
 #civ 0
 #power 0
@@ -1370,14 +1370,14 @@ $CIVNAME1 йгоК╪лпЬтз╩т╩м╣д╧ба╒жпиЗ╢Ф,╩╧йгоКхцнрцг╟ядЗ╫Ииэ╦Ь $CIVNAME5?
 нрцгсК $CIVNAME5 спЁжпЬ╣да╙о╣║ёнрцгт╦╫╚дЗсКкШцга╛╫с,рт╩╩х║ $GET6║ё
 $PLAYER0,$CIVNAME3 к╜╤╪хой╤║ёнрцг╫╚хцдЗдг╧ба╒╣дндцВ╫схК $CIVNAME5,рт╩╩х║ $GET6║ё
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $GET3 = AI оКр╙╣д╤╚нВ
-; $AI4 = AI ╣дцШЁф
-; $CIVNAME5 = AI ╣дндцВ
-; $CIVADJ6 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ7 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $GET3 = What the AI Wants
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AIGIVEPEACETREATY
 #civ 1
 #power 1
@@ -1480,14 +1480,14 @@ $CIVNAME5 ╣дхкцЯр╡яА╬КакуБЁ║у╫уЫ║ёнррясКнр╣д╪юк╬цгп╜ил,нрцг║╜║╜
 дЗоР $CIVADJ6 ндцВ╥╒╤╞у╫уЫ,х╩╨Ссжю╢гСлУ╪Ч?╨ц╟и,уБюО║╜║╜
 $CIVNAME5 йхя╙╣дцюжч╠╙цгря╠ЬаыЁгоб,ожтздЗя╟гС╨мф╫║╜║╜
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNOUN3 = мФ╪р╣дхкцЯ(цШ╢й)
-; $AI4 = AI ╣дцШЁф
-; $CIVNAME5 = AI ╣дндцВ
-; $CIVADJ6 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ7 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $CIVNOUN3 = player's people (NOUN)
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AIPEACETREATYTHREAT
 #civ 1
 #power 1
@@ -1590,14 +1590,14 @@ $PLAYER0,нрря╬Ж╤╗╫сйэдЗ©М╨Я╣д╨мф╫лАрИ║ё©ио╖║╜║╜
 дЗ╣длАрИ©ирт╫сйэ;хцнрцг╦Ь╨мф╫р╩╢н╩З╩А║ё$CIVNAME5 ╣дцюжч╠╙║╜║╜
 м╛рБ;хцнрцг╦Ь╨мф╫р╩╢н╩З╩А║ё$PLAYER0,нр╣д╪юк╬цг╫╗рИнр║╜║╜дЗуФвътк║ё
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNOUN3 = мФ╪р╣дхкцЯ(цШ╢й)
-; $AI4 = AI ╣дцШЁф
-; $CIVNAME5 = AI ╣дндцВ
-; $CIVADJ6 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ7 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $CIVNOUN3 = player's people (NOUN)
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AINOPEACETREATYTHREAT
 #civ 1
 #power 1
@@ -1700,14 +1700,14 @@ $CIVNAME5 ╣днДй©пелУ╫Шж╧нр╫сйэдЗлА╧╘╣дсч╢юлУ╪Ч║ё
 $CIVADJ6 хкцЯ╡╩╩А╠╩дЗ©у╤╢╣дмЧп╡ое╣╧,р╡╡╩╩А║╜║╜
 $CIVNAME5 ╩Ам╛рБуБяЫ╣длАрИ,дЗуБц╢оКуФйгл╚╢юак║ё╡╩!║╜║╜
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNOUN3 = мФ╪р╣дхкцЯ(цШ╢й)
-; $AI4 = AI ╣дцШЁф
-; $CIVNAME5 = AI ╣дндцВ
-; $CIVADJ6 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ7 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNOUN3 = player's people (NOUN)
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AIPEACETREATY
 #civ 1
 #power 1
@@ -1810,14 +1810,14 @@ $CIVNAME5 ╣дхкцЯяА╬КакуБЁ║╨анчрБрЕ╣дЁЕм╩║ё╫сйэуБп╘лУ╪Ч║╜║╜
 хцнрцг╫╚у╫уЫцюжч╠╙╧ь╫ЬаЩвс,рт╠Цнрцга╫╧ЗхкцЯдэты╢н╨мф╫оЮ╢╕║╜║╜
 $PLAYER0,нрн╙дЗлА╧╘р╩лУцБсзкюмЖ╨ме╚ршж╝б╥║ё╫сйэуБп╘©╤©╝║╜║╜
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNOUN3 = мФ╪р╣дхкцЯ(цШ╢й)
-; $AI4 = AI ╣дцШЁф
-; $CIVNAME5 = AI ╣дндцВ
-; $CIVADJ6 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ7 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $CIVNOUN3 = player's people (NOUN)
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AINOPEACETREATY
 #civ 1
 #power 0
@@ -2023,7 +2023,7 @@ $CIVADJ6 хкцЯ╣де╜╩Пнч╥╗ф╫о╒,ж╠╣╫уЩрЕ╣ц╣╫иЛуе!
 ╡╩!нрцг╫╚╟ядЗкЫсп╣д╢Ев╞иуЁи╩р╫Щ!
 $PLAYER0,дЗнч╥╗лсмядЗ╣д╤Ртк!дЗдгнча╕╣дхкцЯ╫╚╠╩дКкИ!
 ╡╩! $CIVNAME5 ╡╩╩АсКдЗрИ╨м!ожтз╧Ж,тзнр╟ядЗк╨ЁикИф╛ж╝г╟!
-; $CIVADJ6 = AI ╣дхкцЯ(цШ╢й)
+; $CIVADJ6 = AI's people (NOUN)
 #AIMUTUALPROTECTION
 #civ 1
 #power 1
@@ -2126,13 +2126,13 @@ $PLAYER0 вП╧С╣д,хц $CIVNAME1 ╨м $CIVNAME4 п╞йж╤т©╧╧╡м╛╣пхк║╜║╜
 $PLAYER0,©╪бгуБ╥щлУт╪║ё$CIVNAME1 ╨м $CIVNAME4 а╙йждэ╢╢тЛ╦Эцю╨ц║╜║╜
 $PLAYER0,нрцг╬У╣цдЗ╣дп║ндцВ╨эспх╓║ёрР╢к,нрлАрИ║╜║╜
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $AI3 = AI ╣дцШЁф
-; $CIVNAME4 = AI ╣дндцВ
-; $CIVADJ5 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ6 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $AI3 = AI's name
+; $CIVNAME4 = AI's Civ
+; $CIVADJ5 = AI's people (ADJ)
+; $CIVADJ6 = AI's people (NOUN)
 #AIRIGHTOFPASSAGE 
 #civ 1
 #power 0
@@ -2245,15 +2245,15 @@ $PLAYER0,Ёпцицюжч╠╙╣д╤В╣Д,нр,фФцН╣д $AI3,╫╚тйпМдЗ╣д╡©╤с║╜║╜
 дЗтз©╙мФп╕,╡╩йгбП?р╩╬Д╩╟:╡╩!
 
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNAME3 = AI ╣д╣пхк
-; $CIVNOUN4 = AI ╣пхк╣дхкцЯ(цШ╢й)
-; $AI5 = AI ╣дцШЁф
-; $CIVNAME6 = AI ╣дндцВ
-; $CIVADJ7 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ8 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNAME3 = the AI's enemy
+; $CIVNOUN4 = the AI's enemy's people (NOUN)
+; $AI5 = AI's name
+; $CIVNAME6 = AI's Civ
+; $CIVADJ7 = AI's people (ADJ)
+; $CIVADJ8 = AI's people (NOUN)
 #AIMILITARYALLIANCE
 #civ 1
 #power 1
@@ -2356,14 +2356,14 @@ $CIVNAME1 ╣дхкцЯр╩ж╠опвЬве,╤Ь $CIVNAME6 ╣дс╒сб╡©╤с║╜║╜
 п╟╤Я╣д $CIVNOUN4 оР╧Бхы╣д $CIVNAME6 ╥╒╤╞у╫уЫ║ё╪схКнрцг╣дуЩрЕ║╜║╜
 $CIVNAME6 я╟гСдЗт╝жЗнрцг╣дуЩрЕ╤╥уЫ,╥╢©╧╠╩вГжД╣д║╜║╜
 
-; $PLAYER0 = мФ╪р╣дцШЁф
-; $CIVNAME1 = мФ╪р╣дндцВ
-; $CIVADJ2 = мФ╪р╣дхкцЯ(пнхщ╢й)
-; $CIVNAME3 = AI оёмШ╫Штк╣дндцВ
-; $AI4 = AI ╣дцШЁф
-; $CIVNAME5 = AI ╣дндцВ
-; $CIVADJ6 = AI ╣дхкцЯ(пнхщ╢й)
-; $CIVADJ7 = AI ╣дхкцЯ(цШ╢й)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $CIVNAME3 = civ the AI wants to embargo
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AITRADEEMBARGO
 #civ 1
 #power 0
