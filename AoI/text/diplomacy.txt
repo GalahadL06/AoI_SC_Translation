@@ -608,36 +608,36 @@
 「$PLAYER0,您派部队前往 $CITY3,风险自负。」
 「$PLAYER0,您的部队为何逼近 $CITY3?」
 「$CIVNAME1 的部队正在逼近 $CITY3。您知道这侵犯 $CIVADJ6 主权,不是吗?」
-"$PLAYER0, I am continuously astonished by $CIVNAME1's blatant disregard for international law and customs! Why do you mass your troops near to $CITY3?"
-"Your troops near $CITY3 constitute a direct threat to $CIVADJ6 interests. I assume that they are there in error, no?"
-"We are not blind, $PLAYER0. We quite clearly see the troops approaching $CITY3. Be assured that we will respond appropriately."
-"You have troops near $CITY3. If you persist in violating $CIVADJ6 territory, we will have no choice but to respond forcefully!"
-"Ah, $PLAYER0. I assume that the $CIVADJ2 troops near to $CITY3 have come to volunteer as sacrifices for the upcoming harvest festival?"
-"If you seek to antagonize the $CIVADJ6 people, $PLAYER1, continue to menace $CITY3. It is working splendidly!"
-"A word to the wise, $PLAYER0: If your troops continue to menace $CITY3, we will destroy them!"
-"Are you aware that a large group of $CIVADJ2 warriors are approaching $CITY3? If I were you I'd have that general beaten with wooden clubs until he learns how to read a map properly!"
-"Unless the $CIVADJ2 forces have come to $CITY3 to defect, they are not welcome."
-"$PLAYER0, I am currently deciding which is the most efficient way to destroy the troops which threaten the city of $CITY3. Have you any suggestions?"
-"$PLAYER0, we note with unhappiness the increasing number of troops near $CITY3. Why do you treat the $CIVADJ7 with such disrespect?"
-"We do not fear the troops you are amassing near $CITY3, $PLAYER0. We WILL defend ourselves, if need be!"
-"Does your arrogance know no bounds? Do you expect the $CIVADJ7 to sit idly by while you amass troops near $CITY3?"
-"My generals inform me that your cute little soldiers have wandered into $CIVADJ6 territory near $CITY3. I trust that they will clean up after themselves when they leave?"
-"$PLAYER0, I shall become very cross indeed unless you immediately withdraw the troops menacing $CITY3."
-"Your horrible little soldiers near $CITY3 threaten $CIVADJ6 security, $PLAYER0! We are NOT amused!"
-"Perhaps your generals in the field are too generous with the spirits. Remove your forces from $CIVADJ6 territory immediately."
-"As much as the $CIVADJ6 people love practicing the art of war against your poorly trained rabble, today you find me in a merciful mood. Pull back your forces from $CIVADJ6 lands."
-"Finally you provide us with the needed carelessness to eliminate you from this world. Or do you. Remove your brigands from our lands or die on our hostile plains."
-"$PLAYER0, $CIVADJ2 troops have been spotted near $CITY3. I do hope that their friendly little visit will be short. VERY short."
-"$PLAYER0, is that a $CIVADJ2 hobo near $CITY3?"
-"$PLAYER0, some of your vagrants have been spotted near $CITY3! I have no table-scraps for your emaciated rabble. Remove them at once, or I will put them out of their misery."
-"Some of your most able warriors have been seen near $CITY3, $PLAYER0. Friends who tramp about, unannounced, ought to bear gifts, or swiftly remove themselves."
-"We have spotted $CIVADJ2 troops near $CITY3. Do not make folly in our lands, $PLAYER0!"
-"Your troops dance like fools on the edge of a keen axe, $PLAYER0. Remove them from the $CITY3 area at once!"
-"$PLAYER0, $CIVADJ2 troops have been spotted within our borders. While I am not upset by their presence, I am startled by their sheer ugliness. Please recall them at once."
-"$CIVADJ2 troops have been spotted near $CITY3, $PLAYER0. Can I assume that this is a result of some misunderstanding, and that they will be removed immediately?"
-"$PLAYER0! Your troops tread upon $CIVADJ6 soil! This is intolerable! Call them off or we will be forced to bury them in it!"
-"$PLAYER0, please remove your troops from the $CITY3 area, it is for their own good."
-"Remove your troops from the $CITY3 area, or I will cease using soft words when speaking with you, $PLAYER0."
+「$PLAYER0,$CIVNAME1 对国际法和国际惯例的公然漠视不断令我惊愕!为何您在 $CITY3 附近集结部队?」
+「您在 $CITY3 附近的部队对 $CIVADJ6 的利益构成直接威胁。我姑且认为他们是在那里误入,对吧?」
+「我们不是瞎子,$PLAYER0。我们清楚地看到了逼近 $CITY3 的部队。请放心,我们会做出适当反应。」
+「您的部队在 $CITY3 附近。如果您继续侵犯 $CIVADJ6 领土,我们将别无选择,只能以武力回应!」
+「啊,$PLAYER0。我猜 $CITY3 附近的 $CIVADJ2 部队是来自愿充当丰收节祭品的?」
+「$PLAYER1,如果您想激怒 $CIVADJ6 人民,就继续威胁 $CITY3 吧。效果拔群!」
+「奉劝一句,$PLAYER0:如果您的部队继续威胁 $CITY3,我们将消灭他们!」
+「您知道有一大群 $CIVADJ2 战士正在逼近 $CITY3 吗?我要是您,就命人用木棍痛打那将军一顿,直到他学会怎么看地图!」
+「除非 $CIVADJ2 部队来 $CITY3 是为了投诚,否则他们不受欢迎。」
+「$PLAYER0,我正在考虑用哪种方式消灭威胁 $CITY3 城的部队最有效率。您有什么建议吗?」
+「$PLAYER0,我们不安地注意到 $CITY3 附近的部队越来越多。您为何如此不敬地对待 $CIVADJ7?」
+「我们不怕您在 $CITY3 附近集结的部队,$PLAYER0。如有必要,我们定将自卫!」
+「您的傲慢难道没有边界吗?您指望 $CIVADJ7 在您于 $CITY3 附近集结部队时坐视不理吗?」
+「我的将军们告知我,您那些可爱的小士兵们误入了 $CITY3 附近的 $CIVADJ6 领土。我相信他们离开时会把自己收拾干净吧?」
+「$PLAYER0,除非您立即撤走威胁 $CITY3 的部队,否则我真的要生气了。」
+「$PLAYER0,您那些在 $CITY3 附近的可怕小兵威胁着 $CIVADJ6 的安全!我们可不觉得好笑!」
+「也许是您战场上的将军们烈酒喝多了。立即将您的部队撤出 $CIVADJ6 领土。」
+「尽管 $CIVADJ6 人民乐于拿您那些训练拙劣的乌合之众练手兵法,但今天您遇上了心情仁慈的我。把您的部队从 $CIVADJ6 的土地上撤走吧。」
+「您终于给了我们消灭您所需的疏忽大意。也许吧。把您的匪徒从我们的土地上撤走,否则就死在我们充满敌意的平原上。」
+「$PLAYER0,$CIVADJ2 部队已被发现在 $CITY3 附近。我希望他们这次友好的小到访能短暂一些。非常短暂。」
+「$PLAYER0,$CITY3 附近那是一个 $CIVADJ2 流浪汉吗?」
+「$PLAYER0,您的一些流浪者已被发现在 $CITY3 附近!我这里没有剩饭施舍给您那饿瘪的乌合之众。立即撤走他们,否则我来帮他们解脱。」
+「$PLAYER0,您最精锐的一些战士已被发现在 $CITY3 附近。朋友不告而至,理当带礼物来,或者速速离去。」
+「我们发现 $CITY3 附近有 $CIVADJ2 部队。别在我们的土地上撒野,$PLAYER0!」
+「$PLAYER0,您的部队正像傻瓜一样在锋利的斧刃上跳舞。立即把他们从 $CITY3 地区撤走!」
+「$PLAYER0,$CIVADJ2 部队已被发现在我们边境之内。虽然我对他们的存在并不恼火,但他们的丑陋程度让我吃惊。请立即召回他们。」
+「$PLAYER0,$CIVADJ2 部队已被发现在 $CITY3 附近。我能认为这是某种误会,而且他们会立即撤走吗?」
+「$PLAYER0!您的部队踏上了 $CIVADJ6 的国土!这不可容忍!叫他们滚,否则我们只好把他们埋在那片土里!」
+「$PLAYER0,请将您的部队撤出 $CITY3 地区,这是为他们好。」
+「把您的部队撤出 $CITY3 地区,否则我不再对您温言细语,$PLAYER0。」
 "$CIVADJ2 degenerates have been spotted near $CITY3, withdraw them or I will have your head!"
 "What tidings do your troops near $CITY3 bring, $PLAYER0?"
 "Uninvited guests are seldom interested in pleasantries, $PLAYER0. What is it that your troops near $CITY3 are interested in?"
