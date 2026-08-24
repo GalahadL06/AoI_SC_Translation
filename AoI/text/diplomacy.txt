@@ -781,31 +781,31 @@ $PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现————这并非总是与野蛮人愉快的
 「很好,那么离开。不要以这种方式再次试探 $CIVNAME6 人民的友谊————因为他们也准备用行动回应。
 「我们将让您的部队和平离开————这次。$PLAYER0,明智之举是不再试探我们的耐心,因为它正快速接近极限。
 「通过迅速离开,大灵战士美洲豹的愤怒,$CIVADJ6 人民将允许您活过今天————但请不要把这视为永久性的宽恕。
-「一个谨慎的决定,$PLAYER0,召回您的乌合之众。不幸的是,他们那恶臭仍然挥之不去。」
-「感谢您如此迅速地处理此事,$PLAYER0。」
-「他们离开是好事,$PLAYER0,因为我们很快就会对无礼和毫无幽默感的野蛮人感到厌倦。」
-「我对他们的短暂逗留感到宽慰,$PLAYER0,因为我国公民发现他们的气味相当冒犯。」
-「我感谢您对此事的迅速和纪律严明的关注,$PLAYER0。」
-「我相信您理解 $CIVADJ6 帝国不能容忍如此入侵。巴————我,呃————盟友,只尊重实力。」
-「我的将军们恳求我释放强大 $CIVADJ6 军队对抗 $CIVNOUN3。如果您继续侵犯 $CIVADJ7 的主权领土,我将很难再拒绝他们的愿望。」
-「我国人民很高兴您 $CIVADJ6 部队将找到自己的方式离开我们的土地。不要再让他们走失,否则像雪崩一般,我,大地之主,将「倾覆」于他们全体的威力之下。」
-「在强大 $CIVADJ6 军团将您的乌合之众践踏于脚下之前,将其从我们的土地上撤走是明智的决定。」
-「走开,走开!下次您的战争之狗污染我们的山脉时,我,强大的大地之主,将亲自下山————不是用橄榄枝。」
-「很好————离开。不要以这种方式再次试探 $CIVNAME6 人民的友谊,否则下次您会后悔————保证。」
-「我们将让您的部队和平离开————这次。$PLAYER0,明智之举是不再试探我们的耐心,否则下次我们不会这么慷慨。」
-「通过迅速离开,美洲豹————$CIVADJ6 人民的伟大灵魂战士————的愤怒将不会降临于您。但请不要把这视为永久性的。」
+"A prudent choice, $PLAYER0, to recall your rabble. Unfortunately, their foul stench still lingers."
+"Thank you for attending to the matter quickly, $PLAYER0."
+"It is well that they depart, $PLAYER0, as we grow quickly bored of ill-mannered and humorless barbarians."
+"I am relieved that their stay will be of short duration, $PLAYER0, as my citizens find their odor quite offensive.”
+“I appreciate your prompt and disciplined attention to this matter, $PLAYER0.”
+“I am sure you understand that the $CIVADJ6 empire cannot tolerate such incursions.  Bar——er, allies – respect only strength.”
+“My generals beg me to unleash the mighty $CIVADJ6 armies against the $CIVNOUN3.  If you continue to violate the sovereign territory of the $CIVADJ7, I will find it much more difficult to deny their wish.”
+"My people are happy that your $CIVADJ6 troops will find their own way out of our lands. Do not let them stray again, or like an avalanche I, the Earth Shaker, will ‘tumble’ upon them will all my might."
+"A wise decision to remove your rabble from our lands before the mighty $CIVADJ6 legions laid them to waste."
+"Go, and be gone! The next time that your dogs of war pollute our mountains I, the mighty Earth Shaker $AI4, will no doubt be less tolerant."
+"Very well then - depart. Do not again test the friendship of the $CIVNAME6 people in such a manner, $PLAYER0, or out of thin air, the jaguar will rise and smote your ruin in the letting of blood and the tearing of flesh."
+"We will let your troops go in peace - this time.  It would be wise of you, $PLAYER0, not to test our patience again in such a way, or my javelin warriors will swell the ranks of our working class with your enslaved sons and daughters."
+"By leaving quickly, the wrath of jaguar, the great spirit warrior of the $CIVADJ6 people, will not bar his teeth and tear your flesh from your face. Let your troops never be seen in these parts again or they will become my slaves!"
 
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = AI's civ.
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = AI 的文明
 #AIOVERLOOK
 #civ 0
 #power 0
 #mood 1
 #random 1
-"You have risked much, $PLAYER0. However $CIVNAME1 will ignore this incident for the sake of our friendship."
-"Good. $CIVNAME1 shall overlook your blunder for now."
-"Your foolish action has almost precipitated a war between our people! Do not let this happen again!"
+「您冒了很大风险,$PLAYER0。然而 $CIVNAME1 为了我们的友谊将忽略这一事件————但请不要把这视为永久的。」
+「很好。$CIVNAME1 暂时将忽视您的失误。」
+「您愚蠢的行为几乎引发了我们人民之间的战争!不要让它再发生!」
 
 #AIWILLACCEPT
 #civ 0
