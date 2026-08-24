@@ -4050,74 +4050,74 @@ $PLAYER0,您竟认为我,伟大的 $AI3,会……这深深伤害了我。
 #power 0
 #mood 1
 #random 1
-"Why do you take this tone with us, friend? We cannot be influenced by threats."
-"Your threats do not frighten me in the least. Let me know when you have something to back them up."
-"You dare challenge $CIVNAME4? Ha! Your threats MEAN NOTHING to us! Now be gone!"
-"$PLAYER0, it sounds as if you are threatening us. Surely that is not your intent. We will ignore this unpleasant episode for the sake of our friendship."
-"We ignore your hollow threats."
-"Much like your skull, your threats are empty. Go away now."
-"This is no way to treat a friend! Your demands are rejected."
-"$CIVNAME4 rejects your extortionate demands."
-"I laugh in your face! $CIVNAME4 will not be intimidated by the likes of you."
-"Are you demented? That is no way to treat a friend!"
-"The $CIVADJ2 people have an exaggerated sense of their own might. We do not. We reject your demands."
-"Tell your story walking, $PLAYER0! Mighty $CIVNAME4 does not give in to extortion."
-"Do not make me laugh!"
-"$CIVNAME4 sneers at your hollow threats."
-"You seek to bully the stalwart $CIVADJ5 Folk? You underestimate us badly, $PLAYER0. I spit on your hollow threats."
-"It's a sad state of affairs when $CIVNAME1 tries to bully her friends. We will have no part of this."
-"Do not try to threaten Mother $CIVNAME4, $CIVNAME1. We know how to treat bullies."
-"You are a jumped-up little fool, not worth the energy it would take to destroy you. Go away before I lose my temper!"
-"Good friends are difficult to find, $PLAYER0. $CIVNAME1 is perilously close to destroying our friendship. I urge you not to pursue this further."
-"$CIVNAME1 is a paper tiger. Your demands are rejected."
-"Never! We would not give you a cup of water if you were drowning in the desert."
-"With friends like you, who needs enemies? We decline."
-"We think you're all hat and no cattle. Try again when you have something to back up your threats."
-"Never! We refuse to give in to $CIVNAME1's extortionate demands."
-"This is unseemly! Do you really threaten friendly $CIVNAME4? We cannot accede to your demands."
-"Not in your lifetime, $PLAYER0."
-"$CIVNAME4 refuses. Go boil your head."
-"$CIVNAME4 cannot accede to your demands, $PLAYER0. That is no way to treat a friendly state."
-"Extortion is a sin, $PLAYER0. Forget it."
-"I will burn before giving in to your threats."
-"Do not bully $CIVNAME4, $PLAYER0. You will surely lose far more than you would gain."
-"Nations should not use their power to bully other nations into doing their will! You should be ashamed. I'll have nothing to do with this."
-"$CIVNAME4 will not accede to $CIVNAME1's absurd demands. What are you going to do about it?"
-"You seek to extort treasure from me! How extraordinary! I refuse, of course. But nice try. I'm proud of you."
-"We would not give your pathetic civilization the time of day."
-"The jackal does not dictate terms to the lion. I reject your squalid demands."
-"Sorry? I must have misunderstood. That sounded an awful lot like extortion. Perhaps you would care to reword your statement?"
-"We have ways to deal with bullies. They involve - let's see - snakes, ants, clamps, pointed sticks, wild dogs, boiling oil... And then things get REALLY unpleasant. Care to reconsider?"
-"The $CIVADJ5 people reject your demands. The gods will punish you for your arrogance!"
-"You should not treat your friends so, $PLAYER0. If you wish to keep them. The Mighty $CIVADJ6 reject your demands."
-"We reject your outrageous demands."
-"I don't have time for this idiocy! Go find someone a lot smaller to pick on."
-"Why do you take this tone with us? Have not the $CIVADJ5 people been good friends to $CIVNAME1? We cannot agree to this demand."
-"Your contemptible little civilization cannot threaten the Mighty $CIVADJ6. We totally reject your demands."
-"Rejected. What are you gonna do about it, huh? Go ahead, punk - make my day."
-"It's not very nice to try to blackmail your friends, $PLAYER0. Not at all cricket."
-"This is nothing less than extortion. $CIVNAME4 does not give in to extortion."
-"How DARE you? Do you not realize whom you are speaking to? Go now: I am perilously close to violating your diplomatic immunity with extreme prejudice!"
-"Your imitation of a human with a backbone amuses us! Now perform a dance for $AI3's nickels!"
-"You should exhibit slightly greater sense of self preservation, $PLAYER0. You are in no position to demand anything."
-"Wonderful! I've been waiting for a chance to split your skull. Continue with your demands and empower my wrath!"
-"$PLAYER0, you threaten your friends?! Your behavior is highly unusual."
-"We know better than to bow down to you, $PLAYER0."
-"We reject your outrageous demands, $PLAYER0."
-"A man should never be too crafty or clever, $PLAYER0. The heart of a crafty man seldom sings with joy!"
-"Too many unstable words are spoken by him who never holds his peace, $PLAYER0, and you babble without end."
-"I will ignore your limp threats, $PLAYER0."
-"$PLAYER0, your mind games amuse me. I nearly soiled myself, laughing at your expense."
-"I was bullied ONCE as a child... that man now cleans my stables."
-"Is this some sort of game to you?! I like games very much! Would you like to play one of my favorites? I call it: $PLAYER0 - head soccer ball!"
-"Remember, $PLAYER0, even when you have lost all, keep your good name for if you lose that, you yourself become worthless."
-"You snort and scratch for your own good, $PLAYER0. Your threats will be ignored."
-"Swine! Your bluff has been called!"
-"You would threaten me? Perhaps I have been wrong about you all along $PLAYER0."
-"Take your empty threats elsewhere. While lesser leaders may have bowed down to you, I know you for the windbag you are."
-"How crude! Be gone before I thrash you for your insolence!"
-"If I did not know any better I would think that you had just threatened me, $PLAYER0."
-"Take your threats elsewhere, $PLAYER0. We will not be shaken by your big words and frantic, meaningless chatter."
+朋友,您为何对我们采取这种口气?我们不会受威胁影响。
+您的威胁一点也不吓到我。等您有……时告诉我。
+您敢挑战 $CIVNAME4?哈!您的威胁对我们毫无意义!现在走开!
+$PLAYER0,听起来您像是在威胁我们。当然,那不是您的意图。
+我们无视您空洞的威胁。
+就像您的脑袋一样,您的威胁是空的。现在走开。
+这不是对待朋友的方式!您的要求被拒绝。
+$CIVNAME4 拒绝您那敲诈性的要求。
+我当面嘲笑您!$CIVNAME4 不会被您之流的威胁所吓倒。
+您疯了吗?这不是对待朋友的方式!
+$CIVADJ2 人民高估了自身的力量。我们不。我们……
+$PLAYER0,边走边说吧!强大的 $CIVNAME4 不屈服于勒索!
+不要让我发笑!
+$CIVNAME4 嘲笑您空洞的威胁。
+您想欺凌坚定的 $CIVADJ5 人民?您大大低估了我们,$PLAYER0。
+$CIVNAME1 试图欺凌她的朋友时,这是一个可悲的状态。我们将……
+$CIVNAME1,不要威胁 $CIVNAME4 母亲。我们知道如何对付欺凌者。
+您是个自大的小傻瓜,不值得花力气毁灭……
+好朋友难以寻觅,$PLAYER0。$CIVNAME1 已濒临……
+$CIVNAME1 是只纸老虎。您的要求被拒绝。
+绝不!如果您在沙漠中溺水,我们都不会给您一杯水。
+有您这样的朋友,谁还需要敌人?我们拒绝。
+我们认为您全是帽子没有牛。等您有什么来支持时再试试。
+绝不!我们拒绝屈服于 $CIVNAME1 的敲诈性要求。
+这不像话!您真的威胁友好的 $CIVNAME4 吗?我们不能同意……
+$PLAYER0,您这辈子都不会。
+$CIVNAME4 拒绝。去煮烧您的头。
+$CIVNAME4 无法同意您的要求,$PLAYER0。那不是对待朋友的方式。
+勒索是一种罪,$PLAYER0。算了吧。
+我宁死也不会屈服于您的威胁。
+$PLAYER0,不要欺凌 $CIVNAME4。您必将损失远多于您……
+国家不应利用其力量欺凌其他国家按其意志行事。
+$CIVNAME4 不会同意 $CIVNAME1 的荒唐要求。您要……?
+您想向我勒索财富!多么不寻常!我当然拒绝。但……
+我们不会给您那可悲的文明一点关注。
+豺狼不向狮子发号施令。我拒绝您那肮脏的要求。
+抱歉?我一定听错了。听起来很像勒索。也许……
+我们有办法对付欺凌者。它们包括——让我看看——蛇、蚂蚁、……
+$CIVADJ5 人民拒绝您的要求。神明将因您的傲慢而惩罚您。
+$PLAYER0,您不应如此对待您的朋友。如果您想留住他们……
+我们拒绝您那令人愤慨的要求。
+我没时间理会这种愚蠢行为!去找一个更小的来欺负。
+您为何对我们采取这种口气?$CIVADJ5 人民不是一直……
+您那可鄙的小文明无法威胁强大的 $CIVADJ6。我们……
+被拒绝。您又能怎样,哼?继续啊,小子——让我今天高兴。
+试图勒索您的朋友可不那么友善,$PLAYER0。一点也不……
+这无异于勒索。$CIVNAME4 不屈服于勒索。
+您怎么敢?您没意识到您在跟谁说话吗?现在走:我……
+您模仿有骨气的人的样子真逗我们!现在为 $AI4……
+$PLAYER0,您应该表现出更强的自我保护意识。您……
+好极了!我一直在等机会劈开您的脑袋。继续……
+$PLAYER0,您威胁您的朋友?!您的行为极不寻常。
+我们比您更懂得不向您低头,$PLAYER0。
+$PLAYER0,我们拒绝您那令人愤慨的要求。
+一个人不应过于狡猾或聪明,$PLAYER0。狡猾人的心……
+$PLAYER0,从不保持安静的人会说出太多不稳定的话。
+$PLAYER0,我将无视您那软弱的威胁。
+$PLAYER0,您的心思游戏令我开心。我差点笑得尿裤子……
+我小时候曾被欺凌一次……那个人如今在清理我的马厩。
+这是某种游戏吗?!我非常喜欢游戏!您想玩……
+记住,$PLAYER0,即使当您失去一切时,也保持您的好名声,以便……
+$PLAYER0,您为自己的好处而哼哧抓挠。您的威胁将被无视。
+蠢货!您的虚张声势被识破!
+您会威胁我?也许我一直都错看了您,$PLAYER0。
+把您空洞的威胁带到别处。虽然较弱的领导者可能已屈服……
+多么粗鲁!在我因您的无礼而痛打您之前,走开!
+如果我不更清楚,$PLAYER0,我会以为您刚才在威胁我。
+$PLAYER0,把您的威胁带到别处。我们不会被您的大话……
 "What a great, big, foul mouth you have, $PLAYER0! Shall I shut it with my fist?"
 "Friend, I know you better than you think, please do not insult me with such threats again."
 "You can not bully $AI3! I refuse to give in to your silly demands."
