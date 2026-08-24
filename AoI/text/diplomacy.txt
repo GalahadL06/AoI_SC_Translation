@@ -5141,7 +5141,7 @@ $LEADER0,我们同意您的要求。暂时。
 #power 0
 #mood 1
 #random 1
-我都做完了, 再见, $LEADER0.
+我说完了, 再见, $LEADER0.
 就这样, 再见, $LEADER0.
 就这样, 再见.
 
