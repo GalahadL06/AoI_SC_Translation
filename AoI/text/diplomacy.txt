@@ -304,9 +304,9 @@ $CIVNAME2 人民感谢您。愿您的臣服成为其他野蛮人的榜样。
 您用慷慨的礼物向我的人民致敬,真大方。不会被很快遗忘————或者原谅。
 您的贡品已被接受,您的忠诚已被适当记录————在耻辱的编年史中。
 您慷慨的贡品深得强大 $CIVADJ3 人民的赞赏。不必要的流血已被避免————今天,明天呢?谁知道呢?」
-"Because of your generosity the warriors of the $CIVNAME2 stay their javelins."
-"The arrival of your tribute was a welcome gift, but also a disappointment, for some of my warriors thirsted for a taste of your people’s blood."
-"I’m glad that you’ve honored my just demand, $PLAYER0.  It is also well that you don’t reside in the land of the $CIVNAME2. Cowards enjoy a short life span here. Come, let me show you my altar of human sacrifice…"
+由于您的慷慨,$CIVNAME2 的战士们收起了标枪。
+您的贡品到达是一份受欢迎的礼物,但也是一份失望,因为我的某些战士渴望尝尝您人民的鲜血。
+「我很高兴您遵守了我公正的要求,$PLAYER0。您不住在 $CIVNAME2 的土地上也很好————懦夫在我们这里寿命很短。来,让我向您展示我的人祭坛……」
 
 
 ; $PLAYER0 = 玩家的名称
@@ -1713,111 +1713,111 @@ $PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现————这并非总是与野蛮人愉快的
 #power 1
 #mood 0
 #random 1
-「$PLAYER0,这场战争对我们双方都毫无意义:让我们结束它。您接受这些条件吗?」
-「我们不能解决我们的分歧吗?您接受这些条件吗?」
-您的军队已为这场战争付出了沉重代价。您接受这些条件吗?」
-「是时候以和平之名向前迈进了。$CIVNAME1 接受这个提议吗?」
-「我们必须结束这场无意义的战争。您接受这个提议吗?」
-「$CIVNAME5 为 $CIVADJ2 人民提供一种光荣结束这场战争的方式。只收一小笔费用。」
-「$PLAYER0,$CIVNAME5 寻求在更多无辜人民丧生之前结束这场战争。$CIVNAME1 接受这个公平提议吗?」
-这场战争耗尽了我们两国的人民,$PLAYER0。您接受这些条件吗?」
-「$CIVNAME5 甚至对敌人也仁慈。您接受这些条件吗?」
-「在我看来,这场战争对 $CIVNAME5 和 $CIVNAME1 都不再有利润。让我们现在结束它。您接受……」
-「$PLAYER0,我倾向于现在结束这场战争。接受这个提议:它可能不会再来。」
-「$CIVNAME1 不敌:承认吧。我们会让您的文明以下列条件存活:」
-「来来来!只要善意和理性的人们愿意坐下来一起谈,就没有解决不了的问题……」
-「$PLAYER0,我的人民寻求和平。违背我更好的判断,我将向您提供这笔交易。」
-「您现在可以结束这场战争,拯救您那微不足道的文明,$PLAYER0。这是 $CIVNAME5 的条件:」
-「$PLAYER0,为了我们两国人民之间的古老友谊,让我们结束这场冲突。您接受这个提议吗?」
-「我愿意结束这场战争,$PLAYER0,如果您接受这些条件作为对强大 $CIVADJ7 人民的尊重标志。」
-「尽管如此,我仍对您那微不足道的文明怀有一点点好感。您接受这些条件吗?」
-「战争不创造任何东西,$PLAYER0:它只能毁灭。让我们谈判一个公平的结束这场无意义的冲突。您……」
-「如果必须,我们可以继续这场战争,直到 $CIVADJ2 人民被碾成尘土。或者我们现在可以结束————如果您愿意……」
-「一位古代 $CIVADJ6 哲学家曾说过:『你要知道什么时候该坚持,什么时候该放弃。』我敦促您……」
-「$PLAYER0,$CIVADJ6 人民厌倦这场无意义的冲突。我们不能作为理性的人聚在一起结束它吗?」
-「这场战争毫无进展。让我们现在结束它。这是我们的条件。您怎么说?」
-「我们总是对被击败的敌人仁慈,$PLAYER0。我敦促您仔细考虑我们公平合理的和平条件。」
-「仁慈是伟大领袖的真正标志,$PLAYER0。对我们两国人民仁慈,现在就结束这场冲突吧。您会吗?」
-「我们可以继续这场战争,直到我们双方都如此虚弱,以至于我们的敌人毁灭我们,或者我们可以聚在一起,现在就结束这场……」
-「战争继续,$PLAYER0。如果您想结束它,您必须接受我的条件。」
-「是时候结束这场不幸的战争了。您接受这些条件吗?」
-「我的人民每天为和平祈祷,$PLAYER0。$CIVADJ2 人民不也渴望和平吗?接受我们的条件,结束这场……」
-「如果您寻求逃避愤怒的 $CIVADJ6 战士之手的毁灭,我敦促您同意我们非常合理的条件。」
-「我所说的就是:『给和平一个机会!』接受这些条件,让我们结束这场可怕的战争!」
-「有福的是和平制造者,$PLAYER0。您接受这些条件吗?」
-「现在结束这场战争,$PLAYER0,否则我不再为后果承担责任。这是我们的条件。」
-「我们已彼此打到僵局,$PLAYER0。是时候和平了。您接受我们的条件吗?」
-「这场战争已持续够久。接受这些条件,您将与强大的 $CIVNAME5 实现和平!」
-「您那微不足道的文明不再对 $CIVNAME5 构成任何威胁。接受我们的条件,我们将我们强大的军队调转方向……」
-「众所周知,$CIVADJ7 是爱好和平的民族!如果您接受这些条件,我们将向 $CIVNAME1 伸出我们之手。」
-「我奉诸神之命,给您一个逃避不可避免命运的机会。您接受这些条件吗?」
-「您那可悲的文明不再值得强大 $CIVADJ6 战士一战。如果您给我们所要的,我们会让您生存。」
-「您希望继续这场战争直到我们其中一方被毁灭吗?结束这场战争符合我们双方的最大利益……」
-「$PLAYER0,我宁愿战争而非和平,但这场战争已超出其效用。这是我们的条件。我希望您考虑……」
-「您的文明不再是对 $CIVADJ6 人民战略利益的威胁。您接受这些条件吗?」
-「让我们一起坐下来抽和平之烟!只要您同意我们非常合理的条件,我们现在可以结束这场战争。」
-「$CIVADJ6 人民倾向于现在结束这场战争,$PLAYER0。如果您同意我们的条件。」
-「结束这场战争,拯救 $CIVNOUN3 免于许多苦难!这是我们的条件:」
-「我亲爱的 $PLAYER0,这场战争已持续够久,您不这么认为吗?让我们一起坐下来讨论和平条件……」
-「$CIVADJ7 将战斗到必要之时:对此不要抱错希望。或者我们现在可以和平。请考虑……」
-「碾碎您那可恶的人民给我带来极大的个人乐趣,$PLAYER0。但为了世界和平,我倾向于……」
-「$CIVNOUN3 是勉强值得的对手。也许我们成为更致命的盟友会更好。」
-「想象一个 $CIVADJ7 不再屠杀 $CIVNOUN3 的宇宙常常令我开心。也许我们可以……」
-「恭喜用您的骨头磨钝了我们的刀刃。我们可以重新磨快它们,或为另一个敌人保留它们。」
-「我们只能责怪自己发动这场战争,$PLAYER0。我是宽恕的,您是吗?」
-「这场战争毫无进展,$PLAYER0。让我们通过这份和平条约把过去抛在脑后。」
-「签这份表格,再活一天,等等等等……」
-「$PLAYER0,明智的人以适度的方式使用他的力量。是时候结束这场战争了。您同意这些条件吗?」
-「一个得到良好建议的人会意识到这个和平提议既公平又及时,$PLAYER0。」
-「我如今意识到傻子将继续是傻子,尽管有战争有和平,$PLAYER0。您还渴望继续下去吗?」
-「我们两国的孩子们在战斗中逝去,仿佛被某种巨大的虚空吞噬。这场冲突似乎没有尽头……」
-「这场战争唯一能实现的是同归于尽。我不想浪费我的精力或我人民的精力……」
-「尽管我的人民大声疾呼要将 $CIVNAME1 从这颗行星上抹去,我建议我们以另一种方式解决分歧……」
-「学者的墨水比殉道者的鲜血更持久,$PLAYER0。」
-「和平优于斩首,$PLAYER0。」
-「傻笑的傻子!现在接受这个提议吧,因为我可能不会再这么慷慨了。」
-「虽然我们意识到我们永远无法完全弥补我们造成的伤害,我们愿意迈出第一步……」
-「我们两国都为这场战争付出了惨重代价,$PLAYER0。治愈过程只能在我们达成协议后开始……」
-「我们最希望的莫过于将您和 $CIVADJ2 人民从地球上消灭,$PLAYER0。然而,如果你们……」
-「真正的英雄是那些不顾大众批评承认错误的人,$PLAYER0。您愿意加入我……」
-「是时候结束这场战争了,$PLAYER0。加入这份条约。」
-「通常,最勇敢的人是愿意承认失败的人,$PLAYER0。只有傻子才会继续走运……」
-「我不再希望成为您寻求同归于尽中的同谋。在一切太迟之前,加入这份条约吧……」
-「$CIVADJ6 人民不再有时间或精力为如此琐事与您争吵。这是我的提议:」
-「老实说,我甚至不知道我们最初为什么与您交战。让我们把整件事结束,把过去抛在脑后。」
-「让我们在更多无辜生命丧生之前结束这场无意义的战争,$PLAYER0。我希望您足够明智以接受我慷慨的提议。」
-「这场战争已持续够久。接受这些慷慨的条件,$PLAYER0,为了您人民的福利……
-「屠杀您这么多可怜的军队是我的荣幸,$PLAYER0。接受这些条件,或者您甚至可以看到……」
-「$CIVNAME5 人民厌倦这场无意义的冲突。接受这些条件,$PLAYER0,我们能建立持久的和平。」
-「让我们笼住战争的雄狮,以便我们两国人民能再次和平生活。您接受这些条件吗?」
-「$CIVNAME5 人民向 $CIVNAME1 人民提供一种光荣的方式结束这场残酷的冲突。接受这些慷慨的条件……」
-「$PLAYER0,怜悯可怜的 $CIVNAME5。这场战争已造成许多痛苦和苦难。让我们高尚地结束它。」
-「$CIVNAME5 意愿这场冲突结束。希望这也是 $CIVNAME1 的意愿。」
-「谨慎的做法可能是消灭 $CIVADJ2 人民。然而,出于仁慈,$CIVNAME5 给予……」
-「$PLAYER0,我现在意识到这场战争是一个错误。我恳求您仁慈并接受这些条件。」
-「这场战争正在摧毁我们的人民和土地,$PLAYER0,而他人日益强大。让我们结束这场无意义的冲突……」
-「这场战争继续摧毁我们的人民和土地,而他人日益强大。您明智地接受,$PLAYER0……」
-「$PLAYER0,$CIVNAME5 是个小国,需要和平。请,$PLAYER0,仁慈并考虑这些条件。」
-「花儿都去哪儿了,$PLAYER0?让我们结束这场无意义的冲突,收获和平的果实。」
-「$PLAYER0,面对现实:强大的 $CIVNAME5 可以轻易碾碎 $CIVNAME1。但我们不想要您的毁灭。相反,我们……」
-「您的军队证明比我们所想的训练更好,$PLAYER0。也许 $CIVNAME1 和 $CIVNAME5 双方都受益于……」
-「我们的士兵渴望回家,$PLAYER0,无疑 $CIVADJ2 士兵也是如此。让我们结束这场无意义的冲突。」
-「没有理由让 $CIVNAME1 人民为其领导层的失败而过度受苦。如果您接受我们的……
-让我们在更多无辜生命丧生之前结束这场无意义的战争。$PLAYER0,我希望您足够明智以接受我慷慨的提议。」
-这场战争已持续够久。接受这些慷慨的条件,$PLAYER0,为了您人民的福利……」
-屠杀您这么多可怜的军队是我的荣幸,$PLAYER0。接受这些条件,甚至您可以看到更多……」
-$CIVNAME5 人民厌倦这场无意义的冲突。接受这些条件,$PLAYER0,我们能建立持久的和平……
-让我们笼住战争的美洲豹,以便我们两国人民能再次和平生活。您接受这些条件,还是我应该……
-「我为您提供脱离死亡和奴役之路,$PLAYER0。接受这些慷慨的条件,您将获得和平。」
+"$PLAYER0, this war is pointless for both of us: let us put an end to it. Will you accept these terms?"
+"Can't we work out our differences? Will you accept these terms?"
+"Your armies have paid a dear price for this war. Will you accept these terms?"
+"The time has come to move forward in the name of peace. Will $CIVNAME1 accept this offer?"
+"We must end this pointless war. Will you accept this proposal?"
+"$CIVNAME5 offers the $CIVADJ2 people a way to honorably end this war. For a small fee."
+"$PLAYER0, $CIVNAME5 seeks to end this war before more innocent people perish. Will $CIVNAME1 accept this fair offer?"
+"This war drains both of our people, $PLAYER0. Will you accept these terms?"
+"$CIVNAME5 can be merciful even to its enemies. Will you accept these terms?"
+"It appears to me that this war has become unprofitable for both $CIVNAME5 and $CIVNAME1. Let us end it now. Will you accept this deal?"
+"I am minded to end this war now, $PLAYER0. Accept this offer: it may not come again."
+"$CIVNAME1 is outmatched: admit it. We will let your civilization survive in exchange for the following:"
+"Come, come! There is no problem that cannot be solved if men of goodwill and reason will only sit down together and talk! Will you accept this deal and end this brutal conflict?"
+"$PLAYER0, my people seek peace. Against my better judgment, I will offer you this deal."
+"You can end this war now and save your puny civilization, $PLAYER0. Here are $CIVNAME5's terms:"
+"$PLAYER0, for the sake of the old friendship between our two peoples, let us end this conflict. Will you accept this offer?"
+"I would be willing to end this war, $PLAYER0, if will you accept these terms as a sign of respect to the Mighty $CIVADJ6 people?"
+"Despite everything, I still maintain a small degree of affection for your puny civilization. Will you accept these terms?"
+"War creates nothing, $PLAYER0: it can only destroy. Let us negotiate an equitable end to this pointless conflict. Will you agree to our terms?"
+"If we must, we will continue this war until the $CIVADJ2 people are ground into dust. Or we can end this now - if you will see reason."
+"An ancient $CIVADJ6 philosopher once said, 'You gotta know when to hold'em, know when to fold'em.' I urge you to cut your losses and accept our terms for peace."
+"$PLAYER0, the $CIVADJ6 people grow weary of this pointless conflict. Can we not come together as men of reason and end this thing? Here is my offer:"
+"This war is getting us nowhere. Let us end it now. Here are our terms. What do you say?"
+"We are always merciful to a beaten foe, $PLAYER0. I urge you to consider our fair and reasonable peace terms carefully. They are the best you will get."
+"Mercy is the true sign of a great leader, $PLAYER0. Be merciful to both of our people and end this conflict now. Will you agree to these terms?"
+"We can continue this war until we are both so weak that our enemies destroy us, or we can come together and end this thing now. $PLAYER0, here are my terms."
+"The war continues, $PLAYER0. If you wish to end it, you must accept my terms."
+"The time has come to end this unfortunate war. Will you accept these terms?"
+"My people pray every day for peace, $PLAYER0. Do not the $CIVADJ2 people long for peace as well? Accept our terms and end this war now!"
+"If you seek to evade destruction at the hands of the wrathful $CIVADJ6 warriors, I urge you to agree to our very reasonable terms now."
+"All I am saying, is, 'Give peace a chance!' Accept these terms and let us end this terrible war!"
+"Blessed are the peace-makers, $PLAYER0. Will you accept these terms?"
+"End this now, $PLAYER0, or I can no longer be responsible for the consequences. Here are our terms."
+"We have fought each other to a standstill, $PLAYER0. It is time for peace. Will you accept our terms?"
+"This war has gone on long enough. Accept these terms and you will have peace with Mighty $CIVNAME5!"
+"Your puny civilization is no longer any threat to $CIVNAME5. Accept our terms and we will turn our mighty armies against other foes. Refuse our terms and perish!"
+"As everybody knows, the $CIVADJ7 are a peace-loving people! If you accept these terms, we will extend our hand to $CIVNAME1 in eternal friendship!"
+"I am instructed by the gods to give you a chance to evade your inevitable doom. Will you accept these terms?"
+"Your pathetic civilization is no longer a worthy foe for the Mighty $CIVADJ6 Warriors. We will let you survive if you give us the tribute we demand."
+"Do you wish to continue this war until one of us is destroyed? It would be in both of our best interests to end this now. Will you agree to our terms?"
+"I prefer war to peace, $PLAYER0, but this war has outlived its usefulness. Here are our terms. I hope you will consider them carefully."
+"Your civilization is no longer a threat to the strategic interests of the $CIVADJ6 people. Will you accept these terms?"
+"Let us sit down together and smoke the pipe of peace! We can end this war now if you will only agree to our very reasonable terms..."
+"The $CIVADJ6 people are minded to end this war now, $PLAYER0. If you will agree to our terms."
+"End this war and save the $CIVNOUN3 much suffering! Here are our terms:"
+"My dear $PLAYER0, this war has gone on long enough, don't you agree? Let us sit down together and discuss terms for peace."
+"The $CIVADJ7 will fight as long as it is necessary: make no mistake about that. Or we can have peace now. Please consider our terms carefully."
+"It gives me great personal pleasure to crush your odious people, $PLAYER0. But in the interests of world peace, I am minded to offer you a chance for survival. Let us discuss the terms of your surrender."
+"The $CIVNOUN3 are a marginally worthy foe. Perhaps we would be more devastating allies."
+"It often amuses me to envision a universe in which the $CIVADJ7 are not slaughtering the $CIVNOUN3. Perhaps we can bring this vision to reality."
+"Congratulations for dulling our blade on your bones. We can resharpen them, or we can save them for another foe."
+"We have only ourselves to blame for this war, $PLAYER0. I am forgiving, are you?"
+"This war is going nowhere, $PLAYER0. Let us put the past behind us with this peace treaty."
+"Sign this form, live another day, etcetera etcetera..."
+"It is a wise man who uses his might in measured doses, $PLAYER0. It is time to end this war. Will you agree to these terms?"
+"A well counseled man would realize that this peace proposal is both fair and timely, $PLAYER0."
+"I realized now that fools will continue to be fools, despite war and despite peace, $PLAYER0. Do you still desire to play the part of the dead fool?"
+"Our nations' children fade away into battle as if being swallowed by some great void. There is seemingly no end to the horrors of this war. If we work together we can put an end to all this bloodshed. Do you agree?"
+"The only thing this war will accomplish is mutually assured destruction. I do not wish to waste my energy, or the energy of the $CIVADJ6 people pursuing such a wasteful exploit. Will you agree to a treaty?"
+"Despite an uproar from my people to wipe the $CIVNAME1 from this planet, I suggest that we settle our differences another way. Truce?"
+"The ink of the scholars outlasts the blood of the martyrs, $PLAYER0."
+"Peace is better than decapitation, $PLAYER0."
+"Grinning fool! Take this offer now, as I may never be this generous again."
+"While we realize that we can never completely undo the damage which we have wrought, we are willing take the first step towards bridging this schism between us with a peace treaty. Will you accept these terms?"
+"Both of us have paid dearly by committing to this war, $PLAYER0. The healing process can only begin once we have agreed to a truce. Will you accompany me in this?"
+"There is nothing we would like more than to purge you and the $CIVADJ2 people from the earth, $PLAYER0. However, if you accept the terms of this temporary treaty, you will live another day."
+"True heroes are those men and women who will admit they were wrong despite popular criticism, $PLAYER0. Will you join me in this treaty?"
+"It is time that we end this war, $PLAYER0. Join me in this treaty."
+"Often, the bravest man is he who is willing to admit defeat, $PLAYER0. Only a fool would continue to press his luck in this war."
+"I no longer wish to be your accomplice in this quest for mutually assured destruction. Join me in this treaty, before it is too late."
+"The $CIVADJ6 people no longer have the time or energy to quarrel with you over such petty matters. Here is what I propose."
+"Honestly, I don't even know why we were at war with you in the first place. Let us call the entire thing off and put this behind us."
+"Let us end this senseless war before yet more innocent lives are lost. $PLAYER0, I hope you are wise enough to accept my generous terms."
+"This war has lasted long enough. It would be wise of you to accept these generous terms, $PLAYER0, for the welfare of your people."
+"It has been an honor to slay so many of your pitiful troops, $PLAYER0. Accept these terms or even you can surely see that yet more shall perish."
+"The people of $CIVNAME5 tire of this senseless conflict. Accept these terms, $PLAYER0, and we can establish a lasting peace."
+"Let us leash the lions of war so that our two peoples can again live in peace. Will you accept these terms?"
+"The people of $CIVNAME5 offer the people of $CIVNAME1 an honorable way to end this cruel conflict. Accept these generous terms and you shall have peace."
+"$PLAYER0, have mercy on poor $CIVNAME5. This war has caused much pain and suffering. Let us be honorable and put an end to the slaughter. Please consider these terms:"
+"It is the wish of $CIVNAME5 that this conflict ends. Hopefully it is also the wish of $CIVNAME1."
+"The prudent coarse would probably be to annihilate the $CIVADJ2 people. However, in the name of mercy, $CIVNAME5 grants these terms. Be not foolish and discard them, $PLAYER0, or the end of $CIVNAME1 could be at hand."
+"$PLAYER0, I see now that this war was a mistake. I beseech you, be merciful and accept these terms."
+"This war is destroying our lands and our people, $PLAYER0, while others grow stronger. Let us end this senseless conflict. Will you agree to these terms?"
+"This war continues to destroy our people and our lands, while others grow stronger. It would be wise of you, $PLAYER0, to accept these more-than-generous terms I now offer."
+"$PLAYER0, $CIVNAME5 is a small nation and in need of peace. Please, $PLAYER0, be merciful and consider these terms."
+"Where have all the flowers gone, $PLAYER0? Let us end this senseless conflict and reap the fruits of peace."
+"$PLAYER0, face reality: mighty $CIVNAME5 could easily crush $CIVNAME1. But we don’t desire your destruction. Instead we offer these terms. Refuse this at the peril of what remains of your puny civilization."
+“Your armies prove better trained than we had thought, $PLAYER0.  Perhaps both $CIVNAME1 and $CIVNAME5 might benefit from finding easier prey.”
+“Our soldiers long for home, $PLAYER0, and no doubt the $CIVADJ2 soldiers do too.  Let us end this senseless conflict.”
+“There is no reason the people of $CIVNAME1 should suffer unduly for the failings of their leadership.  If you accept our terms, perhaps they can look forward to secure and civilized lives.”
+"Let us end this senseless war before more innocent lives are lost. $PLAYER0, I hope you are wise enough to accept my generous terms, or is your wisdom as thin as the air in the Andes?"
+"This war has lasted long enough. It would be wise of you to accept these generous terms, $PLAYER0, for the welfare of your people, and for the glory of MY empire."
+"It has been an honor to slay so many of your pitiful troops, $PLAYER0. Accept these terms for even you can see that yet more shall perish beneath the feet of the Earth Shaker."
+"The people of the $CIVNAME5 tire of this senseless conflict.  Accept these terms, $PLAYER0, and we can establish a lasting peace."
+"Let us cage the jaguar of war so that our two peoples can again live in peace.  Will you accept these terms or shall I show you to my slave pit?"
+"I offer you way out of death and enslavement, $PLAYER0.  Accept these generous terms and you shall have peace."
 
-; $PLAYER0 = 玩家的名称
-; $CIVNAME1 = 玩家的文明
-; $CIVADJ2 = 玩家的人民(形容词)
-; $CIVNOUN3 = 玩家的人民(名词)
-; $AI4 = AI 的名称
-; $CIVNAME5 = AI 的文明
-; $CIVADJ6 = AI 的人民(形容词)
-; $CIVADJ7 = AI 的人民(名词)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $CIVNOUN3 = player's people (NOUN)
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AINOPEACETREATY
 #civ 1
 #power 0
