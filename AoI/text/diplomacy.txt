@@ -859,81 +859,81 @@ $PLAYER0,这就是和平对您所付出的代价。
 这是我和平的条件。您最好接受。
 $PLAYER0,您没有讨价还价的余地。这是我和平的条件。
 
-; $PLAYER0 = player's name
+; $PLAYER0 = 玩家的名称
 #AICOUNTERPEACE
 #civ 0
 #power 0
 #mood 1
 #random 12
-"How about this?"
-"Hmmm. What do you think of this?"
-"How about this deal, friend $PLAYER0?"
-"How about this deal, friend?"
-"Well, let me put this on the table. What do you think?"
-"How about this? I'm SURE a skilled negotiator like yourself can recognize a fair deal when you see one..."
-"Hmmm. What do you think of this?"
-"How about this?"
-"I'm quite hopeful that we can come to an agreement - what do you think of this?"
-"How about this deal, friend $PLAYER0?"
-"Let's not quibble about petty details. What about this?"
-"All right. What about this?"
-"This seems fair to me..."
-"Hmmm. What do you think of this?"
-"Let's see... What about this?"
-"How about this deal, $PLAYER0?"
-"Hmmm. What do you think of this?"
-"All right: here's my offer. What do you think?"
-"I dislike petty quibbling. What do you think of this?"
-"Well, it's cutting me own throat, but I can accept this..."
-"How about this deal, friend $PLAYER0?"
-"This seems fair to me..."
-"I think we can all agree that this would be a fair trade, no?"
-"You're known as a tough negotiator, $PLAYER0, but I think you'll agree that you've met your match in me. What do you say to this?"
-"How about this deal?"
-"Hmmm. What do you think of this?"
-"All right. What about this?"
-"Then how about this deal, $PLAYER0?"
-"I dislike petty quibbling. Here's my offer. Take it or leave it."
-"It is unseemly for rulers of our caliber to be quibbling over petty details. Here's my offer. I think you'll agree that it's fair?"
-"Dealing with you is like bargaining with the devil. Is this acceptable to the great $PLAYER0?"
-"Well, knowing you, I'll probably end up losing my shirt. Okay. How's this?"
-"Here's my offer. Take it or leave it."
-"I'll lay my cards on the table. Here's the best offer I can make."
-"Here's my offer. You would be wise to accept it."
-"This is my offer. It's a fair deal. Just take it and get out of my sight."
+这个如何?
+嗯。您怎么看?
+这笔交易如何,朋友 $PLAYER0?
+这笔交易如何,朋友?
+好,让我把这个摆到桌面上。您怎么看?
+这个如何?我确信像您这样老练的谈判高手能识破一笔公平的交易……
+嗯。您怎么看?
+这个如何?
+我满怀希望我们能达成一致——您怎么看?
+这笔交易如何,朋友 $PLAYER0?
+不要为小细节争吵。这个如何?
+好吧。这个如何?
+我觉得这对我而言是公平的……
+嗯。您怎么看?
+让我想想……这个如何?
+$PLAYER0,这笔交易如何?
+嗯。您怎么看?
+好吧:这是我的提议。您怎么看?
+我讨厌为琐事斤斤计较。您怎么看?
+嗯,这等于割我自己的喉,但我能接受……
+这笔交易如何,朋友 $PLAYER0?
+我觉得这对我而言是公平的……
+我想我们都会同意,这将是一笔公平的交易,对吧?
+您素以难缠的谈判对手著称,$PLAYER0,但我想您也会同意,这……
+这笔交易如何?
+嗯。您怎么看?
+好吧。这个如何?
+那么这笔交易如何,$PLAYER0?
+我讨厌为琐事斤斤计较。这是我的提议。接受或离开。
+像我们这等身份的人物为琐事斤斤计较有失体统。这是我的提议。
+与您打交道就像与魔鬼讨价还价。这对您那 $CIVADJ4 灵魂来说可接受吗?
+嗯,了解您,我大概会赔个精光。好吧。这个如何?
+这是我的提议。接受或离开。
+我把底牌摊开。这是我能给出的最好提议。
+这是我的提议。接受它是明智的。
+这是我的提议。一笔公平的交易。拿走它,别再让我看见你。
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNAME3 = AI's civ 
-; $CIVADJ4 = AI's people (ADJ)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNAME3 = AI 的文明
+; $CIVADJ4 = AI 的人民(形容词)
 #AINOCOUNTERWAR
 #civ 0
 #power 1
 #mood 0
 #random 12
-"We will not make peace with you. The war will continue."
-"$CIVNAME3 will not treat with you, $PLAYER0. This war will continue."
-"$CIVNAME3 will not discuss peace terms with you at this time. Go now!"
-"Go away. We will not treat with you at this time."
-"Peace? With $CIVNAME1? You must be joking!"
-"We are through talking with you. This war will be settled on the field of battle!"
-"Go away. We have no desire to discuss peace terms with the likes of you."
-"Hah! Forget it. This war will continue!"
-"Not a chance, $PLAYER0. $CIVNAME3 will fight on, to victory!"
-"Not a chance! First we'll conquer you - then we'll talk!"
-"Go away. We have nothing to discuss."
-"There is nothing to discuss. Go away."
-"$CIVNAME3 will fight on to victory!"
-"No deal, $PLAYER0! The war will continue!"
-"No! The $CIVADJ4 warriors will fight on to victory!"
-"There will be no peace between us until you are thoroughly vanquished. Go now!"
-"We do not make peace treaties with bandits. Go!"
-"$CIVNAME3 will not discuss peace with you now, $PLAYER0. We can gain what we seek - and more - on the field of battle!"
-"We will discuss terms with you once we have crushed your pathetic civilization into dust." 
-"Forget it. A peace treaty with $CIVNAME1 would not be worth the paper it is written upon."
-"Discuss peace terms? With you? Never!"
-"Never! We shall fight on until victory!"
+我们不会与您议和。战争将继续。
+$CIVNAME3 不会与您打交道,$PLAYER0。战争将继续。
+$CIVNAME3 此时不会与您讨论和平条款。走吧!
+走开。我们此时不会与您打交道。
+与 $CIVNAME1 议和?您一定是在开玩笑!
+我们的谈话到此为止。这场战争将在战场上决定。
+$CIVNAME3 绝不会向您求和,$PLAYER0。这场战争将继续,直到我们完全满意为止。
+为什么要结束这场战争?我们正在赢!
+不可能!$CIVNAME3 正在赢!
+没门!
+哈!您是失败者!没门,伙计!
+根据国际法,我们有权继续这场战争,直到我们想结束为止。忘了吧。
+您可笑的求和被我们拒绝。战争将继续!
+哈!
+不可能!$CIVNAME3 正在赢!
+没门!
+哈!您是失败者!没门,伙计!!
+呸!我对您的和平提议啐一口!
+$CIVNAME3 不会停歇,直到您那可悲的文明被碾成齑粉!
+哈!$PLAYER0,您不能这么轻易地说走您的厄运。战争将继续,直到我们准备停手为止!
+$PLAYER0,您可笑的求和被我们坚决拒绝。这场战争将继续,直到我们完全满意为止!
+$CIVNAME3 不会与您议和,$PLAYER0。绝不会!
 "We have nothing to discuss. This war will continue."
 "There is nothing to discuss. This war will be settled upon the field of battle!"
 "No terms are possible. We will have peace when $CIVNAME3 has achieved total victory!"
