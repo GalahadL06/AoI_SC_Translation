@@ -4604,42 +4604,42 @@ $PLAYER0,我已准备好听替代方案。
 #power 0
 #mood 1
 #random 12
-"Let's hear an offer from you, then."
-"That won't work for you, eh? Well, what will?"
-"Would you like to make a different offer, friend $PLAYER0?"
-"Do you wish to make a counter-proposal, $PLAYER0?"
-"I'm sorry that deal doesn't meet with your approval. Do you have another offer in mind?"
-"I'd be happy to entertain any offer generous $CIVNAME1 wishes to make, $PLAYER0."
-"Don't like that one, huh? Too bad. Do you have something different to suggest?"
-"Well, I'm sure we can do business, $PLAYER0. Why don't you make a counter-proposal?"
-"I'm sorry that doesn't work for your people. Do you care to suggest an alternative?"
-"Well, you suggest something, then!"
-"Too bad. Do you have something else in mind?"
-"All right. Why don't you put something on the table?"
-"Let's hear an offer from you, then."
-"Let's hear an offer from you, then."
-"All right - do you have something different in mind?"
-"Don't like that one, huh? Too bad. Do you have something different to suggest?"
-"Well, I'm sure we can do business, $PLAYER0. Why don't you make a counter-proposal?"
-"Well, you suggest something, then!"
-"Too bad. Do the $CIVADJ2 people have something else in mind?"
-"Hrmph. Well, you have a better idea, I suppose?"
-"You have a different deal in mind, I suppose?"
-"Well, offer something different, then!"
-"You would like to suggest an alternative, I suppose?"
-"I see. Well, then, make an offer YOU can live with. Sheesh!"
-"That won't work for you, eh? Well, what will?"
-"Let's hear an offer from you, then."
-"All right - do you have something different in mind?"
-"All right - do you have something different in mind?"
-"Hrmph. Well, you have a better idea, I suppose?"
-"I see. Well, then, make an offer YOU can live with. Geeez!"
-"You are immensely frustrating! Why don't you put something on the table, then?"
-"I should have know better than to expect reasonableness from $CIVNAME1. Well come on then - YOU make an offer."
-"Well, what kind of deal would the cheap, penny-pinching $CIVADJ2 people accept, then?"
-"Sheesh! It's like I'm speaking to a brick wall here! Well, let's hear YOUR offer then!"
-"Well, you suggest something, then!"
-"You decline our generous offer? I am very disappointed, $PLAYER0. Oh well. I suppose you have something else to suggest?"
+那就让我们听听您的提议。
+那对您不合适,嗯?那什么合适?
+朋友 $PLAYER0,您愿意提个不同的提议吗?
+$PLAYER0,您想提出一个反提议吗?
+抱歉那笔交易不合您意。您有别的提议吗?
+$PLAYER0,若慷慨的 $CIVNAME1 愿意提任何提议,我都乐于考虑。
+不喜欢那笔,嗯?真可惜。您有别的建议吗?
+$PLAYER0,我确信我们能做生意。为何不提个反提议?
+抱歉那对您的人民不起作用。您想建议一个替代方案吗?
+好,那您建议点什么吧!
+可惜。您有别的想法吗?
+好。为何不往桌上放点什么?
+那就让我们听听您的提议。
+那就让我们听听您的提议。
+好——您有别的想法吗?
+不喜欢那笔,嗯?真可惜。您有别的建议吗?
+$PLAYER0,我确信我们能做生意。为何不提个反提议?
+好,那您建议点什么吧!
+可惜。$CIVADJ2 人民有别的想法吗?
+哼。好吧,我想您有更好的主意?
+我想您有别的交易?
+好,提出点不同的东西吧!
+我想您想提个替代方案?
+明白了。那好,提出一个您能接受的提议。哎呀!
+那对您不合适,嗯?那什么合适?
+那就让我们听听您的提议。
+好——您有别的想法吗?
+好——您有别的想法吗?
+哼。好吧,我想您有更好的主意?
+明白了。那好,提出一个您能接受的提议。天哪!
+您真让人沮丧!为何不往桌上放点什么?
+我早该知道不该期待 $CIVNAME1 能讲道理。好吧,……
+嗯,$CIVADJ2 人民这些廉价吝啬之徒会接受什么样的交易?
+哎呀!我就像在跟一面砖墙说话!好,让我们听听您的……
+好,那您建议点什么吧!
+您拒绝我们慷慨的提议?$PLAYER0,我很失望。哦,好吧。我……
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
@@ -4652,42 +4652,42 @@ $PLAYER0,我已准备好听替代方案。
 #power 0
 #mood 1
 #random 12
-"May the friendship between $CIVNAME1 and $CIVNAME3 last for a thousand years! Is there anything else you wish to discuss?"
-"It has been a pleasure dealing with you, $PLAYER0! Is there anything else you wish to discuss?"
-"It has been $CIVNAME3's pleasure. Is there something else for us to discuss?"
-"Excellent. Now, is there anything else?"
-"Is there anything else?"
-"The $CIVADJ4 people appreciate your business. Have a nice day!"
-"Good. Is there something else you wish to discuss?"
-"Thank you, $PLAYER0. Is there any other little thing $CIVNAME3 can do for you?"
-"Is there something else you wish to discuss?"
-"Well, that's the end of that. Is there something else?"
-"I'm sure you're quite busy, $PLAYER0. Please don't let me detain you."
-"So what else can the friendly $CIVADJ4 people do for you today?"
-"Is there something else you wish to discuss?"
-"Is there anything else you would like to talk about?"
-"Excellent. Now, is there anything else?"
-"I'm sure you're quite busy, $PLAYER0. Please don't let me detain you."
-"Is there anything else?"
-"It has been $CIVNAME3's pleasure. Is there something else for us to discuss?"
-"Well, I'm quite busy assuring $CIVNAME3's world domination. Is there anything else?"
-"Well, that's the end of that. Is there something else?"
-"Well, don't let me keep you. Unless you've something else to discuss, I bid you adieu."
-"Is there anything else?"
-"Well, is there something else you wish to discuss?"
-"Well, that's that. Don't let me detain you further, $PLAYER0. Good bye!"
-"Is there something else you wish to discuss?"
-"Is there anything else you would like to talk about?"
-"Excellent. Now, is there anything else?"
-"I'm sure you're quite busy, $PLAYER0. Please don't let me detain you."
-"Well, that's that. Don't let me detain you further, $PLAYER0. Good bye!"
-"That's the end of that. Unless there's more to discuss, I'm out of here."
-"Anything else you'd like to talk about? Well? Be quick about it!"
-"That's settled. So why are you still here?"
-"That's the end of that. So perhaps you could go away now, thank you very much."
-"It's always a SINCERE pleasure to deal with the most kind, gracious and generous $CIVNOUN5. Unless there's more to discuss, I'd like to go home now and shoot myself..."
-"Well, that's over with. Anything else you'd like to talk about?"
-"Anything else I can do to you? Er, I mean, 'for you?'"
+愿 $CIVNAME1 与 $CIVNAME3 之间的友谊延续千年!我……
+$PLAYER0,与您交谈很愉快!您还想谈点别的吗?
+$CIVNAME3 感到愉快。还有别的事要讨论吗?
+好极了。现在还有别的事吗?
+还有别的事吗?
+$CIVADJ4 人民感谢您与我们的生意。祝您愉快!
+好。还有别的事您想讨论吗?
+$PLAYER0,谢谢。还有别的 $CIVNAME3 能为您做的小事吗?
+还有别的事您想讨论吗?
+嗯,就这样。还有别的事吗?
+$PLAYER0,我确信您很忙。请别让我耽搁您。
+那么友好的 $CIVADJ4 人民今天还能为您做些什么?
+还有别的事您想讨论吗?
+还有别的事您想谈吗?
+好极了。现在还有别的事吗?
+$PLAYER0,我确信您很忙。请别让我耽搁您。
+还有别的事吗?
+$CIVNAME3 感到愉快。还有别的事要讨论吗?
+嗯,我正忙于确保 $CIVNAME3 的世界霸权。还有别的事吗?
+嗯,就这样。还有别的事吗?
+嗯,别让我留住您。除非您有别的事要讨论,我向您告辞。
+还有别的事吗?
+嗯,还有别的事您想讨论吗?
+嗯,就这样。$PLAYER0,别让我再耽搁您了。再见!
+还有别的事您想讨论吗?
+还有别的事您想谈吗?
+好极了。现在还有别的事吗?
+$PLAYER0,我确信您很忙。请别让我耽搁您。
+嗯,就这样。$PLAYER0,别让我再耽搁您了。再见!
+就这样。除非还有更多要讨论的,否则我走了。
+还有别的事您想谈吗?嗯?快点!
+这就解决了。那您为什么还在这?
+就这样。也许您现在可以走了,非常感谢。
+与最仁慈、最高贵、最慷慨的……打交道总是衷心的……
+嗯,就这样。还有别的事您想谈吗?
+还能为您做些什么?呃,我意思是『为』您?
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
