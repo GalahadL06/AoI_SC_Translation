@@ -8,8 +8,6 @@
 ; $CIVADJ3 = AI 的人民(名词)
 #AIFIRSTCONTACT
 #civ 1
-#AIFIRSTCONTACT
-#civ 1
 #power 0
 #mood 0
 #random 1
@@ -45,6 +43,8 @@
 「吾,$AI0,被选中承担保护骄傲的 $CIVADJ2 人民的重任。您会与我们并肩,站在文明与强者的一边,还是与无数野蛮人一同逃跑,我们必须时刻提防?」
 「致敬！吾,$AI0,强大 $CIVNAME1 的统治者,对您的土地和人民知之甚少……但我始终乐于学习新事物。」
 「看那 $AI0 的本土威严;吾,来自玛雅贵族之地,以淡水为您拂去尘埃,以美洲豹皮致敬。若公平相待,我将免您承受我强大牙齿之痛。」
+
+; $GIVE0 = AI's trade offer.
 ; $GET1 = what AI wants from player.
 ; $GIVE0 = AI 的贸易提议。
 ; $GET1 = AI 向玩家索取的。
@@ -54,11 +54,11 @@
 ; $CIVNAME5 = AI 的文明
 ; $CIVADJ6 = AI 的人民(形容词)
 ; $CIVADJ7 = AI 的人民(名词)
-#AIFIRSTDEAL
-#civ 1
 #power 0
 #mood 0
 #random 1
+"I, $AI4, of Glorious and Mighty $CIVNAME5, greet you and wish you well. Will you trade with us?"
+"Greetings. I am $AI4, of the Ancient and Wise $CIVADJ7. As a sign of friendship between $CIVNAME5 and $CIVNAME3, I offer you $GIVE0 in exchange for $GET1."
 「吾,$AI4,光荣伟大的 $CIVNAME5,向您致意并祝安好。您愿意与我们贸易吗？」
 「致敬。吾乃 $AI4,古老智慧的 $CIVADJ7。作为 $CIVNAME5 与 $CIVNAME3 友谊的象征,吾愿以 $GIVE0 交换 $GET1。」
 「吾乃 $AI4,强大的 $CIVADJ7。吾见您这原始文明缺乏许多知识与智慧。同意这笔交易,让我们共同繁荣。」
