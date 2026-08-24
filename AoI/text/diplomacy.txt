@@ -553,7 +553,7 @@ $CIVADJ5 与 $CIVADJ2 的光荣文明和睦共存。我,$AI3,愿续签我们的和平协定。您同意吗?
 $PLAYER0,我的朋友和坚定盟友。请让我们重新谈判和平条约。我相信您会同意这个公平的提议。
 $PLAYER0,我的朋友。我相信,续签这份庄严的和平协定符合我们两国的最大利益。
 $PLAYER0,您是愿意续签我们的和平条约,还是想尝尝被木鞋踢一脚的滋味?
-“It is a tragedy when mighty civilizations such as the $CIVNAME4 and the $CIVNAME1 exhaust their energies in pointless conflict.  Let us continue to live in peace, $PLAYER0.”
+「像 $CIVNAME4 与 $CIVNAME1 这样强大的文明在毫无意义的冲突中耗尽精力,这令人惋惜。让我们继续和平相处,$PLAYER0。」
 您正站在十字路口,$PLAYER0。您是选择延续这和平与繁荣的时代,还是让我们再次兵戎相见?
 惜命的狗不会去咬巨人的脚跟,$PLAYER0。在考虑是否重启我们的冲突时,请想想这一点。
 尊贵的 $PLAYER0,我们共同的和平条约即将到期。让我们继续和平共处,将惠及我们两国人民。您不同意吗?
@@ -4428,7 +4428,7 @@ $CIVNAME4 国家感谢 $CIVADJ2 人民和他们勇敢的领袖……
 $PLAYER0,我很高兴我们能达成协议。
 $CIVNAME4 珍惜它所有的朋友——甚至像您这样渺小的。
 $CIVNAME4 为有像 $CIVNAME1 这样慷慨而强大的朋友而感激。
-"$CIVNAME4 sends her thanks."
+$CIVNAME4 送上她的谢意。
 $PLAYER0,谢谢。我希望您那小小的『帝国』能承担得起这样的慷慨。
 $CIVNAME4 对伟大的 $CIVNAME1 国家致以崇高谢意。
 我代表 $CIVADJ5 人民感谢您。
@@ -4726,7 +4726,7 @@ $PLAYER0,我代表我们的将军们道歉。他们容易迷路。
 哦。那是您的领土?真尴尬。我们立即离开。
 如您所愿。现在可能不是时机,$PLAYER0。但那时机一定会来,我保证……
 多么可怕的错误!我会确保犯错者切腹……
-"They will leave at once. I deeply apologize for this unfortunate incident."
+他们将立即离开。我对这不幸的事件深表歉意。
 $PLAYER0,面对我们您展示了巨大的勇气。我们将离开,暂时。
 我不知道您在此事上如此敏感。我的错。
 强大的 $CIVNAME4 将应允您的请求。我们将离开。
