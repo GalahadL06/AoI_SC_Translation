@@ -1458,76 +1458,76 @@ $PLAYER0!狮子已扼住您的喉咙。您必须扪心自问:『我想活……』
 确实,和平也许符合我们两国人民的最佳利益。作为……
 您想要和平?大量 $CIVADJ6 鲜血已经流尽。也许 $GET3 会帮助我们……
 所以,您终于看到了与强大的 $CIVADJ6 作战的徒劳。
-"The people of $CIVNAME5 also grow weary of this war. I have consulted my council, and it is agreed that we will accept peace in exchange for $GET3."
-"You make war upon the $CIVADJ6 civilization and then ask for terms? Well, here are my terms. Accept them or the bloodletting will continue!"
-"The lions of $CIVNAME5 are at your gates, thirsty for $CIVADJ2 blood, and now you seek peace? I will recall my warriors, $PLAYER0 - IF you agree to these terms."
-"$CIVNAME5 will agree to end this conflict - but only if you are willing to grant her $GET3 as a sign of your good intentions."
-"I, $AI4, also long for peace. To partially offset the cost of reparations, however, you must be willing to grant $CIVNAME5 $GET3. Then we will have peace."
-"Yes, conditionally. Give $CIVNAME5 $GET3 and we can put an end to this conflict."
-"You have wrongly waged a cruel war upon the $CIVADJ7, $PLAYER0. It is about time you saw the error of your ways and sought peace. Here are the terms I will agree to."
-"Yes, let there again be peace in our lands, $PLAYER0. Here are the terms. I trust you will find them acceptable."
-"Even though the tide of war has turned against you, $PLAYR0, I too see the benefits of peace. I have decided to grant your request in exchange for $GET3. Will you accept?"
-"It has been a glorious struggle, $PLAYER0, but the $CIVADJ7 also grow tired. Yes, we shall have peace again - if you agree give us $GET3."
-"So, $PLAYER0! You now have neither heart nor stomach for this bloody conflict? Very well, give $CIVNAME5 $GET3 and we’ll end it before you also lose your head."
-"You grow tired of the pounding, eh, $PLAYER0? I will recall my victorious armies, but only if you agree to hand over $GET3. Do we have a deal?"
-“This war has been exhausting for both of our proud empires, $PLAYER0.  Perhaps a small token – say, $GET3 – might speed the healing of our wounds.”
-“The danger the $CIVADJ2 empire poses to the civilized peoples of the world cannot be denied, $PLAYER0, but if you give us $GET3 we may be tempted to look the other way… for now.”
-“If you give us $GET3, $PLAYER0, $CIVNAME5 will postpone the utter destruction of your barbaric rabble.”
-"Indeed, perhaps peace WOULD be in the best interest of both of our peoples. As a gesture of good faith, I humbly ask that you grant the $CIVADJ6 people $GET3. And make haste with your decision, my humble adversary, lest the sun god shines no more upon your doorstep."
-"You wish peace? Much $CIVADJ6 blood has been shed. Perhaps $GET3 will help us forget the transgressions of your war dogs."
-"So, you have at last seen the futility of waging war against the powerful $CIVADJ6 empire? Immediately proffer $GET3 and I, the Earth Shaker, will mercifully allow your sad civilization to live – for now."
-"The people of the $CIVNAME5 also grow weary of this war.  I have consulted my priests, and it is agreed that we will accept peace in exchange for $GET3."
-"You make war upon the $CIVADJ6 civilization and then ask for terms?  Well, here are my terms.  Accept them or the bloodletting and the enslavement will continue!"
-"The bloodthirsty jaguars of the $CIVNAME5 are at your gates, and now you seek peace?  I will recall my warriors so that they do not crush your miserable civilization, $PLAYER0 – IF you agree to these terms."
+$CIVNAME5 的人民也厌倦了这场战争。我已与我的议会协商,我们已决定……
+您向 $CIVADJ6 文明发动战争,然后又来求条件?好吧,这里……
+$CIVNAME5 的狮子们已兵临城下,渴望 $CIVADJ2 的鲜血,现在您……
+$CIVNAME5 会同意结束这场冲突——但只有当您愿意作出以下让步。
+我,$AI4,也渴望和平。为了部分抵偿赔款成本,然而……
+是的,有条件。给 $CIVNAME5 $GET3,我们就能终结这场冲突。
+$PLAYER0,您错误地向 $CIVADJ7 发动了一场残酷的战争。现在该……
+是的,愿我们两国土地再次和平,$PLAYER0。这是条件。我相信您……
+$PLAYR0,尽管战争的潮流已转向对您不利,我同样看到了……
+$PLAYER0,这是一场光荣的斗争,但 $CIVADJ7 也感到疲倦。然而……
+哦,$PLAYER0!您现在已经没有心思继续这场血腥冲突了?……
+$PLAYER0,您被打得受不了了,嗯?我会召回我的胜利之师……
+$PLAYER0,这场战争已令我们两个骄傲的帝国疲惫不堪。也许……
+$CIVADJ2 帝国对世界文明民族的威胁不容忽视……
+$PLAYER0,如果您给我们 $GET3,$CIVNAME5 将推迟彻底毁灭……
+确实,和平也许符合我们两国人民的最佳利益。作为……
+您想要和平?大量 $CIVADJ6 鲜血已经流尽。也许 $GET3 会帮助我们……
+所以,您终于看到了与强大的 $CIVADJ6 作战的徒劳。
+$CIVNAME5 的人民也厌倦了这场战争。我已与我的祭司们协商,我们……
+您向 $CIVADJ6 文明发动战争,然后又来求条件?好吧,这里……
+$CIVNAME5 嗜血的美洲豹们已兵临城下,现在您寻求和平……
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ)
-; $CIVNOUN3 = player's people (NOUN)
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNOUN3 = 玩家的人民(名词)
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #AIPEACETREATYTHREAT
 #civ 1
 #power 1
 #mood 0
 #random 1
-"Fool! Do you think we are frightened of your puny soldiers? Well, as fate would have it, we are. We agree."
-"Uh, well, I guess peace would be in the interests of both our countries. Yeah..."
-"You make a - potent argument, $PLAYER0. I accept."
-"I see. Well, we're no fools. $CIVNAME5 accepts your offer of peace."
-"This is a bitter pill for us to swallow, $PLAYER0. But it seems we have no choice. $CIVNAME5 accepts your offer of peace."
-"We do not fear your soldiers, $PLAYER0... But perhaps we should end this now, before there is more bloodshed. We accept your offer of peace."
-"Peace? Why, uh, certainly! This is just what $CIVNAME5 was hoping would happen! Excellent!"
-"Ah well, it was a good war while it lasted. We accept your offer of peace."
-"Peace cannot be purchased by threat of arms, $PLAYER0. But it CAN be rented for a while. $CIVNAME5 accepts your offer of peace. For now."
-"$CIVNAME5 is happy to take the hand of $CIVNAME1 in friendship. Yeah. Happy."
-"You have stolen a march on us, $PLAYER0. I salute you. We have no choice but to accept your offer of peace."
-"We agree to peace - for now. But this isn't finished, not by a long shot!"
-"Haha! Certainly, we agree to peace! It was all a misunderstanding anyway..."
-"Apparently I have no choice but to agree to peace with $CIVNAME1. How disappointing."
-"$CIVNAME5 will agree to peace with the $CIVNOUN3, for now. But we may not be so accommodating next time..."
-"Peace? Why, certainly! $CIVNAME5 is EAGER to resume friendly relations with $CIVNAME1!"
-"It appears that you have the upper hand, $PLAYER0. We have no choice but to agree to peace."
-"War is SO tiresome, don't you agree? I accept your offer of peace."
-"As spring is superior to winter, so too is peace superior to war. I salute you for recognizing this, $PLAYER0. We accept your offer."
-"When two tigers have each other by the throat, lowly jackals get all the meat. We agree to peace - may it be a lasting one!"
-"$CIVNAME5 accepts your offer of peace. Now I recommend that you remove your troops from our presence before we change our mind!"
-"We $CIVADJ7 prefer peace to war. Particularly when it's war we might lose. We accept your terms."
-"As long as it's peace with honor, we accept."
-"Very well. We will give peace a chance. See to it that you are not the first to break it!"
-"War! Huh - good god, y'all! What is it good for? Absolutely nothing! We accept your offer of peace."
-"You show sense, $PLAYER0. You have a small advantage at the moment, and yet you still seek peace. That is wisdom indeed. We accept your offer."
-"My generals will hate me for it, but I accept your offer."
-"It is generous of you to offer an enemy peace even as your forces march on her cities. $CIVNAME5 accepts your offer."
-"It is bitter to negotiate with someone who is marching on one's cities, but in the interests of world peace, I must accept your offer."
-"$CIVNAME5 accepts $CIVNAME1's offer of peace. I pray that it is a lasting one."
-"$CIVNAME5 welcomes the chance to clasp $PLAYER0's hand in friendship! We agree."
-"The $CIVADJ6 people also long for peace, $PLAYER0! We gladly accept your offer!"
-"We agree. Let us hope, for both our people's sake, that the peace is a lasting one."
-"Mighty $AI4 agrees to accept your offer of peace - but only to spare the $CIVADJ2 citizens much agony. You're welcome."
-"$CIVNAME5 accepts your offer of peace. Say... Perhaps we should ally together and pick on somebody smaller than us. What do you think?"
+蠢货!您以为我们惧怕您那卑微的士兵吗?好吧,命运弄人,……
+呃,嗯,我想和平对两国都有利。是的……
+$PLAYER0,您提出了一个——有力的论据。我接受。
+明白了。好吧,我们不是傻瓜。$CIVNAME5 接受您的和平提议。
+$PLAYER0,这对我们来说是一颗难以下咽的苦药丸。但看来我们别无选择……
+$PLAYER0,我们不怕您的士兵……但也许我们应该现在就结束,免得……
+和平?嗯,当然!这正是 $CIVNAME5 一度希望发生的事!
+啊,战争期间还是美好的。我们接受您的和平提议。
+$PLAYER0,和平不能靠武力威胁买到。但它可以……租到。
+$CIVNAME5 乐于握住 $CIVNAME1 的友谊之手。是的。乐于。
+$PLAYER0,您先发制人。我向您致敬。我们别无选择,只能……
+我们同意和平——暂时。但这还没完,差得远呢!
+哈哈!当然,我们同意和平!反正这只是一场误会……
+显然我别无选择,只能同意与 $CIVNAME1 议和。真令人失望……
+$CIVNAME5 将同意与 $CIVNOUN3 议和——暂时。但日后我们可能不会……
+和平?当然!$CIVNAME5 急切希望与 $CIVNAME1 恢复友好关系!
+$PLAYER0,看来您占了上风。我们别无选择,只能同意……
+战争真是累人,您不觉得吗?我接受您的和平提议。
+春天胜过冬天,和平亦胜过战争。$PLAYER0,我向您致敬,……
+当两只老虎相互咬住喉咙时,卑贱的豺狼就能分得所有肉。……
+$CIVNAME5 接受您的和平提议。现在我建议您将您的部队……
+我们 $CIVADJ7 偏爱和平甚于战争。尤其是当这场战争我们可能输时。……
+只要是体面的和平,我们接受。
+很好。我们会给和平一个机会。确保您不是先撕毁的人……
+战争!呵——老天爷,这到底是什么?绝对没好下场!我们接受……
+$PLAYER0,您展现了理智。您目前占有微弱优势,但您……
+我的将军们会因此恨我,但我接受您的提议。
+在您的部队攻入我国之际,您仍愿向敌人提议和平,这很宽宏大量……
+与那些正攻入我国城市的人谈判是件苦事,但……
+$CIVNAME5 接受 $CIVNAME1 的和平提议。我祈祷它是持久的。
+$CIVNAME5 欢迎与 $PLAYER0 握手言欢的机会!我们同意。
+$CIVADJ6 人民也渴望和平,$PLAYER0!我们欣然接受您的提议!
+我们同意。为了两国人民,愿这和平是持久的……
+强大的 $AI4 同意接受您的和平提议——但只是为了宽恕 $CIVADJ2 人民……
+$CIVNAME5 接受您的和平提议。话说……也许我们应该结盟对付一个……
 "Hmmm. Come to think of it, your tiny civilization has little that we want. So we'll agree to peace. Until you get something worth fighting over."
 "Well, I guess I have no choice at the moment, do I? This is really disappointing."
 "Oh, all right! Have it your way. We agree to stop the hostilities. For now."
