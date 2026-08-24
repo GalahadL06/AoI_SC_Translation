@@ -2,22 +2,22 @@
 ;	text strings for the diplomacy screen
 ;	Created: S.J.
 
-; $AI0 = AI's name
-; $CIVNAME1 = AI's Civ
-; $CIVADJ2 = AI's people (ADJ)
-; $CIVADJ3 = AI's people (NOUN)
+; $AI0 = AI 的名称
+; $CIVNAME1 = AI 的文明
+; $CIVADJ2 = AI 的人民(形容词)
+; $CIVADJ3 = AI 的人民(名词)
 #AIFIRSTCONTACT
 #civ 1
 #power 0
 #mood 0
 #random 1
-"I, $AI0, Ruler of $CIVNAME1, wonder of the world, greet you."
-"Greetings. I, $AI0, greet you."
-"I am $AI0, of the wise and benevolent $CIVADJ3."
-"$CIVNAME1 the great and its superior people greet you. I, $AI0, desire peace with all my neighbors - even your puny culture."
-"Greetings! I am $AI0 and I speak for the clever $CIVADJ2 folk."
-"Greetings! I am $AI0 of the $CIVADJ3."
-"$AI0 of the glorious $CIVADJ2 civilization greets you. He is vaguely aware of your struggling people and will grant them peace"
+「吾,$AI0,$CIVNAME1 之主,世界之奇观,向您致意。」
+「致敬。吾 $AI0 向您致意。」
+「吾乃 $AI0,智慧仁慈之 $CIVADJ3 一员。」
+「伟大的 $CIVNAME1 及其卓越的人民向您致意。吾,$AI0,愿与所有邻国和平相处——哪怕是您这微不足道的文化。」
+「致敬!吾乃 $AI0,代表聪明的 $CIVADJ2 人民发言。」
+「致敬!吾乃 $CIVADJ3 的 $AI0。」
+「光荣的 $CIVADJ2 文明 $AI0 向您致意。他隐约知晓您挣扎的人民,并将赐予他们和平」
 "I'm $AI0 of the $CIVADJ3."
 "$AI0 greets you magnificent one. The $CIVADJ2 people love peace, but are skilled in the arts of war."
 "I, $AI0, of $CIVNAME1 seek friendship."
