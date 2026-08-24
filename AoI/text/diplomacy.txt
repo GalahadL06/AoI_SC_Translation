@@ -974,60 +974,60 @@ $CIVADJ4 人民此时不能达成这笔交易。
 $PLAYER0,遗憾的是,这样的交易对我们不公平。
 $PLAYER0,我们遗憾地认为,任何此类交易对 $CIVADJ4 人民都是不公平的。
 我们看不出如何能达成交易。
-"$CIVNAME3 cannot make any such deal at this time."
-"The $CIVNOUN6 cannot entertain any such trade at this time."
-"It can't be done."
-"Unfortunately, I don't see that any such deal is possible."
-"I am unable to comply with your request. Sorry."
-"Regrettably, we don't see how a deal could be worked out..."
-"I don't think any such deal is possible."
-"It can't be done."
-"I don't think that is possible, $PLAYER0."
-"$PLAYER0, we don't think any such deal is possible."
-"The $CIVNOUN6 have no interest in such a trade."
-"Regrettably, we don't see how a deal could be worked out..."
-"I'll not do it. Wouldn't be prudent - at this juncture!"
-"$CIVNAME3 cannot make any such deal at this time."
-"The $CIVNOUN6 have no interest in such a trade."
-"Are you kidding? That is just not going to happen!"
-"$PLAYER0, $CIVNAME3 has no desire to participate in any such trade."
-"Don't make me laugh! It can't be done."
-"It can't be done."
-"It can't be done."
-"Forget it. It's not going to happen."
-"No way. Give it up."
-"No chance. None at all."
+$CIVNAME3 此时无法达成任何此类交易。
+$CIVNOUN6 此时无法考虑任何此类交易。
+做不到。
+遗憾的是,在我看来任何此类交易都不可能。
+我无法满足您的请求。抱歉。
+遗憾的是,我们看不出如何能达成交易……
+我不认为任何此类交易是可能的。
+做不到。
+$PLAYER0,我不认为这是可能的。
+$PLAYER0,我们不认为任何此类交易是可能的。
+$CIVNOUN6 对此类交易不感兴趣。
+遗憾的是,我们看不出如何能达成交易……
+我不会做。在此时机下这么做不明智!
+$CIVNAME3 此时无法达成任何此类交易。
+$CIVNOUN6 对此类交易不感兴趣。
+您在开玩笑?那是绝对不可能发生的!
+$PLAYER0,$CIVNAME3 没有兴趣参与任何此类交易。
+别让我笑了!做不到。
+做不到。
+做不到。
+忘了吧。不会发生的。
+没门。放弃吧。
+没机会。一点也没有。
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNAME3 = AI's civ
-; $CIVADJ4 = AI's people (ADJ)
-; $TECH5 = AI's Tech offer
-; $GET6 = What AI wants 
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNAME3 = AI 的文明
+; $CIVADJ4 = AI 的人民(形容词)
+; $TECH5 = AI 的科技提议
+; $GET6 = AI 想要的东西
 #AITECHTRADE
 #civ 0
 #power 0
 #mood 1
 #random 6
-"Greetings, $PLAYER0. The wise $CIVADJ4 people have been busy. We are prepared to offer you $TECH5 in exchange for $GET6."
-"Wise $CIVNAME3 greets $CIVNAME1! Your culture has not yet mastered $TECH5: will you give us $GET6 for this valuable knowledge?"
-"Welcome, $PLAYER0! We wish to trade knowledge with you: will you take $TECH5 in exchange for $GET6?"
-"Ah, $PLAYER0! We are feeling particularly generous today. We offer you a deal of a lifetime: $TECH5 in exchange for $GET6."
-"Greetings, my friend! Will you trade with $CIVNAME3? We have much to teach you!"
-"Mighty and wise $CIVNAME3 greets $CIVNAME1. We have knowledge we wish to share with you: will you give us $GET6 in exchange for $TECH5?"
-"Greetings, $PLAYER0. The $CIVADJ2 people lack knowledge vital to survival and growth in today's fast-paced world. Will you give us $GET6 in exchange for $TECH5?"
-"$PLAYER0, $CIVNAME3 feels great pity for your ignorant and backwards people. We offer you $TECH5 in exchange for $GET6. Will you trade with us?"
-"Come, $PLAYER0, let us trade together! Will you give us $GET6 in exchange for $TECH5? You know it's a great bargain..."
-"We are interested in strengthening the bond between $CIVNAME3 and $CIVNAME1. We offer you $TECH5 in exchange for $GET6."
-"We see that your, um... 'scientists' have not been able to discover the secret of $TECH5. We'll gladly teach you, in exchange for $GET6."
-"The $CIVADJ4 people are wise and generous. Will you accept this extremely fair trade of knowledge?"
-"Like yourself, your civilization is ignorant and backwards. We will gladly teach you $TECH5 - for a small fee, of course..."
-"Mighty $CIVNAME3 is making you an offer you can't refuse: $TECH5 in exchange for $GET6. What do you say?"
-"Here's the deal: you give us $GET6; we give you $TECH5; nobody gets hurt. Okay?"
-"We can't help noticing that your so-called 'civilization' lacks important knowledge. Shall we trade together?"
-"Will you trade with us, $PLAYER0? $CIVNAME3 has much to teach."
-"Mighty $CIVNAME3 will share our hard-earned wisdom with $CIVNAME1 - for a reasonable price."
+致敬,$PLAYER0。智慧的 $CIVADJ4 人民很忙。我们准备……
+智慧的 $CIVNAME3 向 $CIVNAME1 致意!您的文化尚未掌握 $TECH5:愿意……
+欢迎,$PLAYER0!我们希望与您交换知识:您愿意以 $GET6 接受 $TECH5 吗?
+我们伟大的文明最近获得了一项惊人的新科技。我们愿与您分享这一知识……
+智慧的 $CIVNAME3 愿意分享一些我们的知识以换取您宝贵的资源:$TECH5 可换取 $GET6。
+$PLAYER0,我们愿意以 $TECH5 交换 $GET6。如何?
+$PLAYER0,您看起来像是能欣赏 $TECH5 之美的人。我们愿以此换 $GET6。
+$PLAYER0, $TECH5 可为您所用——为什么不用 $GET6 来交换它呢?
+$CIVNAME3 人民希望交换他们的科技知识 $TECH5 以获取 $GET6。如何?
+我们听说您希望学习 $TECH5。我们愿教授,但需要 $GET6 作为回报。
+$PLAYER0, $CIVADJ4 学者们愿教授 $TECH5 以换取 $GET6。一笔公平的交易?
+$PLAYER0,我们发现您的文明缺乏 $TECH5。我们愿教您,以 $GET6 为学费。
+$PLAYER0,让我们用我们伟大的科技 $TECH5 交换 $GET6。您意下如何?
+$CIVADJ4 学者们最近在 $TECH5 上有了新发现。我们愿与您分享,换取 $GET6。
+$PLAYER0, $TECH5 可以归您,如果您愿以 $GET6 为酬。
+$PLAYER0,我们的文化以科技 $TECH5 闻名。我们愿出售此知识以换取 $GET6。
+$CIVNAME3 学者们急切地希望分享他们的智慧 $TECH5——用您的 $GET6 来支付。
+$PLAYER0,我们骄傲的文明拥有 $TECH5 的秘密。我们愿出售,以 $GET6 成交。
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
