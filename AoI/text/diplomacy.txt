@@ -1845,9 +1845,9 @@ $PLAYER0,您的部队可没有轻手轻脚地穿过 $CITY3 的郁金香花田。恕我冒昧,建议您立即召
 "Not a chance!"
 "Ha! You're a loser! No way, hoss!!"
 "According to international law, we have the right to continue this war until whenever we bloody feel like ending it. Forget it."
-"We refuse your pathetic pleas for mercy. The war will continue!"
-"Hah!"
-"Not likely! $CIVNAME5 is winning!"
+我们拒绝您那可悲的求饶。战争将继续!
+哈!
+不可能!$CIVNAME5 正在获胜!
 "Not a chance!"
 "Ha! You're a loser! No way, hoss!!"
 "Bah! I spit on your peace offer!"
