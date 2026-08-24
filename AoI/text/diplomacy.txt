@@ -253,31 +253,31 @@
 「既然您认可了我们的优越性,我们将让您那卑微的文明暂时存活。」
 「我们接受您的礼物,$PLAYER0。」
 「我很满意。和平地去吧。目前。」
-"You have saved your weak and helpless people. Now go in peace, until we call on you again."
-"The $CIVADJ4 accept your tribute. You have saved your people."
-"Your craven actions have ensured the survival of your people. It is well."
-"Oh good! We graciously accept your 'gift,' and we look forward to many more such friendly gestures in the future!"
-"How nice! I will call back our mighty forces immediately! Until the next time, then..."
-"I congratulate you on recognizing your complete inferiority to $CIVNAME2. Wisdom is more important than courage, don't you think?"
-"Gestures such as this secure your position of the favorite pony of the $CIVNAME2."
-"Wisdom is surely one of your strengths. Wisdom and pragmatism."
-"You have passed the test, $PLAYER0. Survival shall be your reward."
-"How very wise of you, $PLAYER0."
-"Your contribution has been noted."
-"That will be all, $PLAYER0. Good day."
-"You are wise despite your appearances, $PLAYER0. Thank you."
-"Thank you, $PLAYER0. I have found none so noble or free with his goods than he who was gladdened with gifts."
-"Most blessed is he who is free and fair, and who never nurses grief."
-"I thank you, my family thanks you, and the $CIVADJ3 people thank you."
-"Your generosity will be remembered."
-"I see that you value peace, friend. I admire your wisdom. We shall cherish your gift."
-"Blessed be!"
-"You have chosen wisely, $PLAYER0."
-"Next time, don't make me ask for it."
-"Your shrewdness in this matter has been noted. Peace be with you, $PLAYER0."
-"I see that you sincerely desire peace, this pleases the HIM greatly."
-"You may have just averted the course of disaster through your generosity and understanding, $PLAYER0."
-"Your understanding in this matter has been noted. You will be spared."
+「您拯救了您那弱小无助的人民。现在和平地去吧,直到我们再次召唤您。」
+「$CIVADJ4 接受了您的贡品。您拯救了您的人民。」
+「您怯懦的行为确保了您人民的存续。这样很好。」
+「哦,太好了!我们慨然接受您的『礼物』,并期待未来有更多此类友好姿态!」
+「太好了!我将立即召回我们强大的军队!那么,下次见……」
+「恭喜您认清了自己对 $CIVNAME2 的彻底劣势。智慧比勇气更重要,您不觉得吗?」
+「这样的姿态确保了您作为 $CIVNAME2 最受宠的小马驹的地位。」
+「智慧无疑是您的长处之一。还有务实。」
+「您通过了考验,$PLAYER0。生存将是您的奖励。」
+「您真是非常明智,$PLAYER0。」
+「您的贡献已记录在案。」
+「就到这里吧,$PLAYER0。日安。」
+「您虽然其貌不扬,却有智慧,$PLAYER0。谢谢您。」
+「谢谢您,$PLAYER0。受礼而喜者,最是高贵慷慨,无人能及。」
+「最蒙福的是那自由而公正、从不怀忧的人。」
+「我感谢您,我的家人感谢您,$CIVADJ3 人民也感谢您。」
+「您的慷慨将被铭记。」
+「我看得出您珍视和平,朋友。我钦佩您的智慧。我们会珍惜您的礼物。」
+「愿您蒙福!」
+「您做出了明智的选择,$PLAYER0。」
+「下次,别等我开口。」
+「您在此事上的精明已记录在案。愿平安与您同在,$PLAYER0。」
+「我看得出您真诚地渴望和平,这令祂十分喜悦。」
+「$PLAYER0,您的慷慨与谅解或许刚刚扭转了灾难的走向。」
+「您在此事上的谅解已记录在案。您将得到宽宥。」
 "The lion's leash grows slack, $PLAYER0. His hungry eyes are now fixated on your tribute rather than your throat. Rest easy for now."
 "Thank you, $PLAYER0. We will overlook your puny cities in our march across all of creation."
 "You honor me, and thus, live just a little while longer."
