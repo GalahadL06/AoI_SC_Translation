@@ -4198,193 +4198,193 @@ validated.
 
 #ADDED
 #xs 300
-Player "$NAME0" added.
+玩家 "$NAME0" 已加入。
 
 #DROPPED
 #xs 300
-Player "$NAME0" dropped.
+玩家 "$NAME0" 已退出。
 
 #SERVERLOST
 #xs 300
 #wave 12
-SERVER LOST! Control being transferred to another player.
+服务器丢失！控制权正在移交给另一名玩家。
 
 #comment ___________________________________________________________END MULTIPLAYER
 
 #REPLAY_WIN
 #xs 135
-$String0.
+$String0。
 
 #comment __________________________________________________________Scenario Editor
 
 #EDITORUNIT
 #xs 440
-#caption Select type of unit to create
+#caption 选择要创建的单位类型
 #listbox
-#button All
-#button Player
-#button Experience
+#button 全部
+#button 玩家
+#button 经验
 
 #EDITORBLDG
 #xs 440
-#caption Select type of improvement/wonder to add
+#caption 选择要添加的改良/奇观类型
 #listbox
 
 #LOAD_SCENARIO_CUSTOMIZE_WORLD
-#comment This popup is displayed after a scenario is selected and loaded.
-#comment This popup is only displayed if there is a map in the file.
-#comment The caption will be the scenario title and the scenario description
-#comment will be added to the popup text.
+#comment 在选择并加载剧本后显示此对话框。
+#comment 仅当文件中存在地图时才会显示此对话框。
+#comment 标题将是剧本标题,剧本描述
+#comment 将添加到对话框文本中。
 #popup_center
 #text
 ^^
-^{Would you like to customize the world map?}
+^{您想自定义世界地图吗？}
 #itemlist
-Yes. Take me to the world customization screen.
-No. Start the game already!
+是。带我去世界自定义界面。
+不。立即开始游戏！
 #active 1
 
 #LOAD_SCENARIO_CUSTOMIZE_WORLD_MODIFIED
-#comment This popup is displayed after a scenario is selected and loaded.
-#comment This popup is only displayed if the loaded scenario has modified rules.
-#comment This popup is only displayed if there is a map in the file.
-#comment The caption will be the scenario title and the scenario description
-#comment will be added to the popup text.
+#comment 在选择并加载剧本后显示此对话框。
+#comment 仅当加载的剧本有修改规则时才会显示此对话框。
+#comment 仅当文件中存在地图时才会显示此对话框。
+#comment 标题将是剧本标题,剧本描述
+#comment 将添加到对话框文本中。
 #popup_center
 #text
 ^^
-^[***The game rules have been changed for this scenario.]
+^[***此剧本的游戏规则已被修改。]
 ^
-^{Would you like to customize the world map?}
+^{您想自定义世界地图吗？}
 #itemlist
-Yes. Take me to the world customization screen.
-No. Start the game already!
+是。带我去世界自定义界面。
+不。立即开始游戏！
 #active 1
 
 #LOAD_SCENARIO_ERROR
 #comment This popup is displayed if an attempt to load a scenario failed for any
 #comment reason other than an incompatible version.
-#caption Scenario Invalid!
+#caption 剧本无效！
 #text
 ^^
-^Could not open scenario file. The file may be corrupt!
+^^无法打开剧本文件。文件可能已损坏！
 
 #LOAD_SCENARIO_ERROR_VERSION
 #comment This popup is displayed if an attempt to load a scenario failed because
 #comment of an incompatible version.
-#caption Scenario Version Invalid!
+#caption 剧本版本无效！
 #text
 ^^
-^Invalid scenario version!
-^Version $VERSION0 BIC-files are incompatible with this version of Civilization III.
+^^无效的剧本版本！
+^^版本 $VERSION0 的 BIC 文件与此版本的文明 ３ 不兼容。
 
 #LOAD_TOURNAMENT_ERROR
-#caption Invalid Rules!
+#caption 规则无效！
 #text
 ^^
-^Host has a different tournament file!  Using hosts rules for this game.
+^^主机的锦标赛文件不同！本局使用主机的规则。
 
 #LOAD_SCENARIO_ERROR_NO_DEFAULT_RULES
 #comment This popup is displayed if the default rules file does not contain any rules.
-#caption Invalid Rules!
+#caption 规则无效！
 #text
 ^^
-^Could not locate default ruleset. Please re-install Civilization III.
+^^无法定位默认规则集。请重新安装文明 ３。
 
 #LOAD_SCENARIO_ERROR_TUTORIAL_MODIFIED_RULES
 #comment This popup is displayed when attempting to use the tutorial with modified game rules.
-#caption Modified Rules Detected
+#caption 检测到修改规则
 #text
 ^^
-^The tutorial cannot be used with modified rules.
+^^教程不能与修改规则一起使用。
 
 #BIC_ERROR_DIFF
 #comment This popup is displayed when an incorrect number of difficulty levels is loaded from a BIC file.
-#caption Scenario Invalid!
+#caption 剧本无效！
 #text
 ^^
-^^Error in BIC data! ($FILE0)
+^^BIC 数据错误！($FILE0)
 ^^
-^^There must be exactly $NUM0 difficulty levels in a scenario.
+^^剧本中必须有恰好 $NUM0 个难度等级。
 ^^
 
 #BIC_ERROR_ERAS
 #comment This popup is displayed when an incorrect number of eras is loaded from a BIC file.
-#caption Scenario Invalid!
+#caption 剧本无效！
 #text
 ^^
-^^Error in BIC data! ($FILE0)
+^^BIC 数据错误！($FILE0)
 ^^
-^^There must be exactly $NUM0 eras in a scenario.
+^^剧本中必须有恰好 $NUM0 个时代。
 ^^
 
 #BIC_ERROR_ESPN
 #comment This popup is displayed when an incorrect number of espionage missions is loaded from a BIC file.
-#caption Scenario Invalid!
+#caption 剧本无效！
 #text
 ^^
-^^Error in BIC data! ($FILE0)
+^^BIC 数据错误！($FILE0)
 ^^
-^^There must be exactly $NUM0 espionage missions in a scenario.
+^^剧本中必须有恰好 $NUM0 个间谍任务。
 ^^
 
 #BIC_ERROR_EXPR
 #comment This popup is displayed when an incorrect number of experience levels is loaded from a BIC file.
-#caption Scenario Invalid!
+#caption 剧本无效！
 #text
 ^^
-^^Error in BIC data! ($FILE0)
+^^BIC 数据错误！($FILE0)
 ^^
-^^There must be exactly $NUM0 experience levels in a scenario.
+^^剧本中必须有恰好 $NUM0 个经验等级。
 ^^
 
 #BIC_ERROR_TFRM
 #comment This popup is displayed when an incorrect number of worker jobs is loaded from a BIC file.
-#caption Scenario Invalid!
+#caption 剧本无效！
 #text
 ^^
-^^Error in BIC data! ($FILE0)
+^^BIC 数据错误！($FILE0)
 ^^
-^^There must be exactly $NUM0 worker jobs in a scenario.
+^^剧本中必须有恰好 $NUM0 个工人工作。
 ^^
 
 #BIC_ERROR_TERR
 #comment This popup is displayed when an incorrect number of terrain types is loaded from a BIC file.
-#caption Scenario Invalid!
+#caption 剧本无效！
 #text
 ^^
-^^Error in BIC data! ($FILE0)
+^^BIC 数据错误！($FILE0)
 ^^
-^^There must be exactly $NUM0 terrain types in a scenario.
+^^剧本中必须有恰好 $NUM0 个地形类型。
 ^^
 
 #BIC_ERROR_WSIZ
 #comment This popup is displayed when an incorrect number of world sizes is loaded from a BIC file.
-#caption Scenario Invalid!
+#caption 剧本无效！
 #text
 ^^
-^^Error in BIC data! ($FILE0)
+^^BIC 数据错误！($FILE0)
 ^^
-^^There must be exactly $NUM0 world sizes in a scenario.
+^^剧本中必须有恰好 $NUM0 个世界大小。
 ^^
 
 #PALACE_INSTRUCTIONS
-#caption Upgrade Instructions
+#caption 升级说明
 #text
 ^^
-^Move your mouse around to highlight sections of your palace that you may improve.  Click on a section to build it.
+^^移动鼠标以高亮显示您宫殿中可以改进的部分。点击……
 
 #______________________________________________________HOTSEAT -- BEGIN MULTIPLAYER
 
 #MOVEMENT_PHASE
-$CIVNAME0 (Player $NUM0), it is your turn to move.
+$CIVNAME0（玩家 $NUM0）,现在轮到您行动了。
 
 #PRODUCTION_PHASE
-$CIVNAME0, (Player $NUM0), your production phase begins now.
+$CIVNAME0（玩家 $NUM0）,您的生产阶段现在开始。
 
 #TIMESLEEP
 #advisor Happy
-Sleep is for the weak.
+睡觉是弱者的行为。
 
 #______________________________________________________MULTIPLAYER
 
@@ -4392,111 +4392,111 @@ Sleep is for the weak.
 #x 10
 #y 450
 #xs 320
-#caption ENTER MESSAGE
+#caption 输入消息
 
-Message:
+消息：
 
 #MP_DIPLOCONTACT
 #text
-$RULER_TITLE0, $CIV1 wishes to trade with us.  Should we attempt to trade with them?
+$RULER_TITLE0,$CIV1 想与我们贸易。我们应该尝试与他们贸易吗？
 #itemlist
-Accept the envoy.
-Refuse to hear the envoy.
-Refuse the envoy, and do not contact me for 20 turns.
+接见使者。
+拒绝接见使者。
+拒绝接见使者,20 回合内不要联系我。
 
 #MP_DIPLOREJECT
 #text
-$RULER_TITLE0, $CIV1 has refused our envoy!
+$RULER_TITLE0,$CIV1 拒绝了我们的使者！
 
 #MP_DIPLOREJECT_TWENTY_TURNS
 #text
-$RULER_TITLE0, $CIV1 has refused our attempt at diplomacy, and asked us not to return for quite some time.
+$RULER_TITLE0,$CIV1 拒绝了我们的外交尝试,并要求我们暂时不要再来……
 
 #MP_DIPLOREJECT_BUSY
 #text
-$RULER_TITLE0, $CIV1 is busy conducting talks with another, perhaps we should try back later?
+$RULER_TITLE0,$CIV1 正在与他人进行会谈,或许我们稍后再试？
 
 #MP_DIPLO_BUSY
 #text
-$RULER_TITLE0, $CIV1 is currently engaged in matters of national importance, I dare not disturb $CIV1 at a time like this.  Perhaps, shortly, $CIV1 would be prepared to accept our envoy.
+$RULER_TITLE0,$CIV1 当前正忙于国家大事,我不敢打扰……
 
 #MP_NOT_EVERYONE_READY
-Not all players are ready for the game to begin.
+并非所有玩家都已准备好开始游戏。
 
 #MP_NEW_NICK_BAD_CHARS
 #x 10
 #y 40
 #xs 320
-#caption Illegal characters in Nickname.
+#caption 昵称中含有非法字符。
 
-Please enter a New Nickname:
+请输入新昵称：
 
 #MP_NEW_NICK_IN_USE
 #x 10
 #y 40
 #xs 320
-#caption Nickname already in use
+#caption 昵称已被使用
 
-Please choose another Nickname:
+请选择其他昵称：
 
 #MP_NEW_NICK
 #x 10
 #y 40
 #xs 320
-#caption Enter New Nickname
+#caption 输入新昵称
 
-New Nickname:
+新昵称：
 
 #MP_CHOOSE_NICK
 #x 10
 #y 40
 #xs 320
-#caption Choose a Nickname for Multiplayer Use
+#caption 选择多人游戏昵称
 
-Choose Nickname:
+选择昵称：
 
 #MP_TURN_BEGIN
-It is now your turn.
+现在轮到您行动。
 
 #MP_NO_AI_IN_TURNLESS
-Computer players not allowed in Turnless Mode.
+无回合模式下不允许电脑玩家。
 
 #MP_TWO_PLAYERS_WITH_SAME_NUMBER
-Two players have the same player number.  Each player must have a unique number.
+两名玩家拥有相同的玩家编号。每位玩家必须有唯一编号。
 
 #MP_PBEM_QUESTION
-Your turn is over.  Please Save & Exit Game, and e-mail the save to the next player ($PLAYERNAME0).
+您的回合已结束。请保存并退出游戏,然后将存档通过电子邮件发送给下一位玩家($PLAYERNAME……)。
 #itemlist
-Save & Exit
-Continue Game
+保存并退出
+继续游戏
 
 #MP_ENTER_ADMIN_PASSWORD
 #xs 500
-#caption Enter a Password for Administration
+#caption 输入管理密码
 
 #MP_ENTER_PASSWORD
 #xs 500
-#caption Enter a Password for $CIVNAME1
+#caption 为 $CIVNAME1 输入密码
 
 #MP_RETRIEVE_PASSWORD
 #xs 500
-#caption Enter Password for $CIVNAME1
+#caption 输入 $CIVNAME1 的密码
 
-Password:
+密码：
 
 #MP_INVALID_PASSWORD
-Invalid Password.
+密码无效。
 
 #MP_WONDER_COMPLETION
-#caption Wonder Completed
-We have completed $WONDERNAME0 in $CITY1.
+#caption 奇观建成
+我们已在 $CITY1 完成 $WONDERNAME0。
 
 #MP_ABANDON_CITY_TIMER
-#caption Abandon City Confirmed
-$CITYNAME0 will be abandoned in $NUM0 turns.
+#caption 放弃城市已确认
+$CITYNAME0 将在 $NUM0 回合后被放弃。
 
 #MP_QUERY_FOR_PASSWORD
-#caption Multiplayer Password
+#caption 多人游戏密码
 
 Password:
 
