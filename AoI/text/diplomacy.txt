@@ -5146,45 +5146,45 @@ $LEADER0,我们同意您的要求。暂时。
 就这样。再见。
 
 #HEADINGS
-Diplomatic Agreements
-Military Alliances
-Trade Embargos
-Maps
-Communications
-Resources
-Luxuries
-Gold
-Technology
-Cities
-Workers
+外交协定
+军事同盟
+贸易禁运
+地图
+通讯
+资源
+奢侈品
+黄金
+科技
+城市
+工人
 
 #AGREEMENTS
-Peace Treaty
-Mutual Protection Pact
-Right Of Passage
+和平条约
+共同防御协定
+过境权
 
 #ALLIANCES
-vs. the
+对抗
 
 #EMBARGOES
-vs. the
+对抗
 
 #MAPS
-World Map
-Territory Map
+世界地图
+领土地图
 
 #COMMUNICATIONS
-with the
+与
 
 #GOLD
-Per Turn
-Lump Sum
+每回合
+一次付清
 
 #ANGER_AT_LEVELS
-Gracious
-Polite
-Cautious
-Annoyed
-Furious
+彬彬有礼
+客气
+谨慎
+恼怒
+狂怒
 
 # ; This line must remain at end of file
