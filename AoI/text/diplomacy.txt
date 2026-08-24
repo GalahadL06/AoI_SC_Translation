@@ -1918,86 +1918,86 @@ $PLAYER0,没门。去和您那倒霉的军队一起死吧!
 哈!您是失败者!没门,伙计!!
 与您议和?多可笑!
 不!$PLAYER0,您对我们做了许多错事。是时候付账了。
-"You'll not wriggle out of your doom that easily, $PLAYER0!"
-"I have always enjoyed your sense of humor. That and your screams. War forever!"
-"There will be no peace until the bones of the $CIVNOUN3 provide the foundation for our great nation."
-"I will take your weakness as a clear indication of our inevitable triumph. There shall be no peace."
-"War is our business and business is good. This conflict continues."
-"No taste for war, $PLAYER0? I however am an addict. Prepare for eradication."
-"Perhaps when the cries of your scattered people echo through our lands. That day has not yet come."
-"No way!"
-"Not a chance!"
-"Absurd!"
-"Hah!"
-"Coward!"
-"Never!"
-"Never! I'll see you in Valhalla, $PLAYER0!"
-"You can have my axe, when you pry it from my cold, dead hands."
-"Never! I would sooner have the Fenris wolf gnaw on my tender bits than surrender, $PLAYER!"
-"I will never yield, $PLAYER0!"
-"No! I foam at the mouth, and can only be sated by conquest!"
-"You have driven me into a berserker rage, $PLAYER0! It is too late for you!"
-"End this war? Why would I do such a thing?"
-"Your cries fall on deaf ears. This war will only end upon your demise."
-"Ha! You're a loser! No way, hoss!!"
-"No! We will finish what we have started."
-"We have locked arms in battle, and there can be only one survivor."
-"No! $CIVADJ2 blood is the only thing that can quench the thirst of the $CIVADJ7 masses."
-"Never! I will have your head!"
-"No! There can be only one!"
-"Is there no cure for your stupidity, $PLAYER0?"
-"It is a shame that your people have such a weak and callow leader, $PLAYER0."
-"Peace? Why would I ever consider such a thing?"
-"I would sooner gut you with a stag horn, $PLAYER0."
-"Fool! Yours will be an awful doom indeed."
-"No! You must reap consequences of your actions evil-one!"
-"Never! The streets will flow with the blood of the non-believers!"
-"We will show no mercy. There will be no peace!"
-"I will not tolerate these nonsensical pleas, $PLAYER0. Be gone from my sight!"
-"Hah! The scheme of a villain! Your words are laced with poison, $PLAYER0. I refuse to listen to them."
-"No! I will never be taken alive!"
-"Never! A new world order will rise from the ashes of your corrupt and despicable empire!"
-"No mercy!"
-"Not a chance!"
-"No! You have only received a taste of what I have in store for you and the $CIVADJ2 people, $PLAYER0."
-"Hah!"
-"NO! Why would I even consider such a thing?"
-"NO! You made your bed, now you get to lie in it."
-"Absolutely not! You have been a thorn in my side for too long. I will make an example out of you and the $CIVADJ2 people."
-"Certainly not! There are important lessons to be learned through your pain and suffering, and I do not think that you have learned any of them."
-"We have you on the ropes friend, why stop there?"
-"No! This war will continue. Your cries for mercy are like music to my ears."
-"It is with relish that I inform you that your terms have been rejected. Prepare the people of $CIVNAME1 for more death!"
-"There shall be no peace until all of your dogs of war have been laid to rest and the nations of the earth have forgotten the name of the pitiful $CIVADJ2 people."
-"This useless offer of peace is an obvious sign of the weakness of the $CIVNOUN3. You would do well to brace them for more death."
-"It shall not be so. The war will continue!"
-"Losing your backbone for war, $PLAYER0? The legions of $CIVNAME5 will not rest until the $CIVADJ2 people lay prostrate before them."
-"A foolish request from a foolish leader. Instead, I think that we should let this war play itself out a bit more."
-"We laugh in your face!"
-"Not likely. This war shall continue until WE wish it to end - not you!"
-"No! The brave lions of $CIVNAME5 will not rest until the pitiful $CIVADJ2 people grovel beneath their fierce paw!"
-"Not a chance. The slaughter shall continue!"
-"No $CIVADJ6 leader in his right mind could agree to such a ludicrous request. Our blood is up; the struggle shall continue!"
-"No. This bloody struggle shall continue until Kumarbis, the great storm god, wishes it to end."
-"There will be no peace until the loyal troops of $CIVNAME5 reign supreme."
-"Bosh!"
-"Not going to happen, $PLAYER0, at least not when $CIVNAME5 is winning!"
-"Your senseless chatter irritates me, $PLAYER0. Shouldn't you be attempting to rally your feckless rabble?"
+$PLAYER0,您不能这么轻易就从厄运中挣脱!
+我一直很欣赏您的幽默感。还有您的惨叫。战争万岁!
+$CIVNOUN3 的尸骨成为我们城市的基石之前,不会有和平。
+我将把您的软弱视为我们必胜的明确标志。所以……
+战争是我们的业务,而业务蒸蒸日上。这场冲突继续。
+$PLAYER0,对战争没胃口了?我可是个瘾君子。准备被消灭吧。
+也许等您四散之民的哭喊在我们土地上空回荡时。那一天……
+没门!
+没门!
+荒唐!
+哈!
+懦夫!
+绝不!
+绝不!$PLAYER0,英灵殿见!
+等您从我冰凉的死人手中掰开我的斧头,才能拿走它。
+绝不!我宁让芬里尔狼啃咬我脆弱的部位,也绝不投降!
+$PLAYER0,我绝不屈服!
+不!我口吐白沫,只有征服才能让我满足!
+$PLAYER0,您把我逼入狂暴状态!对您而言已经太迟了!
+结束这场战争?我为什么要这么做?
+您的哭喊落入聋耳。这场战争只有您死亡时才结束。
+哈!您是失败者!没门,伙计!!
+不!我们要把已开始的事做完。
+我们已在战斗中锁住双臂,只能有一个幸存者。
+不!只有 $CIVADJ2 的鲜血才能止住 $CIVADJ7 的干渴!
+绝不!我要您的脑袋!
+不!只能有一个!
+$PLAYER0,您的愚蠢无药可救吗?
+$PLAYER0,您的人民有您这样软弱稚嫩的领袖,真令人遗憾。
+和平?我为什么要考虑这种事?
+$PLAYER0,我宁可用鹿角剖开您的肚子。
+傻瓜!您的结局将极其可怕。
+不!邪恶之人,您必须为您的行为付出代价!
+绝不!街道将流淌着异教徒的鲜血!
+我们不会展示怜悯。不会有和平!
+$PLAYER0,我不能容忍这些荒唐的恳求。从我眼前消失!
+哈!恶棍的诡计!您的言辞浸透了毒药,$PLAYER0。我拒绝……
+不!我绝不束手就擒!
+绝不!一个新世界秩序将从您腐败可鄙的……的灰烬中崛起。
+不容宽恕!
+没门!
+不!您只是尝到了我为您和 $CIVADJ2 准备的……的滋味!
+哈!
+不!我为什么要考虑这种事?
+不!您自作自受,现在只能躺在其中。
+绝对不行!您长期困扰着我。我会把您……
+当然不行!通过您的痛苦和磨难,有重要的教训需要学习!
+我们已让您陷入困境,为什么要停手?
+不!这场战争将继续。您求饶的呼喊对我而言如同仙乐。
+我遗憾地告知,您的条件已被拒绝。准备……
+在您所有的战争之犬都安息并……之前,不会有和平。
+这项无用的和平提议是 $CIVNOUN3 软弱的一个明显标志!
+不会这样的。战争将继续!
+$PLAYER0,失去您对战争的骨气了吗?$CIVNAME5 的军团不会停歇……
+一位愚蠢领袖的愚蠢请求。我认为我们该让……
+我们当面嘲笑您!
+不可能。这场战争将继续,直到我们——而不是您——希望结束!
+不!$CIVNAME5 勇敢的狮子们不会停歇,直到可怜的 $CIVADJ2 人民……
+没门。屠杀将继续!
+任何头脑清醒的 $CIVADJ6 领袖都不会同意如此荒唐的请求。当然……
+不。这场血腥的斗争将继续,直到伟大的风暴之神库马尔比……
+在 $CIVNAME5 忠诚的军队统治一切之前,不会有和平。
+胡说!
+$PLAYER0,不可能,至少 $CIVNAME5 正在获胜的时候不行!
+$PLAYER0,您无意义的唠叨令我厌烦。您不应该试图……
 "No. It has been decided that only a thorough pounding of $CIVNAME1 will have the desired effect. Let the pounding continue!"
-"Peace? NO!! Go now, be brave and die with your troops."
-"Ha! Seldom have I heard more ridiculous requests."
-"Losing your stomach for the war, $PLAYER0? Too bad! Let the grim carnage continue!"
-"Ha!"
-"Funny, $PLAYER0 - funny! Perhaps you were a standup comic in another life?"
-"Offal! After all the vile transgressions that the $CIVNOUN3 have visited upon the lands of $CIVNAME5, did you REALLY expect me to accept?"
-"That offer smells worse than putrid offal, $PLAYER0. The killing shall continue."
-"No. The $CIVADJ7 live for adventure and danger, and war has full measures of each."
-"But that would ruin all the fun!"
-"Hmm. It seems that $PLAYER0 is getting a little tired of fighting, eh? What a wimp!"
-"$CIVADJ6 honor demands that the war continue!"
-"Getting some splinters in your behind, $PLAYER0? Good! Turn around and let me kick you again!"
-"Not likely. We’re having too much fun."
-“$CIVNAME5 does not compromise with barbarians, $PLAYER0.  Nor do we make peace with them, while they still pose even a small threat to the civilized $CIVADJ6 people.”
+和平?不!!去吧,勇敢地与您的部队一起赴死吧。
+哈!我很少听到比这更荒唐的请求。
+$PLAYER0,对战争失去胃口了?太可惜了!让严酷的屠杀继续!
+哈!
+有趣,$PLAYER0——有趣!也许您前世是说笑话的?
+污物!在 $CIVNOUN3 给我们带来所有卑劣的……之后……
+$PLAYER0,这个提议比腐烂的污物还臭。屠杀将继续!
+不。$CIVADJ7 为冒险和危险而生,而战争两样都十足。
+但那会毁了所有的乐趣!
+嗯。看起来 $PLAYER0 有点厌倦战斗了,嗯?多可惜。
+$CIVADJ6 的荣誉要求战争继续!
+$PLAYER0,屁股上扎到刺了?好!转过身让我看看……
+不可能。我们正玩得尽兴。
+$PLAYER0,$CIVNAME5 不与野蛮人妥协。我们也不与……议和!
 “Only when $CIVNAME1 has bent the knee, and submitted entirely to $CIVNAME5, can this war end.”
 “The moment of our triumph is at hand, $PLAYER0.  Do you seriously expect us to toss it away?”
 “The future is in our hands, $PLAYER0, and it will remain so.  We cannot allow the world’s destiny to be dictated by thugs and slaves.”
