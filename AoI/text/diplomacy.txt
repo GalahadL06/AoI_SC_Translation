@@ -2240,44 +2240,44 @@ $PLAYER0,承蒙美洲豹的恩典,我,奇妙的 $AI3,将允许您的部队……
 #power 0
 #mood 0
 #random 3
-"Not gonna do it. Wouldn't be prudent. At this juncture."
-"Our bond is not sufficient to allow trust of this magnitude. Sorry."
-"You're shittin' me, right? One word: No!"
+不会这么做。在此时机下这么做不明智。
+我们的纽带不足以允许这种程度的信任。抱歉。
+您在开玩笑,不是吗?一句话:不!
 
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNAME3 = the AI's enemy
-; $CIVNOUN4 = the AI's enemy's people (NOUN)
-; $AI5 = AI's name
-; $CIVNAME6 = AI's Civ
-; $CIVADJ7 = AI's people (ADJ)
-; $CIVADJ8 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNAME3 = AI 的敌人
+; $CIVNOUN4 = AI 敌人的人民(名词)
+; $AI5 = AI 的名称
+; $CIVNAME6 = AI 的文明
+; $CIVADJ7 = AI 的人民(形容词)
+; $CIVADJ8 = AI 的人民(名词)
 #AIMILITARYALLIANCE
 #civ 1
 #power 1
 #mood 0
 #random 1
-"$PLAYER0, $CIVNAME6 is having trouble with the evil $CIVNOUN4. Let us punish them together!"
-"I believe that we have a common interest: punishing the warmongering $CIVNOUN4. Join our crusade."
-"$CIVNAME6's campaign against the evil $CIVNOUN4 progresses successfully! Join us and you will receive an appropriate portion of the spoils!"
-"$PLAYER0, $CIVNAME6 is under attack from $CIVNAME3. It will not be to your benefit if they grow strong at our expense. Join us in ridding the world of this plague!"
-"$PLAYER0, The world would be a happier place without $CIVNAME3. Assist us in destroying this pestilence!"
-"Welcome, $PLAYER0. $CIVNAME6 seeks whatever small aid you can provide in our battle against $CIVNAME3. Will you join our alliance?"
-"$PLAYER0, $CIVNAME6 has been attacked by greedy $CIVNAME3! We ask your assistance in dealing with this threat to world peace!"
-"The war against $CIVNAME3 continues successfully of course, but we would not be adverse to some assistance. Will you join us?"
-"Greetings, $PLAYER0. We are in the process of wiping $CIVNAME3 from the planet. Care to join us?"
-"$PLAYER0, as all the world knows, the $CIVADJ2 people are champions of peace and justice! We are presently under attack by evil and corrupt $CIVNAME3. Will you assist us?"
-"We are under attack from $CIVNAME3. Together we can put an end to these contemptible brigands with ease. Will you join us?"
-"$CIVNAME6 requires your aid in our battle against $CIVNAME3. Surely you will not refuse?"
-"Greetings, friend $PLAYER0! $CIVNAME6 is at war with Mighty $CIVNAME3. Surely you will join us in crushing this menace to world peace?"
-"The war against $CIVNAME3 proceeds as planned. Mighty $CIVNAME6 requires NO assistance from ANYONE! Got that?"
-"Your tiny and inexperienced army needs combat experience, $PLAYER0. What better way to get it than to assist $CIVNAME6 in destroying $CIVNAME3?"
-"$PLAYER0, peaceful $CIVNAME6 is being menaced by evil $CIVNAME3. Will you not help us in our time of need?"
-"Greedy and corrupt $CIVNAME3 is a menace to both of our countries, $PLAYER0. Will the $CIVADJ2 soldiers join $CIVNAME6 to defeat this scourge?"
-"My advisors tell me that we need to ally with you in our war against $CIVNAME3, so that your forces can bear the brunt of the combat while we gather all of the loot. Are we agreed then?"
-"A friend in need is a friend indeed, $PLAYER0! Assist us in the war against $CIVNAME3 and we will not be ungrateful!"
+$PLAYER0,$CIVNAME6 正与邪恶的 $CIVNOUN4 有麻烦。让我们……
+我相信我们有一个共同的利益:惩罚好战的 $CIVNOUN4。$CIVNAME6 提议……
+$CIVNAME6 对邪恶 $CIVNOUN4 的征伐进展顺利!加入我们……
+$PLAYER0,$CIVNAME6 正遭受 $CIVNAME3 的攻击。这对您也不会有利……
+$PLAYER0,世界若少了 $CIVNAME3 会更美好。协助我们摧毁……
+欢迎,$PLAYER0。$CIVNAME6 寻求您能提供的任何微小援助,以……
+$PLAYER0,$CIVNAME6 已被贪婪的 $CIVNAME3 攻击!我们请求您……
+对抗 $CIVNAME3 的战争当然继续顺利,但我们不愿……
+致敬,$PLAYER0。我们正将 $CIVNAME3 从这颗星球上抹去。
+$PLAYER0,众所周知,$CIVADJ2 人民是和平与……的冠军。
+我们正受到 $CIVNAME3 的攻击。我们联手可以终结这些卑鄙……
+$CIVNAME6 需要您援助我们对抗 $CIVNAME3 的战争。您……
+致敬,朋友 $PLAYER0!$CIVNAME6 正在与强大的 $CIVNAME3 交战。您……
+对抗 $CIVNAME3 的战争按计划进行。强大的 $CIVNAME6 不需要……
+$PLAYER0,您那弱小而缺乏经验的军队需要战斗经验。什么比……
+$PLAYER0,和平的 $CIVNAME6 正受到邪恶 $CIVNAME3 的威胁。您……
+$PLAYER0,贪婪腐败的 $CIVNAME3 是我们两国共同的威胁。您会……
+我的顾问告诉我,我们需要在对抗 $CIVNAME3 的战争中与您结盟……
+患难之交才是真朋友,$PLAYER0!协助我们对抗 $CIVNAME3 的战争。
 "Barbarian hordes from $CIVNAME3 seek to destroy us, $PLAYER0! Why not join us in defeating this menace before they reach YOUR borders?"
 "We seek your assistance in our war against $CIVNAME3. Will you ally with Mighty $CIVNAME6?"
 "$CIVNAME3 persists in its attacks against us, $PLAYER0! Will the $CIVADJ2 armies help us to beat back this rogue nation?"
