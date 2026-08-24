@@ -3718,76 +3718,76 @@ $AI3 拒绝甚至讨论这可悲的提议。
 算了吧。我今天没觉得那么慷慨。
 这提议是对 $CIVADJ6 的严重侮辱!
 什么?您竟敢向 $AI3,众神的直系后裔,提议这『交易』?您……
-"Your offer is tempting, but entirely unfair to the $CIVADJ5 people. I decline, with thanks."
-"Is this how you treat your friends, $PLAYER0? I am very disappointed in you."
-"Perhaps you'd like my eldest son as well?"
-"Not a chance."
-"Do you mock Mighty $AI3 with this nonsense?"
-"Do you take me for a simpleton? I have emptied entire continents for less provocation!"
-"The $CIVADJ5 people decline your offer. I'm sorry."
-"Is this the best offer that you can make, my friend? I fear that it is completely unacceptable to my people."
-"You must be kidding! Do you think I'm a fool?"
-"This deal is unfair and one-sided, and we reject it."
-"Hah! I expect that you'd like me to throw in Manhattan Island as well!"
-"You negotiate with forked tongue. That deal is contemptible."
-"You waste all of our time with such nonsense."
-"I believe that this offer is completely unfair to $CIVNAME4, so I must regretfully decline."
-"Were I a blind old woman who could not recognize her own grand children, I would still find such an offer ridiculous!"
-"Double or triple the value of your offer and perhaps you'll walk out of here alive!"
-"That is your offer, eh? Are you a fool or a thief, I wonder?"
-"You can not be serious! This deal is ludicrous!"
-"I do want to trade with you, $PLAYER0, but you are making it difficult."
-"We will not accept any such proposal."
-"That deal is an insult to my intelligence, $PLAYER0."
-"Why do you insist on wasting my time?"
-"Is this some sort of game to you, $PLAYER0?"
-"Honestly, $PLAYER0! Why do you think you can bamboozle me?"
-"You are too frugal, $PLAYER0. I would never accept that."
-"Let's just pretend that you didn't just try to swindle me."
-"Are you trying to swindle me?"
-"Don't waste any more of my time!"
-"You will not beguile me like some flirty wench!"
-"Arrrghh!"
-"Despite our friendship, I can not agree to this deal, $PLAYER0."
-"How are you able to look at me with a straight face while offering me this?"
-"You can not be serious. I would not even offer this sham of a deal to my own enemies."
-"Your bargaining skills leave a lot to be desired, $PLAYER0. Please leave me alone and only come back when you have something more to offer."
-"You make a horrible salesman, $PLAYER0, surely there must be more that you can offer me."
-"Unacceptable! Do not tell me that it is raining gold while you pee on me, $PLAYER0!"
-"I'm sorry, there is no way I would ever accept this deal."
-"I could never agree to this!"
-"This deal is simply unbelievable...in a bad way."
-"Regretfully, $CIVNAME4 must decline your offer, $PLAYER0."
-"This offer is a sham!"
-"Please, make another proposal when you are sober, $PLAYER0."
-"I cannot agree to such a one-sided arrangement - not even to help a friend."
-"I believe that this offer is completely unfair to $CIVNAME4, so I must regretfully decline."
-"Forget it, $PLAYER0. Your offer is absurd."
-"I beg your pardon? Is THIS your idea of a fair trade? You must be insane!"
-"That is your offer, eh? Are you a fool or a thief, I wonder?"
-"You can not be serious! This deal is ludicrous!"
-"HAH! Ok, Ok... now put your 'real' proposal on the table. Your jokes bring a tear to my eye, $PLAYER0. I laugh so hard."
-"Surely, you must have some idea of how unfair this deal is?"
-"That deal is unacceptable."
-"We will not accept any such proposal."
-"Once again, you leave me hanging, $PLAYER0. I tire of this."
-"Are you trying to raw-deal me? This is absurd!"
-"I cannot agree to such a one-sided arrangement - not even to help a friend."
-"Is this a joke? If so, I'm sorry but I don't find it at all funny."
-"Forget it, $PLAYER0. Your offer is absurd."
-"I beg your pardon? Is THIS your idea of a fair trade? You must be insane!"
-"This is unbelievable! Why does $CIVNAME1 spit in the face of $CIVNAME4?"
-"$AI3 refuses to even discuss this pathetic offer."
-"You waste all of our time with such nonsense."
-"I believe that this offer is completely unfair to $CIVNAME4, so I must regretfully decline."
-"Were I a blind old woman who could not recognize her own grand children, I would still find such an offer ridiculous!"
-"Double or triple the value of your offer and perhaps you'll walk out of here alive!"
-"That is your offer, eh? Are you a fool or a thief, I wonder?"
-"You can not be serious! This deal is ludicrous!"
-"It is a waste of both my time and yours to see such nonsense tabled in front of me. If you were not a friend, $PLAYER0, I would be insulted."
-"It is abundantly clear to me that this offer is blatantly unfair to $CIVNAME4. Why does a friend attempt to humor me with such nonsense?"
-"Even if I were a blind beggar pleading for handouts I could see that such a deal is unfair to the people of $CIVNAME4."
-"That deal is totally unacceptable. Why do you waste my time with such drivel?"
+您的提议很诱人,但对 $CIVADJ5 人民完全不公平。我拒绝,$PLAYER0。
+$PLAYER0,这就是您对待朋友的方式?我对您非常失望。
+也许您还想要我的长子?
+没门。
+您用这废话嘲弄强大的 $AI3 吗?
+您把我当傻瓜了吗?我曾因比这更小的挑衅而清空整片大陆。
+$CIVADJ5 人民拒绝您的提议。抱歉。
+朋友,这是您能拿出的最好提议吗?恐怕它完全……
+您一定在开玩笑!您以为我是傻瓜吗?
+这笔交易不公平且一边倒,我们拒绝它。
+哈!我猜您也想让我把曼哈顿岛也奉送!
+您用虚伪的舌头谈判。那笔交易是可鄙的。
+您用这种废话浪费我们所有人的时间。
+我认为这提议对 $CIVNAME4 完全不公平,所以我必须遗憾地……
+若我是个认不出自己孙子的瞎眼老太太,我才会……
+把您的提议价值翻倍或三倍,或许您能活着走出去。
+那是您的提议,嗯?我不知您是傻瓜还是贼?
+您不可能是认真的!这笔交易荒唐可笑!
+$PLAYER0,我确实想与您交易,但您使事情变得困难。
+我们不会接受任何此类提议。
+$PLAYER0,那笔交易侮辱我的智慧。
+为何您坚持浪费我的时间?
+$PLAYER0,这是某种游戏吗?
+$PLAYER0,老实说!您为何以为您能骗我?
+$PLAYER0,您太节俭了。我绝不会接受那。
+让我们假装您没有试图诈骗我。
+您是想诈骗我吗?
+别再浪费我的时间!
+您不会像某个调情的荡妇那样迷惑我!
+啊!
+$PLAYER0,尽管我们的友谊,我无法同意这笔交易。
+您如何能一边提供这给我,一边直视我的眼睛还面不改色?
+您不可能是认真的。我甚至不会向我的敌人提供这骗局。
+$PLAYER0,您的议价技巧差得太远。请别打扰我。
+$PLAYER0,您是个糟糕的推销员,肯定您能提供更多……
+不可接受!不要告诉我在您侮辱我的同时还在下黄金金雨,$PLAYER0。
+抱歉,我绝不会接受这笔交易。
+我绝不会同意这!
+这笔交易简直令人难以置信……从坏的意义上说。
+$PLAYER0,遗憾的是,$CIVNAME4 必须拒绝您的提议。
+这提议是个骗局!
+$PLAYER0,等您清醒后请再提一个。
+我不能同意这样一边倒的安排——即使是为了帮助朋友。
+我认为这提议对 $CIVNAME4 完全不公平,所以我必须遗憾地……
+算了吧,$PLAYER0。您的提议荒唐。
+您说什么?这是您所谓的公平交易?您一定疯了!
+那是您的提议,嗯?我不知您是傻瓜还是贼?
+您不可能是认真的!这笔交易荒唐可笑!
+哈!好,好……现在把您的『真正』提议摆上桌。您的笑话带来……
+您肯定有点意识到这笔交易有多不公平吧?
+那笔交易不可接受。
+我们不会接受任何此类提议。
+$PLAYER0,您又让我失望了。我厌倦了这一点。
+您是想坑我吗?这太荒唐了!
+我不能同意这样一边倒的安排——即使是为了帮助朋友。
+这是开玩笑?如果是,我很抱歉,但我一点不觉得有趣。
+算了吧,$PLAYER0。您的提议荒唐。
+您说什么?这是您所谓的公平交易?您一定疯了!
+令人难以置信!为何 $CIVNAME1 要在 $CIVNAME4 脸上吐口水?
+$AI3 拒绝甚至讨论这可悲的提议。
+您用这种废话浪费我们所有人的时间。
+我认为这提议对 $CIVNAME4 完全不公平,所以我必须遗憾地……
+若我是个认不出自己孙子的瞎眼老太太,我才会……
+把您的提议价值翻倍或三倍,或许您能活着走出去。
+那是您的提议,嗯?我不知您是傻瓜还是贼?
+您不可能是认真的!这笔交易荒唐可笑!
+在我面前摆出这种废话,既浪费您的时间也浪费我的。
+我非常清楚,这提议对 $CIVNAME4 明显不公平。
+即使我是个乞求施舍的瞎眼乞丐,我也能看出这样……
+那笔交易完全不可接受。您为何用这种废话浪费我的时间?
 "You call that an offer? It is nothing short of thievery! Would you care to know what we do to thieves in $CIVNAME4?"
 "Surely you jest, $PLAYER0. That proposal is an affront to my good sensibilities!"
 "If you were not a friend, $PLAYER0, I would have you bodily removed from my premises for tabling such a one-sided proposal. Have your good senses departed you? Come now - I know that you can do much better than that."
