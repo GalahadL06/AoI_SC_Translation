@@ -228,31 +228,31 @@
 「我期待未来收到更多礼物。愿我们两国人民之间的友谊天长地久!」
 「哎呀,真好!$CIVNAME2 谢谢您!您现在可以退下了。再见!」
 「我实在太高兴了,$PLAYER0。我真的很不喜欢战争,您呢?」
-"Very well. You have insured your people's survival - for the moment."
-"You have chosen wisely, $PLAYER0. You have our gratitude."
-"It is good to see wisdom from an untutored barbarian."
-"We will remember your generosity, $PLAYER0. You may go now."
-"Wise decision. You've maintained the peace and enriched a friend."
-"Good move! We must all make sacrifices in the name of peace."
-"The $CIVADJ3 people thank you for your entirely voluntary goodwill gift. Until the next time, then."
-"Your wisdom exceeds our wildest expectations, Insignificant One!"
-"Ah, excellent! You have chosen wisely."
-"The People of the Sun acknowledge your puny gift. That is all."
-"$CIVNAME2 will remember your generosity!"
-"You have chosen wisdom over valor, I see. That is good."
-"Your gift is acknowledged. Our generals will be informed immediately."
-"Good. Sacrifices are difficult, we know, but necessary if one is to survive."
-"$CIVNAME2 and her people graciously accept you donation."
-"You have ensured peace and enriched a friend. $CIVNAME2 thanks you for your cooperation."
-"We accept your gift. You shall live!" 
-"You acknowledge $CIVNAME2's superiority then? That is good."
-"Good. Go now and celebrate your people's survival."
-"You are caving in to our demands? I'm disappointed in you, $PLAYER0. But I will hold to our agreement. For the moment."
-"You have taken the coward's way out, I see. Excellent."
-"Discretion is the better part of valor, I'm told. Very well. I'll delay your destruction. For the moment."
-"As you have recognized our superiority, we will let your puny civilization survive for the moment."
-"We accept your gift, $PLAYER0."
-"I am pleased. Go in peace. For now."
+「很好。您保住了您人民的存续——暂时。」
+「您做出了明智的选择,$PLAYER0。我们感激您。」
+「很高兴看到一个未开化的野蛮人也有智慧。」
+「我们会记住您的慷慨,$PLAYER0。您可以走了。」
+「明智的决定。您维护了和平,还让一位朋友富了起来。」
+「好棋!我们都必须以和平之名做出牺牲。」
+「$CIVADJ3 人民感谢您这份完全自愿的善意礼物。那么,下次见。」
+「您的智慧超出了我们最大胆的预期,卑微之人!」
+「啊,好极了!您做出了明智的选择。」
+「太阳之民收下了您那微薄的礼物。仅此而已。」
+「$CIVNAME2 会记住您的慷慨!」
+「我看您选择了智慧而非勇武。这很好。」
+「您的礼物已收讫。我们的将军们将立即获知此事。」
+「很好。牺牲是艰难的,我们明白,但若想生存,便必不可少。」
+「$CIVNAME2 及其人民慨然接受您的捐赠。」
+「您确保了和平,还让一位朋友富了起来。$CIVNAME2 感谢您的合作。」
+「我们接受您的礼物。你可以活下去了!」
+「那么您认可 $CIVNAME2 的优越性了?很好。」
+「很好。去吧,去庆祝您人民的幸存。」
+「您屈服于我们的要求了?我对您很失望,$PLAYER0。但我会遵守我们的协议。暂时。」
+「我看您走了懦夫的路。好极了。」
+「听说审慎是勇武之精华。很好。我将推迟您的毁灭。暂时。」
+「既然您认可了我们的优越性,我们将让您那卑微的文明暂时存活。」
+「我们接受您的礼物,$PLAYER0。」
+「我很满意。和平地去吧。目前。」
 "You have saved your weak and helpless people. Now go in peace, until we call on you again."
 "The $CIVADJ4 accept your tribute. You have saved your people."
 "Your craven actions have ensured the survival of your people. It is well."
