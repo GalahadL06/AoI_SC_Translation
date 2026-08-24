@@ -3000,59 +3000,59 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 {工业化 IV}科技将允许我们治疗糖尿病。
 
 #SCIENCEADVICETECH120
-We could build state of the art fighter aeroplanes if we only knew the secrets of {Biplane Fighters VI}. How 'bout it?
+只要我们知道{双翼战斗机 VI}的秘密,就能建造最先进的战斗机。
 
 
 #SCIENCEADVICETECH121
-{Super Dreadnoughts IV}?!?! Sounds like it'll kick some ass. Let's find out!
+{超级无畏舰 IV}?!?!听起来会很厉害。让我们去发现吧！
 
 
 #SCIENCEADVICETECH122
-Our colonies long for self-government. Maybe we could build Provincial Legislatures if we discovered the {Colonial Admin X} advance.
+我们的殖民地渴望自治。也许我们可以建造省立法机构,如果我们……
 
 
 #SCIENCEADVICETECH123
-Let us develop the most powerful anti-commerce ship afloat and discover the secrets of {Light Cruisers IV}.
+让我们开发海上最强大的反商船,并发现{轻巡洋舰 IV}的秘密……
 
 
 #SCIENCEADVICETECH124
-War colleges around the globe have been adopting {Adv Assault Tactics}. Perhaps we should follow suit?
+全球的战争学院都在采用{先进攻击战术}。也许我们应该……
 
 
 #SCIENCEADVICETECH125
-With the advances made in naval warfare, it would behoove us to make our fleets more potent and research {Destroyers VIII}.
+随着海战的进步,我们应该让我们的舰队更具威力……
 
 
 #SCIENCEADVICETECH126
-The efficiency of our bomber corps could be increased greatly if we discovered {Strategic Aerial Bombing}.
+如果我们发现{战略轰炸},我们的轰炸机部队效率可以大大提高……
 
 
 #SCIENCEADVICETECH127
-Let's build upon our projection of naval power and research the secrets of {Torpedo Bombers II}.
+让我们在海军力量投送的基础上,研究{鱼雷轰炸机……}的秘密。
 
 
 #ADVISORANGRY
 #advisor Angry
-I'm not even supposed to [be] here today!
+我今天甚至[不该]在这里！
 
 #comment ____________________________________________________________________________________________________
 
 
 #PALACE_VIEW_UPGRADE
-#caption The People Love You
-The people admire your achievements so much, they offer to expand the capital building.
+#caption 人民爱戴您
+人民非常钦佩您的成就,主动提议扩建首都建筑。
 
 
 #SSVIEW_SWITCH_PROD
 #map_center 0
 #advisor Science Sad
-Assign $CITY0 to build $PART5.
-^$CITY0 is currently building $ITEM1, and has $NUM0 $TEXT3 in its queue
+指派 $CITY0 生产 $PART5。
+^$CITY0 当前正在建造 $ITEM1,队列中还有 $NUM0 $TEXT3
 #itemlist
-Zoom to city.
-Switch to producing $PART4.
-Finish $ITEM2, then build $PART4.
-Enqueue $PART4.
+放大到城市。
+切换到生产 $PART4。
+完成 $ITEM2,然后建造 $PART4。
+将 $PART4 排入队列。
 #active 3
 
 
@@ -3065,235 +3065,235 @@ Enqueue $PART4.
 
 #ACHIEVED_TECH_Great_Britain
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Germany
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_United_States
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Great_Powers
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Lowlands
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_France
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Naval_Academy
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Japan
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Italy
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Austria-Hungary
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Const_Monarchy
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Colonialism
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Portugal
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Oligarchic
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Absolute_Monarchy
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Tsar
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Sultanate
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Baba_Booey
 #advisor Military happy
-Dummy Tech
+占位科技
 
 
 #ACHIEVED_TECH_Protected_Cruisers_I
 #advisor Military happy
-#text
+太棒了！现在我们已经……,很可能可以建造更强大、防护更好的巡洋舰……
 ^Sweet! We may very well be able to build stronger and more well protected cruisers now that we've learned the secrets of {Protected Cruisers I}.
 
 
 #ACHIEVED_TECH_Colonial_Admin_I
 #advisor Foreign happy
 #text
-Ahha! Now that we've learned {Colonial Admin I}, we can build $LINK<Coaling Stations=BLDG_Coaling_Station> and $LINK<Conscript Worker units=PRTO_Worker> in our colonies.
+啊哈！既然我们已经学会了{殖民行政 I},我们就可以建造 $LINK<加煤站=BLDG_Coaling_Station>……
 
 
 #ACHIEVED_TECH_Pre-Drednoughts_I
 #advisor Military happy
-Check the build queue, sir. We may be able to build bigger and more powerful battleships now that we've learned {Pre-Dreadnoughts I}.
+长官,检查生产队列。既然我们已经……,我们可能可以建造更大更强的战列舰……
 
 
 #ACHIEVED_TECH_Military_Tradition
 #advisor Military happy
 #text
-You know, our Generals will be tickled pink, sir. We can now build a $LINK<Military Academy=BLDG_Military_Academy>. We could increase the chance of a $LINK<Great Leader=GCON_Leaders> as well if we build it. What say you?
+您知道吗,长官,我们的将军们会非常高兴。我们现在可以建造 $LINK<军事学院=BLDG_……>……
 
 
 #ACHIEVED_TECH_Armoured_Cruisers_I
 #advisor Military happy
 #text
-Our Admirals are pretty psyched that we now know {Armored Cruisers I}. We can now build bigger and better designed cruisers. Check the build queue, sir.
+我们的海军上将会非常兴奋,因为我们现在知道了{装甲巡洋舰 I}。我们现在可以建造更大的……
 
 
 #ACHIEVED_TECH_Espionage
 #advisor Foreign happy
 #text
-Hmm...this is good news, sir. We can now construct an $LINK<Intelligence Agency=BLDG_Intelligence_Center>. This will allow for us to conduct $LINK<Espionage=GCON_Espionage> missions. Let's do it.
+嗯……这是个好消息,长官。我们现在可以建造 $LINK<情报机构=BLDG_Intelligence_Agency>……
 
 
 #ACHIEVED_TECH_Destroyers_I
 #advisor Military happy
 #text
-Check the build queue, sir. We may be able to build better destroyers now that we've learned {Destroyers I}.
+长官,检查生产队列。既然我们已经……,我们可能可以建造更好的驱逐舰……
 
 
 #ACHIEVED_TECH_Agricultural_Refining
 #advisor Domestic happy
 #text
-Sweet. We are now able to build a pile of new "agricultural" improvements in our cites. Refer to the map and check to see which of our cities have the requisite resources within the prescribed city radii. 
+太好了。我们现在可以在我们的城市中建造一堆新的「农业」改良设施……
 
 
 #ACHIEVED_TECH_Pre-Dreadnoughts_II
 #advisor Military happy
 #text
-Hmm...look in the build queue, sir. It's possible that we can now build a more powerful brand of battleship.
+嗯……看看生产队列,长官。既然我们已经……,我们也许可以建造更强力的巡洋舰……
 
 
 #ACHIEVED_TECH_Adv_Mining_Techniques
 #advisor Domestic happy
 #text
-Excellent. We can now build $LINK<coal=BLDG_Coal_Mine>, $LINK<copper=BLDG_Copper_Mine>, and $LINK<tin=BLDG_Tin_Mine> mines!
+极好。我们现在可以建造 $LINK<煤矿=BLDG_Coal_Mine>、$LINK<铜矿=BLDG_Copper_Mine> 和……
 
 
 #ACHIEVED_TECH_Field_Guns_I
 #advisor Military happy
 #text
-Our Generals ought to be happy - we may now be able to build better artillery pieces now that we've discovered {Field Guns I}. Check the build queue for availability.
+我们的将军们应该会高兴——既然我们已经……,我们也许可以建造更好的火炮……
 
 
 #ACHIEVED_TECH_Colonial_Admin_II
 #advisor Foreign happy
 #text
-Ahh, yes. We can now build $LINK<Telegraph Stations=BLDG_Telegraph_Station> in our overseas holdings. And our Generals will surely like the fact that we can now equip our colonial armies with cavalry units.
+啊,是的。我们现在可以在我们的海外……建造 $LINK<电报站=BLDG_Telegraph_Station>……
 
 
 #ACHIEVED_TECH_Mountain_Guns_I
 #advisor Military happy
 #text
-Our cavalrymen will like this...it's likely that we can now build artillery pieces that can break down and keep up pace with the horses. Check the build queue to see what's new.
+我们的骑兵会喜欢这个……既然我们已经……,我们也许可以建造能够在山地作战的火炮……
 
 
 #ACHIEVED_TECH_The_Maxim_Gun
 #advisor Military happy
 #text
-Excellent. Our Generals will be pumped to know that we may now be able to kill enemy attackers en masse. Check the build queue, sir.
+极好。我们的将军们会振奋地得知,既然我们已经……,我们也许可以杀死敌人的……
 
 
 #ACHIEVED_TECH_Howitzers_I
 #advisor Military happy
 #text
-We may now be able to blast the snot out of our enemies with these new guns! Check the build queue, sir, for availability.
+我们现在也许可以用这些新大炮把敌人轰成渣！检查生产队列……
 
 
 #ACHIEVED_TECH_The_Maxim_Gun
 #advisor Military happy
 #text
-Excellent. Our Generals will be pumped to know that we may now be able to kill enemy attackers en masse. Check the build queue, sir.
+极好。我们的将军们会振奋地得知,既然我们已经……,我们也许可以杀死敌人的……
 
 
 #ACHIEVED_TECH_20th_Century_Medicine
 #advisor Domestic Happy
 #text	
-This is big, sir. We can now build the $LINK<Red Cross small wonder=BLDG_Red_Cross>. We could also look into inventing some $LINK<very useful medicine=BLDG_Aspirin>. How 'bout it?
+这很重要,长官。我们现在可以建造 $LINK<红十字会小型奇观=BLDG_Red_Cross>。我们……
 
 
 #ACHIEVED_TECH_Chem_Eng
 #advisor Science happy
 #text
-You know what this means, sir. Right? We can now construct $LINK<Chemical Plants=BLDG_Chem_Plant> which, in turn, will allow for us to build a $LINK<Chemical Weapons Program=BLDG_Chem_Weapons_I>. Sounds pretty exotic to me.
+长官,您知道这意味着什么吧？我们现在可以建造 $LINK<化工厂=BLDG_Chemical_Plant>……
 
 
 #ACHIEVED_TECH_Industrialization_I
 #advisor Domestic happy
 #text
-Great news, sir! We may now be able to build $LINK<Manufacturing Plants=BLDG_Manufacturing_Plant> in our more industrialized areas. Also, they are taking bids to host the $LINK<Olympic Games=BLDG_Olympics_I> and the $LINK<World's Fair=BLDG_World_Fair_I>.
+好消息,长官！既然我们已经……,我们也许可以建造 $LINK<制造中心=BLDG_Manufacturing_Plant>……
 
 
 #ACHIEVED_TECH_Artillery_Doctrine
 #advisor Military happy
 #text
-Well, I'll be a monkey's uncle, sir. We can now build an $LINK<Artillery School=BLDG_Artillery_School>. We could increase the chane of a $LINK<Great Leader=GCON_Leaders> as well if we build it. How 'bout it?
+哎呀,长官。我们现在可以建造 $LINK<炮兵学校=BLDG_Artillery_School>……
 
 
 #ACHIEVED_TECH_Pre-Dreadnoughts_III
 #advisor Military happy
 #text
-Our Admirals will be excited to know that we may now be able to enhance our battleship fleet. Check the build queue, sir.
+我们的海军上将会很兴奋,因为既然我们已经……,我们也许可以加强我们的战列舰舰队……
 
 
 #ACHIEVED_TECH_Theory_of_Flight
 #advisor Science happy
 #text
-Sir, there's a chance that we can now turn fantasy into reality! Knowing the fundamentals of flight like we now do may allow us to develop the $LINK<First Heavier Than Air Flight=BLDG_Wright_Brothers>.
+长官,我们现在可能将幻想变为现实！了解{飞行理论}的基础知识……
 
 
 #ACHIEVED_TECH_Colonial_Admin_III
 #advisor Foreign happy
 #text
-Good news, sir - we can now $LINK<send our missionaries=BLDG_Missionary> to the colonies to convert the savage natives. Check the build queues in our overseas cities.
+好消息,长官——既然我们已经……,我们可以 $LINK<向殖民地派遣传教士=BLDG_Missionary>……
 
 
 #ACHIEVED_TECH_Armoured_Cruisers_II
 #advisor Military happy
 #text
-Check the build queue, sir. We may now be able to build bigger and more efficient cruisers. Our merchant marine fleet will surely approve. 
+长官,检查生产队列。既然我们已经……,我们也许可以建造更大更高效的巡洋舰……
 
 
 #ACHIEVED_TECH_Submarines_I
