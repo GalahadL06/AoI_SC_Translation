@@ -1500,102 +1500,102 @@ $RULER_TITLE0,我们的 $WISEMEN1 需要指导。我们应研究什么？
 
 #TECH_ALREADY_LEARNED
 #advisor Science Angry
-$RULER_TITLE0, we know this technology already...you knucklehead.
+$RULER_TITLE0,我们已经掌握了这项科技……你这个笨蛋。
 
 #TECH_CIVILOPEDIA_LINKS
 #advisor Science
-View the Deluxe Civilopedia entry for:
+查看豪华版百科全书条目:
 
 #comment these next two popups are now graphic windows.  So the strings here in script are just
 #comment text strings.  Please do not add popup control lines to them.
 #TECH_NEW_ERA1
-$TITLE0, our historians agree, we have entered a distinctly new age in our development!
+$TITLE0,我们的历史学家一致认为,我们已进入了全新的发展时代！
 
 #TECH_NEW_ERA2
-The discoveries of our $WISEMEN1 have led to a new era of prosperity for our people, $RULER_TITLE0!
+我们的 $WISEMEN1 的发现为我们的人民开启了新的繁荣时代,$RULER_TITLE0！
 
 #LOSTSPACESHIP
 #advisor Science Angry
-The $CIVNOUN0 have destroyed our spaceship!
+$CIVNOUN0 摧毁了我们的飞船！
 
 #DESTROYEDSPACESHIP
 #advisor Science Happy
-We have destroyed the $CIVADJ0 spaceship!
+我们已摧毁 $CIVADJ0 的飞船！
 
 #SUMMARY_THEIR_SPACESHIP_PART
 #advisor Science Surprised
-The $CIVNOUN0 have added $SPACESHIP_PART1 to their ship.
+$CIVNOUN0 为他们的飞船添加了 $SPACESHIP_PART1。
 
 #SUMMARY_WONDER_OBSOLETE
 #advisor Science Sad
-The discovery of $TECH0 has rendered $WONDER1 obsolete.
+$TECH0 的发现使 $WONDER1 过时。
 
 #SUMMARY_REVEAL_MAP
 #advisor Science Happy
-The discovery of $TECH0 has revealed the entire world to you!
+$TECH0 的发现向您揭示了整个世界！
 
 #comment _______________________________________________________________________________________SCIENCE GAMESTOPPERS
 
 #TECH_ADVANCED
 #advisor Science
 #text
-^$RULER_TITLE0, our $WISEMEN1 have learned the secret of
-^^$LINK0.
-^What shall we research now?
-^^$DROPLINK0.
+^$RULER_TITLE0,我们的 $WISEMEN1 已掌握
+^^$LINK0 的秘密。
+^我们下一步应研究什么？
+^^$DROPLINK0。
 #itemlist
-OK. Sounds good.
-Show me the damn tech tree!
+好的。听起来不错。
+给我看看该死的技术树！
 
 
 #TECH_ACQUIRED_ONE_SOURCE
 #advisor Science
 #text
-$RULER_TITLE0, we learned the secrets of $TECH3 from the $CIVNOUN_OR_BARBARIAN2.
-So what should our $WISEMEN1 look into next?
+$RULER_TITLE0,我们从 $CIVNOUN_OR_BARBARIAN2 处学到了 $TECH3 的秘密。
+我们的 $WISEMEN1 下一步应研究什么？
 ^^$DROPLINK0
 #itemlist
-OK.
-Show me the damn tech tree!
+好的。
+给我看看该死的技术树！
 
 
 #TECH_ACQUIRED_TWO_SOURCES
 #advisor Science
 #text
-$RULER_TITLE0, we learned the secrets of $TECH4 from the $CIVNOUN_OR_BARBARIAN2 and the $CIVNOUN_OR_BARBARIAN3.
-So what should our $WISEMEN1 look into next?
+$RULER_TITLE0,我们从 $CIVNOUN_OR_BARBARIAN2 和 $CIVNOUN_OR_BARBARIAN3 处学到了 $TECH4 的秘密。
+我们的 $WISEMEN1 下一步应研究什么？
 ^^$DROPLINK0
 #itemlist
-OK.
-Show me the damn tech tree!
+好的。
+给我看看该死的技术树！
 
 
 #TECH_FIRST
 #advisor Science
 #text
-$RULER_TITLE0, our $WISEMEN1 need direction.
-^Shall we look into the secrets of
-^^$DROPLINK0?
+$RULER_TITLE0,我们的 $WISEMEN1 需要指引。
+^我们应否研究
+^^$DROPLINK0 的秘密？
 #itemlist
-OK.
-Show me the damn tech tree!
+好的。
+给我看看该死的技术树！
 
 
 #comment ____________________________________________________________________________________________TRADE STATEMENTS
 
 #LOSTGOOD
 #advisor Trade Surprised
-We lost our supply of $RESOURCES0!
+我们失去了 $RESOURCES0 的供应！
 
 
 #GOODDISAPPEARED
 #advisor Trade Surprised
-This source of $RESOURCES0 has been exhausted!
+这处 $RESOURCES0 的来源已耗尽！
 
 
 #GOODAPPEARED
 #advisor Trade Happy
-We have discovered a new source of $RESOURCES0!
+我们发现了新的 $RESOURCES0 来源！
 
 
 #comment ___________________________________________________________________________________CULTURAL STATEMENTS
@@ -1603,26 +1603,26 @@ We have discovered a new source of $RESOURCES0!
 #CULTUREBORDERVERBOSE
 #map_center 1
 #advisor Cultural happy
-$RULER_TITLE0, the borders of $CITY1 expand because of its high $LINK<culture=GCON_Culture>!
+$RULER_TITLE0,$CITY1 的边界因高度的 $LINK<文化=GCON_Culture> 而扩张！
 
 #CULTUREBORDEROVER
 #advisor Cultural Sad
-Our borders have shrunk due to declining culture.
+我们的边界因文化衰落而收缩。
 
 
 #SUMMARY_TRAVELERS_REPORT
 #advisor Cultural
-The $CIVNOUN0 are building the $WONDER1 wonder.
+$CIVNOUN0 正在建造 $WONDER1 奇观。
 
 
 #VERBOSE_TRAVELERS_REPORT
 #advisor Cultural
 #text
-the $CIVNOUN0 have begun a great work,
-^^$LINK0.
+$CIVNOUN0 启动了一项伟大工程,
+^^$LINK0。
 #itemlist
-Big Deal.
-What's the big picture?
+了不起。
+全局如何？
 
 #comment _______________________________________________________________________________________OTHER STATEMENTS
 
@@ -1633,170 +1633,170 @@ What's the big picture?
 #x 10
 #y 40
 #xs 320
-#caption Rename this bad-ass unit?
+#caption 重命名这个坏蛋部队？
 
-Name:
+名称:
 
 #RENAME_UNIT
 #advisor Military Surprised
 #x 10
 #y 40
 #xs 320
-#caption Rename $UNIT0?
+#caption 重命名 $UNIT0？
 
-Name:
+名称:
 
 #NOTENOUGHGOLD
-Not enough gold.
+金币不足。
 
 #TOOMANYCITIES
-Too many cities.
+城市太多。
 
 #NEWCITY
 #advisor Cultural Happy
 #x 10
 #y 40
 #xs 320
-#caption Name this town?
+#caption 给这座城镇命名？
 
-Name:
+名称:
 
 #BADCITYNAME
 #advisor Cultural Sad
 #text
-A city already exists with this name. 
-^{Please} choose a [unique] name.
+已存在同名城市。
+^{请}选择一个[独特的]名称。
 
 #RENAME_CITY
 #advisor Cultural Surprised
-#caption Rename $CITY0?
+#caption 重命名 $CITY0？
 #x 10
 #y 40
 #xs 320
 
-Name:
+名称:
 
 #ENEMY_UNIT_DOUBLECLICK
 #caption $CIVADJ0 $UNIT1
 #text
-What is it?
+什么？
 #itemlist
-We wish to meet with your diplomats.
-Nothing. Sorry!
+我们想与您的外交官会面。
+没事。抱歉！
 
 #GOODEVIL
 #advisor Happy
-$OURCIV0 will always triumph, because $ENEMYCIV1 is dumb.
+$OURCIV0 必胜,因为 $ENEMYCIV1 愚蠢至极。
 
 #DISEMBARK
-Disembark?
+上岸？
 #itemlist
-Never mind.
-Unload all.
+没事。
+全部卸载。
 #active 1
 
 #SELECT_TRANSPORT
-#caption What Transport?
-Select a steam transport to board:
+#caption 哪艘运输船？
+选择一艘蒸汽运输船登船:
 
 #CREATE_UNIT
-#caption What type of unit?
-Select a unit type to create:
+#caption 哪种单位？
+选择要创建的单位类型:
 
 #MOVE_AHEAD_PONY
 #xs 440
-#caption Select number of turns to advance
+#caption 选择推进回合数
 #listbox
-#button Five
-#button Ten
-#button Twenty
-#button Fifty
-#button Hundred
-#button Cancel
+#button 五
+#button 十
+#button 二十
+#button 五十
+#button 一百
+#button 取消
 
 #SELECT_ASSASSIN
-#caption What should be targeted?
-Select a target for attack:
+#caption 目标是什么？
+选择攻击目标:
 
 #CHANGEMOBILIZATION
 #xs 400
-Set mobilization level to...
+将动员级别设为...
 #itemlist
-Normalcy
-War-Time
+常态
+战时
 
 #PICKWHOM
 #xs 400
-#caption Pick the civilization...
+#caption 选择文明...
 
 #CHANGE_GOVERNMENT
-#caption Government Types
+#caption 政府类型
 #text
-Select a new government type.
+选择新的政府类型。
 
 #comment____ This messages are displayed in the Foreign screen when a user wants to replace a leader in a circle with another leader
 #MORE_CIVS_FA_1
 #x 70
 #y 125
 #xs 130
-#caption Cannot Display Leader!
+#caption 无法显示领袖！
 #text
-^^You must select one (only one) leader other than yourself to replace.
+^^您必须选择一位(仅一位)除自己之外的领袖来替换。
 
 #comment __________________________________________________________________________________________ESPIONAGE
 
 #ESPIONAGE_DIPLOMATIC_MISSION_UNAVAILABLE
-#caption Foreign Ministry
-We cannot conduct diplomatic missions because we don't know of any other civilizations.
+#caption 外交部
+我们无法执行外交任务,因为我们不知道任何其他文明。
 
 #ESPIONAGE_DIPLOMATIC_MISSION_CURRENTLY_UNAVAILABLE
-#caption Foreign Ministry
-Diplomatic missions are currently unavailable.
+#caption 外交部
+外交任务当前不可用。
 
 #ESPIONAGE_SPY_MISSION_UNAVAILABLE
-#caption Foreign Ministry
-We cannot conduct spy missions because we don't know of any other civilizations.
+#caption 外交部
+我们无法执行间谍任务,因为我们不知道任何其他文明。
 
 #ESPIONAGE_SPY_MISSION_CURRENTLY_UNAVAILABLE
-#caption Foreign Ministry
-Spy missions are currently unavailable.
+#caption 外交部
+间谍任务当前不可用。
 
 #ESPIONAGE_DIPLOMATIC_MISSION_SELECT2
-#caption Foreign Ministry
-What shall we do, $RULER_TITLE0?
+#caption 外交部
+$RULER_TITLE0,我们该怎么做？
 
 #ESPIONAGE_DIPLOMATIC_MISSION_SELECT
-#caption Espionage in $CITY0
-What shall we do, $RULER_TITLE1?
+#caption $CITY0 中的间谍活动
+$RULER_TITLE1,我们该怎么做？
 
 #ESPIONAGE_SPY_MISSION_SELECT
-#caption Espionage in $CITY0
-Select the spy mission to conduct.
+#caption $CITY0 中的间谍活动
+选择要执行的间谍任务。
 
 #ESPIONAGE_SAFETY_LEVEL
 #advisor Foreign Happy
 #text
-We should perform this mission:
+我们应执行此任务:
 #itemlist
-[Immediately] ($NUM0 gold - low chance of success)
-[Carefully]   ($NUM1 gold - moderate chance of success)
-[Safely]      ($NUM2 gold - high chance of success)
+[立即] ($NUM0 金币 - 成功率低)
+[谨慎] ($NUM1 金币 - 成功率中等)
+[安全] ($NUM2 金币 - 成功率高)
 #itemindex -1
-[Wait!] These choices are too risky. Let's step back and reassess.
+[等等！] 这些选择太冒险了。让我们退一步重新评估。
 
 #ESPIONAGE_START_MISSION_ESTABLISH_EMBASSY
-#caption Foreign Ministry
-Establish an embassy with whom?
+#caption 外交部
+与谁建立大使馆？
 
 #ESPIONAGE_NO_EMBASSIES_AT_THIS_TIME
-#caption Foreign Ministry
-We cannot establish any new embassies at this time.
+#caption 外交部
+当前无法建立新的大使馆。
 
 #ESPIONAGE_MISSION_ESTABLISH_EMBASSY_SUCCESS
 #map_center 3
 #advisor Foreign Happy
-$TITLE0, we have successfully established an embassy in the
-$CIVADJ1 $CITYSIZE2 of $CITY3.
+$TITLE0,我们已成功在 $CIVADJ1 的 $CITYSIZE2 $CITY3
+建立大使馆。
 
 #ESPIONAGE_FOREIGN_EMBASSY_ESTABLISHED
 #advisor Foreign Happy
