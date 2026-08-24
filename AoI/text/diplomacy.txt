@@ -2126,78 +2126,78 @@ $PLAYER0 尊贵的,让 $CIVNAME1 和 $CIVNAME4 携手对抗共同敌人……
 $PLAYER0,考虑这份条约。$CIVNAME1 和 $CIVNAME4 联手能创造更美好……
 $PLAYER0,我们觉得您的小文明很有趣。因此,我提议……
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ)
-; $AI3 = AI's name
-; $CIVNAME4 = AI's Civ
-; $CIVADJ5 = AI's people (ADJ)
-; $CIVADJ6 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $AI3 = AI 的名称
+; $CIVNAME4 = AI 的文明
+; $CIVADJ5 = AI 的人民(形容词)
+; $CIVADJ6 = AI 的人民(名词)
 #AIRIGHTOFPASSAGE 
 #civ 1
 #power 0
 #mood 1
 #random 1
-"$PLAYER0, our two peoples have grown fond of one another. Let us open our borders to encourage the free exchange of ideas."
-"Shall we open our borders so that we can cooperate more closely?"
-"We need to pass through your territory. We will open our borders to you if you will do the same for $CIVNAME4."
-"$PLAYER0, we must pass through $CIVNAME1 to achieve our objectives. Will you sign a right of passage agreement with $CIVNAME4?"
-"$PLAYER0, we would like to pass through your territory. In exchange we will give you the same right to enter $CIVNAME4. Are we agreed?"
-"I request that you sign a right of passage agreement with $CIVNAME4, $PLAYER0."
-"Friend $PLAYER0, $CIVNAME4 seeks to increase tourism. Will you sign a right of passage agreement with us?"
-"My people would like to visit their many $CIVADJ2 friends. Shall we open our borders to each other?"
-"$CIVNAME4 needs to cross your territory, $PLAYER0. I ask that you sign a right of passage agreement."
-"It would be in both of our countries' best interests to have open borders, $PLAYER0. I propose that we sign a right of passage agreement."
-"Open borders facilitate the movement of goods and knowledge. Will you sign a right of passage agreement with $CIVNAME4?"
-"$CIVNAME4 has great need to pass through your lands, $PLAYER0. I ask that you sign a right of passage agreement to avoid conflict."
-"My friend! Please come and visit $CIVNAME4 any time! I will graciously sign a right of passage agreement to facilitate your movements!"
-"$CIVNAME4 requests that you grant us the honor of signing a right of passage agreement. Will you agree?"
-"My troops must be able to protect $CIVNAME4's interests across the globe, $PLAYER0. Let us open our borders to each other!"
-"$PLAYER0, my people wish to spend their holidays in lovely $CIVNAME1. Shall we open our borders to each other?"
-"Let us open our borders to each other, $PLAYER0. It is in both of our countries' interests."
-"Greetings, $PLAYER0. $CIVADJ5 troops need to cross $CIVNAME1. We would prefer to do so peacefully, of course. Please do me the honor of signing a right of passage agreement with $CIVNAME4."
-"$PLAYER0, let us open our borders to facilitate the movement of our people."
-"$CIVNAME4 and $CIVNAME1 have nothing to fear from each other. Shall we open our borders so that each country has free movement to confront our REAL enemies?"
-"It would be in both of our countries' interests to sign a right of passage agreement, $PLAYER0. I trust that you agree?"
-"Tourism is big in $CIVNAME4, $PLAYER0, and we want to encourage the fine $CIVADJ2 people to come and visit. Will you sign an open border agreement with us?"
-"Open borders encourage trade, economic development, and the free exchange of ideas. Will you sign an agreement with $CIVNAME4?"
-"Will you sign a right of passage agreement with us, $PLAYER0?"
-"Friend $PLAYER0, we wish to invite your fine people to visit $CIVNAME4's many tourist attractions. Let us open our borders to one-another!"
-"We need to cross $CIVNAME1. I hope that you will sign a right of passage agreement with $CIVNAME4."
-"$CIVNAME1 blocks $CIVNAME4's natural route of expansion, $PLAYER0. Let us agree to open our borders to each other. The alternative would be unfortunate for the both of us."
-"Our friendship is strong, $PLAYER0. Will you do $CIVNAME4 the honor of signing a right of passage agreement with us?"
-"$PLAYER0, if you will let us move freely through your country we shall do the same for you."
-"$CIVNAME4 has foes beyond your borders, $PLAYER0. Let us sign a right of passage agreement so that our troop movements do not unduly disturb your population."
-"We invite your fine people to visit $CIVNAME4 at any time, $PLAYER0! Will $CIVNAME1 grant us the same honor?"
-"Will you sign a right of passage agreement with us?"
-"If you sign this agreement with $CIVNAME4, then our peoples will be able to move freely through each other's territory, with great military and economic benefits to all. Will you sign?"
-"Unfortunately our military and trade routes pass right through $CIVNAME1. I request that you sign a right of passage treaty with your good friends the $CIVADJ6."
-"Will you sign a right of passage agreement with $CIVNAME4? There are enemies cowering beyond your borders who need to be taught a lesson."
-"It is unfortunate that you built your country right across $CIVNAME4's military and trade routes. Sign this agreement and we shall move through peacefully."
-"$PLAYER0, the $CIVADJ5 people have nothing to hide from their good friend $CIVNAME1. Let us fully open our borders to one-another!"
-"$PLAYER0, shall we open our borders so that we can cooperate more closely?"
-"Opening our borders will allow each of us to more easily reach our distant foes. Otherwise I suppose we shall just have to make due with the enemies we CAN reach..."
-"As a gesture of friendship and goodwill let us fully open our borders to one-another!"
-"Will you sign a right of passage agreement with the $CIVADJ6, $PLAYER0?"
-"The $CIVADJ5 armies come and go as they please, $PLAYER0, but we'd prefer not to have to fight every inch of the way. Let us sign an open border agreement."
-"The $CIVADJ6 wish to sign an open border agreement with Mighty $CIVNAME1. Do you agree?"
-"It would be to both of our countries' advantage to have an open border agreement, $PLAYER0. Do you agree?"
-"I believe that an open border agreement would help greatly to ease tensions between $CIVNAME4 and $CIVNAME1. Do you agree?"
-"Free passage and free trade, $PLAYER0! Let us sign a right of passage agreement!"
-"Both of our countries would greatly benefit from an open border arrangement. Will $CIVNAME1 do $CIVNAME4 the honor of signing such an agreement?"
-"We need to pass through your territory, $PLAYER0, and doubtless you need to cross $CIVNAME4 as well. Let us do so without annoying each other any more than is necessary..."
-"$PLAYER0, your jealous stares indicate you hunger to visit the splendors of our nation. Let us open our borders to each other."
-"Though I am counseled against it, I think we may benefit from free travel across each others lands. Shall we agree to a free passage agreement?"
-"The $CIVADJ6 can come through your territory bearing swords or gifts. The choice is yours, $PLAYER0."
-"Wouldn't it be terribly romantic if our people could travel freely between our lands? I think so!"
-"I have been advised that this right of passage agreement would be most beneficial for us, $PLAYER0. I see no reason why we should not act on this advice."
-"The $CIVADJ5 people wish to experience the many smells of your quaint little empire. I do not know why."
-"I think you will find that we are a rather gracious host, $PLAYER0. Let us open our borders to one another."
-"Our objective lies beyond your borders, $PLAYER0. We ask for your permission to pass through your lands on our quest."
-"We have business that requires us to travel across $CIVNAME1. I was hoping that you would agree to this right of passage with $CIVNAME4."
-"I have many fond memories of the time we have spent together, $PLAYER0. Shall we allow this relationship to extend to our people and their desires via a right of passage?"
-"Despite only indulging a tepid personal relationship thus far, we feel it has been beneficial one. Would you care to take the next step so that our people may interact in matters of trade and support?"
-"The $CIVADJ5 people have been hounding me relentlessly regarding a right of passage. While I do not agree with them, I would not be a wise ruler if I were to ignore their request."
+$PLAYER0,我们两国人民已彼此倾慕。让我们打开边界,以便……
+我们要不要打开边界,以便更紧密地合作?
+我们需要穿越您的领土。如果您愿意签署过境协定……
+$PLAYER0,我们必须穿过 $CIVNAME1 才能达成目标。您愿意……
+$PLAYER0,我们想穿越您的领土。作为交换,我们将让您……
+$PLAYER0,我请求您与 $CIVNAME4 签署过境协定。
+朋友 $PLAYER0,$CIVNAME4 希望增加旅游业。您愿意签署过境协定吗?
+我国人民想拜访他们众多 $CIVADJ2 朋友。我们要打开边界吗?
+$CIVNAME4 需要穿越您的领土,$PLAYER0。我请求您签署……
+$PLAYER0,开放边界符合我们两国的最大利益。
+开放边界便利了商品和知识的流动。您愿意签署过境协定吗?
+$PLAYER0,$CIVNAME4 极需穿越您的领土。我请求您签署……
+我的朋友!请随时来 $CIVNAME4 访问!我将慷慨地签署……
+$CIVNAME4 请求您赐予我们签署过境协定的荣誉。
+$PLAYER0,我的部队必须能保护 $CIVNAME4 在全球的利益。
+$PLAYER0,我国人民希望在可爱的 $CIVNAME1 度假。我们要……
+$PLAYER0,让我们互相开放边界。这符合我们两国的……
+致敬,$PLAYER0。$CIVADJ5 部队需要穿过 $CIVNAME1。我们更愿意……
+$PLAYER0,让我们开放边界,以便利我们人民的流动。
+$CIVNAME4 与 $CIVNAME1 之间无所畏惧。我们要互相开放边界吗?
+$CIVNAME4 邀请您考虑让我们的人民自由来往……
+朋友 $PLAYER0,我的人民期待参观您辉煌的文明。请签署……
+$PLAYER0,让我们互相开放边界,使贸易和旅行更顺畅。
+$PLAYER0,这两个伟大国家应当不受阻碍地走动。$CIVNAME4 请求……
+如果我的人民能自由来往,他们会很高兴,$PLAYER0。
+如果 $CIVNAME4 的人民可以自由来往,他们会更欣赏您的文明……
+$PLAYER0,签署这份过境协定,我们两国都将受益。
+$PLAYER0,签署过境协定,我们的关系将更上层楼。
+$CIVNAME4 的人民希望穿越您的土地。请允许我……
+我希望我国人民能与您的 $CIVADJ2 朋友交流,而签署过境……
+过去,签署过境协定是强大的标志,$PLAYER0。
+让我们开放边界,$PLAYER0,这符合两国利益。
+$PLAYER0,$CIVNAME4 请求过境权。请签署此协定。
+$PLAYER0,过境协定将进一步巩固我们之间的友谊。
+$PLAYER0,$CIVNAME4 请求进入您领土的权利。我们愿意给予……
+$PLAYER0,$CIVNAME4 与 $CIVNAME1 是友好的邻国。让我们签署过境协定……
+朋友 $PLAYER0,签署过境协定后,我的人民能与您的 $CIVADJ2 朋友……
+我希望我国人民能拜访可爱的 $CIVNAME1。我请您考虑签署……
+朋友 $PLAYER0,签署过境协定是我们的利益所在。
+我希望我的工程师能修筑一条经过您领土的道路,以……
+$PLAYER0,我相信签署过境协定对我们两国都有利。
+我们正派遣一支探险队前往 $CIVNAME1。我们需要您的过境……
+正如一位古代 $CIVADJ6 思想家所说:『开放的世界是和平的世界。』让我们……
+如果我们彼此开放边界,我们的关系将更加……
+我希望我的部队能穿越 $CIVNAME1 的领土,$PLAYER0。
+签署这份协定,我的旅行者们将安全通过您的土地,$PLAYER0。
+请允许我们的探险家探索 $CIVNAME1 的奇观,$PLAYER0。
+欢迎签署这份过境协定,$PLAYER0。
+让我的人民与您 $CIVADJ2 朋友自由来往。$PLAYER0,开放边界……
+$PLAYER0,我们的探险家希望进入您的领土。让我们签署……
+欢迎我们的探险家访问 $CIVNAME1,$PLAYER0。
+愿我们 $CIVADJ5 人民的足迹也能踏上 $CIVNAME1 的土地。
+我的人民必须穿越您的领土,$PLAYER0。让我们打开边界。
+如果我的探子不能穿过您的领土,$PLAYER0,我们将陷入困境。
+我的军队必须穿过 $CIVNAME1 来应对 $CIVADJ5 的威胁,$PLAYER0。
+我请求您允许我的部队过境,以保卫我们的共同利益,$PLAYER0。
+我的外交官必须能安全通过 $CIVNAME1 的领土,$PLAYER0。
+我希望能与 $CIVNAME1 的 $CIVADJ2 朋友交流。让我们打开边界。
+让我们打开边界,$PLAYER0,以使我们两国人民能……
+$PLAYER0,签署这份过境协定。
 "The $CIVADJ5 people wish to roam freely, $PLAYER0. Borders do not suit either of us!"
 "I envision a world with no borders, $PLAYER0. Do you share our dream?"
 "We refuse to be confined by these invisible lines known as 'borders', $PLAYER0. I have the feeling that you share our sentiments on this."
