@@ -3299,301 +3299,301 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Submarines_I
 #advisor Military happy
 #text
-As dastardly as it may seem, we may now be able to sink enemy ships without even being seen! Check the build queue, sir, for availability.
+尽管可能很卑鄙,我们现在也许可以神不知鬼不觉地击沉敌舰！长官,检查生产队列以确认可用性。
 
 
 #ACHIEVED_TECH_Light_Cruisers_I
 #advisor Military happy
 #text
-Commerce raiding is en vougue, sir. Check the build queue to see if we can build these sleek and fast cruisers.  
+长官,商业袭击正流行。检查生产队列,看看我们是否能建造这些流畅快速的巡洋舰。
 
 
 #ACHIEVED_TECH_Destroyers_II
 #advisor Military happy
 #text
-We might now be able to build better destroyers, sir. This means better torpedos and better seaworthiness of the ships. Check the build queue for more details. 
+长官,我们现在也许可以建造更好的驱逐舰。这意味着更好的鱼雷和更好的适航性。
 
 
 #ACHIEVED_TECH_Electronics
 #advisor Science happy
 #text
-Great. We may now be able to build several Great Wonders: $LINK<Discovery of the Electron=BLDG_Electron>, $LINK<Invention of the Vacuum Tube=BLDG_Vacuum_Tube>, and the $LINK<First Trans-Atlantic Radio Signal=BLDG_Radio_Signal>.
+很好。既然我们已经……,我们也许可以建造若干大型奇观:$LINK<电子的发现=BLDG_Electron>。
 
 
 #ACHIEVED_TECH_Pre-Dreadnoughts_IV
 #advisor Military happy
 #text
-Ahha! We very well may be able to build a battleship unlike any other we've built! Check the build queue, sir.
+啊哈！我们很可能可以建造一艘前所未有的战列舰！检查生产……
 
 
 #ACHIEVED_TECH_Airships
 #advisor Military happy
 #text
-How cool is this?! We may now be able to build rigid airships and use them for scouting. Check the build queue for details.
+多么酷啊？！我们现在也许可以建造刚性飞艇,并将它们用于侦察。检查……
 
 
 #ACHIEVED_TECH_Destroyers_III
 #advisor Military happy
 #text
-Whadya' know? Better torpedoes, more tubes...equals more effective destroyers. Check the build queue for availability.
+怎么回事？更好的鱼雷、更多发射管……意味着更有效的驱逐舰。检查……
 
 
 #ACHIEVED_TECH_Colonial_Admin_IV
 #advisor Foreign happy
 #text
-Hot damn! We can now build a $LINK<Colonial Military Academy=BLDG_Barracks>! Let's train those savage colonial subjects to fire a gun!!
+太棒了！我们现在可以建造 $LINK<殖民军事学院=BLDG_Barracks>！让我们训练这些……
 
 
 #ACHIEVED_TECH_Adv_Physics
 #advisor Science happy
 #text
-Ooo! This may allow us to achieve a major scientific breakthrough: the $LINK<Theory of Relativity=BLDG_Theory_of_Relativity>. We should get on this right away, sir!
+噢！这可能让我们取得重大科学突破:$LINK<相对论=BLDG_Theory_of_Relativity>……
 
 
 #ACHIEVED_TECH_Dreadnoughts_I
 #advisor Military happy
 #text
-Our Admirals have informed us that there's a revolutionary new class of battleship available called a [dreadnought]. Perhaps we have the capacity to build such a vessel?
+我们的海军上将告知我们,有一种革命性的新型战列舰可用……
 
 
 #ACHIEVED_TECH_Behaviorism
 #advisor Science happy
 #text
-Whadya' know? Our scientists say that we now possess the wherewithal to discover a new discipline in scientific research, $LINK<Classical Conditioning=BLDG_Pavlov>. I think it would be prudent for us to look into it, sir.
+怎么回事？我们的科学家说我们现在有能力发现一门新学科……
 
 
 #ACHIEVED_TECH_Industrialization_II
 #advisor Domestic happy
 #text
-Get ready for the madness...to ensue. We can now broker mutual protection pacts.
+准备好迎接即将到来的疯狂……我们可以撮合共同防御条约了。
 
 
 #ACHIEVED_TECH_Armoured_Cruisers_III
 #advisor Military happy
 #text
-Hmm...it seems that we can now build state-of-the-art armored cruisers. Check the build queue, sir, for more details.
+嗯……看起来我们现在可以建造最先进的装甲巡洋舰。检查生产队列……
 
 
 #ACHIEVED_TECH_Precious_Metals_&_Stones
 #advisor Domestic happy
 #text
-Sweet! Let's build some $LINK<gold=BLDG_Gold_Mine>, $LINK<diamond=BLDG_Diamond_Mine>, and $LINK<silver=BLDG_Silver_Mine> mines. Maybe we could build discover the $LINK<Cullinan Diamond=BLDG_Cullinan_Diamond> or the $LINK<Great Gold Rush=BLDG_Klondike_Gold_Rush> too?
+太好了！让我们建造一些 $LINK<金矿=BLDG_Gold_Mine>、$LINK<钻石矿=BLDG_Diamond_Mine> 和 $LINK<……>……
 
 
 #ACHIEVED_TECH_Mountain_Guns_II
 #advisor Military happy
 #text
-Well, our cavalry officers will be happy to know that we may now be able to build more effective pack guns. We should look in the build queue to see what's up.
+我们的骑兵军官会很高兴地知道,我们也许可以建造更有效的……
 
 
 #ACHIEVED_TECH_Armoured_Cars_I
 #advisor Domestic happy
 #text
-You know, we might be able to build a $LINK<Motor Carriage Company=BLDG_Motor_Carriage_Co> now that we know the {Motorized Transportation} advance...maybe we could put armor and guns on these hogs?
+您知道吗,我们也许可以建造 $LINK<汽车公司=BLDG_Motor_Carriage_Co>……
 
 
 #ACHIEVED_TECH_Destroyers_IV
 #advisor Military happy
 #text
-Alas, we might be able to upgrade our anti-submarine capabilities. Look in the build queue, sir.
+我们也许可以升级我们的反潜艇能力。看看生产队列,长官……
 
 
 #ACHIEVED_TECH_Adv_Biology
 #advisor Science happy
 #text
-There is some scuttlebutt making its way through our scientific circles that we can now try to discover a new field of study: $LINK<Genetics=BLDG_Genetics>. What do you think?
+在我们的科学界有一些传言,我们现在可以尝试……
 
 
 #ACHIEVED_TECH_Intl_Markets
 #advisor Foreign happy
 #text
-Cha-ching! Great news, sir! We can now open [our] commodity markets around the globe (among other things). Click $LINK<here=TECH_Intl_Markets> for more details.
+咔嗒！好消息,长官！我们现在可以在全球开放[我们的]商品市场……
 
 
 #ACHIEVED_TECH_Submarines_II
 #advisor Military happy
 #text
-They say that subsurface naval warfare is [cowardly]. But you know what? I don't give a damn. We should check the build queue, sir, for the availability of any new submarines.
+他们说水下海战是[懦弱的]。但您知道吗？我不在乎。我们……
 
 
 #ACHIEVED_TECH_Colonial_Admin_V
 #advisor Foreign happy
 #text
-Our colonists will be happy to know that we can now build an overseas $LINK<Colonial Postal Service=BLDG_Colonial_Postal_Service>!
+我们的殖民者会很高兴地知道,我们现在可以在海外建造 $LINK<殖民邮政服务=BLDG_Colonial_Postal_Service>……
 
 
 #ACHIEVED_TECH_Advanced_Airships
 #advisor Military happy
 #text
-We're being told by our Air Corps officials that we may now possess the ability to attach bomb payloads onto larger and more advanced airships. Check our build queues to see if this is true.
+我们的航空兵官员告诉我们,我们现在可能有能力给……附加炸弹……
 
 
 #ACHIEVED_TECH_Dreadnoughts_II
 #advisor Military happy
 #text
-Hard to believe, sir, but we may be able to build a bigger and stronger battleship. Look in the build queue to see if we have an improved class to build.
+难以置信,长官,但我们也许可以建造更大更强的战列舰。看看……
 
 
 #ACHIEVED_TECH_Conservationism
 #advisor Science happy
 #text
-I'm certain the the Tree Huggers will like this, sir. Our workers can now $LINK<Plant Forests=TFRM_Plant_Forest>. We can also build  the $LINK<Great Game Reserve=BLDG_Game_Reserve>, $LINK<Intl Antiquities Trade=BLDG_Intl_Antiquities> and $LINK<Museums=BLDG_Museum>.
+我确信环保主义者会喜欢这个,长官。我们的工人现在可以 $LINK<种植森林=T……>……
 
 
 #ACHIEVED_TECH_Battlecruisers_I
 #advisor Military happy
 #text
-The Naval Revolution is here, sir! We should look in our build queues to see if we can construct some of those bad-ass new ships they call [battlecruisers]!
+海军革命到来了,长官！我们应该看看我们的生产队列,以便我们能否……
 
 
 #ACHIEVED_TECH_Machine_Guns_I
 #advisor Military happy
 #text
-A gun that can fire [hundreds] of rounds per minute?! That's what our engineers are telling us. Maybe we should look into our build queues to see if we can join this killing party.
+一把每分钟能发射[数百]发子弹的枪？！这就是我们的工程师告诉我们的……
 
 
 #ACHIEVED_TECH_Destroyers_V
 #advisor Military happy
 #text
-Very good. New destroyer models may be available to us. Look in the build queue.
+很好。新驱逐舰型号可能已可用。看看生产队列。
 
 
 #ACHIEVED_TECH_Field_Guns_II
 #advisor Military happy
 #text
-Check the build queue, sir. We may now be able to build more effective quick-firing field guns.
+长官,检查生产队列。我们现在也许可以建造更有效的速射野战炮。
 
 
 #ACHIEVED_TECH_Submarines_III
 #advisor Military happy
 #text
-Our Admirals are saying that we could incorporate more effective torpedos in our submarines. This may mean a new class of boats. Look at the build queue.
+我们的海军上将表示,我们可以在我们的潜艇上使用更有效的鱼雷……
 
 
 #ACHIEVED_TECH_Howitzers_II
 #advisor Military happy
 #text
-These guns kick ass, sir. Let's take a gander into our build queue to see if we have the wherewithal to build these things.
+长官,这些枪真厉害。让我们看看我们的生产队列,看我们是否有……
 
 
 #ACHIEVED_TECH_Biplane_Fighters_I
 #advisor Military happy
 #text
-Shocking, yes. But we may now be able to construct aeroplanes for military purposes. Look in the build queue.
+令人震惊,是的。但我们现在也许可以建造军用飞机。看看……
 
 
 #ACHIEVED_TECH_Colonial_Admin_VI
 #advisor Foreign happy
 #text
-Super. We can now build $LINK<Colonial School Systems=BLDG_Colonial_School_Syst> in our overseas holdings. Time to teach the savages the A-B-C's and 1-2-3's!
+太好了。我们现在可以在海外建造 $LINK<殖民学校系统=BLDG_Colonial_School_Syst>……
 
 
 #ACHIEVED_TECH_Battlecruisers_II
 #advisor Military happy
 #text
-Our naval architects believe that we can put even larger battleship-sized guns onto our big cruisers. Check the build queue to see if what they say is true.
+我们的海军建筑师认为,我们甚至可以将更大的战列舰级火炮安装到大型巡洋舰上……
 
 
 #ACHIEVED_TECH_Polar
 #advisor Science happy
 #text
-How cool is this, sir? We can now look into the possibility of reaching the planet's final frontier: $LINK<The South Pole=BLDG_Antarctic>. Let's do it!
+长官,这多么酷啊？我们现在可以研究到达这颗星球最后疆域的可能性……
 
 
 #ACHIEVED_TECH_Dreadnoughts_III
 #advisor Military happy
 #text
-You've got to see the size of the guns on these ships, sir. And these ships are [fast]. Look in the builid queue to see if we can build one of these third generation dreadnoughts.
+长官,您必须看看这些舰艇上火炮的尺寸。而且这些舰艇[很快]。看看……
 
 
 #ACHIEVED_TECH_Biochemistry
 #advisor Science happy
 #text
-Our scientists are saying that we can now try discover the biological phenomenon known as $LINK<Vitamines=BLDG_Vitamins>. We could make a great contribution to mankind if we did.
+我们的科学家表示,我们现在可以尝试发现被称为 $LINK<……>……的生物现象。
 
 
 #ACHIEVED_TECH_The_Great_War
 #advisor Military happy
 #text
-Oh! The horror!! The carnage! The loss of life!! Bah! Let's get in on this action. We can now build better ground units. Look in the build queue, sir. I guarantee we can upgrade our armies.
+噢！恐怖！！屠杀！！生命的丧失！！哈！让我们加入这场行动。我们现在可以……
 
 
 #ACHIEVED_TECH_Biplane_Bombers_I
 #advisor Military happy
 #text
-Hmm...bombs from the air? It very well may be possible. Look in the build queue, sir, to see if what our engineers are saying is true.
+嗯……从空中投弹？很有可能。看看生产队列,长官,看看……
 
 
 #ACHIEVED_TECH_Industrialization_III
 #advisor Domestic happy
 #text
-Our industrial sector keeps progressing sir. We are now able to build $LINK<Steel Plants=BLDG_Steel_Plant> and $LINK<Telephone Companies=BLDG_Telephone_Company> (among others).
+长官,我们的工业部门持续进步。我们现在可以建造 $LINK<钢厂=BLDG_Steel_Plant>……
 
 
 #ACHIEVED_TECH_Aerial_Combat
 #advisor Military happy
 #text
-Our aeroplane pilots will surely [love] this, sir. We can now send them to an $LINK<Army Air Corps training center=BLDG_Airport>. Also, we can now build $LINK<Anti-Aircraft Artillery=PRTO_AA_ARTILLERY>.
+我们的飞行员肯定会[喜欢]这个,长官。我们现在可以把它们送到 $LINK<陆军航空兵=……>……
 
 
 #ACHIEVED_TECH_Colonial_Admin_VII
 #advisor Foreign happy
 #text
-This should make our overseas officials giddy, sir. We can now build $LINK<International Customs Ports=BLDG_Customs_Port> in our colonial cities.
+长官,这应该会让我们的海外官员欣喜若狂。我们现在可以建造 $LINK<国际海关港=……>……
 
 
 #ACHIEVED_TECH_Machine_Guns_II
 #advisor Military happy
 #text
-Killing fields? Yes! Let's do it!! These guns will mow 'em down! I promise.
+杀戮场？是的！让我们干吧！！这些枪会把他们砍倒！我保证。
 
 
 #ACHIEVED_TECH_Howitzers_III
 #advisor Military happy
 #text
-It's possible that we can now build more deadly artillery guns. Check for availability, sir.
+长官,我们现在也许可以建造更致命的火炮。检查可用性。
 
 
 #ACHIEVED_TECH_Super_Dreadnoughts_I
 #advisor Military happy
 #text
-As if...these battleships could get any more powerful...unreal. We might be able to construct what our naval architects are calling [super dreadnoughts]. Check the build queue for availability.
+好像……这些战列舰不可能更强大……不真实。我们也许可以建造……
 
 
 #ACHIEVED_TECH_Armoured_Cars_II
 #advisor Military happy
 #text
-What they've said is true, sir! We can mount better machine guns and attach thicker armored plates to these motor carriages! Check the build queue for availability.
+长官,他们说的是真的！我们可以在汽车上架设更好的机枪并加装更厚的装甲……
 
 
 #ACHIEVED_TECH_Submarines_IV
 #advisor Military happy
 #text
-The recent advances made in subsurface naval warfare include improved propulsion. Maybe our shipyards can incorporate this into our submarine boats?
+水下海战的最新进展包括改进的推进系统。也许我们的舰艇……
 
 
 #ACHIEVED_TECH_Colonial_Admin_VIII
 #advisor Foreign happy
 #text
-Aha! We can now lock up all of the vagrant savages in our colonies, sir. We're being told that we are able to build $LINK<Prisons=BLDG_Prison>.
+啊哈！长官,我们现在可以把我们殖民地里的所有流氓野蛮人关起来。我们被告知……
 
 
 #ACHIEVED_TECH_Tanks_I
 #advisor Military happy
 #text
-Mr. Wells' "Land Ironclad" prophecy seems to be coming true! Check the build queue, sir. We might be able to break the trench stalemate...
+威尔斯先生的「陆地铁甲」预言似乎正在成真！看看生产队列,长官。我们……
 
 
 #ACHIEVED_TECH_Field_Guns_III
 #advisor Military happy
 #text
-More instruments of death may be available to our Field Generals, sir. We should check the build queue for availability.
+长官,我们的野战将军可能会有更多的死亡工具可用。我们应该看看……
 
 
 #ACHIEVED_TECH_Battlecruisers_III
 #advisor Military happy
 #text
-Well, we'll sacrifice armor thickness and hull compartmentalization for even [bigger] guns for our large cruisers. Chack the build queue for availability.
+我们将牺牲装甲厚度和船舱分隔,以换取更大的火炮……
 
 
 #ACHIEVED_TECH_Siege_Guns
