@@ -1998,66 +1998,66 @@ $CIVADJ6 的荣誉要求战争继续!
 $PLAYER0,屁股上扎到刺了?好!转过身让我看看……
 不可能。我们正玩得尽兴。
 $PLAYER0,$CIVNAME5 不与野蛮人妥协。我们也不与……议和!
-“Only when $CIVNAME1 has bent the knee, and submitted entirely to $CIVNAME5, can this war end.”
-“The moment of our triumph is at hand, $PLAYER0.  Do you seriously expect us to toss it away?”
-“The future is in our hands, $PLAYER0, and it will remain so.  We cannot allow the world’s destiny to be dictated by thugs and slaves.”
-“There’s a great chariot race starting in a few minutes, $PLAYER0, so I have even less time than usual to waste with your pathetic entreaties.”
-“We would prefer not to have to lay waste to all the $CIVADJ2 cities, $PLAYER0, but doing so creates a warm and fulfilling sensation in me.  All will rest easier when $CIVNAME1 is just a few sentences in a book of history.”
-"It is with much joy that I must inform you that your terms have been rejected. Prepare the people of $CIVNAME1 for more death!"
-"There shall be no peace until all of your dogs of war have been laid to rest and the nations of the earth have forgotten the name of the pitiful $CIVADJ2 people. I am the Earth Shaker, and you are not as important!"
-"This silly little offer of peace is an obvious sign of the weakness of the $CIVNOUN3. You would do well to prepare your subjects for more death, for as certain as the Andes Mountains rise into the clouds, so too will you perish before my thundering."
-"It shall not be so. The war will continue and the earth will tremble in my wake!"
-"Losing your backbone for war, $PLAYER0? The legions of the $CIVNAME5 will not rest until the $CIVADJ2 people lay prostrate before them. My glorious and imperial roads will flow red with the blood of your dead."
-"A foolish request from a foolish leader. Instead, I think that we should let this war play itself out a bit more; I am winning, after all."
-"Ha! We laugh in your face!"
-"Not likely.  This war shall continue until WE wish it to end – not you!"
-"No! The brave jaguars of the $CIVNAME5 will not rest until the pitiful $CIVADJ2 people grovel beneath their fierce paws!"
-"Not a chance.  The slaughter and enslavement shall continue!"
-"No $CIVADJ6 leader in his right mind could agree to such a silly request.  My blood boils with the rage of the jaguar; the struggle shall continue!"
-"No.  This bloody struggle shall continue until I wish it to end.”
-
-
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ)
-; $AI3 = AI's name
-; $CIVNAME4 = AI's Civ
-; $CIVADJ5 = AI's people (ADJ)
-; $CIVADJ6 = AI's people (NOUN)
+没门!
+哈!您是失败者!没门,伙计!!
+我们不与一个行尸走肉之国的没落政权议和!
+绝无可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+您被禁止寻求和平,因为您太不值得关注!
+哈!您怎么胆敢打断我们向您的首都进军?
+$CIVADJ6 人民的怒火无法平息,直到正义得到伸张!
+您的请求被拒绝。走开。
+我狂怒的 $CIVADJ7 战士们不会停歇,直到您的文明被完全征服!
+绝无可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+没门!我们为什么要停手?这场战争太令人愉快了!
+绝无可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+不!战争必须继续!
+绝无可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+不!我们将把您所有的村庄烧成灰烬!
+$PLAYER0,您无法逃脱您的厄运!您那无力的人民将被碾碎!
+不! $CIVNAME5 不会与您议和!现在滚,在我把您撕成碎片之前!
+; $CIVADJ6 = AI 的人民(名词)
 #AIMUTUALPROTECTION
 #civ 1
 #power 1
 #mood 0
 #random 1
-"$PLAYER0, now is the time to work together for regional peace and security! Will you join us?"
-"I believe that $CIVNAME4 and $CIVNAME1 would benefit from the security of a mutual protection pact. Do you agree?"
-"Though $CIVNAME4 is mighty and $CIVNAME1 is weak and puny, we will graciously join you in a mutual protection pact."
-"It is a dangerous world, $PLAYER0, and we must watch out for each other. Will you sign a mutual protection pact with $CIVNAME4?"
-"Alliances bring peace and stability, $PLAYER0. Please consider $CIVNAME4's offer carefully."
-"$PLAYER0, I am feeling especially generous today. $CIVNAME4 will extend to your helpless people her protection - if you will sign this agreement."
-"Greetings to the Ruler of Mighty $CIVNAME1! Friends should look out for one-another - don't you agree? I hope you will sign this treaty with your good friends, the $CIVADJ6!"
-"The best way to ensure peace is to see to it that no one dares attack either of us. I believe that this agreement will do just that. What do you say?"
-"I, $AI3, feel some small amount of affection for your funny little culture. Sign this agreement and perhaps you can forestall your doom for some time."
-"If our two nations stand together, then we will be invincible! Will you sign this agreement with $CIVNAME4? I drafted it myself..."
-"Our two civilizations together represent the only hope for peace on this battered planet. Let us work together."
-"I believe that we can work together to bring order and the rule of law to this barbarous world. Will you sign a mutual protection pact with Mighty $CIVNAME4?"
-"Ho, friend $PLAYER0! You are surrounded by many nations who would gladly wipe you from the face of the planet! Let us work together and confound all of your foes!"
-"Let us admit it, $PLAYER0: we need each other! Sign this and let us move forward in peace and amity!"
-"$CIVNAME4 graciously extends our protection to $CIVNAME1. I suggest that you sign this agreement: you need it more than us!"
-"Ah, $PLAYER0! My advisors suggest that we engage in some kind of alliance together - I don't remember the details, but I've got the paperwork around here somewhere..."
-"Greetings! How are those $CIVADJ2 peasants of yours? Keeping them downtrodden, are you? Excellent! I have a suggestion that will benefit the both of us..."
-"If you wish to survive in this brutal world, $PLAYER0, you will accept this very generous offer from Mother $CIVNAME4."
-"$CIVNAME4 greets its good friend, $CIVNAME1! Shall we sign a mutual protection pact and confound our enemies?"
-"As an ancient $CIVADJ5 wise man once said, 'One is the loneliest number.' Let us work together, $PLAYER0!"
-"As a mother bear protects her cub from wolves, Glorious $CIVNAME4 will protect $CIVNAME1 from your enemies."
-"They say that a friend is a pearl beyond price, $PLAYER0. Sounds good to me. Will you sign this treaty with us?"
-"We $CIVADJ6 don't much like foreign entanglements, $PLAYER0, but sometimes they are necessary. Will $CIVNAME1 agree to a mutual protection pact?"
-"$CIVNAME4 has always had a soft spot for the little guy, $PLAYER0 - and they sure don't come much littler than you! Will you sign this pact with us?"
-"Let us live together in peace and harmony, $PLAYER0! We humbly offer you this treaty. Please accept!"
-"The world seeks to destroy both of us, $PLAYER0. We must band together or perish!"
-"We have no desire to see your small nation gobbled up by our stronger enemies, $PLAYER0. Will $CIVNAME1 join $CIVNAME4 in a defensive alliance?"
-"We should join together in mutual protection, $PLAYER0! Will you sign this treaty with peaceful $CIVNAME4?"
-"Blessed are the peacemakers, $PLAYER0! Let us sign a treaty together and end war on this world forever!"
+$PLAYER0,现在是携手合作、维护地区和平与安全的时候了!您愿意……
+我相信 $CIVNAME4 与 $CIVNAME1 会从共同防御条约的安全中获益……
+虽然 $CIVNAME4 强大而 $CIVNAME1 弱小卑微,我们仍将慷慨地……
+$PLAYER0,这是个危险的世界,我们必须彼此照应。您……
+$PLAYER0,联盟带来和平与稳定。请考虑 $CIVNAME4 的提议。
+$PLAYER0,我今天感到格外慷慨。$CIVNAME4 将向您的……
+致敬,强大 $CIVNAME1 的统治者!朋友应当互相照应……
+确保和平的最好办法,是确保没人敢攻击我们任何一方……
+我,$AI3,对您那有趣的小文化怀有一丝好感。签……
+如果我们两国站在一起,我们将战无不胜!您愿意签署这份……
+我们两个文明一起,代表着这片战火纷飞土地上的唯一和平希望……
+我相信我们可以携手为这片土地带来秩序与法治……
+嘿,朋友 $PLAYER0!您被许多乐于消灭您的国家所包围……
+让我们承认吧,$PLAYER0:我们需要彼此!签署这份,让我们向前……
+$CIVNAME4 慨然将我们的保护扩展到 $CIVNAME1。我建议您……
+啊,$PLAYER0!我的顾问建议我们一起建立某种联盟。$CIVNAME4 提议……
+致敬!您那些 $CIVADJ2 农民过得如何?保持他们受压迫的状态,……
+$PLAYER0,如果您想在这个残酷的世界中生存,您将接受这份非常……
+$CIVNAME4 向其好朋友 $CIVNAME1 致意!我们要签署共同防御条约吗?
+正如一位古老的 $CIVADJ5 智者曾说:『孤独是最大的数字。』让我们……
+正如母熊保护幼崽免受狼群伤害,光荣的 $CIVNAME4 将保护……
+$PLAYER0,他们说朋友是无价之宝。我听来不错。您会……
+$PLAYER0,我们 $CIVADJ6 不太喜欢外国纠葛,但有时它们……
+$PLAYER0,$CIVNAME4 一直对弱者怀有偏爱——而他们确实……
+$PLAYER0,让我们和睦共处!我们谦卑地向您提供这份条约……
+$PLAYER0,世界试图毁灭我们双方。我们必须联合,否则灭亡……
+我们不愿看到您的小国被我们更强大的敌人吞并……
+$PLAYER0,我们应在共同防御中团结起来!您愿意签署这份条约吗?
+$PLAYER0,使人和睦的人有福了!让我们签署一份条约,结束战……
 "You need $CIVNAME4's protection, $PLAYER0. I urge you to accept this offer."
 "$CIVNAME1 will not profit if $CIVNAME4 is consumed by a stronger foe. I urge you to sign this defensive alliance now."
 "Greetings, $PLAYER0! Let us stand together, side-by-side, in the name of peace!"
