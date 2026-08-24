@@ -508,31 +508,31 @@
 「我们与 $CIVNAME1 的和平既光荣又有利可图。让我们延长它!」
 「我,强大的 $AI3,向您伸出友谊之手,$PLAYER0。您现在不愿意续签我们的和平条约吗?」
 「$CIVADJ6 的友谊来之不易,$PLAYER0。不要浪费它。我敦促您现在就续签我们的和平协定。」
-"$PLAYER0. Let us sit down together in amity and smoke the pipe of peace. Will you not agree to extend our treaty?"
-"The $CIVADJ5 people graciously offer to extend our peace treaty with $CIVNAME1."
-"The $CIVADJ6 are righteous in war and just in peace. We offer your unfortunate civilization the opportunity to extend our treaty."
-"$PLAYER0, I, $AI3, Ruler of all $CIVNAME4, do hereby offer to extend our treaty of peace with your fine civilization."
-"For the good of the civilized world, we should renew our peace treaty."
-"There you are. I suppose you wish to extend our peace treaty, do you? Well, we are feeling PARTICULARLY merciful today, so why the heck not?"
-"Life is cheap to the $CIVADJ5 people, especially $CIVADJ2 lives. For your sake I trust you'll embrace our continuing peace."
-"This lonely world would only be more so were the $CIVADJ6 to eliminate the $CIVNAME1. Let us ensure we will continue to not hunt you like dogs."
-"Continue to play our lap dogs. You truly have no other choice."
-"$PLAYER0, our peace treaty is about to expire. It would please me if you were to renew this with us, as both of us have benefited greatly from it."
-"We have enjoyed the amicable terms of this treaty so far. However, it is about to expire. Do you wish to renew it?"
-"My advisors have warned me that this treaty is about to expire. While you clearly get the better end of the deal in this, we have decided to allow you the option of renewing it."
-"Be slow to develop faith in a friend, $PLAYER0. Renew this treaty so that we may both take our time."
-"It is time to renegotiate this pact that binds us, $PLAYER0. Have we not dealt with you and your people fairly?"
-"Our treaty has nearly expired. Do not find yourself late to the feast, $PLAYER0, or you risk not being served at all."
-"This treaty is about to expire. The $CIVADJ5 people have enjoyed amicable relations with $CIVNAME1 thus far, and it is my understanding that they would like to continue to do so. Shall we renew this?"
-"We feel that it is in our best interest to renew this sacred pact. Do you agree?"
-"Let us extend this treaty, $PLAYER0! May our peace last for a millennia."
-"Long life to you, $PLAYER0! The year-wheel indicates that this treaty is about to expire. Do you wish to renew this pact?"
-"Swear by this pact once again, $PLAYER0! I have no reason to quarrel with you."
-"Renew this treaty and enjoy... What? No, you do not have to sign with your own blood if you do not wish to. Pansy."
-"Those who keep their treaty when they make one, and demonstrate patience through tribulation and times of stress, such are they who are sincere, and such are those worthy to have their treaty renewed!"
-"Lo! It seems that you have maintained yourself within the bounds of this treaty. Thus, we reward you with the opportunity to renew it."
-"I extend my hand in friendship to you yet again. You simply can not afford to dare slapping it away."
-"$PLAYER0, our treaty is on the fringe of expiration. Does the thought of accompanying the $CIVADJ5 people in our quest for domination still appeal to you?"
+「$PLAYER0。让我们友好地坐在一起,共吸和平之烟斗。您不愿同意延长我们的条约吗?」
+「$CIVADJ5 人民慨然提出与 $CIVNAME1 延长和平条约。」
+「$CIVADJ6 在战争中正义,在和平中公正。我们给您那不幸的文明一个延长条约的机会。」
+「$PLAYER0,我,$AI3,全 $CIVNAME4 的统治者,特此提出与您那优秀的文明延长和平条约。」
+「为了文明世界的福祉,我们应当续签和平条约。」
+「您来了。我猜您是想延长我们的和平条约,对吧?好吧,我们今天觉得格外仁慈,何乐而不为呢?」
+「对 $CIVADJ5 人民来说,生命廉价,尤其是 $CIVADJ2 的命。为您着想,我相信您会乐于接受我们持续的和平。」
+「如果 $CIVADJ6 消灭了 $CIVNAME1,这个孤独的世界只会更加孤独。让我们确保继续不像猎狗一样追捕你们。」
+「继续当我们的哈巴狗吧。您实在别无选择。」
+「$PLAYER0,我们的和平条约即将到期。如果您愿意与我们续签,我会很高兴,因为我们双方都从中获益良多。」
+「到目前为止,我们很享受这份条约的友好条款。然而,它即将到期。您希望续签吗?」
+「我的顾问们提醒我,这份条约即将到期。虽然您显然在这笔交易中占了便宜,但我们还是决定给您一个续签的选择。」
+「$PLAYER0,对朋友建立信任要慢慢来。续签这份条约,让我们都能从容行事。」
+「$PLAYER0,是时候重新谈判这份约束我们的协定了。难道我们待您和您的人民不够公平吗?」
+「我们的条约即将到期。别迟到了才来赴宴,$PLAYER0,否则您可能根本吃不上。」
+「这份条约即将到期。$CIVADJ5 人民迄今一直乐于与 $CIVNAME1 保持友好关系,据我所知,他们希望继续保持。我们要续签吗?」
+「我们认为续签这份神圣的协定符合我们的最大利益。您同意吗?」
+「让我们延长这份条约,$PLAYER0!愿我们的和平延续千年。」
+「祝您长寿,$PLAYER0!年轮显示这份条约即将到期。您希望续签这份协定吗?」
+「再次以此为誓,$PLAYER0!我没有理由与您争吵。」
+「续签这份条约,然后享受……什么?不,如果您不愿意,不必用自己的血签名。胆小鬼。」
+「立约而守约者,历经磨难与艰辛而显忍耐者,方为真诚之人,方配得上续签其条约!」
+「看哪!看来您一直遵守了这份条约的界限。因此,我们以续签的机会奖励您。」
+「我再次向您伸出友谊之手。您实在承受不起掴开它的代价。」
+「$PLAYER0,我们的条约濒临到期。陪伴 $CIVADJ5 人民追求霸业的念头,还吸引着您吗?」
 "We would prefer to extend this pact, $PLAYER0, but be warned, we might not pursue this deal again later if you refuse."
 "Renew this pact, $PLAYER0. We both know that you have no other choice."
 "$PLAYER0. This treaty has almost expired. Renew it so that the $CIVADJ5 people may continue to view you and the $CIVADJ2 people as friends."
