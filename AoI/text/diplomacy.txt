@@ -4451,60 +4451,60 @@ $CIVNAME4 珍惜它所有的朋友——甚至像您这样渺小的。
 #power 0
 #mood 1
 #random 18
-"Is there anything more?"
-"You were saying?"
-"Take your time..."
-"I beg your pardon?"
-"What?"
-"I don't understand."
-"I beg your pardon?"
-"Please continue."
-"Do you want to discuss anything else?"
-"Go on..."
-"Please go on."
-"Go ahead."
-"Is that all?"
-"I beg your pardon?"
-"You were saying?"
-"Sorry?"
-"Please go on."
-"What?"
-"I haven't got all day, you know."
-"I'm a busy ruler. Please get on with it."
-"I haven't got all day..."
-"Umm, right..."
-"Huh?"
-"Yeah, sure, whatever..."
-"What?"
-"Huh?"
-"Moving right along..."
-"Change your mind?"
-"Pardon me?"
-"Could you please hurry this up?"
-"Something on your mind?"
-"Go ahead..."
-"What are you talking about?"
-"What was that all about?"
-"Get on with it, please."
-"I haven't got all day..."
-"Are you deliberately testing my patience?"
-"Please don't waste my time."
-"Quit stalling!"
-"Stop that!"
-"What are you doing?"
-"Could you hurry this up?"
-"Why are you wasting my time like this?"
-"Moving right along..."
-"I grow tired of your games."
-"Don't waffle on the issue."
-"What are you trying to tell me?"
-"Don't toy with me."
-"I don't have time for this."
-"Three words: increase your medication..."
-"Stop fooling around."
-"Hurry up, will you?"
-"Get on with it!"
-"Are you quite finished yet?"
+还有别的事吗?
+您说什么?
+慢慢来……
+您说什么?
+什么?
+我不懂。
+您说什么?
+请继续。
+您想讨论其他事吗?
+继续……
+请继续。
+请说。
+就这些吗?
+您说什么?
+您说什么?
+抱歉?
+请继续。
+什么?
+您知道,我没有一整天。
+我是一位忙碌的统治者。请快点。
+我没有一整天……
+呃,好的……
+嗯?
+是啊,当然,随你……
+什么?
+嗯?
+继续……
+改变主意了?
+请再说一遍?
+您能快点吗?
+有什么心事?
+请说……
+您在说什么?
+那到底是怎么回事?
+请快点。
+我没有一整天……
+您在故意试探我的耐心吗?
+请别浪费我的时间。
+别拖延!
+住手!
+您在干什么?
+您能快点吗?
+您为何如此浪费我的时间?
+继续……
+我对您的游戏感到厌烦。
+别在这个问题上含糊其辞。
+您想告诉我什么?
+别戏弄我。
+我没时间理会这些。
+三个字:加大您的药量……
+别再胡闹了。
+快点,好吗?
+继续!
+您说完了吗?
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
