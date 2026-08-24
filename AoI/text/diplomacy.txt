@@ -14,7 +14,7 @@
 「吾,$AI0,$CIVNAME1 之主,世界之奇观,向您致意。」
 「致敬。吾 $AI0 向您致意。」
 「吾乃 $AI0,智慧仁慈之 $CIVADJ3 一员。」
-「伟大的 $CIVNAME1 及其卓越的人民向您致意。吾,$AI0,愿与所有邻国和平相处——哪怕是您这微不足道的文化。」
+「伟大的 $CIVNAME1 及其卓越的人民向您致意。吾,$AI0,愿与所有邻国和平相处————哪怕是您这微不足道的文化。」
 「致敬！吾乃 $AI0,代表聪明的 $CIVADJ2 人民发言。」
 「致敬！吾乃 $CIVADJ3 的 $AI0。」
 「光荣的 $CIVADJ2 文明 $AI0 向您致意。他隐约知晓您挣扎的人民,并将赐予他们和平」
@@ -36,16 +36,14 @@
 「万岁！吾,$AI0,狮族之长,巴力之喜,迦太基之英雄,罗马之鞭,伫立于您面前！」
 「朋友从远方汇聚,$CIVADJ2 人民欢腾！吾,$AI0,向您致意！」
 「致敬并问候！吾,$AI0,强大 $CIVNAME1 的统治者,对您的土地和人民知之甚少……但我始终乐于学习。」
-「看啊,正是吾——$AI0——来自伟大 $CIVADJ3 的土地。公平对待我和我的子民,我将使您免受我强大刀锋之痛。」
+「看啊,正是吾————$AI0————来自伟大 $CIVADJ3 的土地。公平对待我和我的子民,我将使您免受我强大刀锋之痛。」
 「终于相见,不胜欢喜。吾,$CIVADJ3 的 $AI0,希望我们的关系繁荣昌盛。」
 「以 $AI0,$CIVNAME1 摄政之名,吾以友人之礼向您致意。我们的人民应当和平共处,还是您想先尝尝 $CIVADJ2 刀锋的滋味？」
-「吾乃 $AI0,奥兰治家族之首,坚毅 $CIVADJ3 的领袖。我听说过您的文明,但——请——再多告诉我一些。」
+「吾乃 $AI0,奥兰治家族之首,坚毅 $CIVADJ3 的领袖。我听说过您的文明,但————请————再多告诉我一些。」
 「吾,$AI0,被选中承担保护骄傲的 $CIVADJ2 人民的重任。您会与我们并肩,站在文明与强者的一边,还是与无数野蛮人一同逃跑,我们必须时刻提防?」
 「致敬！吾,$AI0,强大 $CIVNAME1 的统治者,对您的土地和人民知之甚少……但我始终乐于学习新事物。」
 「看那 $AI0 的本土威严;吾,来自玛雅贵族之地,以淡水为您拂去尘埃,以美洲豹皮致敬。若公平相待,我将免您承受我强大牙齿之痛。」
 
-; $GIVE0 = AI 的贸易提议。
-; $GET1 = AI 向玩家索取的。
 ; $GIVE0 = AI 的贸易提议。
 ; $GET1 = AI 向玩家索取的。
 ; $PLAYER2 = 玩家的名称。
@@ -54,15 +52,15 @@
 ; $CIVNAME5 = AI 的文明
 ; $CIVADJ6 = AI 的人民(形容词)
 ; $CIVADJ7 = AI 的人民(名词)
+#AIFIRSTDEAL
+#civ 1
 #power 0
 #mood 0
 #random 1
-"I, $AI4, of Glorious and Mighty $CIVNAME5, greet you and wish you well. Will you trade with us?"
-"Greetings. I am $AI4, of the Ancient and Wise $CIVADJ7. As a sign of friendship between $CIVNAME5 and $CIVNAME3, I offer you $GIVE0 in exchange for $GET1."
 「吾,$AI4,光荣伟大的 $CIVNAME5,向您致意并祝安好。您愿意与我们贸易吗？」
 「致敬。吾乃 $AI4,古老智慧的 $CIVADJ7。作为 $CIVNAME5 与 $CIVNAME3 友谊的象征,吾愿以 $GIVE0 交换 $GET1。」
 「吾乃 $AI4,强大的 $CIVADJ7。吾见您这原始文明缺乏许多知识与智慧。同意这笔交易,让我们共同繁荣。」
-「伟大的 $CIVNAME5 向您致意。吾,$AI4,愿与所有邻国和平相处——哪怕是您这微不足道的文化。因此,我们希望您接受这笔交易,与我们携手前进。」
+「伟大的 $CIVNAME5 向您致意。吾,$AI4,愿与所有邻国和平相处————哪怕是您这微不足道的文化。因此,我们希望您接受这笔交易,与我们携手前进。」
 「致敬！吾乃 $AI4,代表聪明勤劳的 $CIVADJ6 人民发言。请以世界和平之名接受这笔协议。」
 「致敬！吾乃 $CIVADJ7 的 $AI4。我们向您提出这笔交易。作为回报,我们向您伸出友谊之手。」
 「光荣的 $CIVNAME5 的 $AI4 向您致意。他隐约知晓您挣扎的人民,若您愿合作,将赐予他们援助与和平。您愿意接受吗？」
@@ -74,22 +72,22 @@
 「$CIVADJ7 的 $AI4 已注意到您这可爱的小文明。为我们文化间的友好关系,吾向您提出这笔贸易。」
 「$AI4,伟大的 $CIVADJ7,在和平与荣耀中向您致意。您愿意与我们贸易吗？」
 「吾乃伟大的 $AI4。$CIVADJ6 人民是光荣的。公平对待我们,我们便能和平共处。请接受这笔交易,作为未来友谊的象征。」
-「吾乃 $CIVADJ7 的 $AI4。我们给您一个选择:和平与友谊——抑或血汗苦泪。请接受以下交易,作为您对我人民友好意图的标志。」
+「吾乃 $CIVADJ7 的 $AI4。我们给您一个选择:和平与友谊————抑或血汗苦泪。请接受以下交易,作为您对我人民友好意图的标志。」
 「您的人民继续令吾感兴趣。$AI4,$CIVNAME5 之父,提出一笔交易。谨慎选择您的答案。」
 「够了,$PLAYER2,别再喋喋不休。让我们谈正事吧。」
 「宴前必先饱腹,$PLAYER2。若空腹赴宴,席间无暇发言。」
 「$PLAYER2,吾愿向您提出以下提议,望其能成为我们文化长期关系的种子。」
 「依德鲁伊长老之议,吾向您进以柔言与这笔交易,$PLAYER2。」
 $PLAYER2,请以 $CIVADJ6 人民的名义接受这笔微薄交易,让我们的文明共存。
-很荣幸,$AI4,$CIVNAME5 谦卑地向您提出这笔丰厚交易——只有伟大 $CIVADJ7 的领袖才能办到。
+很荣幸,$AI4,$CIVNAME5 谦卑地向您提出这笔丰厚交易————只有伟大 $CIVADJ7 的领袖才能办到。
 $PLAYER2,请考虑此诚实提议,它已获伟大的风暴之神 Kumarbis(众神之父)的祝福。
-$PLAYER2,让我们以互赠礼物开始丰硕的关系。请接受此提议——除非您想……
+$PLAYER2,让我们以互赠礼物开始丰硕的关系。请接受此提议————除非您想……
 作为友谊的象征,$PLAYER2,仁慈的 $CIVADJ6 人民愿意以 $GIVE0 交换 $GET1。
 $CIVADJ7 人民喜欢以物易物,$PLAYER2。因此吾提议您给予我们 $GET1。作为回报,吾将……
 「我感到我们都能通过交换贵重货物而更加强大。您愿意帮助您的帝国成长,还是……
-很荣幸,$AI4,$CIVNAME5,提供这笔丰厚交易——只有微不足道的灵魂才会拒绝……
+很荣幸,$AI4,$CIVNAME5,提供这笔丰厚交易————只有微不足道的灵魂才会拒绝……
 $PLAYER2,请考虑此正义提议,它已获我的祭司祝福。请考虑给予我们 $GET1。作为交换……
-
+"It is with great honor that I, $AI4 of the $CIVNAME5, offer you this generous deal – one that only an insignificant person could refuse. Are you that insignificant person?"
 ; $PLAYER0 = 玩家的名称
 ; $CIVNAME1 = 玩家的文明
 ; $CIVADJ2 = 玩家的人民(形容词)
@@ -99,11 +97,11 @@ $PLAYER2,请考虑此正义提议,它已获我的祭司祝福。请考虑给予我们 $GET1。作为交换……
 ; $CIVNAME6 = AI 的文明
 ; $CIVADJ7 = AI 的人民(形容词)
 ; $CIVADJ8 = AI 的人民(名词)
+; $CIVADJ7 = AI's people (ADJ)
+; $CIVADJ8 = AI's people (NOUN)
 #AIDEMANDTRIBUTE
 #civ 1
 #power 0
-#mood 0
-#random 3
 「Hola,同志！$CIVNAME6 需要您的援助！请给予我们 $GET3,这样我们的友谊才能……
 $PLAYER0,这是交易老兄:$CIVNAME6 比您优越,您最好向我们致敬。给我们……
 $PLAYER0,您那小文明确实不错。若有什么不好的事发生在它身上,将是……
@@ -117,7 +115,7 @@ $CIVNAME6 的代表要求贡品。这没什么好商量的。
 $PLAYER0,您愿意志愿捐献小额以促进世界和平吗？
 $CIVNAME6 要求从像您这样可悲的民族国家收取贡品。服从,否则将被称作……
 $CIVADJ7 人民已忍受您的侮辱够久了！支付我们以下,否则我们对您采取中世纪手段……
-别让愚蠢的骄傲导致您人民的灭亡,$PLAYER0。交出来——否则我把您的国家……
+别让愚蠢的骄傲导致您人民的灭亡,$PLAYER0。交出来————否则我把您的国家……
 强大的 $CIVNAME6 要求您以这一小份尊重来承认她的优越！
 母亲 $CIVNAME6 要求您给予一份友谊的象征。否则您是否更希望我们将 $CIVNAME1 从……
 若您希望您那可悲的民族生存,$PLAYER0,您最好服从我们的要求！
@@ -136,9 +134,9 @@ $CIVNAME6 的荣耀要求我们请您给予小额捐款。
 $CIVNAME6 要求您给予以下贡品。我们的 $UNIT4 正等您回复。
 和平与博爱需要牺牲,$PLAYER0。从您开始。
 为 $CIVNAME6 献上这些礼物,我们将容忍您的存在稍长一段时间。
-须知 $CIVNAME6 作为智慧的朋友和强大的保护者站在 $CIVNAME1 一边。现在——关于我们的费用……
+须知 $CIVNAME6 作为智慧的朋友和强大的保护者站在 $CIVNAME1 一边。现在————关于我们的费用……
 须知 $CIVNAME6 对那些表现出适当尊重者总是仁慈的。建议……
-一份小礼物——比如说,$GET3——献给强大的 $AI5 将确保您那微不足道文明的生存。
+一份小礼物————比如说,$GET3————献给强大的 $AI5 将确保您那微不足道文明的生存。
 $PLAYER0,我向您提供一笔一次性交易。给我们想要的,我们就不摧毁您。
 混蛋！向我们交贡品或承受我们的愤怒！
 $PLAYER0,$CIVADJ7 $UNIT4 渴望您的鲜血。给我们想要的或灭亡！
@@ -150,7 +148,7 @@ $PLAYER0,$CIVADJ7 $UNIT4 渴望您的鲜血。给我们想要的或灭亡！
 坦白说,赤裸的贪婪是阻止我们摧毁您那微不足道文明的唯一因素。支付……
 您因 $CIVADJ8 允许而存在。向我们交贡品！
 $PLAYER0,我希望您感谢我们没有摧毁您的克制。您不觉得为了您的安全……
-$PLAYER0,一份小礼物——比如说,$GET3——将确保您那微不足道文明的生存。
+$PLAYER0,一份小礼物————比如说,$GET3————将确保您那微不足道文明的生存。
 面对现实,$PLAYER0:$CIVNAME6 比您优越。是时候付账了。给我们 $GET3。
 兄弟在重要时刻互赠礼物是公平的。现在就是 $CIVADJ7 的重要时刻……
 $AI5,$CIVNAME2 人民使吾的访问成为殊荣。让我们纪念这一……
@@ -200,19 +198,18 @@ $PLAYER0,给我们 $GET3,否则我们的军队将给您开个新洞。
 $PLAYER0,赠予我 $GET3,我将向伟大的美洲豹祈祷,让 $CIVADJ2 免受其獠牙之害……
 $PLAYER0,赠予 $CIVADJ6 人民 $GET3,我将阻止我的标枪投掷者释放他们的……
 美洲豹已向我,$AI5,$CIVADJ8 伟大的统治者传话,他坚持现在……
-
 ; $PLAYER0 = 玩家的名称
 ; $AI1 = AI 的名称
 ; $CIVNAME2 = AI 的文明
 ; $CIVADJ3 = AI 的人民(形容词)
 ; $CIVADJ4 = AI 的人民(名词)
-#AIACCEPTTRIBUTE
+#AIACCEPTTRIBUTE 
 #civ 1
 #power 0
 #mood 0
 #random 3
 $CIVNAME2 仁慈地接受您的「礼物」,$PLAYER0。
-很高兴看到您知道自己在世界中的位置——在强大 $CIVNAME2 的脚下！
+很高兴看到您知道自己在世界中的位置————在强大 $CIVNAME2 的脚下！
 您做出了明智的选择,$PLAYER0。
 您比看起来更聪明。您为您的文明省去了许多不快。
 您不像看起来那么愚蠢。您的人民很幸运,有您这样更有头脑的领袖……
@@ -221,14 +218,14 @@ $CIVNAME2 感谢您。下次别让我们来问……
 继续努力,$PLAYER0,也许有天我们能平起平坐。
 $CIVNAME2 感谢您的礼物;我们将推迟您不可避免的毁灭。
 $CIVNAME2 感谢您的慷慨奉献。我向您告别。
-您做出了明智的选择,$PLAYER0。您的人民应该心怀感激——尽管更穷了。
+您做出了明智的选择,$PLAYER0。您的人民应该心怀感激————尽管更穷了。
 太好了。我马上召回我们强大的军队！
 明智的选择:显然您知道如何回应来自您上级的最后通牒。
 您是个出色的舔靴者,$PLAYER0。继续努力！
 我期待未来有更多礼物。愿我们人民之间的友谊永远长存。
 嗯,真好！$CIVNAME2 感谢您！您可以溜走了。再见！
 我非常高兴,$PLAYER0。我真不喜欢战争,不是吗？
-很好。您已确保您人民的生存——暂时。
+很好。您已确保您人民的生存————暂时。
 您做出了明智的选择,$PLAYER0。您得到我们的感谢。
 很高兴看到一个未受教化的野蛮人也有智慧。
 我们会记住您的慷慨,$PLAYER0。您现在可以走了。
@@ -283,7 +280,7 @@ $CIVADJ4 接受您的贡品。您拯救了您的人民。
 您给我面子,因此,活得稍久一点。
 谢谢。我相信您的礼物将暂时平息 $CIVADJ3 人民的脾气。
 非常明智之举,$PLAYER0！您将被饶恕。
-您用慷慨的礼物向我的人民致敬,真是非常明智且务实——不会被很快遗忘。
+您用慷慨的礼物向我的人民致敬,真是非常明智且务实————不会被很快遗忘。
 您的贡品已被接受,您的忠诚已被适当记录。
 您慷慨的贡品深得强大 $CIVADJ3 人民的赞赏。不必要的流血……
 由于您的慷慨,$CIVNAME2 的战士们收起了武器。
@@ -297,7 +294,7 @@ $CIVADJ4 接受您的贡品。您拯救了您的人民。
 $PLAYER0,您明智地认识到 $CIVADJ3 武器的优越。
 $CIVNAME2 人民感谢您。
 谢谢您,$PLAYER0。这里,请接受这份美丽的郁金香花束作为……
-从来没人说 $PLAYER0 没有心——即使您可能确实没有……
+从来没人说 $PLAYER0 没有心————即使您可能确实没有……
 「$CIVNAME2 接受您的贡品。请放心它将被用于推进文明的事业……
 「通过向我们提供这笔贡品,$PLAYER0,您站在了令人敬畏的 $CIVNAME2 一边……
 「您表现得明智,$PLAYER0。跪下总是比被跪下少痛苦。」
@@ -307,8 +304,6 @@ $CIVNAME2 人民感谢您。
 由于您的慷慨,$CIVNAME2 的战士们收起了标枪。
 您的贡品到达是一份受欢迎的礼物,但也是一份失望,因为我的某些战士……
 「我很高兴您遵守了我公正的要求,$PLAYER0。您不住在……也很好。
-
-
 ; $PLAYER0 = 玩家的名称
 ; $CIVNAME1 = 玩家的文明
 ; $CIVADJ2 = 玩家的人民(形容词)
@@ -317,11 +312,11 @@ $CIVNAME2 人民感谢您。
 ; $CIVNAME5 = AI 的文明
 ; $CIVADJ6 = AI 的人民(形容词)
 ; $CIVADJ7 = AI 的人民(名词)
-#AIBLUFFISCALLED
-#civ 1
-#power 0
-#mood 0
-#random 3
+; $CIVNOUN3 = Player's people (NOUN)
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 「很好。那么我们就让您去思考未来,可能是一个没有 $CIVNAME5 支持的未来……
 您在引诱我们展示优越的军事实力。建议您仔细想想谁……
 我明白了。啊嗯。嗯,如果不是 $CIVNAME5 的政治氛围,我们本会……
@@ -345,15 +340,15 @@ $PLAYER0,我对您很伤心失望。我以为我们是朋友！
 当然！我们只是在开玩笑！哈哈！有趣的笑话,呃？
 看来我低估了您,$PLAYER0。很好。我们将暂时放下此事……
 $PLAYER0,这真不友好。我对您很失望。您很幸运我们是个热爱和平的……
-可恶！我们的军队将开进您的城市——呃,只要我们有空……
+可恶！我们的军队将开进您的城市————呃,只要我们有空……
 啊哈。好吧。您的无礼已被注意。我们将记住,下次。
 那么！您拒绝我们非常合理的要求？我们会记住的,下次您想要什么时……
 野蛮人真难对付。好吧,我们将让您那可悲的文明暂时存活……
-$CIVADJ6 人民欣赏他人的勇气——甚至是自杀式的勇气。我们将克制不……
+$CIVADJ6 人民欣赏他人的勇气————甚至是自杀式的勇气。我们将克制不……
 您拒绝来自您伟大朋友 $CIVNAME5 的非常合理的要求吗？多么失望。您……
-无法与您合理地打交道！啊——在我们忘记自己并做出某些……之前走吧
+无法与您合理地打交道！啊————在我们忘记自己并做出某些……之前走吧
 所以您拒绝为和平事业做贡献,呃？多么失望。我希望您不要继续……
-我会把您的文明碾成尘埃——呃,如果我不是这么热爱和平的人的话。
+我会把您的文明碾成尘埃————呃,如果我不是这么热爱和平的人的话。
 尽管我们为您做了这么多,您还是拒绝我们非常合理的要求？我们会记住这……
 什么？您拒绝我们的小要求？这种无礼无法容忍！您就等着吧,看？有一天……
 您有胆量。我喜欢那样。所以这次我不毁灭您。但下次我可能不那么仁慈……
@@ -418,23 +413,20 @@ $PLAYER0,您是个勇敢但愚蠢的傻瓜,竟敢忽视我的要求。我的战争委员会很快将……
 「我极想带您看看强大 $CIVADJ6 战争机器的美洲豹视角。但……
 幸运的是,无敌的 $CIVADJ6 军队正忙于他处,否则 $CIVADJ7 的末日……
 「$PLAYER0,一些免费建议:不要忽视美洲豹和 $CIVADJ6 人民的要求……
-
-
-
-
-
-
-
+"What?! You spurn my generosity? I, $AI4 of the mighty $CIVADJ7 empire, will not soon forget this rude rebuke. The spires of the Andes Mountains will soon echo with the death howls of your people."
+"$PLAYER0, you are a brave, but foolish, fool to ignore my demand. My war council will soon convene to decide the fate of your pitiful lands and people."
+"I’m sorely tempted to give you a jaguar’s view of the mighty $CIVADJ6 war machine.  But it will have to wait, I’m afraid, as I have other matters to attend to at this moment. But please stay and enjoy our celebration of life… the bloodletting is about to begin."
+"It is fortunate that the invincible $CIVADJ6 army is hotly engaged elsewhere, or the doom of the $CIVNOUN3 would be at hand."
+"Some free advice for you, $PLAYER0: Do not ignore the demands of the jaguar and the $CIVADJ6 people, or the price will be the enslavement of many innocent $CIVADJ2 people."
 ; $PLAYER0 = 玩家的名称
 ; $CIVNAME1 = 玩家的文明
 ; $CIVADJ2 = 玩家的人民(形容词)
 ; $LEADER3 = AI 的领袖
 ; $CIVNAME4 = AI 的文明
-#AIRENEGOTIATE
-#civ 0
-#power 0
-#mood 1
-#random 6
+
+
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
 朋友 $PLAYER0,这协议即将到期。我们相信其效用已尽。希望您……
 $PLAYER0,这笔交易即将结束。虽然我们乐于与您交易,但我认为……
 这协议即将到期,$PLAYER0。$CIVNAME4 向您致敬,因为您是公平的贸易伙伴。可惜……
@@ -453,7 +445,6 @@ $CIVNAME4 与 $CIVNAME1 之间的安排即将结束。我看不出我们为什么要……
 这笔交易即将结束,谢天谢地。$CIVNAME4 不再想参与。
 这笔交易结束了。甚至不要考虑延长它。
 此安排已结束,我们不打算延长它。接受吧。
-
 ; $PLAYER0 = 玩家的名称
 ; $CIVNAME1 = 玩家的文明
 ; $CIVADJ2 = 玩家的人民(形容词)
@@ -461,11 +452,11 @@ $CIVNAME4 与 $CIVNAME1 之间的安排即将结束。我看不出我们为什么要……
 ; $CIVNAME4 = AI 的文明
 ; $CIVADJ5 = AI 的人民(形容词)
 ; $CIVADJ6 = AI 的人民(名词)
-#AIRENEGOTIATEPEACE
-#civ 1
-#power 1
-#mood 0
-#random 1
+"This arrangement is over, and we aren't going to extend it. Deal with it."
+
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
 $PLAYER0,我们的条约即将到期。您不认为我们应重续承诺吗……
 为了世界的福祉,我们应重续条约。不要说 $CIVADJ6 破坏了……
 $PLAYER0,我们的和平条约即将到期。为了世界和平,如果您愿意,我们将延长……
@@ -492,7 +483,7 @@ $CIVADJ5 人民希望延长我们的和平条约,$PLAYER0。我希望伟大的 $CIVADJ2 人民……
 冲突对生意不利,$PLAYER0,不是吗？让我们重续和平条约。
 我们的和平条约即将到期,$PLAYER0。$CIVADJ5 人民若我们不延长会很悲伤……
 和平胜过战争。$PLAYER0,让我们重续 $CIVNAME4 与 $CIVNAME1 之间的条约！
-不要说 $CIVNAME4 是第一个破坏和平的——即使我们能摧毁您……
+不要说 $CIVNAME4 是第一个破坏和平的————即使我们能摧毁您……
 承蒙上帝恩典,我们之间的和平得以维持。$CIVADJ5 人民愿延长条约……
 缔造和平者有福了,$PLAYER0。您不愿同意延长我们的条约吗？
 $CIVNAME4 一直很享受我们之间的和平,$PLAYER0。为了您的最大利益,同意……
@@ -562,7 +553,6 @@ $CIVNAME2 人民,$PLAYER0。我……以您悲伤帝国的危难忽略我强力的友谊之手。
 我们的相互和平条约很好地服务了我们两国。让我们保持和平,$PLAYER0,因……
 $CIVNAME4 的标枪战士渴望更多奴隶。他们应在您的土地寻找,还是……
 我们应重续和平条约,还是我应允许我骄傲的标枪战士尝尝……的味道？
-
 ; $PLAYER0 = 玩家的名称
 ; $CIVNAME1 = 玩家的文明
 ; $CIVADJ2 = 玩家的人民(形容词)
@@ -571,15 +561,15 @@ $CIVNAME4 的标枪战士渴望更多奴隶。他们应在您的土地寻找,还是……
 ; $CIVNAME5 = AI 的文明
 ; $CIVADJ6 = AI 的人民(形容词)
 ; $CIVADJ7 = AI 的人民(名词)
-#AIBORDERWARNING
-#civ 1
-#power 0
-#mood 1
-#random 1
+"Shall we renew our Peace Treaty, or should I allow my proud javelin warriors the taste of your blood, $PLAYER0?"
+
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
 $PLAYER0,您的部队已被发现位于 $CITY3 附近的 $CIVADJ6 领土内。这是……
 $PLAYER0,$CIVADJ2 部队位于 $CITY3 附近的 $CIVADJ6 领土。我们不会容忍如此……
 您在 $CITY3 附近的部队是您公然无视 $CIVADJ6 主权的又一例证……
-问候,$PLAYER0。看起来您的一些部队——我相信是无意地——
+问候,$PLAYER0。看起来您的一些部队————我相信是无意地————
 $PLAYER0,您在 $CITY3 附近跌跌撞撞的部队正在偷车轮盖并抚摸我们的女性……
 $CIVNAME1 是否寻求与强大 $CIVNAME5 战争？$CITY3 附近的 $CIVADJ2 部队似乎……
 嗬,$PLAYER0！$CITY3 附近的 $CIVADJ2 部队不受欢迎。请在我……之前将其撤走
@@ -656,7 +646,7 @@ $PLAYER0,穿着 $CIVADJ2 制服的鲁莽部队威胁 $CIVADJ6 城市 $CITY3……
 招惹 $CIVADJ7,不是吗？从 $CITY3 附近召回您那可怜的乌合之众……
 非常令人不安,$PLAYER0,确实非常令人不安。请允许我提请您注意……
 擅闯 $CIVNAME5 圣地是重大罪行,$PLAYER0。请……
-命令您 $CITY3 附近的部队离开——否则我将被迫让我的……
+命令您 $CITY3 附近的部队离开————否则我将被迫让我的……
 $PLAYER0,$CITY3 附近 $CIVADJ2 部队的存在正在打扰……
 $PLAYER0,您或许不知道,$CIVADJ2 部队已误入 $CIVADJ6 主权土地……
 我们是否必须再次使用臭鱼来掩盖您 $CIVADJ2 「战士」的恶臭……
@@ -672,19 +662,16 @@ $CIVNAME1 的恶臭在美丽的 $CIVADJ6 城市 $CITY3 周围越来越浓……
 $PLAYER0,我注意到您一些部队正接近 $CIVADJ6 城市……
 $PLAYER0,穿着 $CIVADJ2 制服的鲁莽部队威胁 $CIVADJ6 城市……
 招惹美洲豹,不是吗？从 $CITY3 附近召回您那可怜的灾难……
-
 ; $PLAYER0 = 玩家的名称
 ; $CIVNAME1 = AI 的文明
 ; $CIVADJ2 = AI 的人民(形容词)
-#AIBORDERWAR
-#civ 0
-#power 0
-#mood 1
-#random 1
+“Your barbaric encroachments will not be tolerated an instant longer, $PLAYER0.  Retreat from $CIVADJ6 territory immediately or blood will spill.”
+"My dear $PLAYER0, it seems that some of your troops have strayed a bit too far from their home. It would be wise of you to remove them from the vicinity of $CITY3, lest they be mistaken for Llamas and culled for meat."
+"It is enough that I, Earth Shaker, $AI4 of the $CIVNAME5, must suffer the folly of my own generals. Now, it seems, unwise $CIVADJ2 troops have strayed too close to $CITY3. Recall them – or else they will be pummeled to meal under the mighty feet of our scouts!"
+"The foul odor of your loose rogues has begun to filter through the streets of $CITY3. Remove them forthwith or their blood will flow in our gutters."
 嘿混蛋,您知道您的部队进入 $CIVADJ2 领土构成……
 我的情报部门已建议我,您的部队在我们的领土内。这显然是一种……
 您在跟我开玩笑吗？！知道您那「黑鬼」的部队在我们的领土内构成……
-
 ; $PLAYER0 = 玩家的名称
 ; $CIVNAME1 = 玩家的文明
 ; $CIVADJ2 = 玩家的人民(形容词)
@@ -693,11 +680,11 @@ $PLAYER0,穿着 $CIVADJ2 制服的鲁莽部队威胁 $CIVADJ6 城市……
 ; $CIVNAME5 = AI 的文明
 ; $CIVADJ6 = AI 的人民(形容词)
 ; $CIVADJ7 = AI 的人民(名词)
-#AIDONTTEST
-#civ 1
-#power 0
-#mood 1
 #random 1
+"Hey shitface, you aware that your movement of troops into $CIVADJ2 territory constitutes a declaration of war against $CIVNAME1, don't you? You have four weeks to remove your bush league army from our soil. Failure to comply will result in hostilities"
+"My intelegensia has advised me that your troops are in our territory. This is clearly a declaration of war against $CIVNAME1. Remove them at once or our mighty army will smash your forces!"
+"Are you #@!*-ing kidding me?! Know that your 'cracka-ass' troops in our territory constitutes a declaration of war against $CIVNAME1! Be guided accordingly."
+
 我们相信您会按承诺行事。请确保您的将军们今后更小心……
 很好。撤回他们,我们将忽略此次违规。但不要再让它发生……
 我们将忽视此次入侵,因为我们将其归因于愚蠢而非狡猾……
@@ -717,7 +704,7 @@ $CIVADJ6 人民将来不会如此宽容！
 很好。但我们的耐心正在消失:未来不要再这样试探我们！
 我们暂时接受您那可怜的道歉。现在走吧！
 $CIVNAME5 谦卑地感谢您,$PLAYER0。
-很好。我们将暂时忽略此次侮辱——暂时！
+很好。我们将暂时忽略此次侮辱————暂时！
 确保您做到了。否则您将承受后果！
 当然。我完全理解。感谢您如此迅速地解决此事件……
 我建议未来不要再入侵,$PLAYER0。我们只能被推到这么远！
@@ -773,8 +760,8 @@ $PLAYER0,不要试探为恶者所设的后果。我非常珍视您的友谊……
 我国人民很高兴 $CIVNAME1 的部队能够找到自己的方式离开我们的土地……
 在强大 $CIVADJ6 军团到来之前将您的乌合之众从我们的土地上撤走是明智的决定……
 走开,走开！下次您的战争之狗污染我们的土地时,我,$AI4……
-很好——离开。不要以这种方式再次试探 $CIVNAME6 人民的友谊……
-我们将让您的部队和平离开——这次。$PLAYER0,明智之举是不再试探……
+很好————离开。不要以这种方式再次试探 $CIVNAME6 人民的友谊……
+我们将让您的部队和平离开————这次。$PLAYER0,明智之举是不再试探……
 通过迅速转身,$CIVADJ6 万神之父 Kumarbis 的愤怒将……
 感谢您确保您部队的迅速离开,$PLAYER0。我相信这一定是……
 $CIVNAME5 乐于听到您的部队将离开。请不要再擅闯我们的……
@@ -786,14 +773,27 @@ $PLAYER0,您的部队将离开我的主权土地,很好。许多 $CIVADJ2 生命……
 $PLAYER0,他们的离开是好事,因为我们很快就对无礼和幽默感到厌倦……
 $PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现……
 「我感谢您对此事的迅速和纪律严明的关注,$PLAYER0。」
-「我相信您理解 $CIVADJ6 帝国不能容忍如此入侵。巴——我……
+「我相信您理解 $CIVADJ6 帝国不能容忍如此入侵。巴————我……
 「我的将军们恳求我释放强大 $CIVADJ6 军队对抗 $CIVNOUN3。如果您继续……
 我国人民很高兴您 $CIVADJ6 部队将找到自己的方式离开我们的土地。不要……
 在强大 $CIVADJ6 军团到来之前将您的乌合之众从我们的土地上撤走是明智的决定……
 走开,走开！下次您的战争之狗污染我们的山脉时,我,$AI4……
 「很好,那么离开。不要以这种方式再次试探 $CIVNAME6 人民的友谊……
-「我们将让您的部队和平离开——这次。$PLAYER0,明智之举是不再试探……
+「我们将让您的部队和平离开————这次。$PLAYER0,明智之举是不再试探……
 「通过迅速离开,大灵战士美洲豹的愤怒,$CIVADJ6 人民……
+"A prudent choice, $PLAYER0, to recall your rabble. Unfortunately, their foul stench still lingers."
+"Thank you for attending to the matter quickly, $PLAYER0."
+"It is well that they depart, $PLAYER0, as we grow quickly bored of ill-mannered and humorless barbarians."
+"I am relieved that their stay will be of short duration, $PLAYER0, as my citizens find their odor quite offensive.”
+“I appreciate your prompt and disciplined attention to this matter, $PLAYER0.”
+“I am sure you understand that the $CIVADJ6 empire cannot tolerate such incursions.  Bar——er, allies – respect only strength.”
+“My generals beg me to unleash the mighty $CIVADJ6 armies against the $CIVNOUN3.  If you continue to violate the sovereign territory of the $CIVADJ7, I will find it much more difficult to deny their wish.”
+"My people are happy that your $CIVADJ6 troops will find their own way out of our lands. Do not let them stray again, or like an avalanche I, the Earth Shaker, will ‘tumble’ upon them will all my might."
+"A wise decision to remove your rabble from our lands before the mighty $CIVADJ6 legions laid them to waste."
+"Go, and be gone! The next time that your dogs of war pollute our mountains I, the mighty Earth Shaker $AI4, will no doubt be less tolerant."
+"Very well then - depart. Do not again test the friendship of the $CIVNAME6 people in such a manner, $PLAYER0, or out of thin air, the jaguar will rise and smote your ruin in the letting of blood and the tearing of flesh."
+"We will let your troops go in peace - this time.  It would be wise of you, $PLAYER0, not to test our patience again in such a way, or my javelin warriors will swell the ranks of our working class with your enslaved sons and daughters."
+"By leaving quickly, the wrath of jaguar, the great spirit warrior of the $CIVADJ6 people, will not bar his teeth and tear your flesh from your face. Let your troops never be seen in these parts again or they will become my slaves!"
 
 
 ; $PLAYER0 = player's name
