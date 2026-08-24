@@ -18,31 +18,31 @@
 「致敬!吾乃 $AI0,代表聪明的 $CIVADJ2 人民发言。」
 「致敬!吾乃 $CIVADJ3 的 $AI0。」
 「光荣的 $CIVADJ2 文明 $AI0 向您致意。他隐约知晓您挣扎的人民,并将赐予他们和平」
-"I'm $AI0 of the $CIVADJ3."
-"$AI0 greets you magnificent one. The $CIVADJ2 people love peace, but are skilled in the arts of war."
-"I, $AI0, of $CIVNAME1 seek friendship."
-"I am $AI0, and I greet you. We seek peace with all peoples, but brotherhood with few."
-"Behold! I am $AI0 of the $CIVADJ3, mortals tremble before me."
-"$AI0 of the $CIVADJ3 has noticed your cute civilization."
-"$AI0, of the Great $CIVADJ3, will refrain from scouring the world of your filth."
-"I am Great $AI0. The $CIVADJ2 people are honorable. Deal with us fairly and we shall have peace."
-"I am $AI0, of the $CIVADJ3."
-"Your long journey has led you to me, $AI0, Father of the $CIVNAME1."
-"Who are you and what is your business with $AI0, ruler of the $CIVADJ2 people?"
-"Hail! It is I, $AI0, son of Odin and King of the North Men who greets you!"
-"I, $AI0, of the $CIVNAME1, am pleased to find you in good health. May you and your family remain so until the end of your days."
-"Céad Míle Fáilte! A hundred thousand welcomes! Is it a coincidence that I, $AI0, have found you? I think not!"
-"Lo! It is I, $AI0, who will act as a faithful messenger unto you. May HE who is mighty and wise, watch over you and your loved ones."
-"Hail! I $AI0, the eldest of the Lion's Brood, the joy of Baal, hero of Carthage, and the Scourge of Rome, stand before you!"
-"Friends gather from afar and the $CIVADJ2 people rejoice! I, $AI0, greet you!"
-"Greetings and salutations! I, $AI0, ruler of powerful $CIVNAME1, have heard precious little about your land and people... but I am ever willing to learn."
-"Behold, it is I - $AI0 - from the mighty land of the $CIVADJ3. Deal fair with me and my people and I will spare you the sting of my powerful blade."
-"It is with pleasure that we at last meet. I, $AI0 of the $CIVADJ3, hope that our relationship will prosper and grow strong."
-"In the name of $AI0, regent of $CIVNAME1, I greet you as friend. Shall our peoples co-exist in peace, or need you first feel the bite of a $CIVADJ2 blade?"
-"I am $AI0, head of the House of Orange, leader of the stalwart $CIVADJ3. I have heard of your civilization but - please - tell me more about it."
-“I, $AI0, have been chosen to bear the heavy responsibility of protecting the proud $CIVADJ2 people.  Will you stand with us, on the side of the civilized and the strong, or do you run with the numberless barbarians against whom we must always guard?”
-"Greetings! I, $AI0, ruler of the powerful $CIVNAME1, have heard precious little about your land and people ... but I am always willing to learn new things."
-"Behold the native mightiness of $AI0; I, from the noble lands of the Mayan, greet you with fresh water to quench away the dust, and a jaguar pelt.  Treat fair with me and mine, and I will spare you the pain of my powerful teeth."
+「吾乃 $CIVADJ3 的 $AI0。」
+「$AI0 向您这伟大者致意。$CIVADJ2 人民热爱和平,但也精通战争的艺术。」
+「吾,$AI0,$CIVNAME1 寻求友谊。」
+「吾乃 $AI0,向您致意。我们寻求与万邦和平,然兄弟之情仅予少数。」
+「看哪!吾乃 $CIVADJ3 的 $AI0,众生在吾之伟岸前颤抖。」
+「$CIVADJ3 的 $AI0 已注意到您这可爱的文明。」
+「$AI0,伟大的 $CIVADJ3 之首,将克制自己,不再扫荡您这肮脏的世界。」
+「吾乃伟大的 $AI0。$CIVADJ2 人民重荣誉。与我们公平交易,我们将享有和平。」
+「吾乃 $CIVADJ3 的 $AI0。」
+「您的漫长旅程将您带到了我这里,$AI0,$CIVNAME1 之父。」
+「您是谁?您找 $CIVADJ2 人民之主 $AI0 有何贵干?」
+「致敬!是吾,奥丁之子、北方人之王 $AI0,向您致意!」
+「吾,$CIVNAME1 的 $AI0,很高兴见到您身体康健。愿您与您的家人如此安好,直到生命的尽头。」
+「Céad Míle Fáilte!十万个欢迎!吾 $AI0 与您相遇,这是巧合吗?我看不是!」
+「看哪!是吾,$AI0,将作为您忠实的信使。愿那全能而智慧的主看顾您和您所爱之人。」
+「致敬!吾 $AI0,狮族的长子、巴力的喜悦、迦太基的英雄、罗马的祸根,站在您面前!」
+「有朋自远方来,$CIVADJ2 人民欢欣!吾,$AI0,向您致意!」
+「致敬并问候!吾,强大的 $CIVNAME1 之主 $AI0,对您的土地和人民所知甚少……但我随时愿意了解。」
+「看哪,是吾——$AI0——来自 $CIVADJ3 的强大土地。善待我和我的人民,我将免您感受我利刃之痛。」
+「我们终于相见,实为幸事。吾,$CIVADJ3 的 $AI0,希望我们的关系繁荣并日益坚固。」
+「吾以 $CIVNAME1 摄政 $AI0 之名,视您为朋友向您致意。让我们的人民和平共处,还是您要先尝尝 $CIVADJ2 利刃的滋味?」
+「吾乃 $AI0,奥兰治王室之首、坚定的 $CIVADJ3 之领袖。我听说过您的文明——但请再多告诉我一些。」
+「吾,$AI0,被选中承担保护骄傲的 $CIVADJ2 人民的重任。您是与我们同行,站在文明与强者一边,还是与那些我们必须时刻提防的无尽野蛮人为伍?」
+「致敬!吾,强大的 $CIVNAME1 之主 $AI0,对您的土地和人民所知甚少……但我总是乐于学习新事物。」
+「看哪,$AI0 与生俱来的威严;吾来自玛雅的尊贵土地,以净水为您洗去风尘、以美洲豹皮相赠,向您致意。善待我和我的人民,我将免您承受我利齿之痛。」
 
 ; $GIVE0 = AI's trade offer.
 ; $GET1 = what AI wants from player.
