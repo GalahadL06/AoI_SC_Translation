@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# Git pre-commit hook:阻止不通过 validate.py 的提交
+#
+# 安装:git config core.hooksPath tools/hooks
+# 或直接 ln -sf ../../tools/hooks/pre-commit .git/hooks/pre-commit
+
+set -e
+
+# 获取已 stage 的 .txt 文件
+staged=$(git diff --cached --name-only --diff-filter=AM | grep -E '\.txt$' || true)
+
+if [ -z "$staged" ]; then
+  exit 0
+fi
+
+fail=0
+for file in $staged; do
+  # 判断阶段:若 commit msg 含 "linebreak" 则 linebreak 阶段,否则 translate
+  msg_file=$(git rev-parse --git-dir)/COMMIT_EDITMSG
+  phase=translate
+  if [ -f "$msg_file" ] && grep -qi 'linebreak' "$msg_file"; then
+    phase=linebreak
+  fi
+  echo "[pre-commit] validate $file --phase=$phase"
+  if ! python3 tools/validate.py "$file" --phase=$phase --no-fail; then
+    echo "[pre-commit] FAILED: $file"
+    fail=1
+  fi
+done
+
+exit $fail
