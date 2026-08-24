@@ -701,100 +701,100 @@ AoI 中没有政府切换！
 
 #SUMMARY_SCIENCE_AGE
 #advisor Science Happy
-Our Great Nation has entered an Age of Scientific Discovery!
+我们的伟大国家进入了科学大发现时代！
 
 #SUMMARY_END_SCIENCE_AGE
 #advisor Science Sad
-Our Nation's Age of Scientific Discovery has ended. So says Howard Stern...
+我国的科学大发现时代已经结束。Howard Stern 是这么说的...
 
 
 #SUMMARY_NEW_SMALL_WONDER
 #advisor Domestic Happy
-You better build the $SMALL_WONDER0 before our peeps start freakin' out...
+您最好在民众开始抓狂之前把 $SMALL_WONDER0 建出来...
 
 #WONDERCHANGE
 #map_center 0
 #advisor Domestic
-Because $CITY0 can no longer work on $LINK0, production has been switched to $LINK1.
+由于 $CITY0 无法再建造 $LINK0,生产已切换到 $LINK1。
 #itemlist
-Those rascals! Lemme' pick another!
-Yea, that's good.
+这些坏蛋！让我选另一个！
+好,就这么办。
 
 #comment LINK = one of the Great Wonders
 #WONDERPRODUCE
 #map_center 0
 #advisor Domestic
-Our intel reports suggest that the $CIVADJ1 city of $CITY0 has completed a great project, the $LINK0.
+我们的情报显示,$CIVADJ1 的城市 $CITY0 已完成一项伟大的工程——$LINK0。
 
 #SETTLEMENTTOONEAR
 #xs 320
 #wave 3
 #advisor Domestic Sad
-We cannot build cities so close to each other.
+我们不能在这么近的地方建造城市。
 
 #comment ___________________________________________________________________________________DOMESTIC GAME STOPPERS
 
 #MIMIMI
 #xs 320
 #advisor Domestic Sad
-^A previous terrain enhancement ($MINE_OR_IRRIGATION0) will be replaced by this
-operation. Do you wish to continue?
+^之前的改良设施（$MINE_OR_IRRIGATION0）将被本次操作替换。
+您确定要继续吗？
 
-Cancel action.
-Continue.
+取消操作。
+继续。
 
 #DISBAND_NONCOM
-#advisor Domestic 
+#advisor Domestic
 #xs 320
-Disband $UNIT0?
-Pardon me but these are OUR people. Do you really want to disband them?
+解散 $UNIT0？
+请原谅,但这些是我们自己人。您真的想解散他们吗？
 #itemlist
-Yes, we need to!
-No. Maybe you are right, advisor.
+是的,我们需要！
+不。顾问您说得有道理。
 
 #SACRIFICE_REPORT
-The Sacrifice of $UNIT0 has pleased the gods!  Culture rises $NUM1 in $CITY2
+$UNIT0 的献祭令神明愉悦！$CITY2 的文化值上升了 $NUM1 点
 
 
 #SACRIFICE
-#advisor Domestic 
+#advisor Domestic
 #xs 320
-Sacrifice $UNIT0?
-I know these people aren't native to our land, but do you really want to sacrifice them?  
-Sacrificing them will gain your city $NUM1 points of culture.
+献祭 $UNIT0？
+我知道这些人不是我们本土的,但您真的想献祭他们吗？
+献祭他们将为您的城市带来 $NUM1 点文化值。
 #itemlist
-Yes, let the blood flow!
-No. Maybe you are right, advisor.
+是,让血流成河！
+不。顾问您说得有道理。
 
 #MELTDOWN
 #map_center 0
 #advisor Domestic Sad
 #xs 440
 #text
-There's been a cordite explosion in $CITY0! Many are dead,
-and pollution has crippled production!
+$CITY0 发生了无烟火药爆炸！多人死亡,
+污染使生产陷入瘫痪！
 #itemlist
-Zoom to City.
-Oh well. Let's deal with it!
+放大到城市。
+唉,我们处理吧！
 
 #ABANDONBASE
 #map_center 0
 #xs 320
 #advisor Domestic Angry
-$CITY0 is not growing, yet it cannot complete the $UNIT1 until its population is higher.
-What shall we do?
+$CITY0 没有增长,而它无法完成 $UNIT1,除非人口增加。
+我们该怎么办？
 #itemlist
-Delay production.
-Zoom to $CITY0.
-Abandon $CITY0.
+延迟生产。
+放大到 $CITY0。
+放弃 $CITY0。
 
 #CONFIRM_ABANDON_CITY
-#comment This popup is displayed when the player chooses "Abandon City" from the context menu.
+#comment 当玩家在右键菜单中选择「放弃城市」时弹出此对话框。
 #advisor Domestic Angry
-Are you sure you want to abandon $CITY0?
+您确定要放弃 $CITY0 吗？
 #itemlist
-Yes, we don't want it anymore.
-No. Sorry.
+是的,我们不再需要它。
+不。抱歉。
 #active 1
 
 #MAINTSHORT
@@ -803,65 +803,65 @@ No. Sorry.
 #wave 24
 #advisor Domestic Angry
 #text
-We can no longer support our $IMPROVEMENT0 at $CITY1. We must think more about our treasury!
+我们再也无法负担 $CITY1 的 $IMPROVEMENT0。我们必须更关注国库！
 #itemlist
-Proceed
-What's the big picture?
+继续
+全局如何？
 
 #NEW_GOVERNMENT_AVAILABLE
 #advisor Domestic Surprised
 #text
-$RULER_TITLE0, our people yearn for a change in government to
-^^$LINK0.
-^Shall we encourage a revolution?
+$RULER_TITLE0,我们的人民渴望政府更迭为
+^^$LINK0。
+^我们应鼓励革命吗？
 #itemlist
-Tell me more about governments.
-Yes, let the revolt begin!
-No. We are happy with [$GOVERNMENT2].
+告诉我更多关于政府的信息。
+是的,让叛乱开始！
+不。我们对 [$GOVERNMENT2] 很满意。
 #active 2
 
 #IMPROVEMENT_COMPLETE
 #map_center 1
 #advisor Domestic Happy
 #text
-$RULER_TITLE0, $CITY1 has produced
-^^$LINK0.
-^Shall we begin work on
-^^$DROPLINK0?
+$RULER_TITLE0,$CITY1 已建造
+^^$LINK0。
+^我们是否开始
+^^$DROPLINK0？
 #itemlist
-Zoom to [$CITY1].
-OK.
+放大到 [$CITY1]。
+好的。
 #active 1
 
 #comment I have manually inserted a map_center here.  This is an odd beast because it is not a popup,
 #comment rather a graphicwin.
 #WONDERSPLASH
-$RULER_TITLE0, we have completed the $LINK0 in $CITY1.
+$RULER_TITLE0,我们在 $CITY1 完成了 $LINK0。
 
 #IMPROVEMENT_SCRAP
 #advisor Domestic Sad
 #text
-Are you sure you want to sell this improvement for $NUM0 gold and $NUM1 $<#1:shield:shields>?
+您确定要以 $NUM0 金币和 $NUM1 $<#1:点生产力:点生产力>出售此改良设施吗？
 #itemlist
-Sure I'm sure!
-No I've had second thoughts!
+当然确定！
+不,我改变主意了！
 
 #SUMMARY_PLAGUE
-Horrors! $PLAGUE1 strikes $CITY0!
+恐怖！$PLAGUE1 袭击了 $CITY0！
 
 
 #PLAGUE_KILL
-$UNIT0 has been killed by $PLAGUE1!
+$UNIT0 已被 $PLAGUE1 杀死！
 
 #VERBOSE_PLAGUE
 #map_center 0
 #advisor Domestic Sad
 #text
-$RULER_TITLE1, the citizens of $CITY0 are dying of $PLAGUE2. 
-Who knows how long this scourge will continue, but be wary of bringing other units into $CITY0 while it lasts!
+$RULER_TITLE1,$CITY0 的市民正在因 $PLAGUE2 死亡。
+谁也不知道这场瘟疫会持续多久,在 $CITY0 持续期间请小心不要将其他部队带入！
 #itemlist
-Continue.
-Zoom to city.
+继续。
+放大到城市。
 
 
 
@@ -869,21 +869,21 @@ Zoom to city.
 #map_center 0
 #advisor Domestic Sad
 #text
-$RULER_TITLE1, the citizens of $CITY0 are dying of $LINK<Yellow Fever=GCON_Disease>. Our $WISEMEN2 think that we could cure this pestilence once and for all if we discover the $LINK<20th Century Medicine=TECH_20th_Century_Medicine> tech.
+$RULER_TITLE1,$CITY0 的市民正死于 $LINK<黄热病=GCON_Disease>。我们的 $WISEMEN2 认为...
 #itemlist
-Continue.
-Zoom to city.
+继续。
+放大到城市。
 
 #VERBOSE_DISEASE_TERRAIN
 #map_center 0
 #advisor Domestic Sad
 #text
-$RULER_TITLE1, the citizens of $CITY0 are dying of $LINK<Yellow Fever=GCON_Disease>. Our $WISEMEN2 think that conditions
-in the surrounding [$TERRAIN3] may be unhealthy although we could cure this pestilence once and for all if we discover 
-the $LINK<20th Century Medicine=TECH_20th_Century_Medicine> tech.
+$RULER_TITLE1,$CITY0 的市民正死于 $LINK<黄热病=GCON_Disease>。我们的 $WISEMEN2 认为...
+周围的 [$TERRAIN3] 可能不健康,但如果我们掌握了...
+$LINK<20 世纪医学=TECH_20th_Century_Medicine> 科技,就能彻底根除这场瘟疫。
 #itemlist
-Zoom to city.
-Continue.
+放大到城市。
+继续。
 #active 1
 
 #comment In this case IMPROVEMENT is either Aqueduct or Hospital.
@@ -891,13 +891,13 @@ Continue.
 #map_center 1
 #advisor Domestic Happy
 #text
-$RULER_TITLE0, the city of $CITY1 does not have the sanitation it needs to support a larger population. It needs the
-[$IMPROVEMENT2] improvement. $CITY1 is currently working on [$IMPROVEMENT_WONDER_OR_UNIT3]; shall we switch to [$IMPROVEMENT2]?
+$RULER_TITLE0,$CITY1 城市的卫生条件不足以支持更大的人口。它需要
+[$IMPROVEMENT2] 改良设施。$CITY1 当前正在建造 [$IMPROVEMENT_WONDER_OR_UNIT3],是否切换到
 #itemlist
-Yes, switch immediately.
-Let $CITY1 complete its [$IMPROVEMENT_WONDER_OR_UNIT3] then start the [$IMPROVEMENT2.]
-No, $CITY1 is doing just fine.
-No, and don't ask me again!
+是,立即切换。
+让 $CITY1 完成 [$IMPROVEMENT_WONDER_OR_UNIT3] 后再开始 [$IMPROVEMENT2]。
+不,$CITY1 现在很好。
+不,别再问了！
 #active 2
 
 #CONFIRMREVOLUTION
