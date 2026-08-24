@@ -4514,42 +4514,42 @@ $CIVNAME4 珍惜它所有的朋友——甚至像您这样渺小的。
 #power 0
 #mood 1
 #random 12
-"Let us hear your idea..."
-"What do you suggest?"
-"I'm listening..."
-"Go ahead: I'm listening."
-"What do you have in mind, great $PLAYER0?"
-"We're always looking for a fair exchange, $PLAYER0. Go ahead."
-"What do you suggest, generous $PLAYER0?"
-"Go ahead: shoot."
-"Let's hear what you're offering." 
-"$CIVNAME1's generosity is famous the world over. Let me hear the offer."
-"What would the generous $CIVADJ2 people suggest?"
-"I'm quite eager to come to an agreement with you. What is your offer?"
-"What do you have to offer?"
-"Let us hear your offer."
-"Well, what would you suggest?"
-"Well, what would you suggest?"
-"I'm listening..."
-"I'm listening..."
-"What do you have in mind, great $PLAYER0?"
-"Go ahead: I'm listening."
-"Go ahead: state your offer. And hurry up - I can't spend all day at this!"
-"What would the generous $CIVADJ2 people suggest?"
-"Well, let's hear your brilliant idea."
-"Well, go ahead and put something on the table." 
-"What do you have to offer?"
-"Well, state $CIVNAME1's offer - and be quick about it."
-"I'm listening..."
-"What do you have in mind, great $PLAYER0?"
-"Go ahead: I'm listening."
-"So, what is this great deal you are offering me?"
-"What do you suggest? And hurry up - I can't spend all day at this!"
-"All right, I listen. But mind that you don't try any of your swinging $CIVADJ2 merchants' tricks on me..."
-"Well, $PLAYER0, let's hear your brilliant idea!"
-"All right. Let's hear it then."
-"Hmmm. The $CIVADJ2 merchants are known the world over as crafty bargainers, but I'll listen to your offer."
-"Well, then? What are you waiting for? Let's see the 'generous' deal you offer me."
+让我们听听您的主意……
+您有何提议?
+我在听……
+请说:我在听。
+伟大的 $PLAYER0,您有何想法?
+$PLAYER0,我们一直寻求公平交易。请说。
+慷慨的 $PLAYER0,您有何提议?
+请说:说。
+让我们听听您的提议。
+$CIVNAME1 的慷慨举世闻名。让我听听提议。
+慷慨的 $CIVADJ2 人民有何建议?
+我非常渴望与您达成协议。您的提议是什么?
+您要提什么?
+让我们听听您的提议。
+嗯,您有何建议?
+嗯,您有何建议?
+我在听……
+我在听……
+伟大的 $PLAYER0,您有何想法?
+请说:我在听。
+请说:陈述您的提议。快点——我不能花一整天在这上面!
+慷慨的 $CIVADJ2 人民有何建议?
+嗯,让我们听听您那绝妙的主意。
+嗯,去,往桌上放点什么。
+您要提什么?
+好,陈述 $CIVNAME1 的提议——快点。
+我在听……
+伟大的 $PLAYER0,您有何想法?
+请说:我在听。
+那么,您这伟大的提议是什么?
+您有何建议?快点——我不能花一整天在这上面!
+好,我在听。但注意别玩您那套 $CIVADJ2 把戏……
+好,$PLAYER0,让我们听听您那绝妙的主意!
+好。那就让我们听听。
+嗯。$CIVADJ2 商人举世皆知是狡猾的讨价还价者,但是……
+那么?您在等什么?让我们看看您那『慷慨』的提议……
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
@@ -4559,42 +4559,42 @@ $CIVNAME4 珍惜它所有的朋友——甚至像您这样渺小的。
 #power 0
 #mood 1
 #random 12
-"Do you have a better idea?"
-"Well, what would you suggest?"
-"I'm listening..."
-"Go ahead: I'm listening."
-"What do you have in mind, great $PLAYER0?"
-"Do you have a counter-offer, $PLAYER0?"
-"What would you suggest, generous $PLAYER0?"
-"I'm sorry the deal was unacceptable, $PLAYER0. Do you have a counter-offer?"
-"$CIVNAME1's generosity is famous the world over. What would you suggest?"
-"What would the generous $CIVADJ2 people suggest?"
-"I'm quite eager to come to an agreement with you. Let's hear you counter-offer."
-"I'm quite ready to hear an alternate deal, $PLAYER0."
-"Do you have a better idea?"
-"Do you have a better idea?"
-"Well, what would you suggest?"
-"Well, what would you suggest?"
-"I'm listening..."
-"I'm listening..."
-"What do you have in mind, great $PLAYER0?"
-"Go ahead, I'm listening."
-"What do you suggest, then? Hurry up, I can't spend all day at this!"
-"Do you have a counter-offer?"
-"Well, let's hear your brilliant idea!"
-"Don't like that deal, eh? Well, why don't you put something on the table?"
-"Do you have a better idea?"
-"Well, what would $CIVNAME1 suggest?"
-"I'm listening..."
-"What do you have in mind, great $PLAYER0?"
-"Go ahead, I'm listening."
-"Let's hear your counter-offer, then."
-"What do you suggest, then? Hurry up, I can't spend all day at this!"
-"You have a better idea, I suppose?"
-"Well, $PLAYER0, let's hear your brilliant idea!"
-"Don't like that deal, eh? Well, why don't you put something on the table?"
-"You are a difficult person to bargain with. What is your counter-offer?"
-"Go ahead. Steal my shirt, why don't you? Let's hear this wonderful counter-offer?"
+您有更好的主意吗?
+嗯,您有何建议?
+我在听……
+请说:我在听。
+伟大的 $PLAYER0,您有何想法?
+$PLAYER0,您有反提议吗?
+慷慨的 $PLAYER0,您有何建议?
+$PLAYER0,抱歉这笔交易不可接受。您有反提议吗?
+$CIVNAME1 的慷慨举世闻名。您有何建议?
+慷慨的 $CIVADJ2 人民有何建议?
+我非常渴望与您达成协议。让我听听您的反提议。
+$PLAYER0,我已准备好听替代方案。
+您有更好的主意吗?
+您有更好的主意吗?
+嗯,您有何建议?
+嗯,您有何建议?
+我在听……
+我在听……
+伟大的 $PLAYER0,您有何想法?
+请说,我在听。
+那您有何建议?快点,我不能花一整天在这上面!
+您有反提议吗?
+嗯,让我们听听您那绝妙的主意!
+不喜欢那笔交易,嗯?好,为何您不往桌上放点什么?
+您有更好的主意吗?
+嗯,$CIVNAME1 有何建议?
+我在听……
+伟大的 $PLAYER0,您有何想法?
+请说,我在听。
+那让我们听听您的反提议。
+那您有何建议?快点,我不能花一整天在这上面!
+我想您有更好的主意?
+嗯,$PLAYER0,让我们听听您那绝妙的主意!
+不喜欢那笔交易,嗯?好,为何您不往桌上放点什么?
+您是个难讨价还价的人。您的反提议是什么?
+请说。干脆把我的衬衫都抢走算了?让我们听听这精彩的反提议……
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
