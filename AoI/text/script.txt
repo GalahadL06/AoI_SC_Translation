@@ -429,7 +429,7 @@ $NAME0 的性别是什么？
 #REALLYQUIT
 #wave 43
 #caption 哦不！
-您真的想退出 AoI 吗？
+您真的想退出帝国时代吗?
 #itemlist
 不，不是真的。
 是的，立即退出！
@@ -604,7 +604,7 @@ and manage her overseas holdings, build a massive navy, or fend off your neighbo
 #xs 440
 #caption 游戏结束
 ^^
-^^AoI 即将结束！
+^^帝国时代即将结束！
 ^^
 ^^游戏将于 $YEAR0 结束
 ^^
@@ -613,7 +613,7 @@ and manage her overseas holdings, build a massive navy, or fend off your neighbo
 #xs 440
 #caption 游戏结束
 ^^
-^^AoI 已结束！
+^^帝国时代已结束！
 ^^
 ^^$YEAR0
 ^^
@@ -647,7 +647,7 @@ and manage her overseas holdings, build a massive navy, or fend off your neighbo
 
 #REVOLUTIONNOTAVAILABLE
 #advisor Domestic Happy
-AoI 中没有政府切换！
+帝国时代中没有政府切换！
 
 #REVOLUTION
 #advisor Domestic Surprised
@@ -2306,7 +2306,7 @@ $LEADER0 是[众所周知的骗子和骗子。]与 $HIM_OR_HER1 打交道要小心。
 
 #DIPLOADVICETRADE_WATER
 #advisor Foreign Happy
-您知道吗,AoI 中「快速回合时间」的主要原因是……
+您知道吗,帝国时代中「快速回合时间」的主要原因是……
 
 
 #DIPLOADVICE_TRADE_HAS_ROUTE

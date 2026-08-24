@@ -17,7 +17,7 @@
 #Text
 ^请原谅我的打扰,但对这个移民来说,这里是建造城市的好地方,
 因为此处附近有许多 $LINK<自然资源=GCON_ResourcesN>...
-^请按[B]{B}建造城市。
+^请按[B]建造城市。
 
 
 
@@ -26,7 +26,7 @@
 #Text
 ^请原谅我的打扰,但对这个移民来说,这里是建立城市的好地方,因为此处
 附近有 $LINK<自然资源=GCON_ResourcesN>和良好的 $LINK<粮食=GCON_Food>-产出地形...
-^请按[B]{B}建造城市。
+^请按[B]建造城市。
 
 
 
@@ -35,7 +35,7 @@
 #Text
 ^这里是建造城市的好地方,因为附近有大量 $LINK<自然资源=GCON_ResourcesN>和 
 良好的 $LINK<商业产出=GCON_Commerce>地形...
-^请按[B]{B}建造城市。
+^请按[B]建造城市。
 
 
 
@@ -45,7 +45,7 @@
 ^如果这个移民在此建立城市,$RIVERORLAKE0 将提供丰富的淡水资源
 用于灌溉农田并生产 $LINK<粮食=GCON_Food>。此外,靠近河流和湖泊的地区还会
 产生大量 $LINK<商业=GCON_Commerce>。
-^请按[B]{B}建造城市。
+^请按[B]建造城市。
 
 
 
@@ -56,7 +56,7 @@
 海岸地区有利于 $LINK<粮食=GCON_Food>和 $LINK<商业=GCON_Commerce>的产出。
 此外,城市未来可以建造船只和 $LINK<港口=BLDG_Harbor>,有助于拓展
 贸易利益。
-^请按[B]{B}建造城市。
+^请按[B]建造城市。
 
 
 
@@ -78,7 +78,7 @@
 #Text
 ^对$CITY0 周边土地进行$LINK<灌溉=TFRM_Irrigation>至关重要,可提升$LINK<食物=GCON_Food>产量。
 由于附近有淡水,这个工人可以灌溉这片区域。
-^按[I]键在此地块{I}灌溉。
+^按[I]灌溉此地块。
 
 #COMMENT  in the $RIVER_OR_LAKE1 next to him. // used to be the end of the previous sentence.  See Pat for why it was changed.
 
@@ -89,7 +89,7 @@
 该$HILL_OR_MTN0 蕴藏珍贵的工业原料。如果我们在此处建造$LINK<矿场=TFRM_Mine>,即可
 提升$CITY1 的$LINK<盾=GCON_Shields>产量,使我们能更快地生产军事单位和城市
 改良。
-^按[M]键在此地块{M}采矿。
+^按[M]采矿此地块。
 
 
 
@@ -99,14 +99,14 @@
 ^恕我直言,最好让该工人在$CITY0 周边修建$LINK<道路=TFRM_Road>。
 道路能加快移动并提升地块的商业价值,从而增加$CITY0 的
 $LINK<税收=GCON_Commerce>。
-^按[R]键在此地块{R}修路。
+^按[R]修路此地块。
 
 
 
 #TUT_STRATEGIC_RESOURCE
 #ADVISOR 内政 happy
 #Text
-^AoI 中有两种工人单位。第一种是$LINK<土木工程师=PRTO_Civil_Engineer>,由你的$LINK<首都=BLDG_Palace>
+^帝国时代中有两种工人单位。第一种是$LINK<土木工程师=PRTO_Civil_Engineer>,由你的$LINK<首都=BLDG_Palace>
 $LINK<自动生产=GCON_Auto-Production>;第二种是$LINK<殖民征召工人=PRTO_Worker>,只能由
 $LINK<殖民国=GCON_Colonial_Powers>建造。
 
@@ -120,7 +120,7 @@ $LINK<殖民国=GCON_Colonial_Powers>建造。
 当地居民会更加幸福……具体方法是:在城市与$RESOURCE0 之间每一地块都铺上道路。
 ^若该资源位于你的$LINK<疆界=GCON_Territory> 内,直接铺路即可;若不
 在你的疆界内,则需建造$LINK<殖民地=GCON_Colony>开采该资源。
-^按[R]键在此地块{R}修路。
+^按[R]修路此地块。
 
 
 
@@ -155,7 +155,7 @@ $LINK<殖民国=GCON_Colonial_Powers>建造。
 #TUT_FIRST_MILITARY_UNIT
 #ADVISOR 军事 happy
 #Text
-^{AoI 中的军事单位:} 请务必深入体会单位谱系的代际传承特征。 每个文明都
+^{帝国时代中的军事单位:} 请务必深入体会单位谱系的代际传承特征。 每个文明都
 拥有紧扣 $LINK<１９世纪末２０世纪初的历史现实=GCON_Historical_Realities> 的独特单位谱系。   
 这意味着各文明的实力生来并不均等。 因此, 请参阅 $LINK<文明百科中的国籍页=MENU_Main> 
 以详细了解军事单位清单。 其中包含[所有]文明各类单位的链接列表。
@@ -208,7 +208,7 @@ $LINK<殖民国=GCON_Colonial_Powers>建造。
 #TUT_FIRST_CITY_MANAGEMENT
 #ADVISOR 内政 Happy
 #Text
-{欢迎来到丰富多彩的帝国主义时代豪华版世界}。您通往$LINK<胜利=GCON_Victory>的主要目标
+{欢迎来到帝国时代豪华版}。您通往$LINK<胜利=GCON_Victory>的主要目标
 不一定要通过侵略手段。理论上您可以游玩全部５２０回合,不发动一场侵略战争,
 并且仍然获胜。请注意$LINK<文明百科=MENU_Main>,因为它包含了有关
 情景各方面的丰富信息。同时,在{City Screen}中,您可以通过右键单击覆盖区域
