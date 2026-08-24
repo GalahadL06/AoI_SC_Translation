@@ -1199,122 +1199,122 @@ $PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现————这并非总是与野蛮人愉快的
 "$CIVNAME5 is unable to comply with your request at this time, $PLAYER0."
 "Lend YOU money? Ah-hah-hah-hah-ha! That's good! But seriously now: what did you want to talk to me about?"
 "Go talk to someone who cares, $PLAYER0. We have financial problems of our own."
-「抱歉,$PLAYER0,但我正在重新装修冬宫的所有浴室,$CIVNAME5 实在无多余的钱。」
-「天哪!我正打算去向您借贷款呢!多有趣的巧合,您不觉得吗?」
-「您这无礼的恶狗!$CIVNAME5 一卢布也不会借给您!」
-「$CIVNAME5 遗憾地通知 $CIVNAME1,我们不能满足您的要求。恐怕又是稻米欠收。」
-「不幸的是,我最近在番摊赌博中输光了整个国家预算。唉。」
-「借钱给您就像往海里铲沙子。您辛苦一场只换得晒伤和满身沙子。」
-「$PLAYER0,此时负担不起。抱歉。」
-「请向 $CIVNAME1 转达我的歉意。我们比盲醉汉在歪局扑克里还穷。」
-「抱歉,$PLAYER0,但我们所有的钱都押在网络股上了。」
-「好,我的朋友,$CIVNAME5 也非常缺钱。遗憾我们帮不了您。」
-「您也财务拮据,嗯?抱歉,但我们同病相怜。」
-「我们的金库和您的脑袋一样空,$PLAYER0。」
-「恐怕 $CIVNAME5 不能帮您,$PLAYER0。我们的国库空了。」
-「这此时不符合我们的最大利益。我的歉意。」
-「我为什么要把我们辛苦赚来的钱借给您?」
-「金钱是万恶之源,$PLAYER0,所以我必须拒绝。此外,我们也破产了。」
-「您也许可以试着从石头里挤出血液,$PLAYER0。$CIVNAME5 不能帮您。」
-「$CIVNOUN3 恐怕只能勒紧裤腰带。我们不能帮您。」
-「我们不能帮助您,$PLAYER0。」
-「我们不会帮助您,$PLAYER0。」
-「没门,$PLAYER0。」
-「恐怕我们不能帮您,$PLAYER0。我们没有多余的钱。」
-「借钱给您?您?您把我当什么傻瓜了?」
-「抱歉,神已指示我只把钱借给不是恶心、可憎的蠢货的人。」
-「$CIVADJ7 遗憾不能借给 $CIVNAME1 任何东西。」
-「我们负担不起,$PLAYER0。」
-「显然您的银行家跟您的将军一样无能。算了吧。」
-「我们也破产了,我的朋友。您必须另寻他人。」
-「$CIVADJ6 人民遗憾他们没有多余的钱,$PLAYER0。」
-「我们的人民需要钱,$PLAYER0。我们负担不起借给像您这样挥霍无度的浪荡子。」
-「我们负担不起帮您,$PLAYER0。我的歉意。」
-「'既不要借人,也不要借出,$PLAYER0。'这是我的座右铭。」
-「借钱给————一个外国人?您在开玩笑吗?」
-「您过去的滑稽动作曾令我开心,但也许我可以在没有它们的情况下活着。我们的金库仍然关闭。」
-「如果我不是忙于这么多光荣的活动,我们也许能给您贷款。无论如何,我们目前……」
-「如果我早知道 $CIVADJ2 有这样的幽默感,我也许会放弃对您的无情计划。现在走吧……
-「对不起,我们此时确实不能负担给您提供贷款,尽管我们也许有援助您的愿望。」
-「$PLAYER0,我宁愿不参与您当前的任何财务斗争。」
-「$PLAYER0,您挥霍光了您所有的钱吗?那太糟了。」
-「朋友,我此时负担不起提供您贷款。寻求援助并保持安静、磨利耳朵的客人们……
-「$PLAYER0,您的奇想驱使您去冒险并输掉。您需要注意这一点。我不能给您黄金。」
-「没有羊给懒狼,$PLAYER0。」
-「$PLAYER0,虽然我乐于提供您所寻求的钱,但我此时负担不起借给您任何钱。」
-「您没听说吗?$CIVNAME5 目前正处于衰退中。我们勒紧了钱包和腰带。我……」
-「我不相信您会偿还任何这样的贷款。请在您进一步尴尬之前离开。」
-「不幸的是我此时负担不起提供您贷款,$PLAYER0。您想拿这条项链和公羊角吗?」
-「抱歉,$PLAYER0,我们计划将我们的黄金用于更神圣的方式。上酒!」
-「我们此时不会向您提供贷款!我太暴躁了,不能讨论这些事情!」
-「看哪!虽然我们确实努力回报好人的奉献,但我们不总是负担得起这么做。抱歉。我不能……」
-「人若忏悔,可以过极简的生活,$PLAYER0。这是您需要在您自己人民中传授的教训……」
-「作恶者将得不到 $CIVADJ6 人民的任何帮助。」
-「我此时不能提供任何钱,$PLAYER0。勒紧您的财务。在和平时期我们必须节俭。」
-「$PLAYER0,您在新世界秩序中的位置仍不确定。在咨询我的将军之前我不能向您提供贷款。」
-「$PLAYER0,这是您应该早点想到的事。我们不能在您的方向上浪费更多的钱。」
-「抱歉 $PLAYER0,我们此时负担不起提供您贷款。」
-「$PLAYER0,我不能借给您任何钱。也许如果您限制您妃子接触您的金库,您可能……」
-「哈!借给您钱?!我宁愿看着您挣扎并枯萎在藤上,$PLAYER0。」
-「很不幸,鉴于目前的情况,我不能尊重您卑微的请求。我相信您会理解……」
-「遗憾地我此时不能尊重这样的请求。也许改天吧。」
-「我明智的名声将因愚蠢地满足如此无礼的请求而蒙羞。滚!用您的哀号去逗别人笑。」
-「$PLAYER0,您的挥霍行为玷污了您和您的人民,这令人悲哀。令我不能向您提供贷款也令人悲哀……」
-「抱歉,但 $CIVNAME5 此时负担不起提供任何贷款。」
-「这是玩笑吗?您,向我借钱?不!没门。」
-「不,抱歉 $PLAYER0。$CIVNAME5 自己也有困难,负担不起乱花钱。」
-「我想不。」
-「不,没门!去找在乎的人吧。」
-「遗憾地,$PLAYER0,最近里斯本皇宫的翻修导致可用资金短缺。」
-「$CIVNAME5 此时负担不起给 $CIVNAME1 一笔贷款。」
-「您逗我,$PLAYER0。也许,当您的人民正当地剥夺您的权力时,您想要一份宫廷小丑的工作……」
-「不,抱歉————我们没有多余的钱。但我会寄些色彩鲜艳的郁金香。」
-「不,但我确实有一双我不再需要的破旧木鞋。」
-「绝对不!」
-「在这些艰难时期,$PLAYER0,钱到处都短缺。遗憾我不能满足您的请求。」
-「此时不符合 $CIVADJ6 人民的最佳利益,不能借您钱。」
-「$CIVADJ6 帝国没有资助野蛮民族狂欢的习惯。」
-「很遗憾,鉴于目前的情况,我不能尊重您的请求。我相信您会理解……」
-「遗憾地我此时不能尊重这样的请求。也许改天,当太阳更明媚地照耀我们的田野时。」
-「我明智的名声将因愚蠢地满足如此无礼的请求而蒙羞。滚!用您的抱怨去逗别人笑。」
-「$PLAYER0,您那吝啬的做法玷污了您和您的人民,这令人悲哀。令我不能向您提供贷款也令人悲哀。」
-「抱歉,但 $CIVNAME5 此时负担不起提供任何贷款。」
-「这是玩笑吗?您,向我借钱?不!即使您是强大的美洲豹也不行。」
+"I'm sorry, $PLAYER0, but I'm refinishing all of the bathrooms in the Winter Palace, and $CIVNAME5 has nothing to spare."
+"Good heavens! I was just about to come to YOU for a loan! What an amusing coincidence, don't you think?"
+"You insolent cur! $CIVNAME5 will not lend you a ruble!" 
+"$CIVNAME5 regretfully informs $CIVNAME1 that we cannot accede to your request. Another poor rice harvest, I'm afraid."
+"Unfortunately, I recently lost my country's entire budget in a game of fan tan. Oh well."
+"Lending money to you is like shoveling sand into the ocean. All you get for your trouble is a bad sunburn and sand in your shorts."
+"Can't afford to do it at this time, $PLAYER0. Sorry."
+"Convey my regrets to $CIVNAME1, please. We're poorer than a blind drunkard in a crooked poker game."
+"Sorry, $PLAYER0, but all of our money is tied up in dot-com stocks."
+"Well, my friend, $CIVNAME5 also sorely lacks money. I regret that we cannot help you."
+"You are financially strapped as well, eh? I'm sorry, but we're both in the same boat."
+"Our coffers are as empty as your head, $PLAYER0."
+"I'm afraid that $CIVNAME5 cannot help you, $PLAYER0. Our treasury is empty."
+"That would not be in our best interests at this time. My apologies."
+"Why would I possibly loan you any of our hard-earned money?"
+"Money is the root of all evil, $PLAYER0, so I must decline. Also, we're broke too."
+"You might as well try to get blood from a stone, $PLAYER0. $CIVNAME5 cannot help you."
+"The $CIVNOUN3 will just have to tighten their belts, I fear. We cannot help you."
+"We cannot assist you, $PLAYER0."
+"We will not assist you, $PLAYER0."
+"Not a chance, $PLAYER0."
+"I fear that the we cannot help you, $PLAYER0. We have no money to spare."
+"Lend you money? YOU? Exactly what kind of simpleton do you take me for, anyway?"
+"I apologize, but the gods have mandated that I lend money only to someone who isn't a gross, disgusting cretin."
+"The $CIVADJ7 regret that we cannot afford to lend $CIVNAME1 anything."
+"We can't afford it, $PLAYER0."
+"Apparently your bankers are as incompetent as your generals. Forget it."
+"We're broke too, my friend. You must look elsewhere."
+"The $CIVADJ6 people regret that they have no money to spare, $PLAYER0."
+"Our people need their money, $PLAYER0. We can't afford to lend it to a high-living wastrel such as yourself."
+"We cannot afford to help you, $PLAYER0. My apologies."
+"'Neither a borrower nor a lender be,' $PLAYER0. That's my motto."
+"Lend money - to a FOREIGNER? Are you joking?"
+"Your antics have amused me in the past, but perhaps I can live without them. Our coffers remain closed."
+"If I were not engaged in so many glorious activities, we could perhaps grant you your loan. Regardless though, we are too busy now to consider such."
+"Had I known the $CIVADJ2 had such a sense of humor, I might have forgone our merciless plans against you. Now be gone before I slit your throat."
+"I am sorry we simply can not afford to offer you a loan at this time, despite any desire that we may have to aid you."
+"I would prefer to not get involved in any of your current monetary struggles, $PLAYER0."
+"Have you squandered all of your money, $PLAYER0? That is too bad."
+"I can not afford to offer you a loan at this time, friend. Guests, who seek aid and keep silent with sharpened hearing, eventually find their way."
+"Your whims drove you to chance and lose, $PLAYER0. You will need to take heed of this. I can give you no gold."
+"There will be no lamb for the lazy wolf, $PLAYER0."
+"$PLAYER0, while I would gladly provide you with the money you seek, I can not afford to lend you any at this time."
+"Have you not heard? $CIVNAME5 is currently in a recession. We have tightened our purse strings as well as our belts. I suggest that you do the same."
+"I have no faith that you would even repay any such loan. Please leave before you embarrass yourself any further."
+"Unfortunately I can not afford to offer you a loan at this time, $PLAYER0. Would you like to take this torc and ram's head instead?"
+"I am sorry, $PLAYER0, we have plans to use our gold in a far more sacred manner. Bring on the alcohol!"
+"We will not extend a loan to you at this time! I am too cranky to discuss such things at the moment!"
+"Lo! Though we do try to reward the good for their dedication, we cannot always afford to do so. I am sorry. I can not offer you a loan at this time."
+"A man can live with very few luxuries if he is penitent, $PLAYER0. This is a lesson you need to inspire in your own people."
+"Evil-doers shall receive no help from the $CIVADJ6 people."
+"I can not afford to provide any money at this time, $PLAYER0. Tighten your finances. We must be frugal in times of peace and war if we are to succeed."
+"Your place in the new world order remains undefined, $PLAYER0. I can not offer a loan to you until I consult my generals. Goodbye, for now."
+"This is certainly something you should have thought of earlier, $PLAYER0. We can not waste any more money in your direction at this time."
+"I am sorry $PLAYER0, we can not afford to provide you with a loan at this time."
+"I can not lend you any money $PLAYER0. Perhaps if you had restricted your concubine's access to your coffers you might not be in this situation."
+"HAH! Grant you a loan?! I would rather watch as you squirm and wither on the vine $PLAYER0."
+"It is most unfortunate that, given the current circumstances, I am unable to honor your humble request. I trust you will understand."
+"Regretfully I am unable to honor such a request at this time. Perhaps another time."
+"My reputation for wisdom would be dishonored were I to foolishly grant such rude request. Go! Humor someone else with your greedy demands."
+"It is sad that your spendthrift ways dishonor you and your people, $PLAYER0. It is also sad that I am unable to grant your request at the present. Perhaps another time."
+"Sorry, but $CIVNAME5 cannot afford to make any loans at the moment."
+"Is this a joke? YOU, asking ME for money? No! Not a chance."
+"No, I am sorry $PLAYER0. $CIVNAME5 has troubles of her own and cannot afford to be throwing money around."
+"I think not."
+"No, not a chance! Go find someone who cares."
+"Regretfully, $PLAYER0, recent remodeling of the royal palace in Lisbon has resulted in a lack of available funds."
+"$CIVNAME5 cannot at this time afford to grant $CIVNAME1 a loan."
+"You humor me, $PLAYER0. Perhaps, when your people rightfully divest you of power, you would like a job as my court jester?"
+"No, I’m sorry - we’ve no money to spare. But I will send some colorful tulips."
+"No, but I DO have a worn out pair of wooden shoes I don’t need any more.”
+"Absolutely not!"
+“In these troubled times, $PLAYER0, money is short all around.  I regret that I cannot grant your request.”
+“At this time it would not be in the best interests of the $CIVADJ6 people to loan you money.”
+“The $CIVADJ6 empire is not in the habit of bankrolling the revelries of barbaric peoples.”
+"It is with regret that, given the current circumstances, I am unable to honor your request. I trust you will understand."
+"Regretfully I am unable to honor such a request at this time. Perhaps another time, when the sun shines brighter on our mountains."
+"My reputation for wisdom would be dishonored were I to foolishly grant such a rude request. Go! Humor someone else with your greedy demands."
+"It is sad that your tight-wad ways dishonor you and your people, $PLAYER0.  It is also sad that I’m unable to grant your request at the present.  Perhaps another time."
+"Sorry, but the $CIVNAME5 cannot afford to make any loans at the moment.”
+"Is this a joke?  YOU, asking ME for coin?  No!  Not even if you were a mighty jaguar."
+
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $CIVNAME3 = AI's civ
+; $CIVADJ4 = AI's people (ADJ))
+#AIMAPTRADE
+#civ 0
+#power 0
+#mood 1
+#random 6
+「$CIVADJ4 学者长期以来对地理有兴趣。您愿意分享世界地图吗?」
+「我们对地理有兴趣,朋友 $PLAYER0。您愿意与 $CIVNAME3 交易世界地图吗?」
+「让我们分享世界地图并为我们的人民带来启蒙吧?」
+「$CIVNAME3 见识过一些世面,$PLAYER0。让我们分享我们的知识吧?」
+「我了解到 $CIVADJ2 探险家们一直很忙碌。您愿意与您的好朋友 $CIVNAME3 分享您广博的知识吗?」
+「我的朋友,无知并不总是福。让我们汇总我们的信息吧?」
+「我们看到您对世界知之甚少。$CIVNAME1 愿意看 $CIVNAME3 的世界地图吗?」
+「我们总是希望更多地了解世界,$PLAYER0。您呢?」
+「您愿意交易世界地图吗,$PLAYER0?」
+「$CIVNAME1 愿意与 $CIVNAME3 交易世界地图吗?」
+「对周围世界的了解对您的生存至关重要。您愿意交易世界地图吗?」
+「我给您看我的,如果您给我看您的……」
+「您不怎么到处走动,不是吗?愿意扩展您对世界的了解吗?」
+「有学问的 $CIVNAME3 为无知的 $CIVADJ2 人民感到遗憾,我们慷慨地提供扩展您狭隘思想的机会。」
+「欢呼吧!$CIVADJ4 人民将慷慨地与您分享我们的地图,$PLAYER0!我们不好吗?」
+「$CIVNAME1 愿意交易世界地图吗?」
+「您愿意与 $CIVNAME3 分享世界地图吗?」
+「$PLAYER0,我们希望扩展我们对世界的了解。您愿意与我们交易地图吗?」
 
 ; $PLAYER0 = 玩家的名称
 ; $CIVNAME1 = 玩家的文明
 ; $CIVADJ2 = 玩家的人民(形容词)
 ; $CIVNAME3 = AI 的文明
 ; $CIVADJ4 = AI 的人民(形容词)
-#AIMAPTRADE
-#civ 0
-#power 0
-#mood 1
-#random 6
-"The $CIVADJ4 scholars have a longstanding interest in geography. Would you care to share world maps?"
-"We are interested in geography, friend $PLAYER0. Will you trade world maps with $CIVNAME3?"
-"Shall we share world maps and bring enlightenment to our people?"
-"$CIVNAME3 has been around the block a few times, $PLAYER0. Shall we share our knowledge?"
-"The $CIVADJ2 explorers have been busy, I understand. Would you care to share your vast knowledge with your good friend, $CIVNAME3?"
-"My friend, ignorance is not always bliss. Shall we pool our information?"
- "We see that you have very little knowledge of the world. Would $CIVNAME1 care to see $CIVNAME3's world map?"
-"We are always looking to learn more about the world, $PLAYER0. Are you?"
-"Would you care to trade world maps, $PLAYER0?"
-"Does $CIVNAME1 wish to trade world maps with $CIVNAME3?"
-"Knowledge of the world around you is vital to your survival. Do you wish to trade world maps?"
-"I'll show you mine if you show me yours..."
-"You don't get around much, do you? Care to expand your knowledge of the world?"
-"Learned $CIVNAME3 feels sorry for the ignorant $CIVADJ2 people, and we graciously offer to expand your tiny minds."
-"Rejoice! The $CIVADJ4 people will graciously share our maps with you, $PLAYER0! Aren't we nice?"
-"Does $CIVNAME1 care to trade world maps?"
-"Will you share world maps with $CIVNAME3?"
-"$PLAYER0, we wish to expand our knowledge of the world. Will you trade maps with us?"
-
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNAME3 = AI's Civ
-; $CIVADJ4 = AI's people (ADJ)
 #AINOMAPTRADE
 #civ 0
 #power 0
