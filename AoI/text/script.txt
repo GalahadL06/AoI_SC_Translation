@@ -3599,223 +3599,223 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Siege_Guns
 #advisor Military happy
 #text
-Sir, our engineers have developed a high tech gun that is designed to pulverize. Let's build piles of them and anihilate our enemies.
+长官,我们的工程师已开发出一种旨在粉碎敌人的高科技火炮。让我们建造……
 
 
 #ACHIEVED_TECH_Biplane_Fighters_II
 #advisor Military happy
 #text
-The recent improvements in airframe designs may enable us to build a stronger aeorplane. Maybe we should check the build queues to see if we're eligible?
+最近的机身设计改进可能使我们能够建造更坚固的飞机。也许……
 
 
 #ACHIEVED_TECH_Colonial_Admin_IX
 #advisor Foreign happy
 #text
-Kipling would certainly approve, sir! We can now build $LINK<Colonial Universities=BLDG_Colonial_University> in our overseas holdings!
+长官,吉卜林肯定会赞同！我们现在可以在海外建造 $LINK<殖民大学=BLDG_Colonial_University>。
 
 
 #ACHIEVED_TECH_Adv_Aerial_Combat
 #advisor Military happy
 #text
-Our engineers are suggesting that it may be possible to $LINK<synchronize a machine gun with the propeller of an aeroplane=BLDG_Interrupter_Gear>. In addition, we can now build $LINK<Anti-Aircraft Gun Batteries=PRTO_Vickers_AA> and $LINK<Airfields=BLDG_Airfield>.
+我们的工程师表示,可能可以 $LINK<用螺旋桨同步机枪=BLDG_Interrupter_Gear>……
 
 
 #ACHIEVED_TECH_Light_Cruisers_II
 #advisor Military happy
 #text
-Maybe we could now supplement our light cruiser forces with a better design? Check the build queue, sir, to see what is now available to us. 
+也许我们现在可以用更好的设计来补充我们的轻巡洋舰部队？检查生产……
 
 
 #ACHIEVED_TECH_Destroyers_VI
 #advisor Military happy
 #text
-Destroyer technology continues to evolve. Maybe we can keep up with the curve and build a better class of them?
+驱逐舰技术持续发展。也许我们可以跟上潮流,建造更好的……
 
 
 #ACHIEVED_TECH_Biplane_Bombers_II
 #advisor Military happy
 #text
-Bigger payloads and better accuracy is what we're being told...regarding any new aeroplane bomber models. Let's see what the deal is and check the build queue.
+更大的载荷和更好的精度是我们听到的……关于任何新飞机炸弹……
 
 
 #ACHIEVED_TECH_Biplane_Fighters_III
 #advisor Military happy
 #text
-Our aeroengineers insist that third generation fighter aircraft may have much better maneuverability and handling. Perhaps we can build them? 
+我们的航空工程师坚持认为第三代战斗机可能具有更好的机动性……
 
 
 #ACHIEVED_TECH_Super_Dreadnoughts_II
 #advisor Military happy
 #text
-The [super dreadnoughts] just keep evolving...with even better protection and insanse gun mountings. Check our build queues to see if we're elegible.
+[超级无畏舰]仍在不断发展……具有更好的防护和疯狂火炮……
 
 
 #ACHIEVED_TECH_Adv_Chem_Eng
 #advisor Science happy
 #text
-Heh, good news, sir. Our scientists can now devise even deadlier gas bombs. They want for us to build a better $LINK<Chemical Weapons Program=BLDG_Chem_Weapons_II>. Maybe we should.
+嘿,好消息,长官。我们的科学家现在可以设计更致命的毒气弹。他们希望我们……
 
 
 #ACHIEVED_TECH_Tanks_II
 #advisor Military happy
 #text
-These [landships] will revolutionize land warfare. I guarantee it, sir. That said, we [must] build some of these behemoths if they are available to us.
+这些[陆地战舰]将彻底改变陆地战争。我保证,长官。也就是说,我们[必须]……
 
 
 #ACHIEVED_TECH_Biplane_Fighters_IV
 #advisor Military happy
 #text
-Sweet. These fighter aircraft just keep improving. Better guns, slicker handling, sturdier airframes, and more range...maybe we can get some of that?
+很棒。这些战斗机一直在改进。更好的火炮、更灵活的操作、更坚固的机身……
 
 
 #ACHIEVED_TECH_Machine_Guns_III
 #advisor Military happy
 #text
-Our Generals are promoting a theory called [interlocking fields of fire]...and these new machine gun models will surely fit the bill. My question is: can we get some? 
+我们的将军正在推广一种叫做[交叉火力]的理论……而这些新机枪……
 
 
 #ACHIEVED_TECH_Super_Dreadnoughts_III
 #advisor Military happy
 #text
-Sweet Jesus! Can these ships get any more buff?!
+天哪！这些舰艇还能更威武吗？！
 
 
 #ACHIEVED_TECH_Submarines_V
 #advisor Military happy
 #text
-We're being advised that the ocean-going capabilities for our submarines could be improved now. Maybe there's a new class available to build?
+我们被告知,我们潜艇的远洋航行能力现在可以改进……
 
 
 #ACHIEVED_TECH_Biplane_Fighters_V
 #advisor Military happy
 #text
-These aeroplanes just keep getting better and better...let's look in the build queue to see if we can produce a new model.
+这些飞机越来越好……让我们看看生产队列,以便我们能否……
 
 
 #ACHIEVED_TECH_Biplane_Bombers_III
 #advisor Military happy
 #text
-Our new advances in aeronautics may allow for improved bomber aircraft, sir. Check for availability.
+我们在航空领域的新进展可能允许改进轰炸机,长官。检查可用性……
 
 
 #ACHIEVED_TECH_Long_Range_Flight
 #advisor Science happy
 #text
-Surprise! We can now try to become the first to $LINK<traverse an ocean in an aeroplane=BLDG_Transoceanic_Flight>. It could be a really public relations boon if we did.
+惊喜！我们现在可以尝试成为第一个 $LINK<乘飞机横跨海洋=BLDG_Transoceanic_Flight>……
 
 
 #ACHIEVED_TECH_Battlecruisers_IV
 #advisor Military happy
 #text
-Well, the race for the quintessential [battlecruiser] continues, sir. We should check our build queues to see what our shipyards can crank out.
+长官,对终极[战列巡洋舰]的追逐仍在继续。我们应该检查我们的生产……
 
 
 #ACHIEVED_TECH_Tanks_III
 #advisor Military happy
 #text
-Sir, this is [Big]! We may now be able to construct some [wicked hahd-core] armored death machines. Check the build queue for more details.
+长官,这是[大]的！我们现在也许可以建造一些[非常硬核]的装甲杀戮机器……
 
 
 #ACHIEVED_TECH_Biplane_Bombers_IV
 #advisor Military happy
 #text
-r, this may mean big things for our Air Corps. I mean, we just might be able to build bigger and better bomber aeroplanes. We should check the build queue for more details.
+这可能对我们的航空兵意义重大。我的意思是,我们也许可以建造更大和……
 
 
 #ACHIEVED_TECH_Adv_Naval_Warfare
 #advisor Military happy
 #text
-Well, it's no secret that the Admirality has been clamoring for us to further develop our naval aviation wing of the fleet. This may do the trick, sir. Check the build queue for more info.
+嗯,海军部一直渴望我们进一步发展我们的海军……
 
 
 #ACHIEVED_TECH_DD_VII
 #advisor Military happy
 #text
-Seriously, how much better can our destroyer fleet get? Well, from what we're being told...a lot. Check the build queue.
+说真的,我们的驱逐舰舰队还能更好到什么程度？嗯,从我们被告知的来看……
 
 
 #ACHIEVED_TECH_Light_Cruisers_III
 #advisor Military happy
 #text
-I see. A better designed and upgunned light cruiser model may be available to us. We should check the build queue, sir.
+我明白了。一种设计更好、火力更强的轻巡洋舰型号可能可用。我们应该检查……
 
 
 #ACHIEVED_TECH_Intl_Diplomacy
 #advisor Foreign happy
 #text
-Sir, our diplomats are predicting that some sort of $LINK<international institute for peace and order=BLDG_League_of_Nations> will soon be established. Maybe we should consider joining it.
+长官,我们的外交官预测可能会出现某种 $LINK<国际和平与合作机构=BLDG_League_of_Nations>……
 
 
 #ACHIEVED_TECH_TB_I
 #advisor Military happy
 #text
-Brilliant! Torpedoes attached to our aircraft!! Let's build piles of them!!!
+太棒了！鱼雷装在飞机上！！让我们大量建造它们！！！
 
 
 #ACHIEVED_TECH_Subs_VI
 #advisor Military happy
 #text
-It appears that our naval architects have reached the zenith of subsurface warfare designs. Maybe we should see what all the hub-bub is and look in our build queue.
+看来我们的海军建筑师已达到水下海战设计的巅峰。也许……
 
 
 #ACHIEVED_TECH_Battlecruisers_V
 #advisor Military happy
 #text
-Sir, the lines have begun to blur a bit with regard to these so-called [battlecruisers] and the behemoths known as [super dreadnoughts]. Nonetheless, a new [-cruiser] model may be available to us. Let's check into it.
+长官,关于这些所谓的[战列巡洋舰]和……的界限已经开始模糊……
 
 
 #ACHIEVED_TECH_Ind_IV
 #advisor Domestic happy
 #text
-$LINK<Radio Broadcasting=BLDG_Radio Co> is now possible, sir. Aside from that, our scientists are on the cusp of discovering a method to $LINK<treat Diabetes=BLDG_Insulin>. Let's check it out.
+$LINK<无线电广播=BLDG_Radio Co> 现在成为可能,长官。除此之外,我们的科学家……
 
 
 #ACHIEVED_TECH_Biplane_Fighters_VI
 #advisor Military happy
 #text
-Oh, we may now be capable of building state-of-the-art fighter aeroplanes, sir. Stronger engines, better airframes, more machine guns....you name it. Check the build queue for availability. 
+噢,我们现在也许能够建造最先进的战斗机,长官。更强的发动机……
 
 
 #ACHIEVED_TECH_Super_Dreds_IV
 #advisor Military happy
 #text
-Sweet Mother of Pearl! Yet another generation of these floating beasts?! This is surreal!!
+天哪！又一代这些浮动怪兽？！这太超现实了！！
 
 
 #ACHIEVED_TECH_Colonial_Admin_X
 #advisor Foreign happy
 #text
-Sir, we can now put our beneficence on full display and build $LINK<Colonial Legislatures=BLDG_Legislature>. Our colonial governors have said that the savages are indeed ready for self-government.
+长官,我们现在可以充分展示我们的善行,并建造 $LINK<殖民立法机构=BLDG_Legislature>……
 
 
 #ACHIEVED_TECH_CL_IV
 #advisor Military happy
 #text
-Once again, sir, a new class of [light cruiser] has been designed. We're being told that there's been a sort of hybridization in that some of these new designs incorporate elements of both armored [and] light cruisers. Let's see what we've got.
+长官,再一次,一种新的[轻巡洋舰]类别已设计完毕。我们被告知……
 
 
 #ACHIEVED_TECH_Adv_Assault
 #advisor Military happy
 #text
-Hot dog! This means we may be able to build some pretty advanced tanks. Let's check the build queue, sir, to see what may be available to us.
+好极了！这意味着我们也许可以建造一些相当先进的坦克。让我们检查……
 
 
 #ACHIEVED_TECH_DD_VIII
 #advisor Military happy
 #text
-Sir, this just in from the Department of Redundancy Department: potentially bigger and better [destroyers] for us to build.
+长官,这是来自冗余部门的报告:潜在地更大更好的[……]
 
 
 #ACHIEVED_TECH_Strategic_Bombing
 #advisor Military happy
 #text
-Our Air Corps officers are doing cartwheels, sir. They believe that we can now build devastatingly effective long-range bombers. Let's check the build queue to see what all the fuss is about.
+长官,我们的航空兵军官正在做侧手翻。他们相信我们现在可以建造毁灭性的……
 
 
 #ACHIEVED_TECH_TB_II
 #advisor Military happy
 #text
-Our naval aviation experts are predicting that we may be able to costruct an improved torpedo bomber model. Let's see if what they're predicting is true.
+我们的海军航空专家预测,我们也许可以建造一种改进的鱼雷轰炸机……
 
 
 #comment _______________________________________New Abilities__________________________________________________
@@ -3823,34 +3823,34 @@ Our naval aviation experts are predicting that we may be able to costruct an imp
 
 #Armoured_Cruisers_I
 #advisor Military happy
-Our Admirals are pretty psyched that we now know {Armored Cruisers I}. We can now build bigger and better designed cruisers. Check the build queue, sir.
+我们的海军上将会非常兴奋,因为我们现在知道了{装甲巡洋舰 I}。我们现在可以建造更大……
 
 
 #WRITING
 #advisor Foreign Happy
-Now that we can $LINK<write=TECH_Writing>, we can establish $LINK<embassies=GCON_Embassies> with our neighbors. 
-Shall we do so?
+既然我们可以 $LINK<书写=TECH_Writing>,我们就可以与……建立 $LINK<大使馆=GCON_Embassies>。
+我们应该这样做吗？
 #itemlist
-Yes, let's do it.
-No, not now.
+是,让我们这样做。
+不,现在不行。
 
 
 #HAVE_RESOURCE
 #map_center 1
 #advisor Trade Happy
-Our workers have completed a road to bring $RESOURCE0 into $CITY1. This will make it possible for us to build $UNIT2. Great work!
+我们的工人已完成一条道路,把 $RESOURCE0 引入 $CITY1。这将使……
 
 
 #HAVE_RESOURCE_NO_UNIT
 #map_center 1
 #advisor Trade Happy
-Our workers have completed a road to bring $RESOURCE0 into $CITY1. This will allow the construction of new units and/or improvements. Great work!
+我们的工人已完成一条道路,把 $RESOURCE0 引入 $CITY1。这将允许建造……
 
 
 #HAVE_LUXURY
 #map_center 1
 #advisor Trade Happy
-Our workers have completed a road to bring $LUX0 into $CITY1. This will make the citizens there $LINK<happy=GCON_Moods>. Good Work!
+我们的工人已完成一条道路,把 $LUX0 引入 $CITY1。这将使那里的市民……
 
 #comment _________________________________________________________________________________________Multi-player Stuff
 
@@ -3858,45 +3858,45 @@ Our workers have completed a road to bring $LUX0 into $CITY1. This will make the
 #x 300
 #y 280
 #xs 320
-#caption Enter You Message
+#caption 输入您的消息
 
-Message:
+消息：
 
 
 #DIALOGUE
-#caption Select Leader
+#caption 选择领袖
 #text
-Who would you like to send the message to?
+您想向谁发送消息？
 
 #INITIATETRADE
-#caption Select Leader
+#caption 选择领袖
 #text
-Who would you like to trade with?
+您想与谁进行贸易？
 
 #TRADECONFIRM
-#caption Trade Request
+#caption 贸易请求
 #text
-$LEADER0 would like to trade with you, do you accept?
+$LEADER0 想与您贸易,您接受吗？
 
 #TRADEBUSY
-#caption Trade Request
+#caption 贸易请求
 #text
-$LEADER0 is busy.
+$LEADER0 正在忙。
 
 #TRADEREJECT
-#caption Trade Denied
+#caption 贸易被拒
 #text
-$LEADER0 has denied your request for a trade.
+$LEADER0 已拒绝您的贸易请求。
 
 #TRADECANCEL
-#caption Trade Canceled
+#caption 贸易取消
 #text
-$LEADER0 has broken off trade talks with you.
+$LEADER0 已中断与您的贸易谈判。
 
 #WAITINGFORSESSION
-#caption CIVILIZATION III
+#caption 文明 ３
 #text
-Waiting for session to begin...
+正在等待会话开始……
 
 #ASKGOLD
 #xs 150
