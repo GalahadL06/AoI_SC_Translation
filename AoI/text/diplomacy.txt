@@ -201,33 +201,33 @@
 「$PLAYER0,授予 $CIVADJ6 人民 $GET3,我将阻止我的标枪手向您和您的子民发泄怒火……至少暂时如此。」
 「美洲豹对我说话了,$AI5,$CIVADJ8 的伟大统治者,他坚持认为现在是 $CIVADJ2 人民通过授予 $GET3 展示友谊的好时机。美洲豹永远是正确的。」
 
-; $PLAYER0 = player's name
-; $AI1 = AI's name
-; $CIVNAME2 = AI's Civ
-; $CIVADJ3 = AI's people (ADJ)
-; $CIVADJ4 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $AI1 = AI 的名称
+; $CIVNAME2 = AI 的文明
+; $CIVADJ3 = AI 的人民(形容词)
+; $CIVADJ4 = AI 的人民(名词)
 #AIACCEPTTRIBUTE 
 #civ 1
 #power 0
 #mood 0
 #random 3
-"$CIVNAME2 graciously accepts your 'gift,' $PLAYER0."
-"It is good to see that you know your place in the world - under the heel of Mighty $CIVNAME2!"
-"You have chosen wisely, $PLAYER0."
-"You are wiser than you look. You have saved your civilization much unpleasantness."
-"You are not as stupid as you look. Your people are lucky that they have a leader with more brains and fewer guts."
-"$CIVNAME2 thanks you. Next time don't make us have to ask..."
-"You acknowledge the superiority of the $CIVADJ3 way of life? That is good. Mighty $AI1 will remember you..."
-"Keep up the good work, $PLAYER0, and some day we may be equals."
-"$CIVNAME2 thanks you for your gift; we will delay your inevitable destruction."
-"$CIVNAME2 thanks you for your generous offering. I bid you farewell."
-"You have chosen wisely, $PLAYER0. Your people should be grateful - if a bit poorer."
-"Excellent. I shall recall our mighty armies immediately!"
-"Wise choice: clearly you know how to respond to an ultimatum from your betters."
-"You are an excellent boot-licker, $PLAYER0. Keep up the good work!"
-"I look forward to many more gifts in the future. May the friendship between our peoples last forever!"
-"Well, how nice! $CIVNAME2 thanks you! You may toddle off now. Goodbye!"
-"I am SO glad, $PLAYER0. I do so dislike war, don't you?"
+「$CIVNAME2 慨然接受您的『礼物』,$PLAYER0。」
+「很高兴看到您清楚自己在世界上的位置——在强大的 $CIVNAME2 的脚跟之下!」
+「您做出了明智的选择,$PLAYER0。」
+「您实际上比看上去的样子更聪明。您为您的文明省去了许多不快。」
+「您并不像看上去那么蠢。您的人民很幸运,他们的领袖脑子多、胆子小。」
+「$CIVNAME2 感谢您。下次别等我们开口……」
+「您认可 $CIVADJ3 生活方式的优越性?很好。强大的 $AI1 会记住您的……」
+「继续保持,$PLAYER0,有朝一日我们或许能平起平坐。」
+「$CIVNAME2 感谢您的礼物;我们将推迟您那不可避免的毁灭。」
+「$CIVNAME2 感谢您的慷慨馈赠。就此别过。」
+「您做出了明智的选择,$PLAYER0。您的人民应该感恩——虽然穷了点。」
+「好极了。我立刻召回我们强大的军队!」
+「明智的选择:显然您懂得如何回应上主的最后通牒。」
+「您是个出色的马屁精,$PLAYER0。继续保持!」
+「我期待未来收到更多礼物。愿我们两国人民之间的友谊天长地久!」
+「哎呀,真好!$CIVNAME2 谢谢您!您现在可以退下了。再见!」
+「我实在太高兴了,$PLAYER0。我真的很不喜欢战争,您呢?」
 "Very well. You have insured your people's survival - for the moment."
 "You have chosen wisely, $PLAYER0. You have our gratitude."
 "It is good to see wisdom from an untutored barbarian."
