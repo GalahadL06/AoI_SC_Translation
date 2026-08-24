@@ -4498,261 +4498,261 @@ $CITYNAME0 将在 $NUM0 回合后被放弃。
 #MP_QUERY_FOR_PASSWORD
 #caption 多人游戏密码
 
-Password:
+密码：
 
 #MP_LOCKED_GAME
-#caption Game is Locked
-Cannot join a locked game.
+#caption 游戏已锁定
+无法加入已锁定的游戏。
 
 #MP_PASSWORD_QUERY
-#caption Enter Password for this Game
+#caption 输入此游戏的密码
 
-Password:
+密码：
 
 #MP_GOT_KICKED
-The host has removed you from the game.
+主机已将您移出游戏。
 
 #MP_GAME_CANCELLED
-The host has canceled the game.
+主机已取消游戏。
 
 #MP_BAD_PASSWORD
-The password entered was incorrect.
+输入的密码不正确。
 
 #MP_BAD_VERSION
-The version you are running is not compatible with the host.
+您运行的版本与主机不兼容。
 
 #END_GAME_LIMITS
 #xs 440
-#ok_text Change selected limit
-#cancel_text Close
-#caption Game Limits
-Limit the game by:
+#ok_text 更改所选限制
+#cancel_text 关闭
+#caption 游戏限制
+限制方式：
 #itemlist
-Turns: $NUM0
-Victory Points: $NUM1
-Elimination City Count: $NUM2
-Culture Limit 1 City: $NUM3
-Culture Limit All Cities: $NUM4
-Domination % Terrain: $NUM5
-Domination % Population: $NUM6
-Wonder Completion Multiple: $NUM7
-Opposing Unit Elimination Multiple: $NUM8
-Advance Multiple: $NUM9
-City Conquest Multiple: $NUMA
-Victory Point Location Occupation Value: $NUMB
-Raw Materials Value: $NUMC
-Gold For Raw Materials: $NUMD
+回合数：$NUM0
+胜利点：$NUM1
+淘汰城市数：$NUM2
+文化限制 1 城市：$NUM3
+文化限制所有城市：$NUM4
+统治 地形成就：$NUM5
+统治 人口百分比：$NUM6
+奇观完成倍数：$NUM7
+敌方单位消灭倍数：$NUM8
+科技倍数：$NUM9
+城市征服倍数：$NUMA
+胜利点地点占领值：$NUMB
+原材料价值：$NUMC
+原材料金币：$NUMD
 
 #END_GAME_LIMITS_SCENARIO
 #xs 440
-#ok_text Change selected limit
-#cancel_text Close
-#caption Game Limits
-^Limit the game by:
-^Turns: $NUM0
-^Victory Points: $NUM1
-^Elimination City Count: $NUM2
-^Culture Limit 1 City: $NUM3
-^Culture Limit All Cities: $NUM4
-^Domination % Terrain: $NUM5
-^Domination % Population: $NUM6
-^Wonder Completion Multiple: $NUM7
-^Opposing Unit Elimination Multiple: $NUM8
-^Advance Multiple: $NUM9
-^City Conquest Multiple: $NUMA
-^Victory Point Location Occupation Value: $NUMB
-^Raw Materials Value: $NUMC
-^Gold For Raw Materials: $NUMD
+#ok_text 更改所选限制
+#cancel_text 关闭
+#caption 游戏限制
+^限制方式：
+^回合数：$NUM0
+^胜利点：$NUM1
+^淘汰城市数：$NUM2
+^文化限制 1 城市：$NUM3
+^文化限制所有城市：$NUM4
+^统治 地形成就：$NUM5
+^统治 人口百分比：$NUM6
+^奇观完成倍数：$NUM7
+^敌方单位消灭倍数：$NUM8
+^科技倍数：$NUM9
+^城市征服倍数：$NUMA
+^胜利点地点占领值：$NUMB
+^原材料价值：$NUMC
+^原材料金币：$NUMD
 
 #MP_END_GAME_LIMITS
 #xs 440
-#ok_text Change selected limit
-#cancel_text Close
-#caption Multiplayer Game Limits
-^Limit the game by:
-^Turns: $NUM0
-^Time:  $NUM2 minutes
-^Victory Points: $NUM1
-^Elimination City Count: $NUM3
-^Culture Limit 1 City: $NUM4
-^Culture Limit All Cities: $NUM5
-^Domination % Terrain: $NUM6
-^Domination % Population: $NUM7
-^Wonder Completion Multiple: $NUM8
-^Opposing Unit Elimination Multiple: $NUM9
-^Advance Multiple: $NUMA
-^City Conquest Multiple: $NUMB
-^Victory Point Location Occupation Value: $NUMC
-^Raw Materials Value: $NUMD
-^Gold For Raw Materials: $NUME
+#ok_text 更改所选限制
+#cancel_text 关闭
+#caption 多人游戏限制
+^限制方式：
+^回合数：$NUM0
+^时间：$NUM2 分钟
+^胜利点：$NUM1
+^淘汰城市数：$NUM3
+^文化限制 1 城市：$NUM4
+^文化限制所有城市：$NUM5
+^统治 地形成就：$NUM6
+^统治 人口百分比：$NUM7
+^奇观完成倍数：$NUM8
+^敌方单位消灭倍数：$NUM9
+^科技倍数：$NUMA
+^城市征服倍数：$NUMB
+^胜利点地点占领值：$NUMC
+^原材料价值：$NUMD
+^原材料金币：$NUME
 
 #MP_END_GAME_LIMITS_SERVER
 #xs 440
-#ok_text Change selected limit
-#cancel_text Close
-#caption Multiplayer Game Limits
-Game Limited By:
+#ok_text 更改所选限制
+#cancel_text 关闭
+#caption 多人游戏限制
+限制方式：
 #itemlist
-Turns: $NUM0
-Time:  $NUM2 minutes
-Victory Points: $NUM1
-Elimination City Count: $NUM3
-Culture Limit 1 City: $NUM4
-Culture Limit All Cities: $NUM5
-Domination % Terrain: $NUM6
-Domination % Population: $NUM7
-Wonder Completion Multiple: $NUM8
-Opposing Unit Elimination Multiple: $NUM9
-Advance Multiple: $NUMA
-City Conquest Multiple: $NUMB
-Victory Point Location Occupation Value: $NUMC
-Raw Materials Value: $NUMD
-Gold For Raw Materials: $NUME
+回合数：$NUM0
+时间：$NUM2 分钟
+胜利点：$NUM1
+淘汰城市数：$NUM3
+文化限制 1 城市：$NUM4
+文化限制所有城市：$NUM5
+统治 地形成就：$NUM6
+统治 人口百分比：$NUM7
+奇观完成倍数：$NUM8
+敌方单位消灭倍数：$NUM9
+科技倍数：$NUMA
+城市征服倍数：$NUMB
+胜利点地点占领值：$NUMC
+原材料价值：$NUMD
+原材料金币：$NUME
 
 #MP_END_GAME_LIMITS_SERVER_SCENARIO
 #xs 440
-#ok_text Change selected limit
-#cancel_text Close
-#caption Multiplayer Game Limits
-Game Limited By:
-Turns: $NUM0
-Time:  $NUM2 minutes
+#ok_text 更改所选限制
+#cancel_text 关闭
+#caption 多人游戏限制
+限制方式：
+回合数：$NUM0
+时间：$NUM2 分钟
 #itemlist
-Victory Points: $NUM1
+胜利点：$NUM1
 
 #LIMIT_VP
 #xs 440
-#caption Game Victory Point Limit
+#caption 游戏胜利点上限
 
 #LIMIT_TURN
 #xs 440
-#caption Game Turn Limit
+#caption 游戏回合上限
 
 #LIMIT_ELIM
 #xs 440
-#caption Game City Elimination Limit
+#caption 游戏城市淘汰上限
 
 #LIMIT_CITY
 #xs 440
-#caption Game Culture 1 City Limit
+#caption 游戏文化 1 城市上限
 
 #LIMIT_CIV
 #xs 440
-#caption Game Culture Entire Civ Limit
+#caption 游戏文化全文明上限
 
 #LIMIT_DOMT
 #xs 440
-#caption Game Domination Territory Percent
+#caption 游戏统治领土百分比
 
 #LIMIT_DOMP
 #xs 440
-#caption Game Domination Population Percent
+#caption 游戏统治人口百分比
 
 #LIMIT_WONDER
 #xs 440
-#caption Game Wonder Multiple
+#caption 游戏奇观倍数
 
 #LIMIT_KILLS
 #xs 440
-#caption Game Opposition Destroy Multiple
+#caption 游戏敌方摧毁倍数
 
 #LIMIT_ADVANCE
 #xs 440
-#caption Game Technology Advance Multiple
+#caption 游戏科技倍数
 
 #LIMIT_CONQUEST
 #xs 440
-#caption Game City Conquest Multiple
+#caption 游戏城市征服倍数
 
 #LIMIT_VPLOC
 #xs 440
-#caption Game Victory Points Location
+#caption 游戏胜利点地点
 
 #LIMIT_VPCAP
 #xs 440
-#caption Game Victory Points Special Unit Capture
+#caption 游戏胜利点特殊单位俘获
 
 #LIMIT_TIME
 #xs 440
-#caption Game Time Limit
+#caption 游戏时限
 
 #MP_CLIENT_RESYNCH
 #text
-Out of synch Message detected.  Please return to multiplayer lobby, and reconnect to game.
+检测到不同步消息。请返回多人游戏大厅,然后重新连接游戏。
 
 #MP_SERVER_RESYNCH
 #text
-Out of synch Message detected.  Please return to multiplayer lobby, and reconnect to game.
+检测到不同步消息。请返回多人游戏大厅,然后重新连接游戏。
 
 #MP_NO_LOAD
 #text
-Cannot load a game while currently running a multiplayer game.  Please exit to load.
+运行多人游戏时无法载入游戏。请退出后再载入。
 
 #MP_NO_NEW_GAME
 #text
-Cannot start a new game while currently running a multiplayer game.  Please exit to start another game.
+运行多人游戏时无法开始新游戏。请退出后再开始新游戏。
 
 #MP_RESYNCH
 #text
-Out of synch message detected.  Saving synch file as "resynch.sav".  Please restart game, choose load, and load this save game.
+检测到不同步消息。将同步文件保存为「resynch.sav」。请重启游戏,选择载入……
 
 #MP_CONNECT_ATTEMPT
-Attempting to connect to multiplayer game
+正在尝试连接多人游戏
 
 #MP_CONNECT_FAILED
-Failed to connect to multiplayer game.  If you are behind a firewall, consult the readme for information about ports that need to be opened.  Additionally, be sure the host is not behind a firewall.
+无法连接多人游戏。如果您位于防火墙后,请参阅自述文件以获取……
 
 #MP_TOO_MANY_PLAYERS
-Too many players are in this game (Scenario cannot handle this many).  Please remove some so the game can launch.
+此游戏中玩家过多(剧本无法处理这么多玩家)。请移除一些玩家,以便游戏……
 
 #MP_OTHER_PLAYERS_CONNECTED
-Other players are currently connected to your hotseat game.  You must remove them before beginning.
+其他玩家当前已连接到您的热座游戏。开始游戏前必须移除他们。
 
 #MP_HOTSEAT_PLAYER_IN_NORMAL_GAME
-You currently have 'hotseat' players in a normal game, please set to computer, open, or close these slots.
+您目前在普通游戏中有「热座」玩家,请将其设置为电脑、开放或关闭……
 
 #MP_CHANGE_SESSION_NAME
-#caption Change Session Name
+#caption 更改房间名称
 
-New Name:
+新名称：
 
 #MP_NO_SAME_RACES
-You may not have multiple players of the same race in one game.  Please make the required changes.
+在一个游戏中不能有多个相同文明的玩家。请进行必要的更改。
 
 #MP_GAME_FULL
-This game is full -- you may not join.
+此游戏已满——您无法加入。
 
 #DIRECT_IP_CONNECT
-#caption Enter IP to Connect to
+#caption 输入要连接的 IP
 
-IP Address:
+IP 地址：
 
 #MP_NO_EXIT
-You may not launch or cancel the game at this point.  This may be due to a player loading a game or a player attempting a connection.
+此时您无法启动或取消游戏。这可能是因为玩家正在载入游戏或……
 
 #MP_NO_KICK_WHILE_LOADING
-You may not kick a player while he is receiving a game to be loaded.
+在玩家正在接收要载入的游戏时,您无法踢出该玩家。
 
 #MP_NO_KICK_WHILE_JOINING
-You may not kick a player until he has completed joining the game.
+在玩家完成加入游戏前,您无法踢出该玩家。
 
 #MP_NO_LOAD_WHILE_LOADING
-You may not alter any game settings until the current game has finished loading.
+在当前游戏完成载入前,您无法更改任何游戏设置。
 
 #MP_CHOOSE_GAMETYPE
-#caption Choose Multiplayer Game Type
-ESRB Notice: Game experience may change during online play. 
+#caption 选择多人游戏类型
+ESRB 提示:游戏体验可能在在线游戏中发生变化。
 #itemlist 
-Internet 
-Local Area Network (LAN) 
-Hotseat 
-Play by E-mail
+互联网
+局域网 (LAN)
+热座
+电子邮件回合制
 
 #MP_NO_HOST_WHILE_IN_ROOM
-Host Error: Players remain in GameSpy Arcade room.
+主机错误:玩家仍留在 GameSpy Arcade 房间中。
 
 #GAMESPY_WIN_FAILED
-Failed to connect to GameSpy (http://www.gamespy.com).  Please verify your internet connection, and try again in a few minutes.  You have been switched to viewing only local games.
+无法连接 GameSpy（http://www.gamespy.com）。请验证您的互联网连接,以及……
 
 # ; This line must remain at end of file
 
