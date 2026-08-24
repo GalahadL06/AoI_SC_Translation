@@ -1848,76 +1848,76 @@ $PLAYER0,$CIVNAME5 不这么容易原谅。这场战争将持续到我们完全满意为止。
 我们拒绝您那可悲的求饶。战争将继续!
 哈!
 不可能!$CIVNAME5 正在获胜!
-"Not a chance!"
-"Ha! You're a loser! No way, hoss!!"
-"Bah! I spit on your peace offer!"
-"$CIVNAME5 will not rest until your pathetic civilization is ground into dust!"
-"Hah! You cannot talk away your doom so easily, $PLAYER0. The war will continue until we're good and ready to stop it!"
-"Not likely! $CIVNAME5 is winning!"
-"Not a chance!"
-"Ha! You're a loser! No way, hoss!!"
-"I am afraid that $CIVNAME5 cannot do that, $PLAYER0. My generals are so enjoying themselves!"
-"No! The $CIVADJ7 are a vengeful people, and we will not stop until our honor is satisfied."
-"This war will continue until your cities are rubble and you are brought before me in chains!"
-"Not likely! $CIVNAME5 is winning!"
-"Not a chance!"
-"Ha! You're a loser! No way, hoss!!"
-"No! Your pathetic civilization must suffer for its aggression against the peaceful $CIVADJ6 people."
-"Never! We do not make peace with the likes of $CIVNAME1!"
-"Your contemptible pleas for mercy fall on deaf ears, $PLAYER0. The $CIVNOUN3 have made their beds: now they must lie in them."
-"Not likely! $CIVNAME5 is winning!"
-"Not a chance!"
-"Ha! You're a loser! No way, hoss!!"
-"Never! We will continue this war until $CIVNAME5 has achieved TOTAL victory!"
-"I'm afraid that the $CIVADJ6 people don't like you very much, $PLAYER0. Neither do I, for that matter. This war will continue."
-"We have not yet begun to fight! Arm the torpedoes - full speed ahead! Fifty-four forty, or fight! In other words, forget it."
-"Not likely! $CIVNAME5 is winning!"
-"Not a chance!"
-"Ha! You're a loser! No way, hoss!!"
-"This war will not end until the barbarian $CIVNOUN3 have learned proper respect for their betters. Go now."
-"The honor of $CIVNAME5 demands that we continue fighting until we have gotten more of your stuff. Forget about it!"
-"You cannot avert your doom so easily, $PLAYER0! This war will continue!"
-"Not likely! $CIVNAME5 is winning!"
-"Not a chance!"
-"Ha! You're a loser! No way, hoss!!"
-"No! I am charged by God to chastise your people for their many sins. This war will continue!"
-"No! $CIVNAME5 has suffered much at your hands, $PLAYER0! We will continue to fight until we are properly avenged!"
-"$CIVNAME5 can show no mercy to evil, godless cowards such as yourself. Go home and prepare for destruction!"
-"Not likely! $CIVNAME5 is winning!"
-"Not a chance!"
-"Ha! You're a loser! No way, hoss!!"
-"We will not discuss peace at this time!"
-"The $CIVADJ6 people are not to be swayed by your honeyed words, $PLAYER0! This war continues until we have achieved our goals."
-"Ah. So you find that $CIVNAME5 is more than a match for you, eh? Well, too bad. It's payback time, $PLAYER0!"
-"Not likely! $CIVNAME5 is winning!"
-"Not a chance!"
-"Ha! You're a loser! No way, hoss!!"
-"What? End this war now, when everything is going so splendidly? Don't make me laugh!"
-"Not a chance, $PLAYER0. Go die with your hapless armies!"
-"PEACE? Are you kidding? We're having a blast!"
-"Not likely! We are winning!"
-"Not a chance!"
-"Ha! You're a loser! No way, hoss!!"
-"NO! The gods demand many more sacrifices before we can end this conflict!"
-"Ha! Peace is for cowards and weaklings!"
-"Godlike $AI4 doesn't make peace with the likes of you! He destroys you and takes all of your stuff! Don't you know ANYTHING?!?"
-"Not likely! $CIVNAME5 is winning!"
-"Not a chance!"
-"Ha! You're a loser! No way, hoss!!"
-"No! The $CIVADJ7 will continue to fight until we achieve absolute victory!"
-"Never! This war will continue until the rivers run red with the blood of the vanquished $CIVADJ2 warriors!"
-"No! The war continues until we have achieved total victory!"
-"Not likely! We are winning!"
-"Not a chance!"
-"Ha! You're a loser! No way, hoss!!"
-"Ha! The $CIVADJ7 do not make peace with scheming villains such as you. We kill them!"
-"We will have peace - when all of your cities lie in ruins!"
-"No! The $CIVADJ6 people still clamor for the blood of $CIVNAME1!"
-"Not bloody likely! $CIVNAME5 is winning!"
-"Not a chance!"
-"Ha! You're a loser! No way, hoss!!"
-"Make peace with YOU? How amusing!"
-"No! You have done us much wrong, $PLAYER0. It's time to pay the piper."
+没门!
+哈!您是失败者!没门,伙计!!
+呸!我对您的和平提议啐一口!
+$CIVNAME5 不会停歇,直到您那可悲的文明被碾成齑粉!
+哈!$PLAYER0,您不能这么轻易地说走您的厄运。战争将继续,直到我们准备停手为止!
+不可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+恐怕 $CIVNAME5 做不到,$PLAYER0。我的将军们太享受这场战争了。
+不!$CIVADJ7 是记仇的民族,在我们的荣誉得到恢复之前我们不会停手!
+这场战争将持续到您的城市化为瓦砾,而您被带到……
+不可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+不!您那可悲的文明必须因其对和平民族的侵略而受苦!
+绝不!我们不与 $CIVNAME1 之流议和!
+$PLAYER0,您那卑鄙的求饶落入了聋耳。$CIVNOUN3 已经……
+不可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+绝不!我们将把这场战争继续到 $CIVNAME5 取得完全胜利!
+恐怕 $CIVADJ6 人民不太喜欢您,$PLAYER0。我们也不喜欢……
+我们还没开始战斗呢!装填鱼雷——全速前进!五十四……
+不可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+这场战争不会结束,直到野蛮的 $CIVNOUN3 学会恰当地尊重……
+$CIVNAME5 的荣誉要求我们继续战斗,直到我们得到更多……
+$PLAYER0,您不能这么轻易逃脱厄运!这场战争将继续!
+不可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+不!我奉神之命,惩罚您人民的诸多罪孽。这场战争将……
+不!$PLAYER0,$CIVNAME5 在您手下受尽苦难!我们会继续战斗下去!
+$CIVNAME5 不会对您这样邪恶、无神的懦夫展示怜悯。滚回家去……
+不可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+我们此时不会讨论和平!
+$CIVADJ6 人民不会被您甜蜜的言辞所动摇,$PLAYER0!这场战争将……
+啊。所以您发现 $CIVNAME5 比您更能匹敌,嗯?唉,太迟了。
+不可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+什么?现在一切进展顺利就结束这场战争?别让我……
+$PLAYER0,没门。去和您那倒霉的军队一起死吧!
+和平?您在开玩笑?我们正玩得开心!
+不可能!我们正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+不!众神要求更多的祭品,然后我们才能结束这场冲突!
+哈!和平是懦夫和弱者的专利!
+神一般的 $AI4 不与您之流议和!他毁灭您并拿走……
+不可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+不!$CIVADJ7 将继续战斗,直到我们取得绝对胜利!
+绝不!这场战争将继续,直到河流染上我等敌人的鲜血!
+不!战争将继续,直到我们取得完全胜利!
+不可能!我们正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+哈!$CIVADJ7 不与您这样的阴谋恶棍议和。我们杀了……
+我们会有和平的——等您所有的城市化为废墟!
+不!$CIVADJ6 人民仍在呐喊着要 $CIVNAME1 的鲜血!
+绝无可能!$CIVNAME5 正在获胜!
+没门!
+哈!您是失败者!没门,伙计!!
+与您议和?多可笑!
+不!$PLAYER0,您对我们做了许多错事。是时候付账了。
 "You'll not wriggle out of your doom that easily, $PLAYER0!"
 "I have always enjoyed your sense of humor. That and your screams. War forever!"
 "There will be no peace until the bones of the $CIVNOUN3 provide the foundation for our great nation."
