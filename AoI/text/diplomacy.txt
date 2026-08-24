@@ -662,28 +662,28 @@ $PLAYER0,或许您不知道,$CIVADJ2 部队已误闯 $CIVNAME5 在 $CITY3 附近的主权土地。您
 我们是否又得用臭鱼来掩盖您那些 $CIVADJ2『战士』在 $CITY3 附近的恶臭,还是您愿意立即召回他们?
 $PLAYER0,也许您不知道,$CIVADJ2 部队已越境进入 $CIVNAME5,正在粗暴地践踏 $CITY3 美丽的花圃。如果您是朋友,请召回他们。
 $PLAYER0,您的部队可没有轻手轻脚地穿过 $CITY3 的郁金香花田。恕我冒昧,建议您立即召回他们?
-"The foul odor of $CIVNAME1 grows strong around the beautiful $CIVADJ6 city of $CITY3. Have them removed - or they will all soon be fertilizer for our tulips!"
-“$PLAYER0, there appear to be $CIVADJ2 units straying near the city of $CITY3.  I would not like our friendship tested so.”
-“For a moment, I thought I saw a ragged band of stinking, drooling barbarians loitering near $CITY3, but then I realized they were merely $CIVADJ2 troops.  Perhaps they need reminding as to who rules them… for the present.”
-“Your barbaric encroachments will not be tolerated an instant longer, $PLAYER0.  Retreat from $CIVADJ6 territory immediately or blood will spill.”
-"My dear $PLAYER0, it seems that some of your troops have strayed a bit too far from their home. It would be wise of you to remove them from the vicinity of $CITY3, lest they be mistaken for Llamas and culled for meat."
-"It is enough that I, Earth Shaker, $AI4 of the $CIVNAME5, must suffer the folly of my own generals. Now, it seems, unwise $CIVADJ2 troops have strayed too close to $CITY3. Recall them – or else they will be pummeled to meal under the mighty feet of our scouts!"
-"The foul odor of your loose rogues has begun to filter through the streets of $CITY3. Remove them forthwith or their blood will flow in our gutters."
-"$PLAYER0, it has come to my attention that some of your troops approach the $CIVADJ6 city of $CITY3.  In the name of peace and friendship I, the mighty $AI4, request that you recall them post-haste."
-"$PLAYER0, reckless troops richly dressed in $CIVADJ2 uniforms threaten the $CIVADJ6 city of $CITY3.  Many lives will be spared if you ensure me now that they will soon depart."
-"Tempting the jaguar, are you?  Recall your wretched scourge from the vicinity of $CITY3 AT ONCE - or you will have more on your hands than your small skull can possibly imagine!"
+$CIVNAME1 的恶臭在美丽的 $CIVADJ6 城市 $CITY3 周围越来越浓。把他们撤走——否则他们很快就会全部变成我们郁金香的肥料!
+$PLAYER0,似乎有 $CIVADJ2 部队在城市 $CITY3 附近游荡。我不希望我们的友谊受到这样的考验。
+刚才,我还以为看见一伙衣衫褴褛、流着口水、发着恶臭的野蛮人在 $CITY3 附近徘徊,随后才意识到那不过是 $CIVADJ2 部队。也许需要提醒他们一下是谁在统治他们……暂时的。
+$PLAYER0,您那野蛮的侵犯一刻也不能再被容忍了。立即撤出 $CIVADJ6 领土,否则将血流成河。
+我亲爱的 $PLAYER0,看来您的一些部队离家出走得太远了。明智的做法是把他们从 $CITY3 附近撤走,免得他们被误当成美洲驼,宰了吃肉。
+我,大地震撼者,$CIVNAME5 的 $AI4,忍受我自己将军们的愚蠢也就罢了。现在,看来不明智的 $CIVADJ2 部队又误入了 $CITY3 太近的地方。召回他们——否则他们会被我们斥候的铁蹄碾成肉泥!
+您那些散漫游匪的恶臭已开始渗入 $CITY3 的街道。立即撤走他们,否则他们的血将流进我们的排水沟。
+$PLAYER0,我注意到您的一些部队正在逼近 $CIVADJ6 的城市 $CITY3。以和平与友谊之名,我,强大的 $AI4,请求您尽快召回他们。
+$PLAYER0,身着 $CIVADJ2 华丽制服的鲁莽部队威胁着 $CIVADJ6 的城市 $CITY3。如果您现在向我保证他们即将撤离,许多生命将得以保全。
+这是在试探美洲豹吗?立即从 $CITY3 附近召回您那可悲的祸害——否则您将面临的麻烦,远非您那颗小脑袋所能想象!
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = AI's civ
-; $CIVADJ2 = The AI's people (ADJ)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = AI 的文明
+; $CIVADJ2 = AI 的人民(形容词)
 #AIBORDERWAR
 #civ 0
 #power 0
 #mood 1
 #random 1
-"Hey shitface, you aware that your movement of troops into $CIVADJ2 territory constitutes a declaration of war against $CIVNAME1, don't you? You have four weeks to remove your bush league army from our soil. Failure to comply will result in hostilities"
-"My intelegensia has advised me that your troops are in our territory. This is clearly a declaration of war against $CIVNAME1. Remove them at once or our mighty army will smash your forces!"
-"Are you #@!*-ing kidding me?! Know that your 'cracka-ass' troops in our territory constitutes a declaration of war against $CIVNAME1! Be guided accordingly."
+嘿,蠢货,您知道您的部队开进 $CIVADJ2 领土构成了对 $CIVNAME1 的宣战吧?您有四周时间把您那三流军队从我们的土地上撤走。不服从将导致敌对行动。
+我的智囊团告知我,您的部队在我们的领土内。这显然是对 $CIVNAME1 的宣战。立即撤走他们,否则我们强大的军队将粉碎您的部队!
+您在跟我开玩笑吗?!要知道,您那自以为是的部队在我们领土内构成了对 $CIVNAME1 的宣战!请好自为之。
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
