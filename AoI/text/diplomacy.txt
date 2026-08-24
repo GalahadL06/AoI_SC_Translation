@@ -768,44 +768,44 @@ $CIVNAME5 感谢您,$PLAYER0。
 您明智地理解了这次警告。$CIVNAME5 感谢您。
 明智的选择,$PLAYER0。
 您的部队现在必须撤离,$PLAYER0。但我接受您对这次逾越的遗憾。
-"Very well just try to be more aware of such things in the future."
-"Do not test my patience again!"
-"My people are happy that the troops of $CIVNAME1 will manage to find their own way out of our lands. Do not let them so stray again."
-"A wise decision to remove your rabble from our lands before the mighty $CIVADJ6 legions laid them to waste."
-"Go, and be gone! The next time that your dogs of war pollute our lands I, the mighty $AI4, will no doubt be less tolerant."
-"Very well - depart. Do not again test the friendship of the $CIVNAME6 people in such a manner, $PLAYER0."
-"We will let your troops go in peace - this time. It would be wise of you, $PLAYER0, not to test our patience again in such a way, or I may not again be able to stay the keen blades of my proud warriors."
-"By agreeing to turn tail quickly, the wrath of Kumarbis, father of the $CIVADJ6 gods, will not be visited upon that pathetic mob that you call troops. Let them not be seen in these parts again or they will pay with their wretched lives!"
-"Thank you for ensuring the swift departure of your troops, $PLAYER0. I'm sure that it was all an unfortunate misunderstanding."
-"$CIVNAME5 is pleased to hear that your troops will depart. Please do not again trespass upon our lands!"
-"Ah, a pity. We were looking so forward to a scuffle. But perhaps it is better this way, as we won't now ruin our weapons upon thick $CIVADJ2 skulls."
-"I am relieved to hear of your troops' imminent departure, $PLAYER0. Expect to receive a bill for the damages they caused."
-"It is well that your troops will depart my sovereign lands, $PLAYER0. Many $CIVADJ2 lives have been spared."
-"A prudent choice, $PLAYER0, to recall your rabble. Unfortunately, their foul stench still lingers."
-"Thank you for attending to the matter quickly, $PLAYER0."
-"It is well that they depart, $PLAYER0, as we grow quickly bored of ill-mannered and humorless barbarians."
-"I am relieved that their stay will be of short duration, $PLAYER0, as my citizens find their odor quite offensive.”
-“I appreciate your prompt and disciplined attention to this matter, $PLAYER0.”
-“I am sure you understand that the $CIVADJ6 empire cannot tolerate such incursions.  Bar——er, allies – respect only strength.”
-“My generals beg me to unleash the mighty $CIVADJ6 armies against the $CIVNOUN3.  If you continue to violate the sovereign territory of the $CIVADJ7, I will find it much more difficult to deny their wish.”
-"My people are happy that your $CIVADJ6 troops will find their own way out of our lands. Do not let them stray again, or like an avalanche I, the Earth Shaker, will ‘tumble’ upon them will all my might."
-"A wise decision to remove your rabble from our lands before the mighty $CIVADJ6 legions laid them to waste."
-"Go, and be gone! The next time that your dogs of war pollute our mountains I, the mighty Earth Shaker $AI4, will no doubt be less tolerant."
-"Very well then - depart. Do not again test the friendship of the $CIVNAME6 people in such a manner, $PLAYER0, or out of thin air, the jaguar will rise and smote your ruin in the letting of blood and the tearing of flesh."
-"We will let your troops go in peace - this time.  It would be wise of you, $PLAYER0, not to test our patience again in such a way, or my javelin warriors will swell the ranks of our working class with your enslaved sons and daughters."
-"By leaving quickly, the wrath of jaguar, the great spirit warrior of the $CIVADJ6 people, will not bar his teeth and tear your flesh from your face. Let your troops never be seen in these parts again or they will become my slaves!"
+很好,日后请对这类事情多加留意。
+别再试探我的耐心!
+我国人民很高兴 $CIVNAME1 的部队能找到自己的出路离开我们的土地。别再让他们如此迷路了。
+在强大的 $CIVADJ6 军团将您的乌合之众践踏于脚下之前,将其从我们的土地上撤走是明智的决定。
+走开,走开!下次您的战争之狗污染我们的土地时,我,强大的 $AI4,无疑会更不容忍。
+很好——离开。$PLAYER0,不要再以这种方式试探 $CIVNAME6 人民的友谊。
+这次我们让您的部队和平离开。但这明智的,$PLAYER0,不要再以这种方式试探我们的耐心,否则我可能无法再阻止我骄傲的战士们亮出锐利的刀锋。
+由于您迅速夹尾而逃,$CIVADJ6 神祇之父库马尔比的怒火不会降临您那可怜的乌合之众——也就是您所谓的部队上。别让他们再出现在这片土地,否则他们将以他们那可悲的小命付出代价!
+感谢您确保您部队的迅速撤离,$PLAYER0。我相信这只是一次不幸的误会。
+$CIVNAME5 很高兴得知您的部队即将离开。请不要再擅自闯入我们的土地!
+啊,可惜。我们本来很期待一场混战呢。但也许这样更好,这样我们就不会把武器浪费在您那厚实的 $CIVADJ2 脑壳上了。
+$PLAYER0,得知您的部队即将撤离,我感到宽慰。等着一份他们造成的损失账单。
+$PLAYER0,您的部队将离开我的主权土地,这很好。许多 $CIVADJ2 的性命得以保全。
+$PLAYER0,召回您的乌合之众是谨慎之举。可惜,他们的恶臭仍然挥之不去。
+感谢您如此迅速地处理此事,$PLAYER0。
+$PLAYER0,他们离开是好事,因为我们很快就会对无礼又毫无幽默感的野蛮人感到厌倦。
+$PLAYER0,他们逗留的时间如此短暂,令我感到宽慰,因为我国公民觉得他们的气味相当冒犯。
+$PLAYER0,我感谢您对此事的迅速和纪律严明的处理。
+我相信您能理解 $CIVADJ6 帝国不能容忍如此入侵。巴——呃,盟友——只尊重实力。
+我的将军们恳求我释放强大的 $CIVADJ6 军队对抗 $CIVNOUN3。如果您继续侵犯 $CIVADJ7 的主权领土,我将很难再拒绝他们的请求。
+我国人民很高兴您 $CIVADJ6 的部队能找到自己的方式离开我们的土地。别再让他们迷路了,否则我,大地震撼者,会像雪崩一般『倾覆』于他们全体的威力之下。
+在强大的 $CIVADJ6 军团将您的乌合之众践踏于脚下之前,将其从我们的土地上撤走是明智的决定。
+走开,走开!下次您的战争之狗污染我们的山脉时,我,强大的大地震撼者 $AI4,无疑会更不容忍。
+很好——离开。$PLAYER0,不要再以这种方式试探 $CIVNAME6 人民的友谊,否则美洲豹会凭空而起,让血流成河、撕肉成片,毁灭您。
+这次我们让您的部队和平离开。但这对您是明智的,$PLAYER0,不要再以这种方式试探我们的耐心,否则我的标枪手会让您那被奴役的儿女充入我们的劳工大军。
+通过迅速离开,$CIVADJ6 人民伟大的灵魂战士美洲豹的怒火不会让他龇牙撕裂您脸上的血肉。让您的部队永远不要再出现在这片土地,否则他们就会沦为我的奴隶!
 
 
 ; $PLAYER0 = player's name
-; $CIVNAME1 = AI's civ.
+; $PLAYER0 = 玩家的名称
 #AIOVERLOOK
 #civ 0
 #power 0
 #mood 1
 #random 1
-"You have risked much, $PLAYER0. However $CIVNAME1 will ignore this incident for the sake of our friendship."
-"Good. $CIVNAME1 shall overlook your blunder for now."
-"Your foolish action has almost precipitated a war between our people! Do not let this happen again!"
+$PLAYER0,您冒了很大风险。不过为了我们的友谊,$CIVNAME1 将忽视这一事件。
+很好。$CIVNAME1 暂且放过您的失误。
+您愚蠢的行为几乎引发了我们两国之间的战争!别让这种事再发生!
 
 #AIWILLACCEPT
 #civ 0
