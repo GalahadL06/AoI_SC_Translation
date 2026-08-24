@@ -488,26 +488,26 @@
 「我们的和平条约即将到期。延长它将惠及我们两国人民。」
 「正如巨狮能与卑贱的豺狼和谐共存,我们两国人民也能和平相处。您愿意延长我们的和平条约吗?」
 「$CIVADJ5 人民希望延长我们的和平条约,$PLAYER0。希望伟大的 $CIVADJ2 人民会同意。」
-"All we are saying, is 'give peace a chance.' Let's renew our peace treaty, $PLAYER0: what do you say?"
-"Conflict is bad for business, $PLAYER0, don't you think? Let's renew our peace treaty."
-"Our peace treaty is about to expire, $PLAYER0. The $CIVADJ5 people would be sorrowful indeed if we did not extend it."
-"Peace is better than war. $PLAYER0, let us renew the treaty between $CIVNAME4 and $CIVNAME1!"
-"Let it not be said that $CIVNAME4 was the first to break the peace - even when we could destroy you with ease. Shall we extend our treaty?"
-"By the grace of God, the peace between us has held. The $CIVADJ5 people would like to extend the treaty with $CIVNAME1. Will you agree?"
-"Blessed are the peacemakers, $PLAYER0. Will you not agree to extend our treaty?"
-"$CIVNAME4 has enjoyed the peace between us, $PLAYER0. It would be in your best interests to agree to renew it."
-"The treaty between $CIVNAME4 and $CIVNAME1 is about to expire. In the interests of world peace, I sincerely hope that you will agree to extend it."
-"My people hate war, $PLAYER0. Let us ensure the peace by extending our treaty!"
-"$CIVNAME4 wishes to continue our peace treaty, $PLAYER0. For the sake of $CIVNAME1, I sincerely recommend that you agree to extend it."
-"$AI3 salutes Mighty $PLAYER0. Our peace treaty is about to expire: let us extend it and continue our most successful partnership!"
-"Perhaps an extension of the peace treaty would ease tensions between us."
-"Our peace treaty has been most useful to $CIVNAME4, $PLAYER0. You would be wise to agree to extend it."
-"$PLAYER0, the $CIVADJ6 have profited greatly from our friendship with your people. Will you not agree to extend the peace treaty?"
-"$PLAYER0, Let us extend our peace treaty so as to better ready ourselves for the next inevitable conflict!"
-"Unfortunately, the gods insist that I refrain from eradicating your people at this time. So we might as well extend the peace treaty. I guess."
-"Our peace with $CIVNAME1 has been both honorable and profitable. Let us extend it!"
-"I, Mighty $AI3, extend my hand in friendship to you, $PLAYER0. Will you not renew our peace treaty now?"
-"The friendship of the $CIVADJ6 is difficult to come by, $PLAYER0. Do not squander it. I urge you to renew our peace agreement now."
+「我们要说的只是:『给和平一个机会』。让我们续签和平条约吧,$PLAYER0:您意下如何?」
+「冲突对生意不利,$PLAYER0,您不觉得吗?让我们续签和平条约吧。」
+「我们的和平条约即将到期,$PLAYER0。如果我们不延长它,$CIVADJ5 人民将真的感到悲伤。」
+「和平好过战争。$PLAYER0,让我们续签 $CIVNAME4 与 $CIVNAME1 之间的条约吧!」
+「绝不能说 $CIVNAME4 率先破坏和平——即便我们能轻易毁灭你们。我们要延长条约吗?」
+「托上帝的恩典,我们之间的和平得以维持。$CIVADJ5 人民愿意与 $CIVNAME1 延长条约。您同意吗?」
+「使人和睦的人有福了,$PLAYER0。您不愿意延长我们的条约吗?」
+「$CIVNAME4 享受了我们之间的和平,$PLAYER0。同意续约符合您的最大利益。」
+「$CIVNAME4 与 $CIVNAME1 之间的条约即将到期。为了世界和平,我诚挚地希望您同意延长它。」
+「我的人民憎恨战争,$PLAYER0。让我们通过延长条约来确保和平!」
+「$CIVNAME4 希望延续我们的和平条约,$PLAYER0。为了 $CIVNAME1 着想,我诚挚地建议您同意延长。」
+「$AI3 向强大的 $PLAYER0 致敬。我们的和平条约即将到期:让我们延长它,延续我们这段极为成功的伙伴关系!」
+「也许延长和平条约能缓解我们之间的紧张关系。」
+「这份和平条约对 $CIVNAME4 大有裨益,$PLAYER0。您若同意延长,才是明智之举。」
+「$PLAYER0,$CIVADJ6 从与贵国人民的友谊中获益良多。您不愿意延长和平条约吗?」
+「$PLAYER0,让我们延长和平条约,以便为下一场不可避免的冲突做更充分的准备!」
+「遗憾的是,神明坚持要我此时克制,不消灭您的人民。所以我们不妨延长和平条约。我想是吧。」
+「我们与 $CIVNAME1 的和平既光荣又有利可图。让我们延长它!」
+「我,强大的 $AI3,向您伸出友谊之手,$PLAYER0。您现在不愿意续签我们的和平条约吗?」
+「$CIVADJ6 的友谊来之不易,$PLAYER0。不要浪费它。我敦促您现在就续签我们的和平协定。」
 "$PLAYER0. Let us sit down together in amity and smoke the pipe of peace. Will you not agree to extend our treaty?"
 "The $CIVADJ5 people graciously offer to extend our peace treaty with $CIVNAME1."
 "The $CIVADJ6 are righteous in war and just in peace. We offer your unfortunate civilization the opportunity to extend our treaty."
