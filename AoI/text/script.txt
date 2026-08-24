@@ -1302,201 +1302,201 @@ $CIVNAME0 攻击了我们在 $CIVNAME1 的「兄弟」。我们的 $LINK<共同防御条约=GCON_Agre
 
 #MUTUALPROTECTIONWARONUS
 #advisor Foreign Angry
-Our righteous crusade against the sniveling $CIVNAME0, has caused the $CIVNAME1 to declare war on us!
-^They had a $LINK<mutual protection pact=GCON_Agreements>!
+我们对哀嚎的 $CIVNAME0 的正义讨伐导致 $CIVNAME1 向我们宣战。
+^他们之间有 $LINK<共同防御条约=GCON_Agreements>！
 
 
 #MILITARYALLIANCEOURWAR
 #advisor Foreign Happy
-We have agreed with $CIVNAME0 to punish $CIVNAME1. We declare war upon $CIVNAME1.
+我们与 $CIVNAME0 同意惩罚 $CIVNAME1。我们向 $CIVNAME1 宣战。
 
 
 #MILITARYALLIANCEWARONUS
 #advisor Foreign Angry
-The treacherous $CIVNAME0 and the evil $CIVNAME1 have declared war on us! They have a military alliance to destroy us!
+背信弃义的 $CIVNAME0 和邪恶的 $CIVNAME1 向我们宣战！他们之间有军事同盟！
 
 
 #MAKEPEACE
 #advisor Foreign Happy
-$CIVNAME0 and $CIVNAME1 have signed a peace treaty.
+$CIVNAME0 和 $CIVNAME1 已签署和平条约。
 
 
 #MUTUALPROTECTIONPACT
 #advisor Foreign
-$CIVNAME0 and $CIVNAME1 have signed a mutual protection pact.
+$CIVNAME0 和 $CIVNAME1 已签署共同防御条约。
 
 
 #MILITARYALLIANCEAGAINSTUS
 #advisor Foreign Angry
-$CIVNAME0 and $CIVNAME1 have signed a military alliance against us!
+$CIVNAME0 和 $CIVNAME1 已签署针对我们的军事同盟！
 
 
 #MILITARYALLIANCE
 #advisor Foreign
-$CIVNAME0 and $CIVNAME1 have signed a military alliance against $CIVNAME2.
+$CIVNAME0 和 $CIVNAME1 已签署针对 $CIVNAME2 的军事同盟。
 
 
 #TRADEEMBARGO
 #advisor Foreign Angry
-$CIVNAME0 and $CIVNAME1 have signed a trade embargo against us.
-^Didn't I tell you they were evil...?
+$CIVNAME0 和 $CIVNAME1 已签署针对我们的贸易禁运。
+^我不是告诉过您他们很邪恶吗……？
 
 
 #TRADEEMBARGOENDS
 #advisor Foreign Happy
-The trade embargo against us between $CIVNAME0 and $CIVNAME1 has ended.
+$CIVNAME0 与 $CIVNAME1 针对我们的贸易禁运已结束。
 
 
 #SUMMARY_CIV_DESTROYED_BY_CIV
 #advisor Foreign Sad
-The rampaging $CIVADJ1 forces have destroyed the $CIVNOUN0.
+肆虐的 $CIVADJ1 军队已摧毁 $CIVNOUN0。
 
 
 #SUMMARY_CIV_DESTROYED
 #advisor Foreign Happy
-The $CIVNOUN0 have been destroyed.
+$CIVNOUN0 已被摧毁。
 
 
 #SUMMARY_THEY_DECLARE_WAR_ON_US
 #advisor Foreign Angry
-The $CIVNOUN0 declared war on us!
+$CIVNOUN0 向我们宣战！
 
 
 #SUMMARY_DECLARE_WAR
 #advisor Foreign Surprised
-$CIVNAME0 declared war on the $CIVNOUN1.
+$CIVNAME0 向 $CIVNOUN1 宣战。
 
 
 #TECH_MUST_SELECT_FOR_STEALING
 #map_center 1
 #advisor Foreign Happy
-Our agent in $CITY1 needs to know what area of research to pursue, $RULER_TITLE0.
+$RULER_TITLE0,我们的间谍在 $CITY1 需要知道应研究哪个方向。
 
 #TECH_THEFT_CONFIRMATION
 #advisor Foreign Happy
-Would you like us to steal, $LINK0, $RULER_TITLE0?
+$RULER_TITLE0,您希望我们窃取 $LINK0 吗？
 
 #TECH_HAS_NOT_LEARNED
 #advisor Foreign Happy
-$RULER_TITLE0, $TITLE1 $LEADER2 doesn't understand these secrets.
+$RULER_TITLE0,$TITLE1 $LEADER2 不了解这些秘密。
 
 
 #TECH_ALREADY_LEARNED_STEALING
 #advisor Foreign Happy
-$RULER_TITLE0, we've already learned these secrets.
+$RULER_TITLE0,我们已经学到了这些秘密。
 
 #CARROT
 #advisor Happy
-Compared to you, most people have the IQ of a carrot...
+与您相比,大多数人只有胡萝卜的智商……
 
 
 #NODIPLOMACY
 #advisor Foreign Angry
-The $CIVNOUN0 refused to acknowledge our envoy!
+$CIVNOUN0 拒绝接见我们的使者！
 
 
 #FA_NO_KNOWLEDGE
-Sorry, but we have no knowledge of the $CIVADJ0 military.
+抱歉,我们对 $CIVADJ0 的军队一无所知。
 
 
 #FA_BEST_UNIT
-The best unit the $CIVNOUN0 have [-- that we know of --] is the $UNIT1.
+$CIVNOUN0 所拥有的最佳单位[——据我们所知——]是 $UNIT1。
 
 
 #FA_CULTURAL
-The $CIVADJ0 people are [$CULTURAL_OPINION1] our culture.
+$CIVADJ0 的人民对我们的文化持 [$CULTURAL_OPINION1] 态度。
 
 
 #FA_NO_CAN_TRADE
-We cannot trade with the $CIVADJ0 people. We need a $LINK<viable trade route=GCON_Trade>.
+我们无法与 $CIVADJ0 的人民进行贸易。我们需要 $LINK<可行的贸易路线=GCON_Trade>。
 
 
 #FA_IMPORT_GOOD
-We could trade with the $CIVNOUN0 if you like, sire. They have some fine $RESOURCES1 to trade.
+陛下,我们可与 $CIVNOUN0 进行贸易。他们有一些优质的 $RESOURCES1 可以交易。
 
 
 #FA_NO_SURPLUS
-Unfortunately, the $CIVNOUN0 do not have any surplus resources to trade with us.
+很遗憾,$CIVNOUN0 没有任何剩余资源可与我们交易。
 
 
 #FA_WE_NO_SURPLUS
-We have no surplus goods to trade to the $CIVNOUN0.
+我们没有剩余货物可与 $CIVNOUN0 交易。
 
 
 #FA_EXPORT_GOOD
-The $CIVNOUN0 might go for some of our $RESOURCES1.
+$CIVNOUN0 可能会喜欢我们的一些 $RESOURCES1。
 
 
 #comment MOOD = happy, indifferent, annoyed
 #FA_HAPPINESS_1
-The $CIVNOUN0 are $MOOD1 toward us.
+$CIVNOUN0 对我们持 $MOOD1 态度。
 
 #FA_HAPPINESS_2
-The $CIVNOUN0 are $MOOD1 with us.
+$CIVNOUN0 与我们相处 $MOOD1。
 
 #comment ________________________________________________________________________________________FOREIGN GAMESTOPPERS
 
 #CONFIRMDIPLOMACY
 #advisor Foreign Happy
-The $CIVNOUN0 have sent an envoy to meet with our diplomats. Will you see them?
+$CIVNOUN0 派出使者会见我们的外交官。您要接见他们吗？
 #itemlist
-Yes and break out the Montecristos and Johnny Walker Blue.
-No. Send them away at once!
+是,拿出蒙特克里斯托和尊尼获加蓝牌。
+不。立刻送走！
 
 
 #CONFIRMRENEGOTIATEPEACE
 #advisor Foreign Surprised
-Are you sure we should renegotiate peace?
+您确定我们应该重新谈判和平吗？
 #itemlist
-Yes. Absolutely.
-No. Maybe not.
+是。绝对确定。
+不。也许不应该。
 #active 1
 
 
 #DECLARE_WAR
 #advisor Foreign Sad
 #text
-$RULER_TITLE1, this will cause war with the $CIVADJ0 people.
-^Are you sure?
+$RULER_TITLE1,这将引发与 $CIVADJ0 人民的战争。
+^您确定吗？
 #itemlist
-I said [DO IT!]
-No. You're right, perhaps we should re-consider.
+我说[做！]
+不。您说得对,或许我们应该重新考虑。
 #active 1
 
 
 #VERBOSE_CIV_DESTROYED
 #advisor Foreign Sad
 #text
-$RULER_TITLE2, we have news, the $CULTURAL_LEVEL3 $CIVNOUN0 were destroyed.
+$RULER_TITLE2,我们有消息,$CULTURAL_LEVEL3 的 $CIVNOUN0 已被摧毁。
 #itemlist
-What's the big picture?
-Well that's just too bad...
+全局如何？
+唉,真可惜……
 #active 1
 
 
 #VERBOSE_CIV_DESTROYED_BY_CIV
 #advisor Foreign Sad
 #text
-$RULER_TITLE2, the $CULTURAL_LEVEL3 $CIVNOUN0 were destroyed by $CIVADJ1 forces.
+$RULER_TITLE2,$CULTURAL_LEVEL3 的 $CIVNOUN0 被 $CIVADJ1 军队摧毁了。
 #itemlist
-What's the big picture?
-Well that's just too bad, isn't it?
+全局如何？
+唉,这真是太糟糕了,不是吗？
 #active 1
 
 #comment _________________________________________________________________________________________SCIENCE STATEMENTS
 
 #TECH_FREE
 #advisor Science Happy
-$RULER_TITLE0, our $WISEMEN1 have mastered the secret of $LINK0.
+$RULER_TITLE0,我们的 $WISEMEN1 已掌握 $LINK0 的奥秘。
 
 #GOODY_TECH
 #advisor Science Happy
-The $BARBARIAN0 tribe has taught us 
-^^$LINK0.
+$BARBARIAN0 部落已教会我们
+^^$LINK0。
 
 #TECH_MUST_SELECT_FOR_RESEARCH
 #advisor Science Angry
-$RULER_TITLE0, our $WISEMEN1 need guidance. What shall we research?
+$RULER_TITLE0,我们的 $WISEMEN1 需要指导。我们应研究什么？
 
 #TECH_ALREADY_LEARNED
 #advisor Science Angry
