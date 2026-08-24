@@ -454,40 +454,40 @@
 「这笔交易结束了。延长它的事想都别想。」
 「这项安排结束了,我们不打算延长它。接受现实吧。」
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $AI3 = AI's name
-; $CIVNAME4 = AI's Civ
-; $CIVADJ5 = AI's people (ADJ)
-; $CIVADJ6 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $AI3 = AI 的名称
+; $CIVNAME4 = AI 的文明
+; $CIVADJ5 = AI 的人民(形容词)
+; $CIVADJ6 = AI 的人民(名词)
 #AIRENEGOTIATEPEACE
 #civ 1
 #power 1
 #mood 0
 #random 1
-"$PLAYER0, our treaty is on the verge of expiring. Do you not think we should renew our commitment to peace?"
-"For the good of the world, we should renew our treaty. Let it not be said that the $CIVADJ6 broke the peace!"
-"$PLAYER0, our peace treaty is about to expire. For the sake of world peace, we will extend it if you desire."
-"$PLAYER0, our peace treaty is about to expire. Should we not renew it and confound the world with the unshakeable friendship of our two people?"
-"$PLAYER0, the treaty between $CIVNAME4 and $CIVNAME1 has been profitable for both of our people. Should we not renew it now?"
-"You will be relieved to know, $PLAYER0, that $CIVNAME4 has decided to renew our peace treaty."
-"$CIVNAME4 would like to extend our peace treaty, $PLAYER0. Do you agree?"
-"The allotted time for our peace treaty is ending. Shall we not extend it?"
-"You have an amusing little culture, $PLAYER0, and it pleases me not to wipe it from the face of the planet. Shall we renew our peace treaty?"
-"This peace treaty has been profitable for both $CIVNAME4 and $CIVNAME1. Come, friend: let us extend it!"
-"I, Mighty $AI3, would like to extend our peace treaty. Will you take my hand in friendship?"
-"Let it not be said that Mighty $CIVNAME4 cannot be merciful even to the lowliest of people. Come: let us extend our peace treaty!"
-"$CIVNAME4 extends greetings to our friend, $PLAYER0! Our peace treaty is about to expire: shall we not extend it?"
-"Let us extend our peace treaty, $PLAYER0, and our friendship will last for a thousand years!"
-"The friendly $CIVADJ5 folk would like to continue their partnership with your cute little culture, $PLAYER0. Will $CIVNAME1 renew our peace treaty?"
-"What the world needs now, $PLAYER0, is love: sweet love. Will you extend our peace treaty?"
-"$PLAYER0, our peace treaty is about to expire. It pleases the $CIVADJ5 people to extend it."
-"Mother $CIVNAME4 graciously offers to extend the present peace treaty. Isn't that nice of us?"
-"Peace is the first flower of the world, $PLAYER0. Shall we not extend our treaty?"
-"Our peace treaty is about to expire. It would benefit both our people if we were to extend it."
-"As a great lion can exist in harmony with a lowly jackal, our people too can live in peace. Will you extend our peace treaty?"
-"The $CIVADJ5 people wish to extend our peace treaty, $PLAYER0. I hope that the great $CIVADJ2 people will agree."
+「$PLAYER0,我们的条约即将到期。您不觉得我们应该重申对和平的承诺吗?」
+「为了世界的福祉,我们应当续约。绝不能让人说 $CIVADJ6 破坏了和平!」
+「$PLAYER0,我们的和平条约即将到期。为了世界和平,只要您愿意,我们就延长它。」
+「$PLAYER0,我们的和平条约即将到期。我们何不续约,让我们两国人民坚不可摧的友谊震惊世界?」
+「$PLAYER0,$CIVNAME4 与 $CIVNAME1 之间的条约对我们两国人民都有益处。我们何不现在续约?」
+「$PLAYER0,您会欣慰地得知,$CIVNAME4 已决定续签我们的和平条约。」
+「$CIVNAME4 愿意延长我们的和平条约,$PLAYER0。您同意吗?」
+「我们和平条约的期限即将结束。我们何不延长它?」
+「您那小小文化挺有意思,$PLAYER0,没把它从地球表面抹去令我心情愉快。我们要续签和平条约吗?」
+「这份和平条约对 $CIVNAME4 和 $CIVNAME1 都有益处。来吧,朋友:让我们延长它!」
+「我,强大的 $AI3,愿意延长我们的和平条约。您愿接受我伸出的友谊之手吗?」
+「绝不能说强大的 $CIVNAME4 连对最卑微的民族都不肯仁慈。来吧:让我们延长和平条约!」
+「$CIVNAME4 向我们的朋友 $PLAYER0 致意!我们的和平条约即将到期:我们何不延长它?」
+「让我们延长和平条约吧,$PLAYER0,我们的友谊将延续千年!」
+「友好的 $CIVADJ5 人民愿与您那可爱的小文化延续伙伴关系,$PLAYER0。$CIVNAME1 愿意续签我们的和平条约吗?」
+「$PLAYER0,这世界现在需要的是爱:甜蜜的爱。您愿意延长我们的和平条约吗?」
+「$PLAYER0,我们的和平条约即将到期。$CIVADJ5 人民乐于延长它。」
+「$CIVNAME4 母亲慨然提出延长当前的和平条约。我们是不是很好?」
+「和平是世界绽放的第一朵花,$PLAYER0。我们何不延长我们的条约?」
+「我们的和平条约即将到期。延长它将惠及我们两国人民。」
+「正如巨狮能与卑贱的豺狼和谐共存,我们两国人民也能和平相处。您愿意延长我们的和平条约吗?」
+「$CIVADJ5 人民希望延长我们的和平条约,$PLAYER0。希望伟大的 $CIVADJ2 人民会同意。」
 "All we are saying, is 'give peace a chance.' Let's renew our peace treaty, $PLAYER0: what do you say?"
 "Conflict is bad for business, $PLAYER0, don't you think? Let's renew our peace treaty."
 "Our peace treaty is about to expire, $PLAYER0. The $CIVADJ5 people would be sorrowful indeed if we did not extend it."
