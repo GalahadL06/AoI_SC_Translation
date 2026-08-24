@@ -2099,90 +2099,90 @@ $CIVNOUN2 的 $TITLE0 $LEADER1 的一名间谍在试图窃取我们世界地图时被捕。
 敌方炮击成功。改良设施被毁。
 
 #THEIRUNITBOMBARDSUCEEDED
-Medic! Medic! Man down! Our units injured.
+卫生员！卫生员！有人倒下！我们的部队受伤。
 
 #THEIRUNITBOMBSUCEEDED
-Enemy bombing run successful. Our units injured.
+敌方轰炸任务成功。我们的部队受伤。
 
 #AIRINTERCEPTED
-We were shot down by an enemy interceptor!
+我们被敌方拦截机击落！
 
 #AIRINTERCEPTORDESTROYED
-We shot down an enemy interceptor!
+我们击落了敌方拦截机！
 
 #AIRINTERCEPTSUCCESS
-Tally-ho! We intercepted an enemy!
+好极了！我们拦截了敌人！
 
 #AIRINTERCEPTFAILURE
-Our interceptor was shot down!
+我们的拦截机被击落！
 
 #AIRSAMINTERCEPTED
-We were shot down by an enemy SAM!
+我们被敌方防空导弹击落！
 
 #AIRFLAKINTERCEPTED
-We were shot down by an enemy anti-aircraft battery!
+我们被敌方防空炮击落！
 
 #BOMBFAILED
-Damnit! We missed!
+该死！我们没打中！
 
 #THEIRBOMBFAILED
-They missed!
+他们没打中！
 
 #BOMBSUCCEEDED
-Bombing run successful--improvements destroyed.
+轰炸任务成功——改良设施被毁。
 
 #THEIRBOMBSUCCEEDED
-Enemy bombing run successful--improvements destroyed.
+敌方轰炸任务成功——改良设施被毁。
 
 
 #NEEDEMPTYSQUARE
 #xs 320
-That action cannot be performed on a square already containing a settlement.
+该动作无法在已含殖民地的方格上执行。
 
 
 #NEEDGOOD
 #xs 320
-That action can only be performed on a square containing a $LINK<tradable good=GCON_NResources>.
+该动作只能在含 $LINK<可交易资源=GCON_NResources> 的方格上执行。
 
 
 #HAVEDESTROYED
 #map_center 1
-The $CIVNOUN0 have destroyed our terrain improvements near $CITY1!
+$CIVNOUN0 摧毁了我们在 $CITY1 附近的地形改良！
 
 
 #HAVEARTYDESTROYED
 #map_center 1
-$CIVADJ2 bombardment has destroyed improvements near $CITY1!
+$CIVADJ2 的炮击摧毁了 $CITY1 附近的改良设施！
 
 
 #PAUSED
 #xs 300
-$NAME0 has paused.
+$NAME0 已暂停。
 
 
 #UNPAUSED
 #xs 300
-$NAME0 has unpaused.
+$NAME0 已取消暂停。
 
 
 #CHANGINGSERVERS
 #xs 300
-Please wait while a player is removed from the game...
+正在移除一名玩家,请稍候……
 
 
 #AIRDROPFAILED
-Air drop failed!
+空投失败！
 
 
 #MADEAIRDROP
-$CIVADJ0 Paratroopers have landed!
+$CIVADJ0 空降兵已着陆！
 
 
 #ALREADYMOVED
-This unit has already moved.
+此部队已移动过。
 
 #NOALLIANCE_AGGRESSION
-No aggression against alliance.
+不得对盟友采取侵略行动。
 
 #DEBUGGOODS
 #xs 500
@@ -2194,208 +2194,208 @@ No aggression against alliance.
 
 #DIPLOADVICEMILITARY_MORETHANUS
 #advisor Foreign Sad
-The $CIVADJ0 military forces outnumber us! That's not good...
+$CIVADJ0 的军事力量超过我方！这不好……
 
 
 #DIPLOADVICEMILITARY_EQUALWITHUS
 #advisor Foreign Happy
-The $CIVADJ0 military force is about the same size as ours.
+$CIVADJ0 的军事力量与我方大致相当。
 
 
 #DIPLOADVICEMILITARY_LESSTHANUS
 #advisor Foreign Happy
-Our forces outnumber the $CIVNOUN0. That's good...
+我方兵力超过 $CIVNOUN0。这是好事……
 
 
 #DIPLOADVICESCIENCE_MORETHANUS
 #advisor Foreign Sad
-The $CIVADJ0 people are technologically advanced!
+$CIVADJ0 的人民科技先进！
 
 
 #DIPLOADVICESCIENCE_EQUALWITHUS
 #advisor Foreign Happy
-The $CIVADJ0 scientific achievements match our own.
+$CIVADJ0 的科学成就与我方相当。
 
 
 #DIPLOADVICESCIENCE_LESSTHANUS
 #advisor Foreign Happy
-The $CIVADJ0 scientists are not very advanced.
+$CIVADJ0 的科学家并不十分先进。
 
 
 #DIPLOADVICETHEIRSCIENCE_MORETHANUS
 #advisor Foreign Happy
-The $CIVADJ0 people say we are technologically advanced!
+$CIVADJ0 的人民说我方科技先进！
 
 
 #DIPLOADVICETHEIRSCIENCE_EQUALWITHUS
 #advisor Foreign Happy
-The $CIVADJ0 people feel they are our scientific equals.
+$CIVADJ0 的人民认为他们的科技与我方相当。
 
 
 #DIPLOADVICETHEIRSCIENCE_LESSTHANUS
 #advisor Foreign Sad
-The $CIVADJ0 people say we are technologically backwards.
+$CIVADJ0 的人民说我方科技落后。
 
 
 #ADVISORRANDDEF
 #advisor Happy
-Hail to the $TITLE0, baby!
+万岁,$TITLE0,宝贝！
 
 #DIPLOADVICEFEAR
 #advisor Foreign Happy
-The $CIVADJ0 army fears our $UNIT1.
+$CIVADJ0 的军队害怕我们的 $UNIT1。
 
 
 #DIPLOADVICETHEIRCULTURAL
-The $CIVADJ1 people are [$CULTURAL_OPINION0] our culture.
+$CIVADJ1 的人民对我们的文化持 [$CULTURAL_OPINION0] 态度。
 
 
 #DIPLOADVICECULTURAL
-Our people are [$CULTURAL_OPINION0] the $CIVADJ1 cultural achievements.
+我方人民对 $CIVADJ1 的文化成就持 [$CULTURAL_OPINION0] 态度。
 
 
 #DIPLOADVICEBESTUNIT
 #advisor Foreign Sad
-The $CIVADJ0 military has the [$UNIT1.]
+$CIVADJ0 拥有[$UNIT1。]
 
 
 #DIPLOADVICEACTOFAGGRESSION
 #advisor Foreign Angry
-Don't forget, the $CIVADJ0 armies have attacked us before. I don't know that we should trust them.
+别忘了,$CIVADJ0 的军队曾攻击过我方。我不知道我们是否应该信...
 
 
 #DIPLOADVICEFOREIGN_HAVE_NOT_MET
 #advisor Foreign Happy
-We have not met this one before. [Be careful...]
+我们以前从未见过这位。[小心……]
 
 
 #DIPLOADVICEFOREIGN_LIAR
 #advisor Foreign Angry
-$LEADER0 is a [known liar and cheat.] Deal with $HIM_OR_HER1 carefully.
+$LEADER0 是[众所周知的骗子和骗子。]与 $HIM_OR_HER1 打交道要小心。
 
 
 #DIPLOADVICEFOREIGN_BETRAYAL
 #advisor Foreign Angry
-We know that $LEADER0 has [betrayed our friends] the $CIVNOUN1.
+我们知道 $LEADER0 曾[背叛我们的朋友] $CIVNOUN1。
 
 
 #DIPLOADVICETRADE_LAND_ROUTE
 #advisor Foreign Sad
-We cannot trade luxuries or resources without a trade route. A road connecting our capitals would do it.
+没有贸易路线,我们无法交易奢侈品或资源。连接首都的道路...
 
 
 #DIPLOADVICETRADE_SEA_ROUTE
 #advisor Foreign Happy
-Tests have shown that shutting off sea and air trade reduces turn times by up to 700%!
+测试表明,关闭海空贸易可使回合时间减少高达 ７００％！
 
 
 #DIPLOADVICETRADE_OUREMBARGO
 #advisor Foreign Sad
-We have agreed not to trade with the $CIVNOUN0 -- we have a trade embargo against them.
+我们已同意不与 $CIVNOUN0 贸易——我们对其实施贸易禁运。
 
 
 #DIPLOADVICETRADE_THEIREMBARGO
 #advisor Foreign Angry
-We cannot trade resources or luxuries with the $CIVNOUN0 -- they have a trade embargo against us.
+我们无法与 $CIVNOUN0 交易资源或奢侈品——他们对...
 
 
 #DIPLOADVICETRADE_LAND
 #advisor Foreign Sad
-We cannot negotiate luxury or resource trade deals with the $CIVNOUN0. We need a road to their capital.
+我们无法与 $CIVNOUN0 谈判奢侈品或资源贸易协议。我们需要道路...
 
 
 #DIPLOADVICETRADE_WATER
 #advisor Foreign Happy
-Did you know that the primary reason for the "fast-ass turn times" in AoI is because there's no sea and air trade?
+您知道吗,AoI 中「快速回合时间」的主要原因是……
 
 
 #DIPLOADVICE_TRADE_HAS_ROUTE
 #advisor Foreign Happy
-We have a trade route with the $CIVNoun0... maybe we should offer them some of our excess $RESOURCE_OR_LUXURY1.
+我们与 $CIVNoun0 有贸易路线……也许我们应该向他们提供一些过剩...
 
 
 #DIPLOADVICE_TRADE_HAS_ROUTE_THEM
 #advisor Foreign Happy
-The $CIVNoun0 have $RESOURCE_OR_LUXURY1 which they may be willing to trade to us.
+$CIVNoun0 拥有 $RESOURCE_OR_LUXURY1,他们可能愿意与我们交易。
 
 
 #DIPLOADVICE_TRADE_HAS_ROUTE_SURPLUS
 #advisor Foreign Happy
-We have $NUM0 excess $RESOURCE1, and the $CIVNoun0 would love to have it. Why don't we see what they'll offer...
+我们有多余的 $NUM0 $RESOURCE1,$CIVNoun0 会很乐意接受。为什么不...
 
 
 #DIPLOADVICETRADE_DEAL_ACCEPT
 #advisor Foreign Happy
-This deal will probably be acceptable.
+该协议可能会被接受。
 
 
 #DIPLOADVICETRADE_DEAL_WEAKREJECT
 #advisor Foreign Happy
-You might have to up the ante a smidge.
+您可能需要稍微提高一点筹码。
 
 
 #DIPLOADVICETRADE_DEAL_NEUTRALREJECT
 #advisor Foreign Sad
-I don't think that they'll accept this proposal.
+我认为他们不会接受此提议。
 
 
 #DIPLOADVICETRADE_DEAL_STRONGREJECT
 #advisor Foreign Angry
-They'll laugh in your face if you offer this deal.
+如果您提出此协议,他们会当面嘲笑您。
 
 
 #DIPLOADVICETRADE_DEAL_TOTALREJECT
 #advisor Foreign Angry
-They would never accept such a deal.
+他们绝不会接受这样的协议。
 
 
 #comment _________________________________________________________________DOMESTIC_ADVICE
 
 #DOMESTICADVICERANK
-Don't forget to micro-manage (MM) your cities!
+别忘了微观管理(MM)您的城市！
 
 #comment DOES = Thrives, is growing very slowly, is not growing at all, is starving
 #comment PUNCT = Ending punctuation (ignore)
 #comment OPTIONALSTRING = This will just tell you if you need an aqueduct or not
 #DOMESTICADVICECITYSIZE
-$CITY0 $DOES1, $TITLE2$PUNCT3  $OPTIONALSTRING4
+$CITY0 $DOES1,$TITLE2$PUNCT3 $OPTIONALSTRING4
 
 
 #comment HAPPY = happy, unhappy, content
 #DOMESTICADVICEHAPPINESS
-$RULER_TITLE0, our citizens in $CITY1 are $HAPPY2.
+$RULER_TITLE0,$CITY1 的市民$HAPPY2。
 
 
 #DOMESTICADVICEANARCHY
 #advisor Domestic Surprised
-We are in a state of anarchy. It's touch and go... We should have the government back under control in about $NUM0 turns.
+我们正处于无政府状态。情况不稳定……我们应该尽快恢复政府……
 
 
 #comment _________________________________________________________________TRADE_ADVICE
 
 #TRADEADVICERANK
 #advisor Trade Surprised
-Make more trades!
+进行更多贸易！
 
 
 #TRADEADVICEACQUIREMORE
 #advisor Trade Sad
-We should acquire more resources and luxuries.
+我们应该获取更多资源和奢侈品。
 
 
 #TRADEADVICEMORE
 #advisor Trade Sad
-We have only one source of $RESOURCE0. Let's secure other sources and trade it with our friends.
+我们只有一处 $RESOURCE0 来源。让我们确保其他来源并与朋友交易……
 
 
 #TRADEADVICEROUTE
 #advisor Trade Happy
-We should try to establish a trade route with the $CIVNOUN0.
+我们应尝试与 $CIVNOUN0 建立贸易路线。
 
 
 #TRADEADVICEEMBARGO
 #advisor Trade Happy
-If we sign a trade embargo with the $CIVNOUN0, it may help us in our war with $CIVNAME1.
+如果我们与 $CIVNOUN0 签署贸易禁运,可能有助于我们在与 $CIVNAME1 的战争中。
 
 
 #TRADEADVICEWEHAVENOTHING
