@@ -348,46 +348,46 @@
 「该死!我们的军队将开进您的城市——呃,只要我们腾出手来……」
 「原来如此。好吧,您的无礼已记录在案。下次我们会记得。」
 「好啊!您竟拒绝我们如此合理的要求?下次您想从我们这里得到什么时,我们会记得今天的!」
-"Barbarians are SO difficult to deal with. Well, we will let your pathetic civilization survive, for the moment, in the hope that with age comes wisdom."
-"The $CIVADJ6 people appreciate courage - even suicidal courage - in others. We will refrain from crushing you this time. Go in peace."
-"You refuse this very reasonable request from your great friend, $CIVNAME5? How disappointing. You are lucky that we are so merciful."
-"It is impossible to deal reasonably with you! Ah - go away before we forget ourselves and do something righteous."
-"So you refuse to contribute to the cause of peace, eh? How disappointing. I hope that you do not come to regret your foolish decision."
-"I would grind your civilization into dust - er, if I weren't such a peace-loving person."
-"After all that we have done for you, you refuse our very reasonable request? We will remember this!"
-"WHAT? You refuse our tiny request? Such insolence cannot be tolerated! You just wait, see? Some day you'll get what's coming to you..."
-"You've got guts. I like that. So I won't destroy you this time. But next time I may not be so merciful..."
-"It is fortunate for you that your pathetic civilization isn't worth destroying!"
-"That's it: you're on my list now, buddy. You'll get what's coming to you some day. See if you don't!"
-"It's fortunate for you that we have all the sacrifices we need at the moment. Next time you may not be so lucky!"
-"The gods instruct me to spare your pathetic civilization for the time being. What a disappointment."
-"You are courageous, $PLAYER0. I honor you for it. You may go in peace."
-"Your insolence has been noted, $PLAYER0. We will remember you."
-"Very well. We will let you survive, for the moment. But we'll be back!"
-"The $CIVADJ2 people have a courageous leader. I salute you!"
-"This isn't over, $PLAYER0. Not by a long shot. I shall return!"
-"Oh well. Can't blame a leader for trying, can you?"
-"Oh, why do I even bother? Your puny civilization isn't worth the effort it would take to destroy."
-"You spurn even our most reasonable requests! I am very disappointed in you, $PLAYER0! Well, see that it doesn't happen again or I shall be very cross!"
-"This is a big, cold world, $PLAYER0. You should do more to keep what few friends you have. $CIVNAME5 will remember your uncooperativeness in the future."
-"Very few individuals surprise $AI4. Pray that you don't continue to do so."
-"Where has this new found backbone sprung from? When the $CIVNAME6 people find out, don't expect such tolerance as I demonstrate today."
-"Wars have been started for less, but in this case your cities shall continue to stand. In this case."
-"You savage, ill-mannered, muck-slinger! This is intolerable!"
-"You will soon discover the gravity of your decision. Consider yourself warned."
-"What?! I have been rebuffed by a primate? You will pay for this."
-"Your un-mindfulness will be your ruin, $PLAYER0."
-"Let no man glory in the greatness of his own mind, but rather keep watch of his own wit!"
-"You are not free of fault, $PLAYER0. It is a miserable and evil man who makes a mockery of all things!"
-"I expected more generosity from you, $PLAYER0. We will not forget this."
-"You offend the $CIVADJ7 and shame your own people in this matter $PLAYER0! Your insolence has been noted."
-"I, $AI4 the Great, am offended by your lack of cooperation in this! Do not expect me to be as civil in our future dealings."
-"Hah! The older the buck, the harder the horn!"
-"When the drink is in, the sense is out, $PLAYER0! I will return when you are sober."
-"We will compose a death chant specifically for you, $PLAYER0, and we will chant it vigorously. You hear me?! VIGOROUSLY!"
-"I see that you can not be swayed easily. While I respect your fortitude, your reputation as power-monger remains."
-"I am merciful. I am forgiving. For now."
-"You are flawed by greed, $PLAYER0. Someday, someone more virtuous than yourself shall introduce you to humility."
+「野蛮人真是太难打交道了。好吧,我们让您那可悲的文明暂时存活,希望年龄会带来智慧。」
+「$CIVADJ6 人民欣赏勇气——即使是自杀式的勇气。这次我们克制自己,不碾碎您。和平地去吧。」
+「您拒绝了您伟大的朋友 $CIVNAME5 如此合理的要求?真令人失望。您很幸运我们如此仁慈。」
+「跟您讲道理是不可能的!啊——趁我们还没失控做出什么正义之举之前,快滚吧。」
+「所以您拒绝为和平事业做贡献,嗯?真令人失望。希望您日后不会为这愚蠢的决定后悔。」
+「我会把您的文明碾成齑粉——呃,如果我不是这么热爱和平的人的话。」
+「在我们为您做了这么多之后,您竟拒绝我们如此合理的要求?我们会记住的!」
+「什么?您拒绝我们小小的请求?这种无礼不可容忍!您等着瞧吧?总有一天您会得到报应……」
+「您有种。我喜欢。所以这次我不毁灭您。但下次我可不会这么仁慈……」
+「您真幸运,您那可悲的文明不值得毁灭!」
+「就这样:您现在上了我的黑名单了,伙计。总有一天您会得到报应。不信走着瞧!」
+「您真幸运,我们目前的祭品已经够了。下次您可没这么走运!」
+「神明指示我暂时放过您那可悲的文明。真让人失望。」
+「您很有勇气,$PLAYER0。我为此向您致敬。您可以和平地离开了。」
+「您的无礼已记录在案,$PLAYER0。我们会记住您的。」
+「很好。我们让您暂时存活。但我们还会回来的!」
+「$CIVADJ2 人民有一位勇敢的领袖。我向您致敬!」
+「这事还没完,$PLAYER0。还差得远呢。我会回来的!」
+「唉,一个领袖总得试试看嘛,不是吗?」
+「唉,我何必白费力气?您那卑微的文明不值得花力气去毁灭。」
+「您连我们最合理的要求都拒绝!我对您非常失望,$PLAYER0!好吧,别让这种事再发生,否则我会非常生气!」
+「这是个广阔而冷酷的世界,$PLAYER0。您应该多加维护您那寥寥无几的朋友。$CIVNAME5 会记住您的不合作。」
+「很少有人能让 $AI4 感到意外。祈祷您别继续这样。」
+「这股新生的骨气是从哪冒出来的?等 $CIVNAME6 人民发现时,别指望还能得到我今天展现的宽容。」
+「比这更轻的事都曾引发战争,但这一次,您的城市将继续屹立。仅此一次。」
+「您这野蛮、无礼、满嘴喷粪的家伙!简直无法容忍!」
+「您很快就会发现您这一决定的严重性。请好自为之。」
+「什么?!我竟被一只灵长类动物拒绝了?您会为此付出代价。」
+「$PLAYER0,您的疏忽大意将成为您的毁灭。」
+「无人应夸耀自己心智之伟大,而应时刻警惕自己的才智!」
+「您并非无可指摘,$PLAYER0。嘲弄万物之人,是可悲而邪恶之人!」
+「我本期待您更慷慨些,$PLAYER0。我们不会忘记此事。」
+「$PLAYER0,在这件事上,您冒犯了 $CIVADJ7,也羞辱了您自己的人民!您的无礼已记录在案。」
+「我,伟大的 $AI4,为您在此事上的不合作感到被冒犯!别指望我在今后的交往中还这么客气。」
+「哈!公鹿越老,角越硬!」
+「酒一下肚,理智就不见踪影,$PLAYER0!等您酒醒了 我再来。」
+「$PLAYER0,我们将专门为您谱写一首死亡之歌,并且会卖力地唱。听见了吗?!卖力地!」
+「我看得出您不容易被说服。尽管我尊重您的坚韧,但您弄权者的名声依然不改。」
+「我是仁慈的。我是宽容的。暂时。」
+「$PLAYER0,您被贪婪所污。终有一天,比您更有德行之人会让您学会谦卑。」
 "While I am shocked that you would refuse my demands, $PLAYER0, I am impressed that you have called my bluff. Do not expect me to be so impressed next time."
 "I see... next time I will not ask so politely, $PLAYER0. I will not be denied what I want so easily again."
 "$PLAYER0, I have stricken your name from my list of civilizations that I was going to spare. If I were you, I would watch my back."
