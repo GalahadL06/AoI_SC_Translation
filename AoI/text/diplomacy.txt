@@ -1,85 +1,85 @@
-;	Diplomacy
-;	text strings for the diplomacy screen
-;	Created: S.J.
+;
+; Sid Meier's Civilization III: Conquests
+;
+; 外交屏幕的文本字符串
+; 创建者:S.J.
 
-; $AI0 = AI's name
-; $CIVNAME1 = AI's Civ
-; $CIVADJ2 = AI's people (ADJ)
-; $CIVADJ3 = AI's people (NOUN)
+; $AI0 = AI 的名称
+; $CIVNAME1 = AI 的文明
+; $CIVADJ2 = AI 的人民(形容词)
+; $CIVADJ3 = AI 的人民(名词)
 #AIFIRSTCONTACT
 #civ 1
 #power 0
 #mood 0
 #random 1
-"I, $AI0, Ruler of $CIVNAME1, wonder of the world, greet you."
-"Greetings. I, $AI0, greet you."
-"I am $AI0, of the wise and benevolent $CIVADJ3."
-"$CIVNAME1 the great and its superior people greet you. I, $AI0, desire peace with all my neighbors - even your puny culture."
-"Greetings! I am $AI0 and I speak for the clever $CIVADJ2 folk."
-"Greetings! I am $AI0 of the $CIVADJ3."
-"$AI0 of the glorious $CIVADJ2 civilization greets you. He is vaguely aware of your struggling people and will grant them peace"
-"I'm $AI0 of the $CIVADJ3."
-"$AI0 greets you magnificent one. The $CIVADJ2 people love peace, but are skilled in the arts of war."
-"I, $AI0, of $CIVNAME1 seek friendship."
-"I am $AI0, and I greet you. We seek peace with all peoples, but brotherhood with few."
-"Behold! I am $AI0 of the $CIVADJ3, mortals tremble before me."
-"$AI0 of the $CIVADJ3 has noticed your cute civilization."
-"$AI0, of the Great $CIVADJ3, will refrain from scouring the world of your filth."
-"I am Great $AI0. The $CIVADJ2 people are honorable. Deal with us fairly and we shall have peace."
-"I am $AI0, of the $CIVADJ3."
-"Your long journey has led you to me, $AI0, Father of the $CIVNAME1."
-"Who are you and what is your business with $AI0, ruler of the $CIVADJ2 people?"
-"Hail! It is I, $AI0, son of Odin and King of the North Men who greets you!"
-"I, $AI0, of the $CIVNAME1, am pleased to find you in good health. May you and your family remain so until the end of your days."
-"Céad Míle Fáilte! A hundred thousand welcomes! Is it a coincidence that I, $AI0, have found you? I think not!"
-"Lo! It is I, $AI0, who will act as a faithful messenger unto you. May HE who is mighty and wise, watch over you and your loved ones."
-"Hail! I $AI0, the eldest of the Lion's Brood, the joy of Baal, hero of Carthage, and the Scourge of Rome, stand before you!"
-"Friends gather from afar and the $CIVADJ2 people rejoice! I, $AI0, greet you!"
-"Greetings and salutations! I, $AI0, ruler of powerful $CIVNAME1, have heard precious little about your land and people... but I am ever willing to learn."
-"Behold, it is I - $AI0 - from the mighty land of the $CIVADJ3. Deal fair with me and my people and I will spare you the sting of my powerful blade."
-"It is with pleasure that we at last meet. I, $AI0 of the $CIVADJ3, hope that our relationship will prosper and grow strong."
-"In the name of $AI0, regent of $CIVNAME1, I greet you as friend. Shall our peoples co-exist in peace, or need you first feel the bite of a $CIVADJ2 blade?"
-"I am $AI0, head of the House of Orange, leader of the stalwart $CIVADJ3. I have heard of your civilization but - please - tell me more about it."
-"I, $AI0, have been chosen to bear the heavy responsibility of protecting the proud $CIVADJ2 people.  Will you stand with us, on the side of the civilized and the strong, or do you run with the numberless barbarians against whom we must always guard?"
-"Greetings! I, $AI0, ruler of the powerful $CIVNAME1, have heard precious little about your land and people ... but I am always willing to learn new things."
-"Behold the native mightiness of $AI0; I, from the noble lands of the Mayan, greet you with fresh water to quench away the dust, and a jaguar pelt.  Treat fair with me and mine, and I will spare you the pain of my powerful teeth."
+「吾,$AI0,$CIVNAME1 之主,世界之奇观,向您致意。」
+「致敬。吾 $AI0 向您致意。」
+「吾乃 $AI0,智慧仁慈之 $CIVADJ3 一员。」
+「伟大的 $CIVNAME1 及其卓越的人民向您致意。吾,$AI0,愿与所有邻国和平相处——哪怕是您这微不足道的文化。」
+「致敬！吾乃 $AI0,代表聪明的 $CIVADJ2 人民发言。」
+「致敬！吾乃 $CIVADJ3 的 $AI0。」
+「光荣的 $CIVADJ2 文明 $AI0 向您致意。他隐约知晓您挣扎的人民,并将赐予他们和平」
+「吾乃 $CIVADJ3 的 $AI0。」
+「$AI0 向您这伟大者致意。$CIVADJ2 人民热爱和平,但也精通战争的艺术。」
+「吾,$AI0,$CIVNAME1 寻求友谊。」
+「吾乃 $AI0,向您致意。我们寻求与万邦和平,然兄弟之情仅予少数。」
+「看哪！吾乃 $CIVADJ3 的 $AI0,众生在吾之伟岸前颤抖。」
+「$CIVADJ3 的 $AI0 已注意到您这可爱的文明。」
+「$AI0,伟大的 $CIVADJ3 之首,将克制自己,不再扫荡您这肮脏的世界。」
+「吾乃伟大的 $AI0。$CIVADJ2 人民是光荣的。公平对待我们,我们便能和平共处。」
+「吾乃 $CIVADJ3 的 $AI0。」
+「您漫长的旅程将您引至吾,$AI0,$CIVNAME1 之父。」
+「汝是何人,来此见 $AI0,$CIVADJ2 人民的统治者,所为何事？」
+「万岁！正是吾,$AI0,奥丁之子,北方人之王,向您致意！」
+「吾,$AI0,$CIVNAME1,很高兴发现您身体健康。愿您和您的家人直至生命尽头皆如此。」
+「Céad Míle Fáilte!十万次欢迎！我,$AI0,偶遇您是巧合吗？我认为不是！」
+「看啊！正是吾,$AI0,将作为忠诚的使者传话给您。愿那位强大而智慧的神,守护您与您所爱之人。」
+「万岁！吾,$AI0,狮族之长,巴力之喜,迦太基之英雄,罗马之鞭,伫立于您面前！」
+「朋友从远方汇聚,$CIVADJ2 人民欢腾！吾,$AI0,向您致意！」
+「致敬并问候！吾,$AI0,强大 $CIVNAME1 的统治者,对您的土地和人民知之甚少……但我始终乐于学习。」
+「看啊,正是吾——$AI0——来自伟大 $CIVADJ3 的土地。公平对待我和我的子民,我将使您免受我强大刀锋之痛。」
+「终于相见,不胜欢喜。吾,$CIVADJ3 的 $AI0,希望我们的关系繁荣昌盛。」
+「以 $AI0,$CIVNAME1 摄政之名,吾以友人之礼向您致意。我们的人民应当和平共处,还是您想先尝尝 $CIVADJ2 刀锋的滋味？」
+「吾乃 $AI0,奥兰治家族之首,坚毅 $CIVADJ3 的领袖。我听说过您的文明,但——请——再多告诉我一些。」
+「吾,$AI0,被选中承担保护骄傲的 $CIVADJ2 人民的重任。您会与我们并肩,站在文明与强者的一边,还是与无数野蛮人一同逃跑,我们必须时刻提防?」
+「致敬！吾,$AI0,强大 $CIVNAME1 的统治者,对您的土地和人民知之甚少……但我始终乐于学习新事物。」
+「看那 $AI0 的本土威严;吾,来自玛雅贵族之地,以淡水为您拂去尘埃,以美洲豹皮致敬。若公平相待,我将免您承受我强大牙齿之痛。」
 
-; $GIVE0 = AI's trade offer.
-; $GET1 = what AI wants from player.
-; $PLAYER2 = Player's name.
-; $CIVNAME3 = Player's Civilization.
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
+; $GIVE0 = AI 的贸易提议。
+; $GET1 = AI 向玩家索取的。
+; $PLAYER2 = 玩家的名称。
+; $CIVNAME3 = 玩家的文明。
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #AIFIRSTDEAL
 #civ 1
 #power 0
 #mood 0
 #random 1
-"I, $AI4, of Glorious and Mighty $CIVNAME5, greet you and wish you well. Will you trade with us?"
-"Greetings. I am $AI4, of the Ancient and Wise $CIVADJ7. As a sign of friendship between $CIVNAME5 and $CIVNAME3, I offer you $GIVE0 in exchange for $GET1."
-"I am $AI4, of the Mighty $CIVADJ7. I see that your primitive civilization lacks much knowledge and wisdom. Agree to this exchange and let us thrive together."
-"$CIVNAME5 the Great greets you. I, $AI4, desire peace with all my neighbors - even your puny culture. Accordingly, we desire that you accept this bargain and go forward with us in fellowship."
-"Greetings! I am $AI4 and I speak for the clever and industrious $CIVADJ6 folk. Please accept this agreement in the name of world peace." 
-"Greetings! I am $AI4, of the $CIVADJ7. We offer you this exchange. In return we give you our hand in friendship."
-"$AI4 of Glorious $CIVNAME5 greets you. He is vaguely aware of your struggling people and will grant them aid and peace, if you will cooperate. Will you accept?"
-"Greetings, $PLAYER2. I'm $AI4 of the $CIVADJ7. With malice toward none and with charity toward all, I offer you this deal. What do you say?"
-"$AI4 greets you, Magnificent Ruler of $CIVNAME3. Please do us the honor of accepting this humble exchange."
-"By the blessings of the Almighty, I, $AI4, Ruler of Glorious $CIVNAME5, seek friendship with all. Will you accept this offer in the name of peace?"
-"I am $AI4, first among equals of $CIVNAME5, and I greet you. I offer this exchange in the hope that it will be the first of many peaceful transactions. Please accept."
-"Behold! I am $AI4 of the $CIVADJ7! All mortals tremble before my greatness! As a sign of our mutual respect and friendship, please accept this deal."
-"$AI4 of the $CIVADJ7 has noticed your cute little civilization. I offer you this trade in return for amicable relations between our cultures."
-"$AI4, of the Great $CIVADJ7, greets you in peace and honor. Will you trade with us?"
-"I am the Great $AI4. The $CIVADJ6 people are honorable. Deal with us fairly and we shall have peace. Accept this exchange as a token of future friendship."
-"I am $AI4, of the $CIVADJ7. We give you a choice: peace and friendship - or blood, sweat, toil and tears. Please accept the following exchange as a sign of your friendly intentions toward our people."
-"Your people continue to interest me. $AI4, Father of the $CIVNAME5, offers an exchange. Choose your answer carefully."
-"Enough of this senseless nattering, $PLAYER2. Let us get down to business."
-"Always rise to an early meal to eat your fill before a feast, $PLAYER2. If you attend hungry you will have no time to speak at the table."
-"$PLAYER2. I would like to extend to you, the following offer, with hope that it may be the seed for a long-standing relationship between our cultures."
-"At the advising of my druidic council I offer you soft words and this exchange, $PLAYER2."
-"I am no better than you. If I do well, help me; and if I do wrong, I ask that you set me right. I propose that this first offer be symbolic of our humble customs and benevolent intentions."
-"I threaten the hierarchy of power that is already forming, $PLAYER2. A deal with me is to flirt with danger. You're not afraid of a little danger, are you?"
+「吾,$AI4,光荣伟大的 $CIVNAME5,向您致意并祝安好。您愿意与我们贸易吗？」
+「致敬。吾乃 $AI4,古老智慧的 $CIVADJ7。作为 $CIVNAME5 与 $CIVNAME3 友谊的象征,吾愿以 $GIVE0 交换 $GET1。」
+「吾乃 $AI4,强大的 $CIVADJ7。吾见您这原始文明缺乏许多知识与智慧。同意这笔交易,让我们共同繁荣。」
+「伟大的 $CIVNAME5 向您致意。吾,$AI4,愿与所有邻国和平相处——哪怕是您这微不足道的文化。因此,我们希望您接受这笔交易,与我们携手前进。」
+「致敬！吾乃 $AI4,代表聪明勤劳的 $CIVADJ6 人民发言。请以世界和平之名接受这笔协议。」
+「致敬！吾乃 $CIVADJ7 的 $AI4。我们向您提出这笔交易。作为回报,我们向您伸出友谊之手。」
+「光荣的 $CIVNAME5 的 $AI4 向您致意。他隐约知晓您挣扎的人民,若您愿合作,将赐予他们援助与和平。您愿意接受吗？」
+「致敬,$PLAYER2。吾乃 $CIVADJ7 的 $AI4。对人无敌意,对众行慈善,吾向您提出这笔交易。意下如何？」
+「$AI4 向您致意,$CIVNAME3 的伟大统治者。请接受这笔微薄交易,以彰显对吾之礼遇。」
+「承蒙全能之神的祝福,吾,$AI4,光荣 $CIVNAME5 的统治者,寻求与万邦的友谊。您愿意以和平之名接受此提议吗？」
+「吾乃 $AI4,$CIVNAME5 之首中之首,向您致意。吾提出此交易,愿其成为众多和平交易的开端。请接受。」
+「看哪！吾乃 $CIVADJ7 的 $AI4！众生在吾之伟大面前颤抖！作为我们相互尊重与友谊的象征,请接受这笔交易。」
+「$CIVADJ7 的 $AI4 已注意到您这可爱的小文明。为我们文化间的友好关系,吾向您提出这笔贸易。」
+「$AI4,伟大的 $CIVADJ7,在和平与荣耀中向您致意。您愿意与我们贸易吗？」
+「吾乃伟大的 $AI4。$CIVADJ6 人民是光荣的。公平对待我们,我们便能和平共处。请接受这笔交易,作为未来友谊的象征。」
+「吾乃 $CIVADJ7 的 $AI4。我们给您一个选择:和平与友谊——抑或血汗苦泪。请接受以下交易,作为您对我人民友好意图的标志。」
+「您的人民继续令吾感兴趣。$AI4,$CIVNAME5 之父,提出一笔交易。谨慎选择您的答案。」
+「够了,$PLAYER2,别再喋喋不休。让我们谈正事吧。」
+「宴前必先饱腹,$PLAYER2。若空腹赴宴,席间无暇发言。」
+「$PLAYER2,吾愿向您提出以下提议,望其能成为我们文化长期关系的种子。」
+「依德鲁伊长老之议,吾向您进以柔言与这笔交易,$PLAYER2。」
 $PLAYER2,请以 $CIVADJ6 人民的名义接受这笔微薄交易,让我们的文明共存。
 很荣幸,$AI4,$CIVNAME5 谦卑地向您提出这笔丰厚交易——只有伟大 $CIVADJ7 的领袖才能办到。
 $PLAYER2,请考虑此诚实提议,它已获伟大的风暴之神 Kumarbis(众神之父)的祝福。
@@ -182,7 +182,7 @@ $PLAYER0!您一直不是个尽职的朋友,现在向我进贡,否则受苦！
 $PLAYER0,赠予我 $GET3,我将向伟大的风暴之神 Kumarbis 祈祷,让 $CIVADJ2 免受其害……
 $PLAYER0,赠予 $CIVADJ6 人民 $GET3,我将克制不释放我的战争匪徒去打击您……
 Kumarbis 已向吾,$AI5,$CIVADJ8 伟大的领袖传话。风暴之神坚持现在是个好时机……
-$PLAYER2(实际应为 $PLAYER0),高贵的 $CIVNAME1 的领袖,请听吾言。$CIVADJ7 人民会非常高兴……
+$PLAYER0,高贵的 $CIVNAME1 的领袖,请听吾言。$CIVADJ7 人民会非常高兴……
 $PLAYER0,强大的 $CIVNAME6 急需 $GET3。请如此善意地……
 $PLAYER0,我希望考虑到您的慷慨,这不会太冒昧……
 智者 $AI5,$CIVNAME6 伟大的领袖,特此要求 $GET3。您只有很短的时间安排……
@@ -498,302 +498,302 @@ $CIVADJ5 人民希望延长我们的和平条约,$PLAYER0。我希望伟大的 $CIVADJ2 人民……
 $CIVNAME4 一直很享受我们之间的和平,$PLAYER0。为了您的最大利益,同意……
 $CIVNAME4 与 $CIVNAME1 之间的条约即将到期。为了世界和平,我建议……
 我的人民憎恨战争,$PLAYER0。让我们延长条约来确保和平！
-"$CIVNAME4 wishes to continue our peace treaty, $PLAYER0. For the sake of $CIVNAME1, I sincerely recommend that you agree to extend it."
-"$AI3 salutes Mighty $PLAYER0. Our peace treaty is about to expire: let us extend it and continue our most successful partnership!"
-"Perhaps an extension of the peace treaty would ease tensions between us."
-"Our peace treaty has been most useful to $CIVNAME4, $PLAYER0. You would be wise to agree to extend it."
-"$PLAYER0, the $CIVADJ6 have profited greatly from our friendship with your people. Will you not agree to extend the peace treaty?"
-"$PLAYER0, Let us extend our peace treaty so as to better ready ourselves for the next inevitable conflict!"
-"Unfortunately, the gods insist that I refrain from eradicating your people at this time. So we might as well extend the peace treaty. I guess."
-"Our peace with $CIVNAME1 has been both honorable and profitable. Let us extend it!"
-"I, Mighty $AI3, extend my hand in friendship to you, $PLAYER0. Will you not renew our peace treaty now?"
-"The friendship of the $CIVADJ6 is difficult to come by, $PLAYER0. Do not squander it. I urge you to renew our peace agreement now."
-"$PLAYER0. Let us sit down together in amity and smoke the pipe of peace. Will you not agree to extend our treaty?"
-"The $CIVADJ5 people graciously offer to extend our peace treaty with $CIVNAME1."
-"The $CIVADJ6 are righteous in war and just in peace. We offer your unfortunate civilization the opportunity to extend our treaty."
-"$PLAYER0, I, $AI3, Ruler of all $CIVNAME4, do hereby offer to extend our treaty of peace with your fine civilization."
-"For the good of the civilized world, we should renew our peace treaty."
-"There you are. I suppose you wish to extend our peace treaty, do you? Well, we are feeling PARTICULARLY merciful today, so why the heck not?"
-"Life is cheap to the $CIVADJ5 people, especially $CIVADJ2 lives. For your sake I trust you'll embrace our continuing peace."
-"This lonely world would only be more so were the $CIVADJ6 to eliminate the $CIVNAME1. Let us ensure we will continue to not hunt you like dogs."
-"Continue to play our lap dogs. You truly have no other choice."
-"$PLAYER0, our peace treaty is about to expire. It would please me if you were to renew this with us, as both of us have benefited greatly from it."
-"We have enjoyed the amicable terms of this treaty so far. However, it is about to expire. Do you wish to renew it?"
-"My advisors have warned me that this treaty is about to expire. While you clearly get the better end of the deal in this, we have decided to allow you the option of renewing it."
-"Be slow to develop faith in a friend, $PLAYER0. Renew this treaty so that we may both take our time."
-"It is time to renegotiate this pact that binds us, $PLAYER0. Have we not dealt with you and your people fairly?"
-"Our treaty has nearly expired. Do not find yourself late to the feast, $PLAYER0, or you risk not being served at all."
-"This treaty is about to expire. The $CIVADJ5 people have enjoyed amicable relations with $CIVNAME1 thus far, and it is my understanding that they would like to continue to do so. Shall we renew this?"
-"We feel that it is in our best interest to renew this sacred pact. Do you agree?"
-"Let us extend this treaty, $PLAYER0! May our peace last for a millennia."
-"Long life to you, $PLAYER0! The year-wheel indicates that this treaty is about to expire. Do you wish to renew this pact?"
-"Swear by this pact once again, $PLAYER0! I have no reason to quarrel with you."
-"Renew this treaty and enjoy... What? No, you do not have to sign with your own blood if you do not wish to. Pansy."
-"Those who keep their treaty when they make one, and demonstrate patience through tribulation and times of stress, such are they who are sincere, and such are those worthy to have their treaty renewed!"
-"Lo! It seems that you have maintained yourself within the bounds of this treaty. Thus, we reward you with the opportunity to renew it."
-"I extend my hand in friendship to you yet again. You simply can not afford to dare slapping it away."
-"$PLAYER0, our treaty is on the fringe of expiration. Does the thought of accompanying the $CIVADJ5 people in our quest for domination still appeal to you?"
-"We would prefer to extend this pact, $PLAYER0, but be warned, we might not pursue this deal again later if you refuse."
-"Renew this pact, $PLAYER0. We both know that you have no other choice."
-"$PLAYER0. This treaty has almost expired. Renew it so that the $CIVADJ5 people may continue to view you and the $CIVADJ2 people as friends."
-"It pains me to think about what might happen to the $CIVADJ2 people if this deal were to expire. Why not renew this deal now?"
-"This deal is about to expire, shall we keep the peace by renewing it?"
-"Noble $PLAYER0, our mutual treaty of peace is about to expire. It would be beneficial to both of our peoples that we continue to live in peace."
-"Surely, in your wisdom, you can see that it will be in the best interest of your people if you choose to renew your treaty of peace with the mighty $CIVADJ5 empire."
-"Ignore my strong hand of friendship at the dire peril of your sad empire, $PLAYER0 of $CIVNAME1."
-"Our mutual Peace Treaty has served our peoples well. Let us re-up the deal, $PLAYER0, and keep the peace between our two lands."
-"The warriors of $CIVNAME4 long for more glory. Shall they look for it in your lands, or shall we renew our treaty?"
-"Shall we renew our Peace Treaty, or should I allow my proud warriors some amusement by squashing your pitiful culture under their boots?"
-"Relations between $CIVNAME1 and $CIVNAME4 have been peaceful for many years, $PLAYER0. Let us keep it that way by renewing our mutual treaty of peace."
-"$PLAYER0, our treaty of peace is due to expire soon. In the name of world peace let us renew this peaceful pledge."
-"$PLAYER0, our treaty of peace is about to expire. Here is what I offer. Refuse this only if you wish for $CIVNAME1 to live in constant peril."
-"It is good that peace and harmony have existed between our peoples for many years. Come, $PLAYER0, let us renew our peace treaty and keep it that way for many more."
-"The glorious civilizations of $CIVADJ5 and $CIVADJ2 live on in comity. I, $AI3, would like to renew our pact of peace. Will you agree?"
-"Although the armies of $CIVNAME4 long for more conquests, we have decided to spare small $CIVNAME1 - for now. Or do you refuse to renew this treaty?"
-"$PLAYER0, my friend and strong ally. Please, let us renegotiate our treaty of peace. I trust that you will agree to this fair proposal."
-"$PLAYER0, my friend. I believe it would be in the best interest of both of our countries to renew this solemn pact of peace."
-"Would you rather renew our peace treaty, $PLAYER0, or find out how it feels to be kicked by a wooden shoe?"
-"It is a tragedy when mighty civilizations such as the $CIVNAME4 and the $CIVNAME1 exhaust their energies in pointless conflict.  Let us continue to live in peace, $PLAYER0."
-"You stand at a crossroads, $PLAYER0.  Will you choose to continue this time of peace and prosperity, or shall we cross swords once again?"
-"A dog that values its own life does not nip at the heels of a giant, $PLAYER0.  Think on this when you consider whether to renew our conflict."
-"Noble $PLAYER0, our mutual treaty of peace is about to expire. It would be beneficial to both of our peoples that we continue to live in peace. Do you not agree?"
-"Surely, in your wisdom, you can see that it will be in the best interest of your people if you choose to renew your treaty of peace with the mighty $CIVADJ5 empire. Or, is your wisdom as thin as the air in the Andes Mountains?"
-"Ignore my strong hand of friendship at the dire peril of your sad empire, $PLAYER0. I am the Earth Shaker. May the mountains quake beneath my feet when I move against your pitiful lands."
-"Our mutual Peace Treaty has served our peoples well.  Let us keep the peace, $PLAYER0, between our two lands."
-"The javelin warriors of the $CIVNAME4 long for more slaves.  Shall they look for them in your lands, or shall we renew our treaty?"
-"Shall we renew our Peace Treaty, or should I allow my proud javelin warriors the taste of your blood, $PLAYER0?"
+$CIVNAME4 希望继续我们的和平条约,$PLAYER0。为了 $CIVNAME1,我真诚建议……
+$AI3 向强大的 $PLAYER0 致敬。我们的和平条约即将到期:让我们延长它并继续我们的友谊。
+也许延长和平条约可以缓解我们之间的紧张关系。
+我们的和平条约对 $CIVNAME4 一直非常有益,$PLAYER0。您明智地同意延长……
+$PLAYER0,$CIVADJ6 从与您人民的友谊中获益良多。您不同意……
+$PLAYER0,让我们延长和平条约,以便我们更好地为下一次不可避免的冲突做好准备。
+不幸的是,众神坚持要我在此时克制不去消灭您的人民。所以我们也许应当延长……
+我们与 $CIVNAME1 的和平一直光荣且有利可图。让我们延长！
+我,强大的 $AI3,向您伸出友谊之手,$PLAYER0。您不重续我们的和平条约吗？
+$CIVADJ6 的友谊来之不易,$PLAYER0。不要浪费它。我敦促您延长条约。
+$PLAYER0。让我们坐在一起友好地抽和平之烟。您不同意延长条约吗？
+$CIVADJ5 人民慷慨地提供延长我们与 $CIVNAME1 的和平条约。
+$CIVADJ6 战时正义,平时公正。我们为您那不幸的文明提供此机会以延长条约。
+$PLAYER0,我,$AI3,$CIVNAME4 的统治者,特此提供延长我们的和平条约……
+为了文明世界的福祉,我们应重续和平条约。
+你来了。我猜您想延长我们的和平条约,是吗？嗯,我们感觉……
+对 $CIVADJ5 人民来说生命是廉价的,尤其是 $CIVADJ2 的生命。为了您,我相信您……
+如果 $CIVADJ6 消灭 $CIVNAME1,这个孤独的世界将更加孤独。让我们延长条约。
+继续做我们的走狗吧。您别无选择。
+$PLAYER0,我们的和平条约即将到期。如果您愿意重续它,我将非常高兴。
+目前为止,我们一直享受此条约的友好条款。然而,它即将到期。
+我的顾问已警告我此条约即将到期。虽然您显然明白了……
+$PLAYER0,慢慢培养对朋友的信任。重续此条约,以便我们都可以……
+是时候重新谈判这约束我们的条约了,$PLAYER0。我们没有以……对待您吗？
+我们的条约几乎到期。不要让自己晚到,$PLAYER0,否则您……
+此条约即将到期。$CIVADJ5 人民一直享受与 $CIVNAME1 的友好关系……
+我们认为重续此神圣条约符合我们的最大利益。您同意吗？
+让我们延长此条约,$PLAYER0！愿我们的和平持续千年。
+$PLAYER0,长寿！年轮显示此条约即将到期。
+$PLAYER0,再次以此条约起誓！我没有理由与您争吵。
+重续此条约并享受……什么？不,您不必用您自己的血签署如果您……
+那些立约时遵守,经历患难时表现出耐心的人……
+看啊！看来您一直遵守此条约的条款。因此,我们……
+我再次向您伸出友谊之手。您简直承受不起敢……
+$PLAYER0,我们的条约即将到期。陪伴……的想法……
+我们更愿意延长此条约,$PLAYER0,但要警告,我们可能不会追求……
+重续此条约,$PLAYER0。我们都知道您别无选择。
+$PLAYER0。此条约几乎已到期。重续它,以便 $CIVADJ5 人民可以继续……
+想到如果此交易失败 $CIVADJ2 人民会怎样,我很痛心。
+此交易即将到期,我们应通过重续它来维持和平吗？
+高贵的 $PLAYER0,我们相互的和平条约即将到期。如果您的人民同意……
+当然,在您的智慧中,您可以看到,如果延长此条约,将符合您人民的最佳利益。
+$CIVNAME2 人民,$PLAYER0,以您悲伤帝国的危难忽略我强力的友谊之手。
+我们的相互和平条约很好地服务了我们两国。让我们重订此交易,$PLAYER0,并……
+$CIVNAME4 的战士渴望更多荣耀。他们应在您的土地寻找,还是……
+我们应重续和平条约,还是我应允许我骄傲的战士通过……找些乐趣？
+$CIVNAME1 与 $CIVNAME4 之间的多年关系一直和平,$PLAYER0。让我们……
+$PLAYER0,我们的和平条约即将到期。以世界和平之名让我们……
+$PLAYER0,我们的和平条约即将到期。这是我提出的。仅当您……才拒绝
+很好,我们的民族之间多年来一直和平与和谐。来,……
+光荣的 $CIVADJ5 和 $CIVADJ2 文明在友好中共存。我,$AI3,愿……
+虽然 $CIVNAME4 的军队渴望更多征服,我们已决定饶恕小小的……
+$PLAYER0,我的朋友和强大的盟友。请,让我们重新谈判我们的和平条约。我真的……
+$PLAYER0,我的朋友。我相信延长我们的和平条约符合我们两国最大利益。
+您更愿意重续我们的和平条约,$PLAYER0,还是想尝尝被踢……
+「当像 $CIVNAME4 和 $CIVNAME1 这样伟大的文明耗尽……是一场悲剧。
+「$PLAYER0,您站在十字路口。您会选择继续这和平时期并……
+「珍视自己生命的狗不会咬巨人的脚后跟,$PLAYER0。请考虑……
+高贵的 $PLAYER0,我们相互的和平条约即将到期。如果您的人民同意……
+当然,在您的智慧中,您可以看到,如果延长此条约,将符合您人民的最佳利益。
+$CIVNAME2 人民,$PLAYER0。我……以您悲伤帝国的危难忽略我强力的友谊之手。
+我们的相互和平条约很好地服务了我们两国。让我们保持和平,$PLAYER0,因……
+$CIVNAME4 的标枪战士渴望更多奴隶。他们应在您的土地寻找,还是……
+我们应重续和平条约,还是我应允许我骄傲的标枪战士尝尝……的味道？
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ)
-; $CITY3 = The AI's city
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CITY3 = AI 的城市
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #AIBORDERWARNING
 #civ 1
 #power 0
 #mood 1
 #random 1
-"$PLAYER0, your troops have been spotted within $CIVADJ6 territory near $CITY3. It is certainly a mistake on your generals' part and we humbly request that you correct it."
-"$PLAYER0, $CIVADJ2 troops are in $CIVADJ6 territory, near $CITY3. We will not tolerate such indifference to $CIVADJ6 authority..."
-"Your troops near $CITY3 are another example of your blatant disregard for $CIVADJ6 sovereignty. I'd suggest that you have them removed, $PLAYER0..."
-"Greetings, $PLAYER0. It appears that some of your troops have - inadvertently, I'm sure - wandered into our territory, near $CITY3. Kindly remove them."
-"$PLAYER0, your troops bumbling about near $CITY3 are stealing hubcaps and fondling our women. Remove them, please."
-"Does $CIVNAME1 seek war with Mighty $CIVNAME5? The $CIVADJ2 troops near $CITY3 appear to think so."
-"Ho, $PLAYER0! The $CIVADJ2 troops near $CITY3 are not welcome. Please remove them before I unleash the wrath of God upon them." 
-"Say. Look at all the $CIVADJ2 troops near $CITY3. If I weren't so trusting and innocent, I'd be getting a little angry right about now."
-"$PLAYER0, your forces are polluting the air around $CITY3. Please remove them and advise them to lay off the booze."
-"There appear to be $CIVADJ2 troops near $CITY3. I would appreciate it if you would make them go away."
-"$PLAYER0, why the troop buildup near the $CIVADJ6 city of $CITY3? Should I consider this a threat to $CIVADJ6 sovereignty?"
-"You have troops near $CITY3. I request that you remove them. Immediately."
-"We welcome the $CIVADJ2 armies approaching $CITY3. Shall we send out our own armies to greet them properly?"
-"Your troops around $CITY3 are in $CIVADJ6 sovereign territory. Remove them immediately."
-"Your forces threaten $CITY3. This is a direct threat to $CIVADJ6 vital national security interests, and we will react accordingly."
-"Ah, $PLAYER0! Are the soldiers near $CITY3 enjoying the fine $CIVADJ6 weather?"
-"My generals inform me that $CIVNAME1 has stationed troops near $CITY3. Shall we take this as a threat or an insult?"
-"Does $CIVNAME1's arrogance know no bounds? Why do your troops threaten $CITY3?"
-"$PLAYER0, It is written that an uninvited guest is like an ant at a picnic. Why do your troops approach $CITY3?"
-"We are quite disturbed by the buildup of $CIVADJ2 forces near $CITY3. Does $CIVNAME1 seek to threaten $CIVNAME5?"
-"Like a plague of locusts, your forces near $CITY3 despoil everything around them. This is a grave insult to $CIVADJ6 sovereignty and we shall not forget it!"
-"$PLAYER0, I'm a plainspoken man. And I must tell you honestly that we are concerned about the troops approaching $CITY3. Why are they there?"
-"I see that you have troops near $CITY3, $PLAYER0. Are you looking for a tussle with $CIVNAME5?"
-"$PLAYER0, the Monroe Doctrine STRICTLY prohibits the stationing of foreign troops near $CITY3! I must request that you remove them immediately!"
-"$PLAYER0, the people of $CITY3 are backwards and provincial, I'm afraid. The appearance of $CIVADJ2 troops in the area has made them quite nervous. May I request that you remove them?"
-"Unless your troops near $CITY3 are looking to create an international incident, I suggest that they remove themselves immediately."
-"A herd of $CIVADJ2 swine have been spotted rooting among the garbage near $CITY3. Why?"
-"While $CIVNAME5 is always happy to welcome visitors, we are somewhat dismayed by the large group currently marching toward $CITY3..."
-"I presume that the troops near $CITY3 are there by accident, no?"
-"You send troops to $CITY3 at your peril, $PLAYER0."
-"$PLAYER0, why do your troops approach $CITY3?"
-"Troops from $CIVNAME1 approach $CITY3. You are aware that this is a violation of $CIVADJ6 sovereignty, are you not?"
-"$PLAYER0, I am continuously astonished by $CIVNAME1's blatant disregard for international law and customs! Why do you mass your troops near to $CITY3?"
-"Your troops near $CITY3 constitute a direct threat to $CIVADJ6 interests. I assume that they are there in error, no?"
-"We are not blind, $PLAYER0. We quite clearly see the troops approaching $CITY3. Be assured that we will respond appropriately."
-"You have troops near $CITY3. If you persist in violating $CIVADJ6 territory, we will have no choice but to respond forcefully!"
-"Ah, $PLAYER0. I assume that the $CIVADJ2 troops near to $CITY3 have come to volunteer as sacrifices for the upcoming harvest festival?"
-"If you seek to antagonize the $CIVADJ6 people, $PLAYER1, continue to menace $CITY3. It is working splendidly!"
-"A word to the wise, $PLAYER0: If your troops continue to menace $CITY3, we will destroy them!"
-"Are you aware that a large group of $CIVADJ2 warriors are approaching $CITY3? If I were you I'd have that general beaten with wooden clubs until he learns how to read a map properly!"
-"Unless the $CIVADJ2 forces have come to $CITY3 to defect, they are not welcome."
-"$PLAYER0, I am currently deciding which is the most efficient way to destroy the troops which threaten the city of $CITY3. Have you any suggestions?"
-"$PLAYER0, we note with unhappiness the increasing number of troops near $CITY3. Why do you treat the $CIVADJ7 with such disrespect?"
-"We do not fear the troops you are amassing near $CITY3, $PLAYER0. We WILL defend ourselves, if need be!"
-"Does your arrogance know no bounds? Do you expect the $CIVADJ7 to sit idly by while you amass troops near $CITY3?"
-"My generals inform me that your cute little soldiers have wandered into $CIVADJ6 territory near $CITY3. I trust that they will clean up after themselves when they leave?"
-"$PLAYER0, I shall become very cross indeed unless you immediately withdraw the troops menacing $CITY3."
-"Your horrible little soldiers near $CITY3 threaten $CIVADJ6 security, $PLAYER0! We are NOT amused!"
-"Perhaps your generals in the field are too generous with the spirits. Remove your forces from $CIVADJ6 territory immediately."
-"As much as the $CIVADJ6 people love practicing the art of war against your poorly trained rabble, today you find me in a merciful mood. Pull back your forces from $CIVADJ6 lands."
-"Finally you provide us with the needed carelessness to eliminate you from this world. Or do you. Remove your brigands from our lands or die on our hostile plains."
-"$PLAYER0, $CIVADJ2 troops have been spotted near $CITY3. I do hope that their friendly little visit will be short. VERY short."
-"$PLAYER0, is that a $CIVADJ2 hobo near $CITY3?"
-"$PLAYER0, some of your vagrants have been spotted near $CITY3! I have no table-scraps for your emaciated rabble. Remove them at once, or I will put them out of their misery."
-"Some of your most able warriors have been seen near $CITY3, $PLAYER0. Friends who tramp about, unannounced, ought to bear gifts, or swiftly remove themselves."
-"We have spotted $CIVADJ2 troops near $CITY3. Do not make folly in our lands, $PLAYER0!"
-"Your troops dance like fools on the edge of a keen axe, $PLAYER0. Remove them from the $CITY3 area at once!"
-"$PLAYER0, $CIVADJ2 troops have been spotted within our borders. While I am not upset by their presence, I am startled by their sheer ugliness. Please recall them at once."
-"$CIVADJ2 troops have been spotted near $CITY3, $PLAYER0. Can I assume that this is a result of some misunderstanding, and that they will be removed immediately?"
-"$PLAYER0! Your troops tread upon $CIVADJ6 soil! This is intolerable! Call them off or we will be forced to bury them in it!"
-"$PLAYER0, please remove your troops from the $CITY3 area, it is for their own good."
-"Remove your troops from the $CITY3 area, or I will cease using soft words when speaking with you, $PLAYER0."
-"$CIVADJ2 degenerates have been spotted near $CITY3, withdraw them or I will have your head!"
-"What tidings do your troops near $CITY3 bring, $PLAYER0?"
-"Uninvited guests are seldom interested in pleasantries, $PLAYER0. What is it that your troops near $CITY3 are interested in?"
-"$PLAYER0! Immediately remove your troops from the area near $CITY3 or I will strike them down with great wrath."
-"$CIVADJ2 troops have been seen near $CITY3. Surely there must have been some sort of training exercise that I was not made aware of, $PLAYER0?"
-"I was not aware that $CIVNAME1 employed blind men, drunkards, and children as generals, $PLAYER0. How else would you explain the $CIVADJ2 presence near $CITY3?"
-"Do the $CIVADJ2 troops near $CITY3 want to play war with some $CIVADJ6 elite guardsmen, $PLAYER0? Remove them now, before I have them tossed out like the trash they are."
-"$PLAYER0, some of your troops have apparently run away from home. Would you care to remove them from $CITY3, or shall I deal with them in my own special way?"
-"$PLAYER0, $CIVADJ2 savages have been spotted near $CITY3. Please, remove them now, or I will make an example of them."
-"Remove your troops from near $CITY3, before I dispose of them personally."
-"My dear $PLAYER0, it seems that some of your troops have strayed a bit too far from their home. It would be wise of you to remove them from the vicinity of $CITY3."
-"It is enough that I, the mighty $AI4 of $CIVNAME5, must suffer the folly of my own generals. Now, it seems, unwise $CIVADJ2 troops have strayed too close to $CITY3. Recall them - or else!"
-"The foul odor of your loose brigands has begun to permeate the streets of $CITY3. Remove them forthwith or their blood will flow in our gutters."
-"$PLAYER0, it has come to my attention that some of your gallant troops approach the $CIVADJ6 city of $CITY3. In the name of peace and friendship I, $AI4, request that you please recall them."
-"$PLAYER0, reckless troops dressed in $CIVADJ2 uniforms threaten the $CIVADJ6 city of $CITY3. Many lives will be spared if you ensure me now that they will soon depart."
-"Messing with the $CIVADJ7, are you? Recall your wretched rabble from the vicinity of $CITY3 NOW - or the just wrath of Kumarbis will be swift and sure!"
-"Very troubling, $PLAYER0, very troubling indeed. Please allow me to call to your attention the fact that some of your $CIVADJ2 forces threaten the peaceful citizens of $CITY3. Surely they will be departing soon?"
-"Trespassing upon the holy ground of $CIVNAME5 is a crime of great magnitude, $PLAYER0. Perhaps you were not aware of this? Your troops near $CITY3 must depart immediately - or grave consequences will ensue!"
-"Instruct your forces in the vicinity of $CITY3 to depart - or I will be forced to have my troops forcefully remove them!"
-"$PLAYER0, the presence of $CIVADJ2 troops near the $CIVADJ6 city of $CITY3 is upsetting its citizenry... and worries me. Please, remove them soon."
-"$PLAYER0, in case you were unaware, $CIVADJ2 troops have bumbled onto the sovereign lands of $CIVNAME5 near $CITY3. Will you recall them, or need they be forcibly removed?"
-"Must we again resort to using spoiled fish to mask the stench of your $CIVADJ2 'warriors' near $CITY3, or will you have them immediately recalled?"
-"$PLAYER0, perhaps you are unaware that $CIVADJ2 troops have crossed into $CIVNAME5 and are rudely trampling the beautiful flower gardens of $CITY3. Please, if you are a friend, recall them."
-"Your troops are not exactly tip-toeing through the tulips of $CITY3, $PLAYER0. May I be so bold as to suggest that you recall them at once?"
-"The foul odor of $CIVNAME1 grows strong around the beautiful $CIVADJ6 city of $CITY3. Have them removed - or they will all soon be fertilizer for our tulips!"
-"$PLAYER0, there appear to be $CIVADJ2 units straying near the city of $CITY3.  I would not like our friendship tested so."
-"For a moment, I thought I saw a ragged band of stinking, drooling barbarians loitering near $CITY3, but then I realized they were merely $CIVADJ2 troops.  Perhaps they need reminding as to who rules them… for the present."
-"Your barbaric encroachments will not be tolerated an instant longer, $PLAYER0.  Retreat from $CIVADJ6 territory immediately or blood will spill."
-"My dear $PLAYER0, it seems that some of your troops have strayed a bit too far from their home. It would be wise of you to remove them from the vicinity of $CITY3, lest they be mistaken for Llamas and culled for meat."
-"It is enough that I, Earth Shaker, $AI4 of the $CIVNAME5, must suffer the folly of my own generals. Now, it seems, unwise $CIVADJ2 troops have strayed too close to $CITY3. Recall them – or else they will be pummeled to meal under the mighty feet of our scouts!"
-"The foul odor of your loose rogues has begun to filter through the streets of $CITY3. Remove them forthwith or their blood will flow in our gutters."
-"$PLAYER0, it has come to my attention that some of your troops approach the $CIVADJ6 city of $CITY3.  In the name of peace and friendship I, the mighty $AI4, request that you recall them post-haste."
-"$PLAYER0, reckless troops richly dressed in $CIVADJ2 uniforms threaten the $CIVADJ6 city of $CITY3.  Many lives will be spared if you ensure me now that they will soon depart."
-"Tempting the jaguar, are you?  Recall your wretched scourge from the vicinity of $CITY3 AT ONCE - or you will have more on your hands than your small skull can possibly imagine!"
+$PLAYER0,您的部队已被发现位于 $CITY3 附近的 $CIVADJ6 领土内。这是……
+$PLAYER0,$CIVADJ2 部队位于 $CITY3 附近的 $CIVADJ6 领土。我们不会容忍如此……
+您在 $CITY3 附近的部队是您公然无视 $CIVADJ6 主权的又一例证……
+问候,$PLAYER0。看起来您的一些部队——我相信是无意地——
+$PLAYER0,您在 $CITY3 附近跌跌撞撞的部队正在偷车轮盖并抚摸我们的女性……
+$CIVNAME1 是否寻求与强大 $CIVNAME5 战争？$CITY3 附近的 $CIVADJ2 部队似乎……
+嗬,$PLAYER0！$CITY3 附近的 $CIVADJ2 部队不受欢迎。请在我……之前将其撤走
+嘿。看看 $CITY3 附近所有这些 $CIVADJ2 部队。如果我不是那么信任和天真,……
+$PLAYER0,您的部队正在污染 $CITY3 周围的空气。请将其撤走并建议……
+似乎有 $CIVADJ2 部队在 $CITY3 附近。如果您能将……
+$PLAYER0,为什么在 $CIVADJ6 城市 $CITY3 附近集结部队？我应将此视为……
+您在 $CITY3 附近有部队。我请求您立即将其撤走。
+我们欢迎接近 $CITY3 的 $CIVADJ2 军队。我们是否应派出自己的军队致以……
+您在 $CITY3 附近的部队处于 $CIVADJ6 主权领土。立即将其撤走。
+您的部队威胁 $CITY3。这是对 $CIVADJ6 重要国家安全的直接威胁……
+啊,$PLAYER0！$CITY3 附近的士兵喜欢这美好的 $CIVADJ6 天气吗？
+我的将军通知我,$CIVNAME1 已在 $CITY3 附近驻军。我们应将此视为……
+$CIVNAME1 的傲慢是否没有止境？您的部队为何威胁 $CITY3？
+$PLAYER0,经上记载,不速之客就像野餐上的蚂蚁。为何您的……
+我们对 $CITY3 附近 $CIVADJ2 部队的集结深感不安。$CIVNAME1 是否寻求……
+如蝗虫之灾,您在 $CITY3 附近的部队掠夺周围一切。这是……
+$PLAYER0,我是个直率的人。我必须诚实地告诉您,我们对……感到关切
+我看到您在 $CITY3 附近有部队,$PLAYER0。您是否在寻求与 $CIVNAME5 的冲突？
+$PLAYER0,门罗主义严格禁止在 $CIVADJ6 城市 $CITY3 附近驻军……
+$PLAYER0,$CITY3 的人民恐怕是落后而偏狭的。$CIVADJ2 部队的出现……
+除非您在 $CITY3 附近的部队正在寻求制造国际事件,否则我建议……
+一群 $CIVADJ2 猪在 $CITY3 附近的垃圾中觅食被发现。为什么？
+虽然 $CIVNAME5 总是乐于欢迎访客,但我们对这支庞大的……略感失望
+我推测 $CITY3 附近的部队是偶然出现的,不是吗？
+$PLAYER0,您派部队到 $CITY3 是自冒风险。
+$PLAYER0,您的部队为何接近 $CITY3？
+$CIVNAME1 的部队接近 $CITY3。您知道这是对 $CIVADJ6 主权领土的……
+$PLAYER0,我对 $CIVNAME1 公然无视国际法不断感到惊讶……
+您在 $CITY3 附近的部队构成对 $CIVADJ6 利益的直接威胁。我假设……
+我们不是瞎子,$PLAYER0。我们清楚地看到接近 $CITY3 的部队。请放心……
+您在 $CITY3 附近有部队。如果您继续侵犯 $CIVADJ6 领土,我们将……
+啊,$PLAYER0。我假设接近 $CITY3 的 $CIVADJ2 部队是来投诚的吗……
+如果您寻求与 $CIVADJ6 人民对抗,$PLAYER1,继续威胁 $CITY3。它是……
+给智者的忠告,$PLAYER0:如果您的部队继续威胁 $CITY3,我们将摧毁……
+您知道大量 $CIVADJ2 战士正在接近 $CITY3 吗？如果我是您……
+除非 $CIVADJ2 部队来 $CITY3 投诚,否则他们不受欢迎。
+$PLAYER0,我目前正在决定摧毁您部队的最有效方式,位于……
+$PLAYER0,我们不愉快地注意到 $CITY3 附近部队数量的增加。为何……
+我们不害怕您在 $CITY3 附近集结的部队,$PLAYER0。我们将自卫……
+您的傲慢是否没有止境？您是否期望 $CIVADJ7 坐视您……
+我的将军通知我,您那可爱的小士兵已经误入 $CIVADJ6 领土……
+$PLAYER0,除非您立即撤回威胁……的部队,否则我真的会变得非常生气。
+您在 $CITY3 附近那些可怕的小士兵威胁 $CIVADJ6 安全,$PLAYER0！我们……
+也许您在野外的将军们对烈酒太慷慨了。从……移除您的部队……
+虽然 $CIVADJ6 人民热爱针对您那些训练不佳的……进行战争艺术……
+最终您为我们提供了从这个世界消灭您所需的疏忽。否则……
+$PLAYER0,$CIVADJ2 部队已被发现位于 $CITY3 附近。我真的希望他们友好的……
+$PLAYER0,那是 $CITY3 附近的 $CIVADJ2 流浪汉吗？
+$PLAYER0,您的一些流浪汉已被发现位于 $CITY3 附近！我没有残羹剩饭……
+您一些最能干的战士已被发现位于 $CITY3 附近,$PLAYER0。践踏……的朋友……
+我们已发现 $CIVADJ2 部队位于 $CITY3 附近。不要在我们的土地上做蠢事,$PLAYER0！
+您的部队像傻瓜般在锋利的斧头上跳舞,$PLAYER0。将他们从 $CIVADJ6 领土上移除。
+$PLAYER0,$CIVADJ2 部队已被发现位于我们的边界内。虽然我不为他们的……感到不安……
+$CIVADJ2 部队已被发现位于 $CITY3 附近,$PLAYER0。我能假设这是……的结果吗？
+$PLAYER0!您的部队践踏 $CIVADJ6 土地！这是不可容忍的！召他们回去,否则我们……
+$PLAYER0,请将您的部队从 $CITY3 区域移除,这对它们自己有好处。
+将您的部队从 $CITY3 区域移除,否则我在与您交谈时将停止使用温和的语言。
+$CIVADJ2 堕落者已被发现位于 $CITY3 附近,撤回他们,否则我将取您的人头……
+$PLAYER0,您在 $CITY3 附近的部队带来什么消息？
+不速之客鲜有兴趣寒暄,$PLAYER0。您的部队……是什么？
+$PLAYER0！立即将您的部队从 $CITY3 附近区域移除,否则我将攻击他们……
+$CIVADJ2 部队已被发现位于 $CITY3 附近。肯定发生了某种背叛……
+我不知道 $CIVNAME1 雇佣盲人、酒鬼和儿童作为将军,$PLAYER0……
+$CITY3 附近的 $CIVADJ2 部队想和 $CIVADJ6 精锐卫士玩玩战争吗,$PLAYER0？
+$PLAYER0,您的一些部队显然离家出走了。您愿意从……移除他们吗？
+$PLAYER0,$CIVADJ2 野蛮人已被发现位于 $CITY3 附近。请立即将其移除,否则我……
+将您的部队从 $CITY3 附近移除,在我亲自处置他们之前。
+我亲爱的 $PLAYER0,看起来您的一些部队已偏离回家的路太远……
+够了,我,$CIVNAME5 的强大 $AI4,必须忍受我自己将军们的愚蠢……
+您那些散漫的匪徒的恶臭已开始渗入 $CITY3 的街道。移除……
+$PLAYER0,我注意到您一些勇敢的部队正接近 $CIVADJ6 城市 $CITY3……
+$PLAYER0,穿着 $CIVADJ2 制服的鲁莽部队威胁 $CIVADJ6 城市 $CITY3……
+招惹 $CIVADJ7,不是吗？从 $CITY3 附近召回您那可怜的乌合之众……
+非常令人不安,$PLAYER0,确实非常令人不安。请允许我提请您注意……
+擅闯 $CIVNAME5 圣地是重大罪行,$PLAYER0。请……
+命令您 $CITY3 附近的部队离开——否则我将被迫让我的……
+$PLAYER0,$CITY3 附近 $CIVADJ2 部队的存在正在打扰……
+$PLAYER0,您或许不知道,$CIVADJ2 部队已误入 $CIVADJ6 主权土地……
+我们是否必须再次使用臭鱼来掩盖您 $CIVADJ2 「战士」的恶臭……
+$PLAYER0,也许您不知道 $CIVADJ2 部队已越过 $CIVNAME5 进入……
+您的部队不是在 $CITY3 的郁金香丛中蹑手蹑脚,$PLAYER0。我可以……
+$CIVNAME1 的恶臭在美丽的 $CIVADJ6 城市 $CITY3 周围越来越浓……
+「$PLAYER0,似乎有 $CIVADJ2 单位在 $CITY3 城市附近徘徊。我不会……
+「有那么一刻,我以为我看到一群衣衫褴褛、流着口水、垂涎三尺的野蛮人在……
+「您那野蛮的侵犯一刻也不能再被容忍,$PLAYER0。从……撤退
+我亲爱的 $PLAYER0,看起来您的一些部队已偏离回家的路太远……
+够了,我,$CIVNAME5 的大地之主 $AI4,必须忍受我自己将军们的愚蠢……
+您那些散漫游侠的恶臭已开始渗入 $CITY3 的街道。移除……
+$PLAYER0,我注意到您一些部队正接近 $CIVADJ6 城市……
+$PLAYER0,穿着 $CIVADJ2 制服的鲁莽部队威胁 $CIVADJ6 城市……
+招惹美洲豹,不是吗？从 $CITY3 附近召回您那可怜的灾难……
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = AI's civ
-; $CIVADJ2 = The AI's people (ADJ)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = AI 的文明
+; $CIVADJ2 = AI 的人民(形容词)
 #AIBORDERWAR
 #civ 0
 #power 0
 #mood 1
 #random 1
-"Hey shitface, you aware that your movement of troops into $CIVADJ2 territory constitutes a declaration of war against $CIVNAME1, don't you? You have four weeks to remove your bush league army from our soil. Failure to comply will result in hostilities"
-"My intelegensia has advised me that your troops are in our territory. This is clearly a declaration of war against $CIVNAME1. Remove them at once or our mighty army will smash your forces!"
-"Are you #@!*-ing kidding me?! Know that your 'cracka-ass' troops in our territory constitutes a declaration of war against $CIVNAME1! Be guided accordingly."
+嘿混蛋,您知道您的部队进入 $CIVADJ2 领土构成……
+我的情报部门已建议我,您的部队在我们的领土内。这显然是一种……
+您在跟我开玩笑吗？！知道您那「黑鬼」的部队在我们的领土内构成……
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNOUN3 = player's people (NOUN)
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNOUN3 = 玩家的人民(名词)
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #AIDONTTEST
 #civ 1
 #power 0
 #mood 1
 #random 1
-"We trust that you will do as promised. Kindly see that your generals are more careful in the future, will you?"
-"Very well. Withdraw them and we will ignore this violation. But do not let it happen again!"
-"We will overlook this intrusion because we attribute it to stupidity rather than to cunning."
-"Thank you for attending to this so quickly, $PLAYER0. $CIVNAME5 appreciates $CIVNAME1's friendship."
-"Thank you, $PLAYER0."
-"Very well. We shall ignore this violation for now. I recommend against future repetitions, though."
-"Excellent. Feel free to send them back real soon. We shall have a special reception prepared!"
-"What? Leaving so soon? Ah well. My soldiers will eagerly await your return!"
-"You have chosen wisely. Do not pollute $CIVADJ6 soil again!"
-"$CIVNAME5 thanks you."
-"You are too arrogant, $PLAYER0. Next time we may not be so forgiving!"
-"Excellent decision. You have saved the $CIVNOUN3 much suffering."
-"That is excellent. $CIVNAME5 thanks you!"
-"Do not let this happen again!"
-"The $CIVADJ6 people will not be so forgiving in the future!"
-"You show much wisdom, $PLAYER0. $CIVNAME5 thanks you!"
-"Very well. But our patience wears thin: do not test us so in the future!"
-"We accept your feeble apology for the moment. Now go!"
-"$CIVNAME5 humbly thanks you, $PLAYER0."
-"Very well. We shall ignore this insult - for now!"
-"See that you do. Or you shall suffer the consequences!"
-"Of course. I understand completely. And thank you for your quick resolution of this incident."
-"I recommend against future incursions, $PLAYER0. We can only be pushed so far!"
-"That is sensible. $CIVNAME5 will overlook your foolish arrogance this time. I recommend that you do not press your luck again."
-"May the friendship between the Mighty $CIVADJ2 citizens and Humble $CIVNAME5 last forever!"
-"Very well. But your arrogance will get you in trouble one day, $PLAYER0!"
-"I suggest that you do so, immediately. Now go!"
-"I understand completely, $PLAYER0! $CIVNAME5 thanks you for your continuing friendship!"
-"See that it does not occur again!"
-"Do not test $CIVNAME5 again, $PLAYER0. We grow tired of $CIVNAME1's arrogance. You may depart."
-"$CIVNAME5 thanks you. Go in peace and friendship!"
-"You have made a very good decision. $CIVNAME5 thanks you."
-"Peace is better than war, $PLAYER0. Think carefully before perpetrating any further incursions in the future!"
-"Thank you. I recommend that you provide your Generals with better maps in the future."
-"Your warriors are wise to flee from $CIVNAME5 as quickly as possible. Do not return!"
-"You are wise to choose discretion over valor, $PLAYER0. Do not return!"
-"Well, perhaps it is for the best. We have plenty of sacrifices already."
-"I'm sure we shall meet again."
-"Flee then, you coward! You have saved your wretched skin for now!"
-"The $CIVADJ7 thank the $CIVADJ2 people!"
-"Remove them quickly, then. I have little patience in these matters."
-"Wise decision. Do not return unless you wish to face me in battle!"
-"$AI4 thanks his good friend, $PLAYER0!"
-"Do not return, $PLAYER0."
-"Very well. We shall ignore this incursion for now. But you shall pay dearly the next time!"
-"I hope that they had a pleasant stay? Give them my best, will you?"
-"You have chosen wisely, $PLAYER0. You wouldn't like me when I'm angry."
-"And do not return!"
-"Ah, perhaps one day you will find the inspiration to stand against the $CIVADJ7. But then again, perhaps not."
-"A familiar sight to $CIVADJ6 warriors. The rear ends of scurrying, weeping, $CIVADJ2 rabble."
-"Ignorance of $CIVADJ6 borders is yet another clear indication of the $CIVADJ2 peoples questionable breeding habits."
-"We will ignore your blunder this time, $PLAYER0. Please make sure that it does not occur again."
-"$PLAYER0, if your troops continue to be confused by concepts such as 'borders' and 'territory', I may take it upon myself to set them straight personally."
-"...and do not dare return!"
-"Please, take care to announce yourself next time. We have little patience for surprises, $PLAYER0."
-"Do not test the sovereignty of our lands or my patience again $PLAYER0."
-"Pity, I would have enjoyed having a hand in their demise, $PLAYER0."
-"We appreciate your quick attention and understanding in this matter."
-"Do NOT make me angry, you wouldn't like me when I'm angry."
-"Yes, see that you do. If you go too far again, I will be here, ready to put you back into your place."
-"Thank you, $PLAYER0. You have done the right thing."
-"...until we meet again, $PLAYER0."
-"Come back when you have found your spine!"
-"Tempt not the consequences set forth for evil doers, $PLAYER0. I value your friendship greatly and do not wish to behold any more of these 'misunderstandings'."
-"Yes, have them return to their dwellings at once. They will be safe there."
-"Good! If I ever see any more $CIVADJ2 swine in or near my territory again, I will descend upon them and deposit their remains upon your own borders in tiny pieces."
-"Thank you, $PLAYER0. As always, we appreciate your use of common sense."
-"Ahh, yes, much better. I trust that this will not happen again?"
-"If you are feeling froggy, $PLAYER0... leap! I dare you."
-"Thank you for being such a courteous neighbor. Please make certain that this does not happen again."
-"Very well just try to be more aware of such things in the future."
-"Do not test my patience again!"
-"My people are happy that the troops of $CIVNAME1 will manage to find their own way out of our lands. Do not let them so stray again."
-"A wise decision to remove your rabble from our lands before the mighty $CIVADJ6 legions laid them to waste."
-"Go, and be gone! The next time that your dogs of war pollute our lands I, the mighty $AI4, will no doubt be less tolerant."
-"Very well - depart. Do not again test the friendship of the $CIVNAME6 people in such a manner, $PLAYER0."
-"We will let your troops go in peace - this time. It would be wise of you, $PLAYER0, not to test our patience again in such a way, or I may not again be able to stay the keen blades of my proud warriors."
-"By agreeing to turn tail quickly, the wrath of Kumarbis, father of the $CIVADJ6 gods, will not be visited upon that pathetic mob that you call troops. Let them not be seen in these parts again or they will pay with their wretched lives!"
-"Thank you for ensuring the swift departure of your troops, $PLAYER0. I'm sure that it was all an unfortunate misunderstanding."
-"$CIVNAME5 is pleased to hear that your troops will depart. Please do not again trespass upon our lands!"
-"Ah, a pity. We were looking so forward to a scuffle. But perhaps it is better this way, as we won't now ruin our weapons upon thick $CIVADJ2 skulls."
-"I am relieved to hear of your troops' imminent departure, $PLAYER0. Expect to receive a bill for the damages they caused."
-"It is well that your troops will depart my sovereign lands, $PLAYER0. Many $CIVADJ2 lives have been spared."
-"A prudent choice, $PLAYER0, to recall your rabble. Unfortunately, their foul stench still lingers."
-"Thank you for attending to the matter quickly, $PLAYER0."
-"It is well that they depart, $PLAYER0, as we grow quickly bored of ill-mannered and humorless barbarians."
-"I am relieved that their stay will be of short duration, $PLAYER0, as my citizens find their odor quite offensive."
-"I appreciate your prompt and disciplined attention to this matter, $PLAYER0."
-"I am sure you understand that the $CIVADJ6 empire cannot tolerate such incursions.  Bar——er, allies – respect only strength."
-"My generals beg me to unleash the mighty $CIVADJ6 armies against the $CIVNOUN3.  If you continue to violate the sovereign territory of the $CIVADJ7, I will find it much more difficult to deny their wish."
-"My people are happy that your $CIVADJ6 troops will find their own way out of our lands. Do not let them stray again, or like an avalanche I, the Earth Shaker, will 'tumble' upon them will all my might."
-"A wise decision to remove your rabble from our lands before the mighty $CIVADJ6 legions laid them to waste."
-"Go, and be gone! The next time that your dogs of war pollute our mountains I, the mighty Earth Shaker $AI4, will no doubt be less tolerant."
-"Very well then - depart. Do not again test the friendship of the $CIVNAME6 people in such a manner, $PLAYER0, or out of thin air, the jaguar will rise and smote your ruin in the letting of blood and the tearing of flesh."
-"We will let your troops go in peace - this time.  It would be wise of you, $PLAYER0, not to test our patience again in such a way, or my javelin warriors will swell the ranks of our working class with your enslaved sons and daughters."
-"By leaving quickly, the wrath of jaguar, the great spirit warrior of the $CIVADJ6 people, will not bar his teeth and tear your flesh from your face. Let your troops never be seen in these parts again or they will become my slaves!"
+我们相信您会按承诺行事。请确保您的将军们今后更小心……
+很好。撤回他们,我们将忽略此次违规。但不要再让它发生……
+我们将忽视此次入侵,因为我们将其归因于愚蠢而非狡猾……
+感谢您如此迅速地处理此事,$PLAYER0。$CIVNAME5 感谢 $CIVNAME1 的……
+谢谢,$PLAYER0。
+很好。我们将暂时忽略此次违规。我建议未来不要再发生……
+太好了。随时将他们送回来。我们将准备特别招待……
+什么？这么快就离开？啊好吧。我的士兵将热切等待您的回归！
+您做出了明智的选择。再次污染 $CIVADJ6 土地！
+$CIVNAME5 感谢您。
+您太傲慢了,$PLAYER0。下次我们可能不会如此宽容！
+出色的决定。您已拯救 $CIVNOUN3 免于许多苦难。
+那太好了。$CIVNAME5 感谢您！
+不要再让它发生！
+$CIVADJ6 人民将来不会如此宽容！
+您展现了诸多智慧,$PLAYER0。$CIVNAME5 感谢您！
+很好。但我们的耐心正在消失:未来不要再这样试探我们！
+我们暂时接受您那可怜的道歉。现在走吧！
+$CIVNAME5 谦卑地感谢您,$PLAYER0。
+很好。我们将暂时忽略此次侮辱——暂时！
+确保您做到了。否则您将承受后果！
+当然。我完全理解。感谢您如此迅速地解决此事件……
+我建议未来不要再入侵,$PLAYER0。我们只能被推到这么远！
+那很明智。$CIVNAME5 这次将忽视您愚蠢的傲慢。我建议……
+愿强大的 $CIVADJ2 公民和卑微 $CIVNAME5 之间的友谊永远持续……
+很好。但您的傲慢总有一天会让您陷入麻烦,$PLAYER0！
+我建议您立即这样做。现在走吧！
+我完全理解,$PLAYER0！$CIVNAME5 感谢您持续的友谊！
+确保它不再发生！
+$PLAYER0,不要再次试探 $CIVNAME5。我们对 $CIVNAME1 的傲慢感到厌倦。您可以……
+$CIVNAME5 感谢您。和平与友谊中走吧！
+您做出了非常好的决定。$CIVNAME5 感谢您。
+和平胜过战争,$PLAYER0。在犯下任何进一步……之前仔细考虑。
+谢谢。我建议您今后为您的将军们提供更好的地图。
+您的战士明智地尽快逃离 $CIVNAME5。不要回来！
+您明智地选择谨慎而非勇气,$PLAYER0。不要回来！
+好吧,也许这样最好。我们已经有足够的牺牲品了。
+我相信我们还会再见的。
+那逃跑吧,您这懦夫！您目前已拯救您那可怜的皮囊！
+$CIVADJ7 感谢 $CIVADJ2 人民！
+那就迅速将其撤走。我对这些事情没什么耐心。
+明智的决定。除非您想与我在战场上相见,否则不要回来！
+$AI4 感谢他的好朋友,$PLAYER0！
+不要回来,$PLAYER0。
+很好。我们将暂时忽略此次入侵。但下次您将付出沉重代价……
+我希望他们住得愉快？向他们致以我最好的祝愿,可以吗？
+您做出了明智的选择,$PLAYER0。我生气时您不会喜欢我。
+还有,不要回来！
+啊,也许有天您会发现灵感来对抗 $CIVADJ7。但那时……
+$CIVADJ6 战士熟悉的景象。仓皇逃窜、哭泣的 $CIVADJ2 流浪汉……的屁股
+对 $CIVADJ6 边界的无知是 $CIVADJ2 人民……的又一明确迹象
+$PLAYER0,我们这次将忽视您的失误。请确保它不再发生……
+$PLAYER0,如果您的部队继续被「边界」和「领土」这样的概念所迷惑……
+……而且不要胆敢回来！
+请下次务必通知我们。我们对惊喜没什么耐心,$PLAYER0。
+$PLAYER0,不要再试探我们的土地主权或我的耐心。
+可惜,我本会享受亲手消灭他们的,$PLAYER0。
+我们感谢您对此事的快速关注和理解。
+不要让我生气,您生气时不会喜欢我。
+是的,确保您做到了。如果您走得太远,我将在这里准备将您放回……
+谢谢,$PLAYER0。您做了正确的事。
+……直到我们再会,$PLAYER0。
+找到您的脊梁后再来吧！
+$PLAYER0,不要试探为恶者所设的后果。我非常珍视您的友谊……
+是的,让他们立即回到自己的住处。他们将在那里安全。
+好！如果我再看到任何 $CIVADJ2 猪在我的领土内或附近,我将降临……
+谢谢,$PLAYER0。一如既往,我们感谢您的常识。
+啊,是,好多了。我相信这不会再发生？
+如果您觉得青蛙,$PLAYER0……跳！我敢您。
+感谢您成为如此礼貌的邻居。请确保这不会发生……
+很好,只是尽量在未来对此类事情更加留意。
+不要再试探我的耐心！
+我国人民很高兴 $CIVNAME1 的部队能够找到自己的方式离开我们的土地……
+在强大 $CIVADJ6 军团到来之前将您的乌合之众从我们的土地上撤走是明智的决定……
+走开,走开！下次您的战争之狗污染我们的土地时,我,$AI4……
+很好——离开。不要以这种方式再次试探 $CIVNAME6 人民的友谊……
+我们将让您的部队和平离开——这次。$PLAYER0,明智之举是不再试探……
+通过迅速转身,$CIVADJ6 万神之父 Kumarbis 的愤怒将……
+感谢您确保您部队的迅速离开,$PLAYER0。我相信这一定是……
+$CIVNAME5 乐于听到您的部队将离开。请不要再擅闯我们的……
+啊,可惜。我们一直期待一场混战。但也许这样更好,毕竟……
+$PLAYER0,我对您部队即将离开感到宽慰。期待收到漂亮的……
+$PLAYER0,您的部队将离开我的主权土地,很好。许多 $CIVADJ2 生命……
+明智之举,$PLAYER0,召回您的乌合之众。不幸的是,他们那恶臭……
+感谢您如此迅速地处理此事,$PLAYER0。
+$PLAYER0,他们的离开是好事,因为我们很快就对无礼和幽默感到厌倦……
+$PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现……
+「我感谢您对此事的迅速和纪律严明的关注,$PLAYER0。」
+「我相信您理解 $CIVADJ6 帝国不能容忍如此入侵。巴——我……
+「我的将军们恳求我释放强大 $CIVADJ6 军队对抗 $CIVNOUN3。如果您继续……
+我国人民很高兴您 $CIVADJ6 部队将找到自己的方式离开我们的土地。不要……
+在强大 $CIVADJ6 军团到来之前将您的乌合之众从我们的土地上撤走是明智的决定……
+走开,走开！下次您的战争之狗污染我们的山脉时,我,$AI4……
+「很好,那么离开。不要以这种方式再次试探 $CIVNAME6 人民的友谊……
+「我们将让您的部队和平离开——这次。$PLAYER0,明智之举是不再试探……
+「通过迅速离开,大灵战士美洲豹的愤怒,$CIVADJ6 人民……
 
 
 ; $PLAYER0 = player's name
