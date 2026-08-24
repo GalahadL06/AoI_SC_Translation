@@ -3138,84 +3138,84 @@ $PLAYER0,如果您是想贿赂我,请继续。
 #power 1
 #mood 0
 #random 12
-"$CIVNAME3 agrees. We look forward to a long and happy peace with Mighty $CIVNAME1."
-"The terms are acceptable, $PLAYER0. I shall inform my generals immediately!"
-"It is agreed. Peace is at hand."
-"We accept. Please convey my thanks to the $CIVADJ2 people."
-"The terms are acceptable to $CIVNAME3. At last, peace is at hand!"
-"It is agreed then: the war is over!"
-"This war is over. Let the peace between our people last a thousand years!"
-"$CIVNAME3 accepts the terms. The war is over."
-"The $CIVADJ3 accept the terms. The war is over."
-"My people agree. This war is over."
-"Let the peace between $CIVNAME3 and $CIVNAME1 last forever!"
-"Agreed. We have achieved peace in our time."
-"So we are agreed, then. This war is over!"
-"Agreed. My people will greatly welcome the arrival of peace, $PLAYER0."
-"This peace treaty will benefit both our people, $PLAYER0. See to it that $CIVNAME1 lives up to your side of the bargain."
-"We can agree to these terms, $PLAYER0. Let us at last have peace!"
-"We agree. The war is over."
-"$CIVNAME3 agrees. We shall stop fighting immediately."
-"On behalf of the $CIVADJ3 people, I accept these terms. We are at peace!"
-"That's that, then. We're at peace."
-"Excellent. We're at peace, then."
-"Agreed. I hope that the peace between our two peoples will last a thousand years!"
-"We are agreed, then: peace is at hand!"
-"We accept. Please inform your generals immediately."
-"$CIVNAME3 agrees. Congratulations. Your small civilization will live to see another day."
-"We accept these terms."
-"$CIVNAME3 accepts these terms."
-"It is agreed. We will cease destroying your tiny civilization forthwith."
-"Done. We are at peace. Go now: before we change our minds."
-"Very well. We accept the terms of the peace treaty."
-"Oh well. Your pathetic civilization wasn't really much of a challenge, anyway. We accept these terms."
-"Done. The war is over."
-"We agree to these terms. The war is over."
-"Excellent. We are at peace."
-"Our people grow tired of this war, $PLAYER0. We'll accept these terms."
-"The $CIVADJ3 accept. $PLAYER0, kindly inform your warriors that the war is over."
+$CIVNAME3 同意。我们期待与强大的 $CIVNAME1 维持长久而愉快的和平。
+这些条件可以接受,$PLAYER0。我将立即通知我的将军们!
+已达成一致。和平在即。
+我们接受。请代我向 $CIVADJ2 人民致谢。
+$CIVNAME3 可以接受这些条件。和平终于到来!
+那就这样商定:战争结束了!
+这场战争结束了。愿我们两国人民之间的和平延续千年!
+$CIVNAME3 接受这些条件。战争结束了。
+$CIVADJ3 接受这些条件。战争结束了。
+我国人民同意。这场战争结束了。
+愿 $CIVNAME3 与 $CIVNAME1 之间的和平永存!
+同意。我们在我们这个时代实现了和平。
+那就这样商定:这场战争结束了!
+同意。$PLAYER0,我国人民将极大地欢迎和平的到来。
+$PLAYER0,这和平条约将惠及我们两国人民。确保 $CIVNAME3……
+我们可以同意这些条件,$PLAYER0。让我们终于拥有和平!
+我们同意。战争结束了。
+$CIVNAME3 同意。我们将立即停止战斗。
+我代表 $CIVADJ3 人民接受这些条件。我们和平了!
+那就那样吧。我们和平了。
+好极了。我们和平了。
+同意。我希望我们两国人民之间的和平将延续千年……
+我们商定了:和平在即!
+我们接受。请立即通知您的将军们。
+$CIVNAME3 同意。恭喜。您的小文明将能活到……
+我们接受这些条件。
+$CIVNAME3 接受这些条件。
+已商定。我们将立即停止摧毁您那渺小的文明。
+已达成。我们和平了。现在走吧:在我们改变主意之前。
+很好。我们接受和平条约的条件。
+唉,您那可悲的文明反正也没什么挑战。我们接受。
+已达成。战争结束了。
+我们同意这些条件。战争结束了。
+好极了。我们和平了。
+$PLAYER0,我国人民厌倦了这场战争。我们将接受这些条件。
+$CIVADJ3 接受。$PLAYER0,请告知您的战士们战争已结束。
 
 #AIACCEPTPEACE
 #civ 0
 #power 0
 #mood 0
 #random 36
-"Done."
-"Sounds fair to me. Done."
-"We accept your gracious offer."
-"Done."
-"I agree to your terms."
-"We'll take it."
-"Done."
-"Your terms are acceptable."
-"Agreed."
-"You drive a hard bargain, but we'll take it."
-"We'll take it."
-"I agree to your terms."
-"Your terms are acceptable."
-"We accept your gracious offer."
-"Excellent. We are agreed."
-"Agreed."
-"That seems fair. Agreed."
-"I think we can accept these terms. It is agreed."
-"It is agreed."
-"All right then. Agreed."
-"We can do business along these lines. Agreed."
-"We are agreed then."
-"I believe we can accept that. Agreed."
-"That is acceptable to us. Done."
-"We can accept these terms. Done."
-"Agreed."
-"We accept your fair offer." 
-"The offer is a bit light - but we'll agree to it."
-"Done."
-"Hrmph. Well, if that's the best you can do, I guess we'll take it. Done."
-"Agreed."
-"We accept your fair offer."
-"You drive a hard bargain. Done."
-"It's against my better judgment, but we'll take it. Done."
-"Hrmph. This is highway robbery - but we'll take it."
-"Excellent. We are agreed."
+已达成。
+对我而言听起来公平。已达成。
+我们接受您的慷慨提议。
+已达成。
+我同意您的条件。
+我们接受。
+已达成。
+您的条件可以接受。
+同意。
+您开出艰难的价码,但我们接受。
+我们接受。
+我同意您的条件。
+您的条件可以接受。
+我们接受您的慷慨提议。
+好极了。我们同意了。
+同意。
+那看起来公平。同意。
+我想我们可以接受这些条件。同意。
+同意。
+好吧。同意。
+我们可以沿着这些路线做生意。同意。
+那我们同意了。
+我想我们可以接受那个。同意。
+那对我们来说可以接受。已达成。
+我们可以接受这些条件。已达成。
+同意。
+我们接受您的公平提议。
+这提议有点轻——但我们将同意。
+已达成。
+哼。好吧,如果那是您所能做到的最好,我猜我们会接受。已达成。
+同意。
+我们接受您的公平提议。
+您开出艰难的价码。已达成。
+这违背我的判断,但我们将接受。已达成。
+哼。这是拦路抢劫——但我们将接受。
+好极了。我们同意了。
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
