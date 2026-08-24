@@ -388,36 +388,36 @@
 「我看得出您不容易被说服。尽管我尊重您的坚韧,但您弄权者的名声依然不改。」
 「我是仁慈的。我是宽容的。暂时。」
 「$PLAYER0,您被贪婪所污。终有一天,比您更有德行之人会让您学会谦卑。」
-"While I am shocked that you would refuse my demands, $PLAYER0, I am impressed that you have called my bluff. Do not expect me to be so impressed next time."
-"I see... next time I will not ask so politely, $PLAYER0. I will not be denied what I want so easily again."
-"$PLAYER0, I have stricken your name from my list of civilizations that I was going to spare. If I were you, I would watch my back."
-"You have smudged the honor of the $CIVADJ6 people, $PLAYER0. They will be furious when they hear of your insolence and greed."
-"You have made a very grave mistake indeed, I will not forget this."
-"I am appalled at how you treat your superiors! Perhaps you should consult your foreign advisor before making rash decisions in the future!"
-"You may soon find that it was a very unwise decision to ignore my humble request, $PLAYER0."
-"What?! You spurn my humble request? I, $AI4 of the mighty $CIVADJ6 empire, will not soon forget this rude rebuke."
-"$PLAYER0, you are a brave fool to ignore my demand. My war council will soon convene to decide the fate of your pitiful lands and people.
-"I am sorely tempted to give you a first hand demonstration of the mighty $CIVADJ6 war machine. But it will have to wait, as I presently have other matters to attend to."
-"It is fortunate that the invincible $CIVADJ6 army is hotly engaged elsewhere, or the doom of the $CIVNOUN3 would be at hand."
-"Some free advice for you, $PLAYER0, which I suggest you heed: Do not again ignore the demands of $CIVNAME5 or the price will be paid with the lives of many innocent $CIVADJ2 people."
-"You are indeed fortunate, $PLAYER0, that $CIVNAME5 does not have a dire need of that tribute."
-"Rather insolent of you to refuse that request, $PLAYER0. For the time being, however, I will let this rebuke pass. Count yourself lucky!"
-"I, the great $AI4 of $CIVNAME5, am annoyed that you would dare to refuse my just demand. But not annoyed enough to mobilize my troops - yet."
-"What?! You REFUSE?? Well..."
-"I, $AI4 of $CIVNAME5, take your refusal to meet my demand as a personal affront. It will NOT be forgotten!"
-"The insolence of $CIVNAME1 astounds me, but I should not be surprised, as uncouth barbarians and wild pigs are always difficult to deal with."
-"Oh, dear me! Such effrontery to deny my polite request, $PLAYER0. And here all along I had thought you were born without a spine.”
-"Very well then, we shall just have to do without.”
-"That may end up costing you, $PLAYER0. But right now I must finish my painting of the remains of last night’s dinner before the paints harden."
-“In time, $PLAYER0, you will come to regret your error.”
-“The $CIVADJ2 civilization deserves wiser leadership, in a world as dangerous as this.  We hope you will come to your senses, $PLAYER0.”
-“You choose to deny us our modest request, $PLAYER0.  Let us see how you survive the ravages of the world without the support of the $CIVADJ7.”
-"You may soon learn that it was a very unwise decision to ignore my request, $PLAYER0. My patience is running thin, and the waters of Lake Titicaca yearn for your blood. Let this be a warning to you."
-"What?! You spurn my generosity? I, $AI4 of the mighty $CIVADJ7 empire, will not soon forget this rude rebuke. The spires of the Andes Mountains will soon echo with the death howls of your people."
-"$PLAYER0, you are a brave, but foolish, fool to ignore my demand. My war council will soon convene to decide the fate of your pitiful lands and people."
-"I’m sorely tempted to give you a jaguar’s view of the mighty $CIVADJ6 war machine.  But it will have to wait, I’m afraid, as I have other matters to attend to at this moment. But please stay and enjoy our celebration of life… the bloodletting is about to begin."
-"It is fortunate that the invincible $CIVADJ6 army is hotly engaged elsewhere, or the doom of the $CIVNOUN3 would be at hand."
-"Some free advice for you, $PLAYER0: Do not ignore the demands of the jaguar and the $CIVADJ6 people, or the price will be the enslavement of many innocent $CIVADJ2 people."
+「虽然您拒绝我的要求令我震惊,$PLAYER0,但您识破了我的虚张声势,令我印象深刻。别指望下次我还会这么欣赏您。」
+「我明白了……下次我不会这么客气了,$PLAYER0。我不会再这么轻易地被拒绝我想要的东西。」
+「$PLAYER0,我已将您的名字从我准备放过的文明名单中划去。我要是您,就会小心自己的后背。」
+「您玷污了 $CIVADJ6 人民的荣誉,$PLAYER0。他们听闻您的无礼与贪婪后,将会大怒。」
+「您确实犯下了极严重的错误,我不会忘记的。」
+「您对待上主的方式令我骇然!也许日后您该先咨询您的外交顾问,再做草率的决定!」
+「$PLAYER0,您可能很快会发现,无视我谦卑的请求是极不明智的决定。」
+「什么?!您拒绝我谦卑的请求?我,强大的 $CIVADJ6 帝国之 $AI4,不会轻易忘记这无礼的回绝。」
+「$PLAYER0,您无视我的要求,是个勇敢的傻瓜。我的战争委员会将很快召开会议,决定您那可怜的土地和人民的命运。」
+「我真想让您亲身演示一下强大 $CIVADJ6 战争机器的威力。但那得等等,因为我目前有其他事务要处理。」
+「幸运的是,无敌的 $CIVADJ6 军队正在别处激战,否则 $CIVNOUN3 的末日将至。」
+「$PLAYER0,给您一个免费建议,望您听取:不要再无视 $CIVNAME5 的要求,否则代价将是许多无辜 $CIVADJ2 人民的性命。」
+「$PLAYER0,您确实幸运,$CIVNAME5 并不急需那份贡品。」
+「您拒绝那个请求,相当无礼,$PLAYER0。不过眼下,我将放过这次回绝。您该庆幸!」
+「我,$CIVNAME5 的伟大 $AI4,对您竟敢拒绝我公正的要求感到恼火。但还没恼火到动员我的军队——暂时。」
+「什么?!您拒绝??好吧……」
+「我,$CIVNAME5 的 $AI4,将您拒绝我要求视为个人冒犯。这不会被忘记!」
+「$CIVNAME1 的无礼令我惊愕,但我也不该惊讶,因为粗野的野蛮人和野猪向来难打交道。」
+「哎呀,天哪!竟敢拒绝我礼貌的请求,如此放肆,$PLAYER0。我还一直以为您生来就没有脊梁呢。」
+「很好,那我们只好凑合着过了。」
+「这可能会让您付出代价,$PLAYER0。但现在我得在颜料变硬之前,画完昨晚的残羹剩饭。」
+「$PLAYER0,假以时日,您会为您的错误感到后悔。」
+「在这样一个危险的世界里,$CIVADJ2 文明值得更明智的领导。我们希望您能恢复理智,$PLAYER0。」
+「$PLAYER0,您选择拒绝我们适度的请求。那就让我们看看,没有 $CIVADJ7 的支持,您如何在世界的浩劫中求生。」
+「$PLAYER0,您可能很快会得知,无视我的请求是极不明智的决定。我的耐心正在耗尽,的的喀喀湖的湖水渴望着您的鲜血。以此为鉴。」
+「什么?!您拒绝我的慷慨?我,强大的 $CIVADJ7 帝国之 $AI4,不会轻易忘记这无礼的回绝。安第斯山脉的尖峰很快将回荡着您人民的死亡哀嚎。」
+「$PLAYER0,您无视我的要求,是个勇敢但愚蠢的傻瓜。我的战争委员会将很快召开会议,决定您那可怜的土地和人民的命运。」
+「我真想让您从美洲豹的视角看看强大的 $CIVADJ6 战争机器。但恐怕得等等,我此刻有其他事务要处理。不过请留下来,享受我们的生命庆典……放血仪式即将开始。」
+「幸运的是,无敌的 $CIVADJ6 军队正在别处激战,否则 $CIVNOUN3 的末日将至。」
+「$PLAYER0,给您一个免费建议:不要无视美洲豹和 $CIVADJ6 人民的要求,否则代价将是许多无辜 $CIVADJ2 人民沦为奴隶。」
 
 
 
