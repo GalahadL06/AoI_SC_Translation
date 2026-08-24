@@ -57,22 +57,22 @@
 #power 0
 #mood 0
 #random 1
-"I, $AI4, of Glorious and Mighty $CIVNAME5, greet you and wish you well. Will you trade with us?"
-"Greetings. I am $AI4, of the Ancient and Wise $CIVADJ7. As a sign of friendship between $CIVNAME5 and $CIVNAME3, I offer you $GIVE0 in exchange for $GET1."
-"I am $AI4, of the Mighty $CIVADJ7. I see that your primitive civilization lacks much knowledge and wisdom. Agree to this exchange and let us thrive together."
-"$CIVNAME5 the Great greets you. I, $AI4, desire peace with all my neighbors - even your puny culture. Accordingly, we desire that you accept this bargain and go forward with us in fellowship."
-"Greetings! I am $AI4 and I speak for the clever and industrious $CIVADJ6 folk. Please accept this agreement in the name of world peace." 
-"Greetings! I am $AI4, of the $CIVADJ7. We offer you this exchange. In return we give you our hand in friendship."
-"$AI4 of Glorious $CIVNAME5 greets you. He is vaguely aware of your struggling people and will grant them aid and peace, if you will cooperate. Will you accept?"
-"Greetings, $PLAYER2. I'm $AI4 of the $CIVADJ7. With malice toward none and with charity toward all, I offer you this deal. What do you say?"
-"$AI4 greets you, Magnificent Ruler of $CIVNAME3. Please do us the honor of accepting this humble exchange."
-"By the blessings of the Almighty, I, $AI4, Ruler of Glorious $CIVNAME5, seek friendship with all. Will you accept this offer in the name of peace?"
-"I am $AI4, first among equals of $CIVNAME5, and I greet you. I offer this exchange in the hope that it will be the first of many peaceful transactions. Please accept."
-"Behold! I am $AI4 of the $CIVADJ7! All mortals tremble before my greatness! As a sign of our mutual respect and friendship, please accept this deal."
-"$AI4 of the $CIVADJ7 has noticed your cute little civilization. I offer you this trade in return for amicable relations between our cultures."
-"$AI4, of the Great $CIVADJ7, greets you in peace and honor. Will you trade with us?"
-"I am the Great $AI4. The $CIVADJ6 people are honorable. Deal with us fairly and we shall have peace. Accept this exchange as a token of future friendship."
-"I am $AI4, of the $CIVADJ7. We give you a choice: peace and friendship - or blood, sweat, toil and tears. Please accept the following exchange as a sign of your friendly intentions toward our people."
+「吾,光荣而强大的 $CIVNAME5 之 $AI4,向您致意并祝您安好。您愿意与我们交易吗?」
+「致敬。吾乃古老而智慧的 $CIVADJ7 的 $AI4。作为 $CIVNAME5 与 $CIVNAME3 之间友谊的象征,我向您提议以 $GET1 交换 $GIVE0。」
+「吾乃强大的 $CIVADJ7 的 $AI4。我看得出您那原始的文明缺乏许多知识与智慧。同意这笔交换,让我们共同繁荣。」
+「伟大的 $CIVNAME5 向您致意。吾,$AI4,渴望与所有邻邦和平——即使是您那微不足道的文化。因此,我们希望您接受这笔交易,与我们结伴前行。」
+「致敬!吾乃 $AI4,代表聪明而勤勉的 $CIVADJ6 人民发言。请以世界和平之名接受这份协议。」
+「致敬!吾乃 $CIVADJ7 的 $AI4。我们向您提议这笔交换。作为回报,我们向您伸出友谊之手。」
+「光荣 $CIVNAME5 的 $AI4 向您致意。他隐约知晓您那挣扎的人民,如果您愿意合作,他将赐予他们援助与和平。您接受吗?」
+「致敬,$PLAYER2。我是 $CIVADJ7 的 $AI4。对人不怀恶意,对众人宽厚仁慈,我向您提议这笔交易。您怎么说?」
+「$AI4 向您致意,$CIVNAME3 的杰出统治者。请赏光接受这个谦逊的交换。」
+「蒙全能者的祝福,吾,光荣 $CIVNAME5 的统治者 $AI4,寻求与万邦的友谊。您愿意以和平之名接受这个提议吗?」
+「吾乃 $CIVNAME5 同侪之首 $AI4,向您致意。我提出这笔交换,希望它将成为众多和平交易的开端。请接受。」
+「看哪!吾乃 $CIVADJ7 的 $AI4!众生在我的伟岸面前颤抖!作为我们相互尊重与友谊的象征,请接受这笔交易。」
+「$CIVADJ7 的 $AI4 已注意到您那可爱的小文明。我向您提议这笔交易,以换取我们文化之间的友好关系。」
+「$AI4,伟大的 $CIVADJ7 之一员,以和平与荣誉向您致意。您愿意与我们交易吗?」
+「吾乃伟大的 $AI4。$CIVADJ6 人民重荣誉。与我们公平交易,我们将享有和平。请接受这笔交换,作为未来友谊的信物。」
+「吾乃 $CIVADJ7 的 $AI4。我们给您一个选择:和平与友谊——或者血、汗、劳苦和眼泪。请接受以下交换,以示您对我国人民的友好意图。」
 "Your people continue to interest me. $AI4, Father of the $CIVNAME5, offers an exchange. Choose your answer carefully."
 "Enough of this senseless nattering, $PLAYER2. Let us get down to business."
 "Always rise to an early meal to eat your fill before a feast, $PLAYER2. If you attend hungry you will have no time to speak at the table."
