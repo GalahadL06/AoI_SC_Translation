@@ -1,6 +1,6 @@
-;
-; Sid Meier's Civilization III: Conquests
-;
+;	Diplomacy
+;	text strings for the diplomacy screen
+;	Created: S.J.
 ; 外交屏幕的文本字符串
 ; 创建者:S.J.
 
