@@ -3508,76 +3508,76 @@ $PLAYER0,抱歉,但我实在无法接受。
 如果您想与强大的 $AI4 做生意,那么以他应得的尊严对待他……
 您在开玩笑吧?征服您的人民并拿走东西会更便宜……
 坦白说,我无法接受这样的提议。
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable."
-"We will not accept any such proposal."
-"Mighty $AI4, Ruler of the god-fearing $CIVADJ7, declines your bogus offer."
-"$PLAYER0, I have prayed to the gods for guidance on your offer. They recommend that I laugh heartily and drop you into a pit filled with scorpions."
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"We will not accept any such proposal."
-"$CIVNAME1's offer is unacceptable. If you wish to trade with the $CIVADJ7, then treat us with respect!"
-"$AI4, Ruler of the Warlike $CIVADJ7, declines your offer and hopes you will go away so that he can do something useful with his time."
-"I will not dignify your pathetic offer with a reply!"
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable."
-"We will not accept any such proposal."
-"I, $AI4 of the $CIVADJ7, reject your rotten offer."
-"The answer is 'no,' $PLAYER0! The deal is not acceptable!"
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable."
-"We will not accept any such proposal."
-"$PLAYER0, we $CIVADJ7 invented highway robbery. Do you think I am not able to spot it now?"
-"That deal is unfair to $CIVNAME5. Shame on you. Bad $PLAYER0!"
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable."
-"$PLAYER0, $CIVNAME5 will have no part of such a deal."
-"Do you take the $CIVADJ7 for simpletons? We can accept no such proposal."
-"Forget it! $CIVNAME5 is not so easily gulled!"
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept this offer."
-"That deal is not acceptable."
-"If I were not so even-tempered, I'd be insulted by this offer."
-"We will not accept any such proposal."
-"I am not blind, $PLAYER0. I know an unfair deal when I see one."
-"Is our friendship not worth just a bit more?"
-"I am sorry, $PLAYER0, that deal is not acceptable."
-"I can not accept such an offer, $PLAYER0."
-"That deal is unacceptable"
-"Do not play games with me, $PLAYER0. "
-"We will accept no such deal."
-"You bargain well, $PLAYER0. Increase your end of the deal a bit more and consider it done."
-"I think we may be close to a deal, you just need to make it a bit more worthy my time, $PLAYER0."
-"Sorry, no sale, $PLAYER0. Please be more considerate."
-"I think we might be close to a deal. Do you have something just a bit more substantial to offer?"
-"This is nonsense, and you know it."
-"Grrr..."
-"Aw, come on, throw me a bone here."
-"Could you sweeten the deal for me; perhaps just a bit more?"
-"I simply can not accept this proposal."
-"I can not endorse such a lopsided deal, $PLAYER0."
-"A fool would gladly take that deal, $PLAYER0. I however, am not a fool."
-"If I were not so even tempered I would be insulted by this offer."
-"I am sorry, $PLAYER0, but I can not accept this deal as is."
-"That deal is not acceptable, $PLAYER0."
-"That offer seems a bit unfair, don't you agree, $PLAYER0?"
-"I must insist on a better deal."
-"This offer is completely unfair, $PLAYER0."
-"Why do you try to cheat the $CIVADJ6 people, $PLAYER0?"
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept this offer."
-"That deal is not acceptable."
-"If I were not so even-tempered, I'd be insulted by this offer."
-"We will not accept any such proposal."
-"I am not blind, $PLAYER0. I know an unfair deal when I see one."
-"I can not accept that deal. Is there something additional that you can offer to entice me with?"
-"Perhaps you should inquire with your advisors as what it would take for me to accept this offer. Surely you have something more to give?"
-"Why would I ever accept such an offer? Would you accept this deal if you were in my shoes? I think not."
-"Maybe you do not understand our position? I refuse to take substandard goods in exchange for our higher quality ones."
-"Why do you toy with my emotions, $PLAYER0? This deal smells."
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。
+我们不会接受任何此类提议。
+强大的 $AI4,敬畏神灵的 $CIVADJ7 之统治者,拒绝您那虚假的提议。
+$PLAYER0,我已向神明祈祷请求对您提议的指引。他们建议……
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+我们不会接受任何此类提议。
+$CIVNAME1 的提议不可接受。如果您想与 $CIVADJ7 交易,那么……
+好战的 $CIVADJ7 统治者 $AI4 拒绝您的提议,并希望您……
+我不会以答复来抬举您那可悲的提议!
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。
+我们不会接受任何此类提议。
+我,$CIVADJ7 的 $AI4,拒绝您那腐烂的提议。
+$PLAYER0,答案是『不』!那笔交易不可接受!
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。
+我们不会接受任何此类提议。
+$PLAYER0,我们 $CIVADJ7 发明了拦路抢劫。您以为我看不出……吗?
+那笔交易对 $CIVNAME5 不公平。真可耻。坏 $PLAYER0!
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。
+$PLAYER0,$CIVNAME5 不会参与这样的交易。
+您把 $CIVADJ7 当傻瓜了吗?我们不能接受这样的提议。
+算了吧!$CIVNAME5 没那么容易被骗!
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受这提议。
+那笔交易不可接受。
+如果我不是这么平和的性情,我会因这提议感到被侮辱。
+我们不会接受任何此类提议。
+$PLAYER0,我不瞎。我知道什么时候一笔交易不公平。
+我们的友谊难道不值再多一点吗?
+$PLAYER0,抱歉,那笔交易不可接受。
+$PLAYER0,我无法接受这样的提议。
+那笔交易不可接受
+不要与我玩花样,$PLAYER0。
+我们不会接受任何此类交易。
+$PLAYER0,您议价不错。再多一点您那头的分量,然后考虑……
+我想我们可能接近达成交易,您只需让它再值得多一点……
+抱歉,不卖,$PLAYER0。请再体贴些。
+我想我们可能接近达成交易。您有稍微更实质性的东西吗?
+这是胡闹,您心里有数。
+呃……
+哎呀,来吧,给我点甜头。
+您能稍微使这笔交易更甜一点吗?
+我实在无法接受这个提议。
+$PLAYER0,我无法背书这样一边倒的交易。
+$PLAYER0,傻瓜才会欣然接受那笔交易。然而,我不是傻瓜。
+如果我不是这么平和的性情,我会因这提议感到被侮辱。
+$PLAYER0,抱歉,但我无法原样接受这笔交易。
+$PLAYER0,那笔交易不可接受。
+那提议似乎有点不公平,您不这么认为吗,$PLAYER0?
+我必须坚持一笔更好的交易。
+这提议完全不公平,$PLAYER0。
+$PLAYER0,您为何试图欺骗 $CIVADJ6 人民?
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受这提议。
+那笔交易不可接受。
+如果我不是这么平和的性情,我会因这提议感到被侮辱。
+我们不会接受任何此类提议。
+$PLAYER0,我不瞎。我知道什么时候一笔交易不公平。
+我无法接受那笔交易。您有什么额外的可以提供,以使……
+也许您该请教您的顾问,我需要什么才会接受这……
+我怎么会接受这样的提议?如果您是我,您会接受这笔交易吗?
+也许您不了解我们的立场?我拒绝接受不合格的货物,以换取……
+$PLAYER0,您为何玩弄我的情感?这笔交易有诈。
 "Well, if I were a betting man, I would bet that you have never bargained with anyone of my intelligence before. You are going to need to provide a stronger deal than that one, $PLAYER0."
 "Even though you are a friend, I cannot honestly accept such an offer."
 "Regretfully, $PLAYER0, I simply cannot accept such an offer."
