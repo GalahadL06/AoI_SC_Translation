@@ -55,6 +55,32 @@ def diagnose(src_path, dst_path):
     else:
         print('✓ 严重不忠实: 0')
 
+    # 4.5 句中省略号(偷懒截断:src无...,dst有...,省略号后还有内容)
+    mid_ell = []
+    valid_connectors = set('但而并且后因此所说不虽虽然后来不过并以要')
+    for i in range(n):
+        s = src_lines[i].strip(); d = dst_lines[i].strip()
+        if not d or d.startswith((';', '#')): continue
+        if not s or s.startswith((';', '#')): continue
+        # src 是否有 ... 或 …(合法)
+        if '...' in s or '…' in s: continue
+        idx = d.find('……')
+        while idx != -1:
+            rest = d[idx + 2:].strip()
+            if rest:
+                first_char = rest[0] if rest else ''
+                is_legal = first_char in valid_connectors
+                if rest and rest[0] in ',;:！？!?':
+                    is_legal = True
+                if not is_legal:
+                    mid_ell.append(i+1)
+            idx = d.find('……', idx + 2)
+    if mid_ell:
+        print(f'❌ 句中省略号(src无...,dst句中用……): {len(mid_ell)} 行: {mid_ell[:10]}')
+        issues += len(mid_ell)
+    else:
+        print('✓ 句中省略号: 0')
+
     # 5. 截断
     trunc = []
     for i in range(n):
