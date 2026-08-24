@@ -44,14 +44,14 @@
 「致敬!吾,强大的 $CIVNAME1 之主 $AI0,对您的土地和人民所知甚少……但我总是乐于学习新事物。」
 「看哪,$AI0 与生俱来的威严;吾来自玛雅的尊贵土地,以净水为您洗去风尘、以美洲豹皮相赠,向您致意。善待我和我的人民,我将免您承受我利齿之痛。」
 
-; $GIVE0 = AI's trade offer.
-; $GET1 = what AI wants from player.
-; $PLAYER2 = Player's name.
-; $CIVNAME3 = Player's Civilization.
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
+; $GIVE0 = AI 的交易提议
+; $GET1 = AI 想从玩家处获得的东西
+; $PLAYER2 = 玩家的名称
+; $CIVNAME3 = 玩家的文明
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #AIFIRSTDEAL
 #civ 1
 #power 0
