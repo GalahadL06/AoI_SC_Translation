@@ -4913,36 +4913,36 @@ $PLAYER0,我将尊重您的请求。但您不应让如此小一……
 #power 0
 #mood 1
 #random 1
-"Wow! Where do I sign?!"
-"That seems fair enough."
-"Mmm...I guess."
+哇!我在哪儿签名?!
+那似乎足够公平。
+嗯……我想是吧。
 
 #USERREJECT
 #civ 0
 #power 0
 #mood 1
 #random 1
-"Sorry, that ain't gonna cut it."
-"Are you kidding me?!"
-"No friggin' way."
+抱歉,那行不通。
+您在跟我开玩笑?!
+绝不。
 
 #USERCOUNTER
 #civ 0
 #power 0
 #mood 1
 #random 1
-"Well then, are you ready to listen to a counter-proposal?"
-"How about listening to our counter-proposal?"
-"Maybe your people are open to a counter-proposal?"
+好,那您准备好听听反提议了吗?
+听听我们的反提议如何?
+也许您的人民愿意接受反提议?
 
 #USERTHREAT
 #civ 0
 #power 0
 #mood 1
 #random 1
-"I'm afraid that you must accept this deal."
-"Either you aquiesce or we will liquidate you!"
-"Ha!...there's no negotiating!"
+恐怕您必须接受这笔交易。
+要么您默许,要么我们消灭您!
+哈!……没有谈判余地!
 
 ; $GIVE0 = item player wants to trade.
 #USERASKFORCOUNTER
@@ -4950,9 +4950,9 @@ $PLAYER0,我将尊重您的请求。但您不应让如此小一……
 #power 0
 #mood 1
 #random 1
-"Friend, what do you want for $GIVE0?"
-"What may I trade you for $GIVE0?"
-"What will it take for $GIVE0?"
+朋友,您要什么来换 $GIVE0?
+我能用什么与您交换 $GIVE0?
+需要什么才能得到 $GIVE0?
 
 ; $LEADER0 = AI's leader's name.
 #USEROFFER
@@ -4960,9 +4960,9 @@ $PLAYER0,我将尊重您的请求。但您不应让如此小一……
 #power 0
 #mood 1
 #random 1
-"Whadya say?"
-"How does this sound, $LEADER0?"
-"This seems fair, no?"
+您怎么说?
+$LEADER0,听起来如何?
+这似乎公平,不是吗?
 
 ; $GIVE0 = treaty player wants to make.
 #USERASKFORTREATY
@@ -4970,16 +4970,16 @@ $PLAYER0,我将尊重您的请求。但您不应让如此小一……
 #power 0
 #mood 0
 #random 1
-"What would you need for a $GIVE0?"
+您需要什么来达成 $GIVE0?
 
 #USERGIFT
 #civ 0
 #power 0
 #mood 1
 #random 1
-"Please accept this gift as a token of friendship and goodwill."
-"I offer you this gift as a token of goodwill."
-"Accept this gift as a token of goodwill."
+请接受这份礼物,以表达我们的友谊与善意。
+我向您赠送此礼物,以表达善意。
+请接受这份礼物,以表达善意。
 
 ; $GIVE0 = item player wants to trade.
 #USERASKFOREXCHANGE
@@ -4987,18 +4987,18 @@ $PLAYER0,我将尊重您的请求。但您不应让如此小一……
 #power 0
 #mood 1
 #random 1
-"Perhaps you would like to offer something in exchange for $GIVE0."
-"Would you care to offer something in exchange for $GIVE0?"
-"Would you consider offering something in exchange for $GIVE0?"
+也许您愿意提点东西来交换 $GIVE0。
+您愿意提点东西来交换 $GIVE0 吗?
+您会考虑提点东西来交换 $GIVE0 吗?
 
 #USERNEVERMIND
 #civ 0
 #power 0
 #mood 1
 #random 1
-"Sorry. Never mind..."
-"Never mind..."
-"Forget it."
+抱歉。没什么……
+没什么……
+算了吧。
 
 ; $LEADER0 = AI's leader's name.
 #USERPROPOSAL
@@ -5006,9 +5006,9 @@ $PLAYER0,我将尊重您的请求。但您不应让如此小一……
 #power 0
 #mood 1
 #random 1
-"Friend $LEADER0, We would like to offer you a deal..."
-"We would like to propose a deal..."
-"We wish to propose a deal..."
+朋友 $LEADER0,我们想向您提议一笔交易……
+我们想提议一笔交易……
+我们希望提议一笔交易……
 
 ; $LEADER0 = AI's leader's name.
 #USERUNDERSTAND
@@ -5016,34 +5016,34 @@ $PLAYER0,我将尊重您的请求。但您不应让如此小一……
 #power 0
 #mood 1
 #random 1
-"Sure - no problemo."
-"Certainly. I understand."
-"I understand, $LEADER0."
+当然——没问题。
+当然。我理解。
+$LEADER0,我理解。
 
 #USERASKFORLOAN
 #civ 0
 #power 0
 #mood 0
 #random 1
-"Grant us a loan of gold?"
+赐予我们一笔黄金贷款?
 
 #USERMAPTRADE
 #civ 0
 #power 0
 #mood 1
 #random 1
-"Would you like to trade World Maps?"
-"Care to trade World Maps?"
-"Trade World Maps?"
+您想交换世界地图吗?
+愿意交换世界地图吗?
+交换世界地图?
 
 #USERPEACETREATYTHREAT
 #civ 0
 #power 0
 #mood 1
 #random 1
-"Our troops are approaching your cities. Perhaps you would like to discuss peace terms?"
-"Our troops approach your cities. Do you wish to discuss peace terms?"
-"Our troops approach your cities. I urge you to discuss peace terms while there is still time."
+我们的部队正向您的城市逼近。也许您愿意讨论和平条款。
+我们的部队逼近您的城市。您希望讨论和平条款吗?
+我们的部队逼近您的城市。我敦促您趁还有时间讨论和平条款。
 
 ; $CITY0 = AI city player's troops are approaching.
 #USERPEACETREATYTHREATCITY
@@ -5051,43 +5051,43 @@ $PLAYER0,我将尊重您的请求。但您不应让如此小一……
 #power 0
 #mood 1
 #random 1
-"Our troops are approaching $CITY0. Perhaps you would like to discuss peace terms?"
-"Our troops approach $CITY0. Do you wish to discuss peace terms?"
-"Our troops approach $CITY0. I urge you to discuss peace terms while there is time."
+我们的部队正向 $CITY0 逼近。也许您愿意讨论和平条款。
+我们的部队逼近 $CITY0。您希望讨论和平条款吗?
+我们的部队逼近 $CITY0。我敦促您趁还有时间讨论和平条款。
 
 #USERPEACETREATY
 #civ 0
 #power 0
 #mood 1
 #random 1
-"We seem to have overextended ourselves. Would you be willing to sign a peace treaty?"
-"We seem to have overextended ourselves. Would you care to sign a peace treaty?"
-"We seem to have overextended ourselves. Will you sign a peace treaty?"
+我们似乎已过度扩张。您愿意签署一份和平条约吗?
+我们似乎已过度扩张。您愿意签署一份和平条约吗?
+我们似乎已过度扩张。您会签署一份和平条约吗?
 
 #USERAUTORIGHTOFPASSAGE
 #civ 0
 #power 0
 #mood 1
 #random 1
-"Shall we agree to a right of passage agreement?"
-"We could agree to a right of passage agreement."
-"What about a right of passage agreement?"
+我们是否应达成过境协定?
+我们可以达成过境协定。
+那过境协定呢?
 
 #USERBORDERWARNING
 #civ 0
 #power 0
 #mood 1
 #random 1
-"Your forces are within our borders! You must withdraw them."
-"Your forces are within our borders! They MUST be withdrawn!"
-"Your forces are within our borders! Withdraw them NOW!"
+您的部队在我国境之内!您必须撤走他们。
+您的部队在我国境之内!他们必须撤走!
+您的部队在我国境之内!立即撤走他们!
 
 #USERBORDERWAR
 #civ 0
 #power 0
 #mood 0
 #random 1
-"Remove your forces from our territory or declare WAR!"
+将您的部队从我国领土撤走,否则就宣战!
 
 ; $LEADERNAME0 = AI's leader's name.
 #USERWILLGIVETRIBUTE
@@ -5095,45 +5095,45 @@ $PLAYER0,我将尊重您的请求。但您不应让如此小一……
 #power 0
 #mood 1
 #random 1
-"Very well. We will give you what you want - this time."
-"We will give you what you want - this time."
-"$LEADER0, We agree to your demands. For now."
+很好。我们将按您所要的给您——这次。
+我们将按您所要的给您——这次。
+$LEADER0,我们同意您的要求。暂时。
 
 #USERWILLNOTGIVETRIBUTE
 #civ 0
 #power 0
 #mood 1
 #random 1
-"You make us laugh! Take your threats elsewhere."
-"Take your empty threats elsewhere."
-"We will not surrender to blackmail."
+您令我们发笑!把您的威胁带到别处去。
+把您空洞的威胁带到别处去。
+我们不会屈服于勒索。
 
 #USERWILLRETREAT
 #civ 0
 #power 0
 #mood 1
 #random 1
-"We were conducting uh... 'routine training missions.' (Yeah: that's the ticket!)"
-"We apologize for the mistake. We will move our troops out of your territory."
-"We will move our troops immediately."
+我们正在进行呃……『例行训练任务』。(是啊:就是这个!……)
+我们为这次错误道歉。我们将把部队撤出您的领土。
+我们将立即撤离部队。
 
 #USERWILLRETURNHOME
 #civ 0
 #power 0
 #mood 1
 #random 1
-"Oops... Er, bad maps. Sorry." <Your troops will move automatically.>
-"Our mistake." <Your troops will move automatically.>
-"My bad!" <Your troops will move automatically.>
+哎呀……呃,地图错了。抱歉。 <您的部队将自动移动。>
+我们的错。 <您的部队将自动移动。>
+我的错! <您的部队将自动移动。>
 
 #USERWAR
 #civ 0
 #power 0
 #mood 1
 #random 1
-"You fool! Prepare for WAR!"
-"That's it! Prepare for WAR!"
-"We grow tired of your insolence. Prepare for WAR!"
+您这傻瓜!准备战争!
+就这样!准备战争!
+我们对您的无礼感到厌烦。准备战争!
 
 ; $LEADER0 = AI's leader's name.
 #USEREXIT
@@ -5141,9 +5141,9 @@ $PLAYER0,我将尊重您的请求。但您不应让如此小一……
 #power 0
 #mood 1
 #random 1
-"I'm all done. Farewell, $LEADER0."
-"That's it. Goodbye, $LEADER0."
-"That's it. Goodbye."
+我都做完了。$LEADER0,再见。
+就这样。$LEADER0,再见。
+就这样。再见。
 
 #HEADINGS
 Diplomatic Agreements
