@@ -6,26 +6,28 @@
 
 set -e
 
-# 获取已 stage 的 .txt 文件
+# 获取已 stage 的 .txt 文件(用 read 保留文件名中的空格)
 staged=$(git diff --cached --name-only --diff-filter=AM | grep -E '\.txt$' || true)
 
 if [ -z "$staged" ]; then
   exit 0
 fi
 
+# 判断阶段:若 commit msg 含 "linebreak" 则 linebreak 阶段,否则 translate
+phase=translate
+msg_file=$(git rev-parse --git-dir)/COMMIT_EDITMSG
+if [ -f "$msg_file" ] && grep -qi 'linebreak' "$msg_file"; then
+  phase=linebreak
+fi
+
 fail=0
-for file in $staged; do
-  # 判断阶段:若 commit msg 含 "linebreak" 则 linebreak 阶段,否则 translate
-  msg_file=$(git rev-parse --git-dir)/COMMIT_EDITMSG
-  phase=translate
-  if [ -f "$msg_file" ] && grep -qi 'linebreak' "$msg_file"; then
-    phase=linebreak
-  fi
+while IFS= read -r file; do
+  [ -z "$file" ] && continue
   echo "[pre-commit] validate $file --phase=$phase"
-  if ! python3 tools/validate.py "$file" --phase=$phase --no-fail; then
+  if ! python3 tools/validate.py "$file" --phase="$phase" --no-fail; then
     echo "[pre-commit] FAILED: $file"
     fail=1
   fi
-done
+done <<< "$staged"
 
 exit $fail
