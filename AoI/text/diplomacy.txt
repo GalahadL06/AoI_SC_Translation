@@ -3578,55 +3578,55 @@ $PLAYER0,我不瞎。我知道什么时候一笔交易不公平。
 我怎么会接受这样的提议?如果您是我,您会接受这笔交易吗?
 也许您不了解我们的立场?我拒绝接受不合格的货物,以换取……
 $PLAYER0,您为何玩弄我的情感?这笔交易有诈。
-"Well, if I were a betting man, I would bet that you have never bargained with anyone of my intelligence before. You are going to need to provide a stronger deal than that one, $PLAYER0."
-"Even though you are a friend, I cannot honestly accept such an offer."
-"Regretfully, $PLAYER0, I simply cannot accept such an offer."
-"It would be unreasonable for me to accept such an offer."
-"I would be a fool to accept such a proposal."
-"I am insulted to see an offer such as that upon the table."
-"I am not a fool, $PLAYER0. What you propose is blatantly unfair to the $CIVADJ6 civilization."
-"A pity, but such a one-sided offer is simply not acceptable."
-"I must politely decline that proposal, $PLAYER0."
-"Such an offer is simply not acceptable, $PLAYER0."
-"Perhaps you should rethink that proposal, $PLAYER0. Its terms are quite unfavorable to $CIVNAME5."
-"It is insulting that you table such a proposal, $PLAYER0."
-"Once a thief always a thief, eh, $PLAYER0?"
-"I am sorry, $PLAYER0, but that offer is simply not acceptable."
-"$PLAYER0, surely you realize I could not accept such a deal. It would be unfair to $CIVNAME5."
-"That offer is not acceptable."
-"I am beginning to tire of your miserly offers, $PLAYER0."
-"No. I grow weary of this bickering on your part."
-"Do I look to be a fool, $PLAYER0? That offer is not agreeable and, in fact, is unfair to $CIVNAME5."
-“Regretfully, my friend, this deal you propose is not fair to $CIVNAME5. What else can you add to the proposal?”
-“Were you not a friend, $PLAYER0, I would think you were trying to rob me.”
-“I find this unacceptable. It is a one-sided deal, $PLAYER0, and I think you know it.”
-“Unless you are a fool, $PLAYER0, you know that this is a one-sided deal and unacceptable to $CIVNAME5.”
-“You are a fool, $PLAYER0, if you think for a minute that I would agree to such a one-sided deal.”
-“This is not an acceptable deal, $PLAYER0 - this is thievery!”
-“We’re getting closer, but we’re not there yet, my friend.”
-“I have given all I can, but I KNOW that you can afford to give more.”
-“This deal is not acceptable, $PLAYER0.”
-“You can pinch a penny even tighter than my Uncle Geert. Obviously, I cannot agree to this.”
-“I would be a fool to accept such an offer, $PLAYER - and rest assured, I am no fool. But I am beginning to think YOU are.”
-“Greediness is a nasty trait, $PLAYER0, and you’re displaying a lot of it lately.”
-“$CIVNAME5 cannot accept that deal, to my regret.”
-“Your offer is honorable but unacceptable.”
-“If it were my own interests alone, I would accept your proposal without a second thought.  Alas, the people of $CIVNAME5 require more.”
-“I realize you are trying to advance the interests of the $CIVADJ2 people, but my own must come first.  No deal.”
-“Your offer is rejected.  In future do not waste my time so.”
-“No.  Are you quite finished?”
-“Even though you are a friend, I cannot honestly accept such an offer. A friend does not insult the good name of a friend.”
-“Regretfully, $PLAYER0, I simply cannot accept such an offer.”
-“It would be unreasonable for me to accept such an offer.”
-“I would be a fool to accept such a proposal.”
-“I am insulted to see an offer such as that upon the table. My subjects weep at your disrespect, and vow to avenge the scare of shame placed upon their Earth Shaker.”
-“I am not a fool, $PLAYER0.   What you propose is blatantly unfair to the $CIVADJ6 civilization.”
-“A pity, but such a one-sided offer is simply not acceptable.”
-“I must humbly decline that proposal, $PLAYER0.”
-“This offer is not acceptable, $PLAYER0.”
-“Perhaps you should rethink that proposal, $PLAYER0.  Its terms are quite unfavorable to the $CIVNAME5.”
-“It is insulting that you table such a proposal, $PLAYER0.”
-“Once a thief always a thief, eh, $PLAYER0?”
+嗯,如果我是个赌徒,我会打赌您从未与如此精明的……讨价还价过。
+即使您是朋友,我也不能真心接受这样的提议。
+$PLAYER0,遗憾的是,我实在无法接受这样的提议。
+接受这样的提议是不合理的。
+接受这样的提议我会是傻瓜。
+看到这样的提议摆在桌上,我感到被侮辱。
+$PLAYER0,我不是傻瓜。您提议的对 $CIVADJ6 人民明显不公平……
+可惜,如此一边倒的提议实在不可接受。
+$PLAYER0,我必须礼貌地拒绝该提议。
+$PLAYER0,这样的提议实在不可接受。
+$PLAYER0,也许您该重新考虑。其条件对……非常不利。
+$PLAYER0,您把这样的提议摆上桌是一种侮辱。
+$PLAYER0,曾为贼者永远为贼,嗯?
+$PLAYER0,抱歉,但那提议实在不可接受。
+$PLAYER0,您肯定意识到我无法接受这样的交易。这对……不公平。
+那提议不可接受。
+$PLAYER0,我开始厌倦您那吝啬的提议。
+不。我厌倦了您那方的讨价还价。
+$PLAYER0,我看起来像傻瓜吗?那提议不可接受,实际上,是……
+遗憾的是,我的朋友,您提议的这笔交易对 $CIVNAME5 不公平。还有什么……
+若您不是朋友,$PLAYER0,我会以为您在试图抢劫我。
+$PLAYER0,我认为这不可接受。这是一笔一边倒的交易,我想您知道。
+$PLAYER0,除非您是傻瓜,您知道这是一笔一边倒且不可接受的……
+$PLAYER0,如果您一时以为我会同意这样的……,您就是傻瓜。
+$PLAYER0,这不是一笔可接受的交易——这是盗窃!
+我们更接近了,但还没到,我的朋友。
+我已倾尽所能,但我知道您能负担得起给更多。
+$PLAYER0,这笔交易不可接受。
+您甚至比我叔叔 Geert 还抠。显然,我不能……
+$PLAYER0,接受这样的提议我会是傻瓜——请您放心,我不是傻瓜。
+$PLAYER0,贪婪是一种讨厌的特质,您最近表现得很充分。
+$CIVNAME5 不能接受那笔交易,令我遗憾。
+您的提议体面但不可接受。
+若只关我自己的利益,我会毫不犹豫地接受您的提议。
+我知道您正试图增进 $CIVADJ2 人民的利益,但我的……
+您的提议被拒绝。日后别再如此浪费我的时间。
+不。您完事了吗?
+即使您是朋友,我也不能真心接受这样的提议。朋友……
+$PLAYER0,遗憾的是,我实在无法接受这样的提议。
+接受这样的提议是不合理的。
+接受这样的提议我会是傻瓜。
+看到这样的提议摆在桌上,我感到被侮辱。我的臣民为……而哭泣。
+$PLAYER0,我不是傻瓜。您提议的对 $CIVADJ 人民明显不公平。
+可惜,如此一边倒的提议实在不可接受。
+$PLAYER0,我必须谦卑地拒绝该提议。
+$PLAYER0,这提议不可接受。
+$PLAYER0,也许您该重新考虑。其条件对……非常不利。
+$PLAYER0,您把这样的提议摆上桌是一种侮辱。
+$PLAYER0,曾为贼者永远为贼,嗯?
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
