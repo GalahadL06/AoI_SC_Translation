@@ -125,3 +125,42 @@
 | Movement | 移动力 |
 | Bombard | 炮击 |
 | Range | 射程 |
+
+## 顾问类别(ADVISOR 行)
+
+| 英文 | 中文 | 备注 |
+|---|---|---|
+| Domestic happy | 内政 happy | 内政顾问高兴 |
+| Domestic Happy | 内政 Happy | 大小写保留 |
+| Domestic sad | 内政 sad | 内政顾问沮丧 |
+| Military happy | 军事 happy | 军事顾问高兴 |
+
+## 教学术语(Tutorial.txt)
+
+| 英文 | 中文 |
+|---|---|
+| Settler | 移民 |
+| Worker | 工人 |
+| Civil Engineer | 土木工程师 |
+| Colonial Conscript Worker | 殖民征召工人 |
+| Irrigation | 灌溉 |
+| Mine | 矿场 |
+| Roads | 道路 |
+| City Radius | 城市范围 |
+| City Screen | 城市画面 |
+| Production Box | 生产框 |
+| Change Production | 转换生产 |
+| Build List | 建造列表 |
+| Order Buttons | 指令按钮 |
+| Trade Network | 贸易网路 |
+| Specialists | 专业人员 |
+| Entertainers | 演艺人员 |
+| Civil Disorder | 内乱 |
+| Micro-manage | 微观管理 |
+| Scout | 侦察员 |
+| Victory | 胜利 |
+| Auto-Production | 自动生产 |
+| Air Superiority | 空中优势 |
+| Big Boys | 大国博弈 |
+| river / lake / hill / mountain | 河流 / 湖泊 / 丘陵 / 山地 |
+| Age of Imperialism Deluxe | 帝国主义时代豪华版 |
