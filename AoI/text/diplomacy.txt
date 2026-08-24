@@ -934,46 +934,46 @@ $CIVNAME3 不会停歇,直到您那可悲的文明被碾成齑粉!
 哈!$PLAYER0,您不能这么轻易地说走您的厄运。战争将继续,直到我们准备停手为止!
 $PLAYER0,您可笑的求和被我们坚决拒绝。这场战争将继续,直到我们完全满意为止!
 $CIVNAME3 不会与您议和,$PLAYER0。绝不会!
-"We have nothing to discuss. This war will continue."
-"There is nothing to discuss. This war will be settled upon the field of battle!"
-"No terms are possible. We will have peace when $CIVNAME3 has achieved total victory!"
-"Peace? With YOU? Don't make me laugh!"
-"You can't bargain away your fate, $PLAYER0! The war will continue until $CIVNAME1 is totally defeated!"
-"This war will continue until the $CIVADJ2 people are ground into dust under our boot-heels!"
-"The $CIVADJ4 people thirst for your blood, $PLAYER0. We shall not discuss peace with you at this time."
-"We have no desire to discuss peace with you at this time. Go away."
-"Why would we discuss peace terms with you when we can take all of your stuff by force?"
-"$CIVNAME3 will not discuss peace terms with you: we shall dictate them once you are totally vanquished."
-"The $CIVADJ4 people will not discuss peace terms with you. Go now."
-"I will not discuss peace terms until $CIVNAME1 is punished for its many transgressions against my people!"
-"We will have peace when $CIVNAME1 is conquered. End of discussion."
-"It's more fun to fight you than it is to talk with you. Go away."
+我们没什么可讨论的。战争将继续。
+没什么可讨论的。这场战争将在战场上决定!
+不可能有条件。等 $CIVNAME3 取得完全胜利时,我们才有和平。
+与您议和?别让我笑了!
+$PLAYER0,您无法讨价还价地摆脱命运!战争将继续,直到 $CIVNAME3 取得完全胜利。
+战争将继续,直到 $CIVADJ2 人民被我们碾成齑粉!
+$CIVADJ4 人民渴望您的鲜血,$PLAYER0。我们不会讨论和平条款。
+我们此时无意与您讨论和平。走开。
+当我们可以夺取您所有东西时,为什么要与您讨论和平条款?
+$CIVNAME3 不会讨论和平条款:等您投降后,我们会单方面决定。
+$CIVADJ4 人民不会讨论和平条款。走吧。
+在 $CIVNAME1 因种种越界行为受到惩罚之前,我不会讨论和平条款。
+等 $CIVNAME1 被征服时,我们才有和平。讨论到此为止。
+打您比和您说话有趣得多。走开。
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNOUN5 = player's people (NOUN)
-; $CIVNAME3 = AI's civ
-; $CIVADJ4 = AI's people (ADJ)
-; $CIVNOUN6 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNOUN5 = 玩家的人民(名词)
+; $CIVNAME3 = AI 的文明
+; $CIVADJ4 = AI 的人民(形容词)
+; $CIVNOUN6 = AI 的人民(名词)
 #AINOCOUNTERPEACE
 #civ 0
 #power 0
 #mood 1
 #random 12
-"Regrettably, we don't see how a deal could be worked out..."
-"I'm sorry, $PLAYER0, but I don't think any such trade is possible."
-"We regret that we cannot make such a trade with our friend, $CIVNAME1."
-"$CIVNAME3 cannot make any such deal at this time."
-"Regrettably, we don't see how a deal could be worked out..."
-"The $CIVADJ4 people cannot entertain any such trade at this time. I'm sorry."
-"I'm sorry, but I don't see how any such trade could be fair to the $CIVADJ4 citizens."
-"Unfortunately, I don't see that any such deal is possible."
-"I'm afraid that is unfeasible. Regrettably."
-"Regrettably, we don't see how a deal could be worked out..."
-"I don't think that will work."
-"I don't see how that could be done. Please convey my regrets to the $CIVADJ2 people."
-"Regrettably, we don't see how a deal could be worked out..."
+遗憾的是,我们看不出如何能达成交易……
+$PLAYER0,很抱歉,但我不认为有任何此类交易是可能的。
+我们遗憾地告知,我们不能与我们的朋友 $CIVNAME1 进行此类交易。
+$CIVNAME3 此时无法达成任何此类交易。
+遗憾的是,我们看不出如何能达成交易……
+$CIVADJ4 人民此时无法考虑任何此类交易。很抱歉。
+很抱歉,但我看不出任何此类交易对 $CIVADJ4 公民如何才能公平。
+$CIVNAME3 此时不会与 $CIVNAME1 达成此类交易。
+很抱歉,$PLAYER0,但我们目前不寻求此类交易。
+$CIVADJ4 人民此时不能达成这笔交易。
+$PLAYER0,遗憾的是,这样的交易对我们不公平。
+$PLAYER0,我们遗憾地认为,任何此类交易对 $CIVADJ4 人民都是不公平的。
+我们看不出如何能达成交易。
 "$CIVNAME3 cannot make any such deal at this time."
 "The $CIVNOUN6 cannot entertain any such trade at this time."
 "It can't be done."
