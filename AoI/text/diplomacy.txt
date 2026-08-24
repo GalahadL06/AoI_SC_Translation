@@ -1310,84 +1310,84 @@ $CIVNAME1 愿意交换世界地图吗?
 您愿意与 $CIVNAME3 分享世界地图吗?
 $CIVNAME3 愿意分享我们的世界地图给 $CIVNAME1,以……
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNAME3 = AI's Civ
-; $CIVADJ4 = AI's people (ADJ)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNAME3 = AI 的文明
+; $CIVADJ4 = AI 的人民(形容词)
 #AINOMAPTRADE
 #civ 0
 #power 0
 #mood 1
 #random 6
-"Unfortunately, we cannot trade maps at this time."
-"Thank you for the offer, $PLAYER0, but $CIVNAME3 cannot trade maps at this time."
-"We are unable to trade maps with you at this time, $PLAYER0. But please convey my thanks for this fine offer to the friendly $CIVADJ2 people!"
-"I regret that $CIVNAME3 cannot trade maps with you at this time, $PLAYER0."
-"That is impossible at this time, I regret."
-"We are unable to trade maps with $CIVNAME1 at this time, $PLAYER0."
-"We cannot trade maps at this time."
-"$CIVNAME3 cannot trade maps at this time."
-"That is not possible."
-"We have nothing to learn from $CIVNAME1's maps. $CIVNAME3 already knows more than you do."
-"The wise $CIVADJ4 people have no interest in your maps."
-"Your primitive civilization can't possibly have anything to teach us."
-"Why would we share our hard-earned knowledge with your ignorant civilization?"
-"We have no need of your silly maps."
-"Your maps will be of no use to us. Come back when you have learned something."
-"We are not interested in your lying maps."
-"Why? So you can spy out the best invasion routes into $CIVNAME3? Forget it."
-"Impossible. We know it all already!"
+遗憾的是,我们此时不能交换地图。
+$PLAYER0,谢谢您的提议,但 $CIVNAME3 此时不能交换地图。
+$PLAYER0,我们此时无法与您交换地图。但请代我向 $CIVADJ2 人民致以问候。
+$PLAYER0,我遗憾地告知,$CIVNAME3 此时不能与您交换地图。
+遗憾地告知,此时那是不可能的。
+$PLAYER0,我们此时无法与 $CIVNAME1 交换地图。
+我们此时不能交换地图。
+$CIVNAME3 此时不能交换地图。
+那不可能。
+我们无需从 $CIVNAME1 的地图上学到任何东西。$CIVNAME3 已经知道得更多。
+智慧的 $CIVADJ4 人民对您的地图不感兴趣。
+您那原始的文明不可能有任何东西可以教我们。
+我们为什么要把我们辛苦获得的知识分享给您那无知的文明?
+我们不需要您那些愚蠢的地图。
+您的地图对我们毫无用处。等您学到一些东西再来。
+我们对您那些骗人的地图不感兴趣。
+为什么?好让您侦察出入侵 $CIVNAME3 的最佳路线吗?算了吧。
+不可能。我们已经什么都知道了!
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNAME3 = AI's Civ
-; $CIVADJ4 = AI's people (ADJ)
-; $CIVNAME5 = AI's communications offer
-; $GET6 = What AI wants
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNAME3 = AI 的文明
+; $CIVADJ4 = AI 的人民(形容词)
+; $CIVNAME5 = AI 的通讯提议
+; $GET6 = AI 想要的东西
 #AICOMMUNICATIONS
 #civ 0
 #power 0
 #mood 1
 #random 6
-"Greetings $PLAYER0. We have befriended $CIVNAME5 and will be happy to connect you with them. Will you give us $GET6 in exchange?"
-"Do you seek to expand your diplomatic relations, friend $PLAYER0? We can connect you with $CIVNAME5 for a small fee..."
-"Friend $PLAYER0, I will introduce you to $CIVNAME5 in return for $GET6. What do you say?"
-"$CIVNAME3 and $CIVNAME5 have established diplomatic relations. Would you like to be introduced to them?"
-"Does $CIVNAME1 wish to be introduced to $CIVNAME5?"
-"$CIVNAME3 has established relations with $CIVNAME5. Would you give us $GET6 in return for an introduction?"
-"Do the $CIVADJ2 diplomats wish to establish communications with $CIVNAME5? $CIVNAME3 can facilitate that in return for $GET6."
-"$CIVNAME3 can introduce you to $CIVNAME5. Are you interested?"
-"Let's make a deal, $PLAYER0. We can introduce $CIVNAME1 to $CIVNAME5 if you agree to our terms."
-"We have heard from $CIVNAME5. We will connect you to them in exchange for $GET6."
-"$PLAYER0, we can provide you with a connection to $CIVNAME5. Are you interested?"
-"The $CIVADJ4 people can introduce you to $CIVNAME5, for a price."
-"You don't seem to know many of the civilizations around you, $PLAYER0. We can help you, for a fee. Are you interested?"
-"We have connections, $PLAYER0. We'll hook you up with $CIVNAME5 in exchange for $GET6."
-"Does $CIVNAME1 wish to continue to exist in splendid isolation, or would you like to meet some of the other world leaders?"
-"We have met $CIVNAME5. Will you give us $GET6 in exchange for an introduction?"
-"We have ongoing relations with $CIVNAME5. We will connect you to them in exchange for $GET6?"
-"$CIVNAME3 knows everybody, $PLAYER0. We will connect your isolated civilization with $CIVNAME5 for a reasonable fee."
+致敬 $PLAYER0。我们已与 $CIVNAME5 交好,乐于将您介绍给他们……
+朋友 $PLAYER0,您希望拓展外交关系吗?我们可以把您介绍给 $CIVNAME5,作为……
+朋友 $PLAYER0,我将把您介绍给 $CIVNAME5 以换取 $GET6。您怎么看?
+$CIVNAME3 与 $CIVNAME5 已建立外交关系。您愿意被介绍给 $CIVNAME5 吗?
+$CIVNAME1 愿意被介绍给 $CIVNAME5 吗?
+$CIVNAME3 已与 $CIVNAME5 建立关系。您愿意给我们 $GET6 以换取介绍吗?
+$CIVADJ2 外交官们愿意与 $CIVNAME5 建立通讯吗?$CIVNAME3 愿促成此事……
+$CIVNAME3 可以把您介绍给 $CIVNAME5。您有兴趣吗?
+$PLAYER0,我们成交吧。如果您同意我们的条件,我们可以把 $CIVNAME1 介绍给 $CIVNAME5。
+我们已从 $CIVNAME5 那里听到消息。我们愿将您与他们连接,以换取 $GET6。
+$PLAYER0,我们可以为您接通与 $CIVNAME5 的联系。您有兴趣吗?
+$CIVADJ4 人民可以把您介绍给 $CIVNAME5,代价若干。
+$PLAYER0,您似乎不认识您周围的许多文明。我们可以帮助您……
+$PLAYER0,我们有门路。我们会把您与 $CIVNAME5 牵线,以换取……
+$CIVNAME1 是想继续在辉煌的孤立中生存,还是想让我们把您介绍给 $CIVNAME5?
+我们已见过 $CIVNAME5。您愿意给我们 $GET6 以换取介绍吗?
+我们与 $CIVNAME5 有持续的联系。我们愿将您与他们连接,以换取 $GET6。
+$PLAYER0,$CIVNAME3 谁都认识。我们将让您那孤立的文明接入 $CIVNAME5,以换取 $GET6。
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ)
-; $GET3 = What the AI Wants
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $GET3 = AI 想要的东西
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #AIGIVEPEACETREATY
 #civ 1
 #power 1
 #mood 0
 #random 1
-"So you too grow tired of this pointless war? I am pleased. We will make peace in exchange for $GET3."
-"This war should end. Give us $GET3 and we'll call it a tie."
-"Ah, $PLAYER0. At last you realize that resistance is futile. We will give you peace in exchange for $GET3."
-"Our enemies grow strong while we destroy each other. Let us end this now. All we ask is $GET3."
-"$PLAYER0, $GET3 is a small price to pay for peace, don't you agree?"
+您也厌倦这场毫无意义的战争了?我很高兴。我们将按我的条件议和。
+这场战争该结束了。给我们 $GET3,我们就当作平局收场。
+啊,$PLAYER0。您终于意识到抵抗是徒劳的。我们会给您和平……
+在我们互相毁灭时,我们的敌人正变得强大。让我们现在就结束这一切。战争的所有受害者……
+$PLAYER0,$GET3 是为和平付出的小小代价,您不这么认为吗?
 "We will end this conflict as soon as you fork over $GET3."
 "You are correct. $CIVNAME5 too is eager for peace. Give us $GET3 and let's call it a day."
 "Hmmm. You wish peace, eh? Well, $GET3 would help us to forget our many grievances against your outlaw civilization..."
