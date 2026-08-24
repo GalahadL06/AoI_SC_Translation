@@ -3533,7 +3533,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Aerial_Combat
 #advisor Military happy
 #text
-我们的飞行员肯定会[喜欢]这个,长官。我们现在可以把它们送到 $LINK<陆军航空兵=……>……
+我们的飞行员肯定会[喜欢]这个,长官。我们现在可以把它们送到 $LINK<陆军航空兵训练中心=BLDG_Airport>。此外,我们现在可以建造 $LINK<防空炮兵=PRTO_AA_ARTILLERY>。
 
 
 #ACHIEVED_TECH_Colonial_Admin_VII
