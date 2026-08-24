@@ -179,27 +179,27 @@
 「在我们的土地上,怯懦者向勇敢者致敬是惯例,因此您也应当敬重我,$CIVADJ7 的 $AI5。」
 「我们再次相见,实为荣幸。或许您有什么小东西可以给我,$CIVADJ7 的 $AI5,作为我此次造访的辛劳之报,不是吗?」
 「现在是向强大的 $CIVADJ6 文明表达敬意的良机,方式便是满足这个谦卑的请求。」
-"$PLAYER0, grant me $GET3 and I will pray to Kumarbis, the mighty storm god, that he spare the $CIVADJ2 lands from his wrath."
-"$PLAYER0, grant the $CIVADJ6 people $GET3 and I will refrain from loosing my brigands of warriors to smite your pitiful people... at least for now."
-"Kumarbis has spoken to me, $AI5, great leader of the $CIVADJ8. The storm god insists that now would be a good time for the $CIVADJ2 people to show their friendship by granting $GET3."
-"$PLAYER0, leader of noble $CIVNAME1, hear me. It would please me much if you would honor the $CIVADJ7 people with a gift of $GET3."
-"$PLAYER0, powerful $CIVNAME6 is in great need of $GET3. Would you please be so kind as to honor us this request?"
-"$PLAYER0, I hope that it is not too amiss to expect that, considering your flair for generosity, you will grant the $CIVADJ8 a small gift, such as $GET3."
-"$AI5 the Wise, brave leader of $CIVNAME6, hereby demands $GET3. You have only a short time to arrange the details of the transfer - or face his wrath."
-"$PLAYER0, it would be most prudent of you to immediately grant $CIVNAME6 $GET3."
-"To further the development of $CIVADJ7 culture, your contribution of $GET3 would be most appreciated. That is, unless of course you would rather deal with the fury of $AI5 (a most unwise choice, I assure you)."
-"$PLAYER0, if you would like to remain a friend of the $CIVADJ7 people you should give us $GET3."
-"There is much joy in giving, $PLAYER0. So that you can experience such pleasure, please give us $GET3."
-"Give us $GET3, $PLAYER0, or our armies will tear you a new ass."
-“The flame of civilization and learning needs fuel, $PLAYER0.  Give us $GET3 and we will see it put to good use.”
-“It is time you were reminded who is the ruler and who is the ruled, $PLAYER0.  Give us $GET3 or the reminder will be less pleasant.”
-“Some peoples are best suited to fight, some to explore, some to create works of art… and some, such as $CIVDJ8, are meant to rule the rest. Accordingly, you will give us $GET3, and we will leave you to your own purpose.”
-"In our land it is customary that the meek honor the brave, and so should it be that you honor me, $AI5 of the $CIVADJ7."
-"It is an honor to the sun god that we meet again. Perhaps you have something small to offer me, $AI5 of the mighty $CIVADJ7, for my troubles in paying you this small visit?"
-"Now would be an opportune time to pay your respects to the powerful $CIVADJ6 civilization by fulfilling this god-humbling request."
-"$PLAYER0, grant me $GET3 and I will pray to the great jaguar that he spare the $CIVADJ2 lands from his fangs."
-"$PLAYER0, grant the $CIVADJ6 people $GET3 and I will keep my javelin throwers from unleashing their wrath upon you and yours…at least for a while."
-"The jaguar has spoken to me, $AI5, great ruler of the $CIVADJ8, and he insists that now would be a good time for the $CIVADJ2 people to show their friendship by granting $GET3. The jaguar is always correct."
+「$PLAYER0,授予我 $GET3,我将向强大的风暴之神库马尔比祈祷,让他放过 $CIVADJ2 的土地,不受他的怒火侵袭。」
+「$PLAYER0,授予 $CIVADJ6 人民 $GET3,我将克制自己,不放出我的战士匪徒打击您那可怜的人民……至少现在如此。」
+「库马尔比对我说话了,$AI5,$CIVADJ8 的伟大领袖。风暴之神坚持认为,现在是 $CIVADJ2 人民通过授予 $GET3 展示友谊的好时机。」
+「$PLAYER0,尊贵的 $CIVNAME1 之领袖,请听我说。若您以 $GET3 之礼惠赐 $CIVADJ7 人民,将令我倍感欣慰。」
+「$PLAYER0,强大的 $CIVNAME6 极需 $GET3。可否请您恩准我们这个请求?」
+「$PLAYER0,鉴于您素以慷慨著称,我希望期待您赐予 $CIVADJ8 一份小礼物(比如 $GET3)不至于太过分。」
+「智者 $AI5,$CIVNAME6 的英勇领袖,特此要求 $GET3。您只有很短的时间安排移交事宜——否则面对他的怒火。」
+「$PLAYER0,最明智的做法是立即将 $GET3 授予 $CIVNAME6。」
+「为促进 $CIVADJ7 文化的发展,您贡献的 $GET3 将备受感激。当然,除非您宁愿面对 $AI5 的狂怒(我向您保证,那是极不明智的选择)。」
+「$PLAYER0,若您想继续做 $CIVADJ7 人民的朋友,您应当给我们 $GET3。」
+「施予中有大欢乐,$PLAYER0。为了让您体验这种快乐,请给我们 $GET3。」
+「给我们 $GET3,$PLAYER0,否则我们的军队会给您点颜色看看。」
+「文明与学问之火需要燃料,$PLAYER0。给我们 $GET3,我们将看到它物尽其用。」
+「该提醒您一下谁是统治者、谁是被统治者了,$PLAYER0。给我们 $GET3,否则这个提醒就不会这么客气了。」
+「有些民族天生适合战斗,有些适合探索,有些适合创造艺术品……而有些,比如 $CIVADJ8,注定要统治其余者。因此,您将给我们 $GET3,我们则让您去履行自己的使命。」
+「在我们的土地上,怯懦者向勇敢者致敬是惯例,因此您也应当敬重我,$CIVADJ7 的 $AI5。」
+「我们再次相见,是太阳神赐予的荣耀。或许您有什么小东西可以给我,$CIVADJ7 的 $AI5,作为我此次小访的辛劳之报?」
+「现在是向强大的 $CIVADJ6 文明表达敬意的良机,方式便是满足这个令神明谦卑的请求。」
+「$PLAYER0,授予我 $GET3,我将向伟大的美洲豹祈祷,让他放过 $CIVADJ2 的土地,不受他利牙的伤害。」
+「$PLAYER0,授予 $CIVADJ6 人民 $GET3,我将阻止我的标枪手向您和您的子民发泄怒火……至少暂时如此。」
+「美洲豹对我说话了,$AI5,$CIVADJ8 的伟大统治者,他坚持认为现在是 $CIVADJ2 人民通过授予 $GET3 展示友谊的好时机。美洲豹永远是正确的。」
 
 ; $PLAYER0 = player's name
 ; $AI1 = AI's name
