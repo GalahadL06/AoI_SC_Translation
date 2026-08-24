@@ -1010,24 +1010,24 @@ $PLAYER0,$CIVNAME3 没有兴趣参与任何此类交易。
 #power 0
 #mood 1
 #random 6
-致敬,$PLAYER0。智慧的 $CIVADJ4 人民很忙。我们准备……
-智慧的 $CIVNAME3 向 $CIVNAME1 致意!您的文化尚未掌握 $TECH5:愿意……
-欢迎,$PLAYER0!我们希望与您交换知识:您愿意以 $GET6 接受 $TECH5 吗?
-我们伟大的文明最近获得了一项惊人的新科技。我们愿与您分享这一知识……
-智慧的 $CIVNAME3 愿意分享一些我们的知识以换取您宝贵的资源:$TECH5 可换取 $GET6。
-$PLAYER0,我们愿意以 $TECH5 交换 $GET6。如何?
-$PLAYER0,您看起来像是能欣赏 $TECH5 之美的人。我们愿以此换 $GET6。
-$PLAYER0, $TECH5 可为您所用——为什么不用 $GET6 来交换它呢?
-$CIVNAME3 人民希望交换他们的科技知识 $TECH5 以获取 $GET6。如何?
-我们听说您希望学习 $TECH5。我们愿教授,但需要 $GET6 作为回报。
-$PLAYER0, $CIVADJ4 学者们愿教授 $TECH5 以换取 $GET6。一笔公平的交易?
-$PLAYER0,我们发现您的文明缺乏 $TECH5。我们愿教您,以 $GET6 为学费。
-$PLAYER0,让我们用我们伟大的科技 $TECH5 交换 $GET6。您意下如何?
-$CIVADJ4 学者们最近在 $TECH5 上有了新发现。我们愿与您分享,换取 $GET6。
-$PLAYER0, $TECH5 可以归您,如果您愿以 $GET6 为酬。
-$PLAYER0,我们的文化以科技 $TECH5 闻名。我们愿出售此知识以换取 $GET6。
-$CIVNAME3 学者们急切地希望分享他们的智慧 $TECH5——用您的 $GET6 来支付。
-$PLAYER0,我们骄傲的文明拥有 $TECH5 的秘密。我们愿出售,以 $GET6 成交。
+致敬,$PLAYER0。智慧的 $CIVADJ4 人民一直很忙碌。我们准备向您提供 $TECH5 以换取 $GET6。
+智慧的 $CIVNAME3 向 $CIVNAME1 致意!您的文化尚未掌握 $TECH5:您愿给我们 $GET6 来获取这宝贵的知识吗?
+欢迎,$PLAYER0!我们希望与您交换知识:您愿以 $GET6 换取 $TECH5 吗?
+啊,$PLAYER0!我们今天格外慷慨。我们为您提供千载难逢的交易:$TECH5 换 $GET6。
+致敬,我的朋友!您愿与 $CIVNAME3 交易吗?我们有许多东西要教您!
+强大而智慧的 $CIVNAME3 向 $CIVNAME1 致意。我们有知识愿与您分享:您愿给我们 $GET6 来换 $TECH5 吗?
+致敬,$PLAYER0。$CIVADJ2 人民缺乏在当今快节奏世界中生存和发展所必需的知识。您愿给我们 $GET6 来换 $TECH5 吗?
+$PLAYER0,$CIVNAME3 对您那无知落后的民族深表同情。我们愿以 $TECH5 换 $GET6。您愿与我们交易吗?
+来,$PLAYER0,让我们一起交易!您愿给我们 $GET6 换 $TECH5 吗?您知道这是笔划算的交易……
+我们有兴趣加强 $CIVNAME3 与 $CIVNAME1 之间的联系。我们愿以 $TECH5 换 $GET6。
+我们注意到您那呃……『科学家』未能发现 $TECH5 的秘密。我们很乐意教您,以 $GET6 为酬。
+$CIVADJ4 人民智慧而慷慨。您愿接受这极为公平的知识交易吗?
+像您本人一样,您的文明也愚昧落后。我们很乐意教您 $TECH5——当然要收一点费用……
+强大的 $CIVNAME3 正在向您提出一个您无法拒绝的提议:$TECH5 换 $GET6。您怎么说?
+交易是这样的:您给我们 $GET6;我们给您 $TECH5;谁都不吃亏。怎么样?
+我们不禁注意到您那所谓的『文明』缺乏重要的知识。我们一起交易如何?
+$PLAYER0,您愿与我们交易吗?$CIVNAME3 有许多东西可教。
+强大的 $CIVNAME3 将与我们来之不易的智慧分享给 $CIVNAME1——价格公道。
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
