@@ -1,0 +1,248 @@
+#COMMENT ______________________________________________________Settler active messages
+
+
+#TUT_FIRST_MESSAGE
+#ADVISOR 内政 happy
+#TEXT
+{务必经营好您的首都!}
+^
+^点击 $LINK<此处=GCON_Capital_Importance> 阅读克莱登战略指南中关于首都重要性的条目。
+^
+^请按[Enter]继续。
+
+
+
+#TUT_GOOD_CITY_SITE_RESOURCES
+#ADVISOR 内政 happy
+#Text
+^请原谅我的打扰,但对这个移民来说,这里是建造城市的好地方,
+因为此处附近有许多 $LINK<自然资源=GCON_ResourcesN>...
+^请按[B]{B}建造城市。
+
+
+
+#TUT_GOOD_CITY_SITE_RESOURCES_FOOD
+#ADVISOR 内政 happy
+#Text
+^请原谅我的打扰,但对这个移民来说,这里是建立城市的好地方,因为此处
+附近有 $LINK<自然资源=GCON_ResourcesN>和良好的 $LINK<粮食=GCON_Food>-产出地形...
+^请按[B]{B}建造城市。
+
+
+
+#TUT_GOOD_CITY_SITE_RESOURCES_COMMERCE
+#ADVISOR 内政 happy
+#Text
+^这里是建造城市的好地方,因为附近有大量 $LINK<自然资源=GCON_ResourcesN>和 
+良好的 $LINK<商业产出=GCON_Commerce>地形...
+^请按[B]{B}建造城市。
+
+
+
+#TUT_GOOD_CITY_SITE_FRESHWATER
+#ADVISOR 内政 happy
+#Text
+^如果这个移民在此建立城市,$RIVERORLAKE0 将提供丰富的淡水资源
+用于灌溉农田并生产 $LINK<粮食=GCON_Food>。此外,靠近河流和湖泊的地区还会
+产生大量 $LINK<商业=GCON_Commerce>。
+^请按[B]{B}建造城市。
+
+
+
+#TUT_GOOD_CITY_SITE_COASTAL
+#ADVISOR 内政 happy
+#Text
+^这个移民位于 $LINK<海岸=TERR_Coast>地区,这里是建立新城市的好地方。
+海岸地区有利于 $LINK<粮食=GCON_Food>和 $LINK<商业=GCON_Commerce>的产出。
+此外,城市未来可以建造船只和 $LINK<港口=BLDG_Harbor>,有助于拓展
+贸易利益。
+^请按[B]{B}建造城市。
+
+
+
+#COMMENT _______________________________________________________________Worker active messages
+
+
+
+#TUT_FIRST_MOVE
+#ADVISOR 内政 happy
+#Text
+^这是工人。他用于建造$LINK<道路=TFRM_Road>、$LINK<矿场=TFRM_Mine>、$LINK<灌溉=TFRM_Irrigation>,
+以及其他设施。工人执行这些$LINK<工作=GCON_Worker_Jobs>的能力取决于其所处的地形。
+移动工人时,请留意下方的指令按钮,以判断他能在何处执行工作。
+
+
+
+#TUT_IRRIGATE
+#ADVISOR 内政 happy
+#Text
+^对$CITY0 周边土地进行$LINK<灌溉=TFRM_Irrigation>至关重要,可提升$LINK<食物=GCON_Food>产量。
+由于附近有淡水,这个工人可以灌溉这片区域。
+^按[I]键在此地块{I}灌溉。
+
+#COMMENT  in the $RIVER_OR_LAKE1 next to him. // used to be the end of the previous sentence.  See Pat for why it was changed.
+
+
+#TUT_MINE
+#ADVISOR 内政 happy
+#Text
+该$HILL_OR_MTN0 蕴藏珍贵的工业原料。如果我们在此处建造$LINK<矿场=TFRM_Mine>,即可
+提升$CITY1 的$LINK<盾=GCON_Shields>产量,使我们能更快地生产军事单位和城市
+改良。
+^按[M]键在此地块{M}采矿。
+
+
+
+#TUT_ROAD
+#ADVISOR 内政 happy
+#Text
+^恕我直言,最好让该工人在$CITY0 周边修建$LINK<道路=TFRM_Road>。
+道路能加快移动并提升地块的商业价值,从而增加$CITY0 的
+$LINK<税收=GCON_Commerce>。
+^按[R]键在此地块{R}修路。
+
+
+
+#TUT_STRATEGIC_RESOURCE
+#ADVISOR 内政 happy
+#Text
+^AoI 中有两种工人单位。第一种是$LINK<土木工程师=PRTO_Civil_Engineer>,由你的$LINK<首都=BLDG_Palace>
+$LINK<自动生产=GCON_Auto-Production>;第二种是$LINK<殖民征召工人=PRTO_Worker>,只能由
+$LINK<殖民国=GCON_Colonial_Powers>建造。
+
+
+
+
+#TUT_STRATEGIC_LUXURY
+#ADVISOR 内政 happy
+#Text
+{此工人旁的资源为$RESOURCE0。}若你修建道路将其与$NEAREST_CITY1 相连,
+当地居民会更加幸福……具体方法是:在城市与$RESOURCE0 之间每一地块都铺上道路。
+^若该资源位于你的$LINK<疆界=GCON_Territory> 内,直接铺路即可;若不
+在你的疆界内,则需建造$LINK<殖民地=GCON_Colony>开采该资源。
+^按[R]键在此地块{R}修路。
+
+
+
+#TUT_CONNECT_CITIES
+#ADVISOR 内政 happy
+#Text
+^若用道路把所有城市彼此相连,便可形成贸易网路,让百姓
+共享帝国中全部$LINK<可交易资源=GCON_Trade>。
+
+
+
+
+#COMMENT _________________________________________________Other Tut messages
+
+#TUT_SECOND_CITY
+#ADVISOR 内政 happy
+^{您已经有好的开始了}。 您现在拥有两座城市了, 做得很好! 继续建立城市
+并用道路连接起来。 尽可能将道路连接到 $LINK<可交易的资源=GCON_Trade> 上, 并与
+邻国建立友好关系。 最终, 您的疆域会扩展, 国力会日渐强盛。
+^
+^游戏中遇到困难时, 可以查询 $LINK<文明百科=MENU_Main>, 通过链接来寻找答案。
+
+#TUT_SCOUT
+#ADVISOR 内政 happy
+#Text
+^{这是一名侦察员}。 侦察员很适合探索周围的地形, 也可调查蛮族
+村落, 因为在此游戏阶段其移动距离比大多数单位更远。 探索是游戏中
+重要的环节, 我们应当积极推进。
+
+
+
+#TUT_FIRST_MILITARY_UNIT
+#ADVISOR 军事 happy
+#Text
+^{AoI 中的军事单位:} 请务必深入体会单位谱系的代际传承特征。 每个文明都
+拥有紧扣 $LINK<１９世纪末２０世纪初的历史现实=GCON_Historical_Realities> 的独特单位谱系。   
+这意味着各文明的实力生来并不均等。 因此, 请参阅 $LINK<文明百科中的国籍页=MENU_Main> 
+以详细了解军事单位清单。 其中包含[所有]文明各类单位的链接列表。
+
+
+
+#COMMENT .... Player has only one city, and it is size 4+
+#TUT_ONE_CITY
+#ADVISOR 内政 happy
+#Text
+^{$CITY0 城市正在不断壮大}。 现在也许是进行 $LINK<微观管理=GCON_MM> 的好时机。
+在城市界面中点击市民头像, 即可在不同类型的 $LINK<专业人员=GCON_Specialists> 之间循环切换。
+
+
+
+#TUT_CIVIL_DISORDER
+#ADVISOR 内政 sad
+#Text
+{糟糕! 您有城市在暴动了!} 当城市中不快乐市民人数超过快乐市民时, 便会陷入 $LINK<内乱=GCON_Disorder>。
+城市陷入内乱期间, 人口增长和产能建设都会停滞。
+^
+^{消除内乱的方法包括}:
+^* 将市民转为 $LINK<演艺人员=GCON_Specialists>
+^* 在城市中驻防军事单位(在城中加强单位防御)
+^* 建造 $LINK<剧场=BLDG_Theater>、 $LINK<工厂=BLDG_Factory> 或 $LINK<医院=BLDG_Hospital>(还有其他许多选择)
+^* 将 $LINK<奢侈品=GCON_ResourcesL> 引入城市。
+
+
+
+#TUT_SHIP
+#ADVISOR 军事 happy
+#Text
+^{哈! 您已建造了第一艘 $UNIT0}。 用舰船守卫海岸、投射武力, 并 $LINK<运输=GCON_Transport> 您的部队
+前往其他大陆及世界各地。 若想与大国博弈, 需要建立多样化的舰队。 请记住, 部分舰船在远离海岸时可能会 $LINK<沉没=GCON_Sink>。
+详情请查阅 $LINK<文明百科中的国籍页=MENU_Main> 中的军事单位清单。
+
+
+
+#TUT_AIR_UNIT
+#ADVISOR 军事 happy
+#Text
+^{太棒了! 您已建造了第一架 $UNIT0}。 空军单位可以轰炸敌方地面单位和设施,
+并在其驻扎城市周围空域建立空中优势。
+与其他单位不同, 空军单位会接受 $LINK<空中任务=GCON_Air_Missions> 并立即执行。
+详情请查阅 $LINK<文明百科中的国籍页=MENU_Main> 中的军事单位清单。
+
+
+#COMMENT -------------------------------------------- CITY MANAGEMENT TUTORIAL
+
+#TUT_FIRST_CITY_MANAGEMENT
+#ADVISOR 内政 Happy
+#Text
+{欢迎来到丰富多彩的帝国主义时代豪华版世界}。您通往$LINK<胜利=GCON_Victory>的主要目标
+不一定要通过侵略手段。理论上您可以游玩全部５２０回合,不发动一场侵略战争,
+并且仍然获胜。请注意$LINK<文明百科=MENU_Main>,因为它包含了有关
+情景各方面的丰富信息。同时,在{City Screen}中,您可以通过右键单击覆盖区域
+来获取信息,{book icon}出现处即为可查询位置。点击屏幕右上角的红色按钮即可退出。
+^{按 Enter 键继续....}
+
+#TUT_PRODUCTION_BUTTON
+#ADVISOR 内政 Happy
+#Text
+这是您的转换生产按钮。点击后将打开建造列表,在那里您
+可以选择城市接下来要建造的项目。随着文明的进步,可建造的列表也会不断扩展。
+按钮上显示的是城市当前正在建造的$LINK<单位=MENU_Units>、$LINK<城市建筑=MENU_City_Improvements>、
+$LINK<奇观=MENU_Small_Wonders>或$LINK<世界奇观=MENU_Wonders>。
+
+#TUT_SHIELDS
+#ADVISOR 内政 Happy
+#x 500
+#y 100
+#Text
+生产框显示了为完成当前项目(显示在转换生产按钮中)
+所累积的$LINK<盾=GCON_Shields>总数。当生产框被盾填满时,
+所显示的单位或城市建筑即告完成,
+并出现在游戏中。
+
+
+#TUT_CITIZENS
+#ADVISOR 内政 Happy
+#Text
+这些是本城市的市民。市民的主要任务是在$LINK<城市范围=GCON_Radius> 内的土地上劳作,
+生产$LINK<粮食=GCON_Food>、$LINK<盾=GCON_Shields>和$LINK<商业=GCON_Commerce>。
+每位市民的位置由地图上的粮食、盾和贸易图标表示。
+
+#Variables
+河流
+湖泊
+丘陵
+山地

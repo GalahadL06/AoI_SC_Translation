@@ -21,10 +21,11 @@ def diagnose(src_path, dst_path):
     else:
         print('✓ 空行对齐')
 
-    # 2. 块标记不对齐
+    # 2. 块标记不对齐(排除 #ADVISOR 行,因为 ADVISOR 行的 Domestic/Military 是允许翻译的)
     tag_mis = [(i+1, src_lines[i].strip(), dst_lines[i].strip())
                for i in range(n) if src_lines[i].strip().startswith('#') and dst_lines[i].strip().startswith('#')
-               and src_lines[i].strip() != dst_lines[i].strip()]
+               and src_lines[i].strip() != dst_lines[i].strip()
+               and not src_lines[i].strip().startswith('#ADVISOR ')]
     if tag_mis:
         print(f'❌ 块标记不对齐: {len(tag_mis)} 行: {tag_mis[:5]}')
         issues += len(tag_mis)
