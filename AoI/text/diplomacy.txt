@@ -796,16 +796,16 @@ $PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现————这并非总是与野蛮人愉快的
 "By leaving quickly, the wrath of jaguar, the great spirit warrior of the $CIVADJ6 people, will not bar his teeth and tear your flesh from your face. Let your troops never be seen in these parts again or they will become my slaves!"
 
 
-; $PLAYER0 = 玩家的名称
-; $CIVNAME1 = AI 的文明
+; $PLAYER0 = player's name
+; $CIVNAME1 = AI's civ.
 #AIOVERLOOK
 #civ 0
 #power 0
 #mood 1
 #random 1
-「您冒了很大风险,$PLAYER0。然而 $CIVNAME1 为了我们的友谊将忽略这一事件————但请不要把这视为永久的。」
-「很好。$CIVNAME1 暂时将忽视您的失误。」
-「您愚蠢的行为几乎引发了我们人民之间的战争!不要让它再发生!」
+"You have risked much, $PLAYER0. However $CIVNAME1 will ignore this incident for the sake of our friendship."
+"Good. $CIVNAME1 shall overlook your blunder for now."
+"Your foolish action has almost precipitated a war between our people! Do not let this happen again!"
 
 #AIWILLACCEPT
 #civ 0
@@ -822,42 +822,42 @@ $PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现————这并非总是与野蛮人愉快的
 #power 1
 #mood 0
 #random 12
-"We must have peace. How about this?"
-"We must have peace! Will you accept this?"
-"This war must end. What do you think of this?"
-"This war must end! Will you accept this?"
-"How about this deal, $PLAYER0?"
-"Peace is at hand - if you will accept this offer, $PLAYER0."
-"How about this deal? Let us have peace now!"
-"Well, let me put this on the table. What do you think?"
-"I think you will find this a fair deal, $PLAYER0. Do accept it - in the name of peace!"
-"If you will accept this deal, we can have peace."
-"We need peace, $PLAYER0: let's not quibble about petty details. What about this?"
-"All right. For the sake of peace, will you agree to this?"
-"This seems fair to me. Accept it and we can end this struggle."
-"If you want peace, you will accept this deal."
-"This futile war can end now - if you'll accept this deal."
-"What do you think of this? I urge you to accept it and end this war now."
-"Do not haggle over petty details, $PLAYER0. Agree to my terms and let us end this war now!"
-"I think that this is a fair price for peace..."
-"Under the circumstances, you would be wise to accept this offer, $PLAYER0."
-"I want to end this war as much as you do, $PLAYER0! Will you agree to these terms?"
-"We will fight on if necessary, $PLAYER0. I urge you to accept these terms now."
-"I won't trade my people's future for peace, $PLAYER0. But I will accept these terms, and I urge you to do so as well."
-"While we sit here talking, your people are dying. Accept these terms and save them much suffering!"
-"If you wish to end this war, accept these terms now. I may not be so generous next time!"
-"If you wish to end this war, then accept these terms now! I will not be so generous next time!"
-"If you wish to end your people's suffering, $PLAYER0, you must meet my price. Take it or leave it!"
-"I could crush you, $PLAYER0: have no doubt about that. If you wish to survive you will accept my terms."
-"You are in no position to haggle, $PLAYER0. Accept these terms and end this war before you are destroyed."
-"Here are my terms for peace. Take them or leave them."
-"I will not negotiate with you, $PLAYER0. Here are my terms for peace."
-"If you wish to save your puny civilization, you'll accept these terms."
-"I am willing to end this war now, $PLAYER0. Here are my terms."
-"If you will meet my terms, we will end this war now. You would be wise to accept."
-"This is what peace will cost you, $PLAYER0."
-"These are my terms for peace. You had better accept them."
-"You are in no position to bargain, $PLAYER0. Here are my terms for peace."
+「我们必须有和平。这个如何?」
+「我们必须有和平!您愿意接受吗?」
+「这场战争必须结束。您怎么看?」
+「这场战争必须结束!您愿意接受吗?」
+「这笔交易如何,$PLAYER0?」
+「和平近在眼前————如果您愿意接受这个提议,$PLAYER0。」
+「这笔交易如何?让我们现在享有和平!」
+「好,让我把这放到桌上。您怎么看?」
+「我想您会发现这是一笔公平的交易,$PLAYER0。请接受————以和平之名!」
+「如果您愿意接受这笔交易,我们就能和平。」
+「我们需要和平,$PLAYER0:不要为小细节争吵。这个如何?」
+「好的。为了和平,您同意吗?」
+「这对我似乎公平。接受它,我们就能结束这场斗争。」
+「如果您想要和平,您会接受这笔交易。」
+「这场无意义的战争可以现在结束————如果您接受这笔交易的话。」
+「您怎么看?我敦促您接受它并立即结束这场战争。」
+「不要为小细节争吵,$PLAYER0。同意我的条件,让我们立即结束这场战争!」
+「我认为这是和平的公平价格……」
+「在这种情况下,接受这个提议是明智的,$PLAYER0。」
+「我想要结束这场战争,正如您一样,$PLAYER0!您同意这些条件吗?」
+「如果必要我们将继续战斗,$PLAYER0。我敦促您现在就接受这些条件。」
+「我不会为我人民的未来交换和平,$PLAYER0。但我会接受这些条件,我也敦促您这么做。」
+「当我们坐而论道时,您的人民正在死去。接受这些条件,拯救他们免受许多苦难!」
+「如果您希望结束这场战争,请立即接受这些条件。下次我可能不会这么慷慨!」
+「如果您希望结束这场战争,那就立即接受这些条件!下次我不会再这么慷慨!」
+「如果您希望结束您人民的苦难,$PLAYER0,您必须满足我的价格。要么接受,要么放弃!」
+「我可以碾碎您,$PLAYER0:对此毫无疑问。如果您希望生存,您将接受我的条件。」
+「您没有讨价还价的余地,$PLAYER0。接受这些条件,在您被消灭之前结束这场战争。」
+「这是我和平的条件。接受或离开。」
+「我不会再与您讨价还价,$PLAYER0。这是我的和平条件。」
+「如果您希望拯救您那微不足道的文明,您将接受这些条件。」
+「我愿意现在结束这场战争,$PLAYER0。这是我的条件。」
+「如果您接受我的条件,我们将立即结束这场战争。您接受是明智的。」
+「这就是和平对您所付出的代价,$PLAYER0。」
+「这是我的和平条件。您最好接受。」
+「您没有讨价还价的余地,$PLAYER0。这是我的和平条件。」
 
 ; $PLAYER0 = player's name
 #AICOUNTERPEACE
