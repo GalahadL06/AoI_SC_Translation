@@ -533,26 +533,26 @@
 「看哪!看来您一直遵守了这份条约的界限。因此,我们以续签的机会奖励您。」
 「我再次向您伸出友谊之手。您实在承受不起掴开它的代价。」
 「$PLAYER0,我们的条约濒临到期。陪伴 $CIVADJ5 人民追求霸业的念头,还吸引着您吗?」
-"We would prefer to extend this pact, $PLAYER0, but be warned, we might not pursue this deal again later if you refuse."
-"Renew this pact, $PLAYER0. We both know that you have no other choice."
-"$PLAYER0. This treaty has almost expired. Renew it so that the $CIVADJ5 people may continue to view you and the $CIVADJ2 people as friends."
-"It pains me to think about what might happen to the $CIVADJ2 people if this deal were to expire. Why not renew this deal now?"
-"This deal is about to expire, shall we keep the peace by renewing it?"
-"Noble $PLAYER0, our mutual treaty of peace is about to expire. It would be beneficial to both of our peoples that we continue to live in peace."
-"Surely, in your wisdom, you can see that it will be in the best interest of your people if you choose to renew your treaty of peace with the mighty $CIVADJ5 empire."
-"Ignore my strong hand of friendship at the dire peril of your sad empire, $PLAYER0 of $CIVNAME1."
-"Our mutual Peace Treaty has served our peoples well. Let us re-up the deal, $PLAYER0, and keep the peace between our two lands."
-"The warriors of $CIVNAME4 long for more glory. Shall they look for it in your lands, or shall we renew our treaty?"
-"Shall we renew our Peace Treaty, or should I allow my proud warriors some amusement by squashing your pitiful culture under their boots?"
-"Relations between $CIVNAME1 and $CIVNAME4 have been peaceful for many years, $PLAYER0. Let us keep it that way by renewing our mutual treaty of peace."
-"$PLAYER0, our treaty of peace is due to expire soon. In the name of world peace let us renew this peaceful pledge."
-"$PLAYER0, our treaty of peace is about to expire. Here is what I offer. Refuse this only if you wish for $CIVNAME1 to live in constant peril."
-"It is good that peace and harmony have existed between our peoples for many years. Come, $PLAYER0, let us renew our peace treaty and keep it that way for many more."
-"The glorious civilizations of $CIVADJ5 and $CIVADJ2 live on in comity. I, $AI3, would like to renew our pact of peace. Will you agree?"
-"Although the armies of $CIVNAME4 long for more conquests, we have decided to spare small $CIVNAME1 - for now. Or do you refuse to renew this treaty?"
-"$PLAYER0, my friend and strong ally. Please, let us renegotiate our treaty of peace. I trust that you will agree to this fair proposal."
-"$PLAYER0, my friend. I believe it would be in the best interest of both of our countries to renew this solemn pact of peace."
-"Would you rather renew our peace treaty, $PLAYER0, or find out how it feels to be kicked by a wooden shoe?"
+「我们更愿意延长这份协定,$PLAYER0,但请注意,如果您拒绝,我们日后可能不会再提这笔交易。」
+「续签这份协定,$PLAYER0。我们都知道您别无选择。」
+「$PLAYER0。这份条约即将到期。续签它,好让 $CIVADJ5 人民继续视您和 $CIVADJ2 人民为朋友。」
+「一想到这份交易到期后 $CIVADJ2 人民可能遭遇什么,我就心痛。何不现在就续签?」
+「这笔交易即将到期,我们要通过续签来维持和平吗?」
+「尊贵的 $PLAYER0,我们共同的和平条约即将到期。让我们继续和平共处,将惠及我们两国人民。」
+「以您的智慧,您定能看出,与强大的 $CIVADJ5 帝国续签和平条约符合您人民的最大利益。」
+「$CIVNAME1 的 $PLAYER0,若无视我坚强的友谊之手,您那可悲的帝国将面临可怕的危险。」
+「我们共同的和平条约很好地服务了我们两国人民。让我们续签这笔交易,$PLAYER0,维持两国之间的和平。」
+「$CIVNAME4 的战士们渴望更多荣耀。他们该去您的土地寻找,还是我们续签条约?」
+「我们是续签和平条约,还是让我骄傲的战士们把您那可怜的文化踩在靴子底下找点乐子?」
+「$PLAYER0,$CIVNAME1 与 $CIVNAME4 之间的关系多年来一直和平。让我们通过续签共同和平条约来保持下去。」
+「$PLAYER0,我们的和平条约即将到期。以世界和平之名,让我们续签这份和平誓言。」
+「$PLAYER0,我们的和平条约即将到期。这是我的提议。只有当您希望 $CIVNAME1 生活在持续的危机中时,才拒绝它。」
+「我们两国人民多年来和平和谐,这很好。来吧,$PLAYER0,让我们续签和平条约,并让这种局面再延续许多年。」
+「$CIVADJ5 与 $CIVADJ2 的光荣文明和睦共存。我,$AI3,愿续签我们的和平协定。您同意吗?」
+「虽然 $CIVNAME4 的军队渴望更多征服,但我们已决定放过小小的 $CIVNAME1——暂时。还是您拒绝续签这份条约?」
+「$PLAYER0,我的朋友和坚定盟友。请让我们重新谈判和平条约。我相信您会同意这个公平的提议。」
+「$PLAYER0,我的朋友。我相信,续签这份庄严的和平协定符合我们两国的最大利益。」
+「$PLAYER0,您是愿意续签我们的和平条约,还是想尝尝被木鞋踢一脚的滋味?」
 “It is a tragedy when mighty civilizations such as the $CIVNAME4 and the $CIVNAME1 exhaust their energies in pointless conflict.  Let us continue to live in peace, $PLAYER0.”
 “You stand at a crossroads, $PLAYER0.  Will you choose to continue this time of peace and prosperity, or shall we cross swords once again?”
 “A dog that values its own life does not nip at the heels of a giant, $PLAYER0.  Think on this when you consider whether to renew our conflict.”
