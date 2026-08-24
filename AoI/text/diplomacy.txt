@@ -3435,79 +3435,79 @@ $PLAYER0,告诉我——为何 $CIVADJ2 人民容忍一位贼作为他们的领袖?
 #power 0
 #mood 1
 #random 2
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable."
-"$PLAYER0, $CIVNAME5 will have no part of such a deal."
-"Do you take the $CIVADJ7 for simpletons? We can accept no such proposal."
-"Forget it! $CIVNAME5 is not so easily gulled!"
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"It is an interesting offer, but, unfortunately, unfair to $CIVNAME5."
-"The terms you offer simply cannot be embraced by the $CIVADJ6 people."
-"I am appalled at your parsimony, $PLAYER0! We reject your offer entirely!"
-"Your one-sided excuse for an offer is completely unacceptable to $CIVNAME5."
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable."
-"We will not accept any such proposal."
-"Do not try $CIVNAME5's patience, $PLAYER0. That offer is unfair!"
-"Do you take me for a fool? That offer is completely unfair to $CIVNAME5!"
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable. Mighty $CIVNAME5 awaits a fair offer."
-"The $CIVADJ2 merchant class are more than usually rapacious, I see. We decline this offer."
-"$CIVNAME5 rejects your cheating offer in its entirety."
-"You mock us at your peril, $PLAYER0! You must deal with us fairly!"
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable."
-"We will not accept any such proposal."
-"I, $AI4, Ruler of the thrifty $CIVADJ6 folk, laugh heartily at your attempt to rob us blind. Now make a fair offer or forget the whole thing."
-"Such a one-sided offer only can be seen as a slap in the face of $CIVNAME5!"
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable."
-"Well, $PLAYER0, if it were up to me, I'd be happy to accept your terms. But my advisors demand that I insist upon a fair deal."
-"You have a lot of crust! $CIVNAME5 will NEVER accept such unfair terms!"
-"Why do you further insult $CIVNAME5 with such a terrible offer?"
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"Your offer is unacceptable, $PLAYER0."
-"My sense of duty to the $CIVADJ6 workers will not allow me to accept this offer. Would you care to make a more reasonable suggestion?"
-"Why do you insult $CIVNAME5 with such drivel? I reject your offer completely!"
-"Do not seek to cheat Mighty $CIVNAME5, $PLAYER0: the $CIVNOUN3 will surely come to regret it. I decline your unfair offer."
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"I must decline your offer in its entirety."
-"That dog won't hunt, $PLAYER0. Sorry."
-"Your unfair offer is rejected. I am insulted that you take me for such a fool!"
-"Don't waste my time with nonsense. Your offer is rejected."
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable."
-"We will not accept any such proposal."
-"I must reject that deal on aesthetic grounds: it stinks."
-"$CIVNAME1's offer is unfair to the $CIVADJ6 people. I reject it."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable."
-"Your offer would not be in the best interests of $CIVNAME5."
-"You must fight your proclivity toward the sin of greed, $PLAYER0. Your offer is unacceptable to $CIVNAME5."
-"$CIVNAME5 declines to be taken for an idiot. Your unfair offer is rejected!"
-"You seek to cheat $CIVNAME5 and enrich yourselves? That will not happen!"
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable."
-"We will not accept any such proposal."
-"If I were not so even-tempered, I'd be insulted by this offer."
-"The wise man treats others fairly, so as to be treated fairly by others. Seek wisdom, $PLAYER0. You need it."
-"$CIVNAME5 totally rejects this one-sided offer."
-"I honestly cannot accept such an offer."
-"I am sorry, $PLAYER0, but I simply cannot accept."
-"That deal is not acceptable."
-"We will not accept any such proposal."
-"If you wish to do business with Mighty $AI4, then treat him with the dignity he deserves! This deal is unacceptable to $CIVNAME5."
-"Are you kidding? It would be much cheaper to conquer your people and take the stuff!"
-"I honestly cannot accept such an offer."
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。
+$PLAYER0,$CIVNAME5 不会参与这样的交易。
+您把 $CIVADJ7 当傻瓜了吗?我们不能接受这样的提议。
+算了吧!$CIVNAME5 没那么容易被骗!
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+这是个有趣的提议,但不幸的是,对 $CIVNAME5 不公平。
+您提议的条款无法被 $CIVADJ6 人民接受。
+$PLAYER0,您的吝啬令我震惊!我们彻底拒绝您的提议!
+您那单方面的所谓提议,对 $CIVNAME5 完全不可接受。
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。
+我们不会接受任何此类提议。
+$PLAYER0,不要试探 $CIVNAME5 的耐心。那个提议不公平!
+您把我当傻瓜吗?那提议对 $CIVNAME5 完全不公平!
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。强大的 $CIVNAME5 等待一个公平的提议。
+我看到 $CIVADJ2 商人阶级比平时更贪婪。我们拒绝这……
+$CIVNAME5 完全拒绝您的欺骗性提议。
+$PLAYER0,您在危险地嘲弄我们!您必须与我们公平交易!
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。
+我们不会接受任何此类提议。
+我,$CIVADJ6 节俭人民的统治者 $AI4,对您试图欺骗我们的尝试……
+如此单方面的提议只能被视为对 $CIVNAME5 的一记耳光!
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。
+嗯,$PLAYER0,如果由我做主,我很乐意接受您的条件。但我的……
+您脸皮真厚!$CIVNAME5 永远不会接受这样不公平的条件!
+为何您要用如此糟糕的提议进一步侮辱 $CIVNAME5?
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+$PLAYER0,您的提议不可接受。
+我对 $CIVADJ6 工人的责任感不允许我接受这个提议。
+为何您要用如此废话侮辱 $CIVNAME5?我彻底拒绝您的提议!
+$PLAYER0,不要试图欺骗强大的 $CIVNAME5:$CIVNOUN3 必将……
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+我必须彻底拒绝您的提议。
+$PLAYER0,这行不通。抱歉。
+您那不公平的提议被拒绝。我被您当傻瓜感到被侮辱!
+不要用废话浪费我的时间。您的提议被拒绝。
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。
+我们不会接受任何此类提议。
+我必须以美学理由拒绝那笔交易:它发臭。
+$CIVNAME1 的提议对 $CIVADJ6 人民不公平。我拒绝。
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。
+您的提议不符合 $CIVNAME5 的最大利益。
+$PLAYER0,您必须克制您贪婪的倾向。您的提议是……
+$CIVNAME5 拒绝被当白痴。您不公平的提议被拒绝!
+您想欺骗 $CIVNAME5 而让自己发财?那不会发生!
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。
+我们不会接受任何此类提议。
+如果我不是这么平和的性情,我会因这提议感到被侮辱。
+智者公平待人,以便他人也公平待他。寻求智慧……
+$CIVNAME5 完全拒绝这一边倒的提议。
+坦白说,我无法接受这样的提议。
+$PLAYER0,抱歉,但我实在无法接受。
+那笔交易不可接受。
+我们不会接受任何此类提议。
+如果您想与强大的 $AI4 做生意,那么以他应得的尊严对待他……
+您在开玩笑吧?征服您的人民并拿走东西会更便宜……
+坦白说,我无法接受这样的提议。
 "I am sorry, $PLAYER0, but I simply cannot accept."
 "That deal is not acceptable."
 "We will not accept any such proposal."
