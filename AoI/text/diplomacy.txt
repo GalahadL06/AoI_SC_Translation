@@ -3998,45 +3998,45 @@ $PLAYER0,我觉得这样的提议无异于荒唐。这是对我,$AI3,的侮辱……
 $PLAYER0,我必须恭敬地彻底拒绝您刚才的提议。我觉得这样的……
 $PLAYER0,您的理智一定离您而去,才会认为我,$AI3,会……
 如果您甚至想到我,$AI3,会考虑……,您的理智一定离您而去了。
-"Absolutely unacceptable. You are obviously here only to waste my time. I strongly suggest that you leave the premises before I have you bodily removed."
-"It angers me greatly, $PLAYER0, that you even thought that I, $AI3 the Great, would even consider such utterly outrageous terms."
-"Are have gone totally insane? Surely only someone whose head is diseased would think to offer the great $AI3 such a ridiculous proposal."
-"Is your head full of knockwurst, $PLAYER0? I could never agree to such nonsense!"
-"You would have to be a little knocked in the head, $PLAYER0, if you thought that I could ever agree to such utter nonsense."
-"Even a hundred wiener dogs on skis could never make me agree to such a blatantly unfair proposition."
-"Absolutely not! And stay away from the pilsner, you fool!"
-"No! Absolutely not, $PLAYER0. Not in a hundred years."
-"Ridiculous! The knockwurst I dined upon last night showed more signs of intelligence than your latest proposal."
-“I am sorry, $PLAYER0, but there is not even a shred of sanity in that ‘deal’ you propose.”
-“Completely unacceptable. Were you not a friend, $PLAYER0, I would think you were trying to get the better of me.”
-“I must reject that proposal in the strongest terms. It is completely unacceptable to $CIVNAME4.”
-“Totally unacceptable. If you cannot do better than that, $PLAYER0, then I believe I have wasted my time agreeing to meet with you.”
-“That malodorous ‘deal’ is utterly unacceptable.”
-“What you propose is TOTALLY unacceptable.”
-“That’s about the craziest offer I’ve ever seen, $PLAYER0, my friend, and totally unacceptable.”
-“A decidedly one-sided offer, $PLAYER0. You are straining our friendship proposing such utter hooey.”
-“There is more hooey in that deal, $PLAYER0, than all the dikes in $CIVNAME4 could hold back.”
-“I could never agree to such an utterly one-sided proposal, $PLAYER0.”
-“You are a cheapskate and a scoundrel! It angers me to deal with you.”
-“Forget it! I can see that dealing with the $CIVADJ2 is a waste of time!”
-“What you propose is impossible, $PLAYER0.  I wish it were not so.”
-“Perhaps, in a better and more civilized world, $CIVNAME4 could be so generous.  But until that world arrives, I must decline.”
-“No serious nation could make such an offer to the mighty $CIVADJ6 and expect it to be considered.  You must be truly desperate.”
-“I would accept that offer when the barbarians are howling at the moon from the ruins of our cathedrals and colosseums.  That is to say – never.”
-“Look at yourself, a barbarian in gaudy robes, coming to make laughable demands of the civilized rulers of $CIVNAME4.  It would be amusing, were it not such a sobering reminder of the low state of humanity outside our borders.”
-“If you depart this instant, after having insulted me so, I may yet spare your envoys a trip to the gladiators’ pens.”
-“Dear $PLAYER0, you’ve become feeble in your old age.  Even a friend cannot entertain such an unfair proposal.  I believe it is time for you to depart. My scouts will show you the way…”
-“Your intelligence once impressed me, $PLAYER0.  But to propose such an unfair deal ... well, let us say I am no longer impressed.”
-"Surely you did not consider THAT a fair offer?  The good citizens of the $CIVNAME4 would no longer have me as their Sapa-Inca were I to even consider it.”
-“Common sensibilities insist that I must strongly reject a proposal that is so shamelessly unfair to the $CIVADJ5 people. Why, even the waters of Lake Titicaca churn with mud at that proposal.”
-“Setting forth such a ridiculous proposal to me, mighty Earth Shaker $AI3, only proves that your mind has departed your body. Perhaps my priests have sucked your brain out through your nose during a mummification ceremony? Take your bunk elsewhere.  We will speak no more of such nonsense!”
-“I find such an offer nothing short of ridiculous.  It is an insult to me, Earth Shaker $AI3, and to the $CIVADJ5 people to think such would be acceptable.”
-“I must completely reject your last proposal, $PLAYER0.  I find such a deal totally one-sided and insulting.”
-“Your good senses must have departed you, $PLAYER0, to think that I, wondrous $AI3, could agree to such a ridiculous proposal.”
-“Your senses must have left you if you thought that I, $AI3, would even consider such ridiculous terms. Do I look like a fool to you?”
-“Absolutely unacceptable.  You are obviously here only to waste my time and poke at my jaguar in its cage.  I strongly suggest that you back away from the cage before I have you bodily removed and tossed into my slave pit.”
-“It wounds me greatly, $PLAYER0, that you thought that I, $AI3 the Great, would consider such outrageous terms.”
-“Are have gone totally insane?  Surely only someone whose head is diseased would think to offer the great $AI3 such a ridiculous proposal.”
+绝对不可接受。您显然只是来浪费我的时间。我强烈……
+$PLAYER0,您竟认为我,伟大的 $AI3,会……这令我非常愤怒。
+您彻底疯了吗?肯定只有脑子有病的人才会……
+$PLAYER0,您的脑袋里塞满了德国香肠吗?我绝不会同意这样的胡说……
+$PLAYER0,如果您以为……,您一定是脑子有点撞坏了。
+即使一百只滑雪的腊肠犬也永远无法让我同意这样公然……
+绝对不行!远离啤酒,您这傻瓜!
+不!绝对不行,$PLAYER0。一百年内都不可能。
+荒唐!我昨晚吃的德国香肠都比这显得有智慧。
+$PLAYER0,抱歉,但您提议的那『交易』甚至连一点理智都没有。
+完全不可接受。$PLAYER0,若您不是朋友,我会以为您在……
+我必须以最强硬的措辞拒绝该提议。它完全不可接受。
+完全不可接受。$PLAYER0,如果您不能提出更好的,那么我相信……
+那散发着恶臭的『交易』完全不可接受。
+您提议的内容完全不可接受。
+$PLAYER0,我的朋友,那是我见过的最疯狂的提议,而且完全……
+$PLAYER0,这是一边倒的提议。您提出这样的提议是……我们的友谊。
+$PLAYER0,这笔交易里的胡说八道比 $CIVNAME4 所有的堤坝加起来还多。
+$PLAYER0,我绝不会同意这样完全一边倒的提议。
+您是个吝啬鬼,是个恶棍!与您打交道令我愤怒。
+算了吧!我看得出与 $CIVADJ2 打交道是浪费时间!
+$PLAYER0,您提议的是不可能的。我希望不是这样。
+也许在一个更好更文明的世界,$CIVNAME4 能如此慷慨……
+任何严肃的国家都不能向强大的 $CIVADJ6 提出这样的提议并期望……
+当野蛮人在月球上对月嚎叫时,我才会接受那提议。
+看看您自己,一个穿着华丽长袍的野蛮人,来提出可笑的……
+若您侮辱了我之后立即离开,我也许还会饶恕您……
+$PLAYER0,亲爱的,您已老来衰弱。即使朋友也不能考虑……
+$PLAYER0,您的智慧曾令我印象深刻。但提议如此不公平的……
+您肯定不会认为那公平的吧?$CIVNAME4 的好公民……
+人之常情迫使我强烈拒绝如此厚颜无耻的提议。
+向我——强大的大地震撼者 $AI3——提出如此荒唐的提议,只证明……
+我觉得这样的提议无异于荒唐。这是对我,大地震撼者的侮辱。
+$PLAYER0,我必须彻底拒绝您刚才的提议。我觉得这样的交易完全……
+$PLAYER0,您的理智一定离您而去,才会认为我,奇妙的 $AI3,会……
+如果您甚至想到我,$AI3,会考虑……,您的理智一定离您而去了。
+绝对不可接受。您显然只是来浪费我的时间,挑逗……
+$PLAYER0,您竟认为我,伟大的 $AI3,会……这深深伤害了我。
+您彻底疯了吗?肯定只有脑子有病的人才会……
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
