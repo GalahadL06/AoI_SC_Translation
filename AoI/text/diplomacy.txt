@@ -1170,74 +1170,74 @@ $PLAYER0,广袤的 $CIVADJ5 国库几乎察觉不到这区区小钱袋的损失……
 我们会应允您的愿望,但这就是我们的条件。接受或不要……
 
 
-; AI refuses to grant player a loan.
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNOUN3 = player's people (NOUN)
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
+; AI 拒绝授予玩家贷款。
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNOUN3 = 玩家的人民(名词)
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #AINOLOANOFFER
 #civ 1
 #power 0
 #mood 1
 #random 1
-"Unfortunately, we cannot afford to grant you a loan at this time."
-"$CIVNAME5 needs all the money it can get, $PLAYER0. My apologies."
-"Not a chance."
-"I regret that $CIVNAME5 cannot comply with your request, $PLAYER0."
-"That would not be in $CIVNAME5's best interests, I'm afraid."
-"Why would I possibly give you any of $CIVNAME5's hard-earned money?"
-"We cannot do that, $PLAYER0. Please tender my apologies to the $CIVADJ2 people."
-"I cannot do that at this time."
-"Why? So you can buy more weapons to use against me? Not very likely, $PLAYER0."
-"We cannot spare any money at this time, $PLAYER0. My apologies."
-"$CIVNAME5 can't afford to loan $CIVNAME1 anything at this time."
-"Forget it."
-"$CIVNAME5 is unable to comply with your request at this time, $PLAYER0."
-"Lend YOU money? Ah-hah-hah-hah-ha! That's good! But seriously now: what did you want to talk to me about?"
-"Go talk to someone who cares, $PLAYER0. We have financial problems of our own."
-"I'm sorry, $PLAYER0, but I'm refinishing all of the bathrooms in the Winter Palace, and $CIVNAME5 has nothing to spare."
-"Good heavens! I was just about to come to YOU for a loan! What an amusing coincidence, don't you think?"
-"You insolent cur! $CIVNAME5 will not lend you a ruble!" 
-"$CIVNAME5 regretfully informs $CIVNAME1 that we cannot accede to your request. Another poor rice harvest, I'm afraid."
-"Unfortunately, I recently lost my country's entire budget in a game of fan tan. Oh well."
-"Lending money to you is like shoveling sand into the ocean. All you get for your trouble is a bad sunburn and sand in your shorts."
-"Can't afford to do it at this time, $PLAYER0. Sorry."
-"Convey my regrets to $CIVNAME1, please. We're poorer than a blind drunkard in a crooked poker game."
-"Sorry, $PLAYER0, but all of our money is tied up in dot-com stocks."
-"Well, my friend, $CIVNAME5 also sorely lacks money. I regret that we cannot help you."
-"You are financially strapped as well, eh? I'm sorry, but we're both in the same boat."
-"Our coffers are as empty as your head, $PLAYER0."
-"I'm afraid that $CIVNAME5 cannot help you, $PLAYER0. Our treasury is empty."
-"That would not be in our best interests at this time. My apologies."
-"Why would I possibly loan you any of our hard-earned money?"
-"Money is the root of all evil, $PLAYER0, so I must decline. Also, we're broke too."
-"You might as well try to get blood from a stone, $PLAYER0. $CIVNAME5 cannot help you."
-"The $CIVNOUN3 will just have to tighten their belts, I fear. We cannot help you."
-"We cannot assist you, $PLAYER0."
-"We will not assist you, $PLAYER0."
-"Not a chance, $PLAYER0."
-"I fear that the we cannot help you, $PLAYER0. We have no money to spare."
-"Lend you money? YOU? Exactly what kind of simpleton do you take me for, anyway?"
-"I apologize, but the gods have mandated that I lend money only to someone who isn't a gross, disgusting cretin."
-"The $CIVADJ7 regret that we cannot afford to lend $CIVNAME1 anything."
-"We can't afford it, $PLAYER0."
-"Apparently your bankers are as incompetent as your generals. Forget it."
-"We're broke too, my friend. You must look elsewhere."
-"The $CIVADJ6 people regret that they have no money to spare, $PLAYER0."
-"Our people need their money, $PLAYER0. We can't afford to lend it to a high-living wastrel such as yourself."
-"We cannot afford to help you, $PLAYER0. My apologies."
-"'Neither a borrower nor a lender be,' $PLAYER0. That's my motto."
-"Lend money - to a FOREIGNER? Are you joking?"
-"Your antics have amused me in the past, but perhaps I can live without them. Our coffers remain closed."
-"If I were not engaged in so many glorious activities, we could perhaps grant you your loan. Regardless though, we are too busy now to consider such."
-"Had I known the $CIVADJ2 had such a sense of humor, I might have forgone our merciless plans against you. Now be gone before I slit your throat."
-"I am sorry we simply can not afford to offer you a loan at this time, despite any desire that we may have to aid you."
-"I would prefer to not get involved in any of your current monetary struggles, $PLAYER0."
-"Have you squandered all of your money, $PLAYER0? That is too bad."
+遗憾的是,我们此时无力授予您贷款。
+$CIVNAME5 需要我们所能获得的每一分钱,$PLAYER0。抱歉。
+没门。
+$PLAYER0,我遗憾地告知,$CIVNAME5 无法答应您的请求。
+恐怕那不符合 $CIVNAME5 的最大利益。
+我怎么可能把 $CIVNAME5 辛苦挣来的钱给您一分?
+$PLAYER0,我们做不到。请代我向 $CIVADJ2 人民致歉。
+此时我做不到。
+为什么?好让您买更多武器来对付我?绝不可能,$PLAYER0。
+$PLAYER0,我们此时抽不出任何钱。抱歉。
+$CIVNAME5 此时无力借给 $CIVNAME1 任何东西。
+忘了吧。
+$CIVNAME5 此时无法答应您的请求,$PLAYER0。
+借钱给您?啊哈哈哈哈!有意思!但说真的:您最近过得怎样?
+去找个在乎的人说吧,$PLAYER0。我们自己也有财务问题。
+$PLAYER0,抱歉,但我正在重新装修冬宫所有的浴室。
+天哪!我正要去找您贷款呢!真是个有趣的巧合!
+您这无礼的恶狗!$CIVNAME5 不会借给您一戈比!
+$CIVNAME5 遗憾地通知 $CIVNAME1,我们无法应允您的请求。
+遗憾的是,我最近在番摊赌博中输掉了我国全部预算。
+借钱给您就像往海里铲沙子。您所有的付出只会……
+$PLAYER0,此时我们做不到。抱歉。
+请向 $CIVNAME1 转达我的歉意。我们穷得跟教堂里的耗子一样。
+$PLAYER0,抱歉,我们所有的钱都押在网络股上了。
+嗯,我的朋友,$CIVNAME5 也非常缺钱。遗憾地告知,我们无法……
+您也囊中羞涩,嗯?抱歉,我们同处一样的境地。
+我们的金库跟您的脑袋一样空,$PLAYER0。
+$PLAYER0,恐怕 $CIVNAME5 无法帮助您。我们的国库空虚。
+此时那不符合我们的最大利益。抱歉。
+我怎么可能把我们辛苦挣来的钱借给您一分?
+$PLAYER0,金钱乃万恶之源,所以我必须拒绝。而且我们也破产了。
+$PLAYER0,您还不如试着从石头里挤出血来。$CIVNAME5 无力帮助您。
+恐怕 $CIVNOUN3 必须勒紧裤腰带了。我们无法……
+$PLAYER0,我们无法协助您。
+$PLAYER0,我们不愿协助您。
+$PLAYER0,没门。
+恐怕我们无法帮助您,$PLAYER0。我们抽不出钱来。
+借钱给您?您?您到底把我当成什么样的傻瓜了?
+抱歉,但众神已下令,我只能把钱借给……
+$CIVADJ7 遗憾地告知,我们无力借给 $CIVNAME1 任何东西。
+$PLAYER0,我们负担不起。
+显然您的银行家跟您的将军一样无能。忘了吧。
+我的朋友,我们也破产了。您得另寻出路。
+$PLAYER0,$CIVADJ6 人民遗憾地告知,他们无钱可借。
+$PLAYER0,我们的人民需要自己的钱。我们负担不起借给一位出手阔绰……
+$PLAYER0,我们负担不起帮助您。抱歉。
+$PLAYER0,『既不要借钱给别人,也不要向别人借钱』。这是我的座右铭。
+借钱给——外国人?您在开玩笑?
+您的滑稽动作过去曾逗笑过我,但也许没有它们我也能过。我们的金库……
+要不是我正忙于这么多光荣的活动,我们也许能授予您……
+我要是早知 $CIVADJ2 有这种幽默感,我可能会放弃……
+我很抱歉,尽管我们的关系是友好的,但我们此时确实无力给您贷款。
+$PLAYER0,我宁愿不卷入您目前的任何财务纠纷。
+$PLAYER0,您把所有的钱都挥霍光了吗?真可惜。
 "I can not afford to offer you a loan at this time, friend. Guests, who seek aid and keep silent with sharpened hearing, eventually find their way."
 "Your whims drove you to chance and lose, $PLAYER0. You will need to take heed of this. I can give you no gold."
 "There will be no lamb for the lazy wolf, $PLAYER0."
