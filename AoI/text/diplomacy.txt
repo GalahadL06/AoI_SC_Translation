@@ -3788,50 +3788,50 @@ $AI3 拒绝甚至讨论这可悲的提议。
 我非常清楚,这提议对 $CIVNAME4 明显不公平。
 即使我是个乞求施舍的瞎眼乞丐,我也能看出这样……
 那笔交易完全不可接受。您为何用这种废话浪费我的时间?
-"You call that an offer? It is nothing short of thievery! Would you care to know what we do to thieves in $CIVNAME4?"
-"Surely you jest, $PLAYER0. That proposal is an affront to my good sensibilities!"
-"If you were not a friend, $PLAYER0, I would have you bodily removed from my premises for tabling such a one-sided proposal. Have your good senses departed you? Come now - I know that you can do much better than that."
-"$PLAYER0, it pains me so to see you present such an unrealistic offer to me, $AI3, your friend. Surely this is a mistake?"
-"Were I a barbarian, $PLAYER0, I would remove you bodily from my premises for tabling such rubbish. Have your wits completely abandoned you?! You had better be willing to cough up more - MUCH more!"
-"You are not much of a bargainer, $PLAYER0, if you think that deal is even remotely agreeable."
-"You call THAT a deal?? A pen of hogs would smell like roses if put against it."
-"It is an insult to my intelligence that you even table such a ridiculous proposal, $PLAYER0!"
-"I am insulted that someone I call a friend could think I would agree to such a blatantly unfair deal."
-"You have obviously been enjoying too much good pilsner, my friend, if you thought I could agree to such nonsense."
-"Absolutely not, $PLAYER0."
-"That deal is most unfair to $CIVNAME4. I could never accept it."
-"You are a scoundrel, $PLAYER0, if you think for a minute that I could even consider such a one-sided deal."
-"You are clearly wasting my time tabling such rubbish! Is the entire $CIVADJ2 civilization nothing but thieves?"
-“$PLAYER0, my friend, are you ill? This so-called ‘deal’ you propose is quite unfair to $CIVNAME4. Perhaps I should find you a tonic?”
-“My dear $PLAYER0, surely there has been a mistake. I could never agree to such a one-sided deal.”
-“You are a rascal, $PLAYER0, to propose such a one-sided deal.”
-“I find this totally unacceptable, $PLAYER0.”
-“You are a cod-brained fool, $PLAYER0, to propose such a one-sided deal - and then to think it might actually be acceptable.”
-“This is not a deal at ALL, $PLAYER0 - this is thievery, and YOU are the thief!”
-“$PLAYER0, surely you realize that proposal is quite one-sided? If you were not a friend I would think you were trying to cheat me.”
-“This I must decline, my dear $PLAYER0. It is quite unfair to $CIVNAME4.”
-“This proposal of yours is unfair - oh, and unacceptable, too!”
-“$CIVNAME4 could never agree to this, $PLAYER0.”
-“Were I not mannered, $PLAYER0, I would spit on that proposal. As it is, I’ll just reject it out of hand instead.”
-“You take me for a fool?!”
-“What manner of evil spirit has possessed you, $PLAYER0, to think I would consider such an unfair offer?  Let me summon my priests immediately!”
-“Surely you jest, $PLAYER0.”
-“I suppose I could expect nothing better from the likes of you, $PLAYER0.  $CIVNAME5 is not a nation of fools, though.”
-“Perhaps the barbarians you associate with are gullible enough to consider such short-sighted offers, $PLAYER0, but rest assured that the $CIVADJ6 are not.”
-“I have heard enough.  In my presence you stand above your station, and now you insult me with that offer?”
-“I would sooner accept an offer of the pox from a disease-ridden beggar than the one you have just made, $PLAYER0.”
-“It is a waste of both my time and yours to see such nonsense placed before me.  If you were not a friend, $PLAYER0, I would be insulted. In fact, forget friendship. I am insulted!”
-“It is abundantly clear to me that this offer is unfair to the $CIVNAME4.  Why does a friend attempt to scar me with such nonsense?”
-“Even if I were a blind slave pleading for scraps I could see that such a deal is unfair to the $CIVNAME4. Are we not friends, $PLAYER0?”
-“That deal is totally unacceptable.  Why do you waste my time with such drivel?”
-“You call that an offer?  It is nothing short of thievery!  Would you care to know what we do to thieves in $CIVNAME4 land? Step outside and see the bodies spitted up on poles to know what I think of your offer.”
-“Surely you jest, $PLAYER0.  That proposal is an affront to my good sensibilities!”
-“Were you not a friend, $PLAYER0, I would have you thrown into my slave pit for offering such a one-sided deal.  Come now - I know that you can do better than that.”
-“$PLAYER0, it pains me to see you present such an unrealistic offer to me, $AI3, your friend.  How have I insulted you?”
-“Were I a barbarian, $PLAYER0, I throw you into my slave pit for offering such rubbish.  Have your wits completely abandoned you?!  You had better be willing to cough up more - MUCH more!”
-“You are not much of a bargainer, $PLAYER0, if you think that deal bounces my ball.”
-“You call THAT a deal?  A pen of slave would smell like roses if put against it.”
-“It is an insult to my intelligence that you even table such a ridiculous proposal, $PLAYER0!”
+您把这叫提议?这无异于盗窃!您想不想知道……
+$PLAYER0,您肯定在开玩笑。该提议是对我良好情感的冒犯。
+若您不是朋友,$PLAYER0,我会让人把您从我面前驱逐出去。
+$PLAYER0,看到您向我提出如此不切实际的提议,$AI3,令我痛心……
+$PLAYER0,若我是个野蛮人,我会因提议这种垃圾而把您拖出去。
+$PLAYER0,如果您认为这笔交易对我来说是合理的,您就不是……
+您把那叫做交易??一堆猪与之相比都会闻起来像玫瑰。
+您把如此荒谬的提议摆上桌,这是对我智慧的侮辱。
+我称之为朋友的人竟会认为我会同意如此荒唐的提议,我感到被侮辱。
+我的朋友,您显然享受了太多好啤酒,如果您以为……
+绝对不行,$PLAYER0。
+那笔交易对 $CIVNAME4 极不公平。我绝不会接受。
+$PLAYER0,如果您一时以为我甚至能考虑这样的提议,您就是个无赖。
+您显然在浪费时间摆出这种胡说八道!整个 $CIVADJ2 文明都……
+$PLAYER0,我的朋友,您生病了吗?您提议的这『交易』相当不公平……
+亲爱的 $PLAYER0,肯定有误会。我绝不会同意这样……
+$PLAYER0,您提出如此一边倒的交易是个无赖。
+$PLAYER0,我认为这完全不可接受。
+$PLAYER0,您提出如此一边倒的提议是个蠢驴——而且……
+$PLAYER0,这根本不是交易——这是盗窃,而您就是盗贼!
+$PLAYER0,您肯定意识到该提议相当一边倒?若您不是……
+亲爱的 $PLAYER0,这我必须拒绝。它对 $CIVNAME4 相当不公平。
+您的这个提议不公平——哦,而且不可接受!
+$CIVNAME4 绝不会同意这,$PLAYER0。
+$PLAYER0,若我没修养,我会向那提议吐口水。至于现在,我只是……
+您把我当傻瓜了吗?!
+$PLAYER0,是什么邪恶之灵附身了您,使您认为我会考虑……
+$PLAYER0,您肯定在开玩笑。
+$PLAYER0,我想从您这样的人身上也别指望更好。$CIVNAME4……
+也许您交往的野蛮人够天真,会考虑这样的提议……
+我听够了。在我面前您已越位,现在您……
+我宁接受一个病恹恹乞丐的天花提议,也不愿接受您的……
+在我面前摆出这种废话,既浪费您的时间也浪费我的。
+我看得很清楚,这提议对 $CIVNAME4 不公平。为何您……
+即使我是个乞求残羹的瞎眼奴隶,我也能看出这样一笔交易……
+那笔交易完全不可接受。您为何用这种废话浪费我的时间?
+您把那叫提议?这无异于盗窃!您想不想知道……
+$PLAYER0,您肯定在开玩笑。该提议是对我良好情感的冒犯。
+若您不是朋友,$PLAYER0,我会把您扔进我的奴隶坑,以……
+$PLAYER0,看到您向我提出如此不切实际的提议,$AI3,令我痛心。
+$PLAYER0,若我是个野蛮人,我把您扔进我的奴隶坑,以提议……
+$PLAYER0,如果您认为那笔交易能让我回心转意,您就不是……
+您把那叫做交易?一栏奴隶与之相比都会闻起来像玫瑰。
+您把如此荒谬的提议摆上桌,这是对我智慧的侮辱。
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
