@@ -738,36 +738,36 @@ $PLAYER0,和平胜过战争。在再次发动任何入侵前,请仔细考虑。
 我相信我们会再见的。
 那就逃吧,懦夫!您暂时救了自己这副可怜的小命!
 $CIVADJ7 感谢 $CIVADJ2 人民!
-"Remove them quickly, then. I have little patience in these matters."
-"Wise decision. Do not return unless you wish to face me in battle!"
-"$AI4 thanks his good friend, $PLAYER0!"
-"Do not return, $PLAYER0."
-"Very well. We shall ignore this incursion for now. But you shall pay dearly the next time!"
-"I hope that they had a pleasant stay? Give them my best, will you?"
-"You have chosen wisely, $PLAYER0. You wouldn't like me when I'm angry."
-"And do not return!"
-"Ah, perhaps one day you will find the inspiration to stand against the $CIVADJ7. But then again, perhaps not."
-"A familiar sight to $CIVADJ6 warriors. The rear ends of scurrying, weeping, $CIVADJ2 rabble."
-"Ignorance of $CIVADJ6 borders is yet another clear indication of the $CIVADJ2 peoples questionable breeding habits."
-"We will ignore your blunder this time, $PLAYER0. Please make sure that it does not occur again."
-"$PLAYER0, if your troops continue to be confused by concepts such as 'borders' and 'territory', I may take it upon myself to set them straight personally."
-"...and do not dare return!"
-"Please, take care to announce yourself next time. We have little patience for surprises, $PLAYER0."
-"Do not test the sovereignty of our lands or my patience again $PLAYER0."
-"Pity, I would have enjoyed having a hand in their demise, $PLAYER0."
-"We appreciate your quick attention and understanding in this matter."
-"Do NOT make me angry, you wouldn't like me when I'm angry."
-"Yes, see that you do. If you go too far again, I will be here, ready to put you back into your place."
-"Thank you, $PLAYER0. You have done the right thing."
-"...until we meet again, $PLAYER0."
-"Come back when you have found your spine!"
-"Tempt not the consequences set forth for evil doers, $PLAYER0. I value your friendship greatly and do not wish to behold any more of these 'misunderstandings'."
-"Yes, have them return to their dwellings at once. They will be safe there."
-"Good! If I ever see any more $CIVADJ2 swine in or near my territory again, I will descend upon them and deposit their remains upon your own borders in tiny pieces."
-"Thank you, $PLAYER0. As always, we appreciate your use of common sense."
-"Ahh, yes, much better. I trust that this will not happen again?"
-"If you are feeling froggy, $PLAYER0... leap! I dare you."
-"Thank you for being such a courteous neighbor. Please make certain that this does not happen again."
+那就快撤走他们。我对这种事没什么耐心。
+明智的决定。除非您想和我面对面作战,否则不要回来。
+$AI4 感谢他的好朋友,$PLAYER0!
+不要回来,$PLAYER0。
+很好。我们暂且无视这次入侵。但您终将为此付出沉重代价。
+希望他们住得愉快?请代我向他们问好。
+您做出了明智的选择,$PLAYER0。我生气时您不会喜欢的。
+不要回来!
+啊,也许有一天您会找到灵感,挺身反抗 $CIVADJ7……
+逃窜、流泪、$CIVADJ2 部队的屁股——这些景象对 $CIVADJ6 战士来说再熟悉不过了。
+对 $CIVADJ6 边界的无知,再次清楚地表明 $CIVADJ2 人民的自卑。
+这次我们将放过您的失误,$PLAYER0。请确保日后不再发生。
+$PLAYER0,如果您的部队继续在『边界』这样的概念上犯糊涂……
+……而且下次给我滚!
+请下次注意通报一声。我们对这种事没什么耐心。
+别再试探我们土地的主权或我的耐心,$PLAYER0。
+可惜,我本想亲手参与他们的毁灭,$PLAYER0。
+我们感谢您对此事的迅速关注和理解。
+别惹我生气,我生气时您不会喜欢的。
+是的,务必做到。若您再次越过界线,我将随时恭候,将您放回您的位置上。
+很好。$CIVNAME5 感谢您。
+明智的选择,$PLAYER0。我们日后可能不会这么仁慈了。
+感谢您的诚意,$PLAYER0!
+$CIVNAME5 感谢您,$PLAYER0。
+明智的选择,$PLAYER0。但下次您可能就没有这么幸运了!
+明智的选择,$PLAYER0。
+明智的选择,$PLAYER0。
+您明智地理解了这次警告。$CIVNAME5 感谢您。
+明智的选择,$PLAYER0。
+您的部队现在必须撤离,$PLAYER0。但我接受您对这次逾越的遗憾。
 "Very well just try to be more aware of such things in the future."
 "Do not test my patience again!"
 "My people are happy that the troops of $CIVNAME1 will manage to find their own way out of our lands. Do not let them so stray again."
