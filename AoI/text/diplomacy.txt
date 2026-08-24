@@ -3918,86 +3918,86 @@ $CIVNAME4 拒绝您的提议。
 $CIVNAME4 不可能同意任何此类交易!
 不可思议!
 $PLAYER0,神明禁止我接受您的交易。
-"I fear that we must decline at present."
-"Not a chance. Forget it."
-"It is not a propitious time for the $CIVADJ6 to make such an agreement."
-"The $CIVADJ6 reject your offer!"
-"I, $AI3, totally and entirely reject this offer!"
-"Friend $PLAYER0, we are unable to accept such a deal."
-"We cannot agree to your offer. Please convey my apologies to the $CIVADJ2 people!"
-"No. It does not work for us at present."
-"The $CIVADJ6 refuse your offer, $PLAYER0. For the moment."
-"Your offer is rejected!"
-"Certainly not!"
-"We decline your offer, with thanks."
-"With apologies, I cannot accept this offer at this time."
-"We will not lie to you, $PLAYER0 - such an arrangement is not possible at this time."
-"We would be foolish to enter into that agreement at this time."
-"Forget it! Such an arrangement would be totally against the best interests of the $CIVADJ5 people!"
-"I will not entertain this offer!"
-"No. I regret that we cannot accede to your request at this time."
-"We decline your fair offer, with thanks."
-"Unacceptable, $PLAYER0. For reasons of State. I'm sure you understand."
-"I must refuse your offer at this time."
-"$CIVNAME4 will not agree to such a deal with $CIVNAME1. Period."
-"I decline to consider your offer at this time. Now kindly change the subject."
-"$CIVNAME4 cannot agree to these terms, even to please a friend. I am sorry."
-"I cannot accept these terms, even to please you. I am sorry."
-"$PLAYER0, your offer is a grave insult to $CIVNAME4."
-"Not a chance."
-"Perhaps if you spent more time listening to your advisors and less haunting houses of ill-repute you'd see the insult in such an offer."
-"I could only agree to this deal if I knock myself bloody with a rock. I am all out of rocks and you are virtually out of time."
-"Despite our friendship I would never even consider such an imbalanced offer."
-"The joke is on you, $PLAYER0. I will not agree to this."
-"Unacceptable!"
-"Not a chance!"
-"You can kiss my royal..."
-"Is this some sort of sick joke?"
-"Bandit!"
-"Hogwash!"
-"Absolutely not!"
-"Not a chance!"
-"Your deal is an affront to common sense, $PLAYER0!"
-"Are you trying to make me go berserk?!"
-"While I appreciate the gesture, it would be foolish of me to accept."
-"Not a chance. Forget it."
-"I must regretfully decline."
-"We will not discuss this pitiful scrap of a deal any further!"
-"My foreign advisor has instructed me to laugh in your face. So...HAH!"
-"Not a chance. Forget it."
-"Not a chance!"
-"Impossible!"
-"Most definitely not."
-"That can not be done."
-"We want no part of this!"
-"I refuse to be cheated!"
-"$CIVNAME4 cannot agree to these terms, even to please a friend. I am sorry."
-"I cannot accept these terms, even to please you. I am sorry."
-"$PLAYER0, your offer is a grave insult to $CIVNAME4."
-"Not a chance."
-"A thousand curses upon you and upon your contemptible offer!"
-"I think not. I am not in the habit of giving my country's wealth to any barbarian yahoo who happens to come up and ask for it."
-"Madness!"
-"You are a lunatic!"
-"I have never been so insulted in my life!"
-"Not a chance!"
-"I am not as dumb as you look, $PLAYER0."
-"Am I to sit here and be cheated by this charlatan? No! I refuse!"
-"The answer is, 'no!'"
-"$CIVNAME4 can make no such bargain with you."
-"That deal is an insult to my intelligence."
-"Certainly not!"
-"No! I will speak about this no more!"
-"The answer is, 'no!'"
-"Dear $PLAYER0, you become feeble in your old age. Even a friend cannot consider accepting such an unfair proposal. I believe it is time for you to depart."
-"Your intelligence once impressed me, $PLAYER0. But to propose such an unfair deal... well, let us say I am no longer impressed."
-"Surely you did not consider such an offer as fair? The good citizens of $CIVNAME4 would no longer have me as their leader were I to even consider it."
-"Common sensibilities insist that I must strongly reject a proposal that is so shamelessly unfair to the $CIVADJ5 people."
-"Setting forth such a ridiculous proposal to me, the mighty $AI3, only proves that your mind has departed your body. Take your bunk elsewhere. We will speak no more of such nonsense!"
-"I find such an offer nothing short of ridiculous. It is an insult to me, $AI3, and to the $CIVADJ5 people to think such would be acceptable."
-"I must respectfully completely reject your last proposal, $PLAYER0. I find such a deal totally one-sided and altogether unacceptable."
-"Your good senses must have departed you, $PLAYER0, to think that I, $AI3, could agree to such a ridiculous proposal."
-"Your senses must have left you if you even thought that I, $AI3, would even consider such ridiculous terms."
+恐怕我们目前必须拒绝。
+没门。算了吧。
+现在不是 $CIVADJ6 达成此协议的吉时。
+$CIVADJ6 拒绝您的提议!
+我,$AI3,完全彻底地拒绝这提议!
+朋友 $PLAYER0,我们无法接受这样的交易。
+我们不能同意您的提议。请代我向 $CIVADJ2 人民致歉。
+不。目前这对我们不合适。
+$CIVADJ6 拒绝您的提议,$PLAYER0。暂时如此。
+您的提议被拒绝!
+当然不行!
+我们感谢地拒绝您的提议。
+抱歉,我此时无法接受这个提议。
+$PLAYER0,我们不会骗您——这样的安排目前不可能。
+我们在这个时候达成那项协议将是愚蠢的。
+算了吧!这样的安排将完全违背……的最大利益。
+我不会考虑这个提议!
+不。很抱歉,我们此时无法同意您的请求。
+我们感谢地拒绝您的公平提议。
+$PLAYER0,不可接受。出于国家原因。我相信您能理解。
+我此时必须拒绝您的提议。
+$CIVNAME4 不会与 $CIVNAME1 达成这样的交易。句号。
+我此时拒绝考虑您的提议。现在请换个话题。
+$CIVNAME4 无法同意这些条件,即使为了取悦朋友。抱歉。
+我不能接受这些条件,即使为了取悦您。抱歉。
+$PLAYER0,您的提议是对 $CIVNAME4 的严重侮辱。
+没门。
+也许如果您花更多时间听取顾问的意见,少在酒馆游荡……
+除非我用石头把自己打得头破血流,否则我无法同意这笔交易。我……
+尽管我们友谊深厚,我甚至不会考虑如此不平衡的提议。
+$PLAYER0,笑话在您身上。我不会同意这。
+不可接受!
+没门!
+您可以亲吻我的王……
+这是某种恶心的玩笑吗?
+匪徒!
+胡说!
+绝对不行!
+没门!
+$PLAYER0,您的交易是对常识的侮辱!
+您想让我发狂吗?!
+虽然我欣赏这姿态,但接受它对我将是愚蠢的。
+没门。算了吧。
+我必须遗憾地拒绝。
+我们将不再讨论这可悲的交易残渣!
+我的外交顾问指示我当面嘲笑您。所以……哈!
+没门。算了吧。
+没门!
+不可能!
+绝对不行。
+那做不到。
+我们不想与这有任何瓜葛!
+我拒绝被欺骗!
+$CIVNAME4 无法同意这些条件,即使为了取悦朋友。抱歉。
+我不能接受这些条件,即使为了取悦您。抱歉。
+$PLAYER0,您的提议是对 $CIVNAME4 的严重侮辱。
+没门。
+愿一千个诅咒降于您和您那可鄙的提议!
+我想不会。我不会习惯把我国的财富送给任何野蛮人……
+疯狂!
+您是个疯子!
+我这辈子从未被如此侮辱过!
+没门!
+我并不像您看起来那么蠢,$PLAYER0。
+我是不是该坐在这被这个江湖骗子欺骗?不!我拒绝!
+答案是『不!』
+$CIVNAME4 无法与您做这样的交易。
+那笔交易侮辱我的智慧。
+当然不行!
+不!我不会再谈这件事!
+答案是『不!』
+亲爱的 $PLAYER0,您老来变得衰弱了。即使朋友也不能考虑……
+$PLAYER0,您的智慧曾令我印象深刻。但提议如此不公平的……
+您肯定不会认为这样的提议是公平的吧?$CIVNAME4 的好公民……
+人之常情迫使我强烈拒绝如此厚颜无耻的提议。
+向我——强大的 $AI3——提出如此荒唐的提议,只证明……
+$PLAYER0,我觉得这样的提议无异于荒唐。这是对我,$AI3,的侮辱……
+$PLAYER0,我必须恭敬地彻底拒绝您刚才的提议。我觉得这样的……
+$PLAYER0,您的理智一定离您而去,才会认为我,$AI3,会……
+如果您甚至想到我,$AI3,会考虑……,您的理智一定离您而去了。
 "Absolutely unacceptable. You are obviously here only to waste my time. I strongly suggest that you leave the premises before I have you bodily removed."
 "It angers me greatly, $PLAYER0, that you even thought that I, $AI3 the Great, would even consider such utterly outrageous terms."
 "Are have gone totally insane? Surely only someone whose head is diseased would think to offer the great $AI3 such a ridiculous proposal."
