@@ -1528,86 +1528,86 @@ $CIVADJ6 人民也渴望和平,$PLAYER0!我们欣然接受您的提议!
 我们同意。为了两国人民,愿这和平是持久的……
 强大的 $AI4 同意接受您的和平提议——但只是为了宽恕 $CIVADJ2 人民……
 $CIVNAME5 接受您的和平提议。话说……也许我们应该结盟对付一个……
-"Hmmm. Come to think of it, your tiny civilization has little that we want. So we'll agree to peace. Until you get something worth fighting over."
-"Well, I guess I have no choice at the moment, do I? This is really disappointing."
-"Oh, all right! Have it your way. We agree to stop the hostilities. For now."
-"The $CIVADJ6 people clamor for peace with $CIVNAME1. Personally, I'd rather poke myself in the eye with a pointed stick, but what can you do? The will of the people and all that..."
-"Agreed! You are too merciful, for your own good, $PLAYER0. If I were in your shoes I'd wipe me out without a second thought."
-"You cravenly seek peace just as the real battle is about to begin? Pah - you are not even worth fighting! We agree. Now get out of our territory."
-"Your threats don't bother us a bit, $PLAYER0. However, it just so happens that peace IS in our best interests at this time. Really."
-"The $CIVADJ6 people are eager to sit down and smoke the pipe of peace with their friends, the people of $CIVNAME1! We accept your offer!"
-"We're no fools. $AI4 accepts your offer of peace."
-"It appears that I have no choice but to accept your offer. For the moment."
-"You know, I don't even remember what we were fighting over in the first place! Isn't that amusing? Of course we accept your offer of peace!"
-"Hmmm. I must admit that you do have the upper hand... Oh all right: you shall have your peace."
-"$CIVNAME5 agrees - with great reluctance. Congratulations, $PLAYER0. You have gotten the upper hand, for the moment."
-"I shall not forgive this $PLAYER0, nor forget. But until...another time...we are at peace."
-"The use of arms has been proven inappropriate in this instance. Watch your back, $PLAYER0, but for now our armies shall stand down."
-"Your attempt to dominate the $CIVADJ7 has failed... in some regards. In others it's less incomplete. We shall stay our blades."
-"Yes, in the interest of world peace, we will stand down, $PLAYER0."
-"It would appear that you have the upper hand, $PLAYER0. We will yield."
-"We do not fear your soldiers, $PLAYER0, but we will agree to this proposal of peace."
-"Your snarls frighten and bewilder us, $PLAYER0. We will submit."
-"Agreed! We will call off our raiders once this treaty is finalized."
-"Of course you press us for peace! You would be a fool not to. In either case, we accept."
-"Your soldiers show no mercy, $PLAYER0. We would like to wash our hands of this war. We will yield."
-"We admire the tenacity of the $CIVADJ2 people, $PLAYER0. We will agree to cease fighting if only to delay the inevitable."
-"The $CIVADJ6 people do not fear you or the $CIVADJ2, $PLAYER0; but we do dread wasting any more time in such a fruitless war. We will agree to peace, based on these terms."
-"Peace? It seems I have no other choice, for now."
-"You are so righteous and persistent, $PLAYER0! We will yield."
-"Well, well, well... when did you grow a spine, $PLAYER0? We will accept your terms, but only because you amuse me."
-"Yes, the sheer magnitude of your forces gives us reason to pause and reflect upon the error of our ways. We will yield for now."
-"Despite your meaningless threats, you are correct, we tire of this conflict. *SIGH* What ever happened to the good-old-days when wars were fought with sticks and stones?"
-"Yes. We will stay our hand, if only to allow you more time to contemplate the frail nature of your existence."
-"Ah Hah! I see that you are both bold, and daring, $PLAYER0. We will accept your offer of peace."
-"When two lions have each other by the throat, the hyenas steal away with the meat. We will agree to this truce, $PLAYER0."
-"Groveling seems to suit you better than these half-hearted threats, $PLAYER0. We will accept these terms, if only to allow you some dignity."
-"A peace treaty... does this mean I have to scrap my plans for redecorating your palace?"
-"Yes, you are right; neither of us has accomplished anything by pursuing this war. Let us put aside our differences and embrace peace."
-"Of course we will accept your treaty! We have been more than willing to give peace a chance, but you probably did not hear us crying over the din of your artillery fire."
-"I, the humble $AI4, shall be glad to take your hand in peace. Let us vow to not make war again."
-"My council has decided to accept your gracious offer of peace, $PLAYER0. It is unfortunate that so much blood had to be shed."
-"We accept your offer, but note that your vain attempt to force the people of $CIVNAME5 to carry your yoke has failed. It is wise you decided to choose peace before my brave legions laid waste to your land and people."
-"It just so happens that I, the great $AI4, am willing to accept your generous terms."
-"Your offer is acceptable; let us have peace once more. The lions of $CIVNAME5 will sheath their sharp fangs."
-"Agreed; let us have peace. You are most fortunate, $PLAYER0, that my ministers advised me to accept your terms, for my warriors were having much fun ravaging your pitiful lands."
-"Accepting these terms leaves a bitter taste in my mouth, $PLAYER0."
-"These terms are acceptable, $PLAYER0."
-"With much reluctance your peace offer has been accepted - but only because $AI4 has much more important matters to attend to elsewhere."
-"There is a foul odor to this proposal, $PLAYER0. I have seldom smelled worse in the fish market of Lisbon. However, for the sake of the $CIVADJ6 people I have agreed to the terms."
-"Yes, $PLAYER0, the terms you offer are acceptable."
-"Against all reason, $PLAYER0, I agree to your offer. Lucky for you that there are so many better things for the $CIVADJ7 to do in this wide world than to annihilate your pitiful civilization."
-"A marvelous idea, $PLAYER0! I was just thinking the same thing myself."
-"Certainly, $PLAYER0 - the $CIVADJ7 are a peace-loving people."
-"We accept your offer, but only because the recent heavy rains have caused many of our dikes to overflow and my troops are needed at home. This is not over by a long shot.”
-“I accept the $CIVADJ2 terms, $PLAYER0, but do not mistake assent for weakness.”
-“$CIVNAME5 accepts your terms.”
-“Other threats loom on the horizon, $PLAYER0.  For this reason alone, $CIVNAME5 grants your pitiful empire a stay of execution.”
-"I, the humble $AI4, shall be glad to take your hand in peace. Let us vow to not make war again."
-"I have decided to accept your gracious offer of peace, $PLAYER0. It is unfortunate that so much blood had to be shed."
-"We accept your offer, but your vain attempt to force the people of the $CIVNAME5 to carry your yoke has failed. It is wise you decided to choose peace before my brave legions laid waste to your land and people."
-"It just so happens that I, the great $AI4, am willing to accept your generous terms. You caught me on a good day, $PLAYER0. Don’t make a habit of it."
-"Your offer is acceptable; let us give peace a chance.  The jaguars of the $CIVNAME5 will lay their javelins down."
-"Agreed; let us give peace a change. You are most fortunate, $PLAYER0, that my priests advised me to accept your terms, for my warriors were having much fun ravaging your pitiful lands and enslaving your youth."
+嗯。想一想,您那渺小的文明没什么我们想要的。所以……
+好,我猜我此时别无选择,不是吗?这真是令人失望。
+哦,好吧!随您的便。我们同意停火。暂时。
+$CIVADJ6 人民吵着要与 $CIVNAME1 议和。就个人而言,我更愿戳您的……
+同意!您太仁慈了,对自己不利,$PLAYER0。如果我是您,我会……
+真正的战斗即将开始时您怯懦地寻求和平?呸——您真是……
+$PLAYER0,您的威胁一点也不让我们困扰。然而,正好……
+$CIVADJ6 人民热切希望坐下来与 $CIVNAME1 抽和平烟斗。
+我们不是傻瓜。$AI4 接受您的和平提议。
+看来我别无选择,只能接受您的提议。暂时。
+您知道吗,我甚至不记得我们最初为何而战!……
+嗯。我必须承认您确实占了上风……哦,好吧:您会……
+$CIVNAME5 同意——极其不情愿地。恭喜,$PLAYER0。您已经……
+我不会原谅这位 $PLAYER0,也不会忘记。但直到……改天……我们……
+已证明使用武力在此情境下并不适当。$PLAYER0,小心您的背后。
+您主宰 $CIVADJ7 的企图失败了……在某些方面。在其他方面……
+是的,为了世界和平,我们将停战,$PLAYER0。
+$PLAYER0,看来您占了上风。我们将屈服。
+$PLAYER0,我们不怕您的士兵,但我们将同意这项和平提议。
+$PLAYER0,您的咆哮让我们惊惧困惑。我们将屈服。
+同意!本条约一经敲定,我们就召回袭击者。
+您当然催我们议和!您不这么干才是傻瓜。无论如何,我们……
+$PLAYER0,您的士兵毫不留情。我们想洗清这场冲突……
+$PLAYER0,我们钦佩 $CIVADJ2 人民的坚韧。我们将同意停火……
+$PLAYER0,$CIVADJ6 人民不怕您,也不怕 $CIVADJ2;但我们确实害怕……
+和平?看来我此时别无选择。
+$PLAYER0,您如此正义而执着!我们将屈服。
+哎呀呀……您什么时候长出骨气的,$PLAYER0?我们将接受您的条件……
+是的,您部队的庞大规模让我们有理由停下来反思……
+尽管您的威胁毫无意义,您是对的,我们厌倦了这冲突。*叹气*
+是的。我们将克制自己,只是为了给您更多时间思考……
+啊哈!看来您既大胆又鲁莽,$PLAYER0。我们将接受您的条件。
+当两只狮子相互咬住喉咙时,鬣狗偷走了所有肉。
+$PLAYER0,这种半心半意的威胁,卑躬屈膝对您更合适。我们……
+和平条约……这是不是意味着我必须取消重新装修您城市的计划……
+是的,您是对的;我们双方都没通过这场战争取得任何东西。
+我们当然会接受您的条约!我们一直比谁都愿意给予和平……
+我,谦卑的 $AI4,很高兴接受您伸出的和平之手。让我们立誓不再……
+$PLAYER0,我的议会已决定接受您宽厚的和平提议。可惜……
+我们接受您的提议,但请注意,您那迫使 $CIVNAME5 人民……
+正好,伟大的 $AI4,愿意接受您宽厚的条约。
+您的提议可以接受;让我们重享和平。$CIVNAME5 的狮子们将……
+同意;让我们议和。$PLAYER0,我的部长们建议我……您真走运。
+接受这些条件让我嘴里发苦,$PLAYER0。
+这些条件可以接受,$PLAYER0。
+极其不情愿地,您的和平提议已被接受——但只是因为 $AI4……
+$PLAYER0,这个提议有股恶臭。我很少闻到更糟的……
+是的,$PLAYER0,您提议的条件可以接受。
+$PLAYER0,违背一切理智,我同意您的提议。您运气好,因为……
+极妙的主意,$PLAYER0!我刚才自己也正这么想。
+当然,$PLAYER0——$CIVADJ7 是爱好和平的民族。
+我们接受您的提议,但只是因为最近的暴雨已造成许多……
+我接受 $CIVADJ2 的条件,$PLAYER0,但别把同意当作软弱。
+$CIVNAME5 接受您的条件。
+其他威胁在地平线上隐约显现,$PLAYER0。仅为此,$CIVNAME5……
+我,谦卑的 $AI4,很高兴接受您伸出的和平之手。让我们立誓不再……
+$PLAYER0,我已决定接受您宽厚的和平提议。可惜……
+我们接受您的提议,但您那迫使 $CIVNAME5 人民的企图……
+正好,伟大的 $AI4,愿意接受您宽厚的条约。
+您的提议可以接受;让我们给和平一次机会。$CIVNAME5 的美洲豹……
+同意;让我们给和平一次机会。$PLAYER0,我的祭司们建议我……您真走运。
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ)
-; $CIVNOUN3 = player's people (NOUN)
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNOUN3 = 玩家的人民(名词)
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #AINOPEACETREATYTHREAT
 #civ 1
 #power 1
 #mood 0
 #random 1
-"You cannot intimidate the people of $CIVNAME5 so easily, $PLAYER0. We await your attack."
-"We ignore your hollow threats."
-"Come and get some!"
-"$CIVNAME5 will not be intimidated, $PLAYER0."
-"You persist in underestimating us, $PLAYER0! The $CIVNOUN3 will suffer for your foolishness!"
+$PLAYER0,您不能这么轻易就吓住 $CIVNAME5 人民。我们等候您的……
+我们无视您空洞的威胁。
+有种就放马过来!
+$CIVNAME5 不会被吓倒,$PLAYER0。
+$PLAYER0,您一直低估我们!$CIVNOUN3 将为您的傲慢付出代价……
 "Bring it on, baby! Bring it on!"
 "Mighty $CIVNAME5 has defeated stronger enemies than $CIVNAME1. We ignore your hollow threats."
 "Not a chance. Come on and die."
