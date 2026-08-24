@@ -3378,49 +3378,49 @@ $PLAYER0,如果您能再多慷慨一点,我想我们会达成交易。
 我们差不多了,但要让我同意这笔交易,您必须再多出一点。
 我们确实很接近达成交易,但您必须先提高您的出价。
 接受这提议将是一种侮辱。请讲理,否则走开!
-"Do not anger me further, $PLAYER0. Up the ante or else..."
-"I am happy to see that we are close to agreeing, $PLAYER0. Be only a bit more generous and the deal will be done."
-"Sweeten up your offer slightly, $PLAYER0, and we shall then be able to have our ministers take care of the minor details."
-"It is obvious that we are very close to an agreement. A bit more generosity on your part will seal it."
-"$PLAYER0, surely you can spare a bit more? We are so close to agreeing..."
-"It is senseless to try to bargain with a thief! Sweeten up your offer a bit, $PLAYER0, or I will depart in anger."
-"Tell me, $PLAYER0 - why do the $CIVADJ2 people tolerate a thief as their leader? Sweeten the deal a bit and perhaps this will not end up being a total waste of my time."
-"Not yet, $PLAYER0 - but almost, my friend. If you could find it in your heart to be just a bit more generous..."
-"Throw in just a little more, $PLAYER0, my friend, and I think we will come to an agreement."
-"We are so very close to an agreement, $PLAYER0. Surely you can spare just a bit more, yes?"
-"Very close - very, but not quite. Offer a bit more and we can wrap this up."
-"SO close. If you can offer only a bit more, $PLAYER0, I believe we will have an agreement."
-"I do not anger easily, $PLAYER0, but this is becoming a chore. Be a bit more generous - or be on your way."
-“Quite underhanded to try to skimp on a friend, don’t you think, $PLAYER0? You’ll need to sweeten the pot a little if you want your offer to be acceptable
-“Being a friend, surely you can offer a little more?”
-“Surely you can offer a little more, $PLAYER0?”
-“Not yet. You will need to dig a little deeper if you want me to approve this exchange.”
-“Do NOT try to cheat me, $PLAYER0! You’ll need to give a little more if you want your offer to be acceptable.”
-“It is becoming apparent that $CIVNAME1 should also be known for its miserliness. If you cannot come up with a little more, $PLAYER0, then you cannot expect me to find this agreeable.”
-“I’ll need a little bit more, my friend, before I can be happy with this deal. What else can you spare, $PLAYER0?”
-“We are almost there, $PLAYER0. Perhaps just a smidgen more?”
-“Surely $CIVNAME1 can be just a wee bit more generous?”
-“Almost. Just another small pinch of your generosity and we’ll can put a wrap on this.”
-“You begin to anger me, $PLAYER0, I know that you can spare just a wee bit more.”
-“Loosen your purse-string just a bit more, $PLAYER0, and let’s end this bickering.”
-“That offer tempts me sorely, but I fear I must decline.”
-“Alas, I cannot accept.  I hope you will join me nonetheless for the afternoon chariot races.”
-“I would rest much easier in my grand palace if you were to sweeten the deal a bit more, $PLAYER0.”
-“No, but we’re nearly there.”
-“I am ashamed to say that I am tempted by your craven haggling, $PLAYER0.  But not quite tempted enough to give in.”
-“I expected any offer from a barbarian such as yourself to be simply outrageous, but this offer is perhaps less so.  Perhaps if you threw in something more as a consolation for the bother you have caused me, I might be tempted to give way.”
-“We are very close to striking a deal, $PLAYER0, my friend.  Perhaps the $CIVADJ2 people can be just a BIT more generous; after all you are in the presence of royalty.”
-“If you can be just a bit more generous, $PLAYER0, I think we will have a deal we can both live with.”
-“We are almost there, but for me to agree to this you must offer up a bit more.”
-“We are close to a deal, $PLAYER0, but you must first increase your offer. I cannot look at my own reflection in the waters of Lake Titicaca unless you offer more. The shame would be too great.”
-“It would be an insult to accept this offer.  Be reasonable or leave my mountains!”
-“Do not anger me further, $PLAYER0.  Up the ante or else you shall know why they call me the Earth Shaker.”
-“I’m delighted that we are close to a deal, $PLAYER0.  But a bit more generosity will suit you better.”
-“Sweeten the tea slightly, $PLAYER0, and then our priests can take care of the details.”
-“It is obvious that we are very close to an agreement.  A bit more generosity on your part, and the jaguar will rest in his cage.”
-“$PLAYER0, surely you can spare a bit more? We are so close to agreeing...”
-“It is senseless to try to bargain with a thief!  Sweeten your offer, $PLAYER0, or the jaguar will leap from his cage.”
-“Tell me, $PLAYER0 – why do the $CIVADJ2 people tolerate a thief as their leader?  Sweeten the deal a bit and perhaps our time will have been well spent.”
+$PLAYER0,不要再激怒我。提高赌注,否则……
+$PLAYER0,我很高兴看到我们接近达成协议。再慷慨一点……
+$PLAYER0,稍微使您的提议更甜一点,然后我们就能达成交易。
+显然我们非常接近达成协议。您这边再多一点慷慨……
+$PLAYER0,您肯定能多出一点吧?我们这么接近达成……
+试图与贼讨价还价毫无意义!$PLAYER0,稍微使您的提议更甜一点……
+$PLAYER0,告诉我——为何 $CIVADJ2 人民容忍一位贼作为他们的领袖?
+$PLAYER0,还没呢——但差不多了,我的朋友。如果您能出于善意……
+$PLAYER0,我朋友,再多投入一点,我想我们就能达成……
+$PLAYER0,我们如此接近达成协议。您肯定能多出一点……
+非常接近——非常,但不完全。再多出一点,我们可以收尾。
+如此接近。$PLAYER0,如果您能再多出一点,我想我们会达成……
+$PLAYER0,我不太容易动怒,但这正在变得乏味。再慷慨一点……
+试图对一个朋友克扣实在不光彩,您不觉得吗,$PLAYER0?您……
+作为朋友,您肯定能再多出一点吧?
+您肯定能再多出一点,$PLAYER0?
+还没。您若想让我批准这笔交易,您需要再深入一点。
+不要试图欺骗我,$PLAYER0!如果您想让这笔交易达成,您得多给一点。
+越来越明显,$CIVNAME1 也应以吝啬闻名……
+我朋友,在我对这笔交易满意之前,我需要再多一点……
+$PLAYER0,我们差不多了。也许再来一点点?
+$CIVNAME1 肯定能再多慷慨一点点?
+差不多了。再多一点点慷慨,我们就能收尾。
+$PLAYER0,您开始激怒我了,我知道您能多挤出一点点。
+$PLAYER0,再松一点您的钱包,让我们结束这场口角。
+那提议很让我心动,但恐怕我必须拒绝。
+唉,我无法接受。我希望无论如何您能与我共度午后时光。
+如果您能稍微使这笔交易更甜一点,我就能在我的宏伟宫殿……
+不,但我们快达成了。
+$PLAYER0,我羞于承认,您的卑怯讨价让我动心。但不……
+我本期待您这样的野蛮人的任何提议都将是极其荒唐的……
+$PLAYER0,我们非常接近达成交易,我的朋友。也许 $CIVADJ2……
+$PLAYER0,如果您能再多慷慨一点,我想我们会达成……
+我们差不多了,但要让我同意,您必须再多出一点。
+$PLAYER0,我们接近达成交易,但您必须先提高出价。我……
+接受这提议将是一种侮辱。请讲理,否则离开我的……
+$PLAYER0,不要再激怒我。提高赌注,否则您会知道他们为什么……
+$PLAYER0,我很高兴我们接近达成交易。但再多一点慷慨……
+$PLAYER0,稍微使茶更甜一点,然后我们的祭司就能处理……
+显然我们非常接近达成协议。您这边再多一点慷慨……
+$PLAYER0,您肯定能多出一点吧?我们这么接近达成……
+试图与贼讨价还价毫无意义!$PLAYER0,使您的提议更甜一点……
+$PLAYER0,告诉我——为何 $CIVADJ2 人民容忍一位贼作为他们的领袖?
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
