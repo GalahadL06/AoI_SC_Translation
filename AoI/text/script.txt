@@ -2701,303 +2701,303 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 
 
 #SCIENCEADVICETECH45
-Bigger guns, sir, for our battleships...if we only knew the secrets of {Pre-Dreadnoughts IV}.
+长官,我们的战列舰需要更大的炮……如果只知道{前无畏舰 IV}的秘密……
 
 
 #SCIENCEADVICETECH46
-Let's research {Airships}. It would enable us to conduct aerial scouting missions!
+让我们研究{飞艇}。这将使我们能够进行空中侦察任务！
 
 
 #SCIENCEADVICETECH47
-Our Admirals would be very excited to know the secrets of {Destroyers III}. They say that huge advances have been made with torpedo technology.
+我们的海军上将会很兴奋地了解{驱逐舰 III}的秘密。他们说……
 
 
 #SCIENCEADVICETECH48
-The {Colonial Admin IV} tech would allow for us to build a Colonial Military Academy overseas...that means veteran ground units in the colonies!
+{殖民行政 IV}科技将允许我们在海外建造殖民军事学院……
 
 
 #SCIENCEADVICETECH49
-There's this really, really complicated Theory of something-or-another that is available with {Adv Physics}. Maybe we should look into it?
+有一种非常非常复杂的某某理论,只要研究……即可获得……
 
 
 #SCIENCEADVICETECH50
-Rumor has it that there's a beastly new tpye of battleship called a Dreadnought. Maybe we should research {Dreadnoughts I} and see what all the fuss is about?
+有传言说,有一种名为无畏舰的凶猛新型战列舰。也许我们……
 
 
 #SCIENCEADVICETECH51
-If we discovered the {Behavioral Sciences} tech, we could build a cool wonder: Classical Conditioning.
+如果我们发现{行为科学}科技,我们可以建造一个酷炫的奇观:古典……
 
 
 #SCIENCEADVICETECH52
-We could negotiate entangling military alliances with other nations if we learned the nuances of {Industrialization II}.
+如果我们学习……的细微差别,我们就能与其他国家谈判纠结的军事同盟……
 
 
 #SCIENCEADVICETECH53
-Our merchant marine fleet would be estatic if we learned the secrets of {Armored Cruisers III}. We could have some really buff escort vessels.
+如果我们学习{装甲巡洋舰 III}的秘密,我们的商船队将欣喜若狂……
 
 
 #SCIENCEADVICETECH54
-Our geologists are clamoring for us to research {Precious Metals & Stones}. We could build some cool mining improvements. What do you think?
+我们的地质学家强烈要求我们研究{贵金属与宝石}。我们可以建造……
 
 
 #SCIENCEADVICETECH55
-Our cavalrymen insist that we learn {Mountain Guns II}. It would give them some pretty decent mobile artillery units...
+我们的骑兵坚持要我们学习{山地炮 II}。这将给他们一些非常体面……
 
 
 #SCIENCEADVICETECH56
-{Motorized Transportation} would enable us to build a [Motor Carraige Co.] Sounds pretty exotic to me...
+{机动运输}将使我们能够建造[汽车公司]。听起来很……
 
 
 #SCIENCEADVICETECH57
-More torpedo tubes on our destroyer boats? Yup, it's possible if we discovered the {Destroyers IV} tech.
+我们的驱逐舰上需要更多鱼雷发射管？是的,只要我们发现{驱逐舰 IV}……
 
 
 #SCIENCEADVICETECH58
-If we discovered {Adv Biology}, we could build the Gentics great wonder. How 'bout it?
+如果我们发现{先进生物学},我们就可以建造遗传学大型奇观。如何？
 
 
 #SCIENCEADVICETECH59
-Let's corner the world market with out agricultural resources and research {Intl Markets}.
+让我们用农业资源垄断世界市场,研究{国际市场}。
 
 
 #SCIENCEADVICETECH60
-Imagine for a minute, sir, that we could sink [big] ships without being seen. It's possible, you know, if we knew {Submarines II}.
+长官,想象一下,我们可以神不知鬼不觉地击沉[大型]船只。这是可能的……
 
 
 #SCIENCEADVICETECH61
-You know, we could build schools in our colonies if we knew the secrets of {Colonial Admin V}.
+您知道吗,只要我们知道{殖民行政 V}的秘密,就能在我们的殖民地建造学校……
 
 
 #SCIENCEADVICETECH62
-{Adv Airships} would enable us to drop fairly large bomb payloads on our enemies. Sounds cool, eh?
+{先进飞艇}将使我们能够向敌人投下相当大的炸弹载荷。听起来……
 
 
 #SCIENCEADVICETECH63
-Rumor has it that there's a brand new, bad-ass type of battleship design being contemplated among naval circles. Perhaps we should consider it as well and discover the secrets of {Dreadnoughts II}.
+有传言说,正在考虑一种全新、彪悍的战列舰设计……
 
 
 #SCIENCEADVICETECH64
-Our people want to preserve our history and clamor for Museums. They suggest we discover the {Conservationism} tech.
+我们的人民希望保存我们的历史,并呼吁博物馆。他们建议我们发现……
 
 
 #SCIENCEADVICETECH65
-There's a new ship being constructed that combines the speed of a cruiser and the guns of a battleship. Let's research {Battlecruisers I} and find out.
+有一艘新型舰艇正在建造,结合了巡洋舰的速度和战列舰的火炮……
 
 
 #SCIENCEADVICETECH66
-What better way to anihilate our enemies than with automatic weapons? We should discover {Machine Guns I} and start kicking some real ass.
+还有什么比用自动武器消灭敌人更好的方式？我们应该发现……
 
 
 #SCIENCEADVICETECH67
-We could greatly improve the seaworthiness of our destroyers if only we knew the nuances of {Destroyers V}.
+如果我们了解……的细微差别,我们可以大大改善驱逐舰的适航性……
 
 
 #SCIENCEADVICETECH68
-We could blast the snot out of our enemies if we knew the secrets of {Field Guns II}. How 'bout it?
+如果我们知道{野战炮 II}的秘密,我们就能把敌人炸得粉碎。如何……
 
 
 #SCIENCEADVICETECH69
-New advances are being made in submarine warfare. Our Admirals think it would be a good idea to learn the secrets of {Submarines III}.
+潜艇战取得新进展。我们的海军上将它是个不错的主意……
 
 
 #SCIENCEADVICETECH70
-Ha! Let's appease our Generals, sir, and consider researching {Howitzers II}.
+哈！让我们取悦我们的将军们,长官,并考虑研究{榴弹炮 II}。
 
 
 #SCIENCEADVICETECH71
-There's some that say that the aeroplane will revolutionize warfare (others are utterly dismiisve though). Perhaps we should look into {Biplane Fighters I}?
+有些人说飞机会彻底改变战争(其他人完全不同意)……
 
 
 #SCIENCEADVICETECH72
-Let's research {Colonial Admin VI}; if we did, we could build Intl Customs Ports in our colonial coastal cities.
+让我们研究{殖民行政 VI};如果我们这么做,就能在我们的殖民地……建造国际海关港……
 
 
 #SCIENCEADVICETECH73
-We could build some [real sweet] cruisers with some big-ass guns if we knew the secrets of {Battlecruisers II}. What say you, mate?
+只要我们知道{……}的秘密,我们就能建造一些[真正棒的]装有大炮的巡洋舰……
 
 
 #SCIENCEADVICETECH74
-They say that Antarctica is the planet's final frontier. Let's research {Polar Exploration} and win the race to the South Pole!
+他们说南极洲是这个星球的最后疆域。让我们研究{极地探索}……
 
 
 #SCIENCEADVICETECH75
-Our naval architects are saying that we could build even bigger and better battleships if only we knew the secrets of {Dreadnoughts III}.
+我们的海军建筑师说,只要我们了解……,我们就能建造更大更好的战列舰……
 
 
 #SCIENCEADVICETECH76
-There's a new field of science called {Biochemistry}. They say it allows for a great wonder called Vitamines. Sounds exotic... 
+有一种新科学领域叫做{生物化学}。他们说它能带来伟大的奇观……
 
 
 #SCIENCEADVICETECH77
-We could build some pretty kick-ass infantry units if we learned {The Great War} tech. We should bee-line for this one!
+如果我们学习{大战}科技,我们可以建造一些非常酷的步兵单位。我们……
 
 
 #SCIENCEADVICETECH78
-They say that there's a new breed of aeroplane being manufactured, one that delivers heavier bomb payloads. Perhaps we should research {Biplane Bombers I}.
+他们说有一种新型飞机正在制造,可以投放重型……
 
 
 #SCIENCEADVICETECH79
-We could build an Oil Company if we researched {Industrialization III}.
+如果我们研究{工业化 III},我们可以建造一家石油公司。
 
 
 #SCIENCEADVICETECH80
-The {Aerial Combat} advance would allow for us to build the Army Air Corps...we could have veteran air units!
+{空战}进步将允许我们建造陆军航空兵……我们可以拥有……
 
 
 #SCIENCEADVICETECH81
-We could lock up all of the derelicts in our overseas possessions in Colonial Prisons if we knew the secrets of {Colonial Admin VII}.
+只要我们研究……,就能将海外属地的所有流浪汉关进殖民监狱……
 
 
 #SCIENCEADVICETECH82
-I can hear it now, sir. Rat-tat-tat-tat-tat-tat!!! The sweet sound of death! Available with {Machine Guns II}. Let's get us some of that!
+我能想象到,长官。哒哒哒哒哒哒哒！死亡的甜美声音！通过……
 
 
 #SCIENCEADVICETECH83
-We could really add some more punch to our ground troops if we discovered {Howitzers III}.
+如果我们发现{榴弹炮 III},我们真的能为地面部队增加更多火力。
 
 
 #SCIENCEADVICETECH84
-Remarkably, our Admirals hint at even bigger, faster, and meaner battleships...maybe we should look into {Super Dreadnoughts I}.
+令人惊讶的是,我们的海军上将暗示有更大、更快、更凶狠的战列舰……也许……
 
 
 #SCIENCEADVICETECH85
-We could put armor plates on our automobiles and build armored cars if we knew {Adv Motorized Transportation}.
+如果我们知道{先进机动运输},我们可以为汽车装上装甲板并建造装甲车……
 
 
 #SCIENCEADVICETECH86
-Our Admirals think that a new breed of submarine might be able to sink battleships. They think that {Submarines IV} might allow for us to do this.
+我们的海军上将认为新型潜艇可能能够击沉战列舰。他们……
 
 
 #SCIENCEADVICETECH87
-{Colonial Admin VIII} would allow for us to build Colonial Universities in our overseas possessions.
+{殖民行政 VIII}将允许我们在海外属地建造殖民大学……
 
 #SCIENCEADVICETECH88
-There is a new concept akin to "ironclad landships" called {Landships I}. Sounds intriguing. Let's find out!
-
+#SCIENCEADVICETECH88
+有一种类似于「铁甲陆地战舰」的新概念叫做{陆地战舰 I}。听起来……
 
 #SCIENCEADVICETECH89
-Our generals would surely approve of us researching {Field Guns III}. They say we need more fire support for the infantry.
-
+#SCIENCEADVICETECH89
+我们的将军肯定会赞同我们研究{野战炮 III}。他们说我们需要更多……
 
 #SCIENCEADVICETECH90
-As if our super cruisers could get any more "super", the Naval Board suggests we further devlop this line of ship and research {Battlecruisers III}.
-
+#SCIENCEADVICETECH90
+好像我们的超级巡洋舰还能更「超级」,海军部建议我们进一步……
 
 #SCIENCEADVICETECH91
-Ahh...we could really pulverize our enemies if we researched {Siege Guns}.
-
+#SCIENCEADVICETECH91
+啊……如果我们研究{攻城炮},我们真的可以把敌人碾成齑粉。
 
 #SCIENCEADVICETECH92
-We need to stay on the cutting edge of aviation technology. I suggest that we do just that and research {Biplane Fighters II}.
-
+#SCIENCEADVICETECH92
+我们需要保持航空技术的最前沿。我建议我们研究……
 
 #SCIENCEADVICETECH93
-{Colonial Admin IX} would enable us to build a Colonial Postal Service in the colonies. This would make our colonists pretty happy.
-
+#SCIENCEADVICETECH93
+{殖民行政 IX}将使我们能够在殖民地建造殖民邮政服务……
 
 #SCIENCEADVICETECH94
-We could really enhance our air defense tactics if we discovered  {Adv Aerial Combat}. Word has it that there's a gun that can shoot aeroplanes from the sky!
-
+#SCIENCEADVICETECH94
+如果我们发现{先进空战},我们真的可以增强我们的防空战术。值得……
 
 #SCIENCEADVICETECH95
-We could really improve our commerce raiding and escort fleets if we researched {Light Cruisers II}.
-
+#SCIENCEADVICETECH95
+如果我们研究{轻巡洋舰……},我们真的可以改进商业袭扰和护航舰队……
 
 #SCIENCEADVICETECH96
-Maybe we should consider {Destroyers VI}. Our Admirals think our fleets could use the close-in support and maneuverability that these ships offer.
-
+#SCIENCEADVICETECH96
+也许我们应该考虑{驱逐舰 VI}。我们的海军上将认为我们的舰队可以使用近距离……
 
 #SCIENCEADVICETECH97
-Wow! Bombs from above?! They say it's true but only if we knew {Biplane Bombers II}.
-
+#SCIENCEADVICETECH97
+哇！从上方投弹？！他们说这是真的,但前提是我们了解{双翼轰炸机 II}。
 
 #SCIENCEADVICETECH98
-We could build better fighter aeroplanes, sir, if we researched (Biplane Fighters III}. What do you say?
-
+#SCIENCEADVICETECH98
+如果我们研究(双翼战斗机 III},我们可以建造更好的战斗机,长官。什么……
 
 #SCIENCEADVICETECH99
-For as crazy as it may seem, these battleships just keep getting bigger and faster. We should keep pace and research {Super Dreadnoughts II}.
-
+#SCIENCEADVICETECH99
+尽管听起来很疯狂,这些战列舰确实越来越大、越来越快。我们应该……
 
 #SCIENCEADVICETECH100
-There's an insidious new weapon called Mustard Gas. Let's research {Adv Chemical Engineering} and find out what all of the fuss is about.
-
+#SCIENCEADVICETECH100
+有一种阴险的新武器叫做芥子气。让我们研究{先进化学工程}……
 
 #SCIENCEADVICETECH101
-Better suspension systems and improved engines would be possible if we knew {Landships II}.
-
+#SCIENCEADVICETECH101
+如果我们了解{陆地战舰 II}……,更好的悬挂系统和改进的发动机将成为可能
 
 #SCIENCEADVICETECH102
-We should consider {Biplane Fighters IV}, sir, since it would let us build stronger and more powerful fighter planes.
-
+#SCIENCEADVICETECH102
+我们应该考虑{双翼战斗机 IV},长官,因为它能让我们建造更强更……
 
 #SCIENCEADVICETECH103
-Big advances have been made in the field of automatic weaponry. Let's stay up to date and discover the {Machine Guns III} technology.
-
+#SCIENCEADVICETECH103
+自动武器领域取得了重大进展。让我们保持最新并研究……
 
 #SCIENCEADVICETECH104
-What?! Bigger and even more powerful battleships?! So say the Admirals - they are calling for us to discover {Super Dreadnoughts III}. 
-
+#SCIENCEADVICETECH104
+什么？！更大更强的战列舰？！海军上将们这么说——他们称之为……
 
 #SCIENCEADVICETECH105
-They say that big-time advances are being made in sub-surface naval warfare. Maybe we should follow the trend and research {Submarines V}.
-
+#SCIENCEADVICETECH105
+他们说水下海战取得了重大进展。也许我们应该……
 
 #SCIENCEADVICETECH106
-Ooo! The Air Ministry is clamoring for us to discover {Biplane Fighters V}. We could rule the skies!!
-
+#SCIENCEADVICETECH106
+噢！空军部强烈要求我们发现{双翼战斗机 V}。我们可以统治……
 
 #SCIENCEADVICETECH107
-Improved airframes and more powerful engines for our bombers is possible if we discovered {Biplane Bombers III}.
-
+#SCIENCEADVICETECH107
+如果我们发现{……},就可以为我们的轰炸机改进机身框架和更强大的发动机。
 
 #SCIENCEADVICETECH108
-Our engineers wish to develop a finely tuned aeroplane engine that can travel much farther distances. Maybe we could cross oceans if we leanred {Long-Range Flight}.
-
+#SCIENCEADVICETECH108
+我们的工程师希望开发一种精细调校的飞机发动机,可以飞得更远……
 
 #SCIENCEADVICETECH109
-Cruiser? Battlehsip? What the hell's the difference?! Let's find out and research {Battlecruisers IV}.
-
+#SCIENCEADVICETECH109
+巡洋舰？战列舰？到底有什么区别？！让我们找出答案并研究{战巡}……
 
 #SCIENCEADVICETECH110
-Our engineers believe that we could break the "trench stalemate" if we researched {Landships III}.
-
+#SCIENCEADVICETECH110
+我们的工程师认为,只要我们研究{陆地战舰……},我们就能打破「堑壕僵局」……
 
 #SCIENCEADVICETECH111
-Well, our Air Corps officials think we should discover {Biplane Bombers IV}.
-
+#SCIENCEADVICETECH111
+我们的航空兵官员认为我们应该发现{双翼轰炸机 IV}。
 
 #SCIENCEADVICETECH112
-Our Admirals are pining for us to discover the secrets of {Adv Naval Warfare}. They say we can usher in an era of naval aviation.
-
+#SCIENCEADVICETECH112
+我们的海军上将渴望我们发现{先进海战}的秘密。他们说我们……
 
 #SCIENCEADVICETECH113
-Faster and more powerful destroyers are being built. Perhaps we could research {Destroyers VII} and find out what we're missing.
-
+#SCIENCEADVICETECH113
+更快更强大的驱逐舰正在建造中。也许我们可以研究{驱逐舰……}……
 
 #SCIENCEADVICETECH114
-If we discovered {Light Cruisers III}, we could outclass our enemies' merchant marine fleet. What say you?
-
+#SCIENCEADVICETECH114
+如果我们发现{轻巡洋舰 III},我们就可以超越敌人的商船队……
 
 #SCIENCEADVICETECH115
-We could become part of a global community if we discovered the {Intl Diplomacy} advance.
-
+#SCIENCEADVICETECH115
+如果我们发现{国际外交}进步,我们就能成为全球共同体的一员。
 
 #SCIENCEADVICETECH116
-The Naval Board recommends that we look into {Torpedo Bombers I} since it could supplement of fleets.
-
+#SCIENCEADVICETECH116
+海军部建议我们研究{鱼雷轰炸机 I},因为它可以补充……
 
 #SCIENCEADVICETECH117
-Naval proponents have suggested that we find out about {Submarines VI}. They claim that it is the pinnacle of sub-surface naval warfare. 
-
+#SCIENCEADVICETECH117
+海军支持者建议我们了解{潜艇 VI}。他们声称它……
 
 #SCIENCEADVICETECH118
-Yes, the lines have begun to blur a little but our Admirals assure us that we could be really bad-ass on the open water if we discovered {Battlecruisers V}.
-
+#SCIENCEADVICETECH118
+是的,界限开始模糊,但我们的海军上将向我们保证我们可以……
 
 #SCIENCEADVICETECH119
-The {Industrialization IV} tech would allow for us to treat Diabtetes.
-
+#SCIENCEADVICETECH119
+{工业化 IV}科技将允许我们治疗糖尿病。
 
 #SCIENCEADVICETECH120
 We could build state of the art fighter aeroplanes if we only knew the secrets of {Biplane Fighters VI}. How 'bout it?
