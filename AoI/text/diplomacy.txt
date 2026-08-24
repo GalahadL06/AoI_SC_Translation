@@ -949,156 +949,156 @@ $PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现————这并非总是与野蛮人愉快的
 "We will have peace when $CIVNAME1 is conquered. End of discussion."
 "It's more fun to fight you than it is to talk with you. Go away."
 
-; $PLAYER0 = 玩家的名称
-; $CIVNAME1 = 玩家的文明
-; $CIVADJ2 = 玩家的人民(形容词)
-; $CIVNOUN5 = 玩家的人民(名词)
-; $CIVNAME3 = AI 的文明
-; $CIVADJ4 = AI 的人民(形容词)
-; $CIVNOUN6 = AI 的人民(名词)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNOUN5 = player's people (NOUN)
+; $CIVNAME3 = AI's civ
+; $CIVADJ4 = AI's people (ADJ)
+; $CIVNOUN6 = AI's people (NOUN)
 #AINOCOUNTERPEACE
 #civ 0
 #power 0
 #mood 1
 #random 12
-「遗憾地,我们看不出如何能达成交易……」
-「抱歉,$PLAYER0,但我认为不可能进行这样的交易。」
-「我们遗憾不能与我们的朋友 $CIVNAME1 进行这样的交易。」
-「$CIVNAME3 此时不能进行任何这样的交易。」
-「遗憾地,我们看不出如何能达成交易……」
-「$CIVADJ4 人民此时不能接受任何这样的交易。抱歉。」
-「抱歉,但我看不出任何这样的交易如何对 $CIVADJ4 公民公平。」
-「不幸的是,我觉得不可能进行这样的交易。」
-「恐怕这不可行。遗憾。」
-「遗憾地,我们看不出如何能达成交易……」
-「我认为这行不通。」
-「我看不出如何能做到。请向 $CIVADJ2 人民转达我的遗憾。」
-「遗憾地,我们看不出如何能达成交易……」
-「$CIVNAME3 此时不能进行任何这样的交易。」
-「$CIVNOUN6 此时不能接受任何这样的交易。」
-「做不到。」
-「不幸的是,我觉得不可能进行这样的交易。」
-「我无法满足您的要求。抱歉。」
-「遗憾地,我们看不出如何能达成交易……」
-「我认为任何这样的交易都不可能。」
-「做不到。」
-「我认为这不可能,$PLAYER0。」
-「$PLAYER0,我们不认为任何这样的交易是可能的。」
-「$CIVNOUN6 对这样的交易没有兴趣。」
-「遗憾地,我们看不出如何能达成交易……」
-「我不会这样做。在这个节骨眼上不会明智!」
-「$CIVNAME3 此时不能进行任何这样的交易。」
-「$CIVNOUN6 对这样的交易没有兴趣。」
-「您在开玩笑吧?那根本不会发生!」
-「$PLAYER0,$CIVNAME3 不希望参与任何这样的交易。」
-「别让我笑了!做不到。」
-「做不到。」
-「做不到。」
-「算了吧。不会发生的。」
-「没门。放弃吧。」
-「没机会。一点也没有。」
+"Regrettably, we don't see how a deal could be worked out..."
+"I'm sorry, $PLAYER0, but I don't think any such trade is possible."
+"We regret that we cannot make such a trade with our friend, $CIVNAME1."
+"$CIVNAME3 cannot make any such deal at this time."
+"Regrettably, we don't see how a deal could be worked out..."
+"The $CIVADJ4 people cannot entertain any such trade at this time. I'm sorry."
+"I'm sorry, but I don't see how any such trade could be fair to the $CIVADJ4 citizens."
+"Unfortunately, I don't see that any such deal is possible."
+"I'm afraid that is unfeasible. Regrettably."
+"Regrettably, we don't see how a deal could be worked out..."
+"I don't think that will work."
+"I don't see how that could be done. Please convey my regrets to the $CIVADJ2 people."
+"Regrettably, we don't see how a deal could be worked out..."
+"$CIVNAME3 cannot make any such deal at this time."
+"The $CIVNOUN6 cannot entertain any such trade at this time."
+"It can't be done."
+"Unfortunately, I don't see that any such deal is possible."
+"I am unable to comply with your request. Sorry."
+"Regrettably, we don't see how a deal could be worked out..."
+"I don't think any such deal is possible."
+"It can't be done."
+"I don't think that is possible, $PLAYER0."
+"$PLAYER0, we don't think any such deal is possible."
+"The $CIVNOUN6 have no interest in such a trade."
+"Regrettably, we don't see how a deal could be worked out..."
+"I'll not do it. Wouldn't be prudent - at this juncture!"
+"$CIVNAME3 cannot make any such deal at this time."
+"The $CIVNOUN6 have no interest in such a trade."
+"Are you kidding? That is just not going to happen!"
+"$PLAYER0, $CIVNAME3 has no desire to participate in any such trade."
+"Don't make me laugh! It can't be done."
+"It can't be done."
+"It can't be done."
+"Forget it. It's not going to happen."
+"No way. Give it up."
+"No chance. None at all."
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNAME3 = AI's civ
-; $CIVADJ4 = AI's people (ADJ)
-; $TECH5 = AI's Tech offer
-; $GET6 = What AI wants 
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNAME3 = AI 的文明
+; $CIVADJ4 = AI 的人民(形容词)
+; $TECH5 = AI 的科技提议
+; $GET6 = AI 索取的
 #AITECHTRADE
 #civ 0
 #power 0
 #mood 1
 #random 6
-"Greetings, $PLAYER0. The wise $CIVADJ4 people have been busy. We are prepared to offer you $TECH5 in exchange for $GET6."
-"Wise $CIVNAME3 greets $CIVNAME1! Your culture has not yet mastered $TECH5: will you give us $GET6 for this valuable knowledge?"
-"Welcome, $PLAYER0! We wish to trade knowledge with you: will you take $TECH5 in exchange for $GET6?"
-"Ah, $PLAYER0! We are feeling particularly generous today. We offer you a deal of a lifetime: $TECH5 in exchange for $GET6."
-"Greetings, my friend! Will you trade with $CIVNAME3? We have much to teach you!"
-"Mighty and wise $CIVNAME3 greets $CIVNAME1. We have knowledge we wish to share with you: will you give us $GET6 in exchange for $TECH5?"
-"Greetings, $PLAYER0. The $CIVADJ2 people lack knowledge vital to survival and growth in today's fast-paced world. Will you give us $GET6 in exchange for $TECH5?"
-"$PLAYER0, $CIVNAME3 feels great pity for your ignorant and backwards people. We offer you $TECH5 in exchange for $GET6. Will you trade with us?"
-"Come, $PLAYER0, let us trade together! Will you give us $GET6 in exchange for $TECH5? You know it's a great bargain..."
-"We are interested in strengthening the bond between $CIVNAME3 and $CIVNAME1. We offer you $TECH5 in exchange for $GET6."
-"We see that your, um... 'scientists' have not been able to discover the secret of $TECH5. We'll gladly teach you, in exchange for $GET6."
-"The $CIVADJ4 people are wise and generous. Will you accept this extremely fair trade of knowledge?"
-"Like yourself, your civilization is ignorant and backwards. We will gladly teach you $TECH5 - for a small fee, of course..."
-"Mighty $CIVNAME3 is making you an offer you can't refuse: $TECH5 in exchange for $GET6. What do you say?"
-"Here's the deal: you give us $GET6; we give you $TECH5; nobody gets hurt. Okay?"
-"We can't help noticing that your so-called 'civilization' lacks important knowledge. Shall we trade together?"
-"Will you trade with us, $PLAYER0? $CIVNAME3 has much to teach."
-"Mighty $CIVNAME3 will share our hard-earned wisdom with $CIVNAME1 - for a reasonable price."
+「问候,$PLAYER0。智慧的 $CIVADJ4 人民一直在忙碌。我们准备为您提供 $TECH5 以换取 $GET6。」
+「智慧的 $CIVNAME3 向 $CIVNAME1 致敬!您的文化尚未掌握 $TECH5:您愿意给我们 $GET6 以换取这份珍贵的知识吗?」
+「欢迎,$PLAYER0!我们希望与您交易知识:您愿意以 $GET6 换取 $TECH5 吗?」
+「啊,$PLAYER0!我们今天特别慷慨。我们为您提供千载难逢的交易:以 $GET6 换取 $TECH5。」
+「问候,我的朋友!您愿意与 $CIVNAME3 交易吗?我们有很多东西可以教您!」
+「强大而智慧的 $CIVNAME3 向 $CIVNAME1 致敬。我们有知识希望与您分享:您愿意给我们 $GET6 以换取 $TECH5 吗?」
+「问候,$PLAYER0。$CIVADJ2 人民缺乏在当今快节奏世界中生存和成长所必需的知识。您愿意以 $GET6 换取 $TECH5 吗?」
+「$PLAYER0,$CIVNAME3 对您那无知和落后的民族深表同情。我们以 $TECH5 换取 $GET6。」
+「来吧,$PLAYER0,让我们一起交易!您愿意给我们 $GET6 以换取 $TECH5 吗?您知道这是一笔好买卖……」
+「我们有兴趣加强 $CIVNAME3 与 $CIVNAME1 之间的联系。我们以 $TECH5 换取 $GET6。」
+「我们看到您的————呃————'科学家'们一直未能发现 $TECH5 的秘密。我们很乐意教您,以换取 $GET6。」
+「$CIVADJ4 人民智慧而慷慨。您愿意接受这笔极其公平的知识交易吗?」
+「像您自己一样,您的文明无知而落后。我们很乐意教您 $TECH5————当然,要收一点小费。」
+「强大的 $CIVNAME3 给您一个无法拒绝的提议:以 $GET6 换取 $TECH5。您怎么说?」
+「这是交易:您给我们 $GET6;我们给您 $TECH5;没人受伤。好吗?」
+「我们不能不注意到,您那所谓的'文明'缺乏重要的知识。我们一起交易吧?」
+「您愿意与我们交易吗,$PLAYER0?$CIVNAME3 有很多可以教您。」
+「强大的 $CIVNAME3 将与我们辛苦获得的智慧分享给 $CIVNAME1————以合理的价格。」
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNAME3 = AI's civ
-; $CIVADJ4 = AI's people (ADJ)
-; $LUXURY5 = AI's Luxury offer.
-; $GET6 = What AI wants 
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNAME3 = AI 的文明
+; $CIVADJ4 = AI 的人民(形容词)
+; $LUXURY5 = AI 的奢侈品提议
+; $GET6 = AI 索取的
 #AILUXURYTRADE
 #civ 0
 #power 0
 #mood 1
 #random 6
-"$PLAYER0 my friend - our people are enjoying the pleasures of $LUXURY5. We will supply $CIVNAME1 with this luxury in exchange for $GET6."
-"Happy people work harder, $PLAYER0! We will supply you with $LUXURY5 if you will meet our price."
-"We can help you keep your people content, $PLAYER0, if you are willing to trade with us."
-"Keep the $CIVADJ2 people happy, $PLAYER0! We will provide you with $LUXURY5 in exchange for $GET6."
-"The $CIVADJ4 citizens will generously share their luxuries with $CIVNAME1, if you are interested."
-"We are looking to trade luxuries with our good friend, $CIVNAME1. Interested?"
-"We are looking to establish foreign markets for our excellent $LUXURY5. Are you interested?"
-"We have luxuries we are willing to trade, $PLAYER0. Are you interested?"
-"$CIVNAME3 is looking to trade $LUXURY5, $PLAYER0. Will you give us $GET6 for this valuable luxury?"
-"It's important to keep your citizens happy, $PLAYER0. $LUXURY5 will help. Will you trade with us?"
-"Here's the deal: $CIVNAME3 has some excess $LUXURY5; we're looking for $GET6 in return. What do you say?"
-"Are you interested in trading for some $LUXURY5, $PLAYER0? It'll keep your people happy..."
-"Let's talk business, $PLAYER0. You need $LUXURY5; we need $GET6. Can we deal?"
-"Your unhappy people cry out for luxuries, $PLAYER0! We are willing to supply you with $LUXURY5, for a price."
-"The $CIVADJ4 people possess the most excellent $LUXURY5 in the world, $PLAYER0. If you give us $GET6, we'll supply you with this fine luxury."
-"We know that your people envy our $LUXURY5. Will you trade with us?"
-"Apparently your poor civilization is not capable of supplying your unhappy people with the luxuries they crave. Would you like to trade for some?"
-"We have some luxuries we wish to trade with you. Do you accept this proposal?"
+「$PLAYER0 我的朋友————我们的人民正享受 $LUXURY5 的乐趣。我们将以 $GET6 向 $CIVNAME1 提供这种奢侈品。」
+「快乐的人民工作更努力,$PLAYER0!如果您能满足我们的价格,我们将为您提供 $LUXURY5。」
+「$PLAYER0,如果您愿意与我们交易,我们可以帮助您让您的人民满意。」
+「让 $CIVADJ2 人民保持快乐,$PLAYER0!我们将以 $GET6 向您提供 $LUXURY5。」
+「$CIVADJ4 公民将慷慨地与 $CIVNAME1 分享他们的奢侈品,如果您有兴趣的话。」
+「我们希望与我们好朋友 $CIVNAME1 进行奢侈品交易。有兴趣吗?」
+「我们希望为我们优质的 $LUXURY5 建立外国市场。您有兴趣吗?」
+「我们有一些愿意交易的奢侈品,$PLAYER0。您有兴趣吗?」
+「$CIVNAME3 希望交易 $LUXURY5,$PLAYER0。您愿意给我们 $GET6 换取这种珍贵的奢侈品吗?」
+「让您的市民保持快乐很重要,$PLAYER0。$LUXURY5 将有所帮助。您愿意与我们交易吗?」
+「这是交易:$CIVNAME3 有一些过剩的 $LUXURY5;我们想要 $GET6 作为回报。您怎么说?」
+「您有兴趣交易一些 $LUXURY5 吗,$PLAYER0?它会让您的人民快乐……」
+「让我们谈生意,$PLAYER0。您需要 $LUXURY5;我们需要 $GET6。我们能成交吗?」
+「您不快乐的人民在渴望奢侈品,$PLAYER0!我们愿意以一个价格向您提供 $LUXURY5。」
+「$CIVADJ4 人民拥有世界上最优秀的 $LUXURY5,$PLAYER0。如果您给我们 $GET6,我们将供应您直到您的人民满意。」
+「我们知道您的人民嫉妒我们的 $LUXURY5。您愿意与我们交易吗?」
+「显然您那贫穷的文明无法为您不快乐的人民提供他们渴望的奢侈品。您愿意购买一些吗?」
+「我们有一些希望与您交易的奢侈品。您接受这个提议吗?」
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ)
-; $AI3 = AI's name
-; $CIVNAME4 = AI's Civ
-; $CIVADJ5 = AI's people (ADJ)
-; $CIVADJ6 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $AI3 = AI 的名称
+; $CIVNAME4 = AI 的文明
+; $CIVADJ5 = AI 的人民(形容词)
+; $CIVADJ6 = AI 的人民(名词)
 #AILOANOFFER
 #civ 1
 #power 0
 #mood 1
 #random 1
-"We would be happy to grant you a loan, $PLAYER0! Will you accept this offer?"
-"Hmm. We DO have some extra cash lying around... All right: here are our terms."
-"Jupiter knows why I should trust you, but all right: here are our terms. Take 'em or leave 'em."
-"Thrifty $CIVNAME4 is always happy to share its wealth with $CIVNAME1! For a small profit, of course..."
-"A friend in need is, well, a pest. But I guess we can afford to loan you some cash. For a fee, of course."
-"We are always happy to lend you money, $PLAYER0 - at surprisingly high interest rates, that is."
-"$CIVNAME4 doesn't have much, $PLAYER0, but we are happy to share what we do have with our friends the $CIVADJ2 people. Will you accept these terms?"
-"All right. Let's discuss terms."
-"Perhaps. If you will meet $CIVNAME4's terms."
-"I suppose so. You know I wouldn't do this for anyone else, $PLAYER0..."
-"$CIVNAME1 needs to get its finances in order! But I do not mind helping you out, particularly since there will be profit in it for $CIVNAME4..."
-"Yours is a spendthrift nation, $PLAYER0. We will give you a loan this time, but it will cost you..."
-"Certainly, my friend! And, of course, generous $CIVNAME4 will give $CIVNAME1 the most reasonable terms available!"
-"All right. But I advise you to pay your debts promptly, $PLAYER0! Here are our terms."
-"All right. But you had better pay us back promptly, $PLAYER0, or we'll come and take what you owe us! These are our terms."
-"Certainly, my dear $PLAYER0. Whatever are friends for?"
-"We are always happy to help out your bankrupt little nation, $PLAYER0! For a small fee, of course."
-"Finances make me tired. Ah, very well. Here are our terms..."
-"The thrifty $CIVADJ5 workers are thrilled to share of their largess with their brother workers of $CIVNAME1! Are these terms acceptable, $PLAYER0?"
-"If you wish, $PLAYER0, but it will cost you."
-"I assume that you will be using the money to improve the appalling living conditions of your downtrodden workers, $PLAYER0? Here are $CIVNAME4's terms."
-"$CIVNAME4 would be happy to grant $CIVNAME1 a small loan, $PLAYER0. Are these terms agreeable?"
-"I would just give you the money if it were up to me, but I am required by law to charge a reasonable interest rate. Will you agree to these terms?"
-"You know, if you didn't keep moving your country's money into those secret Swiss bank accounts none of this would be necessary. Anyway, these are our terms."
-"The $CIVADJ5 people will happily lend the $CIVADJ2 people some of our wealth!"
-"Very well. Here are $CIVNAME4's terms. Do you agree?"
-"Hmmm. You're not an especially good credit risk, $PLAYER0. This will cost you plenty..."
+「我们很乐意给您一笔贷款,$PLAYER0!您接受这个提议吗?」
+嗯。我们确实有一些闲钱在外面……好吧:这是我们的条件。」
+朱庇特知道我为什么要信任您,但好吧:这是我们的条件。接受或拒绝。」
+节俭的 $CIVNAME4 总是乐于与 $CIVNAME1 分享其财富!当然,是为了小利润……」
+患难之交是————嗯————瘟疫。但我想我们能借给你一些现金。当然,要收费。」
+我们总是乐于借给您钱,$PLAYER0————尽管利率高得惊人。」
+$CIVNAME4 拥有的不多,$PLAYER0,但我们乐于与我们朋友 $CIVADJ2 人民分享我们所拥有的。您接受这些条件吗?」
+「好吧。让我们讨论条件。」
+「或许可以。如果您能满足 $CIVNAME4 的条件。」
+「我想是的。您知道我不会为别人这么做,$PLAYER0……」
+「$CIVNAME1 需要整顿其财务!但我不介意帮助您,特别是因为会有利润……」
+「您是个挥霍无度的国家,$PLAYER0。这次我们会借给您,但会有代价……」
+「当然,我的朋友!当然,慷慨的 $CIVNAME4 将给 $CIVNAME1 最合理的条件!」
+「好吧。但我建议您迅速还债,$PLAYER0!这是我们的条件。」
+「好吧。但您最好迅速还钱,$PLAYER0,否则我们将来取回您欠我们的!这是我们的条件……」
+「当然,我亲爱的 $PLAYER0。朋友是用来做什么的?」
+「我们总是乐于帮助您那破产的小国,$PLAYER0!当然,只收一点小费。」
+「财务让我疲倦。啊,好吧。这是我们的条件……」
+「节俭的 $CIVADJ5 工人们兴奋地与他们的兄弟工人 $CIVNAME1 分享他们的财富!这些条件可以吗?」
+「如果您愿意,$PLAYER0,但会花费您。」
+「我假设您将用这笔钱来改善您那些受压迫工人的糟糕生活条件,$PLAYER0。这是我们的条件。」
+「$CIVNAME4 乐于给 $CIVNAME1 一笔小额贷款,$PLAYER0。这些条件可接受吗?」
+「如果由我决定,我直接把给您就行了,但法律要求我收取合理利息。您接受吗?」
+「您知道,如果您不一直将国家的钱转移到那些秘密瑞士银行账户,所有这些就都不必要了……」
+「$CIVADJ5 人民将乐于借给 $CIVADJ2 人民我们的一些财富!」
+「很好。这是 $CIVNAME4 的条件。您同意吗?」
+「嗯。您不是个特别好的信贷对象,$PLAYER0。这会让您付出很多……」
 "Money is important only insofar as it can help others, $PLAYER0. Generous $CIVNAME4 will happily loan $CIVNAME1 what we can!"
 "We are not generally known for our generosity, $PLAYER0, but let's see if we can't work something out."
 "I recommend that you behead your financial advisor, $PLAYER0. Then perhaps you'll be able to balance your country's books. Here are $CIVNAME4's terms."
