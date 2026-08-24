@@ -3900,301 +3900,301 @@ $LEADER0 已中断与您的贸易谈判。
 
 #ASKGOLD
 #xs 150
-{Enter amount...}
+{输入金额……}
 
-Gold:
+金币：
 
 #PICKUNIT
 #xs 400
-#caption Select Unit to Activate
+#caption 选择要激活的单位
 
 
 #SERVERONLY
 #xs 440
-#caption Sorry!
-Only the host may change these settings.
+#caption 抱歉！
+只有主机可以更改这些设置。
 
 #BADTECHKEY
 #xs 440
-#caption Rules Parser
-^^A bad {technology} key was found in the following file:
+#caption 规则解析器
+^^在以下文件中发现一个无效的{科技}键：
 ^^
 ^^$FILENAME0
 ^^
-^^The key that could not be deciphered was:
+^^无法解析的键为：
 ^^
 ^^$KEY1
 ^^
-^^It occurred in the following line:
+^^它出现在以下行：
 ^^
 ^^$LINE2
 ^^
-^^This is probably a result of an attempt to modify the file.
-^^The original file can be restored be re-installing Civilization III
-^^from the original CDROM.
+^^这可能是修改文件造成的结果。
+^^原始文件可以通过重新安装 Civilization III
+^^从原始 CD-ROM 进行恢复。
 
 #DUPLICATETECH
 #xs 440
-#caption Rules Parser
-^^A {duplicate technology} key was found in the following file:
+#caption 规则解析器
+^^在以下文件中发现一个{重复科技}键：
 ^^
 ^^$FILENAME1
 ^^
-^^The key which occurred twice was:
+^^出现两次的键为：
 ^^
 ^^$KEY0
 ^^
-^^It occurred for the second time in the following line:
+^^它第二次出现在以下行：
 ^^
 ^^$LINE2
 ^^
-^^The two techs are #$NUM0 and #$NUM1.
+^^这两个科技是 #$NUM0 和 #$NUM1。
 ^^
-^^This is probably a result of an attempt to modify the file.
-^^The original file can be restored be re-installing Civilization III
-^^from the original CDROM.
+^^这可能是修改文件造成的结果。
+^^原始文件可以通过重新安装 Civilization III
+^^从原始 CD-ROM 进行恢复。
 
 
 #SENDPTWSCORES
 #advisor Military
-Would you like to go online and check your scores?
+您想上线并检查您的得分吗？
 #itemlist
-No
-Yes
+否
+是
 
 
 #PLAYERFILE
 #xs 440
-#caption Nation Parser
-^^Could not find the following entry in a nation file:
+#caption 国家解析器
+^^在国家文件中找不到以下条目：
 ^^
 ^^NATION
 ^^
-^^The nation file was:
+^^国家文件是：
 ^^
 ^^$FACTIONFILE1
 ^^
-^^This entry is mandatory for nation files.
+^^此条目是国家文件必需的。
 
 #EDITVEHWHO
 #xs 400
-#caption Select Unit Owner
+#caption 选择单位所有者
 
 #MPRECEIVEFILE
 #xs 400
-Receiving missing scenario file $FILENAME0 from server.
-$NUM0 file(s) remaining.
-Press [Esc] to exit scenario.
+正在从服务器接收缺失的剧本文件 $FILENAME0。
+剩余 $NUM0 个文件。
+按 [Esc] 退出剧本。
 
 #SAVEFAILED
 #xs 400
-#caption Save Error
+#caption 保存错误
 ^^
-^^FAILED TO SAVE GAME
 ^^
+^^保存游戏失败
 ^^$FILENAME0
-^^
+^^$FILENAME0
 
 #VERSIONCONTROL
 #xs 440
 ^^
-^^SID MEIER'S CIVILIZATION III
 ^^
+^^席德梅尔的文明 ３
 ^^VERSION: $VERSION0
-^^DATE: $VERSIONDATE1
-^^
+^^版本：$VERSION0
+^^日期：$VERSIONDATE1
 
 #SYNCHINGGAME2
 #xs 400
-Synchronizing game... Globals   ($NUM0/$NUM1)
+正在同步游戏……全局 ($NUM0/$NUM1)
 
 #SYNCHINGWORLD2
 #xs 400
-Synchronizing game... World Map ($NUM0/$NUM1)
+正在同步游戏……世界地图 ($NUM0/$NUM1)
 
 #SYNCHINGPLAYERS2
 #xs 400
-Synchronizing game... Leaders   ($NUM2: $NUM0/$NUM1)
+正在同步游戏……领袖 ($NUM2:$NUM0/$NUM1)
 
 #SYNCHINGVEHICLES2
 #xs 400
-Synchronizing game... Vehicles ($NUM0/$NUM1)
+正在同步游戏……载具 ($NUM0/$NUM1)
 
 #SYNCHINGBASES2
 #xs 400
-Synchronizing game... Bases ($NUM0/$NUM1)
+正在同步游戏……基地 ($NUM0/$NUM1)
 
 #NOTALLREADY
 #xs 400
-#caption Not All Players are Ready
-Would you like to begin the game anyway?
+#caption 并非所有玩家都已就绪
+您想无论如何开始游戏吗？
 
-Yes
-No
+是
+否
 
 #SYNCHINGWORLD3
 #xs 400
-Synchronizing game... World Map $NUM2 ($NUM0/$NUM1)
+正在同步游戏……世界地图 $NUM2 ($NUM0/$NUM1)
 
 #comment ____________________________________________________________________________PassWords
 
 #SERVERLOSTINSETUP
 #xs 300
 #wave 12
-SERVER LOST DURING SETUP! Game canceled.
+设置过程中服务器丢失！游戏已取消。
 
 #PASSWORDSNOTVALIDATED
 #xs 440
-#caption All Passwords not Validated
-Game cannot be launched until all non-empty passwords are
+#caption 并非所有密码均已验证
+在所有非空密码验证通过之前,游戏无法启动。
 validated.
 
 #PASSWORDOK
 #xs 340
-#caption Password not Required
-Your faction for this game is already unlocked.
+#caption 不需要密码
+您在此游戏中已解锁。
 
 #ENTERPASSWORDFACTION
 #xs 440
-#caption Password
-Please enter password for the $FACTION0
+#caption 密码
+请输入 $FACTION0 的密码
 
-Password:
+密码：
 
 #ENTERPASSWORDNEW
 #xs 440
-#caption Password
-Please Enter New Password (Leave blank for none). This
-will be your faction password for this new game.
+#caption 密码
+请输入新密码(留空表示无)。
+这将是您在此新游戏中的派系密码。
 
-Password:
+密码：
 
 #VERIFYPASSWORD
 #xs 440
-#caption Password
-Please Verify New Password
+#caption 密码
+请确认新密码
 
-Password:
+密码：
 
 #DIFFERENTPASSWORDS
 #xs 440
-#caption Password not Verified
-Password was not verified. Please try again.
+#caption 密码未验证
+密码未验证。请重试。
 
 #BADPASSWORD
 #xs 440
-#caption Password
-That is not the correct password.
+#caption 密码
+密码不正确。
 
 #LOADCLIENTNOFILE
 #xs 440
 #wave 12
-#caption Load Error
+#caption 载入错误
 ^^
-^^FAILED TO OPEN FILE ON A CLIENTS MACHINE
 ^^
+^^无法在客户端机器上打开文件
 
 #LOADCLIENTBADID
 #xs 440
 #wave 12
-#caption Load Error
+#caption 载入错误
 ^^
-^^SAVE ID ON CLIENT MACHINE INCORRECT
 ^^
+^^客户端机器上的存档 ID 不正确
 
 #LOADNONE
 #xs 440
 #wave 12
-#caption Load Error
+#caption 载入错误
 ^^
-^^FAILED TO OPEN FILE
 ^^
+^^无法打开文件
 ^^"$FILE0"
-^^
+^^"$FILE0"
 
 #LOADNOT
 #xs 440
 #wave 12
-#caption Load Error
+#caption 载入错误
 ^^
-^^NOT A VALID SAVE FILE
 ^^
+^^不是有效的存档文件
 ^^"$FILE0"
-^^
+^^"$FILE0"
 
 #LOADOLD
 #xs 440
 #wave 12
-#caption Load Error
+#caption 载入错误
 ^^
-^^SAVE FILE IS OBSOLETE
 ^^
+^^存档文件已过时
 ^^"$FILE0"
-^^
+^^"$FILE0"
 
 #LOADERROR
 #xs 440
 #wave 12
-#caption Load Error
+#caption 载入错误
 ^^
-^^ERROR READING FILE
 ^^
+^^读取文件时出错
 ^^"$FILE0"
-^^
+^^"$FILE0"
 
 #LOADNOTFOUND
 #xs 440
 #wave 12
-#caption Load Error
+#caption 载入错误
 ^^
-^^FILE NOT FOUND
 ^^
+^^未找到文件
 ^^"$FILE0"
-^^
+^^"$FILE0"
 
 #PEDIAICONS_MISSING_ENTRY
 #xs 440
 #wave 12
-#caption Load Error
+#caption 载入错误
 ^^
-^^ERROR READING FILE
 ^^
+^^读取文件时出错
 ^^Missing entry in "$FILE0": $KEY1
-^^
+^^"$FILE0" 中缺少条目:$KEY1
 
 #LOADSECURITY
 #xs 440
 #wave 12
-#caption Load Error
+#caption 载入错误
 ^^
-^^CANNOT LOAD PASSWORDED MULTIPLAYER GAME
-^^IN SINGLE PLAYER MODE
 ^^
+^^无法在单人游戏中载入
+^^带密码的多人游戏
 ^^"$FILE0"
-^^
+^^"$FILE0"
 
 #START_LOC_ERROR
 #xs 440
 #wave 12
-#caption ERROR
+#caption 错误
 ^^
-^^COULD NOT GENERATE ENOUGH STARTING LOCATIONS
-^^TO START A GAME
 ^^
+^^无法生成足够的起始位置
+^^以开始游戏
 
 #INSTALLATION_ERROR_CIV3
 #comment This popup is displayed if the civ3 installation is not detected.
-#caption INSTALLATION ERROR
+#caption 安装错误
 ^^
-^^No Civilization III Installation Detected
 ^^
+^^未检测到文明 ３ 的安装
 
 #FONT_ERROR
 #comment This popup is displayed if there is an error initializing the font.
-#caption FONT ERROR
+#caption 字体错误
 ^^
-^^ Error loading font (Error Code: $NUM0)!!
 ^^
+^^加载字体时出错(错误代码:$NUM0)!!
 
 #ADDED
 #xs 300
