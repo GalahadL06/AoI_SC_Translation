@@ -198,226 +198,226 @@ $PLAYER0,给我们 $GET3,否则我们的军队将给您开个新洞。
 再次与太阳神相见不胜荣幸。或许您有什么小东西可赠予吾,伟大的 $CIVADJ5 的 $AI5……
 现在是您向强大的 $CIVADJ6 文明致敬的时候了,请完成此……
 $PLAYER0,赠予我 $GET3,我将向伟大的美洲豹祈祷,让 $CIVADJ2 免受其獠牙之害……
-"$PLAYER0, grant the $CIVADJ6 people $GET3 and I will keep my javelin throwers from unleashing their wrath upon you and yours…at least for a while."
-"The jaguar has spoken to me, $AI5, great ruler of the $CIVADJ8, and he insists that now would be a good time for the $CIVADJ2 people to show their friendship by granting $GET3. The jaguar is always correct."
+$PLAYER0,赠予 $CIVADJ6 人民 $GET3,我将阻止我的标枪投掷者释放他们的……
+美洲豹已向我,$AI5,$CIVADJ8 伟大的统治者传话,他坚持现在……
 
-; $PLAYER0 = player's name
-; $AI1 = AI's name
-; $CIVNAME2 = AI's Civ
-; $CIVADJ3 = AI's people (ADJ)
-; $CIVADJ4 = AI's people (NOUN)
-#AIACCEPTTRIBUTE 
+; $PLAYER0 = 玩家的名称
+; $AI1 = AI 的名称
+; $CIVNAME2 = AI 的文明
+; $CIVADJ3 = AI 的人民(形容词)
+; $CIVADJ4 = AI 的人民(名词)
+#AIACCEPTTRIBUTE
 #civ 1
 #power 0
 #mood 0
 #random 3
-"$CIVNAME2 graciously accepts your 'gift,' $PLAYER0."
-"It is good to see that you know your place in the world - under the heel of Mighty $CIVNAME2!"
-"You have chosen wisely, $PLAYER0."
-"You are wiser than you look. You have saved your civilization much unpleasantness."
-"You are not as stupid as you look. Your people are lucky that they have a leader with more brains and fewer guts."
-"$CIVNAME2 thanks you. Next time don't make us have to ask..."
-"You acknowledge the superiority of the $CIVADJ3 way of life? That is good. Mighty $AI1 will remember you..."
-"Keep up the good work, $PLAYER0, and some day we may be equals."
-"$CIVNAME2 thanks you for your gift; we will delay your inevitable destruction."
-"$CIVNAME2 thanks you for your generous offering. I bid you farewell."
-"You have chosen wisely, $PLAYER0. Your people should be grateful - if a bit poorer."
-"Excellent. I shall recall our mighty armies immediately!"
-"Wise choice: clearly you know how to respond to an ultimatum from your betters."
-"You are an excellent boot-licker, $PLAYER0. Keep up the good work!"
-"I look forward to many more gifts in the future. May the friendship between our peoples last forever!"
-"Well, how nice! $CIVNAME2 thanks you! You may toddle off now. Goodbye!"
-"I am SO glad, $PLAYER0. I do so dislike war, don't you?"
-"Very well. You have insured your people's survival - for the moment."
-"You have chosen wisely, $PLAYER0. You have our gratitude."
-"It is good to see wisdom from an untutored barbarian."
-"We will remember your generosity, $PLAYER0. You may go now."
-"Wise decision. You've maintained the peace and enriched a friend."
-"Good move! We must all make sacrifices in the name of peace."
-"The $CIVADJ3 people thank you for your entirely voluntary goodwill gift. Until the next time, then."
-"Your wisdom exceeds our wildest expectations, Insignificant One!"
-"Ah, excellent! You have chosen wisely."
-"The People of the Sun acknowledge your puny gift. That is all."
-"$CIVNAME2 will remember your generosity!"
-"You have chosen wisdom over valor, I see. That is good."
-"Your gift is acknowledged. Our generals will be informed immediately."
-"Good. Sacrifices are difficult, we know, but necessary if one is to survive."
-"$CIVNAME2 and her people graciously accept you donation."
-"You have ensured peace and enriched a friend. $CIVNAME2 thanks you for your cooperation."
-"We accept your gift. You shall live!" 
-"You acknowledge $CIVNAME2's superiority then? That is good."
-"Good. Go now and celebrate your people's survival."
-"You are caving in to our demands? I'm disappointed in you, $PLAYER0. But I will hold to our agreement. For the moment."
-"You have taken the coward's way out, I see. Excellent."
-"Discretion is the better part of valor, I'm told. Very well. I'll delay your destruction. For the moment."
-"As you have recognized our superiority, we will let your puny civilization survive for the moment."
-"We accept your gift, $PLAYER0."
-"I am pleased. Go in peace. For now."
-"You have saved your weak and helpless people. Now go in peace, until we call on you again."
-"The $CIVADJ4 accept your tribute. You have saved your people."
-"Your craven actions have ensured the survival of your people. It is well."
-"Oh good! We graciously accept your 'gift,' and we look forward to many more such friendly gestures in the future!"
-"How nice! I will call back our mighty forces immediately! Until the next time, then..."
-"I congratulate you on recognizing your complete inferiority to $CIVNAME2. Wisdom is more important than courage, don't you think?"
-"Gestures such as this secure your position of the favorite pony of the $CIVNAME2."
-"Wisdom is surely one of your strengths. Wisdom and pragmatism."
-"You have passed the test, $PLAYER0. Survival shall be your reward."
-"How very wise of you, $PLAYER0."
-"Your contribution has been noted."
-"That will be all, $PLAYER0. Good day."
-"You are wise despite your appearances, $PLAYER0. Thank you."
-"Thank you, $PLAYER0. I have found none so noble or free with his goods than he who was gladdened with gifts."
-"Most blessed is he who is free and fair, and who never nurses grief."
-"I thank you, my family thanks you, and the $CIVADJ3 people thank you."
-"Your generosity will be remembered."
-"I see that you value peace, friend. I admire your wisdom. We shall cherish your gift."
-"Blessed be!"
-"You have chosen wisely, $PLAYER0."
-"Next time, don't make me ask for it."
-"Your shrewdness in this matter has been noted. Peace be with you, $PLAYER0."
-"I see that you sincerely desire peace, this pleases the HIM greatly."
-"You may have just averted the course of disaster through your generosity and understanding, $PLAYER0."
-"Your understanding in this matter has been noted. You will be spared."
-"The lion's leash grows slack, $PLAYER0. His hungry eyes are now fixated on your tribute rather than your throat. Rest easy for now."
-"Thank you, $PLAYER0. We will overlook your puny cities in our march across all of creation."
-"You honor me, and thus, live just a little while longer."
-"Thank you. I believe your gift will assuage the temper of the $CIVADJ3 people for now."
-"A very wise move, $PLAYER0! You will be spared."
-"So very wise - and pragmatic - of you to honor my people with your gracious gifts. It will not soon be forgotten."
-"Your tribute is accepted, and your fealty is duly noted."
-"Your generous tribute is much appreciated by the powerful $CIVADJ3 people. Unnecessary bloodshed has thus been averted - for now..."
-"Because of your generosity the warriors of $CIVNAME2 stay their weapons."
-"The arrival of your tribute was a disappointment to some of my warriors who thirsted for a taste of your people's blood."
-"It is well that you have honored my just demand, $PLAYER0. It is also well that you don't reside in $CIVNAME2, as cowards enjoy only a short life span here."
-"We graciously accept what you have so thoughtfully tendered. We hope you enjoy the Vienna sausages."
-"The tribute is accepted. Obviously the tales I had heard of your stubbornness were, at best, untruths."
-"Thank you! By honoring the noble $CIVADJ3 race with this just demand for tribute needless bloodshed has been avoided."
-"It is a wise decision you have made, $PLAYER0. Let us hope that your wisdom continues."
-"The adventurous people of $CIVNAME2 thank you."
-"Wisely, $PLAYER0, you have recognized the superiority of $CIVADJ3 arms."
-"The people of $CIVNAME2 thank you."
-"Thank you, $PLAYER0. Here, please accept this beautiful bouquet of tulips as a small token of our gratitude."
-"Let it never be said that the $PLAYER0 is not without a heart - even though you may indeed lack a strong spine."
-"$CIVNAME2 accepts your tribute.  Rest assured it will be used to further the cause of civilization."
-"By giving us this tribute, $PLAYER0, you take your place on the side of the awe-inspiring $CIVNAME2, and against the barbarian hordes."
-"You have acted wisely, $PLAYER0.  It is always less painful to kneel than to be knelt."
-"It is very magnanimous of you to honor my people with your gracious gifts. It will not soon be forgotten."
-"Your tribute is accepted, and your fealty is duly noted."
-"Your generous tribute is much appreciated by the powerful $CIVADJ3 people. Unnecessary bloodshed has thus been averted – for now... but our scouts have their eyes trained to the horizon, so take caution."
-"Because of your generosity the warriors of the $CIVNAME2 stay their javelins."
-"The arrival of your tribute was a welcome gift, but also a disappointment, for some of my warriors thirsted for a taste of your people's blood."
-"I'm glad that you've honored my just demand, $PLAYER0.  It is also well that you don't reside in the land of the $CIVNAME2. Cowards enjoy a short life span here. Come, let me show you my altar of human sacrifice…"
+$CIVNAME2 仁慈地接受您的「礼物」,$PLAYER0。
+很高兴看到您知道自己在世界中的位置——在强大 $CIVNAME2 的脚下！
+您做出了明智的选择,$PLAYER0。
+您比看起来更聪明。您为您的文明省去了许多不快。
+您不像看起来那么愚蠢。您的人民很幸运,有您这样更有头脑的领袖……
+$CIVNAME2 感谢您。下次别让我们来问……
+您承认 $CIVADJ3 生活方式更优越？那很好。强大的 $AI1 会记住……
+继续努力,$PLAYER0,也许有天我们能平起平坐。
+$CIVNAME2 感谢您的礼物;我们将推迟您不可避免的毁灭。
+$CIVNAME2 感谢您的慷慨奉献。我向您告别。
+您做出了明智的选择,$PLAYER0。您的人民应该心怀感激——尽管更穷了。
+太好了。我马上召回我们强大的军队！
+明智的选择:显然您知道如何回应来自您上级的最后通牒。
+您是个出色的舔靴者,$PLAYER0。继续努力！
+我期待未来有更多礼物。愿我们人民之间的友谊永远长存。
+嗯,真好！$CIVNAME2 感谢您！您可以溜走了。再见！
+我非常高兴,$PLAYER0。我真不喜欢战争,不是吗？
+很好。您已确保您人民的生存——暂时。
+您做出了明智的选择,$PLAYER0。您得到我们的感谢。
+很高兴看到一个未受教化的野蛮人也有智慧。
+我们会记住您的慷慨,$PLAYER0。您现在可以走了。
+明智的决定。您维持了和平并丰富了朋友。
+好棋！我们都必须在和平的名义下做出牺牲。
+$CIVADJ3 人民感谢您完全自愿的善意礼物。那下次再见了……
+您的智慧超出了我们最疯狂的期望,微不足道之人！
+啊,太好了！您做出了明智的选择。
+太阳之子民承认您微不足道的礼物。仅此而已。
+$CIVNAME2 会记住您的慷慨！
+我看到您选择了智慧而非勇气。那很好。
+您的礼物已被确认。我们的将军将立即获知。
+很好。牺牲是艰难的,我们知道,但若要生存则必须如此。
+$CIVNAME2 和她的人民仁慈地接受您的捐赠。
+您已确保和平并丰富了朋友。$CIVNAME2 感谢您的合作。
+我们接受您的礼物。您将活下去！
+您承认 $CIVNAME2 的优越了吗？那很好。
+很好。现在去庆祝您人民的生存吧。
+您屈服于我们的要求了吗？我对您很失望,$PLAYER0。但我会坚守……
+我看您选择了懦夫之道。太好了。
+据说谨慎是勇气之较好部分。很好。我将推迟对您的毁灭。暂时……
+由于您承认了我们的优越,我们将让您那微不足道的文明暂时存活。
+我们接受您的礼物,$PLAYER0。
+我很高兴。暂时和平地去吧。
+您拯救了您那软弱无助的人民。现在和平地去吧,直到我们再次召唤您。
+$CIVADJ4 接受您的贡品。您拯救了您的人民。
+您那怯懦的行为确保了您人民的生存。这就对了。
+哦,好！我们仁慈地接受您的「礼物」,并期待更多这样的友好姿态……
+多好！我会立即召回我们强大的军队！那下次再见了……
+我恭喜您认识到您对 $CIVNAME2 的完全劣势。智慧比……
+这样的姿态确保您作为 $CIVNAME2 最爱之马的地位。
+智慧无疑是您的优势。智慧与务实。
+您通过了考验,$PLAYER0。生存将是您的奖励。
+您真明智,$PLAYER0。
+您的贡献已被记录。
+就这样,$PLAYER0。祝您愉快。
+尽管外表如此,$PLAYER0,您是明智的。谢谢。
+谢谢您,$PLAYER0。我发现没有人比他更崇高或慷慨……
+最蒙福的是那些自由而公正,且永不心怀悲伤之人。
+我感谢您,我的家人感谢您,$CIVADJ3 人民感谢您。
+您的慷慨将被铭记。
+我看您珍视和平,朋友。我钦佩您的智慧。我们将珍藏您的礼物。
+受祝福吧！
+您做出了明智的选择,$PLAYER0。
+下次,别让我开口要。
+您在此事上的精明已被注意。愿和平与你同在,$PLAYER0。
+我看到您真诚渴望和平,这使神非常高兴。
+您可能刚刚通过您的慷慨和理解避免了灾难的进程,$PLAYER0……
+您在此事上的理解已被注意。您将被饶恕。
+狮子的皮带变松了,$PLAYER0。他饥饿的眼睛现在盯着您的贡品而非……
+谢谢您,$PLAYER0。在我们跨越所有造物的进军中,我们将忽视您那微不足道的城市。
+您给我面子,因此,活得稍久一点。
+谢谢。我相信您的礼物将暂时平息 $CIVADJ3 人民的脾气。
+非常明智之举,$PLAYER0！您将被饶恕。
+您用慷慨的礼物向我的人民致敬,真是非常明智且务实——不会被很快遗忘。
+您的贡品已被接受,您的忠诚已被适当记录。
+您慷慨的贡品深得强大 $CIVADJ3 人民的赞赏。不必要的流血……
+由于您的慷慨,$CIVNAME2 的战士们收起了武器。
+您的贡品到达对一些渴望尝尝……的战士来说是失望。
+您已遵守我公正的要求,$PLAYER0,这很好。您不住在……也很好。
+我们仁慈地接受您体贴地提供的。希望您喜欢维也纳香肠……
+贡品已被接受。显然我听到的关于您固执的故事,最乐观地说……
+谢谢！通过用这笔公正的贡品要求来尊敬高贵的 $CIVADJ3 民族,不必要的流血……
+您做出了明智的决定,$PLAYER0。让我们希望您的智慧能延续。
+冒险的 $CIVNAME2 人民感谢您。
+$PLAYER0,您明智地认识到 $CIVADJ3 武器的优越。
+$CIVNAME2 人民感谢您。
+谢谢您,$PLAYER0。这里,请接受这份美丽的郁金香花束作为……
+从来没人说 $PLAYER0 没有心——即使您可能确实没有……
+「$CIVNAME2 接受您的贡品。请放心它将被用于推进文明的事业……
+「通过向我们提供这笔贡品,$PLAYER0,您站在了令人敬畏的 $CIVNAME2 一边……
+「您表现得明智,$PLAYER0。跪下总是比被跪下少痛苦。」
+您用慷慨的礼物向我的人民致敬,真大方。不会被很快遗忘。
+您的贡品已被接受,您的忠诚已被适当记录。
+您慷慨的贡品深得强大 $CIVADJ3 人民的赞赏。不必要的流血……
+由于您的慷慨,$CIVNAME2 的战士们收起了标枪。
+您的贡品到达是一份受欢迎的礼物,但也是一份失望,因为我的某些战士……
+「我很高兴您遵守了我公正的要求,$PLAYER0。您不住在……也很好。
 
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNOUN3 = Player's people (NOUN)
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNOUN3 = 玩家的人民(名词)
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #AIBLUFFISCALLED
 #civ 1
 #power 0
 #mood 0
 #random 3
-"Very well, then. We shall leave you to think about the future, possibly one without the support of $CIVNAME5."
-"You tempt us to demonstrate our superior military prowess. I suggest you think carefully about who your real friends are."
-"I see. Ahem. Well, if it weren't for the, uh, political climate at $CIVNAME5, we would be destroying you - utterly."
-"I see. Perhaps I have underestimated you, $PLAYER0. Be assured that it won't happen again. I will not attack you, for the moment."
-"You take grave chances, $PLAYER0. I will let it pass this time, but don't press us too far."
-"Uh, yeah. Well, normally I would declare war immediately, but my advisors appear to have lost the paperwork. You may not be so lucky next time!"
-"Uh, yeah. Well, I WOULD declare war, but your feeble civilization just isn't worth the effort."
-"Very courageous. I'm impressed. We will let it pass this time, but don't count on our forbearance in the future..."
-"Bah. But what else can you expect from a barbarian state like $CIVNAME1? You are not worth exterminating!"
-"Well, legally, we would be within our rights to exterminate you, but, uh, we have bigger fish to fry."
-"You press your luck, $PLAYER0. You may have gotten away with it this time, but next time you will not be so fortunate."
-"I am tempted to show the $CIVNOUN3 the error of their ways. But we will let it pass, for now."
-"Ha! So you DO have some backbone! Well done! I was just kidding anyway..."
-"Your refusal to cooperate marks the doom of the $CIVNOUN3. As soon as I get around to it. You just wait..."
-"Insolence! You are fortunate that Mighty $CIVNAME5 doesn't wipe you off the face of the planet! We will not be so lenient next time!"
-"I am very hurt and disappointed in you, $PLAYER0. I thought we were friends!"
-"Oh, all right. In honor of the long friendship between $CIVNAME5 and $CIVNAME1, we won't destroy you this time. You're lucky that I'm an old softie..."
-"You insolent dog! You will rue the day that you thwarted Mother $CIVNAME5! Ooo, you just wait..."
-"You are foolish, but courageous. I congratulate you. You will survive, for now..."
-"I would destroy you for your insolence, but, uh, the $CIVADJ6 people are feeling particularly merciful now. You should kiss our feet in gratitude."
-"But of course! We were just kidding! Haha! Funny joke, eh?"
-"It appears that I have underestimated you, $PLAYER0. Very well. We will let this lie, for the moment."
-"That is right unfriendly, $PLAYER0. I'm disappointed in you. You are fortunate that we are a peace-loving people, or we'd smash you like the loathsome bugs you are."
-"Confound you! Our armies will march on your cities - er, just as soon as we get around to it..."
-"Ah so. Well, your insolence has been noted. We will remember, next time."
-"So! You spurn our very reasonable request? We'll remember that, the next time you want something from us!"
-"Barbarians are SO difficult to deal with. Well, we will let your pathetic civilization survive, for the moment, in the hope that with age comes wisdom."
-"The $CIVADJ6 people appreciate courage - even suicidal courage - in others. We will refrain from crushing you this time. Go in peace."
-"You refuse this very reasonable request from your great friend, $CIVNAME5? How disappointing. You are lucky that we are so merciful."
-"It is impossible to deal reasonably with you! Ah - go away before we forget ourselves and do something righteous."
-"So you refuse to contribute to the cause of peace, eh? How disappointing. I hope that you do not come to regret your foolish decision."
-"I would grind your civilization into dust - er, if I weren't such a peace-loving person."
-"After all that we have done for you, you refuse our very reasonable request? We will remember this!"
-"WHAT? You refuse our tiny request? Such insolence cannot be tolerated! You just wait, see? Some day you'll get what's coming to you..."
-"You've got guts. I like that. So I won't destroy you this time. But next time I may not be so merciful..."
-"It is fortunate for you that your pathetic civilization isn't worth destroying!"
-"That's it: you're on my list now, buddy. You'll get what's coming to you some day. See if you don't!"
-"It's fortunate for you that we have all the sacrifices we need at the moment. Next time you may not be so lucky!"
-"The gods instruct me to spare your pathetic civilization for the time being. What a disappointment."
-"You are courageous, $PLAYER0. I honor you for it. You may go in peace."
-"Your insolence has been noted, $PLAYER0. We will remember you."
-"Very well. We will let you survive, for the moment. But we'll be back!"
-"The $CIVADJ2 people have a courageous leader. I salute you!"
-"This isn't over, $PLAYER0. Not by a long shot. I shall return!"
-"Oh well. Can't blame a leader for trying, can you?"
-"Oh, why do I even bother? Your puny civilization isn't worth the effort it would take to destroy."
-"You spurn even our most reasonable requests! I am very disappointed in you, $PLAYER0! Well, see that it doesn't happen again or I shall be very cross!"
-"This is a big, cold world, $PLAYER0. You should do more to keep what few friends you have. $CIVNAME5 will remember your uncooperativeness in the future."
-"Very few individuals surprise $AI4. Pray that you don't continue to do so."
-"Where has this new found backbone sprung from? When the $CIVNAME6 people find out, don't expect such tolerance as I demonstrate today."
-"Wars have been started for less, but in this case your cities shall continue to stand. In this case."
-"You savage, ill-mannered, muck-slinger! This is intolerable!"
-"You will soon discover the gravity of your decision. Consider yourself warned."
-"What?! I have been rebuffed by a primate? You will pay for this."
-"Your un-mindfulness will be your ruin, $PLAYER0."
-"Let no man glory in the greatness of his own mind, but rather keep watch of his own wit!"
-"You are not free of fault, $PLAYER0. It is a miserable and evil man who makes a mockery of all things!"
-"I expected more generosity from you, $PLAYER0. We will not forget this."
-"You offend the $CIVADJ7 and shame your own people in this matter $PLAYER0! Your insolence has been noted."
-"I, $AI4 the Great, am offended by your lack of cooperation in this! Do not expect me to be as civil in our future dealings."
-"Hah! The older the buck, the harder the horn!"
-"When the drink is in, the sense is out, $PLAYER0! I will return when you are sober."
-"We will compose a death chant specifically for you, $PLAYER0, and we will chant it vigorously. You hear me?! VIGOROUSLY!"
-"I see that you can not be swayed easily. While I respect your fortitude, your reputation as power-monger remains."
-"I am merciful. I am forgiving. For now."
-"You are flawed by greed, $PLAYER0. Someday, someone more virtuous than yourself shall introduce you to humility."
-"While I am shocked that you would refuse my demands, $PLAYER0, I am impressed that you have called my bluff. Do not expect me to be so impressed next time."
-"I see... next time I will not ask so politely, $PLAYER0. I will not be denied what I want so easily again."
-"$PLAYER0, I have stricken your name from my list of civilizations that I was going to spare. If I were you, I would watch my back."
-"You have smudged the honor of the $CIVADJ6 people, $PLAYER0. They will be furious when they hear of your insolence and greed."
-"You have made a very grave mistake indeed, I will not forget this."
-"I am appalled at how you treat your superiors! Perhaps you should consult your foreign advisor before making rash decisions in the future!"
-"You may soon find that it was a very unwise decision to ignore my humble request, $PLAYER0."
-"What?! You spurn my humble request? I, $AI4 of the mighty $CIVADJ6 empire, will not soon forget this rude rebuke."
-"$PLAYER0, you are a brave fool to ignore my demand. My war council will soon convene to decide the fate of your pitiful lands and people.
-"I am sorely tempted to give you a first hand demonstration of the mighty $CIVADJ6 war machine. But it will have to wait, as I presently have other matters to attend to."
-"It is fortunate that the invincible $CIVADJ6 army is hotly engaged elsewhere, or the doom of the $CIVNOUN3 would be at hand."
-"Some free advice for you, $PLAYER0, which I suggest you heed: Do not again ignore the demands of $CIVNAME5 or the price will be paid with the lives of many innocent $CIVADJ2 people."
-"You are indeed fortunate, $PLAYER0, that $CIVNAME5 does not have a dire need of that tribute."
-"Rather insolent of you to refuse that request, $PLAYER0. For the time being, however, I will let this rebuke pass. Count yourself lucky!"
-"I, the great $AI4 of $CIVNAME5, am annoyed that you would dare to refuse my just demand. But not annoyed enough to mobilize my troops - yet."
-"What?! You REFUSE?? Well..."
-"I, $AI4 of $CIVNAME5, take your refusal to meet my demand as a personal affront. It will NOT be forgotten!"
-"The insolence of $CIVNAME1 astounds me, but I should not be surprised, as uncouth barbarians and wild pigs are always difficult to deal with."
-"Oh, dear me! Such effrontery to deny my polite request, $PLAYER0. And here all along I had thought you were born without a spine."
-"Very well then, we shall just have to do without."
-"That may end up costing you, $PLAYER0. But right now I must finish my painting of the remains of last night's dinner before the paints harden."
-"In time, $PLAYER0, you will come to regret your error."
-"The $CIVADJ2 civilization deserves wiser leadership, in a world as dangerous as this.  We hope you will come to your senses, $PLAYER0."
-"You choose to deny us our modest request, $PLAYER0.  Let us see how you survive the ravages of the world without the support of the $CIVADJ7."
-"You may soon learn that it was a very unwise decision to ignore my request, $PLAYER0. My patience is running thin, and the waters of Lake Titicaca yearn for your blood. Let this be a warning to you."
-"What?! You spurn my generosity? I, $AI4 of the mighty $CIVADJ7 empire, will not soon forget this rude rebuke. The spires of the Andes Mountains will soon echo with the death howls of your people."
-"$PLAYER0, you are a brave, but foolish, fool to ignore my demand. My war council will soon convene to decide the fate of your pitiful lands and people."
-"I'm sorely tempted to give you a jaguar's view of the mighty $CIVADJ6 war machine.  But it will have to wait, I'm afraid, as I have other matters to attend to at this moment. But please stay and enjoy our celebration of life… the bloodletting is about to begin."
-"It is fortunate that the invincible $CIVADJ6 army is hotly engaged elsewhere, or the doom of the $CIVNOUN3 would be at hand."
-"Some free advice for you, $PLAYER0: Do not ignore the demands of the jaguar and the $CIVADJ6 people, or the price will be the enslavement of many innocent $CIVADJ2 people."
+「很好。那么我们就让您去思考未来,可能是一个没有 $CIVNAME5 支持的未来……
+您在引诱我们展示优越的军事实力。建议您仔细想想谁……
+我明白了。啊嗯。嗯,如果不是 $CIVNAME5 的政治氛围,我们本会……
+我明白了。也许我低估了您,$PLAYER0。请放心,不会再次发生。我……
+您在冒巨大的风险,$PLAYER0。这次我放过您,但别逼我们太甚。
+呃,是的。嗯,通常我会立即宣战,但我的顾问似乎失去了……
+呃,是的。嗯,我会宣战,但您这脆弱的文明根本不值得费力。
+非常勇敢。我印象深刻。这次我们放过您,但不要指望我们的宽容……
+呸。但您还能期望 $CIVNAME1 这样的野蛮国家什么呢？您不值得被消灭……
+嗯,从法律上讲,我们有权消灭您,但,呃,我们有更大的鱼要……
+您在碰运气,$PLAYER0。这次您也许逃脱了,但下次您就……
+我想向 $CIVNOUN3 展示他们道路的错误。但我们将放过,暂时。
+哈！您确实有点骨气！干得好！反正我只是在开玩笑……
+您拒绝合作标志着 $CIVNOUN3 的末日。等我有空。您……
+无礼！您很幸运强大的 $CIVNAME5 不会把您从这个星球上抹去！我们……
+$PLAYER0,我对您很伤心失望。我以为我们是朋友！
+哦,好吧。为了 $CIVNAME5 和 $CIVNAME1 之间的长期友谊,我们不会……
+您这无礼之徒！您将后悔挫败母亲 $CIVNAME5 的那天！哦,您就等着……
+您很愚蠢,但很勇敢。我恭喜您。您将暂时存活……
+我会因您的无礼而毁灭您,但,呃,$CIVADJ6 人民今天格外仁慈……
+当然！我们只是在开玩笑！哈哈！有趣的笑话,呃？
+看来我低估了您,$PLAYER0。很好。我们将暂时放下此事……
+$PLAYER0,这真不友好。我对您很失望。您很幸运我们是个热爱和平的……
+可恶！我们的军队将开进您的城市——呃,只要我们有空……
+啊哈。好吧。您的无礼已被注意。我们将记住,下次。
+那么！您拒绝我们非常合理的要求？我们会记住的,下次您想要什么时……
+野蛮人真难对付。好吧,我们将让您那可悲的文明暂时存活……
+$CIVADJ6 人民欣赏他人的勇气——甚至是自杀式的勇气。我们将克制不……
+您拒绝来自您伟大朋友 $CIVNAME5 的非常合理的要求吗？多么失望。您……
+无法与您合理地打交道！啊——在我们忘记自己并做出某些……之前走吧
+所以您拒绝为和平事业做贡献,呃？多么失望。我希望您不要继续……
+我会把您的文明碾成尘埃——呃,如果我不是这么热爱和平的人的话。
+尽管我们为您做了这么多,您还是拒绝我们非常合理的要求？我们会记住这……
+什么？您拒绝我们的小要求？这种无礼无法容忍！您就等着吧,看？有一天……
+您有胆量。我喜欢那样。所以这次我不毁灭您。但下次我可能不那么仁慈……
+对您来说幸运的是,您那可悲的文明不值得被摧毁！
+就这样:您现在在我的名单上了,伙计。有一天您会得到应得的。等着瞧……
+对您来说幸运的是,我们目前拥有我们需要的所有牺牲品。下次您可能……
+众神指示我暂时饶恕您那可悲的文明。多么失望……
+您很勇敢,$PLAYER0。我为此敬您。您可以和平地离开。
+$PLAYER0,您的无礼已被注意。我们会记住您。
+很好。我们会让您暂时存活。但我们会回来的！
+$CIVADJ2 人民有一位勇敢的领袖。我向您致敬！
+这还没完,$PLAYER0。远远没有。我会回来的！
+哦,好吧。不能怪一个领袖去尝试,对吧？
+哦,我何必费心？您那微不足道的文明不值得毁灭所需的努力。
+您甚至拒绝我们最合理的要求！$PLAYER0,我对您很失望！嗯,确保……
+这是一个又大又冷的世界,$PLAYER0。您应该更加努力来维持您那为数不多的朋友。$CIVNAME5……
+很少有人能让 $AI4 惊讶。祈祷您不会继续这样做。
+这新发现的骨气从何而来？当 $CIVNAME6 人民发现时,不要指望……
+战争以比这更小的事开始,但在这种情况下您的城市应继续屹立。在这种情况下……
+您这野蛮、无礼、抹黑者！这是不可容忍的！
+您很快就会发现您决定的重要性。警告您了。
+什么？我被一只灵长类拒绝了？您会为此付出代价。
+您的不谨慎将是您的毁灭,$PLAYER0。
+没有人应为自己的智慧而自夸,反而应留心自己的机智！
+$PLAYER0,您并非没有过错。一个可悲而邪恶之人嘲笑一切……
+$PLAYER0,我对您期望更多慷慨。我们不会忘记这一点。
+您冒犯了 $CIVADJ7 并羞辱了您自己的人民,$PLAYER0！您的无礼已被……
+我,$AI4 伟人,因您在这件事上缺乏合作而感到冒犯！别期望我会像……
+哈！鹿越老,角越硬！
+酒入喉,理智出,$PLAYER0！我会在您清醒时再来。
+我们将专门为您,$PLAYER0,创作一首死亡之歌,并将慷慨激昂地吟唱。您……
+我看您不易被说服。虽然我尊重您的刚毅,但您作为权力掮客的声誉……
+我仁慈。我宽容。暂时。
+$PLAYER0,您被贪婪所困。总有一天,比您更高尚之人会让您明白……
+$PLAYER0,虽然我对您拒绝我的要求感到震惊,但我对您敢于叫板……
+我明白了……下次我不会如此有礼地请求,$PLAYER0。我不会这么轻易被拒绝……
+$PLAYER0,我已将您的名字从我本打算饶恕的文明名单上划掉。如果我……
+$PLAYER0,您玷污了 $CIVADJ6 人民的荣誉。他们听到时会愤怒……
+您犯了一个非常严重的错误,我不会忘记这一点。
+我对您对待上级的态度感到震惊！或许您应该在拒绝前咨询您的外交顾问……
+您可能很快就会发现,忽视我卑微的要求是一个非常不明智的决定,$PLAYER0。
+什么？您拒绝我卑微的要求？我,$AI4,强大 $CIVADJ6 帝国的统治者,不会很快忘记这一侮辱……
+$PLAYER0,您是个勇敢的傻瓜,竟敢忽视我的要求。我的战争委员会很快将召开会议决定……
+我极想向您亲身体验强大 $CIVADJ6 战争机器的威力。但……
+幸运的是,无敌的 $CIVADJ6 军队正忙于他处,否则 $CIVADJ7 的末日……
+$PLAYER0,我给您一个免费建议,请您聆听:不要再忽视 $CIVADJ6 的要求……
+$PLAYER0,您确实幸运,$CIVNAME5 没有迫切需要那笔贡品。
+$PLAYER0,拒绝该要求可真无礼。不过暂时,我会让这件事……
+我,伟大的 $AI4,$CIVNAME5,很恼火您竟敢拒绝我的公正要求。但不是……
+什么？您拒绝了？？那好……
+我,$CIVNAME5 的 $AI4,将您拒绝满足我的要求视为个人冒犯。这不会是……
+$CIVNAME1 的无礼令我震惊,但我并不惊讶,毕竟未开化的野蛮人和……
+哦,天哪！如此厚颜无耻地拒绝我的礼貌请求,$PLAYER0。我一直以为……
+「很好,那么我们就将勉强度日。」
+这可能会让您付出代价,$PLAYER0。但现在我必须完成我关于……
+「总有一天,$PLAYER0,您会后悔自己的错误。」
+「$CIVADJ2 文明理应拥有更明智的领袖,在如此危险的世界中。我们希望您……
+「您选择拒绝我们微小的请求,$PLAYER0。让我们看看您如何在这场……
+您可能很快就会明白,忽视我的请求是一个非常不明智的决定,$PLAYER0。我的耐心……
+什么？您拒绝我的慷慨？我,$AI4,强大 $CIVADJ7 帝国的统治者,不会很快忘记这一……
+$PLAYER0,您是个勇敢但愚蠢的傻瓜,竟敢忽视我的要求。我的战争委员会很快将……
+「我极想带您看看强大 $CIVADJ6 战争机器的美洲豹视角。但……
+幸运的是,无敌的 $CIVADJ6 军队正忙于他处,否则 $CIVADJ7 的末日……
+「$PLAYER0,一些免费建议:不要忽视美洲豹和 $CIVADJ6 人民的要求……
 
 
 
@@ -425,79 +425,79 @@ $PLAYER0,赠予我 $GET3,我将向伟大的美洲豹祈祷,让 $CIVADJ2 免受其獠牙之害……
 
 
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ)
-; $LEADER3 = AI's leader.
-; $CIVNAME4 = AI's civ.
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $LEADER3 = AI 的领袖
+; $CIVNAME4 = AI 的文明
 #AIRENEGOTIATE
 #civ 0
 #power 0
 #mood 1
 #random 6
-"Friend $PLAYER0, this pact is about to expire. We believe that its usefulness is over. I hope you are not offended."
-"$PLAYER0, this deal is about to end. While we have enjoyed trading with you, I don't think that it would be useful to extend it."
-"This pact is about over, $PLAYER0. $CIVNAME4 salutes you for being a fair trading partner. Unfortunately, we do not believe that extending this deal is in our best interests."
-"This arrangement between $CIVNAME1 and $CIVNAME4 is about to expire. We thank you for dealing fairly with us, but we do not wish to extend the deal at this time."
-"Greetings from $LEADER3. Our trading agreement is about to expire. We hope you will understand if we do not wish to extend it at this time."
-"$PLAYER0, I regretfully inform you that this trade agreement is about to expire, and $CIVNAME4 does not wish to extend it."
-"Greetings. While we have enjoyed trading with you, we feel that this arrangement is not longer good for our people. It is time for the deal to end."
-"This agreement is about to expire, and I regret to inform you that we don't wish to extend it."
-"This agreement is about to expire. While we do not wish to extend it, we do thank you for dealing fairly with us."
-"This deal is about to expire, $PLAYER0. I believe we should let it do so."
-"This arrangement between $CIVNAME4 and $CIVNAME1 is about to expire, and frankly, not a moment too soon! I hope you will not be offended if $CIVNAME4 has no desire to extend it."
-"This deal is about to end. I recommend that we give it a decent burial and get on with business."
-"This agreement is about to end, $PLAYER0, and not a moment too soon. I have no desire to extend it."
-"This agreement is about to end. To be blunt, you might as well forget about extending it."
-"This arrangement between $CIVNAME4 and $CIVNAME1 is ending. I see no reason why we would want to extend it."
-"This deal is ending, thank heavens. $CIVNAME4 wants no further part of it."
-"This deal is over. Don't even think about extending it."
-"This arrangement is over, and we aren't going to extend it. Deal with it."
+朋友 $PLAYER0,这协议即将到期。我们相信其效用已尽。希望您……
+$PLAYER0,这笔交易即将结束。虽然我们乐于与您交易,但我认为……
+这协议即将到期,$PLAYER0。$CIVNAME4 向您致敬,因为您是公平的贸易伙伴。可惜……
+$CIVNAME1 与 $CIVNAME4 之间的安排即将到期。我们感谢您的公平交易……
+来自 $LEADER3 的问候。我们的贸易协议即将到期。我们希望您能理解……
+$PLAYER0,我遗憾地通知您,此贸易协议即将到期,$CIVNAME4 不……
+问候。虽然我们乐于与您交易,但我们认为此安排不再……
+此协议即将到期,我遗憾地通知您,我们不希望延长它。
+此协议即将到期。虽然我们不希望延长它,但我们确实感谢您的公平……
+这笔交易即将到期,$PLAYER0。我认为我们应该让它自然终止。
+$CIVNAME4 与 $CIVNAME1 之间的安排即将到期,坦白说,来得正好……
+这笔交易即将结束。我建议我们给它一个体面的葬礼并继续业务。
+此协议即将结束,$PLAYER0,而且来得正好。我无意延长它……
+此协议即将结束。坦率地说,您还不如忘了延长它。
+$CIVNAME4 与 $CIVNAME1 之间的安排即将结束。我看不出我们为什么要……
+这笔交易即将结束,谢天谢地。$CIVNAME4 不再想参与。
+这笔交易结束了。甚至不要考虑延长它。
+此安排已结束,我们不打算延长它。接受吧。
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $AI3 = AI's name
-; $CIVNAME4 = AI's Civ
-; $CIVADJ5 = AI's people (ADJ)
-; $CIVADJ6 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $AI3 = AI 的名称
+; $CIVNAME4 = AI 的文明
+; $CIVADJ5 = AI 的人民(形容词)
+; $CIVADJ6 = AI 的人民(名词)
 #AIRENEGOTIATEPEACE
 #civ 1
 #power 1
 #mood 0
 #random 1
-"$PLAYER0, our treaty is on the verge of expiring. Do you not think we should renew our commitment to peace?"
-"For the good of the world, we should renew our treaty. Let it not be said that the $CIVADJ6 broke the peace!"
-"$PLAYER0, our peace treaty is about to expire. For the sake of world peace, we will extend it if you desire."
-"$PLAYER0, our peace treaty is about to expire. Should we not renew it and confound the world with the unshakeable friendship of our two people?"
-"$PLAYER0, the treaty between $CIVNAME4 and $CIVNAME1 has been profitable for both of our people. Should we not renew it now?"
-"You will be relieved to know, $PLAYER0, that $CIVNAME4 has decided to renew our peace treaty."
-"$CIVNAME4 would like to extend our peace treaty, $PLAYER0. Do you agree?"
-"The allotted time for our peace treaty is ending. Shall we not extend it?"
-"You have an amusing little culture, $PLAYER0, and it pleases me not to wipe it from the face of the planet. Shall we renew our peace treaty?"
-"This peace treaty has been profitable for both $CIVNAME4 and $CIVNAME1. Come, friend: let us extend it!"
-"I, Mighty $AI3, would like to extend our peace treaty. Will you take my hand in friendship?"
-"Let it not be said that Mighty $CIVNAME4 cannot be merciful even to the lowliest of people. Come: let us extend our peace treaty!"
-"$CIVNAME4 extends greetings to our friend, $PLAYER0! Our peace treaty is about to expire: shall we not extend it?"
-"Let us extend our peace treaty, $PLAYER0, and our friendship will last for a thousand years!"
-"The friendly $CIVADJ5 folk would like to continue their partnership with your cute little culture, $PLAYER0. Will $CIVNAME1 renew our peace treaty?"
-"What the world needs now, $PLAYER0, is love: sweet love. Will you extend our peace treaty?"
-"$PLAYER0, our peace treaty is about to expire. It pleases the $CIVADJ5 people to extend it."
-"Mother $CIVNAME4 graciously offers to extend the present peace treaty. Isn't that nice of us?"
-"Peace is the first flower of the world, $PLAYER0. Shall we not extend our treaty?"
-"Our peace treaty is about to expire. It would benefit both our people if we were to extend it."
-"As a great lion can exist in harmony with a lowly jackal, our people too can live in peace. Will you extend our peace treaty?"
-"The $CIVADJ5 people wish to extend our peace treaty, $PLAYER0. I hope that the great $CIVADJ2 people will agree."
-"All we are saying, is 'give peace a chance.' Let's renew our peace treaty, $PLAYER0: what do you say?"
-"Conflict is bad for business, $PLAYER0, don't you think? Let's renew our peace treaty."
-"Our peace treaty is about to expire, $PLAYER0. The $CIVADJ5 people would be sorrowful indeed if we did not extend it."
-"Peace is better than war. $PLAYER0, let us renew the treaty between $CIVNAME4 and $CIVNAME1!"
-"Let it not be said that $CIVNAME4 was the first to break the peace - even when we could destroy you with ease. Shall we extend our treaty?"
-"By the grace of God, the peace between us has held. The $CIVADJ5 people would like to extend the treaty with $CIVNAME1. Will you agree?"
-"Blessed are the peacemakers, $PLAYER0. Will you not agree to extend our treaty?"
-"$CIVNAME4 has enjoyed the peace between us, $PLAYER0. It would be in your best interests to agree to renew it."
-"The treaty between $CIVNAME4 and $CIVNAME1 is about to expire. In the interests of world peace, I sincerely hope that you will agree to extend it."
-"My people hate war, $PLAYER0. Let us ensure the peace by extending our treaty!"
+$PLAYER0,我们的条约即将到期。您不认为我们应重续承诺吗……
+为了世界的福祉,我们应重续条约。不要说 $CIVADJ6 破坏了……
+$PLAYER0,我们的和平条约即将到期。为了世界和平,如果您愿意,我们将延长……
+$PLAYER0,我们的和平条约即将到期。我们不应重续并以友谊令世界惊讶吗？
+$PLAYER0,$CIVNAME4 与 $CIVNAME1 之间的条约对双方人民都有利。是否……
+$PLAYER0,您会很高兴知道,$CIVNAME4 决定重续我们的和平条约。
+$CIVNAME4 希望延长我们的和平条约,$PLAYER0。您同意吗？
+我们的和平条约分配时间即将结束。我们不应延长吗？
+$PLAYER0,您那有趣的小文化令我高兴,不将其从这个……抹去使我愉快……
+此和平条约对 $CIVNAME4 与 $CIVNAME1 都有利。来,朋友:让我们延长……
+我,强大的 $AI3,愿延长我们的和平条约。您愿与我握手言欢吗？
+不要说强大的 $CIVNAME4 对最卑微的人民也不能仁慈。来:让我们……
+$CIVNAME4 向我们的朋友 $PLAYER0 致意！我们的和平条约即将到期:我们要不要……
+让我们延长和平条约,$PLAYER0,我们的友谊将持续千年！
+友好的 $CIVADJ5 人民希望继续与您那可爱的小文化合作……
+世界现在需要的是,$PLAYER0,爱:甜蜜的爱。您愿延长我们的和平条约吗？
+$PLAYER0,我们的和平条约即将到期。$CIVADJ5 人民乐于延长。
+母亲 $CIVNAME4 仁慈地提供延长现行和平条约。我们不是很友善吗？
+和平是世界第一花朵,$PLAYER0。让我们不要延长条约好吗？
+我们的和平条约即将到期。如果我们延长,这对我们双方人民都有利。
+正如大狮子能与卑微的豺和谐共处,我们的人民也可以和平共处。您会……
+$CIVADJ5 人民希望延长我们的和平条约,$PLAYER0。我希望伟大的 $CIVADJ2 人民……
+我们要说的就是,'给和平一个机会'。让我们重续和平条约,$PLAYER0:您意下如何？
+冲突对生意不利,$PLAYER0,不是吗？让我们重续和平条约。
+我们的和平条约即将到期,$PLAYER0。$CIVADJ5 人民若我们不延长会很悲伤……
+和平胜过战争。$PLAYER0,让我们重续 $CIVNAME4 与 $CIVNAME1 之间的条约！
+不要说 $CIVNAME4 是第一个破坏和平的——即使我们能摧毁您……
+承蒙上帝恩典,我们之间的和平得以维持。$CIVADJ5 人民愿延长条约……
+缔造和平者有福了,$PLAYER0。您不愿同意延长我们的条约吗？
+$CIVNAME4 一直很享受我们之间的和平,$PLAYER0。为了您的最大利益,同意……
+$CIVNAME4 与 $CIVNAME1 之间的条约即将到期。为了世界和平,我建议……
+我的人民憎恨战争,$PLAYER0。让我们延长条约来确保和平！
 "$CIVNAME4 wishes to continue our peace treaty, $PLAYER0. For the sake of $CIVNAME1, I sincerely recommend that you agree to extend it."
 "$AI3 salutes Mighty $PLAYER0. Our peace treaty is about to expire: let us extend it and continue our most successful partnership!"
 "Perhaps an extension of the peace treaty would ease tensions between us."
