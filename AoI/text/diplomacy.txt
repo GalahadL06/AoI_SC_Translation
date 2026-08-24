@@ -2838,76 +2838,76 @@ $CIVADJ7 向您致意。您现在希望投降吗?
 欢迎,$PLAYER0。您希望讨论和平条款吗?
 我们很荣幸您选择光临,$PLAYER0。请问……
 我可以提醒您我们正在交战吗,$PLAYER0?您为何来我们面前?
-"Greetings, $PLAYER0. Shall we discuss the terms of your surrender?"
-"I, $AI4, Most Beloved Ruler of the etcetera, etcetera, grant your tiresome request for an audience. Well?"
-"You wish to speak to me? Well, go ahead."
-"I, $AI4, Most Beloved Ruler of the etcetera, etcetera, grant your tiresome request for an audience. Well?"
-"You are a horrible person, $PLAYER0, and we are at war. Why have you come here?"
-"$CIVNAME5 will crush you, you know. Don't you think you should surrender before your people lose everything?"
-"$PLAYER0, my future slave. Enjoying your last days of freedom?"
-"$PLAYER0, I've truly enjoyed leveling your culture. Have you come to beg for mercy?"
-"Well, my spies have reported your assassination prematurely it seems. Speak before I fulfill that prophecy myself!"
-"You unwisely have contested the $CIVADJ6 people. Tell me you have learned your lesson."
-"It seems your nation teeters on the brink of oblivion. Have you come to beg for $AI4 forgiveness?"
-"Your blood decorates our weapons. Speak quickly or it shall decorate my palace." 
-"I should kill you where you stand, but I am counseled against it. It's your lucky day."
-"You dare come into the presence of $AI4? You're either very stupid or very brave." 
-"Say what you've come to say, $PLAYER0. Then run. Run for your life."
-"What is it you wish to discuss, $PLAYER0?"
-"I will entertain pleas for mercy at this time, $PLAYER0. Proceed."
-"Why are you here, $PLAYER0? Do you seek peace?"
-"Why have you contacted me, $PLAYER0?"
-"Do not waste the time of me or my court, $PLAYER0. Speak up or be gone with you!"
-"We have already composed the terms of your surrender, $PLAYER0. All you need to do is request them."
-"What is that horrid odor? Ah, I see, we have a visitor. Are you here regarding our little squabble?"
-"Ah, there you are $PLAYER0! Your smell precedes you. Are you here to surrender?"
-"The mere sight of you offends me, $PLAYER0. I do hope you have something important to say."
-"Ah, my foe! Have you come here to discuss peace?"
-"Lo! Do I see my enemy before me? Surely there must be something important to discuss?"
-"Do you tire of our conflict, $PLAYER0? Have you come to discuss peace?"
-"Why are you here, $PLAYER0? Be quick!"
-"Do you wish for this war to end? Why have you contacted me?"
-"Have you come here to make a peace offering, $PLAYER0?"
-"Why are you here, $PLAYER0? We are at war!"
-"Do you fear death, $PLAYER0? Is that why you are here?"
-"You wish to surrender, $PLAYER0?"
-"Greetings, $PLAYER0. $CIVNAME5 is mighty, but she prefers peace to war. Let us end this bloody struggle."
-"Welcome, $PLAYER0. Come, let us end this pointless conflict."
-"$PLAYER0, what do you want to discuss with me?"
-"$CIVNAME1's doom is assured, $PLAYER0, but it amuses me to listen to your pleas for mercy. You may begin."
-"Why are you here, $PLAYER0? Our people are at war."
-"The $CIVADJ2 people are the sworn enemies of $CIVNAME5. Why do you seek audience with me?"
-"$CIVNAME5 greets you, our sworn enemy!"
-"$CIVNAME1's doom is assured, $PLAYER0, but it amuses me to listen to your pleas for mercy. You may begin."
-"We acknowledge your request to meet. Now be quick, we have $CIVNOUN3 to kill!"
-"I have enjoyed our combat immensely, $PLAYER0. Do you tire of it? Is that why you are here?"
-"Why are you here, $PLAYER0? Do you wish to surrender?"
-"You have been an admirable foe, $PLAYER0. One who has been worthy of our best efforts. Do you seek peace with us?"
-"Save yourself the embarrassment of a humiliating and thorough defeat, $PLAYER0. Yield now."
-"I will grant you an audience, $PLAYER0. Make it quick."
-"You are beaten, $PLAYER0. Admit defeat so that we may end this war."
-"I should have you killed for your boldness, $PLAYER0, but I am a reasonable man. I will listen to your pleas."
-"You send the goose with a message to the den of the fox?"
-"You have come to surrender I presume? Otherwise, I do not wish to hear it."
-"Why is it you contact me, $PLAYER0? Do you seek peace."
-"To know HIM is to know peace, $PLAYER0. Do you seek HIM?"
-"Why are you here, my foe?"
-"Might I remind you that we are at war, $PLAYER0. You have no business here, unless you are seeking peace."
-"Do you have the resolution to this conflict in hand? If not, be gone with you!"
-"You have great courage coming before me like this, $PLAYER0, while our people are at war. What do you want to discuss?"
-"Mere words are unlikely to avert your doom, $PLAYER0!"
-"What does evil seek in requesting my audience, $PLAYER0?"
-"You seek an audience with me?! Make it quick, $PLAYER0!"
-"You smile and greet me despite being my enemy? I am intrigued."
-"Despite propaganda spread by my enemies, I am NOT a cannibal. Come closer."
-"The mouse walks boldly among the lion's brood? Why does it dare so?"
-"This is highly unusual, $PLAYER0. I will entertain you eccentricities for now."
-"Do not anger me, $PLAYER0, or you may never return to your people."
-"I have no patience for idle chatter, $PLAYER0. If this is not regarding peace, I do not want to hear it."
-"I will NEVER be taken alive, $PLAYER0! Is this regarding your own surrender?"
-"You have walked in here upright to speak with me, $PLAYER0. Whether you leave, lying on your back and bleeding, depends on what you have to say."
-"Mere words are unlikely to avert your doom, $PLAYER0! Why are you here?"
-"This war is tearing us apart...why do we fight so? Have you come to discuss terms of peace?"
+致敬,$PLAYER0。我们讨论您的投降条件好吗?
+我,$AI4,等等等等的最受爱戴的统治者,准许您那烦人的……
+您想跟我说话?好,请说。
+我,$AI4,等等等等的最受爱戴的统治者,准许您那烦人的……
+$PLAYER0,您是个可怕的人,而且我们正在交战。您为何来此?
+$CIVNAME5 会碾碎您,您知道。在我们消灭您之前,您不认为应该投降吗?
+$PLAYER0,我未来的奴隶。享受您最后的自由日子吧?
+$PLAYER0,我真的非常享受夷平您的文化。您是来乞求怜悯的吗?
+嗯,我的间谍过早地报告了您的刺杀。来……在您被之前说。
+您不明智地与 $CIVADJ6 人民对抗。告诉我您已吸取教训……
+看来您的国家正摇摇欲坠于毁灭的边缘。您是来乞求怜悯的吗?
+您的鲜血装饰着我们的武器。快点说,否则它将装饰我的宫殿。
+我应该当场杀了您,但我被劝阻。这是您的运气,因为我……
+您敢出现在 $AI4 面前?您要么很蠢,要么很勇敢……
+说出您来要说的话,$PLAYER0。然后跑。为您的性命而跑。
+$PLAYER0,您想讨论什么?
+$PLAYER0,我此时愿意听取求饶。请讲。
+$PLAYER0,您为何来此?您是寻求和平吗?
+$PLAYER0,您为何联系我?
+$PLAYER0,不要浪费我或我的朝臣的时间。说出来,否则走开。
+$PLAYER0,我们已拟好您的投降条件。您所要做的只是……
+那是什么难闻的气味?啊,我看到了,我们有访客。您来此是……
+啊,您在那,$PLAYER0!您的气味先于您而来。您是来投降的吗?
+仅是看到您就令我冒犯,$PLAYER0。我希望您有重要的事……
+啊,我的敌人!您是来此讨论和平的吗?
+看哪!我看到我的敌人就在我面前?必定有重要的事要……
+$PLAYER0,您厌倦我们的冲突了吗?您是来讨论和平的吗?
+$PLAYER0,您为何来此?快点!
+您希望这场战争结束吗?您为何联系我?
+$PLAYER0,您是来此提出和平提议的吗?
+$PLAYER0,您为何来此?我们正在交战!
+$PLAYER0,您怕死吗?那就是您来此的原因?
+$PLAYER0,您想投降?
+致敬,$PLAYER0。$CIVNAME5 强大,但她偏好和平而非战争。让我们……
+欢迎,$PLAYER0。来吧,让我们结束这场毫无意义的冲突。
+$PLAYER0,您想与我讨论什么?
+$CIVNAME1 的毁灭已成定局,$PLAYER0,但听听您的求饶还是……
+$PLAYER0,您为何来此?我们的人民正在交战。
+$CIVADJ2 人民是 $CIVNAME5 的死敌。您为何求见?
+$CIVNAME5 向您致意,我们的死敌!
+$CIVNAME1 的毁灭已成定局,$PLAYER0,但听听您的求饶还是……
+我们承认您的会面请求。快点,我们有 $CIVNOUN3 要杀!
+$PLAYER0,我极其享受我们的战斗。您厌倦了吗?那就是……
+$PLAYER0,您为何来此?您希望投降吗?
+$PLAYER0,您一直是个令人钦佩的对手。一个值得我们最大努力的……
+$PLAYER0,省去您那屈辱而彻底的失败之尴尬吧。
+$PLAYER0,我将准许您的觐见。简短点。
+$PLAYER0,您被打败了。承认失败,以便我们能结束这场战争。
+$PLAYER0,凭您的放肆我本该杀了您,但我是个理性的人……
+您派只鹅带着口信进入狐狸的巢穴?
+我猜您是来投降的?否则,我不想听。
+$PLAYER0,您为何联系我?您是寻求和平。
+认识祂就是认识和平,$PLAYER0。您是寻求祂吗?
+$PLAYER0,我的敌人,您为何来此?
+$PLAYER0,我可以提醒您我们正在交战。除非……否则您没理由在此。
+若您手头没有解决这场冲突的方法,就滚!
+$PLAYER0,在我们的人民正在交战之时,您如此勇敢地来到我面前……
+光凭言语无法逃脱您的厄运,$PLAYER0!
+$PLAYER0,邪恶之人求见我所为何事?
+您想求见我?!简短点,$PLAYER0!
+您是我的敌人却向我微笑致意?我感到好奇。
+不管我敌人的宣传如何,我绝不是食人者。靠近些。
+老鼠大胆地走在狮群之中?它为何敢如此?
+$PLAYER0,这非常不寻常。我将暂且容忍您的怪癖。
+$PLAYER0,不要激怒我,否则您可能再也回不到您的人民那里。
+$PLAYER0,我没耐心闲聊。如果不是关于和平,……
+$PLAYER0,我绝不会束手就擒!这是否关于您自己的投降?
+$PLAYER0,您直立着走进这里与我说话。无论您是否……
+光凭言语无法逃脱您的厄运,$PLAYER0!您为何来此?
+这场战争正在撕裂我们……我们为何而战?您是来讨论……
 "I do not understand why my enemy would seek an audience with me, but I will humor you...for now."
 "$PLAYER0!? My enemy visits me? For what reason?"
 "I was advised against taking this meeting $PLAYER0. You are still my foe, but I will humor your request for an audience just this once."
