@@ -158,27 +158,27 @@
 「我必须坚持让您免费提供 $GET3。这纯粹是生意,$PLAYER0,不带个人恩怨。」
 「$PLAYER0,我要求 $GET3,不带任何附加条件!不必在意我能从这笔交易中得到什么,而应想想您若拒绝我会失去什么。」
 「$PLAYER0,我总能得到我想要的,而今天我想要 $GET3。也许有朝一日,您也能有资格向其他野蛮人提要求,但在那之前,庆幸我决定对此温和以待吧。」
-"Hail ye Givers! A guest has come who has need of your fire! What gifts do you set before him?"
-"You could not ask for a better burden than a friend in need, $PLAYER0, and this friend needs, $GET3."
-"Let no man stint he who has suffered greatly and is in need of wealth, $PLAYER0. Kindly gift me, $GET3, and we shall remain friends."
-"While I can not provide the reasons now, our need for $GET3 is severe. Please gift $GET3 to us so that we may continue to be on civil terms."
-"Bestow gifts upon your superiors and you are likely to be rewarded a hundred times over. Ignore the advice of wise-men, and you risk being flogged about the head, neck, face, and shoulders."
-"For the sake of our continued friendship, provide the great people of $CIVNAME6 with a tribute."
-"We demand, $GET3! Place this demand upon your shoulders and make no mention of its burden, $PLAYER0."
-"The children of the antlered God loom over your puny nation, $PLAYER0. Offer us the gift of $GET3, and we will spare you, for now!"
-"The earth-mother demands that you serve her children, $PLAYER0! Provide us with $GET3 to appease her!"
-"Ensure your position among the righteous by freely offering that which you value most. $GET3 is what the $CIVADJ7 people seek. Indulge this minor request, lest they rise against you."
-"Provide $GET3 to the $CIVADJ7 people, and they will praise your sacrifice, deny them this and tempt their wrath."
-"I require $GET3, but have nothing suitable to offer in return. Instead, I shall submit prayers of peace unto you. Without $GET3, however, I can guarantee no peace."
-"My senators have advised me that you have obtained $GET3! Is this true? Hand it over at once, and I will not take it by force."
-"$PLAYER0, I understand that you have $GET3. This would surely be an invaluable asset for the $CIVADJ7 people. We demand that you share $GET3 with $CIVNAME6 at once!"
-"I see the fate of the $CIVADJ2 people before me, $PLAYER0. Pay tribute to $CIVNAME6, or be flattened under our heel along the path to glory."
-"$PLAYER0! You have not been a dutiful friend, tribute this to me now or suffer!"
-"Forsake greed, friend! Provide me with a tribute, or tempt the anger of the $CIVADJ7 people."
-"Serve the $CIVADJ7 people with this courtesy, or risk angering them."
-"In our land it is customary that the meek honor the brave, and so should it be that you honor me, $AI5 of the $CIVADJ7."
-"It is a great honor that we meet again. Perhaps you have something small to offer me, $AI5 of the mighty $CIVADJ7, for my troubles in coming to pay you this visit, no?"
-"Now would be an opportune time to pay your respects to the powerful $CIVADJ6 civilization by fulfilling this humble request."
+「向施予者致敬!有客人来了,他需要你们的炉火!你们在他面前摆上什么礼物?」
+「$PLAYER0,没有比一个需要帮助的朋友更好的重担了,而这位朋友需要 $GET3。」
+「$PLAYER0,谁饱经磨难、亟需财富,就不要亏待他。请惠赠我 $GET3,我们将继续做朋友。」
+「虽然我现在无法说明理由,但我们对 $GET3 的需求极为迫切。请把 $GET3 赠予我们,以便我们继续保持友好关系。」
+「向您的上主馈赠礼物,您很可能会得到百倍的回报。无视智者的忠告,您就有被抽打头、颈、脸和肩膀之虞。」
+「为了我们友谊的延续,请向伟大的 $CIVNAME6 人民进贡。」
+「我们要求 $GET3!把这个要求扛在您肩上,且不要提它的沉重,$PLAYER0。」
+「鹿角之神的子民笼罩着您那卑微的国家,$PLAYER0。向我们献上 $GET3 之礼,我们将饶过您——暂时!」
+「大地之母要求您侍奉她的子民,$PLAYER0!向我们提供 $GET3 以平息她的怒火!」
+「无偿献出您最珍视之物,以确保您在正义者中的地位。$CIVADJ7 人民想要的是 $GET3。请满足这个小小的请求,免得他们起而反抗您。」
+「向 $CIVADJ7 人民提供 $GET3,他们将赞颂您的牺牲;拒绝他们,便是试探他们的怒火。」
+「我需要 $GET3,但没有合适的东西作为回报。我将为您献上和平的祈祷。然而,若没有 $GET3,我可无法保证和平。」
+「我的元老们告知我,您得到了 $GET3!是真的吗?立刻交出来,我就不必动用武力夺取。」
+「$PLAYER0,我知道您有 $GET3。这对 $CIVADJ7 人民来说定是无价之宝。我们要求您立即与 $CIVNAME6 分享 $GET3!」
+「我看到了 $CIVADJ2 人民在我面前的命运,$PLAYER0。向 $CIVNAME6 进贡,否则在我们通往荣耀的路上被踩扁。」
+「$PLAYER0!您一直不是个尽责的朋友,现在就向我进贡,否则受苦吧!」
+「摒弃贪婪,朋友!向我进贡,否则试探 $CIVADJ7 人民的愤怒。」
+「以此礼节侍奉 $CIVADJ7 人民,否则冒着激怒他们的风险。」
+「在我们的土地上,怯懦者向勇敢者致敬是惯例,因此您也应当敬重我,$CIVADJ7 的 $AI5。」
+「我们再次相见,实为荣幸。或许您有什么小东西可以给我,$CIVADJ7 的 $AI5,作为我此次造访的辛劳之报,不是吗?」
+「现在是向强大的 $CIVADJ6 文明表达敬意的良机,方式便是满足这个谦卑的请求。」
 "$PLAYER0, grant me $GET3 and I will pray to Kumarbis, the mighty storm god, that he spare the $CIVADJ2 lands from his wrath."
 "$PLAYER0, grant the $CIVADJ6 people $GET3 and I will refrain from loosing my brigands of warriors to smite your pitiful people... at least for now."
 "Kumarbis has spoken to me, $AI5, great leader of the $CIVADJ8. The storm god insists that now would be a good time for the $CIVADJ2 people to show their friendship by granting $GET3."
