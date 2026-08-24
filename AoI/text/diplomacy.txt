@@ -1608,86 +1608,86 @@ $PLAYER0,您不能这么轻易就吓住 $CIVNAME5 人民。我们等候您的……
 有种就放马过来!
 $CIVNAME5 不会被吓倒,$PLAYER0。
 $PLAYER0,您一直低估我们!$CIVNOUN3 将为您的傲慢付出代价……
-"Bring it on, baby! Bring it on!"
-"Mighty $CIVNAME5 has defeated stronger enemies than $CIVNAME1. We ignore your hollow threats."
-"Not a chance. Come on and die."
-"Your threats are ridiculous. $CIVNAME5 will destroy you!"
-"Never! We will fight to the last!"
-"Your forces will be destroyed. Bring them on."
-"We eagerly await your attack! We will destroy your warriors in detail!"
-"$CIVNAME5 does not cave in to terrorism. The outlaw state of $CIVNAME1 will pay for its arrogance."
-"Hah! We do not frighten so easily!"
-"We do not fear your puny forces!"
-"$CIVNAME1 does not frighten us. We'll destroy anything you throw at us."
-"We will bury you!"
-"Are you kidding? We're MUCH stronger than you! We will wipe your pathetic armies off of the planet!"
-"Your arrogance is misplaced, $PLAYER0. We will not surrender!" 
-"Your puny warriors will fall before us like grass before a scythe! We will not surrender."
-"The lion does not surrender to the sheep. We will destroy you."
-"Not a chance, $PLAYER0."
-"If your forces attack us, they will be destroyed. End of discussion."
-"You are misguided, $PLAYER0: it is YOU who should be surrendering. I propose to move on your works immediately."
-"$CIVNAME5 does not surrender to terrorists."
-"Excellent. The streets will run red with the blood of your warriors."
-"We will discuss peace when you are brought in chains before us!"
-"$CIVNAME5 is not intimidated by you, $PLAYER0. Let's get on with it."
-"Not a prayer, $PLAYER0."
-"Do you seek to talk us to death, $PLAYER0? We will settle this by test of arms. Go now."
-"$CIVNAME5 will fight on, $PLAYER0."
-"$CIVNAME1 cannot frighten us with mere words. We will not surrender."
-"Talk is cheap, $PLAYER0. We ignore your hollow threats."
-"We do not fear the coming battles. Do you?"
-"Surrender? While our forces are poised to deliver the killing blow? Do not make me laugh!"
-"You need better military intelligence, $PLAYER0. It is YOU who should be looking to surrender - not us!"
-"The gods will protect us against your evil armies. We do not surrender!"
-"What? End this now, when it's about to get good and bloody? You're dreaming!"
-"Sorry, no. We're having way too much fun obliterating you."
-"Deluded fool! We do not fear you!"
-"Are you mad? The $CIVADJ6 people do not collapse at the first threat of danger!"
-"Come on then. Your warriors will fall before us like cattle."
-"We ignore your empty threats."
-"We laugh at your empty threats!"
-"You are badly deluded. Go now and prepare to die!"
-"The $CIVADJ6 people have more backbone than that, $PLAYER0. We will not surrender."
-"Oh please! This war isn't over - not by a long shot. Come back when you have a more credible threat."
-"Tell your story walking, $PLAYER0. We're not buying it."
-"Were you one of our hounds, growling and nipping, we would teach you a lesson. But as the $CIVNOUN3 are lesser creatures than dogs, I simply cannot be bothered."
-"You are like a clown to the $CIVNOUN3, whose words of threat echo as an empty rage against the darkness."
-"Some who failed to realize the complete folly of your threats could be alarmed. I realize the complete folly of your threats."
-"You can not bully me like one of your hapless flunkies, $PLAYER0."
-"You have no leg to stand on, $PLAYER0."
-"It is your breath that offends me, $PLAYER0, not your threats!"
-"Your threats are inspiring, but we will not heed them, $PLAYER0."
-"We do not fear the coming battles, $PLAYER0. Do you?"
-"Your snarl not like a wolf, but rather like an ill-tempered sow!"
-"We are not afraid of you, $PLAYER0. We will continue to fight."
-"Your threats ring hollow, like the space between your ears."
-"$PLAYER0! Look at how pleased these $CIVADJ6 people are! They simply love squashing $CIVNAME1 hopes and dreams. I can not deny them in this."
-"The $CIVNOUN7 will never surrender, $PLAYER0!  Not before we have removed your head from your shoulders!"
-"We will return you to the earth, $PLAYER0! There will be no peace!"
-"A threat?! YES! Try again! I enjoy watching you squirm!"
-"$CIVNAME5 will not be intimidated, $PLAYER0. Your defeat shall remain as a token on display for all evil-doers."
-"Disbeliever! Have you no idea what you have gotten yourself into? This war will not end so easily."
-"No, your threats will not blind us to your wrong-doings, $PLAYER0. This war will continue!"
-"Hah! We do not scare so easily, $PLAYER0. Do your worst!"
-"$PLAYER0. Have you noticed that I did not even bat an eyelash while you deliver your threats? You do not frighten us in the least."
-"No! We will not collapse dramatically in a heap at the feet of our enemy, as you so often do, $PLAYER0."
-"Simpleton! You cannot be serious! We clearly maintain the upper hand in this war, and we are not about to relent because you have decided to yield."
-"No! I refuse to be responsible for allowing you and your aggravating people to trouble anyone else."
-"Your cries for help are almost comical, we will not be deceived"
-"The proud people of $CIVNAME5 refuse to bow down to the vile threats of $CIVNAME1."
-"Completely unacceptable! This dispute is far from settled."
-"The warrior code of $CIVNAME5 forbids me to accept the foolish terms you offer. Besides, my stalwart legions are having too much fun slaying your pitiful troops."
-"Unfortunately, I cannot now call off my brave lions of war. We are committed to our course, and would rather die proud than live in servitude. Long live $CIVNAME5!"
-"The $CIVADJ6 people are not intimidated by your empty threats, nor will they accept your ungenerous terms."
-"So very lame of you to think $CIVNAME5 would agree to such an offer. No! Crushing your civilization is good practice my brave troops."
-"The people of $CIVNAME5 will not be intimidated by your threats. Let the war continue!"
-"No and goodbye!"
-"Ha! Seriously, did you think $CIVNAME5 would agree to such rubbish? Your miserable people caused this conflict, $PLAYER0; the reckoning has just begun."
-"No, now is not the time for peace. Time will reveal that the pride of $CIVNAME5 is stronger than the arms of $CIVNAME1."
-"Regretfully, $PLAYER0, I cannot now recall my armies laying waste to your lands. Let the war rage!"
-"No, you shall not have peace - not until the rivers of $CIVNAME1 run red with yet more $CIVADJ2 blood."
-"You cannot frighten the $CIVADJ6 people, $PLAYER0. We will not be cowed into surrender and living under the unjust yoke of $CIVNAME1."
+有种就放马过来,宝贝!有种就放马过来!
+强大的 $CIVNAME5 战胜过比 $CIVNAME1 更强的敌人。我们无视您空洞的威胁!
+没门。来啊,送死吧。
+您的威胁荒唐可笑。$CIVNAME5 将毁灭您!
+绝不!我们战斗到底!
+您的部队将被消灭。放马过来。
+我们急切地等待您的进攻!我们将逐一消灭您的战士!
+$CIVNAME5 不向恐怖主义屈服。无法无天的 $CIVNAME1 将付出代价。
+哈!我们不会轻易被吓倒!
+我们不怕您那微不足道的部队!
+$CIVNAME1 吓不倒我们。我们会摧毁您扔过来的任何东西。
+我们会把您活埋!
+您在开玩笑?我们比您强大得多!我们将彻底消灭您那可悲的……
+$PLAYER0,您的傲慢放错了地方。我们不会投降!
+您那卑微的战士将像镰刀下的草一样倒在我们面前!我们不会……
+狮子不向绵羊投降。我们会毁灭您。
+$PLAYER0,没门。
+如果您的部队进攻我们,他们将被消灭。讨论到此为止。
+$PLAYER0,您搞错了:应该是您投降才对。我提议……
+$CIVNAME5 不向恐怖分子投降。
+好极了。街道将流满您战士的鲜血。
+等您被戴上镣铐带到我面前时,我们再谈和平!
+$PLAYER0,$CIVNAME5 不被您吓倒。让我们继续吧。
+$PLAYER0,绝无可能。
+$PLAYER0,您是想把我们说死吗?我们将通过武力比试来解决。
+$PLAYER0,$CIVNAME5 将继续战斗。
+$CIVNAME1 不能仅凭言辞就吓倒我们。我们不会投降。
+$PLAYER0,空谈不值钱。我们无视您空洞的威胁。
+我们不害怕即将到来的战斗。您呢?
+投降?在我们的部队正准备给予致命一击时?别开玩笑了……
+$PLAYER0,您需要更好的军事情报。应该是您考虑……
+众神将保护我们抵御您的邪恶军队。我们不会投降!
+什么?这场战事即将变得血腥而精彩,现在就结束?您做梦!
+抱歉,不行。我们正尽情享受毁灭您的过程。
+受蒙骗的傻瓜!我们不怕您!
+您疯了吗?$CIVADJ6 人民不会在第一次危险威胁时崩溃!
+那就来吧。您的战士将像牲畜一样倒在我们面前。
+我们无视您空洞的威胁。
+我们嘲笑您空洞的威胁!
+您严重误判。现在就去准备受死吧!
+$CIVADJ6 人民的骨气比这更强,$PLAYER0。我们不会投降。
+哦,拜托!这场战争还没结束——差得远呢。等您有了……再来。
+$PLAYER0,边走边说吧。我们可不吃这套。
+如果您是我们那些咆哮乱咬的猎犬之一,我们要教训您一顿。
+您对 $CIVNOUN3 来说就像一个小丑,您的威胁之词只是空谷足音……
+未能看清您威胁完全之愚蠢的人或许会被吓到。
+$PLAYER0,您不能像欺负您那些倒霉的走卒一样欺负我。
+$PLAYER0,您毫无立足之地。
+$PLAYER0,冒犯我的是您的口气,而非您的威胁!
+$PLAYER0,您的威胁令人鼓舞,但我们将不会理会它们。
+$PLAYER0,我不害怕即将到来的战斗,您呢?
+您的咆哮不像狼,倒像一头脾气暴躁的母猪!
+$PLAYER0,我们不怕您。我们将继续战斗。
+您的威胁听起来空洞,就像您两耳之间的空间。
+$PLAYER0!看看这些 $CIVADJ6 人民有多高兴!他们就喜欢……
+$PLAYER0,$CIVNOUN7 永远不会投降!除非我们先把您……
+$PLAYER0,我们将送您入土!不会有和平!
+威胁?!好极了!再来啊!我喜欢看您挣扎!
+$CIVNAME5 不会被吓倒,$PLAYER0。您的失败将作为……
+异教徒!您不知道自己陷入了什么境地吗?这场战争将……
+$PLAYER0,不,您的威胁不会让我们对您的错误视而不见。这场战争将……
+哈!$PLAYER0,我们不会这么容易被吓倒。使出您的绝招吧!
+$PLAYER0。您有没有注意到,当您发表您的……时,我甚至眼都没眨一下……
+不!我们不会戏剧性地瘫倒在敌人脚下,正如您……
+笨蛋!您不会当真的吧!我们显然在这场战争中保持优势!
+不!我拒绝为您和您那令人恼怒的人民的生存负责……
+您求救的呼声几乎滑稽可笑,我们不会被蒙骗。
+$CIVNAME5 的骄傲人民拒绝屈从于 $CIVNAME1 的卑鄙威胁……
+完全不可接受!这场争端远未解决。
+$CIVNAME5 的武士信条禁止我接受您提供的愚蠢条件。
+遗憾的是,我现在无法召回我那些正在蹂躏您土地的勇敢战狮。我们已……
+$CIVADJ6 人民不会被您空洞的威胁吓倒,也不会……
+$PLAYER0,您以为 $CIVNAME5 会同意这样的提议,真是太天真了!不!……
+$CIVNAME5 人民不会被您的威胁吓倒。让战争继续!
+不,再见!
+哈!说真的,您以为 $CIVNAME5 会同意这种胡说八道吗?您那可怜的……
+不,现在不是和平的时候。时间将证明 $CIVNAME5 的骄傲……
+$PLAYER0,遗憾的是,我现在无法召回那些蹂躏您土地的大军……
+不,您将得不到和平——除非 $CIVNAME1 的河流流满您的……
+$PLAYER0,您吓不倒 $CIVADJ6 人民。我们不会被吓倒而投降。
 "Although the $CIVADJ7 are a peace-loving folk, we feel you have not yet learned the proper lesson. The war shall continue."
 "End this now?!? Why no, $PLAYER0, of course not. We’re having much too much fun flattening your hapless troops beneath our wooden heel."
 “If I, $AI4, do not stand against your barbarian legions, $PLAYER0, who will?  $CIVNAME5 will fight on.”
