@@ -2768,76 +2768,76 @@ $CIVNAME5 向您致意。您是来谈和平条款的吗?
 致敬,$PLAYER0。让我们停止像两头水牛那样互殴。
 日安,$PLAYER0。您希望谈和平条款吗?我很乐意找到……
 您好,$PLAYER0。正如我老父亲曾说:『打架不会让任何人……』
-"You're tangling with the wrong people, $PLAYER0, and you're going to regret it."
-"Good day, $PLAYER0. Do you wish to talk peace terms? I would be happy to find an honorable way to end this bloody struggle."
-"$CIVNAME5 greets you. The only peace terms we will accept are unconditional surrender."
-"You look like you were in a hatchet fight, and everybody had a hatchet except you."
-"It's a beautiful day, $PLAYER0, far too beautiful to ruin with death and destruction. Can't we end this ugly war?"
-"The struggle continues, with no end in sight. Come: make an honorable offer, and let us have peace."
-"$CIVNAME5 greets you, leader of our enemy, $CIVNAME1. Why do you seek audience with me?"
-"Ah, $PLAYER0. I was expecting you. Shall we discuss the terms of your surrender?"
-"Welcome, $PLAYER0. My valiant warriors triumph over your puny forces in every battle. Do you seek peace with Mighty $CIVNAME5?"
-"$CIVNAME5 greets you, leader of hated $CIVNAME1. Why do you seek audience with me?"
-"Yes? Be quick - I'm quite busy wiping your pathetic civilization off the face of the planet."
-"Ah, $PLAYER0. I was expecting you. Shall we discuss the terms of your surrender?"
-"All your base are belong to us!"
-"I am glad that you have come, $PLAYER0. Come, let us work together to end this bloody conflict!"
-"$PLAYER0, welcome. Do you desire to end the war with $CIVNAME5?"
-"Greetings. We are at war: what do you have to say to me?"
-"I do not wish to speak with you, $PLAYER0. Say what you have to say and then be gone!"
-"$PLAYER0, have you yet learned the futility of your unjust war against $CIVNAME5?"
-"We are at war, $PLAYER0. What do you want?"
-"$CIVNAME5 greets you! You are beaten, but we can be merciful. Please state your terms for surrender."
-"I, $AI4, leader of $CIVNAME5, welcome my enemy, $PLAYER0. Do you wish to discuss terms of peace?"
-"Our troops triumph on the field of battle, $PLAYER0. Will you surrender before you are stricken from the earth?"
-"$CIVNAME5 greets you. We are both reasonable people: can we not together come up with a way to end this bloody conflict?"
-"Greetings. Why do you seek an audience with me?"
-"Welcome, $PLAYER0. I grieve at the death and suffering of both our peoples. Do you offer reasonable terms upon which to end this war?"
-"$CIVNAME5 greets you. We are both reasonable people: can we not together come up with a way to end this bloody conflict?"
-"Welcome, $PLAYER0. I grieve at the death and suffering of both our peoples. Will you offer reasonable terms upon which to end this war?"
-"You are an untrustworthy leader, $PLAYER0, and you have caused $CIVNAME5 much grief. Why do you come before me?"
-"Peaceful $CIVNAME5 greets our foe, $PLAYER0, Ruler of $CIVNAME1. Do you wish to discuss the terms of your surrender?"
-"$CIVNAME5 greets you. We are both reasonable people: can we not together come up with a way to end this bloody conflict?"
-"Welcome, my enemy. What do you want of Victorious $CIVNAME5?"
-"Do not underestimate the power of $CIVNAME5, warlike $PLAYER0. We will continue to battle until we achieve a reasonable peace."
-"Greetings, $PLAYER0. Do you come to discuss terms for a peace treaty?"
-"Welcome, $PLAYER0. Will you discuss terms for ending this conflict?"
-"You have great courage coming before me like this, $PLAYER0, while our people are at war. What do you want to discuss?"
-"I have little time for foolish chatter. May I remind you that we are at war?"
-"Welcome, $PLAYER0. Will you discuss terms for ending this conflict?"
-"You have great courage coming before me like this, $PLAYER0, while our people are at war. What do you want to discuss?"
-"So, have you come crawling to $CIVNAME5 to beg for mercy?"
-"You dare to come before me, $AI4? Speak quickly and well, for I have little patience with your honeyed words."
-"Greetings, $PLAYER0. The gods tell me that this is a propitious time to make peace. Will you make us an offer?"
-"$PLAYER0, why do you seek an audience with the $CIVADJ7?"
-"Our gods demand an end to this foolish conflict, $PLAYER0. Let us work together."
-"Greetings, $PLAYER0. The gods are well satisfied with the number of your warriors I sacrifice on their altars! I trust that your gods are equally pleased with your sacrifice of my warriors?"
-"Ah, $PLAYER0, welcome! Our war hangs in the balance. Why do you come before me?"
-"I, godlike $AI4, greet my hated foe, $PLAYER0. Why are you here?"
-"The ever-victorious $CIVADJ7 greet you. Are you here to surrender?"
-"Welcome, $PLAYER0! We have sacrificed many of your warriors on our altars. Want to come watch?"
-"I, godlike $AI4, greet my hated foe, $PLAYER0. Why are you here?"
-"Mighty $AI4 of the warlike $CIVADJ7 greets you. Why are you here?"
-"Why have you come before me, $PLAYER0? Do you seek an end to this pointless war?"
-"Welcome, mighty $PLAYER0. Come, let us reason together and find an end to this sorrowful war."
-"Mighty $AI4 of the warlike $CIVADJ7 greets you. Why are you here?"
-"Welcome, evil $PLAYER0! Know you that the mighty $CIVADJ7 will defend their people and their honor to the end!"
-"Greetings, $PLAYER0. Do you offer an honorable end to this bloody struggle?"
-"Mighty $AI4 of the warlike $CIVADJ7 greets you. Why are you here?"
-"The $CIVADJ7 are at war with your pathetic civilization. What could we possibly have to speak about?"
-"We will crush your evil, smelly civilization! But I am willing to entertain your pathetic pleas for mercy. Speak on."
-"Greetings, $PLAYER0, leader of the warlike $CIVNAME1 people. Shall we reason together and bring to an end this bloody war?"
-"Welcome, $PLAYER0. This war stains the land with horror. Can we not end it with honor?"
-"You are an honorable foe, $PLAYER0. Do you wish to discuss terms of peace?"
-"You are an honorable foe, $PLAYER0. Do you wish to discuss terms of peace?"
-"The $CIVADJ6 people welcome their sworn enemy $PLAYER0, Ruler of the treacherous $CIVADJ2 people. Why do you come before us?" 
-"I do not wish to speak with you, $PLAYER0. Say what you have to say and then be gone!"
-"You are an honorable foe, $PLAYER0. Do you wish to discuss terms of peace?"
-"The $CIVADJ7 greet you. Do you wish to surrender now?"
-"Surrender now, $PLAYER0, before we wipe your miserable people from the face of the planet!"
-"Welcome, $PLAYER0. Do you wish to discuss terms of peace?"
-"We are honored that you have chosen to grace us with your presence, $PLAYER0. Shall we discuss how to bring an end to this tiresome war?"
-"May I remind you that we are at war, $PLAYER0? Why have you come before us?"
+$PLAYER0,您与错误的人纠缠,您会后悔的。
+日安,$PLAYER0。您希望谈和平条款吗?我很乐意找到……
+$CIVNAME5 向您致意。我们唯一接受的和平条款是无条件投降。
+您看起来像刚经历了一场斧头大战,而每个人都有斧头,除了您……
+$PLAYER0,这是美好的一天,太美好了,不该被死亡和毁灭……
+斗争在继续,看不到尽头。来吧:提出一个体面的提议,……
+$CIVNAME5 向您致意,我们敌人的领袖 $CIVNAME1。您为何求见?
+啊,$PLAYER0。我正在等您。我们谈谈您的投降条款好吗?
+欢迎,$PLAYER0。我英勇的战士在每场战斗中击败您那微不足道……
+$CIVNAME5 向您致意,被憎恨的 $CIVNAME1 的领袖。您为何求见……
+是?快点——我正忙于把您那可悲的文明从……表面抹去。
+啊,$PLAYER0。我正在等您。我们谈谈您的投降条款好吗?
+您所有的基地都归我们了!
+$PLAYER0,我很高兴您来了。来吧,让我们携手结束这场……
+$PLAYER0,欢迎。您希望与 $CIVNAME5 结束战争吗?
+致敬。我们在交战:您要对我说什么?
+$PLAYER0,我不想与您说话。说出您要说的,然后走。
+$PLAYER0,您是否已认识到您对 $CIVNAME5 的不义战争的徒劳?
+$PLAYER0,我们在交战。您想要什么?
+$CIVNAME5 向您致意!您已被击败,但我们可仁慈。请说出您的……
+我,$CIVNAME5 的领袖 $AI4,欢迎我的敌人,$PLAYER0。您希望……
+$PLAYER0,我们的部队在战场上获胜。您会在我们消灭您之前投降吗?
+$CIVNAME5 向您致意。我们都是理性的人:我们能否一起达成……
+致敬。您为何求见我?
+欢迎,$PLAYER0。我为两国人民的死亡和苦难感到悲痛。您……
+$CIVNAME5 向您致意。我们都是理性的人:我们能否一起达成……
+欢迎,$PLAYER0。我为两国人民的死亡和苦难感到悲痛。您……
+$PLAYER0,您是个不值得信任的领袖,您已给 $CIVNAME5 带来诸多痛苦……
+爱好和平的 $CIVNAME5 向我们的敌人 $CIVNAME1 的统治者 $PLAYER0 致意。您……
+$CIVNAME5 向您致意。我们都是理性的人:我们能否一起达成……
+欢迎,我的敌人。您想要从胜利的 $CIVNAME5 得到什么?
+好战的 $PLAYER0,不要低估 $CIVNAME5 的力量。我们将继续……
+致敬,$PLAYER0。您是来讨论和平条约的条件吗?
+欢迎,$PLAYER0。您愿讨论结束这场冲突的条件吗?
+$PLAYER0,在我们的人民正在交战之时,您如此勇敢地来到我面前……
+我没时间听愚蠢的闲谈。我可以提醒您我们正在交战吗?
+欢迎,$PLAYER0。您愿讨论结束这场冲突的条件吗?
+$PLAYER0,在我们的人民正在交战之时,您如此勇敢地来到我面前……
+那么,您是来爬到 $CIVNAME5 面前乞求怜悯吗?
+您敢来到我面前,$AI4?快说,因为我没什么耐心。
+致敬,$PLAYER0。神明告诉我,现在是议和的吉时。
+$PLAYER0,您为何求见 $CIVADJ7?
+$PLAYER0,我们的神明要求结束这场愚蠢的冲突。让我们携手……
+致敬,$PLAYER0。神明对您战士们的数量深感满意。
+啊,$PLAYER0,欢迎!我们的战争悬而未决。您为何来我面前?
+我,神一般的 $AI4,向我所憎恨的敌人 $PLAYER0 致意。您为何来此?
+常胜的 $CIVADJ7 向您致意。您是来投降的吗?
+欢迎,$PLAYER0!我们已在祭坛上献祭了您许多战士。想要……
+我,神一般的 $AI4,向我所憎恨的敌人 $PLAYER0 致意。您为何来此?
+好战的 $CIVADJ7 的强大 $AI4 向您致意。您为何来此?
+$PLAYER0,您为何来我面前?您是否寻求结束这场毫无意义的战争?
+欢迎,强大的 $PLAYER0。来吧,让我们共同商量结束这场……
+好战的 $CIVADJ7 的强大 $AI4 向您致意。您为何来此?
+欢迎,邪恶的 $PLAYER0!您要知道强大的 $CIVADJ7 将捍卫他们的人民!
+致敬,$PLAYER0。您能提议一个体面的结束这场血腥斗争的方法吗?
+好战的 $CIVADJ7 的强大 $AI4 向您致意。您为何来此?
+$CIVADJ7 正与您那可悲的文明交战。我们可能……什么呢?
+我们将碾碎您那邪恶、发臭的文明!但我愿意款待您……
+致敬,$PLAYER0,好战的 $CIVNAME1 人民的领袖。让我们……
+欢迎,$PLAYER0。这场战争以恐怖玷污了土地。我们能否以……结束它?
+$PLAYER0,您是个值得尊敬的对手。您希望讨论和平条款吗?
+$PLAYER0,您是个值得尊敬的对手。您希望讨论和平条款吗?
+$CIVADJ6 人民欢迎他们那背信弃义的 $CIVNAME1 的统治者 $PLAYER0,他们……
+$PLAYER0,我不想与您说话。说出您要说的,然后走。
+$PLAYER0,您是个值得尊敬的对手。您希望讨论和平条款吗?
+$CIVADJ7 向您致意。您现在希望投降吗?
+现在投降吧,$PLAYER0,在我们把您那可怜的百姓从……抹去之前……
+欢迎,$PLAYER0。您希望讨论和平条款吗?
+我们很荣幸您选择光临,$PLAYER0。请问……
+我可以提醒您我们正在交战吗,$PLAYER0?您为何来我们面前?
 "Greetings, $PLAYER0. Shall we discuss the terms of your surrender?"
 "I, $AI4, Most Beloved Ruler of the etcetera, etcetera, grant your tiresome request for an audience. Well?"
 "You wish to speak to me? Well, go ahead."
