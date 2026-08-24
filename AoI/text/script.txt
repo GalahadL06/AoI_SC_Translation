@@ -3317,7 +3317,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Electronics
 #advisor Science happy
 #text
-很好。既然我们已经……,我们也许可以建造若干大型奇观:$LINK<电子的发现=BLDG_Electron>。
+很好。既然我们已经……,我们也许可以建造若干大型奇观:$LINK<电子的发现=BLDG_Electron>、$LINK<真空管的发明=BLDG_Vacuum_Tube>,以及 $LINK<首次跨大西洋无线电信号=BLDG_Radio_Signal>。
 
 
 #ACHIEVED_TECH_Pre-Dreadnoughts_IV
@@ -3359,7 +3359,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Behaviorism
 #advisor Science happy
 #text
-怎么回事？我们的科学家说我们现在有能力发现一门新学科……
+怎么回事？我们的科学家说我们现在有能力发现科学研究的新学科,$LINK<经典条件反射=BLDG_Pavlov>。我认为我们应该研究它,长官。
 
 
 #ACHIEVED_TECH_Industrialization_II
@@ -3377,7 +3377,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Precious_Metals_&_Stones
 #advisor Domestic happy
 #text
-太好了！让我们建造一些 $LINK<金矿=BLDG_Gold_Mine>、$LINK<钻石矿=BLDG_Diamond_Mine> 和 $LINK<……>……
+太好了！让我们建造一些 $LINK<金矿=BLDG_Gold_Mine>、$LINK<钻石矿=BLDG_Diamond_Mine> 和 $LINK<银矿=BLDG_Silver_Mine>。也许我们可以发现 $LINK<库里南钻石=BLDG_Cullinan_Diamond> 或 $LINK<大淘金热=BLDG_Klondike_Gold_Rush>？
 
 
 #ACHIEVED_TECH_Mountain_Guns_II
@@ -3401,13 +3401,13 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Adv_Biology
 #advisor Science happy
 #text
-在我们的科学界有一些传言,我们现在可以尝试……
+在我们的科学界有一些传言,我们现在可以尝试发现新学科:$LINK<遗传学=BLDG_Genetics>。您怎么看？
 
 
 #ACHIEVED_TECH_Intl_Markets
 #advisor Foreign happy
 #text
-咔嗒！好消息,长官！我们现在可以在全球开放[我们的]商品市场……
+咔嗒！好消息,长官！我们现在可以在全球开放[我们的]商品市场（以及其他）。点击 $LINK<这里=TECH_Intl_Markets> 了解更多详情。
 
 
 #ACHIEVED_TECH_Submarines_II
@@ -3497,7 +3497,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Polar
 #advisor Science happy
 #text
-长官,这多么酷啊？我们现在可以研究到达这颗星球最后疆域的可能性……
+长官,这多么酷啊？我们现在可以研究到达这颗星球最后疆域的可能性:$LINK<南极=BLDG_Antarctic>。开始吧！
 
 
 #ACHIEVED_TECH_Dreadnoughts_III
@@ -3509,7 +3509,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Biochemistry
 #advisor Science happy
 #text
-我们的科学家表示,我们现在可以尝试发现被称为 $LINK<……>……的生物现象。
+我们的科学家表示,我们现在可以尝试发现被称为 $LINK<维生素=BLDG_Vitamins> 的生物现象。如果我们做到了,我们就能为人类做出伟大的贡献。
 
 
 #ACHIEVED_TECH_The_Great_War
@@ -3527,7 +3527,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Industrialization_III
 #advisor Domestic happy
 #text
-长官,我们的工业部门持续进步。我们现在可以建造 $LINK<钢厂=BLDG_Steel_Plant>……
+长官,我们的工业部门持续进步。我们现在可以建造 $LINK<钢厂=BLDG_Steel_Plant> 和 $LINK<电话公司=BLDG_Telephone_Company>（以及其他）。
 
 
 #ACHIEVED_TECH_Aerial_Combat
@@ -3575,7 +3575,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Colonial_Admin_VIII
 #advisor Foreign happy
 #text
-啊哈！长官,我们现在可以把我们殖民地里的所有流氓野蛮人关起来。我们被告知……
+啊哈！长官,我们现在可以把我们殖民地里的所有流氓野蛮人关起来。我们被告知我们可以建造 $LINK<监狱=BLDG_Prison>。
 
 
 #ACHIEVED_TECH_Tanks_I
@@ -3617,7 +3617,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Adv_Aerial_Combat
 #advisor Military happy
 #text
-我们的工程师表示,可能可以 $LINK<用螺旋桨同步机枪=BLDG_Interrupter_Gear>……
+我们的工程师表示,可能可以 $LINK<将机枪与飞机螺旋桨同步=BLDG_Interrupter_Gear>。此外,我们现在可以建造 $LINK<防空炮台=PRTO_Vickers_AA> 和 $LINK<机场=BLDG_Airfield>。
 
 
 #ACHIEVED_TECH_Light_Cruisers_II
@@ -3653,7 +3653,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Adv_Chem_Eng
 #advisor Science happy
 #text
-嘿,好消息,长官。我们的科学家现在可以设计更致命的毒气弹。他们希望我们……
+嘿,好消息,长官。我们的科学家现在可以设计更致命的毒气弹。他们希望我们建造更好的 $LINK<化学武器项目=BLDG_Chem_Weapons_II>。也许我们应该。
 
 
 #ACHIEVED_TECH_Tanks_II
@@ -3767,7 +3767,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Ind_IV
 #advisor Domestic happy
 #text
-$LINK<无线电广播=BLDG_Radio Co> 现在成为可能,长官。除此之外,我们的科学家……
+$LINK<无线电广播=BLDG_Radio Co> 现在成为可能,长官。除此之外,我们的科学家即将发现 $LINK<治疗糖尿病=BLDG_Insulin> 的方法。看看这个吧。
 
 
 #ACHIEVED_TECH_Biplane_Fighters_VI
@@ -3850,7 +3850,7 @@ $LINK<无线电广播=BLDG_Radio Co> 现在成为可能,长官。除此之外,我们的科学家……
 #HAVE_LUXURY
 #map_center 1
 #advisor Trade Happy
-我们的工人已完成一条道路,把 $LUX0 引入 $CITY1。这将使那里的市民……
+我们的工人已完成一条道路,把 $LUX0 引入 $CITY1。这将使那里的市民 $LINK<高兴=GCON_Moods>。干得好！
 
 #comment _________________________________________________________________________________________Multi-player Stuff
 
