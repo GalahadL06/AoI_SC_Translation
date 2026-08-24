@@ -3845,79 +3845,79 @@ $PLAYER0,如果您认为那笔交易能让我回心转意,您就不是……
 #power 0
 #mood 1
 #random 2
-"Unfortunately, this does not work for us at present."
-"I regret that $CIVNAME4 cannot accept your offer at this time, $PLAYER0."
-"$AI3 appreciates your offer, but we are unable to accept the deal at this time."
-"We are unable to accept such a deal."
-"The answer is, 'no!'"
-"Not a chance. Forget it."
-"We are unable to accept such a deal, friend $PLAYER0."
-"I fear that the answer is, 'no.'"
-"Fair $AI3 must decline your offer for the time being."
-"$CIVNAME4 declines your offer."
-"Not a chance. Forget it."
-"Impossible! I will make no such deal!"
-"I fear that I do not see how such a deal is possible at this time."
-"I am afraid that $CIVNAME4 is unable to accept such a deal."
-"No. It does not work for us at present."
-"$CIVNAME4 can make no such bargain with you."
-"I will not even discuss such a deal with you!"
-"No! I will speak about this no more!"
-"I fear that we cannot accept your offer at this time, $PLAYER0."
-"We are unable to accept such a deal, my friend."
-"Not a chance. Forget it."
-"Such an agreement would violate the spirit - if not the letter - of $CIVADJ5 law."
-"Certainly not! I will not even discuss it!"
-"What you ask is impossible!"
-"I must regretfully decline."
-"I'm afraid that $CIVNAME4 can make no such commitment, $PLAYER0."
-"At present, Brave $CIVNAME4 must decline your offer."
-"I think not. That would not be prudent at this time."
-"Not a chance!"
-"Certainly not!"
-"I'm sorry, but other pressing obligations keep us from accepting your fine offer."
-"$CIVNAME4 appreciates the offer from generous $CIVNAME1, but we must decline."
-"I must decline your offer at this time."
-"I cannot accept your offer, $PLAYER0."
-"$CIVNAME4 will entertain no such offers from you!"
-"That cannot be done!"
-"$CIVNAME4 must regretfully decline your fine offer."
-"I cannot accept your offer at this time. I am sorry."
-"This would not be in $CIVNAME4's best interests at the moment."
-"While we are eager to do business with the $CIVADJ2 people, $CIVNAME4 cannot agree to this offer."
-"Impossible!"
-"We will have no part of this!"
-"I don't see how that could happen. Sorry."
-"The answer is 'no.'"
-"No. It does not work for us at present."
-"Sorry, $PLAYER0, but we have other fish to fry."
-"The answer is, 'no!' I decline to discuss this matter further."
-"We want no part of this!"
-"We are unable to accept such a deal."
-"$CIVNAME4 begs to decline your offer at this time."
-"That would not be in our best interests, $PLAYER0."
-"$CIVNAME4 cannot accept your offer."
-"Your offer is refused!"
-"We will not discuss this further!"
-"We are unable to accept such a deal."
-"The answer is 'no.'"
-"$CIVNAME4 has no wish to enter into such an agreement at present."
-"That cannot happen, $PLAYER0, for reasons of State."
-"Your offer is refused!"
-"$CIVNAME4 will make no such arrangement with you!"
-"No, $PLAYER0, $CIVNAME4 must decline your offer."
-"Sorry, but $CIVNAME4 has no wish to enter into such an agreement at this time."
-"With all respect, $CIVNAME4 must refuse your offer."
-"$CIVNAME4 cannot accept your offer at this time."
-"$CIVNAME4 declines your offer. End of subject."
-"There is no way $CIVNAME4 will enter into any such agreement with you!"
-"I regret that $CIVNAME4 is unable to accept such a deal."
-"$AI3 must decline this deal, $PLAYER0."
-"$CIVNAME4 declines your offer."
-"No. It does not work for us at present."
-"There is no way that $CIVNAME4 can agree to any such deal!"
-"Inconceivable!"
-"The gods forbid me from accepting your deal, $PLAYER0."
+遗憾的是,目前这对我们不合适。
+$PLAYER0,抱歉,$CIVNAME4 此时不能接受您的提议。
+$AI3 感谢您的提议,但我们此时无法接受这笔交易。
+我们无法接受这样的交易。
+答案是『不!』
+没门。算了吧。
+朋友 $PLAYER0,我们无法接受这样的交易。
+恐怕答案是『不』。
+公正的 $AI3 此时必须拒绝您的提议。
+$CIVNAME4 拒绝您的提议。
+没门。算了吧。
+不可能!我不会做这样的交易!
+恐怕我看不到这样的交易目前如何可能。
+恐怕 $CIVNAME4 无法接受这样的交易。
+不。目前这对我们不合适。
+$CIVNAME4 无法与您做这样的交易。
+我甚至不愿与您讨论这样的交易!
+不!我不会再谈这件事!
+恐怕我们此时无法接受您的提议,$PLAYER0。
+我的朋友,我们无法接受这样的交易。
+没门。算了吧。
+这样的协议会违反 $CIVADJ5 法律的精神——即便不违文字。
+当然不行!我甚至不愿讨论!
+您的要求是不可能的!
+我必须遗憾地拒绝。
+$PLAYER0,恐怕 $CIVNAME4 无法做出这样的承诺。
+目前,英勇的 $CIVNAME4 必须拒绝您的提议。
+我想不会。在此时机下这么做不明智。
+没门!
+当然不行!
+抱歉,但其他紧迫的事务使我们无法接受您的好提议。
+$CIVNAME4 感谢慷慨的 $CIVNAME1 的提议,但我们必须拒绝。
+我此时必须拒绝您的提议。
+$PLAYER0,我无法接受您的提议。
+$CIVNAME4 不会考虑您任何此类提议!
+那做不到!
+$CIVNAME4 必须遗憾地拒绝您的好提议。
+我此时无法接受您的提议。抱歉。
+这当前不符合 $CIVNAME4 的最大利益。
+虽然我们渴望与 $CIVADJ2 人民做生意,但 $CIVNAME4 不能同意……
+不可能!
+我们不会与这有任何瓜葛!
+我看不出这如何能实现。抱歉。
+答案是『不』。
+不。目前这对我们不合适。
+$PLAYER0,抱歉,但我们有其他事要忙。
+答案是『不!』我拒绝进一步讨论此事。
+我们不想与这有任何瓜葛!
+我们无法接受这样的交易。
+$CIVNAME4 谨此拒绝您的提议。
+$PLAYER0,那不符合我们的最大利益。
+$CIVNAME4 无法接受您的提议。
+您的提议被拒绝!
+我们将不再讨论!
+我们无法接受这样的交易。
+答案是『不』。
+$CIVNAME4 目前不希望达成这样的协议。
+$PLAYER0,出于国家原因,那不可能发生。
+您的提议被拒绝!
+$CIVNAME4 不会与您达成这样的安排!
+不,$PLAYER0,$CIVNAME4 必须拒绝您的提议。
+抱歉,但 $CIVNAME4 目前不希望达成这样的协议。
+恕我直言,$CIVNAME4 必须拒绝您的提议。
+$CIVNAME4 此时无法接受您的提议。
+$CIVNAME4 拒绝您的提议。话题结束。
+$CIVNAME4 绝不会与您达成任何此类协议!
+$PLAYER0,抱歉,$CIVNAME4 无法接受这样的交易。
+$AI3 必须拒绝这笔交易,$PLAYER0。
+$CIVNAME4 拒绝您的提议。
+不。目前这对我们不合适。
+$CIVNAME4 不可能同意任何此类交易!
+不可思议!
+$PLAYER0,神明禁止我接受您的交易。
 "I fear that we must decline at present."
 "Not a chance. Forget it."
 "It is not a propitious time for the $CIVADJ6 to make such an agreement."
