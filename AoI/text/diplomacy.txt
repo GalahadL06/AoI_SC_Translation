@@ -2590,102 +2590,102 @@ $PLAYER0,如果与强大的 $CIVNAME5 的和平关系对您有价值……
 #power 0
 #mood 0
 #random 3
-"Ah, $PLAYER0. Your friends the $CIVADJ5 people greet you! We are always happy to trade with you."
-"Mighty $CIVNAME4 salutes you! Will you deal with us and strengthen our friendship?"
-"We greet you, friend, but have little time! What do you want?"
-"The $CIVADJ5 people greet you. Shall we trade together? Both of our countries will benefit..." 
-"Ancient $CIVNAME4 greets $CIVNAME1! Would you care to trade with us?"
-"$AI3 greets you, friend $PLAYER0! What can I do for you?"
-"The Mighty $CIVADJ5 people greet you! What do you want from us?"
-"$CIVNAME4 greets the $CIVADJ2 people. Will you strengthen your nation by trading with us?"
-"Ah, $PLAYER0. What can $CIVNAME4 do for you?"
-"We acknowledge our friend, $PLAYER0. Do you wish to trade with wealthy $CIVNAME4?"
-"Greetings, $PLAYER0, Ruler of barbarian $CIVNAME1. What is it that you desire of $CIVNAME4?"
-"The people of $CIVNAME4 greet you! Why have you come here?"
-"$AI3 salutes you. Do you wish to trade with the industrious $CIVADJ5 people?"
-"Industrious and Rich $CIVNAME4 greets the $CIVADJ2 people. Let us strengthen your backward civilization by making a trade."
-"Greetings, $PLAYER0. I'm rather busy now ensuring the world dominance of $CIVNAME4; please make your visit brief."
-"Mother $CIVNAME4 welcomes you, $PLAYER0. Are you here only to admire my great beauty, or is there some other purpose to your visit?"
-"$AI3 of $CIVNAME4 greets you! Will you trade with us and make both of our countries wealthy and strong?"
-"The sturdy people of $CIVNAME4 welcome you! To what do we owe the honor of your visit?"
-"$PLAYER0, trade is the life-blood of the world. Does your backward civilization wish to trade with mighty $CIVNAME4?"
-"$CIVNAME4 greets you! Will you trade with us and strengthen our friendship?"
-"$AI3 greets the wise and generous $PLAYER0. Let us speak of many things."
-"The business of $CIVNAME4 is business, $PLAYER0. Let's do business together and make everybody rich."
-"$CIVNAME4 greets the mighty $CIVADJ2 people. What can we do for you?"
-"The $CIVADJ5 people welcome you, $PLAYER0. Sit down and set a while. How are things going in $CIVNAME1?"
-"$CIVNAME4 welcomes you! What can our poor and humble civilization do for mighty $CIVNAME1?"
-"Unworthy $CIVNAME4 greets you, $PLAYER0. Why are you here?"
-"The people of $CIVNAME4 greet you! Shall we trade together and bring joy and happiness to our people?"
-"The Glorious $CIVADJ5 people salute you, $PLAYER0! Why do you grace us with your presence?"
-"Holy $CIVNAME4 welcomes you! Shall we trade together?"
-"The people of Mighty $CIVNAME4 greet you! Would you like to make a deal?"
-"The $CIVADJ5 people greet you, $PLAYER0! Shall we trade together in peace and friendship?"
-"$CIVNAME4 greets you! Will you deal with us and strengthen our friendship?"
-"The peaceful people of $CIVNAME4 welcome you, $PLAYER0. Would you like a nice vegetarian curry?"
-"Great $CIVNAME4, envy of the world, welcomes $PLAYER0, Ruler of the barbarian people of $CIVNAME1."
-"Welcome, $PLAYER0. What can Mighty $CIVNAME4 do for your backward civilization?"
-"$CIVNAME4 greets you! Shall we trade together so that both of our civilizations flourish and thrive?"
-"The $CIVADJ6 salute you! Shall we trade together, or would you prefer to go to war and do battle until one of us is wiped off the face of the planet?"
-"The Warlike $CIVADJ6 greet you! Why are you here?"
-"The God-King $AI3 welcomes you! Would you trade with us?"
-"Ah, $PLAYER0. Why do you visit $AI3, Ruler of the Mighty $CIVADJ5 people?"
-"Trade with us, $PLAYER0, so that we can grow rich and powerful!"
-"The $CIVADJ5 warrior people welcome the Ruler of mighty $CIVNAME1."
-"The peaceful $CIVADJ5 people greet you! Let us trade together."
-"Welcome, $PLAYER0. Let us smoke the pipe of peace and friendship and discuss trading opportunities between our people."
-"$AI3, of the Mighty $CIVADJ6, greets you. Why are you here?"
-"Hail, $PLAYER0; $CIVNAME4 greets you! Let us do business together."
-"$CIVNAME4 welcomes you! Trade will strengthen both of our people; will you deal with us?"
-"$PLAYER0: I am late for my milk bath, so kindly be brief. Why are you here?"
-"$PLAYER0, your visit comes at an agreeable time. What is it you desire from the $CIVADJ5 people?"
-"I am glad to see you $PLAYER0. I continue to hear of your daring adventures across the globe. What can $AI3 do for you?"
-"Were I not such a magnanimous leader, you would have been turned away. Instead, you gain an audience. What do you wish to discuss?"
-"Greetings, $PLAYER0. Have you requested an audience of me for some specific business?"
-"What brings you here, $PLAYER0? A trade proposal perhaps?"
-"You have my attention, $PLAYER0. I am listening."
-"Hail! What can I do for you today?"
-"The people of $CIVADJ5 greet you with open arms, $PLAYER0."
-"Welcome, $PLAYER0! What is it you need?"
-"$PLAYER0. We attribute this time of peace to you, my wise friend. Do you seek something in particular, a trade of luxuries perhaps?"
-"Peace be with you, my friend. The $CIVADJ5 people value your companionship. Would you like to conduct some business?"
-"Greetings, $PLAYER0. I, $AI3, have always enjoyed your little visits. Is this trip for business, or pleasure?"
-"I have been told that this has been a prosperous time for our people, $PLAYER0. I thank you."
-"Hail, $PLAYER0! Friend of the $CIVADJ5 people!"
-"May the rain fall softly upon your fields, $PLAYER0. What can I do for you?"
-"Peace be unto you, $PLAYER0. Shall we barter our goods?"
-"Lo! A believer approaches! What do you need, $PLAYER0?"
-"I am merely a humble messenger, $PLAYER0. Is there something that I can do to console you?"
-"Hail, $PLAYER0. You have nothing to fear from me...we are at peace."
-"What say you, $PLAYER0? Is there a war somewhere that I have not been made aware of?"
-"Fight the system, $PLAYER0! There is nothing to be gained while stagnating in the status quo!"
-"I am honored and delighted by your presence. What is it that brings you here today?"
-"I trust that I, $AI3, of the $CIVNAME4, can find something suitable to exchange with you in this time of peace? Let us get down to business."
-"I am humbled by your presence $PLAYER0. What can I do for you today?"
-"Noble $PLAYER0, so good to see you! What do the people of $CIVNAME1 desire from the people of $CIVADJ4?"
-"Greetings $PLAYER0. It is a good thing that our alliance is so strong. What is it that you desire from the people of $CIVADJ4?"
-"It is always good to greet a friend and ally. What is it that troubles you, $PLAYER0?"
-"$PLAYER0, once again it is good to see you. For what purpose do you wish to converse?"
-"Greetings $PLAYER0. What do you desire from the people of $CIVNAME4? One word of advice: if it is an offer you wish to make, I pray that you will not be as selfish as the last to entreat with me."
-"Is there something that is troubling you, $PLAYER0? I hope that this will not be a waste of my precious time."
-"It is good to see you again, $PLAYER0. What can be done to strengthen our friendship?"
-"The great people of $CIVNAME4 welcome you, $PLAYER0. Is there some way that we can make our friendship stronger?"
-"$CIVNAME4 greets you, $PLAYER0! Shall we strengthen our bond through trade?"
-"Come, $PLAYER0, and sip some fine wine from the vineyards of $CIVNAME4, and fresh fish from her waters - and then kindly tell me how I, $AI3, can be of assistance to you."
-"The devout and adventurous people of $CIVNAME4 greet you, $PLAYER0. Have you come to barter knowledge or goods?"
-"It is always a good day when I see your face, $PLAYER0. Tell me, please, what is the purpose of your visit?"
-"$PLAYER0, have you come here to pilfer from my tulip garden again, or do you actually have business you wish to discuss?"
-"Greetings $PLAYER0, for what reason do I enjoy the honor of your company?"
-"$CIVNAME4 extends her greetings. Have you come to strike a square deal? If so, then I promise not to sell you any more of those worn out wooden shoes."
-“Hail, $PLAYER0, $AI3 of the $CIVADJ6 greets you.”
-“It is good to speak with another civilized ruler, $PLAYER0.  What can I, $AI3 of the $CIVADJ6, do for you?”
-“We may be surrounded by raging barbarians, but as long as civilizations such as $CIVNAME1 and $CIVNAME4 remain, order may yet prevail over chaos.  How can we help one another today?”
-"Noble $PLAYER0, so good to see you! What do the people of  $CIVNAME1 desire from the people of the $CIVADJ4?"
-"Greetings $PLAYER0. It is a good thing that our alliance is so strong. What is it that you desire from the people of the $CIVADJ4?"
-"It is always good to greet a friend and ally. What is it that troubles you, $PLAYER0? Perhaps the Earth Shaker can help."
-"$PLAYER0, it is always good to see your light fall upon my temple.  What shall we talk about today, my brother?"
-"Greetings $PLAYER0.  What do you desire me?” 
-"Is there something that is troubling you, $PLAYER0?  I hope that this will not be a waste of my precious time. The jaguar calls to me from the jungle and I must be off."
+啊,$PLAYER0。您的朋友 $CIVADJ5 人民向您致意!我们永远乐于……
+强大的 $CIVNAME4 向您致敬!您愿意与我们交易以增进友谊吗?
+我们向您致意,朋友,但没多少时间!您想要什么?
+$CIVADJ5 人民向您致意。我们一起交易好吗?我们两国都会……
+古老的 $CIVNAME4 向 $CIVNAME1 致意!您愿意与我们交易吗?
+$AI3 向您致意,朋友 $PLAYER0!我能为您做些什么?
+强大的 $CIVADJ5 人民向您致意!您想从我们这里得到什么?
+$CIVNAME4 向 $CIVADJ2 人民致意。您愿意通过与我们交易来……
+啊,$PLAYER0。$CIVNAME4 能为您做些什么?
+我们向朋友 $PLAYER0 致意。您愿意与富有的 $CIVNAME4 交易吗?
+致敬,$PLAYER0,野蛮 $CIVNAME1 的统治者。您渴望什么?
+$CIVNAME4 的人民向您致意!您为何来此?
+$AI3 向您致敬。您愿意与勤勉的 $CIVADJ5 人民交易吗?
+勤勉而富有的 $CIVNAME4 向 $CIVADJ2 人民致意。让我们增强您……
+致敬,$PLAYER0。我现在正忙于确保 $CIVNAME4 的世界霸权……
+$CIVNAME4 母亲欢迎您,$PLAYER0。您来此只是为了欣赏我……
+$CIVNAME4 的 $AI3 向您致意!您愿意与我们交易,使我们两国……
+$CIVNAME4 的强健人民欢迎您!承蒙您的光临,我们……
+$PLAYER0,贸易是世界的命脉。您那落后的文明……
+$CIVNAME4 向您致意!您愿意与我们交易以增进友谊吗?
+$AI3 向睿智而慷慨的 $PLAYER0 致意。让我们畅谈一番。
+$PLAYER0,$CIVNAME4 的事就是生意。让我们一起做生意,……
+$CIVNAME4 向强大的 $CIVADJ2 人民致意。我们能为您做些什么?
+$CIVADJ5 人民欢迎您,$PLAYER0。请坐一会儿。您那里……
+$CIVNAME4 欢迎您!我们这贫穷而谦卑的文明能为强大的……
+卑微的 $CIVNAME4 向您致意,$PLAYER0。您为何来此?
+$CIVNAME4 的人民向您致意!我们一起交易,带来欢乐和……
+光荣的 $CIVADJ5 人民向您致敬,$PLAYER0!您为何屈尊光临?
+神圣的 $CIVNAME4 欢迎您!我们一起交易吗?
+强大的 $CIVNAME4 人民向您致意!您愿意做一笔交易吗?
+$CIVADJ5 人民向您致意,$PLAYER0!我们一起和平友好地交易吗?
+$CIVNAME4 向您致意!您愿意与我们交易以增进友谊吗?
+爱好和平的 $CIVNAME4 人民欢迎您,$PLAYER0。您想来一杯……
+伟大的 $CIVNAME4,举世艳羡,欢迎 $PLAYER0,野蛮……
+欢迎,$PLAYER0。强大的 $CIVNAME4 能为您那落后的文明做些什么?
+$CIVNAME4 向您致意!我们一起交易,使我们两个文明都……
+$CIVADJ6 向您致敬!我们一起交易吧,或者您更愿意去……
+好战的 $CIVADJ6 向您致意!您为何来此?
+神王 $AI3 欢迎您!您愿意与我们交易吗?
+啊,$PLAYER0。您为何拜访 $CIVADJ5 人民伟大的统治者 $AI3?
+$PLAYER0,与我們交易,让我们变得富强!
+$CIVADJ5 战士人民欢迎强大的 $CIVNAME1 统治者。
+爱好和平的 $CIVADJ5 人民向您致意!让我们一起交易。
+欢迎,$PLAYER0。让我们抽和平与友谊的烟斗,讨论贸易……
+强大的 $CIVADJ6 的 $AI3 向您致意。您为何来此?
+致敬,$PLAYER0;$CIVNAME4 向您致意!让我们一起做生意。
+$CIVNAME4 欢迎您!贸易将增强我们两国人民;您会……
+$PLAYER0:我要赶着去泡牛奶浴,所以请简短些。您为何来此?
+$PLAYER0,您的拜访来得正是时候。您对……有何渴求?
+$PLAYER0,很高兴见到您。我不断听说您在这片土地上的……冒险……
+若我不是如此宽宏大量的领袖,您早就被拒之门外了。取而代之……
+致敬,$PLAYER0。您请求觐见我,是要谈什么具体事务?
+$PLAYER0,是什么风把您吹来?一个贸易提议,也许?
+$PLAYER0,我已被您吸引。我正听着。
+致敬!今天我能为您做些什么?
+$CIVADJ5 人民张开双臂欢迎您,$PLAYER0。
+欢迎,$PLAYER0!您需要什么?
+$PLAYER0。我们将这和平时代归功于您,我睿智的朋友。您是否寻求……
+和平与您同在,我的朋友。$CIVADJ5 人民珍视您的陪伴。您……
+致敬,$PLAYER0。我,$AI3,一直很享受您的小小造访。这是……
+$PLAYER0,我已听说,这是我们两国人民繁荣的时代。
+致敬,$PLAYER0!$CIVADJ5 人民的朋友!
+愿雨柔和地落在您的田野,$PLAYER0。我能为您做些什么?
+$PLAYER0,愿和平归于您。我们交易我们的货物吧?
+看哪!一位信徒走近了!$PLAYER0,您需要什么?
+$PLAYER0,我只是一个谦卑的使者。有没有什么我能做来……
+致敬,$PLAYER0。您没有什么需要害怕我的……我们正和平相处。
+$PLAYER0,您有何见教?是不是有什么我不知道的战争?
+$PLAYER0,对抗这体制吧!在停滞不前的……中无可获……
+您的在场令我感到荣幸和欣喜。是什么把您带到我……
+$PLAYER0,我相信我,$CIVNAME4 的 $AI3,能找到合适的……交换……
+$PLAYER0,您的在场令我受宠若惊。今天我能为您做些什么?
+尊贵的 $PLAYER0,见到您真高兴!$CIVNAME1 人民想要从……
+致敬 $PLAYER0。我们的联盟如此强大,这真是件好事。什么事?
+欢迎一位朋友和盟友总是令人愉快。$PLAYER0,是什么困扰您?
+$PLAYER0,再次见到您真是太好了。您希望与我商谈什么?
+致敬 $PLAYER0。您希望从 $CIVNAME4 人民那里得到什么?一句话……
+$PLAYER0,有什么事困扰您吗?我希望这不会……
+$PLAYER0,再次见到您真是太好了。我们能做什么来增进友谊?
+$CIVNAME4 的伟大人民欢迎您,$PLAYER0。我们有什么能……
+$CIVNAME4 向您致意,$PLAYER0!我们通过交易来增进我们的纽带吗?
+来吧,$PLAYER0,来品尝 $CIVNAME4 葡萄园的佳酿,自由……
+$CIVNAME4 的虔诚而爱冒险的人民向您致意,$PLAYER0。您来此……
+$PLAYER0,见到您总是美好的一天。请告诉我,什么事?
+$PLAYER0,您是又来偷我的郁金香,还是您……
+致敬 $PLAYER0,凭什么我才能享有您陪伴的荣幸?
+$CIVNAME4 致以问候。您是来做一笔公平交易的?如果是,……
+致敬,$PLAYER0,$CIVADJ6 的 $AI3 向您致意。
+$PLAYER0,与另一位文明统治者交谈真好。我,$CIVNAME4 的 $AI3,……
+我们可能身处狂暴野蛮人的包围,但只要像您和我这样的文明……
+尊贵的 $PLAYER0,见到您真高兴!$CIVNAME1 的人民想要……
+致敬 $PLAYER0。我们的联盟如此强大,这真是件好事。什么事?
+欢迎一位朋友和盟友总是令人愉快。$PLAYER0,是什么困扰您?
+$PLAYER0,您的光临洒落在我的神庙上总是美好的。您要我……
+致敬 $PLAYER0。您想要什么?
+$PLAYER0,有什么事困扰您吗?我希望这不会……
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
