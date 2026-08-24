@@ -1,8 +1,8 @@
 ;	Diplomacy
 ;	text strings for the diplomacy screen
 ;	Created: S.J.
-; 外交屏幕的文本字符串
-; 创建者:S.J.
+
+
 
 ; $AI0 = AI 的名称
 ; $CIVNAME1 = AI 的文明
