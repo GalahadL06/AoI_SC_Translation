@@ -554,60 +554,60 @@
 「$PLAYER0,我的朋友。我相信,续签这份庄严的和平协定符合我们两国的最大利益。」
 「$PLAYER0,您是愿意续签我们的和平条约,还是想尝尝被木鞋踢一脚的滋味?」
 “It is a tragedy when mighty civilizations such as the $CIVNAME4 and the $CIVNAME1 exhaust their energies in pointless conflict.  Let us continue to live in peace, $PLAYER0.”
-“You stand at a crossroads, $PLAYER0.  Will you choose to continue this time of peace and prosperity, or shall we cross swords once again?”
-“A dog that values its own life does not nip at the heels of a giant, $PLAYER0.  Think on this when you consider whether to renew our conflict.”
-"Noble $PLAYER0, our mutual treaty of peace is about to expire. It would be beneficial to both of our peoples that we continue to live in peace. Do you not agree?"
-"Surely, in your wisdom, you can see that it will be in the best interest of your people if you choose to renew your treaty of peace with the mighty $CIVADJ5 empire. Or, is your wisdom as thin as the air in the Andes Mountains?"
-"Ignore my strong hand of friendship at the dire peril of your sad empire, $PLAYER0. I am the Earth Shaker. May the mountains quake beneath my feet when I move against your pitiful lands."
-"Our mutual Peace Treaty has served our peoples well.  Let us keep the peace, $PLAYER0, between our two lands."
-"The javelin warriors of the $CIVNAME4 long for more slaves.  Shall they look for them in your lands, or shall we renew our treaty?"
-"Shall we renew our Peace Treaty, or should I allow my proud javelin warriors the taste of your blood, $PLAYER0?"
+「您正站在十字路口,$PLAYER0。您是选择延续这和平与繁荣的时代,还是让我们再次兵戎相见?」
+「惜命的狗不会去咬巨人的脚跟,$PLAYER0。在考虑是否重启我们的冲突时,请想想这一点。」
+「尊贵的 $PLAYER0,我们共同的和平条约即将到期。让我们继续和平共处,将惠及我们两国人民。您不同意吗?」
+「以您的智慧,您定能看出,与强大的 $CIVADJ5 帝国续签和平条约符合您人民的最大利益。还是说,您的智慧像安第斯山脉的空气一样稀薄?」
+「$PLAYER0,若无视我坚强的友谊之手,您那可悲的帝国将面临可怕的危险。我是大地震撼者。当我向您那可怜的土地进军时,愿群山在我脚下震颤。」
+「我们共同的和平条约很好地服务了我们两国人民。让我们维持两国之间的和平吧,$PLAYER0。」
+「$CIVNAME4 的标枪战士们渴望更多奴隶。他们该去您的土地寻找,还是我们续签条约?」
+「我们是续签和平条约,还是让我骄傲的标枪战士尝尝您鲜血的滋味,$PLAYER0?」
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ)
-; $CITY3 = The AI's city
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CITY3 = AI 的城市
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #AIBORDERWARNING
 #civ 1
 #power 0
 #mood 1
 #random 1
-"$PLAYER0, your troops have been spotted within $CIVADJ6 territory near $CITY3. It is certainly a mistake on your generals' part and we humbly request that you correct it."
-"$PLAYER0, $CIVADJ2 troops are in $CIVADJ6 territory, near $CITY3. We will not tolerate such indifference to $CIVADJ6 authority..."
-"Your troops near $CITY3 are another example of your blatant disregard for $CIVADJ6 sovereignty. I'd suggest that you have them removed, $PLAYER0..."
-"Greetings, $PLAYER0. It appears that some of your troops have - inadvertently, I'm sure - wandered into our territory, near $CITY3. Kindly remove them."
-"$PLAYER0, your troops bumbling about near $CITY3 are stealing hubcaps and fondling our women. Remove them, please."
-"Does $CIVNAME1 seek war with Mighty $CIVNAME5? The $CIVADJ2 troops near $CITY3 appear to think so."
-"Ho, $PLAYER0! The $CIVADJ2 troops near $CITY3 are not welcome. Please remove them before I unleash the wrath of God upon them." 
-"Say. Look at all the $CIVADJ2 troops near $CITY3. If I weren't so trusting and innocent, I'd be getting a little angry right about now."
-"$PLAYER0, your forces are polluting the air around $CITY3. Please remove them and advise them to lay off the booze."
-"There appear to be $CIVADJ2 troops near $CITY3. I would appreciate it if you would make them go away."
-"$PLAYER0, why the troop buildup near the $CIVADJ6 city of $CITY3? Should I consider this a threat to $CIVADJ6 sovereignty?"
-"You have troops near $CITY3. I request that you remove them. Immediately."
-"We welcome the $CIVADJ2 armies approaching $CITY3. Shall we send out our own armies to greet them properly?"
-"Your troops around $CITY3 are in $CIVADJ6 sovereign territory. Remove them immediately."
-"Your forces threaten $CITY3. This is a direct threat to $CIVADJ6 vital national security interests, and we will react accordingly."
-"Ah, $PLAYER0! Are the soldiers near $CITY3 enjoying the fine $CIVADJ6 weather?"
-"My generals inform me that $CIVNAME1 has stationed troops near $CITY3. Shall we take this as a threat or an insult?"
-"Does $CIVNAME1's arrogance know no bounds? Why do your troops threaten $CITY3?"
-"$PLAYER0, It is written that an uninvited guest is like an ant at a picnic. Why do your troops approach $CITY3?"
-"We are quite disturbed by the buildup of $CIVADJ2 forces near $CITY3. Does $CIVNAME1 seek to threaten $CIVNAME5?"
-"Like a plague of locusts, your forces near $CITY3 despoil everything around them. This is a grave insult to $CIVADJ6 sovereignty and we shall not forget it!"
-"$PLAYER0, I'm a plainspoken man. And I must tell you honestly that we are concerned about the troops approaching $CITY3. Why are they there?"
-"I see that you have troops near $CITY3, $PLAYER0. Are you looking for a tussle with $CIVNAME5?"
-"$PLAYER0, the Monroe Doctrine STRICTLY prohibits the stationing of foreign troops near $CITY3! I must request that you remove them immediately!"
-"$PLAYER0, the people of $CITY3 are backwards and provincial, I'm afraid. The appearance of $CIVADJ2 troops in the area has made them quite nervous. May I request that you remove them?"
-"Unless your troops near $CITY3 are looking to create an international incident, I suggest that they remove themselves immediately."
-"A herd of $CIVADJ2 swine have been spotted rooting among the garbage near $CITY3. Why?"
-"While $CIVNAME5 is always happy to welcome visitors, we are somewhat dismayed by the large group currently marching toward $CITY3..."
-"I presume that the troops near $CITY3 are there by accident, no?"
-"You send troops to $CITY3 at your peril, $PLAYER0."
-"$PLAYER0, why do your troops approach $CITY3?"
-"Troops from $CIVNAME1 approach $CITY3. You are aware that this is a violation of $CIVADJ6 sovereignty, are you not?"
+「$PLAYER0,您的部队被发现在 $CIVADJ6 领土内 $CITY3 附近。这一定是您的将军们的失误,我们谦卑地请求您予以纠正。」
+「$PLAYER0,$CIVADJ2 部队位于 $CIVADJ6 领土内、$CITY3 附近。我们不会容忍这种对 $CIVADJ6 主权的漠视……」
+「您在 $CITY3 附近的部队再次表明了您对 $CIVADJ6 主权的公然无视。我建议您把他们撤走,$PLAYER0……」
+「致敬,$PLAYER0。您的一些部队似乎——我确信是无心之失——误入了我们的领土,$CITY3 附近。请撤走他们。」
+「$PLAYER0,您那些在 $CITY3 附近乱逛的部队正在偷轮毂盖、非礼我们的妇女。请撤走他们。」
+「$CIVNAME1 是想与强大的 $CIVNAME5 开战吗?$CITY3 附近的 $CIVADJ2 部队似乎就是这么想的。」
+「嘿,$PLAYER0!$CITY3 附近的 $CIVADJ2 部队不受欢迎。请在我向他们降下神怒之前撤走他们。」
+「我说。瞧瞧 $CITY3 附近那一大群 $CIVADJ2 部队。要不是我这么信任他人、心地纯良,现在早就有点发火了。」
+「$PLAYER0,您的部队正在污染 $CITY3 周围的空气。请撤走他们,并劝他们少喝点酒。」
+「$CITY3 附近似乎有 $CIVADJ2 部队。如果您能让他们消失,我将不胜感激。」
+「$PLAYER0,为什么在 $CIVADJ6 的城市 $CITY3 附近集结部队?我该把这视为对 $CIVADJ6 主权的威胁吗?」
+「您的部队在 $CITY3 附近。我要求您撤走他们。立即。」
+「我们欢迎逼近 $CITY3 的 $CIVADJ2 军队。要不要我们派出自己的军队,好好地『迎接』他们?」
+「您在 $CITY3 周围的部队处于 $CIVADJ6 主权领土之内。立即撤走他们。」
+「您的部队威胁着 $CITY3。这是对 $CIVADJ6 国家安全核心利益的直接威胁,我们将做出相应反应。」
+「啊,$PLAYER0!$CITY3 附近的士兵们还享受着 $CIVADJ6 的好天气吗?」
+「我的将军们告知我,$CIVNAME1 在 $CITY3 附近驻扎了部队。我们该把这视为威胁还是侮辱?」
+「$CIVNAME1 的傲慢难道没有边界吗?为什么您的部队威胁 $CITY3?」
+「$PLAYER0,古语有云,不速之客如野餐上的蚂蚁。您的部队为何逼近 $CITY3?」
+「我们对 $CITY3 附近 $CIVADJ2 部队的集结深感不安。$CIVNAME1 是想威胁 $CIVNAME5 吗?」
+「如蝗灾一般,您在 $CITY3 附近的部队糟蹋着周围的一切。这是对 $CIVADJ6 主权的严重侮辱,我们不会忘记!」
+「$PLAYER0,我是个直性子的人。我必须坦白地告诉您,我们对逼近 $CITY3 的部队感到担忧。他们为何在那里?」
+「$PLAYER0,我看您的部队在 $CITY3 附近。您是想和 $CIVNAME5 干一架吗?」
+「$PLAYER0,门罗主义严禁外国部队驻扎在 $CITY3 附近!我必须要求您立即撤走他们!」
+「$PLAYER0,恐怕 $CITY3 的人民比较落后、思想狭隘。$CIVADJ2 部队在该地区的出现让他们相当紧张。我能请求您撤走他们吗?」
+「除非您 $CITY3 附近的部队想制造国际事端,否则我建议他们立即自行撤离。」
+「一群 $CIVADJ2 猪猡被发现正在 $CITY3 附近的垃圾堆里拱食。作何解释?」
+「虽然 $CIVNAME5 一向乐于迎接访客,但当前正朝 $CITY3 行进的一大群人让我们有些沮丧……」
+「我猜 $CITY3 附近的部队在那里是意外,对吧?」
+「$PLAYER0,您派部队前往 $CITY3,风险自负。」
+「$PLAYER0,您的部队为何逼近 $CITY3?」
+「$CIVNAME1 的部队正在逼近 $CITY3。您知道这侵犯 $CIVADJ6 主权,不是吗?」
 "$PLAYER0, I am continuously astonished by $CIVNAME1's blatant disregard for international law and customs! Why do you mass your troops near to $CITY3?"
 "Your troops near $CITY3 constitute a direct threat to $CIVADJ6 interests. I assume that they are there in error, no?"
 "We are not blind, $PLAYER0. We quite clearly see the troops approaching $CITY3. Be assured that we will respond appropriately."
