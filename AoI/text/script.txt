@@ -3162,7 +3162,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Colonial_Admin_I
 #advisor Foreign happy
 #text
-啊哈！既然我们已经学会了{殖民行政 I},我们就可以建造 $LINK<加煤站=BLDG_Coaling_Station>……
+啊哈！既然我们已经学会了{殖民行政 I},我们可以在殖民地建造 $LINK<加煤站=BLDG_Coaling_Station> 和 $LINK<征召工人单位=PRTO_Worker>。
 
 
 #ACHIEVED_TECH_Pre-Drednoughts_I
@@ -3173,7 +3173,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Military_Tradition
 #advisor Military happy
 #text
-您知道吗,长官,我们的将军们会非常高兴。我们现在可以建造 $LINK<军事学院=BLDG_……>……
+您知道吗,长官,我们的将军们会非常高兴。我们现在可以建造 $LINK<军事学院=BLDG_Military_Academy>。如果我们建造它,我们还可以增加获得 $LINK<伟人=GCON_Leaders> 的机会。您意下如何？
 
 
 #ACHIEVED_TECH_Armoured_Cruisers_I
@@ -3185,7 +3185,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Espionage
 #advisor Foreign happy
 #text
-嗯……这是个好消息,长官。我们现在可以建造 $LINK<情报机构=BLDG_Intelligence_Agency>……
+嗯……这是个好消息,长官。我们现在可以建造 $LINK<情报机构=BLDG_Intelligence_Center>。这将使我们能够执行 $LINK<间谍任务=GCON_Espionage>。让我们行动吧。
 
 
 #ACHIEVED_TECH_Destroyers_I
@@ -3209,7 +3209,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Adv_Mining_Techniques
 #advisor Domestic happy
 #text
-极好。我们现在可以建造 $LINK<煤矿=BLDG_Coal_Mine>、$LINK<铜矿=BLDG_Copper_Mine> 和……
+极好。我们现在可以建造 $LINK<煤矿=BLDG_Coal_Mine>、$LINK<铜矿=BLDG_Copper_Mine> 和 $LINK<锡矿=BLDG_Tin_Mine>！
 
 
 #ACHIEVED_TECH_Field_Guns_I
@@ -3251,19 +3251,19 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_20th_Century_Medicine
 #advisor Domestic Happy
 #text	
-这很重要,长官。我们现在可以建造 $LINK<红十字会小型奇观=BLDG_Red_Cross>。我们……
+这很重要,长官。我们现在可以建造 $LINK<红十字会小型奇观=BLDG_Red_Cross>。我们还可以考虑发明一些 $LINK<非常实用的药物=BLDG_Aspirin>。怎么样？
 
 
 #ACHIEVED_TECH_Chem_Eng
 #advisor Science happy
 #text
-长官,您知道这意味着什么吧？我们现在可以建造 $LINK<化工厂=BLDG_Chemical_Plant>……
+长官,您知道这意味着什么吧？我们现在可以建造 $LINK<化工厂=BLDG_Chem_Plant>,这反过来将允许我们建造 $LINK<化学武器项目=BLDG_Chem_Weapons_I>。听起来对我来说相当异国情调。
 
 
 #ACHIEVED_TECH_Industrialization_I
 #advisor Domestic happy
 #text
-好消息,长官！既然我们已经……,我们也许可以建造 $LINK<制造中心=BLDG_Manufacturing_Plant>……
+好消息,长官！既然我们已经……,我们也许可以在我们的工业化地区建造 $LINK<制造中心=BLDG_Manufacturing_Plant>。此外,他们正在招标主办 $LINK<奥林匹克运动会=BLDG_Olympics_I> 和 $LINK<世博会=BLDG_World_Fair_I>。
 
 
 #ACHIEVED_TECH_Artillery_Doctrine
@@ -3281,7 +3281,7 @@ $CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 #ACHIEVED_TECH_Theory_of_Flight
 #advisor Science happy
 #text
-长官,我们现在可能将幻想变为现实！了解{飞行理论}的基础知识……
+长官,我们现在可能将幻想变为现实！既然我们已经了解了飞行基础知识,我们可以发展 $LINK<首次重于空气的飞行=BLDG_Wright_Brothers>。
 
 
 #ACHIEVED_TECH_Colonial_Admin_III
