@@ -76,25 +76,15 @@
 - **不强制空行规则**——由 Phase 2 应用
 - 子代理只管"忠实翻译"
 
-### Phase 2:分行
+### Phase 2:分行(仅 Civilopedia.txt 需要)
 
+- 仅 `Civilopedia.txt` 需要 Phase 2 分行(官方汉化证据:31-40 字区间有 2588 行集中分布)
+- 其他文件(`diplomacy.txt`、`script.txt`、`labels.txt`)**不需要** Phase 2:
+  - `diplomacy.txt`:官方汉化行长分布均匀(11-50 字都很多),无 30 字集中现象,行长自由
+  - `script.txt`:官方汉化行长也自由
+  - `labels.txt`:本来就短行
 - 跑 `apply_linebreak.py <block>` 机械 30 字中点断行
 - 应用空行规则、块首 6 空格缩进、段间空行
-
-### 每块 → 2 个 commit
-
-```
-1. commit 1:翻译
-   message: "<MOD>/<file>: #XXX_YY (lines ~AAA-BBB)"
-
-2. commit 2:分行
-   message: "perf(<MOD>/<file>): linebreak #XXX_YY"
-```
-
-### 不需要 Phase 2 的文件
-
-- `labels.txt` 等短文件无需分行(本来就是短行)
-- 每个 commit 直接包含翻译
 
 ---
 
@@ -288,7 +278,7 @@ Name                     ← 块标题(译 2-6 字中文)
 | 层 | 工具 | 触发 | 作用 | 阻断? |
 |---|---|---|---|---|
 | L1 翻译校验 | `validate.py --phase=translate` | 每块 Phase 1 | GBK/标记/$LINK/{}/数字/[] 去除 | 阻断 commit |
-| L1 分行校验 | `validate.py --phase=linebreak` | 每块 Phase 2 | 30 字/空行/缩进 | 阻断 commit |
+| L1 分行校验 | `validate.py --phase=linebreak` | 仅 Civilopedia 每块 Phase 2 | 30 字/空行/缩进 | 阻断 commit |
 | L2 术语缓存 | `term_cache.py` | 每块 | 强制术语复用 | 不阻断,提示 |
 | L3 重读规则 | `refresher.sh` | 每 50 块 | 重置规则手感 | 不阻断,提醒 |
 | L4 一致性 | `consistency_check.py` | 每 50 块 | 跨块审计 | 不阻断,出报告 |
@@ -297,7 +287,7 @@ Name                     ← 块标题(译 2-6 字中文)
 ### 9.1 检查点节奏
 
 ```
-块 #1    : validate(translate) + commit + validate(linebreak) + commit
+块 #1    : validate(translate) + commit + (Civilopedia 才) validate(linebreak) + commit
 块 #2-50 : 累积
 块 #50   : refresher + consistency_check + 用户抽查  ← 检查点 1
 块 #100  : 全文件 validate + 长 diff 自查
