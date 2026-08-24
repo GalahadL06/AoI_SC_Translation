@@ -304,9 +304,9 @@ $CIVNAME2 人民感谢您。愿您的臣服成为其他野蛮人的榜样。
 您用慷慨的礼物向我的人民致敬,真大方。不会被很快遗忘————或者原谅。
 您的贡品已被接受,您的忠诚已被适当记录————在耻辱的编年史中。
 您慷慨的贡品深得强大 $CIVADJ3 人民的赞赏。不必要的流血已被避免————今天,明天呢?谁知道呢?」
-"Because of your generosity the warriors of the $CIVNAME2 stay their javelins."
-"The arrival of your tribute was a welcome gift, but also a disappointment, for some of my warriors thirsted for a taste of your people’s blood."
-"I’m glad that you’ve honored my just demand, $PLAYER0.  It is also well that you don’t reside in the land of the $CIVNAME2. Cowards enjoy a short life span here. Come, let me show you my altar of human sacrifice…"
+由于您的慷慨,$CIVNAME2 的战士们收起了标枪。
+您的贡品到达是一份受欢迎的礼物,但也是一份失望,因为我的某些战士渴望尝尝您人民的鲜血。
+「我很高兴您遵守了我公正的要求,$PLAYER0。您不住在 $CIVNAME2 的土地上也很好————懦夫在我们这里寿命很短。来,让我向您展示我的人祭坛……」
 
 
 ; $PLAYER0 = 玩家的名称
@@ -413,11 +413,11 @@ $PLAYER0,您是个勇敢但愚蠢的傻瓜,竟敢忽视我的要求。我的战争委员会很快将召开会议—
 「我极想带您看看强大 $CIVADJ6 战争机器的美洲豹视角。但它将有其他事情要做————比如碾碎您的城市。」
 幸运的是,无敌的 $CIVADJ6 军队正忙于他处,否则 $CIVADJ7 的末日将至————而您的城市将首当其冲。
 「$PLAYER0,一些免费建议:不要忽视美洲豹和 $CIVADJ6 人民的要求————除非您希望您的名字成为我们征服史诗的注脚。
-「什么?!您拒绝我的慷慨?我,$AI4,强大 $CIVADJ7 帝国的统治者,不会很快忘记这一侮辱————也不会很快原谅您。」
-「$PLAYER0,您是个勇敢但愚蠢的傻瓜,竟敢忽视我的要求。我的战争委员会很快将召开会议,讨论如何让您为这次愚蠢付出代价。」
-「我很想带您看看强大 $CIVADJ6 战争机器的美洲豹视角。但它将有其他事情要做————比如碾碎您的城市。」
-「幸运的是,无敌的 $CIVADJ6 军队正忙于他处,否则 $CIVADJ7 的末日将至————而您将与他们同在。」
-「$PLAYER0,给您一个免费建议,请您聆听:不要再忽视美洲豹和 $CIVADJ6 人民的要求————除非您希望您的名字成为我们征服史诗的注脚。」
+"What?! You spurn my generosity? I, $AI4 of the mighty $CIVADJ7 empire, will not soon forget this rude rebuke. The spires of the Andes Mountains will soon echo with the death howls of your people."
+"$PLAYER0, you are a brave, but foolish, fool to ignore my demand. My war council will soon convene to decide the fate of your pitiful lands and people."
+"I’m sorely tempted to give you a jaguar’s view of the mighty $CIVADJ6 war machine.  But it will have to wait, I’m afraid, as I have other matters to attend to at this moment. But please stay and enjoy our celebration of life… the bloodletting is about to begin."
+"It is fortunate that the invincible $CIVADJ6 army is hotly engaged elsewhere, or the doom of the $CIVNOUN3 would be at hand."
+"Some free advice for you, $PLAYER0: Do not ignore the demands of the jaguar and the $CIVADJ6 people, or the price will be the enslavement of many innocent $CIVADJ2 people."
 ; $PLAYER0 = 玩家的名称
 ; $CIVNAME1 = 玩家的文明
 ; $CIVADJ2 = 玩家的人民(形容词)
@@ -681,7 +681,7 @@ $PLAYER0,穿着 $CIVADJ2 制服的鲁莽部队威胁 $CIVADJ6 城市————请召回他们,在我们
 ; $CIVADJ6 = AI 的人民(形容词)
 ; $CIVADJ7 = AI 的人民(名词)
 #random 1
-嘿混蛋,您知道您的部队进入 $CIVADJ2 领土构成————怎么说————对 $CIVNAME6 安全的直接威胁吗?
+「嘿混蛋,您知道您的部队进入 $CIVADJ2 领土构成————怎么说————对 $CIVNAME6 安全的直接威胁吗?」
 「我的情报部门已建议我,您的部队在我们的领土内。这显然是一种————怎么说————'你们在寻找麻烦'的策略。」
 「您在跟我开玩笑吗?!知道您那『黑鬼』的部队在我们的领土内构成————用什么词?————'对 $CIVADJ6 主权的不可容忍的侵犯'吗?」
 
@@ -812,9 +812,9 @@ $PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现————这并非总是与野蛮人愉快的
 #power 0
 #mood 0
 #random 3
-"This offer seems fair enough."
-"We would be willing to accept this deal as is."
-"If you offer it, we will take it."
+「此提议似乎足够公平。」
+「我们愿意按原样接受这笔交易。」
+「如果您提出,我们会接受。」
 
 ; $PLAYER0 = player's name
 #AICOUNTERWAR
@@ -822,20 +822,20 @@ $PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现————这并非总是与野蛮人愉快的
 #power 1
 #mood 0
 #random 12
-"We must have peace. How about this?"
-"We must have peace! Will you accept this?"
-"This war must end. What do you think of this?"
-"This war must end! Will you accept this?"
-"How about this deal, $PLAYER0?"
-"Peace is at hand - if you will accept this offer, $PLAYER0."
-"How about this deal? Let us have peace now!"
-"Well, let me put this on the table. What do you think?"
-"I think you will find this a fair deal, $PLAYER0. Do accept it - in the name of peace!"
-"If you will accept this deal, we can have peace."
-"We need peace, $PLAYER0: let's not quibble about petty details. What about this?"
-"All right. For the sake of peace, will you agree to this?"
-"This seems fair to me. Accept it and we can end this struggle."
-"If you want peace, you will accept this deal."
+「我们必须有和平。这个如何?」
+「我们必须有和平!您愿意接受吗?」
+「这场战争必须结束。您怎么看?」
+「这场战争必须结束!您愿意接受吗?」
+「这笔交易如何,$PLAYER0?」
+「和平近在眼前————如果您愿意接受这个提议,$PLAYER0。」
+「这笔交易如何?让我们现在享有和平!」
+「好,让我把这放到桌上。您怎么看?」
+「我想您会发现这是一笔公平的交易,$PLAYER0。请接受————以和平之名!」
+「如果您愿意接受这笔交易,我们就能和平。」
+「我们需要和平,$PLAYER0:不要为小细节争吵。这个如何?」
+「好的。为了和平,您同意吗?」
+「这对我似乎公平。接受它,我们就能结束这场斗争。」
+「如果您想要和平,您将接受这笔交易。」
 "This futile war can end now - if you'll accept this deal."
 "What do you think of this? I urge you to accept it and end this war now."
 "Do not haggle over petty details, $PLAYER0. Agree to my terms and let us end this war now!"
