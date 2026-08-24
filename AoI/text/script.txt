@@ -1800,303 +1800,303 @@ $TITLE0,我们已成功在 $CIVADJ1 的 $CITYSIZE2 $CITY3
 
 #ESPIONAGE_FOREIGN_EMBASSY_ESTABLISHED
 #advisor Foreign Happy
-$TITLE0, $LEADER1 of the $CIVNOUN2 has established an embassy in our capital city.
+$TITLE0,$CIVNOUN2 的 $LEADER1 已在我国首都建立大使馆。
 
 #ESPIONAGE_START_MISSION_INVESTIGATE_CITY
-#caption Espionage in $CITY0
-Choose a city to investigate.
+#caption $CITY0 中的间谍活动
+选择要调查的城市。
 
 #ESPIONAGE_MISSION_INVESTIGATE_CITY_IMMUNE
-#caption Espionage in $CITY0
-The $CIVADJ1 people are immune to city investigations.
+#caption $CITY0 中的间谍活动
+$CIVADJ1 的人民对城市调查免疫。
 
 #ESPIONAGE_MISSION_INVESTIGATE_CITY_SUCCESS
-#caption Espionage in $CITY0
-Our agents have conducted an investigation of the city of $CITY1.
+#caption $CITY0 中的间谍活动
+我们的间谍已对 $CITY1 进行了调查。
 
 #comment ______________________________________________________________________________ESPIONAGE SPIES
 
 #ESPIONAGE_NO_CIVS_WITHOUT_MOLES
-#caption Foreign Ministry
-We have spies in every civilization we know.
+#caption 外交部
+我们在所知的每个文明都有间谍。
 
 
 #ESPIONAGE_START_MISSION_PLANT_MOLE
-#caption Foreign Ministry
-Where do you want the spy.
+#caption 外交部
+您希望间谍去哪里？
 
 
 #ESPIONAGE_MISSION_PLANT_MOLE_SUCCESS
-#caption Foreign Ministry
-We now have an agent in $CITY0.
+#caption 外交部
+我们目前在 $CITY0 有一名间谍。
 
 
 #ESPIONAGE_MISSION_PLANT_MOLE_FAILURE
-#caption Foreign Ministry
-Our agent in $CITY0 was caught, interogated, and killed. $TITLE1 $LEADER2 is pretty pissed.
+#caption 外交部
+我们在 $CITY0 的间谍被捕、审讯并处决。$TITLE1 $LEADER2 非常恼火。
 
 
 #ESPIONAGE_CAUGHT_MOLE
 #advisor Foreign Angry
-We have caught that rat-fink $TITLE0 $LEADER1 of the $CIVNOUN2 attempting to plant a spy in our capital.
+我们已逮住那个卑鄙的 $CIVNOUN2 $TITLE0 $LEADER1,此人试图在我国部署间谍。
 
 
 #ESPIONAGE_START_MISSION_EXPOSE_MOLE
-#caption Foreign Ministry
-Choose a civilization from which to expose a spy.
+#caption 外交部
+选择要揭露间谍的文明。
 
 
 #ESPIONAGE_MISSION_EXPOSE_MOLE_IMMUNE
-#caption Espionage in $CITY0
-The $CIVADJ1 people are immune to exposing spies.
+#caption $CITY0 中的间谍活动
+$CIVADJ1 的人民对揭露间谍免疫。
 
 
 #ESPIONAGE_MISSION_EXPOSE_MOLE_SUCCESS
 #map_center 0
 #advisor Foreign Happy
-Once again our investment in espionage has paid off.
-^We have exposed and neutralized $TITLE1 $LEADER2's spy in $CITY0.
+我们在间谍活动中的投入再次获得了回报。
+^我们已揭露并中和 $TITLE1 $LEADER2 在 $CITY0 的间谍。
 
 
 #ESPIONAGE_MISSION_EXPOSE_MOLE_SUCCESS_EXPOSED
 #advisor Foreign
-Our agent in $CITY0 (known only as Guido) managed to expose $TITLE1 $LEADER2's spy.
-^The threat has been neutralized but our agent's affiliation was compromised. 
+我们在 $CITY0 的间谍(化名 Guido)成功揭露了 $TITLE1 $LEADER2 的间谍。
+^威胁已中和,但我方间谍的身份已暴露。
 
 
 #ESPIONAGE_MISSION_EXPOSE_MOLE_FAILURE
 #map_center 0
 #advisor Foreign Angry
-Our sting operation against $TITLE1 $LEADER2's agent in $CITY0 failed, blowing our spy's cover.
-$TITLE1 $LEADER2 is threatening retaliation.
+我们对 $TITLE1 $LEADER2 在 $CITY0 的间谍的反间谍行动失败,我方间谍身份暴露。
+$TITLE1 $LEADER2 威胁报复。
 
 
 #ESPIONAGE_CAUGHT_EXPOSING_MOLE_SUCCESS
 #map_center 3
 #advisor Foreign Sad
-Our spy in $CITY3 has been captured! We've also caught an agent of $TITLE0 $LEADER1 of the $CIVNOUN2.
+我们在 $CITY3 的间谍已被捕！我们也抓获了 $CIVNOUN2 的 $TITLE0 $LEADER1 的间谍...
 
 
 #ESPIONAGE_CAUGHT_EXPOSING_MOLE
 #advisor Foreign
-An Agent of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught attempting to expose our agent.
+一名 $CIVNOUN2 的 $TITLE0 $LEADER1 的间谍在试图揭露我方间谍时被捕。
 
 
 #ESPIONAGE_MISSED_EXPOSING_MOLE
 #map_center 0
 #advisor Foreign
-Our spy in $CITY0 has been captured!
+我们在 $CITY0 的间谍已被捕！
 
 #comment ________________________________________________________________________________ESPIONAGE PROPAGANDA
 
 #ESPIONAGE_START_MISSION_INITIATE_PROPAGANDA
-#caption Espionage in $CITY0
-Choose a city to bribe.
+#caption $CITY0 中的间谍活动
+选择要贿赂的城市。
 
 
 #ESPIONAGE_MISSION_INITIATE_PROPAGANDA_IMMUNE
-#caption Espionage in $CITY0
-The $CIVADJ1 people are immune to propaganda.
+#caption $CITY0 中的间谍活动
+$CIVADJ1 的人民对宣传免疫。
 
 
 #ESPIONAGE_MISSION_INITIATE_PROPAGANDA_SUCCESS
 #map_center 0
-#caption Espionage in $CITY1
-The citizens of $CITY0 have overthrown their government and joined our cause!
+#caption $CITY1 中的间谍活动
+$CITY0 的市民已推翻他们的政府,加入我们的事业！
 
 
 #ESPIONAGE_MISSION_INITIATE_PROPAGANDA_FAILURE
 #map_center 0
-#caption Espionage in $CITY1
-The citizens of $CITY0 are not sufficiently sympathetic to our cause. The propaganda campaign was unsuccessful.
+#caption $CITY1 中的间谍活动
+$CITY0 的市民对我们的事业并不够同情。宣传运动失败...
 
 
 #ESPIONAGE_MISSED_PROPAGANDA_LOST_CITY
 #map_center 0
 #advisor Foreign
-We have lost $CITY0 because of a propaganda campaign!
+由于一场宣传运动,我们失去了 $CITY0！
 
 
 #ESPIONAGE_MISSED_PROPAGANDA
 #map_center 0
 #advisor Foreign
-A propaganda campaign in $CITY0 has upset its citizens.
+$CITY0 的宣传运动激怒了市民。
 
 #comment _________________________________________________________________________ESPIONAGE SABOTAGE
 
 #ESPIONAGE_START_MISSION_SABOTAGE_PRODUCTION
-#caption Espionage in $CITY0
-Where shall we attempt the sabotage mission?
+#caption $CITY0 中的间谍活动
+我们应在何处尝试破坏任务？
 
 
 #ESPIONAGE_MISSION_SABOTAGE_PRODUCTION_IMMUNE
-#caption Espionage in $CITY0
-The $CIVADJ1 people are immune to sabotage.
+#caption $CITY0 中的间谍活动
+$CIVADJ1 的人民对破坏免疫。
 
 
 #ESPIONAGE_MISSION_SABOTAGE_PRODUCTION_SUCCESS
 #map_center 0
-#caption Espionage in $CITY4
-Our spy in $CITY0 has sabotaged production. The city must restart its production of $ITEM1.
+#caption $CITY4 中的间谍活动
+我们的间谍已破坏了 $CITY0 的生产。该城市必须重新开始 $ITEM1 的生产。
 
 
 #ESPIONAGE_MISSION_SABOTAGE_PRODUCTION_SUCCESS_EXPOSED
 #map_center 0
 #advisor Foreign
-We have successfully sabotaged $CITY0's production of $IMPROVEMENT1.
-^Unfortunately, our agent (known only as 'Gweeto') was [caught in the act] and removed.
-^$TITLE2 $LEADER3 is not pleased.
+我们成功破坏了 $CITY0 的 $IMPROVEMENT1 生产。
+^不幸的是,我们的间谍(化名 'Gweeto')[当场被抓]并被处决。
+^$TITLE2 $LEADER3 很不高兴。
 
 
 #ESPIONAGE_MISSION_SABOTAGE_PRODUCTION_FAILURE
 #map_center 0
 #advisor Foreign
-Our sabotage attempt against $CITY0 failed, and our agent was caught.
-^$TITLE2 $LEADER3 is steaming...
+我们对 $CITY0 的破坏行动失败,我们的间谍已被捕。
+^$TITLE2 $LEADER3 怒气冲冲……
 
 
 #ESPIONAGE_CAUGHT_SABOTAGING_SUCCESS
 #map_center 3
 #advisor Foreign
-Production in $CITY3 has been sabotaged! A spy of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught.
+$CITY3 的生产被破坏！$CIVNOUN2 的 $TITLE0 $LEADER1 的一名间谍被捕。
 
 
 #ESPIONAGE_CAUGHT_SABOTAGING
 #map_center 3
 #advisor Foreign
-An agent of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught sabotaging production in the city of $CITY3.
+$CIVNOUN2 的 $TITLE0 $LEADER1 的一名间谍在破坏 $CITY3 的生产时被捕。
 
 
 #ESPIONAGE_MISSED_SABOTAGING
 #map_center 0
 #advisor Foreign
-Production in $CITY0 has been sabotaged!
+$CITY0 的生产被破坏！
 
 #comment __________________________________________________________________________ESPIONAGE STEALING
 
 #ESPIONAGE_MISSION_STEAL_PLANS_IMMUNE
-#caption Espionage in $CITY0
-The $CIVADJ1 people are immune to plan stealing.
+#caption $CITY0 中的间谍活动
+$CIVADJ1 的人民对窃取计划免疫。
 
 
 #ESPIONAGE_MISSION_STEAL_PLANS_SUCCESS
-#caption Foreign Ministry
-Our agent in $CITY0 was able to steal vital plans regarding the movements of $TITLE1 $LEADER2's troops. 
-We are now able to pinpoint the locations of all of $HIS_OR_HER3 troops.
+#caption 外交部
+我们在 $CITY0 的间谍成功窃取了有关 $TITLE1 $LEADER2 部队调动的重要计划。
+我们现在能精确定位 $HIS_OR_HER3 所有部队的位置。
 
 
 #ESPIONAGE_MISSION_STEAL_PLANS_SUCCESS_EXPOSED
 #map_center 0
-#caption Foreign Ministry
-Our agent in $CITY0 was able to steal vital plans regarding the movements of $TITLE1 $LEADER2's troops. 
-We are now able to determine where all of $HIS_OR_HER3 troops are located. However, our agent was 
-caught and executed. $TITLE1 $LEADER2 is not pleased.
+#caption 外交部
+我们在 $CITY0 的间谍成功窃取了有关 $TITLE1 $LEADER2 部队调动的重要计划。
+我们现在能确定 $HIS_OR_HER3 所有部队的位置。然而,我们的间谍...
+被捕并处决。$TITLE1 $LEADER2 很不高兴。
 
 
 #ESPIONAGE_MISSION_STEAL_PLANS_FAILURE
 #map_center 0
-#caption Foreign Ministry
-Our agent in $CITY0 was caught attempting to steal vital plans. The agent has been executed. 
-$TITLE1 $LEADER2 is not pleased.
+#caption 外交部
+我们在 $CITY0 的间谍在试图窃取重要计划时被捕。间谍已被处决。
+$TITLE1 $LEADER2 很不高兴。
 
 
 #ESPIONAGE_CAUGHT_STEALING_PLANS_SUCCESS
 #advisor Foreign
-Our military plans have been stolen! An agent of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught.
+我们的军事计划被窃取！$CIVNOUN2 的 $TITLE0 $LEADER1 的一名间谍被捕。
 
 
 #ESPIONAGE_CAUGHT_STEALING_PLANS
 #advisor Foreign
-An agent of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught attempting to steal plans regarding our troop movements.
+$CIVNOUN2 的 $TITLE0 $LEADER1 的一名间谍在试图窃取我们部队调动计划时被捕。
 
 
 #ESPIONAGE_MISSED_STEALING_PLANS
 #advisor Foreign
-The Horror! Our military plans have been stolen!!
+太可怕了！我们的军事计划被窃取！！
 
 #comment __________________________________________________________________________________Technology
 
 #ESPIONAGE_MISSION_STEAL_TECH_IMMUNE
-#caption Espionage in $CITY0
-The $CIVADJ1 people are immune to tech stealing.
+#caption $CITY0 中的间谍活动
+$CIVADJ1 的人民对窃取科技免疫。
 
 
 #ESPIONAGE_MISSION_STEAL_TECH_UNABLE
-#caption Espionage in $CITY0
-$RULER_TITLE2, we have learned that the $CIVNOUN1 have made no technological advancements over us.
-We were, therefore, unable to steal a technology from them.
+#caption $CITY0 中的间谍活动
+$RULER_TITLE2,我们得知 $CIVNOUN1 自我们上次侦查以来没有取得任何科技进步。
+因此,我们无法从他们那里窃取科技。
 
 
 #ESPIONAGE_MISSION_STEAL_TECH_SUCCESS
-#caption Espionage in $CITY0
-We have managed to steal a technology from the $CIVNOUN1.
+#caption $CITY0 中的间谍活动
+我们成功从 $CIVNOUN1 窃取了一项科技。
 
 
 #ESPIONAGE_MISSION_STEAL_TECH_FAILURE
 #map_center 2
-#caption Espionage in $CITY0
-Our agent in $CITY1 failed to steal a technology. The agent, however, managed to escape without getting caught or attracting undue attention.
+#caption $CITY0 中的间谍活动
+我们在 $CITY1 的间谍未能窃取科技。然而,间谍成功逃脱,未被发现。
 
 
 #ESPIONAGE_MISSION_STEAL_TECH_FAILURE_CAUGHT
 #map_center 2
-#caption Espionage in $CITY0
-Our agent in $CITY1 was caught attempting to steal technology. $TITLE2 $LEADER3 is not pleased.
+#caption $CITY0 中的间谍活动
+我们在 $CITY1 的间谍在试图窃取科技时被捕。$TITLE2 $LEADER3 很不高兴。
 
 
 #ESPIONAGE_CAUGHT_STEALING_TECH
 #advisor Foreign
-An agent of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught attempting to steal a technology.
+$CIVNOUN2 的 $TITLE0 $LEADER1 的一名间谍在试图窃取科技时被捕。
 
 #comment __________________________________________________________________________________World Maps
 
 #ESPIONAGE_MISSION_STEAL_WORLD_MAP_IMMUNE
-#caption Espionage in $CITY0
-The $CIVADJ1 people are immune to world map stealing.
+#caption $CITY0 中的间谍活动
+$CIVADJ1 的人民对窃取世界地图免疫。
 
 
 #ESPIONAGE_MISSION_STEAL_WORLD_MAP_SUCCESS
-#caption Espionage in $CITY0
-We have managed to steal the world map from the $CIVNOUN1.
+#caption $CITY0 中的间谍活动
+我们成功从 $CIVNOUN1 窃取了世界地图。
 
 
 #ESPIONAGE_MISSION_STEAL_WORLD_MAP_FAILURE
 #map_center 2
-#caption Espionage in $CITY0
-Our spy in $CITY1 failed to steal the world map. She, however, managed to escape without getting caught
-or attracting undue attention.
+#caption $CITY0 中的间谍活动
+我们的间谍在 $CITY1 未能窃取世界地图。但她成功逃脱,未被发现
+或引起过多注意。
 
 
 #ESPIONAGE_MISSION_STEAL_WORLD_MAP_FAILURE_CAUGHT
 #map_center 2
-#caption Espionage in $CITY0
-We've lost our agent in $CITY1. She was caught attempting to steal their world map.
-$TITLE2 $LEADER3 is not pleased.
+#caption $CITY0 中的间谍活动
+我们失去了在 $CITY1 的间谍。她在试图窃取他们世界地图时被捕。
+$TITLE2 $LEADER3 很不高兴。
 
 
 #ESPIONAGE_CAUGHT_STEALING_MAP
 #advisor Foreign
-An agent of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught attempting to steal our world map.
+$CIVNOUN2 的 $TITLE0 $LEADER1 的一名间谍在试图窃取我们世界地图时被捕。
 
 #comment ________________________________________________________________________________Various
 
 #BOMBARDFAILED
-Dang it! We missed!
+该死！我们没打中！
 
 #BOMBARDSUCCEEDED
-Oh! We got 'em! Improvements destroyed.
+哦！我们打中了！改良设施被毁。
 
 #UNITBOMBARDSUCEEDED
-Our guns are on the mark! Enemy units injured.
+我们的炮火命中目标！敌方部队受伤。
 
 #UNITBOMBSUCEEDED
-Our bombing run was successful! Enemy units injured.
+我们的轰炸任务成功！敌方部队受伤。
 
 #THEIRBOMBARDFAILED
-Enemy artillery bombardment failed.
+敌方炮击失败。
 
 #THEIRBOMBARDSUCCEEDED
-Enemy artillery bombardment successful. Improvements destroyed.
+敌方炮击成功。改良设施被毁。
 
 #THEIRUNITBOMBARDSUCEEDED
 Medic! Medic! Man down! Our units injured.
