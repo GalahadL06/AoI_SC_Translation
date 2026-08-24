@@ -304,9 +304,9 @@ $CIVNAME2 ÈËÃñ¸ĞĞ»Äú¡£Ô¸ÄúµÄ³¼·ş³ÉÎªÆäËûÒ°ÂùÈËµÄ°ñÑù¡£
 ÄúÓÃ¿¶¿®µÄÀñÎïÏòÎÒµÄÈËÃñÖÂ¾´,Õæ´ó·½¡£²»»á±»ºÜ¿ìÒÅÍü¡ª¡ª¡ª¡ª»òÕßÔ­ÁÂ¡£
 ÄúµÄ¹±Æ·ÒÑ±»½ÓÊÜ,ÄúµÄÖÒ³ÏÒÑ±»ÊÊµ±¼ÇÂ¼¡ª¡ª¡ª¡ªÔÚ³ÜÈèµÄ±àÄêÊ·ÖĞ¡£
 Äú¿¶¿®µÄ¹±Æ·ÉîµÃÇ¿´ó $CIVADJ3 ÈËÃñµÄÔŞÉÍ¡£²»±ØÒªµÄÁ÷ÑªÒÑ±»±ÜÃâ¡ª¡ª¡ª¡ª½ñÌì,Ã÷ÌìÄØ?Ë­ÖªµÀÄØ?¡¹
-ÓÉÓÚÄúµÄ¿¶¿®,$CIVNAME2 µÄÕ½Ê¿ÃÇÊÕÆğÁË±êÇ¹¡£
-ÄúµÄ¹±Æ·µ½´ïÊÇÒ»·İÊÜ»¶Ó­µÄÀñÎï,µ«Ò²ÊÇÒ»·İÊ§Íû,ÒòÎªÎÒµÄÄ³Ğ©Õ½Ê¿¿ÊÍû³¢³¢ÄúÈËÃñµÄÏÊÑª¡£
-¡¸ÎÒºÜ¸ßĞËÄú×ñÊØÁËÎÒ¹«ÕıµÄÒªÇó,$PLAYER0¡£Äú²»×¡ÔÚ $CIVNAME2 µÄÍÁµØÉÏÒ²ºÜºÃ¡ª¡ª¡ª¡ªÅ³·òÔÚÎÒÃÇÕâÀïÊÙÃüºÜ¶Ì¡£À´,ÈÃÎÒÏòÄúÕ¹Ê¾ÎÒµÄÈË¼ÀÌ³¡­¡­¡¹
+"Because of your generosity the warriors of the $CIVNAME2 stay their javelins."
+"The arrival of your tribute was a welcome gift, but also a disappointment, for some of my warriors thirsted for a taste of your people¡¯s blood."
+"I¡¯m glad that you¡¯ve honored my just demand, $PLAYER0.  It is also well that you don¡¯t reside in the land of the $CIVNAME2. Cowards enjoy a short life span here. Come, let me show you my altar of human sacrifice¡­"
 
 
 ; $PLAYER0 = Íæ¼ÒµÄÃû³Æ
@@ -413,11 +413,11 @@ $PLAYER0,ÄúÊÇ¸öÓÂ¸Òµ«ÓŞ´ÀµÄÉµ¹Ï,¾¹¸ÒºöÊÓÎÒµÄÒªÇó¡£ÎÒµÄÕ½ÕùÎ¯Ô±»áºÜ¿ì½«ÕÙ¿ª»áÒé¡ª
 ¡¸ÎÒ¼«Ïë´øÄú¿´¿´Ç¿´ó $CIVADJ6 Õ½Õù»úÆ÷µÄÃÀÖŞ±ªÊÓ½Ç¡£µ«Ëü½«ÓĞÆäËûÊÂÇéÒª×ö¡ª¡ª¡ª¡ª±ÈÈçÄëËéÄúµÄ³ÇÊĞ¡£¡¹
 ĞÒÔËµÄÊÇ,ÎŞµĞµÄ $CIVADJ6 ¾ü¶ÓÕıÃ¦ÓÚËû´¦,·ñÔò $CIVADJ7 µÄÄ©ÈÕ½«ÖÁ¡ª¡ª¡ª¡ª¶øÄúµÄ³ÇÊĞ½«Ê×µ±Æä³å¡£
 ¡¸$PLAYER0,Ò»Ğ©Ãâ·Ñ½¨Òé:²»ÒªºöÊÓÃÀÖŞ±ªºÍ $CIVADJ6 ÈËÃñµÄÒªÇó¡ª¡ª¡ª¡ª³ı·ÇÄúÏ£ÍûÄúµÄÃû×Ö³ÉÎªÎÒÃÇÕ÷·şÊ·Ê«µÄ×¢½Å¡£
-"What?! You spurn my generosity? I, $AI4 of the mighty $CIVADJ7 empire, will not soon forget this rude rebuke. The spires of the Andes Mountains will soon echo with the death howls of your people."
-"$PLAYER0, you are a brave, but foolish, fool to ignore my demand. My war council will soon convene to decide the fate of your pitiful lands and people."
-"I¡¯m sorely tempted to give you a jaguar¡¯s view of the mighty $CIVADJ6 war machine.  But it will have to wait, I¡¯m afraid, as I have other matters to attend to at this moment. But please stay and enjoy our celebration of life¡­ the bloodletting is about to begin."
-"It is fortunate that the invincible $CIVADJ6 army is hotly engaged elsewhere, or the doom of the $CIVNOUN3 would be at hand."
-"Some free advice for you, $PLAYER0: Do not ignore the demands of the jaguar and the $CIVADJ6 people, or the price will be the enslavement of many innocent $CIVADJ2 people."
+¡¸Ê²Ã´?!Äú¾Ü¾øÎÒµÄ¿¶¿®?ÎÒ,$AI4,Ç¿´ó $CIVADJ7 µÛ¹úµÄÍ³ÖÎÕß,²»»áºÜ¿ìÍü¼ÇÕâÒ»ÎêÈè¡ª¡ª¡ª¡ªÒ²²»»áºÜ¿ìÔ­ÁÂÄú¡£¡¹
+¡¸$PLAYER0,ÄúÊÇ¸öÓÂ¸Òµ«ÓŞ´ÀµÄÉµ¹Ï,¾¹¸ÒºöÊÓÎÒµÄÒªÇó¡£ÎÒµÄÕ½ÕùÎ¯Ô±»áºÜ¿ì½«ÕÙ¿ª»áÒé,ÌÖÂÛÈçºÎÈÃÄúÎªÕâ´ÎÓŞ´À¸¶³ö´ú¼Û¡£¡¹
+¡¸ÎÒºÜÏë´øÄú¿´¿´Ç¿´ó $CIVADJ6 Õ½Õù»úÆ÷µÄÃÀÖŞ±ªÊÓ½Ç¡£µ«Ëü½«ÓĞÆäËûÊÂÇéÒª×ö¡ª¡ª¡ª¡ª±ÈÈçÄëËéÄúµÄ³ÇÊĞ¡£¡¹
+¡¸ĞÒÔËµÄÊÇ,ÎŞµĞµÄ $CIVADJ6 ¾ü¶ÓÕıÃ¦ÓÚËû´¦,·ñÔò $CIVADJ7 µÄÄ©ÈÕ½«ÖÁ¡ª¡ª¡ª¡ª¶øÄú½«ÓëËûÃÇÍ¬ÔÚ¡£¡¹
+¡¸$PLAYER0,¸øÄúÒ»¸öÃâ·Ñ½¨Òé,ÇëÄúñöÌı:²»ÒªÔÙºöÊÓÃÀÖŞ±ªºÍ $CIVADJ6 ÈËÃñµÄÒªÇó¡ª¡ª¡ª¡ª³ı·ÇÄúÏ£ÍûÄúµÄÃû×Ö³ÉÎªÎÒÃÇÕ÷·şÊ·Ê«µÄ×¢½Å¡£¡¹
 ; $PLAYER0 = Íæ¼ÒµÄÃû³Æ
 ; $CIVNAME1 = Íæ¼ÒµÄÎÄÃ÷
 ; $CIVADJ2 = Íæ¼ÒµÄÈËÃñ(ĞÎÈİ´Ê)
@@ -452,7 +452,7 @@ $CIVNAME4 Óë $CIVNAME1 Ö®¼äµÄ°²ÅÅ¼´½«½áÊø¡£ÎÒ¿´²»³öÎÒÃÇÎªÊ²Ã´ÒªÑÓ³¤Ëü¡ª¡ª¡ª¡ª¶øÇ
 ; $CIVNAME4 = AI µÄÎÄÃ÷
 ; $CIVADJ5 = AI µÄÈËÃñ(ĞÎÈİ´Ê)
 ; $CIVADJ6 = AI µÄÈËÃñ(Ãû´Ê)
-"This arrangement is over, and we aren't going to extend it. Deal with it."
+¡¸´Ë°²ÅÅÒÑ½áÊø,ÎÒÃÇ²»´òËãÑÓ³¤Ëü¡£½ÓÊÜ°É¡ª¡ª¡ª¡ª²¢´ÓÖĞÎüÈ¡½ÌÑµ¡£¡¹
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
@@ -561,7 +561,7 @@ $CIVNAME4 µÄ±êÇ¹Õ½Ê¿¿ÊÍû¸ü¶àÅ«Á¥¡£ËûÃÇÓ¦ÔÚÄúµÄÍÁµØÑ°ÕÒ,»¹ÊÇÔÚÄú¾Ü¾ø¶Ô»°Ê±´ÓÄúµÄÈ
 ; $CIVNAME5 = AI µÄÎÄÃ÷
 ; $CIVADJ6 = AI µÄÈËÃñ(ĞÎÈİ´Ê)
 ; $CIVADJ7 = AI µÄÈËÃñ(Ãû´Ê)
-"Shall we renew our Peace Treaty, or should I allow my proud javelin warriors the taste of your blood, $PLAYER0?"
+¡¸ÈÃÎÒÃÇÖØĞøºÍÆ½ÌõÔ¼,$PLAYER0,»¹ÊÇÎÒÓ¦ÔÊĞíÎÒ½¾°ÁµÄ±êÇ¹Õ½Ê¿³¢³¢ÄúµÄÈËÃñÏÊÑªµÄÎ¶µÀ,ÒÔ¼°ÄúÈËÃñµÄ²Æ¸»?¡¹
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
@@ -665,10 +665,10 @@ $PLAYER0,´©×Å $CIVADJ2 ÖÆ·şµÄÂ³Ã§²¿¶ÓÍşĞ² $CIVADJ6 ³ÇÊĞ¡ª¡ª¡ª¡ªÇëÕÙ»ØËûÃÇ,ÔÚÎÒÃÇ
 ; $PLAYER0 = Íæ¼ÒµÄÃû³Æ
 ; $CIVNAME1 = AI µÄÎÄÃ÷
 ; $CIVADJ2 = AI µÄÈËÃñ(ĞÎÈİ´Ê)
-¡°Your barbaric encroachments will not be tolerated an instant longer, $PLAYER0.  Retreat from $CIVADJ6 territory immediately or blood will spill.¡±
-"My dear $PLAYER0, it seems that some of your troops have strayed a bit too far from their home. It would be wise of you to remove them from the vicinity of $CITY3, lest they be mistaken for Llamas and culled for meat."
-"It is enough that I, Earth Shaker, $AI4 of the $CIVNAME5, must suffer the folly of my own generals. Now, it seems, unwise $CIVADJ2 troops have strayed too close to $CITY3. Recall them ¨C or else they will be pummeled to meal under the mighty feet of our scouts!"
-"The foul odor of your loose rogues has begun to filter through the streets of $CITY3. Remove them forthwith or their blood will flow in our gutters."
+¡¸ÄúÄÇÒ°ÂùµÄÇÖ·¸Ò»¿ÌÒ²²»ÄÜÔÙ±»ÈİÈÌ,$PLAYER0¡£´ÓÎÒÃÇµÄ $CIVADJ6 ÍÁµØ³·ÍË¡ª¡ª¡ª¡ªÔÚÎÒÃÇ±»¼¤Å­µ½ÎÒÃÇ×Ô¼ºµÄÄ¸Ç×¶¼»áÈÏ²»³öÀ´Ö®Ç°¡£¡¹
+¡¸ÎÒÇ×°®µÄ $PLAYER0,¿´ÆğÀ´ÄúµÄÒ»Ğ©²¿¶ÓÒÑÆ«Àë»Ø¼ÒµÄÂ·Ì«Ô¶¡ª¡ª¡ª¡ªÒÔÖÁÓÚËûÃÇĞèÒª»»µØÍ¼ÁË¡£¡¹
+¡¸¹»ÁË,ÎÒ,$CIVNAME5 µÄ´óµØÖ®Ö÷ $AI4,±ØĞëÈÌÊÜÎÒ×Ô¼º½«¾üÃÇµÄÓŞ´À¡ª¡ª¡ª¡ªÒÔ¼°Äú,Ç×°® $PLAYER0 µÄÒ»ÔÙÎŞÀñ¡£Á¢¼´ÕÙ»ØÄúµÄ²¿¶Ó¡ª¡ª¡ª¡ª·ñÔò´óµØ½«ÎªÄúÕğ¶¯¡£¡¹
+¡¸ÄúÄÇĞ©É¢ÂşÓÎÏÀµÄ¶ñ³ôÒÑ¿ªÊ¼ÉøÈë $CITY3 µÄ½ÖµÀ¡£ÒÆ³ıËûÃÇ¡ª¡ª¡ª¡ªÔÚÎÒÃÇÕÒ³öÄÄÖÖ¶¯Îï²úÉúÕâÖÖÆøÎ¶Ö®Ç°¡£¡¹
 ºÙ»ìµ°,ÄúÖªµÀÄúµÄ²¿¶Ó½øÈë $CIVADJ2 ÁìÍÁ¹¹³É¡ª¡ª¡ª¡ªÔõÃ´Ëµ¡ª¡ª¡ª¡ª¶Ô $CIVNAME6 °²È«µÄÖ±½ÓÍşĞ²Âğ?
 ÎÒµÄÇé±¨²¿ÃÅÒÑ½¨ÒéÎÒ,ÄúµÄ²¿¶ÓÔÚÎÒÃÇµÄÁìÍÁÄÚ¡£ÕâÏÔÈ»ÊÇÒ»ÖÖ¡ª¡ª¡ª¡ªÔõÃ´Ëµ¡ª¡ª¡ª¡ª'ÄãÃÇÔÚÑ°ÕÒÂé·³'µÄ²ßÂÔ¡£
 ÄúÔÚ¸úÎÒ¿ªÍæĞ¦Âğ?!ÖªµÀÄúÄÇ¡¸ºÚ¹í¡¹µÄ²¿¶ÓÔÚÎÒÃÇµÄÁìÍÁÄÚ¹¹³É¡ª¡ª¡ª¡ªÓÃÊ²Ã´´Ê?¡ª¡ª¡ª¡ª'¶Ô $CIVADJ6 Ö÷È¨µÄ²»¿ÉÈİÈÌµÄÇÖ·¸'Âğ?
@@ -681,9 +681,9 @@ $PLAYER0,´©×Å $CIVADJ2 ÖÆ·şµÄÂ³Ã§²¿¶ÓÍşĞ² $CIVADJ6 ³ÇÊĞ¡ª¡ª¡ª¡ªÇëÕÙ»ØËûÃÇ,ÔÚÎÒÃÇ
 ; $CIVADJ6 = AI µÄÈËÃñ(ĞÎÈİ´Ê)
 ; $CIVADJ7 = AI µÄÈËÃñ(Ãû´Ê)
 #random 1
-"Hey shitface, you aware that your movement of troops into $CIVADJ2 territory constitutes a declaration of war against $CIVNAME1, don't you? You have four weeks to remove your bush league army from our soil. Failure to comply will result in hostilities"
-"My intelegensia has advised me that your troops are in our territory. This is clearly a declaration of war against $CIVNAME1. Remove them at once or our mighty army will smash your forces!"
-"Are you #@!*-ing kidding me?! Know that your 'cracka-ass' troops in our territory constitutes a declaration of war against $CIVNAME1! Be guided accordingly."
+ºÙ»ìµ°,ÄúÖªµÀÄúµÄ²¿¶Ó½øÈë $CIVADJ2 ÁìÍÁ¹¹³É¡ª¡ª¡ª¡ªÔõÃ´Ëµ¡ª¡ª¡ª¡ª¶Ô $CIVNAME6 °²È«µÄÖ±½ÓÍşĞ²Âğ?
+¡¸ÎÒµÄÇé±¨²¿ÃÅÒÑ½¨ÒéÎÒ,ÄúµÄ²¿¶ÓÔÚÎÒÃÇµÄÁìÍÁÄÚ¡£ÕâÏÔÈ»ÊÇÒ»ÖÖ¡ª¡ª¡ª¡ªÔõÃ´Ëµ¡ª¡ª¡ª¡ª'ÄãÃÇÔÚÑ°ÕÒÂé·³'µÄ²ßÂÔ¡£¡¹
+¡¸ÄúÔÚ¸úÎÒ¿ªÍæĞ¦Âğ?!ÖªµÀÄúÄÇ¡ººÚ¹í¡»µÄ²¿¶ÓÔÚÎÒÃÇµÄÁìÍÁÄÚ¹¹³É¡ª¡ª¡ª¡ªÓÃÊ²Ã´´Ê?¡ª¡ª¡ª¡ª'¶Ô $CIVADJ6 Ö÷È¨µÄ²»¿ÉÈİÈÌµÄÇÖ·¸'Âğ?¡¹
 
 ÎÒÃÇÏàĞÅÄú»á°´³ĞÅµĞĞÊÂ¡£ÇëÈ·±£ÄúµÄ½«¾üÃÇ½ñºó¸üĞ¡ĞÄ¡ª¡ª¡ª¡ª·ñÔòÎÒÃÇ½«ÒÔ'Ğ¡ĞÄ'À´»ØÓ¦¡£
 ºÜºÃ¡£³·»ØËûÃÇ,ÎÒÃÇ½«ºöÂÔ´Ë´ÎÎ¥¹æ¡£µ«²»ÒªÔÙÈÃËü·¢Éú¡ª¡ª¡ª¡ªµÚ¶ş´ÎÎÒÃÇ²»»áÕâÃ´ÈÊ´È¡£
@@ -781,19 +781,19 @@ $PLAYER0,ÎÒ¶ÔËûÃÇµÄ¶ÌÔİ¶ºÁô¸Ğµ½¿íÎ¿,ÎÒ¹ú¹«Ãñ·¢ÏÖ¡ª¡ª¡ª¡ªÕâ²¢·Ç×ÜÊÇÓëÒ°ÂùÈËÓä¿ìµÄ
 ¡¸ºÜºÃ,ÄÇÃ´Àë¿ª¡£²»ÒªÒÔÕâÖÖ·½Ê½ÔÙ´ÎÊÔÌ½ $CIVNAME6 ÈËÃñµÄÓÑÒê¡ª¡ª¡ª¡ªÒòÎªËûÃÇÒ²×¼±¸ÓÃĞĞ¶¯»ØÓ¦¡£
 ¡¸ÎÒÃÇ½«ÈÃÄúµÄ²¿¶ÓºÍÆ½Àë¿ª¡ª¡ª¡ª¡ªÕâ´Î¡£$PLAYER0,Ã÷ÖÇÖ®¾ÙÊÇ²»ÔÙÊÔÌ½ÎÒÃÇµÄÄÍĞÄ,ÒòÎªËüÕı¿ìËÙ½Ó½ü¼«ÏŞ¡£
 ¡¸Í¨¹ıÑ¸ËÙÀë¿ª,´óÁéÕ½Ê¿ÃÀÖŞ±ªµÄ·ßÅ­,$CIVADJ6 ÈËÃñ½«ÔÊĞíÄú»î¹ı½ñÌì¡ª¡ª¡ª¡ªµ«Çë²»Òª°ÑÕâÊÓÎªÓÀ¾ÃĞÔµÄ¿íË¡¡£
-"A prudent choice, $PLAYER0, to recall your rabble. Unfortunately, their foul stench still lingers."
-"Thank you for attending to the matter quickly, $PLAYER0."
-"It is well that they depart, $PLAYER0, as we grow quickly bored of ill-mannered and humorless barbarians."
-"I am relieved that their stay will be of short duration, $PLAYER0, as my citizens find their odor quite offensive.¡±
-¡°I appreciate your prompt and disciplined attention to this matter, $PLAYER0.¡±
-¡°I am sure you understand that the $CIVADJ6 empire cannot tolerate such incursions.  Bar¡ª¡ªer, allies ¨C respect only strength.¡±
-¡°My generals beg me to unleash the mighty $CIVADJ6 armies against the $CIVNOUN3.  If you continue to violate the sovereign territory of the $CIVADJ7, I will find it much more difficult to deny their wish.¡±
-"My people are happy that your $CIVADJ6 troops will find their own way out of our lands. Do not let them stray again, or like an avalanche I, the Earth Shaker, will ¡®tumble¡¯ upon them will all my might."
-"A wise decision to remove your rabble from our lands before the mighty $CIVADJ6 legions laid them to waste."
-"Go, and be gone! The next time that your dogs of war pollute our mountains I, the mighty Earth Shaker $AI4, will no doubt be less tolerant."
-"Very well then - depart. Do not again test the friendship of the $CIVNAME6 people in such a manner, $PLAYER0, or out of thin air, the jaguar will rise and smote your ruin in the letting of blood and the tearing of flesh."
-"We will let your troops go in peace - this time.  It would be wise of you, $PLAYER0, not to test our patience again in such a way, or my javelin warriors will swell the ranks of our working class with your enslaved sons and daughters."
-"By leaving quickly, the wrath of jaguar, the great spirit warrior of the $CIVADJ6 people, will not bar his teeth and tear your flesh from your face. Let your troops never be seen in these parts again or they will become my slaves!"
+¡¸Ò»¸ö½÷É÷µÄ¾ö¶¨,$PLAYER0,ÕÙ»ØÄúµÄÎÚºÏÖ®ÖÚ¡£²»ĞÒµÄÊÇ,ËûÃÇÄÇ¶ñ³ôÈÔÈ»»ÓÖ®²»È¥¡£¡¹
+¡¸¸ĞĞ»ÄúÈç´ËÑ¸ËÙµØ´¦Àí´ËÊÂ,$PLAYER0¡£¡¹
+¡¸ËûÃÇÀë¿ªÊÇºÃÊÂ,$PLAYER0,ÒòÎªÎÒÃÇºÜ¿ì¾Í»á¶ÔÎŞÀñºÍºÁÎŞÓÄÄ¬¸ĞµÄÒ°ÂùÈË¸Ğµ½Ñá¾ë¡£¡¹
+¡¸ÎÒ¶ÔËûÃÇµÄ¶ÌÔİ¶ºÁô¸Ğµ½¿íÎ¿,$PLAYER0,ÒòÎªÎÒ¹ú¹«Ãñ·¢ÏÖËûÃÇµÄÆøÎ¶Ïàµ±Ã°·¸¡£¡¹
+¡¸ÎÒ¸ĞĞ»Äú¶Ô´ËÊÂµÄÑ¸ËÙºÍ¼ÍÂÉÑÏÃ÷µÄ¹Ø×¢,$PLAYER0¡£¡¹
+¡¸ÎÒÏàĞÅÄúÀí½â $CIVADJ6 µÛ¹ú²»ÄÜÈİÈÌÈç´ËÈëÇÖ¡£°Í¡ª¡ª¡ª¡ªÎÒ,ßÀ¡ª¡ª¡ª¡ªÃËÓÑ,Ö»×ğÖØÊµÁ¦¡£¡¹
+¡¸ÎÒµÄ½«¾üÃÇ¿ÒÇóÎÒÊÍ·ÅÇ¿´ó $CIVADJ6 ¾ü¶Ó¶Ô¿¹ $CIVNOUN3¡£Èç¹ûÄú¼ÌĞøÇÖ·¸ $CIVADJ7 µÄÖ÷È¨ÁìÍÁ,ÎÒ½«ºÜÄÑÔÙ¾Ü¾øËûÃÇµÄÔ¸Íû¡£¡¹
+¡¸ÎÒ¹úÈËÃñºÜ¸ßĞËÄú $CIVADJ6 ²¿¶Ó½«ÕÒµ½×Ô¼ºµÄ·½Ê½Àë¿ªÎÒÃÇµÄÍÁµØ¡£²»ÒªÔÙÈÃËûÃÇ×ßÊ§,·ñÔòÏñÑ©±ÀÒ»°ã,ÎÒ,´óµØÖ®Ö÷,½«¡ºÇã¸²¡»ÓÚËûÃÇÈ«ÌåµÄÍşÁ¦Ö®ÏÂ¡£¡¹
+¡¸ÔÚÇ¿´ó $CIVADJ6 ¾üÍÅ½«ÄúµÄÎÚºÏÖ®ÖÚ¼ùÌ¤ÓÚ½ÅÏÂÖ®Ç°,½«Æä´ÓÎÒÃÇµÄÍÁµØÉÏ³·×ßÊÇÃ÷ÖÇµÄ¾ö¶¨¡£¡¹
+¡¸×ß¿ª,×ß¿ª!ÏÂ´ÎÄúµÄÕ½ÕùÖ®¹·ÎÛÈ¾ÎÒÃÇµÄÉ½ÂöÊ±,ÎÒ,$AI4,½«Ç××ÔµãÈ¼»ğ°Ñ¡£¡¹
+¡¸ºÜºÃ¡ª¡ª¡ª¡ªÀë¿ª¡£²»ÒªÒÔÕâÖÖ·½Ê½ÔÙ´ÎÊÔÌ½ $CIVNAME6 ÈËÃñµÄÓÑÒê,·ñÔòÏÂ´ÎÄú»áºó»Ú¡ª¡ª¡ª¡ª±£Ö¤¡£¡¹
+¡¸ÎÒÃÇ½«ÈÃÄúµÄ²¿¶ÓºÍÆ½Àë¿ª¡ª¡ª¡ª¡ªÕâ´Î¡£$PLAYER0,Ã÷ÖÇÖ®¾ÙÊÇ²»ÔÙÊÔÌ½ÎÒÃÇµÄÄÍĞÄ,·ñÔòÏÂ´ÎÎÒÃÇ²»»áÕâÃ´¿¶¿®¡£¡¹
+¡¸Í¨¹ıÑ¸ËÙÀë¿ª,ÃÀÖŞ±ª¡ª¡ª¡ª¡ª$CIVADJ6 ÈËÃñµÄÎ°´óÁé»êÕ½Ê¿¡ª¡ª¡ª¡ªµÄ·ßÅ­½«²»»á½µÁÙÓÚÄú¡£µ«Çë²»Òª°ÑÕâÊÓÎªÓÀ¾ÃĞÔµÄ¡£¡¹
 
 
 ; $PLAYER0 = player's name
@@ -803,9 +803,9 @@ $PLAYER0,ÎÒ¶ÔËûÃÇµÄ¶ÌÔİ¶ºÁô¸Ğµ½¿íÎ¿,ÎÒ¹ú¹«Ãñ·¢ÏÖ¡ª¡ª¡ª¡ªÕâ²¢·Ç×ÜÊÇÓëÒ°ÂùÈËÓä¿ìµÄ
 #power 0
 #mood 1
 #random 1
-"You have risked much, $PLAYER0. However $CIVNAME1 will ignore this incident for the sake of our friendship."
-"Good. $CIVNAME1 shall overlook your blunder for now."
-"Your foolish action has almost precipitated a war between our people! Do not let this happen again!"
+¡¸ÄúÃ°ÁËºÜ´ó·çÏÕ,$PLAYER0¡£È»¶ø $CIVNAME1 ÎªÁËÎÒÃÇµÄÓÑÒê½«ºöÂÔÕâÒ»ÊÂ¼ş¡ª¡ª¡ª¡ªµ«Çë²»Òª°ÑÕâÊÓÎªÓÀ¾ÃµÄ¡£¡¹
+¡¸ºÜºÃ¡£$CIVNAME1 ÔİÊ±½«ºöÊÓÄúµÄÊ§Îó¡£¡¹
+¡¸ÄúÓŞ´ÀµÄĞĞÎª¼¸ºõÒı·¢ÁËÎÒÃÇÈËÃñÖ®¼äµÄÕ½Õù!²»ÒªÈÃËüÔÙ·¢Éú!¡¹
 
 #AIWILLACCEPT
 #civ 0
