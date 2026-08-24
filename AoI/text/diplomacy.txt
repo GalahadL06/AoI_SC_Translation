@@ -3640,84 +3640,84 @@ $PLAYER0,曾为贼者永远为贼,嗯?
 #power 0
 #mood 1
 #random 2
-"I cannot agree to this at all, friend $PLAYER0. It appears to be unfair on the face of it."
-"I believe that this offer is completely unfair to $CIVNAME4, so I must regretfully decline."
-"This offer is totally unfair to us!"
-"Is this a joke? This offer is completely unfair."
-"This offer is a grave insult to $CIVNAME4. The answer is NO!"
-"Do not mock $CIVNAME4, $PLAYER0! I reject your contemptible offer!"
-"$CIVNAME4 cannot accept such an unfair deal, $PLAYER0. Not even to accommodate a friend."
-"I must decline this deal, with regret. It appears a bit, shall we say, 'one-sided?'"
-"Are you aware that this deal is totally unfair?"
-"Why do you waste fair $AI3's time with such a one-sided deal?"
-"You must be kidding! Do you think I'm a fool?"
-"Are you mad? I would never accept such an unfair deal!"
-"This deal is unfair to $CIVNAME4, $PLAYER0. It saddens me to think that you would treat your friends so poorly."
-"I must decline your offer, friend $PLAYER0. My people deserve better."
-"I'm afraid that $CIVNAME4 must hold out for a fair deal, $PLAYER0. The one you offer is not."
-"I have no time for this. The deal you offer is unacceptable in the extreme."
-"WHAT? Are you insane?"
-"Forget it, $PLAYER0. Your offer is absurd."
-"According to my calculations, this offer is absolutely unfair to $CIVNAME4. Surely that was not your intent? Perhaps you should check your numbers."
-"$CIVNAME4 cannot agree to these terms, even to please a friend. I am sorry."
-"Patently unfair. Not a chance. End of subject."
-"You seek to cheat $CIVNAME4, $PLAYER0. This displeases me greatly."
-"I think not. I am not in the habit of giving my country's wealth to any barbarian yahoo who happens to come up and ask for it."
-"Unacceptable, unacceptable, unacceptable! Oooo - you make me soooo mad!"
-"Is this how you treat your friends, $PLAYER0? Surely $CIVNAME4 deserves better from you."
-"I regret that $CIVNAME4 must decline your offer. It is not fair."
-"You must think that the $CIVADJ5 people are utter idiots! You are wrong!"
-"You call this an offer? Who do you think you are dealing with?"
-"You test my patience severely, $PLAYER0! Go away before I do something that both of our countries will regret!"
-"*PTUI!* I spit on your so-called 'offer'!"
-"You do not treat your friends very fairly, $PLAYER0. This troubles me."
-"I cannot agree to such a one-sided arrangement - not even to help a friend."
-"The $CIVADJ2 people are not well-served when you deliberately insult Mother $CIVNAME4 like this, $PLAYER0."
-"This offer is contemptible. I decline it."
-"Not a chance! Are you mad?"
-"This is unbelievable! Why does $CIVNAME1 spit in the face of $CIVNAME4?"
-"$CIVNAME4 must decline this offer, $PLAYER0, with regret. It is unfair."
-"My friend, why do you not bargain fairly with us? How have we displeased you?"
-"Your offer is completely unacceptable."
-"$CIVNAME4 cannot possibly accept this terrible offer!"
-"WHAT? Do you mock $CIVNAME4? Be careful, $PLAYER0: I'm on the edge here!"
-"I would eat dung before accepting such a contemptible offer!"
-"This offer appears to be a bit one-sided, $PLAYER0. Well, A LOT one-sided, actually. We decline, with thanks."
-"Hmmm. With friends like you, who needs enemies? I must reject your offer."
-"Is this a joke? If so, I'm sorry but I don't find it at all funny."
-"This offer smells like a barrel full of dead fish in July. I refuse to have anything to do with it."
-"$PLAYER0, you persist in underestimating me. You may regret that some day - others have. I decline your contemptible offer."
-"This offer is an insult to the people I have the honor to represent. Now go away before I forget myself and do something rural and picturesque."
-"Friendship has its limits, $PLAYER0. This offer exceeds them."
-"I cannot accept this offer, $PLAYER0. It appears unfair to $CIVNAME4 on the face of it."
-"This offer is rejected. With disdain."
-"That is your offer, eh? Are you a fool or a thief, I wonder?"
-"What? You have the gall to offer $CIVNAME4 THIS?!? No! No! No! A thousand times, NO! Somebody hold me back before I gut this jackal!"
-"Inconceivable! You must think we're idiots!"
-"$CIVNAME4 must reject your offer, $PLAYER0. It is totally unfair to her."
-"I cannot accept these terms, even to please you. I am sorry."
-"$PLAYER0, your offer is a grave insult to $CIVNAME4."
-"This is a completely unfair offer, and $CIVNAME4 will have nothing to do with it."
-"WHAT? Certainly not! Your offer is absurd on the face of it!"
-"I beg your pardon? Is THIS your idea of a fair trade? You must be insane!"
-"I am shocked that you would abuse our friendship by offering me such a terrible deal, $PLAYER0!"
-"$CIVNAME4 must refuse this offer. It is completely unfair."
-"$CIVNAME4 refuses to discuss this contemptible offer."
-"I decline this offer. It is totally unfair!"
-"Your so-called 'offer' is enough to drive a pacifist to violence!"
-"You must be kidding! Do you think I'm a fool?"
-"$CIVNAME4 must refuse your offer, $PLAYER0."
-"With regret, I must decline your offer. It is quite unfair to us."
-"Don't insult me with such drivel!"
-"$AI3 refuses to even discuss this pathetic offer."
-"Fool! $CIVNAME4 will have nothing to do with such a one-sided deal. You had better hope that you fight more adroitly than you negotiate!"
-"A thousand curses upon you and upon your contemptible offer!"
-"I must decline your offer, my friend. It is awful."
-"Your offer is terrible and I must reject it. But thanks for asking!"
-"Don't insult me with such drivel!"
-"Forget it. I'm not feeling that generous today."
-"This offer is a grave insult to the $CIVADJ6!"
-"What? You DARE to offer this 'deal' to $AI3, direct descendant of the gods?! You will suffer for this, I promise you!"
+朋友 $PLAYER0,我完全不能同意这个。这对……似乎不公平。
+我认为这提议对 $CIVNAME4 完全不公平,所以我必须遗憾地……
+这提议对我们完全不公平!
+这是开玩笑?这提议完全不公平。
+这提议是对 $CIVNAME4 的严重侮辱。答案是 NO!
+$PLAYER0,不要嘲弄 $CIVNAME4!我拒绝您那可鄙的提议!
+$CIVNAME4 无法接受这样不公平的交易,$PLAYER0。即使为了……也不行。
+我必须遗憾地拒绝这笔交易。它看起来有点,怎么说,『一边倒』……
+您意识到这笔交易完全不公平吗?
+为何您用这样一边倒的交易浪费公正的 $AI3 的时间?
+您一定在开玩笑!您以为我是傻瓜吗?
+您疯了吗?我绝不会接受这样不公平的交易!
+$PLAYER0,这笔交易对 $CIVNAME4 不公平。想到您会……令我伤心。
+朋友 $PLAYER0,我必须拒绝您的提议。我的人民应得到更好的。
+恐怕 $CIVNAME4 必须坚持一笔公平的交易,$PLAYER0。您提出的……
+我没时间处理这个。您提出的交易极其不可接受。
+什么?您疯了吗?
+算了吧,$PLAYER0。您的提议荒唐。
+根据我的计算,这提议对 $CIVNAME4 绝对不公平。当然……
+$CIVNAME4 无法同意这些条件,即使为了取悦朋友。抱歉。
+明显不公平。没机会。话题结束。
+$PLAYER0,您试图欺骗 $CIVNAME4。这令我非常不悦。
+我想不会。我不会习惯把我国的财富送给任何野蛮人……
+不可接受,不可接受,不可接受!哦——您令我这——么生气!
+$PLAYER0,这就是您对待朋友的方式?$CIVNAME4 当然应得到更好的……
+$CIVNAME4 必须拒绝您的提议,这很遗憾。它不公平。
+您一定认为 $CIVADJ5 人民是彻头彻尾的白痴!您错了!
+您把这叫做提议?您以为您在跟谁打交道?
+$PLAYER0,您严重试探我的耐心!在我做出两败俱伤……之前走开。
+*呸!* 我对您所谓的『提议』吐口水!
+$PLAYER0,您不太公平地对待您的朋友。这困扰着我。
+我不能同意这样一边倒的安排——即使是为了帮助朋友。
+$CIVADJ2 人民在您蓄意侮辱 $CIVNAME4 母亲时没得到好的服务。
+这提议是可鄙的。我拒绝它。
+没门!您疯了吗?
+令人难以置信!为何 $CIVNAME1 要在 $CIVNAME4 脸上吐口水?
+$CIVNAME4 必须拒绝您的提议,$PLAYER0,这很遗憾。它不公平。
+我的朋友,您为何不与我们公平议价?我们何处得罪了您?
+您的提议完全不可接受。
+$CIVNAME4 决不可能接受这糟糕的提议!
+什么?您嘲弄 $CIVNAME4?小心,$PLAYER0:我快到极限了!
+我宁吃粪也不接受这样可鄙的提议!
+$PLAYER0,这提议看起来有点一边倒。其实,非常一边倒。
+嗯。有您这样的朋友,谁还需要敌人?我必须拒绝您的提议。
+这是开玩笑?如果是,我很抱歉,但我一点不觉得有趣。
+这提议闻起来像七月里满满一桶死鱼。我拒绝有任何……
+$PLAYER0,您一直低估我。日后您可能后悔——或者……
+这提议是对我荣幸所代表的人民的侮辱。现在走开。
+$PLAYER0,友谊有界限。这提议超出了界限。
+$PLAYER0,我不能接受这个提议。它表面上似乎对 $CIVNAME4 不公平。
+这提议被拒绝。带着蔑视。
+那是您的提议,嗯?我不知您是傻瓜还是贼?
+什么?您竟敢向 $CIVNAME4 提供这?!不!不!不!千倍……
+不可思议!您一定以为我们是白痴!
+$CIVNAME4 必须拒绝您的提议,$PLAYER0。它对她完全不公平。
+我不能接受这些条件,即使为了取悦您。抱歉。
+$PLAYER0,您的提议是对 $CIVNAME4 的严重侮辱。
+这是完全不公平的提议,$CIVNAME4 不会与它有任何瓜葛。
+什么?当然不行!您的提议表面上就荒唐!
+您说什么?这是您所谓的公平交易?您一定疯了!
+我很震惊您会用如此糟糕的提议来滥用我们的友谊。
+$CIVNAME4 必须拒绝这提议。它完全不公平。
+$CIVNAME4 拒绝讨论这可鄙的提议。
+我拒绝这提议。它完全不公平!
+您所谓的『提议』足以让一位和平主义者诉诸暴力!
+您一定在开玩笑!您以为我是傻瓜吗?
+$CIVNAME4 必须拒绝您的提议,$PLAYER0。
+遗憾地,我必须拒绝您的提议。它对我们相当不公平。
+不要用这种废话侮辱我!
+$AI3 拒绝甚至讨论这可悲的提议。
+傻瓜!$CIVNAME4 不会与这样一边倒的交易有任何瓜葛。您最好……
+愿一千个诅咒降于您和您那可鄙的提议!
+我的朋友,我必须拒绝您的提议。它糟透了。
+您的提议糟透了,我必须拒绝它。但谢谢您的提议!
+不要用这种废话侮辱我!
+算了吧。我今天没觉得那么慷慨。
+这提议是对 $CIVADJ6 的严重侮辱!
+什么?您竟敢向 $AI3,众神的直系后裔,提议这『交易』?您……
 "Your offer is tempting, but entirely unfair to the $CIVADJ5 people. I decline, with thanks."
 "Is this how you treat your friends, $PLAYER0? I am very disappointed in you."
 "Perhaps you'd like my eldest son as well?"
