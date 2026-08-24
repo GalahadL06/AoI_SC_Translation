@@ -1101,110 +1101,110 @@ $CITY0 拿走了我们的原材料！我们去夺回来！
 #WE_RETURNED_FLAG
 #map_center 0
 #advisor Military Happy
-We have cashed in more $CITY0. 
-Click $LINK<here=GCON_El-J_RM_Strategies> to learn about raw material strategies.
+我们兑换了更多 $CITY0。
+点击 $LINK<这里=GCON_El-J_RM_Strategies> 了解原材料策略。
 
 #THEY_RETURNED_FLAG
 #map_center 0
 #advisor Military Angy
-$CITY0 have cashed in more $CITY1.
+$CITY0 已兑换了更多 $CITY1。
 
 #WE_CONVERT_CITY_WITH_WONDER
 #map_center 1
 #advisor Military Happy
-$RULER_TITLE0, the citizens of $CITY1 have $LINK<overthrown=GCON_Conversion>their oppressors and pledged allegiance to us!
-^And I am honored to report that the city contains $WONDER3!
+$RULER_TITLE0,$CITY1 的市民已 $LINK<推翻=GCON_Conversion> 他们的压迫者并恳请...
+^我荣幸地报告,该城市拥有 $WONDER3！
 #itemlist
-Wow! Install a new governor.
-Don't want $CITY1. Rebuff the rebels.
+哇！任命一位新总督。
+不想要 $CITY1。拒绝这些叛军。
 
 #THEY_REFUSED_TO_CONVERT_CITY
 #map_center 1
 #advisor Military Happy
-$RULER_TITLE0, the people of $CITY1 have risen up in revolt and $LINK<pledged
-allegiance=GCON_Conversion> to the $CIVNOUN3!
-^However, the $CIVADJ2 government refuses to acknowledge their claim!
-^Thus, we have regained control of $CITY1!
+$RULER_TITLE0,$CITY1 的人民已起而反抗并 $LINK<宣誓
+效忠=GCON_Conversion> 于 $CIVNOUN3！
+^然而,$CIVADJ2 政府拒绝承认他们的主张！
+^因此,我们重新获得了 $CITY1 的控制权！
 
 #THEY_CONVERT_CITY
 #map_center 1
 #advisor Military Angry
 #wave 2
-Terrible news, $RULER_TITLE0!
-^The people of $CITY1 have $LINK<deposed=GCON_Conversion> our governor and pledged allegiance to the treacherous $CIVNOUN2!
-^Word is, the people of $CITY1 "admire" the so called "culture" of the $CIVNOUN2... Imagine.
+$RULER_TITLE0,坏消息！
+^$CITY1 的人民已 $LINK<罢免=GCON_Conversion> 我们的总督,并效忠...
+^据说,$CITY1 的人民「仰慕」$CIVNOUN2 那所谓的「文化」……难以想象。
 
 #THEY_CONVERT_CITY_WITH_WONDER
 #map_center 1
 #advisor Military Angry
 #wave 2
-Terrible news, $RULER_TITLE0!
-^The people of $CITY1 have $LINK<deposed=GCON_Conversion> our governor and pledged allegiance to the treacherous $CIVNOUN2!
-^Because of this treachery, $RULER_TITLE0, we have lost control of $WONDER3!
+$RULER_TITLE0,坏消息！
+^$CITY1 的人民已 $LINK<罢免=GCON_Conversion> 我们的总督,并效忠...
+^由于这次背叛,$RULER_TITLE0,我们失去了对 $WONDER3 的控制！
 
 #WE_DESTROY_CITY_GOLD
 #map_center 1
 #advisor Military Happy
-$RULER_TITLE0, once again our magnificent armies are [victorious!]
-^We have destroyed $CITY1 and "liberated" $NUM0 gold.
+$RULER_TITLE0,我们的伟大军队再次[获胜！]
+^我们摧毁了 $CITY1 并「解放」了 $NUM0 金币。
 
 #THEY_DESTROY_CITY_GOLD
 #map_center 1
 #advisor Military Angry
-Terrible news, $RULER_TITLE0!
-^The evil $CIVNOUN2 have stolen [$NUM0 gold] from $CITY1 and burned it to the ground!
-^They should pay dearly for this atrocity!
+$RULER_TITLE0,坏消息！
+^邪恶的 $CIVNOUN2 从 $CITY1 偷走了 [$NUM0 金币] 并将其夷为平地！
+^他们必须为这场暴行付出代价！
 
 #WE_CAPTURE_CITY_GOLD
 #map_center 1
 #advisor Military Happy
-$RULER_TITLE0, once again our magnificent armies are [victorious!]
-^We captured $CITY1 and "liberated" $NUM0 gold.
+$RULER_TITLE0,我们的伟大军队再次[获胜！]
+^我们占领了 $CITY1 并「解放」了 $NUM0 金币。
 #itemlist
-Great! Install a new governor.
-We don't want it. Raze the city!
+太好了！任命一位新总督。
+我们不想要它。焚城！
 
 #SEIZE_CITY_WITH_WONDER
 #map_center 1
 #advisor Military Happy
-$RULER_TITLE0, once again our magnificent armies are victorious!
-^We captured $CITY1 from which we "liberated" $NUM0 gold.
-^And I am honored to report that we now control $WONDER3!
+$RULER_TITLE0,我们的伟大军队再次获胜！
+^我们占领了 $CITY1 并从中「解放」了 $NUM0 金币。
+^我荣幸地报告,我们现在控制了 $WONDER3！
 #itemlist
-Great! Install a new governor.
-We don't want it. Raze the city!
+太好了！任命一位新总督。
+我们不想要它。焚城！
 
 #THEY_RAZE_CITY_GOLD
 #map_center 1
 #advisor Military Angry
 #wave 2
-Terrible news, $RULER_TITLE0!
-^The evil $CIVNOUN2 have stolen [$NUM0 gold] from $CITY1 and burned it to the ground!
-^They should pay dearly for this atrocity!
+$RULER_TITLE0,坏消息！
+^邪恶的 $CIVNOUN2 从 $CITY1 偷走了 [$NUM0 金币] 并将其夷为平地！
+^他们必须为这场暴行付出代价！
 
 #CITY_RAZED_WITH_WONDER
 #map_center 1
 #advisor Military Angry
-Terrible news, $RULER_TITLE0!
-^$CITY1 was razed by the [evil $CIVNOUN2!]
-^They have stolen [$NUM0 gold] from its vaults and [destroyed $WONDER3!]
-^They are beasts, and must be dealt with harshly.
+$RULER_TITLE0,坏消息！
+^$CITY1 被[邪恶的 $CIVNOUN2！]焚城。
+^他们从金库中偷走了 [$NUM0 金币] 并[摧毁了 $WONDER3！]
+^他们是野兽,必须严惩。
 
 #THEY_CAPTURE_CITY_GOLD
 #map_center 1
 #advisor Military Angry
 #wave 2
-Terrible news, $RULER_TITLE0!
-^$CITY1 was captured by the [evil $CIVNOUN2!]
-^They have stolen [$NUM0 gold] from its vaults.
+$RULER_TITLE0,坏消息！
+^$CITY1 被[邪恶的 $CIVNOUN2！]占领。
+^他们从金库中偷走了 [$NUM0 金币]。
 
 #CITY_LOST_WITH_WONDER
 #map_center 1
 #advisor Military Angry
-Terrible news, $RULER_TITLE0!
-^The [evil $CIVNOUN2] have captured $CITY1 -- along with $WONDER3!
-^They have also stolen [$NUM0 gold] from its vaults.
-^We must make them pay!
+$RULER_TITLE0,坏消息！
+^[邪恶的 $CIVNOUN2] 占领了 $CITY1——连同 $WONDER3！
+^他们还从金库中偷走了 [$NUM0 金币]。
+^我们必须让他们付出代价！
 
 
 #comment ____________________________________________________________________________________Game Rules
@@ -1212,92 +1212,92 @@ Terrible news, $RULER_TITLE0!
 #RESISTERS
 #map_center 2
 #advisor Military Angry
-$RULER_TITLE0, there $<#0:is:are> $NUM0 $<#0:resister:resisters> in $CITY1.
-^We should garrison $CITY1 with strong units to smash the resistance.
+$RULER_TITLE0,$CITY1 中有 $NUM0 $<#0:名:名>抵抗者。
+^我们应在 $CITY1 驻扎强力部队以粉碎抵抗。
 
 #comment _____________________________________________________________________________________MILITARY GAMESTOPPERS
 
 #CIV_DESTROYED_BY_PLAYER_NO_MODAL
 #advisor Military Happy
 #text
-We have destroyed the $CULTURAL_LEVEL3 $CIVNOUN0, $RULER_TITLE2.
+$RULER_TITLE2,我们已摧毁 $CULTURAL_LEVEL3 的 $CIVNOUN0。
 
 #CIV_DESTROYED_BY_PLAYER
 #advisor Military Happy
 #text
-We have destroyed the $CULTURAL_LEVEL3 $CIVNOUN0, $RULER_TITLE2.
+$RULER_TITLE2,我们已摧毁 $CULTURAL_LEVEL3 的 $CIVNOUN0。
 #itemlist
-What's the big picture?
-Good! They deserved it. Carry on...
+全局如何？
+好！他们活该。继续……
 #active 1
 
 #DISBAND
 #xs 320
 #advisor Military Surprised
-Disband $UNIT0?
-^All due respect, but offense [is] the best defense.
-^Are you sure?
+解散 $UNIT0？
+^恕我直言,进攻[是]最好的防守。
+^您确定吗？
 #itemlist
-Yes, we need to!
-No. Maybe you are right, advisor.
+是的,我们需要！
+不。顾问您说得有道理。
 
 #UPGRADE
 #xs 320
 #advisor Military Happy
-Upgrade $UNIT0 to $UNIT1 for $NUM0 gold?
+以 $NUM0 金币将 $UNIT0 升级为 $UNIT1？
 #itemlist
-Yes.
-No.
+是。
+不。
 
 #NO_UNITS_TO_UPGRADE_ALL
 #advisor Military Sad
-We have not a single $UNIT0 which can be upgraded!
+我们连一支可升级的 $UNIT0 都没有！
 
 #NO_GOLD_TO_UPGRADE_ALL
 #advisor Military Sad
-We would need $NUM0 gold in order to complete all the upgrades!
+完成所有升级需要 $NUM0 金币！
 
 #UPGRADE_ALL
 #advisor Military Happy
-Upgrade each $UNIT0 ($NUM0 total) for $NUM1 gold?
+将每支 $UNIT0（共 $NUM0 支）以 $NUM1 金币升级？
 #itemlist
-Yes.
-No.
+是。
+不。
 
 #CANTCONFIRMWAR
 #advisor Military Sad
-Sir, we can't break our locked alliance!
+长官,我们不能撕毁锁定同盟！
 
 #CONFIRMWAR
 #advisor Military Angry
-Let us destroy them, sir!
+长官,让我们消灭他们！
 #itemlist
-You're right! They [are] scum!
-No. We should respect our neighbors.
+您说得对！他们[是]渣滓！
+不。我们应尊重邻国。
 #active 1
 
 #OURNUKEFAILED
 #advisor Military Angry
-Our [expensive] nuclear missile was intercepted by their +#@%! @+!#% [SDI Defense!]
+我们的[昂贵]核导弹被他们的@#%！@+!#% [SDI 防御系统！]拦截了！
 
 #MILITARYNUKE
 #advisor Surprised
-Good? Bad? You're the one with the nukes.
+好？坏？您才是拥有核弹的人。
 
 #THEIRNUKEFAILEDBYUS
 #advisor Military Happy
-One of the $CIVADJ0 nuclear missiles was destroyed by our [superior SDI missile Defense system!]
+一枚 $CIVADJ0 核导弹被我方[卓越的 SDI 导弹防御系统！]摧毁！
 
 #THEIRNUKEFAILEDBYOTHERS
 #advisor Military Sad
-The $CIVADJ0 nuke was shot down by the $CIVADJ1 SDI Defense!
+$CIVADJ0 核弹被 $CIVADJ1 的 SDI 防御系统击落！
 
 #comment ________________________________________________________________________________________FOREIGN STATEMENTS
 
 #MUTUALPROTECTIONOURWAR
 #advisor Foreign Angry
-$CIVNAME0 has attacked our "brothers" in $CIVNAME1. Our $LINK<mutual protection pact=GCON_Agreements> requires
-us to declare war against $CIVNAME0.
+$CIVNAME0 攻击了我们在 $CIVNAME1 的「兄弟」。我们的 $LINK<共同防御条约=GCON_Agreements>
+迫使我们向 $CIVNAME0 宣战。
 
 
 #MUTUALPROTECTIONWARONUS
