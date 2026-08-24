@@ -2400,304 +2400,304 @@ $RULER_TITLE0,$CITY1 的市民$HAPPY2。
 
 #TRADEADVICEWEHAVENOTHING
 #advisor Trade Sad
-We have absolutely no resources to trade. We should acquire some as soon as possible before they are monopolized by others.
+我们完全没有任何资源可以交易。我们应尽快获取一些……
 
 
 #comment _________________________________________________________________MILITARY_ADVICE
 
 #MILITARYADVICERANK_WEAK
 #advisor Military Angry
-Compared to these guys, our military is weak!
+与这些人相比,我们的军事力量薄弱！
 
 
 #MILITARYADVICERANK_AVERAGE
 #advisor Military Sad
-Compared to them, we have an average military.
+与他们相比,我们有一支中等的军事力量。
 
 
 #MILITARYADVICERANK_STRONG
 #advisor Military Happy
-Compared to these guys, we have a strong military!
+与这些人相比,我们有强大的军事力量！
 
 
 #MILITARYADVICESUPPORT_TOO_COSTLY
 #advisor Military Sad
-Unless we get more gold, we cannot support more of our glorious armies.
+除非获得更多金币,否则我们无法维持更多的光荣军队。
 
 
 #MILITARYADVICESUPPORT_NOTENOUGHUNITS
 #advisor Military Happy
-We could support a larger military.
+我们本可以维持更大的军队。
 
 
 #MILITARYADVICESUPPORT_NOTENOUGHUNITS_BESTUNIT
 #advisor Military Happy
-We can support a larger military. Let's build $UNIT0.
+我们本可以维持更大的军队。让我们建造 $UNIT0。
 
 
 #MILITARYADVICEBARBARIANS
 #advisor Military Angry
-There are $BARBARIAN0 tribes near $CITY1!
+$CITY1 附近有 $BARBARIAN0 部落！
 
 
 #MILITARYADVICEMOLE
 #advisor Military Angry
-Let's plant spies to learn more about our enemies (and our allies)!
+让我们部署间谍,了解更多关于敌人(以及盟友)的信息！
 
 
 #comment _______________________________________________________________FOREIGN_ADVICE
 
 #FOREIGNADVICERANK
-Make more friends!
+结交更多朋友！
 
 
 #comment _______________________________________________________________CULTURAL_ADVICE
 
 #CULTURALADVICERANK
 #advisor Cultural Happy
-Building cultural improvements in our cities will expand our empire! This is good.
-#comment $LINK<cultural improvements=GCON_Culture>
+在我们的城市中建设文化改良设施将扩张我们的帝国！这很好。
+#comment $LINK<文化改良设施=GCON_Culture>
 
 #CULTURALADVICEOPINION
-The $CIVADJ2 people are $CULTURAL_OPINION1 our culture...
+$CIVADJ2 的人民 $CULTURAL_OPINION1 我们的文化……
 
 
 #CULTURALADVICELIBRARIES
 #advisor Cultural Happy
-By providing our people with [books, music,] and the [other arts], we extend our influence around the world.
-Let’s build [Universities] and [Stadiums.]
+为我们的市民提供[书籍、音乐,][以及其他艺术],我们可以扩展我们的影响力……
+让我们建造[大学]和[体育场。]
 
 
 #CULTURALADVICEARTS
 #advisor Cultural Happy
-If we study the arts, we can build great intellectual wonders, spreading our influence and culture.
+如果我们研究艺术,我们就能建造伟大的知识奇观,传播我们的影响力……
 
 
 #CULTURALADVICEWONDER
 #advisor Cultural Surprised
-We should build [$WONDER0!] We'd be the envy of the world.
+我们应该建造[$WONDER0！]我们将成为全世界羡慕的对象。
 
 
 #CULTURALADVICEIMPROVEMENT
-We should build the [$IMPROVEMENT0] in all our cities and watch the people flock to us.
+我们应在所有城市建造[$IMPROVEMENT0],看着人们涌向我们。
 
 
 #comment _______________________________________________________________SCIENCE_ADVICE
 
 #SCIENCEADVICERANK_WEAK
 #advisor Science Sad
-We are backward people. We [can't] allow this to continue!
+我们是落后的人民。我们[不能]让这种情况继续！
 
 
 #SCIENCEADVICERANK_WEAK_FUNDING
 #advisor Science Sad
-We lack the funds to keep up in research. Please increase science spending.
+我们缺乏资金来维持研究。请增加科研开支。
 
 
 #SCIENCEADVICERANK_AVERAGE
 #advisor Science Happy
-We are moderately advanced.
+我们中等先进。
 
 
 #SCIENCEADVICERANK_AVERAGE_FUNDING
 #advisor Science Happy
-Our scientific research is barely adequate. Please increase science funding.
+我们的科研勉强够用。请增加科研资金。
 
 
 #SCIENCEADVICERANK_STRONG
 #advisor Science Happy
-We are technologically advanced!
+我们科技先进！
 
 
 #SCIENCEADVICERANK_STRONG_FUNDING
 #advisor Science Happy
-Our scientific research is progressing well due to generous funding!
+由于慷慨的资助,我们的科研进展顺利！
 
 #SCIENCEADVICETECHRECOMMEND
 #advisor Science Happy
-I recommend researching $TECH0.
+我建议研究 $TECH0。
 
 
 #comment ______________________________________________________________TECH BLURBS
 
 
 #SCIENCEADVICETECH0
-{Great Britain}
+{大英帝国}
 
 
 #SCIENCEADVICETECH1
-{Germany}
+{德意志帝国}
 
 
 #SCIENCEADVICETECH2
-{United States}
+{美利坚合众国}
 
 
 #SCIENCEADVICETECH3
-{The Great Powers}
+{列强}
 
 
 #SCIENCEADVICETECH4
-{Netherlands-Belgium}
+{尼德兰-比利时}
 
 
 #SCIENCEADVICETECH5
-{France}
+{法兰西}
 
 
 #SCIENCEADVICETECH6
-{Naval Academy}
+{海军学院}
 
 
 #SCIENCEADVICETECH7
-{Japan}
+{日本帝国}
 
 
 #SCIENCEADVICETECH8
-{Italy}
+{意大利}
 
 
 #SCIENCEADVICETECH9
-{Austria-Hungry}
+{奥匈帝国}
 
 
 #SCIENCEADVICETECH10
-{Constitutional Monarchy}
+{君主立宪制}
 
 
 #SCIENCEADVICETECH11
-{Colonialism}
+{殖民主义}
 
 
 #SCIENCEADVICETECH12
-{Portugal}
+{葡萄牙}
 
 
 #SCIENCEADVICETECH13
-{Oligarchic Republic}
+{寡头共和国}
 
 
 #SCIENCEADVICETECH14
-{Absolute Monarchy}
+{绝对君主制}
 
 
 #SCIENCEADVICETECH15
-{Tasarist Monarchy}
+{沙皇君主制}
 
 
 #SCIENCEADVICETECH16
-{Islamic Sultanate}
+{伊斯兰苏丹国}
 
 
 #SCIENCEADVICETECH17
-{Baba Booey!!}
+{巴巴布伊！}
 
 
 #SCIENCEADVICETECH18
-If we researched {Protected Cruisers I} we could build stronger and better protected cruisers.
+如果我们研究{防护巡洋舰 I},我们就能建造更强大、防护更好的巡洋舰……
 
 
 #SCIENCEADVICETECH19
-{Colonial Admin I} will allow us to build Coaling Stations and Conscript Worker units in our colonies.
+{殖民行政 I}将允许我们在海外建造加煤站和征召工人单位……
 
 
 #SCIENCEADVICETECH20
-If we researched {Pre-Drednoughts I} we could beef up our blue water navy. What say you?
+如果我们研究{前无畏舰 I},我们就能加强远洋海军。您意下如何？
 
 
 #SCIENCEADVICETECH21
-Ah yes, {Military Tradition} We could build a Military Academy and produce veteran ground units.
+啊,是的,{军事传统}。我们可以建造一所军事学院,并培养出老练的地面……
 
 
 #SCIENCEADVICETECH22
-Did you know that if we discovered {Armored Cruisers I} that we'd have a far more effective escort fleet for our merchant ships?
+您知道吗,如果我们发现了{装甲巡洋舰 I},我们将拥有更有效的……
 
 
 #SCIENCEADVICETECH23
-With {Espionage} we can build an Intelligence Center and conduct espionage operations.
+有了{间谍活动},我们可以建造情报中心并执行间谍行动。
 
 
 #SCIENCEADVICETECH24
-{Destroyers I} would be a nice complement to our navy, you know.
+{驱逐舰 I}会是海军的不错补充,您知道的。
 
 
 #SCIENCEADVICETECH25
-Perhaps we could get in touch with nature better and learn the nuances of {Agricultural Refining}?
+或许我们可以更好地接触自然,学习{农业改良}的细微差别……
  
 
 #SCIENCEADVICETECH26
-The Navy folks would be happy if you chose to research {Pre-Dreadnoughts II}.
+如果您选择研究{前无畏舰 II},海军部的人会很高兴。
 
 
 #SCIENCEADVICETECH27
-{Adv Mining Techniques} could open the door to a host of pretty cool production-oriented city improvements.
+{先进采矿技术}可以打开通往许多酷炫的生产导向……之门
 
 
 #SCIENCEADVICETECH28
-I say we research {Field Guns I} so that we can better rain down shot and shell on our enemies.
+我说我们应该研究{野战炮 I},这样我们就能更好地向敌人倾泻炮火……
 
 #SCIENCEADVICETECH29
-Did you know that the {Colonial Admin II} tech would allow for us to build colonial cavalry units?
-
-
+#SCIENCEADVICETECH29
+您知道吗,{殖民行政 II}科技将允许我们建造殖民骑兵……
+您知道吗,如果我们发现了{山地炮 I},我们就能够建造炮兵……
 #SCIENCEADVICETECH30
-Did you know that if we discovered {Mountain Guns I} that we'd be able to build artillery pieces that can keep up with our cavalry units?
+#SCIENCEADVICETECH30
 
 
 #SCIENCEADVICETECH31
-We can become Certified Grade A Killing Machines if we learn {The Maxim Gun}. How 'bout it?
+如果我们学会了{马克沁机枪},我们就能成为 A 级认证杀戮机器。如何？
 
 
 #SCIENCEADVICETECH32
-Researching {Howitzers I} would certainly make our generals happy. Those guns kick ass!
+研究{榴弹炮 I}肯定会让我们将军们很高兴。那些枪真厉害！
 
 
 #SCIENCEADVICETECH33
-You know, {20th Century Medicine} will allow us to build the Red Cross small wonder. Let's do it!
+您知道吗,{20 世纪医学}将允许我们建造红十字会小型奇观。让我们……
 
 
 #SCIENCEADVICETECH34
-The {Chemical Engineering} tech would allow us to build Chemical Plants and those deadly Chlorine Gas Cylinders...
+{化学工程}科技将允许我们建造化工厂以及致命的 C……
 
 
 #SCIENCEADVICETECH35
-The {Industrialization I} tech is one of the most important in the first era...let's build it!
+{工业化 I}科技是第一个时代最重要的科技之一……让我们建造……
 
 
 #SCIENCEADVICETECH36
-Speaking of kick-ass guns...how about the {Artillery Doctrine} tech? It would allow us to have an Artillery School.
+说到厉害的炮……{炮兵学说}科技如何？它将允许我们……
  
 
 #SCIENCEADVICETECH37
-The Navy folks would be pleased as punch if you chose to research {Pre-Dreadnoughts III}.
+如果您选择研究{前无畏舰 III},海军部的人会欣喜若狂。
  
 
 #SCIENCEADVICETECH38
-Our people have been clamoring for us to develop the {Theory of Flight}. Whadya' say, mate?
+我们的人民一直渴望我们发展{飞行理论}。怎么样,伙计……
 
 
 #SCIENCEADVICETECH39
-We could [really] civilize the savages if we knew {Colonial Admin III}. Let's do it!
+如果我们了解{殖民行政 III},我们就能[真正]教化野蛮人。让我们开始吧！
 
 
 #SCIENCEADVICETECH40
-Hey, we could bolster our fleet, sir, if we built {Armoured Cruisers II}. Perhaps we should consider it? 
+嘿,长官,我们可以建造{装甲巡洋舰 II}来加强我们的舰队。也许我们……
 
 
 #SCIENCEADVICETECH41
-There's some Navy folks who say that sub-surface naval warfare is a real potential. Let's see what all the fuss is about and research {Submarines I}.
+一些海军人员说,水下海战具有真正潜力。让我们……
 
 
 #SCIENCEADVICETECH42
-{Light Cruisers I} would surely make the Admirals pretty amped...and would be great for fast escort and raiding. 
+{轻巡洋舰 I}肯定会令海军上将们振奋……并对……
 
 
 #SCIENCEADVICETECH43
-Faster and more efficient torpedo boats are possible if we discovered {Destroyers II}. 
+如果我们发现{驱逐舰 II},就有可能建造更快、更高效的鱼雷艇。
 
 
 #SCIENCEADVICETECH44
-The {Electronics} tech allows for a few pretty snazzy Great Wonders...
+{电子学}科技允许一些非常棒的大型奇观……
 
 
 #SCIENCEADVICETECH45
