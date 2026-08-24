@@ -309,45 +309,45 @@
 「我很高兴您遵守了我公正的要求,$PLAYER0。您不住在 $CIVNAME2 的土地上也很好——懦夫在我们这里寿命很短。来,让我向您展示我的人祭坛……」
 
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNOUN3 = Player's people (NOUN)
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNOUN3 = 玩家的人民(名词)
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #AIBLUFFISCALLED
 #civ 1
 #power 0
 #mood 0
 #random 3
-"Very well, then. We shall leave you to think about the future, possibly one without the support of $CIVNAME5."
-"You tempt us to demonstrate our superior military prowess. I suggest you think carefully about who your real friends are."
-"I see. Ahem. Well, if it weren't for the, uh, political climate at $CIVNAME5, we would be destroying you - utterly."
-"I see. Perhaps I have underestimated you, $PLAYER0. Be assured that it won't happen again. I will not attack you, for the moment."
-"You take grave chances, $PLAYER0. I will let it pass this time, but don't press us too far."
-"Uh, yeah. Well, normally I would declare war immediately, but my advisors appear to have lost the paperwork. You may not be so lucky next time!"
-"Uh, yeah. Well, I WOULD declare war, but your feeble civilization just isn't worth the effort."
-"Very courageous. I'm impressed. We will let it pass this time, but don't count on our forbearance in the future..."
-"Bah. But what else can you expect from a barbarian state like $CIVNAME1? You are not worth exterminating!"
-"Well, legally, we would be within our rights to exterminate you, but, uh, we have bigger fish to fry."
-"You press your luck, $PLAYER0. You may have gotten away with it this time, but next time you will not be so fortunate."
-"I am tempted to show the $CIVNOUN3 the error of their ways. But we will let it pass, for now."
-"Ha! So you DO have some backbone! Well done! I was just kidding anyway..."
-"Your refusal to cooperate marks the doom of the $CIVNOUN3. As soon as I get around to it. You just wait..."
-"Insolence! You are fortunate that Mighty $CIVNAME5 doesn't wipe you off the face of the planet! We will not be so lenient next time!"
-"I am very hurt and disappointed in you, $PLAYER0. I thought we were friends!"
-"Oh, all right. In honor of the long friendship between $CIVNAME5 and $CIVNAME1, we won't destroy you this time. You're lucky that I'm an old softie..."
-"You insolent dog! You will rue the day that you thwarted Mother $CIVNAME5! Ooo, you just wait..."
-"You are foolish, but courageous. I congratulate you. You will survive, for now..."
-"I would destroy you for your insolence, but, uh, the $CIVADJ6 people are feeling particularly merciful now. You should kiss our feet in gratitude."
-"But of course! We were just kidding! Haha! Funny joke, eh?"
-"It appears that I have underestimated you, $PLAYER0. Very well. We will let this lie, for the moment."
-"That is right unfriendly, $PLAYER0. I'm disappointed in you. You are fortunate that we are a peace-loving people, or we'd smash you like the loathsome bugs you are."
-"Confound you! Our armies will march on your cities - er, just as soon as we get around to it..."
-"Ah so. Well, your insolence has been noted. We will remember, next time."
-"So! You spurn our very reasonable request? We'll remember that, the next time you want something from us!"
+「很好。那我们就让您自己想想未来——一个可能没有 $CIVNAME5 支持的未来。」
+「您这是在诱惑我们展示我们优越的军事实力。我建议您仔细想想谁才是您真正的朋友。」
+「我明白了。咳咳。好吧,若不是 $CIVNAME5 的,呃,政治气候所限,我们会把您彻底毁灭。」
+「我明白了。或许我低估了您,$PLAYER0。请放心,这不会再次发生。我暂时不会进攻您。」
+「您在冒天大的险,$PLAYER0。这次我放过您,但别把我们逼得太甚。」
+「呃,好吧。正常情况下我会立即宣战,但我的顾问们似乎把文件弄丢了。下次您可没这么走运!」
+「呃,好吧。我本会宣战的,但您那孱弱的文明实在不值得费那个力气。」
+「很有勇气。我印象深刻。这次我们放您一马,但别指望我们将来还会克制……」
+「呸。不过对一个像 $CIVNAME1 这样的野蛮国家,还能指望什么?您不值得消灭!」
+「好吧,从法理上讲,我们有权消灭您,但是,呃,我们还有更重要的事要办。」
+「您在试探您的运气,$PLAYER0。这次您可能侥幸逃脱,但下次您就不会这么走运了。」
+「我真想给 $CIVNOUN3 一点教训,让他们知道自己错在哪。但我们暂时放过此事。」
+「哈!看来您确实有点骨气!好样的!反正我刚才只是在开玩笑……」
+「您拒绝合作,标志着 $CIVNOUN3 的末日。只要我腾出手来。您等着……」
+「无礼!您很幸运,强大的 $CIVNAME5 没有把您从地球表面抹去!下次我们可不会这么宽宏大量!」
+「我非常受伤,也对您很失望,$PLAYER0。我还以为我们是朋友!」
+「哦,好吧。念在 $CIVNAME5 与 $CIVNAME1 长久友谊的份上,这次我们不毁灭您。您真幸运,我是个心软的老家伙……」
+「您这条无礼的狗!您阻挡了 $CIVNAME5 母亲,日后定会后悔!等着瞧……」
+「您愚蠢,但有勇气。我祝贺您。您暂时可以活下去……」
+「按您的无礼,我本该毁灭您,但,呃,$CIVADJ6 人民此刻特别仁慈。您该亲吻我们的脚以示感激。」
+「那是当然!我们刚才只是在开玩笑!哈哈!好笑吧,嗯?」
+「看来我低估了您,$PLAYER0。很好。此事我们暂时搁下。」
+「这可真不够朋友,$PLAYER0。我对您很失望。您很幸运我们是热爱和平的民族,否则我们会像踩死可恶的虫子一样把您碾碎。」
+「该死!我们的军队将开进您的城市——呃,只要我们腾出手来……」
+「原来如此。好吧,您的无礼已记录在案。下次我们会记得。」
+「好啊!您竟拒绝我们如此合理的要求?下次您想从我们这里得到什么时,我们会记得今天的!」
 "Barbarians are SO difficult to deal with. Well, we will let your pathetic civilization survive, for the moment, in the hope that with age comes wisdom."
 "The $CIVADJ6 people appreciate courage - even suicidal courage - in others. We will refrain from crushing you this time. Go in peace."
 "You refuse this very reasonable request from your great friend, $CIVNAME5? How disappointing. You are lucky that we are so merciful."
