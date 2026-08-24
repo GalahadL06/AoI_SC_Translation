@@ -8,211 +8,211 @@
 ; $CIVADJ3 = AI 的人民(名词)
 #AIFIRSTCONTACT
 #civ 1
-#AIFIRSTCONTACT
-#civ 1
 #power 0
 #mood 0
 #random 1
-"I am $AI0, of the wise and benevolent $CIVADJ3."
-"$CIVNAME1 the great and its superior people greet you. I, $AI0, desire peace with all my neighbors - even your puny culture."
-"Greetings! I am $AI0 and I speak for the clever $CIVADJ2 folk."
-"Greetings! I am $AI0 of the $CIVADJ3."
-"$AI0 of the glorious $CIVADJ2 civilization greets you. He is vaguely aware of your struggling people and will grant them peace"
-"I'm $AI0 of the $CIVADJ3."
-"$AI0 greets you magnificent one. The $CIVADJ2 people love peace, but are skilled in the arts of war."
-"I, $AI0, of $CIVNAME1 seek friendship."
-"I am $AI0, and I greet you. We seek peace with all peoples, but brotherhood with few."
-"Behold! I am $AI0 of the $CIVADJ3, mortals tremble before me."
-"$AI0 of the $CIVADJ3 has noticed your cute civilization."
-"$AI0, of the Great $CIVADJ3, will refrain from scouring the world of your filth."
-"I am Great $AI0. The $CIVADJ2 people are honorable. Deal with us fairly and we shall have peace."
-"I am $AI0, of the $CIVADJ3."
-"Your long journey has led you to me, $AI0, Father of the $CIVNAME1."
-"Who are you and what is your business with $AI0, ruler of the $CIVADJ2 people?"
-"Hail! It is I, $AI0, son of Odin and King of the North Men who greets you!"
-"I, $AI0, of the $CIVNAME1, am pleased to find you in good health. May you and your family remain so until the end of your days."
-"Céad Míle Fáilte! A hundred thousand welcomes! Is it a coincidence that I, $AI0, have found you? I think not!"
-"Lo! It is I, $AI0, who will act as a faithful messenger unto you. May HE who is mighty and wise, watch over you and your loved ones."
-"Hail! I $AI0, the eldest of the Lion's Brood, the joy of Baal, hero of Carthage, and the Scourge of Rome, stand before you!"
-"Friends gather from afar and the $CIVADJ2 people rejoice! I, $AI0, greet you!"
-"Greetings and salutations! I, $AI0, ruler of powerful $CIVNAME1, have heard precious little about your land and people... but I am ever willing to learn."
-"Behold, it is I - $AI0 - from the mighty land of the $CIVADJ3. Deal fair with me and my people and I will spare you the sting of my powerful blade."
-"It is with pleasure that we at last meet. I, $AI0 of the $CIVADJ3, hope that our relationship will prosper and grow strong."
-"In the name of $AI0, regent of $CIVNAME1, I greet you as friend. Shall our peoples co-exist in peace, or need you first feel the bite of a $CIVADJ2 blade?"
-"I am $AI0, head of the House of Orange, leader of the stalwart $CIVADJ3. I have heard of your civilization but - please - tell me more about it."
-“I, $AI0, have been chosen to bear the heavy responsibility of protecting the proud $CIVADJ2 people.  Will you stand with us, on the side of the civilized and the strong, or do you run with the numberless barbarians against whom we must always guard?”
-"Greetings! I, $AI0, ruler of the powerful $CIVNAME1, have heard precious little about your land and people ... but I am always willing to learn new things."
-"Behold the native mightiness of $AI0; I, from the noble lands of the Mayan, greet you with fresh water to quench away the dust, and a jaguar pelt.  Treat fair with me and mine, and I will spare you the pain of my powerful teeth."
+「吾,$AI0,$CIVNAME1 之主,世界之奇观,向您致意。」
+「致敬。吾 $AI0 向您致意。」
+「吾乃 $AI0,智慧仁慈之 $CIVADJ3 一员。」
+「伟大的 $CIVNAME1 及其卓越的人民向您致意。吾,$AI0,愿与所有邻国和平相处——哪怕是您这微不足道的文化。」
+「致敬！吾乃 $AI0,代表聪明的 $CIVADJ2 人民发言。」
+「致敬！吾乃 $CIVADJ3 的 $AI0。」
+「光荣的 $CIVADJ2 文明 $AI0 向您致意。他隐约知晓您挣扎的人民,并将赐予他们和平」
+「吾乃 $CIVADJ3 的 $AI0。」
+「$AI0 向您这伟大者致意。$CIVADJ2 人民热爱和平,但也精通战争的艺术。」
+「吾,$AI0,$CIVNAME1 寻求友谊。」
+「吾乃 $AI0,向您致意。我们寻求与万邦和平,然兄弟之情仅予少数。」
+「看哪！吾乃 $CIVADJ3 的 $AI0,众生在吾之伟岸前颤抖。」
+「$CIVADJ3 的 $AI0 已注意到您这可爱的文明。」
+「$AI0,伟大的 $CIVADJ3 之首,将克制自己,不再扫荡您这肮脏的世界。」
+「吾乃伟大的 $AI0。$CIVADJ2 人民是光荣的。公平对待我们,我们便能和平共处。」
+「吾乃 $CIVADJ3 的 $AI0。」
+「您漫长的旅程将您引至吾,$AI0,$CIVNAME1 之父。」
+「汝是何人,来此见 $AI0,$CIVADJ2 人民的统治者,所为何事？」
+「万岁！正是吾,$AI0,奥丁之子,北方人之王,向您致意！」
+「吾,$AI0,$CIVNAME1,很高兴发现您身体健康。愿您和您的家人直至生命尽头皆如此。」
+「Céad Míle Fáilte!十万次欢迎！我,$AI0,偶遇您是巧合吗？我认为不是！」
+「看啊！正是吾,$AI0,将作为忠诚的使者传话给您。愿那位强大而智慧的神,守护您与您所爱之人。」
+「万岁！吾,$AI0,狮族之长,巴力之喜,迦太基之英雄,罗马之鞭,伫立于您面前！」
+「朋友从远方汇聚,$CIVADJ2 人民欢腾！吾,$AI0,向您致意！」
+「致敬并问候！吾,$AI0,强大 $CIVNAME1 的统治者,对您的土地和人民知之甚少……但我始终乐于学习。」
+「看啊,正是吾——$AI0——来自伟大 $CIVADJ3 的土地。公平对待我和我的子民,我将使您免受我强大刀锋之痛。」
+「终于相见,不胜欢喜。吾,$CIVADJ3 的 $AI0,希望我们的关系繁荣昌盛。」
+「以 $AI0,$CIVNAME1 摄政之名,吾以友人之礼向您致意。我们的人民应当和平共处,还是您想先尝尝 $CIVADJ2 刀锋的滋味？」
+「吾乃 $AI0,奥兰治家族之首,坚毅 $CIVADJ3 的领袖。我听说过您的文明,但——请——再多告诉我一些。」
+「吾,$AI0,被选中承担保护骄傲的 $CIVADJ2 人民的重任。您会与我们并肩,站在文明与强者的一边,还是与无数野蛮人一同逃跑,我们必须时刻提防?」
+「致敬！吾,$AI0,强大 $CIVNAME1 的统治者,对您的土地和人民知之甚少……但我始终乐于学习新事物。」
+「看那 $AI0 的本土威严;吾,来自玛雅贵族之地,以淡水为您拂去尘埃,以美洲豹皮致敬。若公平相待,我将免您承受我强大牙齿之痛。」
 
 ; $GIVE0 = AI's trade offer.
 ; $GET1 = what AI wants from player.
-; $PLAYER2 = Player's name.
-; $CIVNAME3 = Player's Civilization.
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
-#AIFIRSTDEAL
-#civ 1
+; $GIVE0 = AI 的贸易提议。
+; $GET1 = AI 向玩家索取的。
+; $PLAYER2 = 玩家的名称。
+; $CIVNAME3 = 玩家的文明。
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #power 0
 #mood 0
 #random 1
 "I, $AI4, of Glorious and Mighty $CIVNAME5, greet you and wish you well. Will you trade with us?"
 "Greetings. I am $AI4, of the Ancient and Wise $CIVADJ7. As a sign of friendship between $CIVNAME5 and $CIVNAME3, I offer you $GIVE0 in exchange for $GET1."
-"I am $AI4, of the Mighty $CIVADJ7. I see that your primitive civilization lacks much knowledge and wisdom. Agree to this exchange and let us thrive together."
-"$CIVNAME5 the Great greets you. I, $AI4, desire peace with all my neighbors - even your puny culture. Accordingly, we desire that you accept this bargain and go forward with us in fellowship."
-"Greetings! I am $AI4 and I speak for the clever and industrious $CIVADJ6 folk. Please accept this agreement in the name of world peace." 
-"Greetings! I am $AI4, of the $CIVADJ7. We offer you this exchange. In return we give you our hand in friendship."
-"$AI4 of Glorious $CIVNAME5 greets you. He is vaguely aware of your struggling people and will grant them aid and peace, if you will cooperate. Will you accept?"
-"Greetings, $PLAYER2. I'm $AI4 of the $CIVADJ7. With malice toward none and with charity toward all, I offer you this deal. What do you say?"
-"$AI4 greets you, Magnificent Ruler of $CIVNAME3. Please do us the honor of accepting this humble exchange."
-"By the blessings of the Almighty, I, $AI4, Ruler of Glorious $CIVNAME5, seek friendship with all. Will you accept this offer in the name of peace?"
-"I am $AI4, first among equals of $CIVNAME5, and I greet you. I offer this exchange in the hope that it will be the first of many peaceful transactions. Please accept."
-"Behold! I am $AI4 of the $CIVADJ7! All mortals tremble before my greatness! As a sign of our mutual respect and friendship, please accept this deal."
-"$AI4 of the $CIVADJ7 has noticed your cute little civilization. I offer you this trade in return for amicable relations between our cultures."
-"$AI4, of the Great $CIVADJ7, greets you in peace and honor. Will you trade with us?"
-"I am the Great $AI4. The $CIVADJ6 people are honorable. Deal with us fairly and we shall have peace. Accept this exchange as a token of future friendship."
-"I am $AI4, of the $CIVADJ7. We give you a choice: peace and friendship - or blood, sweat, toil and tears. Please accept the following exchange as a sign of your friendly intentions toward our people."
-"Your people continue to interest me. $AI4, Father of the $CIVNAME5, offers an exchange. Choose your answer carefully."
-"Enough of this senseless nattering, $PLAYER2. Let us get down to business."
-"Always rise to an early meal to eat your fill before a feast, $PLAYER2. If you attend hungry you will have no time to speak at the table."
-"$PLAYER2. I would like to extend to you, the following offer, with hope that it may be the seed for a long-standing relationship between our cultures."
-"At the advising of my druidic council I offer you soft words and this exchange, $PLAYER2."
-"I am no better than you. If I do well, help me; and if I do wrong, I ask that you set me right. I propose that this first offer be symbolic of our humble customs and benevolent intentions."
-"I threaten the hierarchy of power that is already forming, $PLAYER2. A deal with me is to flirt with danger. You're not afraid of a little danger, are you?"
-"$PLAYER2, please honor me and the $CIVADJ6 people with a simple exchange so that both of our civilizations may prosper."
-"It is with great honor that I, $AI4 of $CIVNAME5, humbly offer you this lucrative deal - one that only a greedy or selfish person could refuse."
-"$PLAYER2, consider this honest proposal, as it is blessed by the great storm king Kumarbis, father of the gods. Consider granting us $GET1. In exchange we will trade you $GIVE0."
-"$PLAYER2, let us begin a fruitful relationship by exchanging gifts. Please accept this proposal - unless you can come up with a better one."
-"As a sign of friendship, $PLAYER2, the beneficent $CIVADJ6 people are willing to exchange $GIVE0 for $GET1. Will you agree to this fair deal?"
-"The $CIVADJ7 are fond of bartering, $PLAYER2. I therefore propose that you give us $GET1. In return, I will see to it that you receive $GIVE0. Can we seal this deal with a handshake?"
-“I feel we can each grow stronger through exchange of valuable goods.  Will you help your empire grow, or will you take this first step towards decay?”
-"It is with great honor that I, $AI4 of the $CIVNAME5, offer you this generous deal – one that only an insignificant person could refuse. Are you that insignificant person?"
-"$PLAYER2, consider this righteous offer, as it is blessed by my priests.  Consider granting us $GET1. In exchange we will trade you $GIVE0."
+「吾,$AI4,光荣伟大的 $CIVNAME5,向您致意并祝安好。您愿意与我们贸易吗？」
+「致敬。吾乃 $AI4,古老智慧的 $CIVADJ7。作为 $CIVNAME5 与 $CIVNAME3 友谊的象征,吾愿以 $GIVE0 交换 $GET1。」
+「吾乃 $AI4,强大的 $CIVADJ7。吾见您这原始文明缺乏许多知识与智慧。同意这笔交易,让我们共同繁荣。」
+「伟大的 $CIVNAME5 向您致意。吾,$AI4,愿与所有邻国和平相处——哪怕是您这微不足道的文化。因此,我们希望您接受这笔交易,与我们携手前进。」
+「致敬！吾乃 $AI4,代表聪明勤劳的 $CIVADJ6 人民发言。请以世界和平之名接受这笔协议。」
+「致敬！吾乃 $CIVADJ7 的 $AI4。我们向您提出这笔交易。作为回报,我们向您伸出友谊之手。」
+「光荣的 $CIVNAME5 的 $AI4 向您致意。他隐约知晓您挣扎的人民,若您愿合作,将赐予他们援助与和平。您愿意接受吗？」
+「致敬,$PLAYER2。吾乃 $CIVADJ7 的 $AI4。对人无敌意,对众行慈善,吾向您提出这笔交易。意下如何？」
+「$AI4 向您致意,$CIVNAME3 的伟大统治者。请接受这笔微薄交易,以彰显对吾之礼遇。」
+「承蒙全能之神的祝福,吾,$AI4,光荣 $CIVNAME5 的统治者,寻求与万邦的友谊。您愿意以和平之名接受此提议吗？」
+「吾乃 $AI4,$CIVNAME5 之首中之首,向您致意。吾提出此交易,愿其成为众多和平交易的开端。请接受。」
+「看哪！吾乃 $CIVADJ7 的 $AI4！众生在吾之伟大面前颤抖！作为我们相互尊重与友谊的象征,请接受这笔交易。」
+「$CIVADJ7 的 $AI4 已注意到您这可爱的小文明。为我们文化间的友好关系,吾向您提出这笔贸易。」
+「$AI4,伟大的 $CIVADJ7,在和平与荣耀中向您致意。您愿意与我们贸易吗？」
+「吾乃伟大的 $AI4。$CIVADJ6 人民是光荣的。公平对待我们,我们便能和平共处。请接受这笔交易,作为未来友谊的象征。」
+「吾乃 $CIVADJ7 的 $AI4。我们给您一个选择:和平与友谊——抑或血汗苦泪。请接受以下交易,作为您对我人民友好意图的标志。」
+「您的人民继续令吾感兴趣。$AI4,$CIVNAME5 之父,提出一笔交易。谨慎选择您的答案。」
+「够了,$PLAYER2,别再喋喋不休。让我们谈正事吧。」
+「宴前必先饱腹,$PLAYER2。若空腹赴宴,席间无暇发言。」
+「$PLAYER2,吾愿向您提出以下提议,望其能成为我们文化长期关系的种子。」
+「依德鲁伊长老之议,吾向您进以柔言与这笔交易,$PLAYER2。」
+$PLAYER2,请以 $CIVADJ6 人民的名义接受这笔微薄交易,让我们的文明共存。
+很荣幸,$AI4,$CIVNAME5 谦卑地向您提出这笔丰厚交易——只有伟大 $CIVADJ7 的领袖才能办到。
+$PLAYER2,请考虑此诚实提议,它已获伟大的风暴之神 Kumarbis(众神之父)的祝福。
+$PLAYER2,让我们以互赠礼物开始丰硕的关系。请接受此提议——除非您想……
+作为友谊的象征,$PLAYER2,仁慈的 $CIVADJ6 人民愿意以 $GIVE0 交换 $GET1。
+$CIVADJ7 人民喜欢以物易物,$PLAYER2。因此吾提议您给予我们 $GET1。作为回报,吾将……
+「我感到我们都能通过交换贵重货物而更加强大。您愿意帮助您的帝国成长,还是……
+很荣幸,$AI4,$CIVNAME5,提供这笔丰厚交易——只有微不足道的灵魂才会拒绝……
+$PLAYER2,请考虑此正义提议,它已获我的祭司祝福。请考虑给予我们 $GET1。作为交换……
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's peoples' adjective
-; $GET3 = What the AI wants. 
-; $UNIT4 = AI civ's best military units.
-; $AI5 = AI's name
-; $CIVNAME6 = AI's Civ
-; $CIVADJ7 = AI's people (ADJ)
-; $CIVADJ8 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $GET3 = AI 索取的。
+; $UNIT4 = AI 文明的最佳军事单位。
+; $AI5 = AI 的名称
+; $CIVNAME6 = AI 的文明
+; $CIVADJ7 = AI 的人民(形容词)
+; $CIVADJ8 = AI 的人民(名词)
 #AIDEMANDTRIBUTE
 #civ 1
 #power 0
 #mood 0
 #random 3
-"Hola, compenero! $CIVNAME6 has need of your assistance! Please give us $GET3, so that our friendship will continue."
-"$PLAYER0, here's the deal shorty: $CIVNAME6 is your superior, and you would do well to pay us homage. Give us $GET3."
-"That certainly is a nice little civilization you have there, $PLAYER0. It would be unfortunate if something were to happen to it..."
-"Ah, $PLAYER0. I have an excellent deal to offer you: give us what we want, and we will not crush you. Does that not sound fair?"
-"The superior $CIVADJ7 civilization is worthy of tribute. Dispense goods to us, and we'll refrain from sending our $UNIT4 to crush you."
-"Think well, $PLAYER0: if you give us tribute, our friendship will continue. If not, we will have to seriously re-evaluate our relationship."
-"$CIVADJ7 culture is the envy of the world. We hope that you'll make a small contribution to ensure its continued ascendancy..."
-"Conventional $CIVADJ7 wisdom suggests that you bequeath certain goods to us or be destroyed."
-"$PLAYER0, it's $GET3 or I send in my heavies and crush your panzie-ass!"
-"The delegates of $CIVNAME6 demand tribute. There is no negotitating either."
-"$PLAYER0, would you like to volunteer a small donation to the cause of world peace?"
-"$CIVNAME6 requires tribute from pathetic nation-states such as yours. Comply or become known as the 'Man Who Started The Great War'."
-"The $CIVADJ7 Folk have put up with your insults long enough! Pay us the following or we go medieval on your ass!"
-"Do not let foolish pride cause the downfall of your people, $PLAYER0. Fork it over - or I cover your nation in blood!"
-"Mighty $CIVNAME6 demands that you acknowledge her superiority with this small token of respect!"
-"Mother $CIVNAME6 requires from you a token of friendship. Or would you prefer that we wipe $CIVNAME1 from the face of the planet?"
-"If you wish your pathetic nation to survive, $PLAYER0, you had better comply with our demands!"
-"I wonder if you would consider giving us a small gift, $PLAYER0, in honor of the timeless friendship between Mighty $CIVNAME6 and your weak and defenseless people?"
-"As the tree raises its branches to honor the clouds, so must YOU show respect to those above you. Pay us tribute or risk our displeasure."
-"It is said that when one meets a hungry tiger, one should give it a meal or risk becoming a meal. $CIVNAME6 awaits your tribute, $PLAYER0."
-"A wise man is one who knows who to bully - and who to grovel to. It is time for us to clarify OUR relationship, $PLAYER0. Will you pay us our due?"
-"$PLAYER0, don't you think it's time that you repaid the generous $CIVADJ7 people with a small gift?"
-"$CIVNAME6 is the sole hope for world peace, $PLAYER0. It is time that you rewarded our efforts."
-"Don't think of this as a demand for tribute, $PLAYER0. Think of it as an offer for you to invest in world peace."
-"Given the many concessions we have granted you previously, is it not time for you to give us something in return?"
-"For the sake of friendship, you might want to consider giving us a small gift."
-"Fork it over, $PLAYER0, or we send in the heavies."
-"Would you care to take part in our share-the-wealth program, $PLAYER0?"
-"The honor of $CIVNAME6 requires that we ask you to give us a small donation."
-"$CIVNAME6 demands that you give us the following tribute. Our $UNIT4 await your response."
-"Peace and brotherhood requires sacrifice, $PLAYER0. From you."
-"Furnish $CIVNAME6 with these gifts and we will tolerate your existence for a little while longer."
-"Know that $CIVNAME6 stands by $CIVNAME1's side, as wise friend and strong protector. Now - about our fee..."
-"Know that $CIVNAME6 is ever-merciful to those who exhibit the proper amount of respect to her. I recommend a paltry gift of, say, $GET3."
-"A small gift - say, $GET3 - to mighty $AI5 will ensure your puny civilization's survival."
-"I am offering you a one-time only deal, $PLAYER0. Give us what we want and we will not destroy you."
-"Dickneck! Give us tribute or suffer our wrath!"
-"$PLAYER0, the $CIVADJ7 $UNIT4 thirst for your blood. Give us what we want or perish!"
-"Do you choose to cravenly lick our boots and give us what we want, or to stand and fight us in a heroic but doomed last stand?"
-"Your pathetic civilization relies on the Mighty $CIVADJ8 for protection. It is time that you paid us for this valuable service!"
-"Peace with the $CIVADJ8 comes with a price, $PLAYER0. Will you pay?"
-"We are bigger and stronger than you, $PLAYER0. You must give us tribute, or suffer the consequences."
-"You only exist because the $CIVADJ8 allow it. In return we demand tribute."
-"To be honest, raw greed is the only thing stopping us from destroying your puny civilization. Pay us what we want, or perish."
-"You exist because the $CIVADJ8 allow you to exist. Pay us tribute!"
-"$PLAYER0, I hope you appreciate our forbearance in not destroying you. Do you not think it sensible for you to give us something in return?"
-"$PLAYER0, a small gift - say, $GET3 - will ensure your puny civilization's survival."
-"Face the facts, $PLAYER0: $CIVNAME6 is your superior. It's time to pay the piper. Give us $GET3."
-"It is fair that brothers bestow gifts on one another during significant times. Now is such a time for the $CIVADJ8."
-"The journey that I, $AI5, have made to visit you is a great honor to the $CIVNAME2 people. Let us mark the occasion with a gift from you to me."
-"Time is short and so will be the memory of the $CIVNAME1 should you deny me this token of respect."
-"I must insist that you provide me with $GET3 free of charge. This is strictly business, $PLAYER0, nothing personal."
-"$PLAYER0, I require $GET3, with no strings attached! Do not concern yourself with what I might gain from this transaction, but rather, what you stand to lose if you refuse me."
-"$PLAYER0, I get what I want, and today I want $GET3. Perhaps, some day, you will be in a position to make demands from the other savages, but until then, be glad that I have decided to be gentle about this."
-"Hail ye Givers! A guest has come who has need of your fire! What gifts do you set before him?"
-"You could not ask for a better burden than a friend in need, $PLAYER0, and this friend needs, $GET3."
-"Let no man stint he who has suffered greatly and is in need of wealth, $PLAYER0. Kindly gift me, $GET3, and we shall remain friends."
-"While I can not provide the reasons now, our need for $GET3 is severe. Please gift $GET3 to us so that we may continue to be on civil terms."
-"Bestow gifts upon your superiors and you are likely to be rewarded a hundred times over. Ignore the advice of wise-men, and you risk being flogged about the head, neck, face, and shoulders."
-"For the sake of our continued friendship, provide the great people of $CIVNAME6 with a tribute."
-"We demand, $GET3! Place this demand upon your shoulders and make no mention of its burden, $PLAYER0."
-"The children of the antlered God loom over your puny nation, $PLAYER0. Offer us the gift of $GET3, and we will spare you, for now!"
-"The earth-mother demands that you serve her children, $PLAYER0! Provide us with $GET3 to appease her!"
-"Ensure your position among the righteous by freely offering that which you value most. $GET3 is what the $CIVADJ7 people seek. Indulge this minor request, lest they rise against you."
-"Provide $GET3 to the $CIVADJ7 people, and they will praise your sacrifice, deny them this and tempt their wrath."
-"I require $GET3, but have nothing suitable to offer in return. Instead, I shall submit prayers of peace unto you. Without $GET3, however, I can guarantee no peace."
-"My senators have advised me that you have obtained $GET3! Is this true? Hand it over at once, and I will not take it by force."
-"$PLAYER0, I understand that you have $GET3. This would surely be an invaluable asset for the $CIVADJ7 people. We demand that you share $GET3 with $CIVNAME6 at once!"
-"I see the fate of the $CIVADJ2 people before me, $PLAYER0. Pay tribute to $CIVNAME6, or be flattened under our heel along the path to glory."
-"$PLAYER0! You have not been a dutiful friend, tribute this to me now or suffer!"
-"Forsake greed, friend! Provide me with a tribute, or tempt the anger of the $CIVADJ7 people."
-"Serve the $CIVADJ7 people with this courtesy, or risk angering them."
-"In our land it is customary that the meek honor the brave, and so should it be that you honor me, $AI5 of the $CIVADJ7."
-"It is a great honor that we meet again. Perhaps you have something small to offer me, $AI5 of the mighty $CIVADJ7, for my troubles in coming to pay you this visit, no?"
-"Now would be an opportune time to pay your respects to the powerful $CIVADJ6 civilization by fulfilling this humble request."
-"$PLAYER0, grant me $GET3 and I will pray to Kumarbis, the mighty storm god, that he spare the $CIVADJ2 lands from his wrath."
-"$PLAYER0, grant the $CIVADJ6 people $GET3 and I will refrain from loosing my brigands of warriors to smite your pitiful people... at least for now."
-"Kumarbis has spoken to me, $AI5, great leader of the $CIVADJ8. The storm god insists that now would be a good time for the $CIVADJ2 people to show their friendship by granting $GET3."
-"$PLAYER0, leader of noble $CIVNAME1, hear me. It would please me much if you would honor the $CIVADJ7 people with a gift of $GET3."
-"$PLAYER0, powerful $CIVNAME6 is in great need of $GET3. Would you please be so kind as to honor us this request?"
-"$PLAYER0, I hope that it is not too amiss to expect that, considering your flair for generosity, you will grant the $CIVADJ8 a small gift, such as $GET3."
-"$AI5 the Wise, brave leader of $CIVNAME6, hereby demands $GET3. You have only a short time to arrange the details of the transfer - or face his wrath."
-"$PLAYER0, it would be most prudent of you to immediately grant $CIVNAME6 $GET3."
-"To further the development of $CIVADJ7 culture, your contribution of $GET3 would be most appreciated. That is, unless of course you would rather deal with the fury of $AI5 (a most unwise choice, I assure you)."
-"$PLAYER0, if you would like to remain a friend of the $CIVADJ7 people you should give us $GET3."
-"There is much joy in giving, $PLAYER0. So that you can experience such pleasure, please give us $GET3."
-"Give us $GET3, $PLAYER0, or our armies will tear you a new ass."
-“The flame of civilization and learning needs fuel, $PLAYER0.  Give us $GET3 and we will see it put to good use.”
-“It is time you were reminded who is the ruler and who is the ruled, $PLAYER0.  Give us $GET3 or the reminder will be less pleasant.”
-“Some peoples are best suited to fight, some to explore, some to create works of art… and some, such as $CIVDJ8, are meant to rule the rest. Accordingly, you will give us $GET3, and we will leave you to your own purpose.”
-"In our land it is customary that the meek honor the brave, and so should it be that you honor me, $AI5 of the $CIVADJ7."
-"It is an honor to the sun god that we meet again. Perhaps you have something small to offer me, $AI5 of the mighty $CIVADJ7, for my troubles in paying you this small visit?"
-"Now would be an opportune time to pay your respects to the powerful $CIVADJ6 civilization by fulfilling this god-humbling request."
-"$PLAYER0, grant me $GET3 and I will pray to the great jaguar that he spare the $CIVADJ2 lands from his fangs."
-"$PLAYER0, grant the $CIVADJ6 people $GET3 and I will keep my javelin throwers from unleashing their wrath upon you and yours…at least for a while."
-"The jaguar has spoken to me, $AI5, great ruler of the $CIVADJ8, and he insists that now would be a good time for the $CIVADJ2 people to show their friendship by granting $GET3. The jaguar is always correct."
+「Hola,同志！$CIVNAME6 需要您的援助！请给予我们 $GET3,这样我们的友谊才能……
+$PLAYER0,这是交易老兄:$CIVNAME6 比您优越,您最好向我们致敬。给我们……
+$PLAYER0,您那小文明确实不错。若有什么不好的事发生在它身上,将是……
+啊,$PLAYER0。我有一个绝妙的提议:给我们想要的,我们就不碾碎您。
+优越的 $CIVADJ7 文明值得贡品。给予我们,我们将克制不派……
+$PLAYER0,请三思:若您给我们贡品,我们的友谊将继续。否则,我们将不得不严肃……
+$CIVADJ7 文化令全世界羡慕。我们希望您做出小贡献以确保其持续……
+传统的 $CIVADJ7 智慧建议您将某些物品遗赠给我们,否则将被摧毁。
+$PLAYER0,$GET3 或者我派我的精锐部队碾碎您的草包屁股！
+$CIVNAME6 的代表要求贡品。这没什么好商量的。
+$PLAYER0,您愿意志愿捐献小额以促进世界和平吗？
+$CIVNAME6 要求从像您这样可悲的民族国家收取贡品。服从,否则将被称作……
+$CIVADJ7 人民已忍受您的侮辱够久了！支付我们以下,否则我们对您采取中世纪手段……
+别让愚蠢的骄傲导致您人民的灭亡,$PLAYER0。交出来——否则我把您的国家……
+强大的 $CIVNAME6 要求您以这一小份尊重来承认她的优越！
+母亲 $CIVNAME6 要求您给予一份友谊的象征。否则您是否更希望我们将 $CIVNAME1 从……
+若您希望您那可悲的民族生存,$PLAYER0,您最好服从我们的要求！
+我不知您是否会考虑给予我们小礼物,$PLAYER0,以纪念 $CIVNAME6 和 $CIVNAME1 之间……
+如树木举枝敬云,您也必须向您之上的我们致敬。给我们贡品……
+据说遇到饥饿的老虎时应给它一餐,否则可能成为其餐点。$CIVNAME6 如……
+智者知道该欺凌谁,该向谁卑躬屈膝。是时候明确我们的关系了……
+$PLAYER0,您不认为是用小礼物回报慷慨的 $CIVADJ7 人民的时候了吗？
+$CIVNAME6 是世界和平的唯一希望,$PLAYER0。是时候您回报我们的努力了。
+别把这视为贡品要求,$PLAYER0。把它视为投资世界和平的机会……
+鉴于我们之前已给予您许多让步,现在是否该您回报我们一些……
+为了友谊,您或许该考虑给我们一份小礼物。
+交出来,$PLAYER0,否则我们派精锐。
+$PLAYER0,您愿意参与我们的财富共享计划吗？
+$CIVNAME6 的荣耀要求我们请您给予小额捐款。
+$CIVNAME6 要求您给予以下贡品。我们的 $UNIT4 正等您回复。
+和平与博爱需要牺牲,$PLAYER0。从您开始。
+为 $CIVNAME6 献上这些礼物,我们将容忍您的存在稍长一段时间。
+须知 $CIVNAME6 作为智慧的朋友和强大的保护者站在 $CIVNAME1 一边。现在——关于我们的费用……
+须知 $CIVNAME6 对那些表现出适当尊重者总是仁慈的。建议……
+一份小礼物——比如说,$GET3——献给强大的 $AI5 将确保您那微不足道文明的生存。
+$PLAYER0,我向您提供一笔一次性交易。给我们想要的,我们就不摧毁您。
+混蛋！向我们交贡品或承受我们的愤怒！
+$PLAYER0,$CIVADJ7 $UNIT4 渴望您的鲜血。给我们想要的或灭亡！
+您选择卑躬屈膝地舔我们的靴子并给我们想要的,还是……
+您那可悲的文明依靠强大的 $CIVADJ8 保护。是时候您为此付费了……
+与 $CIVADJ8 的和平是有代价的,$PLAYER0。您愿意付吗？
+我们比您更大更强,$PLAYER0。您必须给我们贡品,否则后果自负。
+您仅因 $CIVADJ8 允许而存在。作为回报,我们要求贡品。
+坦白说,赤裸的贪婪是阻止我们摧毁您那微不足道文明的唯一因素。支付……
+您因 $CIVADJ8 允许而存在。向我们交贡品！
+$PLAYER0,我希望您感谢我们没有摧毁您的克制。您不觉得为了您的安全……
+$PLAYER0,一份小礼物——比如说,$GET3——将确保您那微不足道文明的生存。
+面对现实,$PLAYER0:$CIVNAME6 比您优越。是时候付账了。给我们 $GET3。
+兄弟在重要时刻互赠礼物是公平的。现在就是 $CIVADJ7 的重要时刻……
+$AI5,$CIVNAME2 人民使吾的访问成为殊荣。让我们纪念这一……
+时间紧迫,$CIVNAME1 对您的记忆也将在您拒绝我时短暂。
+我必须坚持您免费提供我 $GET3。这是纯粹的商业,$PLAYER0,无任何……
+$PLAYER0,我需要 $GET3,不带任何附加条件！不要担心我能从中得到什么……
+$PLAYER0,我得到我想要的,今天我想要 $GET3。也许有天,您处于……
+致敬送礼者！一位需要您之火的客人已至！您将何物呈于其前？
+$PLAYER0,您找不到比急需的朋友更好的负担,而此友需要 $GET3。
+$PLAYER0,任何人不可吝啬于苦难深重且需要财富之人。请赠我 $GET3,我将……
+虽然我现在无法提供理由,但我们对 $GET3 的需求是紧迫的。请赠我们 $GET3,以便……
+将礼物赠予您的上级,您将可能获得百倍的回报。忽视此建议……
+为了我们持续友谊,请将礼物献给 $CIVNAME6 的伟大人民。
+我们要求 $GET3！将这一要求扛在肩上,$PLAYER0,不要提及它的负担。
+鹿角神之子们俯瞰着您那微不足道的民族,$PLAYER0。向我们献上 $GET3 的礼物,我们……
+大地之母要求您服侍她的子民,$PLAYER0！请提供 $GET3 以安抚她！
+通过自由奉献您最珍视之物,确保您在正义者中的地位。$GET3 是 $CIVADJ7 想要的……
+向 $CIVADJ7 人民提供 $GET3,他们将赞颂您的牺牲;拒绝将激起他们的愤怒……
+我需要 $GET3,但没有什么适合作为回报。相反,我将向您的神献上和平的祈祷……
+我的参议员告诉我您已获得 $GET3！这是真的吗？立即交出,我不会……
+$PLAYER0,我了解到您拥有 $GET3。这对 $CIVADJ7 人民而言将是无价之宝……
+$PLAYER0,我看到 $CIVADJ2 人民的命运在我面前。向 $CIVNAME6 交贡品,否则被我们……
+$PLAYER0!您一直不是个尽职的朋友,现在向我进贡,否则受苦！
+摒弃贪婪,朋友！向我提供贡品,否则就挑动 $CIVADJ7 人民的愤怒。
+用此礼遇服侍 $CIVADJ7 人民,否则冒险激怒他们。
+在我们的土地,温顺者敬重勇者,故您也应敬重吾,$CIVADJ5 的 $AI5……
+再次相见不胜荣幸。或许您有什么小东西可赠予吾,$CIVNAME5 伟大的 $AI5……
+现在是您向强大的 $CIVADJ6 文明致敬的时候了,请完成此……
+$PLAYER0,赠予我 $GET3,我将向伟大的风暴之神 Kumarbis 祈祷,让 $CIVADJ2 免受其害……
+$PLAYER0,赠予 $CIVADJ6 人民 $GET3,我将克制不释放我的战争匪徒去打击您……
+Kumarbis 已向吾,$AI5,$CIVADJ8 伟大的领袖传话。风暴之神坚持现在是个好时机……
+$PLAYER0,高贵的 $CIVNAME1 的领袖,请听吾言。$CIVADJ7 人民会非常高兴……
+$PLAYER0,强大的 $CIVNAME6 急需 $GET3。请如此善意地……
+$PLAYER0,我希望考虑到您的慷慨,这不会太冒昧……
+智者 $AI5,$CIVNAME6 伟大的领袖,特此要求 $GET3。您只有很短的时间安排……
+$PLAYER0,立即赐予 $CIVNAME6 $GET3 将是最明智之举。
+为促进 $CIVADJ7 文化发展,您的 $GET3 贡献将非常感激……
+$PLAYER0,若您希望继续作为 $CIVADJ7 人民的朋友,您应给我们 $GET3。
+$PLAYER0,施予有莫大之乐。为让您体验此乐,请给我们 $GET3。
+$PLAYER0,给我们 $GET3,否则我们的军队将给您开个新洞。
+「文明与学术之火需燃料,$PLAYER0。给我们 $GET3,我们将看到它得到很好的利用……
+「是时候提醒您谁为统治者谁为被统治者,$PLAYER0。给我们 $GET3,否则……
+「有些民族最适合战斗,有些适合探索,有些适合创造艺术品……而有些,如 $CIVADJ7……
+在我们的土地,温顺者敬重勇者,故您也应敬重吾,$CIVADJ5 的 $AI5……
+再次与太阳神相见不胜荣幸。或许您有什么小东西可赠予吾,伟大的 $CIVADJ5 的 $AI5……
+现在是您向强大的 $CIVADJ6 文明致敬的时候了,请完成此……
+$PLAYER0,赠予我 $GET3,我将向伟大的美洲豹祈祷,让 $CIVADJ2 免受其獠牙之害……
+$PLAYER0,赠予 $CIVADJ6 人民 $GET3,我将阻止我的标枪投掷者释放他们的……
+美洲豹已向我,$AI5,$CIVADJ8 伟大的统治者传话,他坚持现在……
 
-; $PLAYER0 = player's name
-; $AI1 = AI's name
-; $CIVNAME2 = AI's Civ
-; $CIVADJ3 = AI's people (ADJ)
-; $CIVADJ4 = AI's people (NOUN)
-#AIACCEPTTRIBUTE 
+; $PLAYER0 = 玩家的名称
+; $AI1 = AI 的名称
+; $CIVNAME2 = AI 的文明
+; $CIVADJ3 = AI 的人民(形容词)
+; $CIVADJ4 = AI 的人民(名词)
+#AIACCEPTTRIBUTE
 #civ 1
 #power 0
 #mood 0
 #random 3
 $CIVNAME2 仁慈地接受您的「礼物」,$PLAYER0。
-很高兴看到您知道自己在世界中的位置————在强大 $CIVNAME2 的脚下！
+很高兴看到您知道自己在世界中的位置——在强大 $CIVNAME2 的脚下！
 您做出了明智的选择,$PLAYER0。
 您比看起来更聪明。您为您的文明省去了许多不快。
 您不像看起来那么愚蠢。您的人民很幸运,有您这样更有头脑的领袖……
@@ -221,14 +221,14 @@ $CIVNAME2 感谢您。下次别让我们来问……
 继续努力,$PLAYER0,也许有天我们能平起平坐。
 $CIVNAME2 感谢您的礼物;我们将推迟您不可避免的毁灭。
 $CIVNAME2 感谢您的慷慨奉献。我向您告别。
-您做出了明智的选择,$PLAYER0。您的人民应该心怀感激————尽管更穷了。
+您做出了明智的选择,$PLAYER0。您的人民应该心怀感激——尽管更穷了。
 太好了。我马上召回我们强大的军队！
 明智的选择:显然您知道如何回应来自您上级的最后通牒。
 您是个出色的舔靴者,$PLAYER0。继续努力！
 我期待未来有更多礼物。愿我们人民之间的友谊永远长存。
 嗯,真好！$CIVNAME2 感谢您！您可以溜走了。再见！
 我非常高兴,$PLAYER0。我真不喜欢战争,不是吗？
-很好。您已确保您人民的生存————暂时。
+很好。您已确保您人民的生存——暂时。
 您做出了明智的选择,$PLAYER0。您得到我们的感谢。
 很高兴看到一个未受教化的野蛮人也有智慧。
 我们会记住您的慷慨,$PLAYER0。您现在可以走了。
@@ -283,7 +283,7 @@ $CIVADJ4 接受您的贡品。您拯救了您的人民。
 您给我面子,因此,活得稍久一点。
 谢谢。我相信您的礼物将暂时平息 $CIVADJ3 人民的脾气。
 非常明智之举,$PLAYER0！您将被饶恕。
-您用慷慨的礼物向我的人民致敬,真是非常明智且务实————不会被很快遗忘。
+您用慷慨的礼物向我的人民致敬,真是非常明智且务实——不会被很快遗忘。
 您的贡品已被接受,您的忠诚已被适当记录。
 您慷慨的贡品深得强大 $CIVADJ3 人民的赞赏。不必要的流血……
 由于您的慷慨,$CIVNAME2 的战士们收起了武器。
@@ -297,7 +297,7 @@ $CIVADJ4 接受您的贡品。您拯救了您的人民。
 $PLAYER0,您明智地认识到 $CIVADJ3 武器的优越。
 $CIVNAME2 人民感谢您。
 谢谢您,$PLAYER0。这里,请接受这份美丽的郁金香花束作为……
-从来没人说 $PLAYER0 没有心————即使您可能确实没有……
+从来没人说 $PLAYER0 没有心——即使您可能确实没有……
 「$CIVNAME2 接受您的贡品。请放心它将被用于推进文明的事业……
 「通过向我们提供这笔贡品,$PLAYER0,您站在了令人敬畏的 $CIVNAME2 一边……
 「您表现得明智,$PLAYER0。跪下总是比被跪下少痛苦。」
@@ -345,15 +345,15 @@ $PLAYER0,我对您很伤心失望。我以为我们是朋友！
 当然！我们只是在开玩笑！哈哈！有趣的笑话,呃？
 看来我低估了您,$PLAYER0。很好。我们将暂时放下此事……
 $PLAYER0,这真不友好。我对您很失望。您很幸运我们是个热爱和平的……
-可恶！我们的军队将开进您的城市————呃,只要我们有空……
+可恶！我们的军队将开进您的城市——呃,只要我们有空……
 啊哈。好吧。您的无礼已被注意。我们将记住,下次。
 那么！您拒绝我们非常合理的要求？我们会记住的,下次您想要什么时……
 野蛮人真难对付。好吧,我们将让您那可悲的文明暂时存活……
-$CIVADJ6 人民欣赏他人的勇气————甚至是自杀式的勇气。我们将克制不……
+$CIVADJ6 人民欣赏他人的勇气——甚至是自杀式的勇气。我们将克制不……
 您拒绝来自您伟大朋友 $CIVNAME5 的非常合理的要求吗？多么失望。您……
-无法与您合理地打交道！啊————在我们忘记自己并做出某些……之前走吧
+无法与您合理地打交道！啊——在我们忘记自己并做出某些……之前走吧
 所以您拒绝为和平事业做贡献,呃？多么失望。我希望您不要继续……
-我会把您的文明碾成尘埃————呃,如果我不是这么热爱和平的人的话。
+我会把您的文明碾成尘埃——呃,如果我不是这么热爱和平的人的话。
 尽管我们为您做了这么多,您还是拒绝我们非常合理的要求？我们会记住这……
 什么？您拒绝我们的小要求？这种无礼无法容忍！您就等着吧,看？有一天……
 您有胆量。我喜欢那样。所以这次我不毁灭您。但下次我可能不那么仁慈……
@@ -492,7 +492,7 @@ $CIVADJ5 人民希望延长我们的和平条约,$PLAYER0。我希望伟大的 $CIVADJ2 人民……
 冲突对生意不利,$PLAYER0,不是吗？让我们重续和平条约。
 我们的和平条约即将到期,$PLAYER0。$CIVADJ5 人民若我们不延长会很悲伤……
 和平胜过战争。$PLAYER0,让我们重续 $CIVNAME4 与 $CIVNAME1 之间的条约！
-不要说 $CIVNAME4 是第一个破坏和平的————即使我们能摧毁您……
+不要说 $CIVNAME4 是第一个破坏和平的——即使我们能摧毁您……
 承蒙上帝恩典,我们之间的和平得以维持。$CIVADJ5 人民愿延长条约……
 缔造和平者有福了,$PLAYER0。您不愿同意延长我们的条约吗？
 $CIVNAME4 一直很享受我们之间的和平,$PLAYER0。为了您的最大利益,同意……
@@ -579,7 +579,7 @@ $CIVNAME4 的标枪战士渴望更多奴隶。他们应在您的土地寻找,还是……
 $PLAYER0,您的部队已被发现位于 $CITY3 附近的 $CIVADJ6 领土内。这是……
 $PLAYER0,$CIVADJ2 部队位于 $CITY3 附近的 $CIVADJ6 领土。我们不会容忍如此……
 您在 $CITY3 附近的部队是您公然无视 $CIVADJ6 主权的又一例证……
-问候,$PLAYER0。看起来您的一些部队————我相信是无意地————
+问候,$PLAYER0。看起来您的一些部队——我相信是无意地——
 $PLAYER0,您在 $CITY3 附近跌跌撞撞的部队正在偷车轮盖并抚摸我们的女性……
 $CIVNAME1 是否寻求与强大 $CIVNAME5 战争？$CITY3 附近的 $CIVADJ2 部队似乎……
 嗬,$PLAYER0！$CITY3 附近的 $CIVADJ2 部队不受欢迎。请在我……之前将其撤走
@@ -656,7 +656,7 @@ $PLAYER0,穿着 $CIVADJ2 制服的鲁莽部队威胁 $CIVADJ6 城市 $CITY3……
 招惹 $CIVADJ7,不是吗？从 $CITY3 附近召回您那可怜的乌合之众……
 非常令人不安,$PLAYER0,确实非常令人不安。请允许我提请您注意……
 擅闯 $CIVNAME5 圣地是重大罪行,$PLAYER0。请……
-命令您 $CITY3 附近的部队离开————否则我将被迫让我的……
+命令您 $CITY3 附近的部队离开——否则我将被迫让我的……
 $PLAYER0,$CITY3 附近 $CIVADJ2 部队的存在正在打扰……
 $PLAYER0,您或许不知道,$CIVADJ2 部队已误入 $CIVADJ6 主权土地……
 我们是否必须再次使用臭鱼来掩盖您 $CIVADJ2 「战士」的恶臭……
@@ -717,7 +717,7 @@ $CIVADJ6 人民将来不会如此宽容！
 很好。但我们的耐心正在消失:未来不要再这样试探我们！
 我们暂时接受您那可怜的道歉。现在走吧！
 $CIVNAME5 谦卑地感谢您,$PLAYER0。
-很好。我们将暂时忽略此次侮辱————暂时！
+很好。我们将暂时忽略此次侮辱——暂时！
 确保您做到了。否则您将承受后果！
 当然。我完全理解。感谢您如此迅速地解决此事件……
 我建议未来不要再入侵,$PLAYER0。我们只能被推到这么远！
@@ -773,8 +773,8 @@ $PLAYER0,不要试探为恶者所设的后果。我非常珍视您的友谊……
 我国人民很高兴 $CIVNAME1 的部队能够找到自己的方式离开我们的土地……
 在强大 $CIVADJ6 军团到来之前将您的乌合之众从我们的土地上撤走是明智的决定……
 走开,走开！下次您的战争之狗污染我们的土地时,我,$AI4……
-很好————离开。不要以这种方式再次试探 $CIVNAME6 人民的友谊……
-我们将让您的部队和平离开————这次。$PLAYER0,明智之举是不再试探……
+很好——离开。不要以这种方式再次试探 $CIVNAME6 人民的友谊……
+我们将让您的部队和平离开——这次。$PLAYER0,明智之举是不再试探……
 通过迅速转身,$CIVADJ6 万神之父 Kumarbis 的愤怒将……
 感谢您确保您部队的迅速离开,$PLAYER0。我相信这一定是……
 $CIVNAME5 乐于听到您的部队将离开。请不要再擅闯我们的……
@@ -786,13 +786,13 @@ $PLAYER0,您的部队将离开我的主权土地,很好。许多 $CIVADJ2 生命……
 $PLAYER0,他们的离开是好事,因为我们很快就对无礼和幽默感到厌倦……
 $PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现……
 「我感谢您对此事的迅速和纪律严明的关注,$PLAYER0。」
-「我相信您理解 $CIVADJ6 帝国不能容忍如此入侵。巴————我……
+「我相信您理解 $CIVADJ6 帝国不能容忍如此入侵。巴——我……
 「我的将军们恳求我释放强大 $CIVADJ6 军队对抗 $CIVNOUN3。如果您继续……
 我国人民很高兴您 $CIVADJ6 部队将找到自己的方式离开我们的土地。不要……
 在强大 $CIVADJ6 军团到来之前将您的乌合之众从我们的土地上撤走是明智的决定……
 走开,走开！下次您的战争之狗污染我们的山脉时,我,$AI4……
 「很好,那么离开。不要以这种方式再次试探 $CIVNAME6 人民的友谊……
-「我们将让您的部队和平离开————这次。$PLAYER0,明智之举是不再试探……
+「我们将让您的部队和平离开——这次。$PLAYER0,明智之举是不再试探……
 「通过迅速离开,大灵战士美洲豹的愤怒,$CIVADJ6 人民……
 
 
