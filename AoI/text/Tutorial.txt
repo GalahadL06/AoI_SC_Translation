@@ -106,7 +106,7 @@ $LINK<税收=GCON_Commerce>。
 #TUT_STRATEGIC_RESOURCE
 #ADVISOR 内政 happy
 #Text
-^帝国时代中有两种工人单位。第一种是$LINK<土木工程师=PRTO_Civil_Engineer>,由你的$LINK<首都=BLDG_Palace>
+^帝国时代(AoI)中有两种工人单位。第一种是$LINK<土木工程师=PRTO_Civil_Engineer>,由你的$LINK<首都=BLDG_Palace>
 $LINK<自动生产=GCON_Auto-Production>;第二种是$LINK<殖民征召工人=PRTO_Worker>,只能由
 $LINK<殖民国=GCON_Colonial_Powers>建造。
 
@@ -155,7 +155,7 @@ $LINK<殖民国=GCON_Colonial_Powers>建造。
 #TUT_FIRST_MILITARY_UNIT
 #ADVISOR 军事 happy
 #Text
-^{帝国时代中的军事单位:} 请务必深入体会单位谱系的代际传承特征。 每个文明都
+^{帝国时代(AoI)中的军事单位:} 请务必深入体会单位谱系的代际传承特征。 每个文明都
 拥有紧扣 $LINK<１９世纪末２０世纪初的历史现实=GCON_Historical_Realities> 的独特单位谱系。   
 这意味着各文明的实力生来并不均等。 因此, 请参阅 $LINK<文明百科中的国籍页=MENU_Main> 
 以详细了解军事单位清单。 其中包含[所有]文明各类单位的链接列表。
@@ -208,7 +208,7 @@ $LINK<殖民国=GCON_Colonial_Powers>建造。
 #TUT_FIRST_CITY_MANAGEMENT
 #ADVISOR 内政 Happy
 #Text
-{欢迎来到帝国时代豪华版}。您通往$LINK<胜利=GCON_Victory>的主要目标
+{欢迎来到帝国时代豪华版(AoI Deluxe)}。您通往$LINK<胜利=GCON_Victory>的主要目标
 不一定要通过侵略手段。理论上您可以游玩全部５２０回合,不发动一场侵略战争,
 并且仍然获胜。请注意$LINK<文明百科=MENU_Main>,因为它包含了有关
 情景各方面的丰富信息。同时,在{City Screen}中,您可以通过右键单击覆盖区域

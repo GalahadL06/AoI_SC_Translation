@@ -157,9 +157,9 @@ Name                     ← 块标题(译 2-6 字中文)
 
 | 原文 | 译文 | 备注 |
 |---|---|---|
-| `Age of Imperialism` | `帝国时代` | AOI mod 主名 |
-| `Age of Imperialism Deluxe` | `帝国时代豪华版` | AOI Deluxe |
-| `AoI`(独立出现) | `帝国时代` | 文本中作为 mod 名 |
+| `Age of Imperialism` | `帝国时代(AoI)` | AOI mod 主名,保留英文缩写以指明 mod |
+| `Age of Imperialism Deluxe` | `帝国时代豪华版(AoI Deluxe)` | AOI Deluxe |
+| `AoI`(独立出现) | `帝国时代(AoI)` | 文本中作为 mod 名 |
 | `AoI v4.0` | `AoI v4.0` | 版本号保留(玩家识别) |
 | `$AoI` | `$AoI` | 变量保留 |
 | `帝国主义时代`(描述时代背景) | `帝国主义时代` | 不译(如 script.txt L550 描述历史时期) |
