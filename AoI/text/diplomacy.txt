@@ -78,16 +78,18 @@
 「宴前必先饱腹,$PLAYER2。若空腹赴宴,席间无暇发言。」
 「$PLAYER2,吾愿向您提出以下提议,望其能成为我们文化长期关系的种子。」
 「依德鲁伊长老之议,吾向您进以柔言与这笔交易,$PLAYER2。」
-$PLAYER2,请以 $CIVADJ6 人民的名义接受这笔微薄交易,让我们的文明共存。
-很荣幸,$AI4,$CIVNAME5 谦卑地向您提出这笔丰厚交易————只有伟大 $CIVADJ7 的领袖才能办到。
-$PLAYER2,请考虑此诚实提议,它已获伟大的风暴之神 Kumarbis(众神之父)的祝福。
-$PLAYER2,让我们以互赠礼物开始丰硕的关系。请接受此提议————除非您想……
-作为友谊的象征,$PLAYER2,仁慈的 $CIVADJ6 人民愿意以 $GIVE0 交换 $GET1。
-$CIVADJ7 人民喜欢以物易物,$PLAYER2。因此吾提议您给予我们 $GET1。作为回报,吾将……
-「我感到我们都能通过交换贵重货物而更加强大。您愿意帮助您的帝国成长,还是……
-很荣幸,$AI4,$CIVNAME5,提供这笔丰厚交易————只有微不足道的灵魂才会拒绝……
-$PLAYER2,请考虑此正义提议,它已获我的祭司祝福。请考虑给予我们 $GET1。作为交换……
-"It is with great honor that I, $AI4 of the $CIVNAME5, offer you this generous deal – one that only an insignificant person could refuse. Are you that insignificant person?"
+「吾不比您强。若吾做得好,请助吾;若吾做错,请指正吾。吾提议这首次交易象征我们谦逊的风俗与仁慈的意图。」
+「吾威胁着正在形成的权力等级,$PLAYER2。与吾交易就是与危险调情。您不害怕一点小危险,对吧？」
+$PLAYER2,请以简单交易让 $CIVADJ6 人民和我脸上有光,以便我们的文明都能繁荣。
+很荣幸,$AI4,$CIVNAME5 谦卑地向您提出这笔诱人交易————只有贪婪或自私之人才会拒绝。
+$PLAYER2,请考虑此诚实提议,它已获伟大的众神之父风暴之王 Kumarbis 的祝福。请考虑给予我们 $GET1。作为交换我们将与您交易 $GIVE0。
+$PLAYER2,让我们以互赠礼物开始丰硕的关系。请接受此提议————除非您能提出更好的。
+作为友谊的象征,$PLAYER2,仁慈的 $CIVADJ6 人民愿意以 $GIVE0 交换 $GET1。您同意这笔公平交易吗？
+$CIVADJ7 人民喜欢以物易物,$PLAYER2。因此吾提议您给予我们 $GET1。作为回报,吾将确保您收到 $GIVE0。我们能握手成交吗？
+「我感到我们都能通过交换贵重货物而更加强大。您愿意帮助您的帝国成长,还是迈出这走向衰败的第一步？」
+很荣幸,$CIVNAME5 的 $AI4 向您提供这笔丰厚交易————只有微不足道之人才会拒绝。您是那样微不足道的人吗？
+$PLAYER2,请考虑此正义提议,它已获我的祭司祝福。请考虑给予我们 $GET1。作为交换我们将与您交易 $GIVE0。
+
 ; $PLAYER0 = 玩家的名称
 ; $CIVNAME1 = 玩家的文明
 ; $CIVADJ2 = 玩家的人民(形容词)
@@ -97,11 +99,11 @@ $PLAYER2,请考虑此正义提议,它已获我的祭司祝福。请考虑给予我们 $GET1。作为交换……
 ; $CIVNAME6 = AI 的文明
 ; $CIVADJ7 = AI 的人民(形容词)
 ; $CIVADJ8 = AI 的人民(名词)
-; $CIVADJ7 = AI's people (ADJ)
-; $CIVADJ8 = AI's people (NOUN)
 #AIDEMANDTRIBUTE
 #civ 1
 #power 0
+#mood 0
+#random 3
 「Hola,同志！$CIVNAME6 需要您的援助！请给予我们 $GET3,这样我们的友谊才能……
 $PLAYER0,这是交易老兄:$CIVNAME6 比您优越,您最好向我们致敬。给我们……
 $PLAYER0,您那小文明确实不错。若有什么不好的事发生在它身上,将是……
@@ -191,13 +193,14 @@ $PLAYER0,施予有莫大之乐。为让您体验此乐,请给我们 $GET3。
 $PLAYER0,给我们 $GET3,否则我们的军队将给您开个新洞。
 「文明与学术之火需燃料,$PLAYER0。给我们 $GET3,我们将看到它得到很好的利用……
 「是时候提醒您谁为统治者谁为被统治者,$PLAYER0。给我们 $GET3,否则……
-「有些民族最适合战斗,有些适合探索,有些适合创造艺术品……而有些,如 $CIVADJ7……
+「有些民族最适合战斗,有些适合探索,有些适合创造艺术品……而有些,如 $CIVDJ8……
 在我们的土地,温顺者敬重勇者,故您也应敬重吾,$CIVADJ5 的 $AI5……
 再次与太阳神相见不胜荣幸。或许您有什么小东西可赠予吾,伟大的 $CIVADJ5 的 $AI5……
 现在是您向强大的 $CIVADJ6 文明致敬的时候了,请完成此……
 $PLAYER0,赠予我 $GET3,我将向伟大的美洲豹祈祷,让 $CIVADJ2 免受其獠牙之害……
 $PLAYER0,赠予 $CIVADJ6 人民 $GET3,我将阻止我的标枪投掷者释放他们的……
 美洲豹已向我,$AI5,$CIVADJ8 伟大的统治者传话,他坚持现在……
+
 ; $PLAYER0 = 玩家的名称
 ; $AI1 = AI 的名称
 ; $CIVNAME2 = AI 的文明
@@ -301,9 +304,11 @@ $CIVNAME2 人民感谢您。
 您用慷慨的礼物向我的人民致敬,真大方。不会被很快遗忘。
 您的贡品已被接受,您的忠诚已被适当记录。
 您慷慨的贡品深得强大 $CIVADJ3 人民的赞赏。不必要的流血……
-由于您的慷慨,$CIVNAME2 的战士们收起了标枪。
-您的贡品到达是一份受欢迎的礼物,但也是一份失望,因为我的某些战士……
-「我很高兴您遵守了我公正的要求,$PLAYER0。您不住在……也很好。
+"Because of your generosity the warriors of the $CIVNAME2 stay their javelins."
+"The arrival of your tribute was a welcome gift, but also a disappointment, for some of my warriors thirsted for a taste of your people’s blood."
+"I’m glad that you’ve honored my just demand, $PLAYER0.  It is also well that you don’t reside in the land of the $CIVNAME2. Cowards enjoy a short life span here. Come, let me show you my altar of human sacrifice…"
+
+
 ; $PLAYER0 = 玩家的名称
 ; $CIVNAME1 = 玩家的文明
 ; $CIVADJ2 = 玩家的人民(形容词)
@@ -312,11 +317,6 @@ $CIVNAME2 人民感谢您。
 ; $CIVNAME5 = AI 的文明
 ; $CIVADJ6 = AI 的人民(形容词)
 ; $CIVADJ7 = AI 的人民(名词)
-; $CIVNOUN3 = Player's people (NOUN)
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
 「很好。那么我们就让您去思考未来,可能是一个没有 $CIVNAME5 支持的未来……
 您在引诱我们展示优越的军事实力。建议您仔细想想谁……
 我明白了。啊嗯。嗯,如果不是 $CIVNAME5 的政治氛围,我们本会……
