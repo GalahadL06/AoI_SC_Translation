@@ -138,26 +138,26 @@
 「向 $CIVNAME6 呈上这些礼物,我们将容忍您的存在再久一点。」
 「要知道 $CIVNAME6 始终站在 $CIVNAME1 身边,作为智慧之友和强有力的保护者。现在——谈谈我们的酬金……」
 「要知道 $CIVNAME6 对那些对她表现出应有敬意的人永远仁慈。我建议送一份薄礼,比如,$GET3。」
-"A small gift - say, $GET3 - to mighty $AI5 will ensure your puny civilization's survival."
-"I am offering you a one-time only deal, $PLAYER0. Give us what we want and we will not destroy you."
-"Dickneck! Give us tribute or suffer our wrath!"
-"$PLAYER0, the $CIVADJ7 $UNIT4 thirst for your blood. Give us what we want or perish!"
-"Do you choose to cravenly lick our boots and give us what we want, or to stand and fight us in a heroic but doomed last stand?"
-"Your pathetic civilization relies on the Mighty $CIVADJ8 for protection. It is time that you paid us for this valuable service!"
-"Peace with the $CIVADJ8 comes with a price, $PLAYER0. Will you pay?"
-"We are bigger and stronger than you, $PLAYER0. You must give us tribute, or suffer the consequences."
-"You only exist because the $CIVADJ8 allow it. In return we demand tribute."
-"To be honest, raw greed is the only thing stopping us from destroying your puny civilization. Pay us what we want, or perish."
-"You exist because the $CIVADJ8 allow you to exist. Pay us tribute!"
-"$PLAYER0, I hope you appreciate our forbearance in not destroying you. Do you not think it sensible for you to give us something in return?"
-"$PLAYER0, a small gift - say, $GET3 - will ensure your puny civilization's survival."
-"Face the facts, $PLAYER0: $CIVNAME6 is your superior. It's time to pay the piper. Give us $GET3."
-"It is fair that brothers bestow gifts on one another during significant times. Now is such a time for the $CIVADJ8."
-"The journey that I, $AI5, have made to visit you is a great honor to the $CIVNAME2 people. Let us mark the occasion with a gift from you to me."
-"Time is short and so will be the memory of the $CIVNAME1 should you deny me this token of respect."
-"I must insist that you provide me with $GET3 free of charge. This is strictly business, $PLAYER0, nothing personal."
-"$PLAYER0, I require $GET3, with no strings attached! Do not concern yourself with what I might gain from this transaction, but rather, what you stand to lose if you refuse me."
-"$PLAYER0, I get what I want, and today I want $GET3. Perhaps, some day, you will be in a position to make demands from the other savages, but until then, be glad that I have decided to be gentle about this."
+「给强大的 $AI5 送一份小礼物——比如 $GET3——将确保您那卑微文明的存续。」
+「我给您一个仅此一次的交易,$PLAYER0。给我们想要的东西,我们就不毁灭您。」
+「蠢货!向我们进贡,否则承受我们的怒火!」
+「$PLAYER0,$CIVADJ7 的 $UNIT4 渴望您的鲜血。给我们想要的东西,否则灭亡!」
+「您是选择怯懦地舔我们的靴子、交出我们想要的东西,还是选择站起来,与我们打一场英勇却注定覆灭的最后一战?」
+「您那可悲的文明依赖强大的 $CIVADJ8 的保护。是您为这项宝贵服务付费的时候了!」
+「与 $CIVADJ8 的和平是有代价的,$PLAYER0。您愿意支付吗?」
+「我们比您更大更强,$PLAYER0。您必须向我们进贡,否则承受后果。」
+「您之所以还存在,是因为 $CIVADJ8 允许。作为回报,我们要求贡品。」
+「说实话,赤裸裸的贪婪是唯一阻止我们毁灭您那卑微文明的东西。付给我们想要的东西,否则灭亡。」
+「您存在,是因为 $CIVADJ8 允许您存在。向我们进贡!」
+「$PLAYER0,我希望您感激我们没有毁灭您的克制。您不觉得您应该回报我们一些东西吗?」
+「$PLAYER0,一份小礼物——比如 $GET3——将确保您那卑微文明的存续。」
+「面对现实吧,$PLAYER0:$CIVNAME6 是您的上主。到了该付账的时候了。给我们 $GET3。」
+「兄弟在重要的时节互赠礼物,这是公平的。现在正是 $CIVADJ8 的这样一个时节。」
+「我,$AI5,为拜访您而踏上的旅程,是 $CIVNAME2 人民的莫大荣幸。让我们以一份您赠我的礼物纪念这个时刻。」
+「时间紧迫——若您拒绝给我这份敬意的信物,$CIVNAME1 的记忆也将同样短暂。」
+「我必须坚持让您免费提供 $GET3。这纯粹是生意,$PLAYER0,不带个人恩怨。」
+「$PLAYER0,我要求 $GET3,不带任何附加条件!不必在意我能从这笔交易中得到什么,而应想想您若拒绝我会失去什么。」
+「$PLAYER0,我总能得到我想要的,而今天我想要 $GET3。也许有朝一日,您也能有资格向其他野蛮人提要求,但在那之前,庆幸我决定对此温和以待吧。」
 "Hail ye Givers! A guest has come who has need of your fire! What gifts do you set before him?"
 "You could not ask for a better burden than a friend in need, $PLAYER0, and this friend needs, $GET3."
 "Let no man stint he who has suffered greatly and is in need of wealth, $PLAYER0. Kindly gift me, $GET3, and we shall remain friends."
