@@ -2481,102 +2481,102 @@ $PLAYER0,如果与强大的 $CIVNAME5 的和平关系对您有价值……
 #power 0
 #mood 0
 #random 3
-"The $CIVADJ9 greet you, and acknowledge your friendship and support during our war with $CIVNAME3. What do you want?"
-"The $CIVADJ8 people greet you! With your help we will crush our mutual foe, $CIVNAME3, destroy their cities and sow their fields with salt! What can we do for you?"
-"Be quick: our war against $CIVNAME3 continues and we have much to do. What do you want?"
-"Wise and beautiful $AI6 greets you! Our war with $CIVNAME3 continues."
-"Ancient and powerful $CIVNAME7 welcomes you, $PLAYER0! We appreciate your help in our war against $CIVNAME3. How can I help you?"
-"Ah, $PLAYER0, wise and just ruler of $CIVNAME1! I trust the war against our enemy, $CIVNAME3, goes well?"
-"The $CIVADJ8 people greet you, $PLAYER0! We appreciate what small help your tiny civilization can give in our war against $CIVNAME3."
-"Mighty $AI6, all-powerful ruler of $CIVNAME7, salutes you and acknowledges your assistance in the war against $CIVNAME3."
-"$CIVNAME7 welcomes you, $PLAYER0! We appreciate your help in the war against our common enemy, $CIVNAME3. What do you want?"
-"$CIVNAME7 welcomes you, $PLAYER0, brave leader of the $CIVADJ2 people! We gratefully acknowledge your help in our war against $CIVNAME3."
-"On behalf of mighty $CIVNAME7, I, $AI6, thank you for your alliance in the war against $CIVNAME3. How can I assist you?"
-"$AI6 salutes you, $PLAYER0! How can $CIVNAME7 assist you in prosecuting the war against our common foe, $CIVNAME3?"
-"The Mighty $CIVADJ8 people greet you! While we certainly could win the war on our own, we appreciate your help in the war against $CIVNAME3."
-"The Fierce and Valorous $CIVADJ8 people extend their hand to our ally, $CIVNAME1! How can we help you in the war to destroy our mutual foe, $CIVNAME3?"
-"Ah, $PLAYER0! Together we will crush the $CIVADJ4 swine! How can $CIVNAME7 assist you?"
-"Mother $CIVNAME7 greets Brave and Valorous $PLAYER0, Ruler of the $CIVNOUN5! We appreciate your help in our war against $CIVNAME3."
-"$AI6 affectionately greets you, $PLAYER0! How can we assist you in the ongoing war against $CIVNAME3?"
-"Welcome, mighty $PLAYER0! There is still much to be done if we are to win our war against $CIVNAME3."
-"Ancient $CIVNAME7 greets you. Like wheat from a sickle, the $CIVADJ4 people will fall before our blades!"
-"I, $AI6, respectfully greet our brave ally, $PLAYER0, and hope your nation prospers in the war against $CIVNAME3."
-"The $CIVADJ8 people greet you! Like a mighty storm we will rain destruction on our foe, $CIVNAME3."
-"Greetings from $CIVNAME7, $PLAYER0! I surely hate war, but sometimes it is necessary. How goes the fight against our common foe, $CIVNAME3?"
-"How do, $PLAYER0? Could you make it quick? I'm kind of busy running the war against our enemy, $CIVNAME3."
-"Welcome, $PLAYER0! We thank you for your help in our fight with $CIVNAME3. Now what can I do for you?"
-"$CIVNAME7 humbly greets you, and thanks you for your help in our struggle against the hated enemy, $CIVNAME3. How can our worthless civilization be of assistance to Mighty $CIVNAME1?"
-"I welcome you, $PLAYER0. We most humbly appreciate your help in the battle against $CIVNAME3."
-"The $CIVADJ8 people greet you! We appreciate your help in our war against $CIVNAME3. Together we will conquer our foes and gather much treasure!"
-"$CIVNAME7 salutes you! How can we be of assistance to $CIVNAME1 in our holy war against $CIVNAME3?"
-"Ah, $CIVNAME7's noble ally! I am on my way to the front lines, to personally prosecute the war against $CIVNAME3. With the help of the Almighty, we surely cannot fail!"
-"$CIVNAME7 welcomes our valiant ally, $PLAYER0! The war against $CIVNAME3 continues unabated. How can $CIVNAME7 be of assistance to mighty $CIVNAME1?"
-"Greetings from the $CIVADJ8 people. We appreciate your aid in the war against $CIVNAME3."
-"$CIVNAME7 salutes our ally, $PLAYER0! I humbly thank you for your help in the battle against $CIVNAME3. How can we help you?"
-"Ah, $PLAYER0. It is good to see you. The war against our common foe, $CIVNAME3, goes well, I trust? What can I do for you?"
-"Mighty $CIVNAME7 acknowledges your assistance in the struggle against $CIVNAME3, oh puissant $PLAYER0! What do you want?"
-"I, Godlike $AI6, note your arrival, oh $PLAYER0! Tell me, my ally: how goes the war against hated $CIVNAME3?"
-"$AI6 greets you, $PLAYER0, and thanks you for your aid in the war against the minions of $CIVNAME3. But why are you here? Should you not be on the field of battle?"
-"The $CIVADJ8 people greet you! Together we will capture many $CIVADJ4 warriors and sacrifice them to our gods! Won't that be fun?" 
-"$AI6 embraces our friend and ally, $PLAYER0! Together we will make the fields run red with the blood of $CIVNAME3."
-"I, $AI6, Ruler of the $CIVADJ9, welcome my ally, $PLAYER0, Ruler of the inferior but still quite doughty $CIVADJ2 warriors. Let us destroy $CIVNAME3 without delay!"
-"$AI6 of the $CIVADJ9 welcomes you. Let us take to the field together and crush our common foe, $CIVNAME3."
-"Ah, $PLAYER0! $CIVNAME3 still pollutes the world with its foul existence. We must destroy them, and soon!"
-"The $CIVADJ8 people welcome their friend and ally, $CIVNAME1. How can we help you in the war against our common enemy, $CIVNAME3?"
-"The $CIVADJ8 people greet you, brave $PLAYER0! We thank you for your help in the war against $CIVNAME3. How can we help you?"
-"The heavens smile upon our war against fearsome $CIVNAME3, oh mighty $PLAYER0! Let us smoke the pipe of peace and discuss our future battles."
-"$CIVNAME3 grows more insolent each day, mighty ally $PLAYER0! But together we shall teach them proper humility and respect for true warriors!"
-"Greetings, $PLAYER0. I hope you prosper in the war against that tiresome villain, $CIVNAME3? How can $CIVNAME7 be of service?" 
-"Hail, $PLAYER0! We welcome your continuing assistance in the war with $CIVNAME3."
-"The $CIVADJ8 people greet you and acknowledge your help in the war against $CIVNAME3. Can we be of any help?"
-"Ah, our allies against the vile $CIVNAME3 come to call. Tell us of your victories! Share with us your carnage!"
-"Joining the $CIVADJ2 war of extermination against $CIVNAME3 causes us great pleasure. What can $AI6 do for you, brother warrior?"
-"Time is short, $PLAYER0.You assistance has allowed us to pin $CIVNAME3 between our warriors and the afterlife. You desire what?"
-"Greetings, $PLAYER0. Have you had much luck in taking care of our little $CIVADJ4 problem yet?"
-"Hello, $PLAYER0. Is there something more that we can contribute in our war against $CIVNAME3?"
-"$AI6 salutes you, $PLAYER0! I trust that you are inflicting as much pain on the $CIVADJ4 people as possible?"
-"Hail, $PLAYER0! Your efforts in the war against $CIVNAME3 are greatly appreciated. What can I do for you?"
-"Your added might will surely make this war against $CIVNAME3 end quickly, $PLAYER0. What brings you here?"
-"Victory is close at hand thanks to your help, $PLAYER0! Is there something you need?"
-"Greetings, $PLAYER0. I trust that your family is in good health despite this nasty little business with $CIVNAME3?"
-"What is it that I can do for you my brother in arms? You need something to aid your people in this war against the $CIVNAME3 perhaps?"
-"How does our fight against $CIVNAME3 fare, $PLAYER0? Is there something that I can do for you?"
-"What ails you, $PLAYER0? Do you need some assistance with our common foe, $CIVNAME3?"
-"How do you fare in our war against $CIVNAME3, $PLAYER0?"
-"Greetings! Soon we will have crushed $CIVNAME3 into nothing more than a memory, $PLAYER0."
-"Greetings $PLAYER0! May painful doom fall upon our enemies. Is there something that I can do for you?"
-"May doom be wrought unto our common enemies, $PLAYER0! Is there something that I may be able to provide to you to assist your efforts?"
-"Soon this war with will be over, and we will be victorious, $PLAYER0! What is it that you need?"
-"Hail, $PLAYER0! Are you here to discuss details regarding our war with $CIVNAME3?"
-"Hail, $PLAYER0! Are the $CIVADJ4 people mewing like kittens at our doorstep yet?"
-"Well met, $PLAYER0! We will break $CIVNAME3 over our knee! What can I do for you today?"
-"Ah, yes, welcome my most courteous and dutiful friend! What can I do to aid you in our war against $CIVNAME3."
-"What can I do for you my able friend? With your assistance, $CIVNAME3 aggressions will be a thing of the past."
-"$PLAYER0, you travel from afar, united against the tyranny of $CIVNAME3. We will prevail. What can I do for you my friend?"
-"Welcome, $PLAYER0, brother in arms against the wretched $CIVADJ4 people. Share tales of your glorious victories with us and then, perhaps, I might honor a humble request."
-"Come, sit down in the parlor of $AI6, and let us share in stories of our gallant crusade against the vile dogs of $CIVNAME3."
-"Ah, $PLAYER0, noble $AI6 of $CIVNAME7 greets you. Our campaign against $CIVNAME3 continues. Perhaps if the troops of $CIVNAME1 were more plentiful it would be over. Now, just what is it you want?"
-"Greetings, $PLAYER0! Is there some way that the mighty $CIVADJ8 nation can assist you in our common struggle against the evil $CIVADJ4 people?"
-"Ah, $PLAYER0, my brother and close ally. In what way can the $CIVADJ8 people assist the $CIVADJ2 people in our common struggle against the outlaw peoples of $CIVNAME3?"
-"$PLAYER0, so good to see you again! We appreciate your assistance in our rightful struggle against evil $CIVNAME3. Tell me, in what way may I be of assistance?"
-"It is an honor to see you again, $PLAYER0. To what do I owe this pleasure?"
-"Greetings $PLAYER0. Our coalition to destroy the warmongers of $CIVNAME3 is still strong, I trust. What can the great people of $CIVNAME7 do for you today?"
-"Ah, $PLAYER0, a pleasure to see you again! Our common cause against the aggressive warmongers of $CIVNAME3 is just and good. Have you come to inform me of another great $CIVADJ2 victory?"
-"$CIVNAME7 cordially extends its greetings to you, $PLAYER0. Our glorious campaign against treacherous $CIVNAME3 continues unabated. What brings you here today?"
-"My dear friend, $PLAYER0. Good to see you again. From all reports, our war against the hated rogues of $CIVNAME3 goes well. But why are you here, and not in the field directing your victorious armies?"
-"It is good that the valorous troops of $CIVNAME1 and $CIVNAME7 fight shoulder to shoulder against evil $CIVNAME3. By all reports, things are going well. Is there some assistance you now require, $PLAYER0?" 
-"Hail noble $PLAYER0, leader of the mighty nation of $CIVNAME1. How can I be of assistance?”
-"Ah, $PLAYER0. Wonderful to see you again! Come, let us stroll through my gardens and discuss plans for our next campaign against loathsome $CIVNAME3, our common enemy.”
-"Ah, $PLAYER0, my brave ally and noble leader of $CIVNAME1. Tell me the name of the next $CIVADJ4 city that the just hand of wrath should visit.”
-“How goes the war against $CIVNAME3, $PLAYER0?”
-“It is good that you have come to talk with me, $PLAYER0.  Until the demise of our mutual enemy, $CIVNAME3, we will have much to discuss.”
-“Stamping out the armies of $CIVNAME3 is much like rooting out cockroaches from the kitchen, but together we will manage it.”
-"Welcome, $PLAYER0, brother in arms against the wretched $CIVADJ4 people. Share tales of your glorious victories with us and then, perhaps, I might honor a humble request. But make it a good tale, lest my mind grows weary of it, and then, pray that the earth does not shake in my wake."
-"Come, sit down in my tambo, and let us share in stories of our gallant adventures against the vile dogs of $CIVNAME3."
-"Ah, $PLAYER0, Earth Shaker $AI6 of the $CIVNAME7 greets you. Our campaign against $CIVNAME3 continues. Perhaps if the troops of $CIVNAME1 were more plentiful it would be over. Now, just what is it you want? And make it snappy; the wind blows cold across the Andes and the warm hearth of my tambo calls."
-"Greetings, $PLAYER0!  Is there some way that the mighty $CIVADJ8 nation can assist you in our common struggle against the evil $CIVADJ4 people?"
-"Ah, $PLAYER0, my brother and close ally.  In what way can the $CIVADJ8 people assist the $CIVADJ2 people in our common struggle against the outlaw peoples of $CIVNAME3?"
-"$PLAYER0, so good to see you again!  We appreciate your assistance in our rightful struggle against evil $CIVNAME3.  Tell me, in what way may I be of assistance?"
+$CIVADJ9 人民向您致意,并感谢您在战争期间对我们的友谊与支持!
+$CIVADJ8 人民向您致意!有您的帮助,我们将碾碎我们共同的敌人 $CIVNAME3!
+快点:我们反抗 $CIVNAME3 的战争在继续,我们有很多事要做。您有何贵干?
+睿智而美丽的 $AI6 向您致意!我们与 $CIVNAME3 的战争在继续。
+古老而强大的 $CIVNAME7 欢迎您,$PLAYER0!我们感谢您帮助反抗我们的共同敌人……
+啊,$PLAYER0,$CIVNAME1 睿智而公正的统治者!我相信反抗我们敌人的战争进展顺利……
+$CIVADJ8 人民向您致意,$PLAYER0!我们感谢您那微不足道的……小帮助!
+强大的 $AI6,$CIVNAME7 全能的统治者,向您致敬并感谢您在这场圣战中的协助!
+$CIVNAME7 欢迎您,$PLAYER0!我们感谢您帮助反抗我们的共同敌人 $CIVNAME3!
+$CIVNAME7 欢迎您,$PLAYER0,$CIVADJ2 人民的勇敢领袖!我们感谢……
+我,$AI6,代表强大的 $CIVNAME7,感谢您在这场反抗 $CIVNAME3 的战争中结盟!
+$AI6 向您致敬,$PLAYER0!$CIVNAME7 能如何协助您推进这场战争?
+强大的 $CIVADJ8 人民向您致意!虽然我们当然能独自赢得这场战争,但……
+凶猛而英勇的 $CIVADJ8 人民向他们的盟友 $CIVNAME1 伸出援手!
+啊,$PLAYER0!我们将一起碾碎 $CIVADJ4 的猪猡!$CIVNAME7 能如何协助?
+$CIVNAME7 母亲问候勇敢而英勇的 $PLAYER0,$CIVNOUN5 的统治者!我们……
+$AI6 亲切地向您致意,$PLAYER0!在这场持续的战争中,我们能如何协助您?
+欢迎,强大的 $PLAYER0!若要赢得我们的战争,还有很多事要做!
+古老的 $CIVNAME7 向您致意。如镰刀下的麦穗,$CIVADJ4 人民将……
+我,$AI6,恭敬地问候我们勇敢的盟友 $PLAYER0,并祝愿贵国繁荣……
+$CIVADJ8 人民向您致意!如猛烈的风暴,我们将向我们的敌人倾泻毁灭!
+来自 $CIVNAME7 的问候,$PLAYER0!我确实讨厌战争,但有时战争是必要的。
+您好,$PLAYER0?能快点吗?我正忙于指挥反抗 $CIVNAME3 的战争。
+欢迎,$PLAYER0!我们感谢您帮助我们反抗 $CIVNAME3 的战斗。现在……
+$CIVNAME7 谦卑地向您致意,并感谢您帮助我们反抗 $CIVNAME3 的斗争!
+$PLAYER0,我欢迎您。我们最谦卑地感激您帮助我们反抗 $CIVNAME3 的战斗!
+$CIVADJ8 人民向您致意!我们感谢您帮助我们反抗 $CIVNAME3 的战争!
+$CIVNAME7 向您致敬!$CIVNAME7 如何在圣战中协助 $CIVNAME1?
+啊,$CIVNAME7 的高贵盟友!我正亲赴前线,亲自监督……
+$CIVNAME7 欢迎我们勇敢的盟友 $PLAYER0!反抗 $CIVNAME3 的战争……
+$CIVADJ8 人民的问候。我们感谢您援助反抗 $CIVNAME3 的战争!
+$CIVNAME7 向我们的盟友 $PLAYER0 致敬!我谦卑地感谢您帮助……
+啊,$PLAYER0。见到您真好。我们反抗共同敌人 $CIVNAME3 的战争……
+强大的 $CIVNAME7 承认您在反抗 $CIVNAME3 的斗争中的协助!
+我,神一般的 $AI6,注意到您的到来,$PLAYER0!告诉我,我的盟友:战况如何?
+$AI6 向您致意,$PLAYER0,并感谢您在反抗 $CIVNAME3 的战争中的援助!
+$CIVADJ8 人民向您致意!我们将一起捕获许多 $CIVADJ4 战士……
+$AI6 拥抱我们的朋友和盟友,$PLAYER0!我们将一起让战场……
+我,$CIVADJ9 的统治者 $AI6,欢迎我的盟友 $PLAYER0,$CIVADJ 人民的统治者!
+$CIVADJ9 的 $AI6 欢迎您。让我们一同奔赴战场,碾碎……
+啊,$PLAYER0!$CIVNAME3 仍以其邪恶的存在玷污世界。我们必须……
+$CIVADJ8 人民欢迎他们的朋友和盟友 $CIVNAME1。我们能如何帮助您?
+$CIVADJ8 人民向您致意,勇敢的 $PLAYER0!我们感谢您在此战中的帮助!
+上天对反抗可怕 $CIVNAME3 的战争微笑,伟大的 $PLAYER0!……
+$CIVNAME3 日益傲慢,伟大的盟友 $PLAYER0!但我们一起……
+致敬,$PLAYER0。我希望您在反抗那可恨的……的战争中昌盛。
+致敬,$PLAYER0!我们欢迎您继续协助反抗 $CIVNAME3 的战争!
+$CIVADJ8 人民向您致意,并承认您帮助反抗 $CIVNAME3 的战争!
+啊,反抗邪恶 $CIVNAME3 的盟友来访。告诉我们您的胜利!
+加入反抗 $CIVNAME3 的 $CIVADJ2 灭绝战争令我们……
+时间紧迫,$PLAYER0。您的援助使我们能夹击 $CIVNAME3!
+致敬,$PLAYER0。在对付我们那小小的 $CIVADJ4……方面您运气如何?
+您好,$PLAYER0。在反抗 $CIVNAME3 的战争中,还有什么我们能贡献的?
+$AI6 向您致敬,$PLAYER0!我相信您正在对我们的共同敌人施加痛苦……
+致敬,$PLAYER0!您在反抗 $CIVNAME3 的战争中的努力深获感激!
+您那增添的力量必将使反抗 $CIVNAME3 的战争迅速结束,$PLAYER0!
+胜利就近在眼前,多亏了您的帮助,$PLAYER0!有什么……
+致敬,$PLAYER0。我相信您的家人在这动荡时期身体安康。
+我能为我的战友做些什么?您需要点什么来协助我们的共同事业?
+$PLAYER0,我们反抗 $CIVNAME3 的战况如何?有什么我能……
+$PLAYER0,您有何烦恼?您需要我们对共同敌人 $CIVNAME3 的协助吗?
+$PLAYER0,您在反抗 $CIVNAME3 的战争中进展如何?
+致敬!很快我们会把 $CIVNAME3 碾成只剩记忆……
+致敬 $PLAYER0!愿痛苦的厄运降临我们的敌人。有……
+愿厄运降临我们共同的敌人,$PLAYER0!有什么……
+这场战争很快将结束,我们将胜利,$PLAYER0!怎么回事?
+致敬,$PLAYER0!您是来讨论关于反抗 $CIVNAME3 的战争的细节吗?
+致敬,$PLAYER0!$CIVADJ4 人民是否在我们门口像小猫一样喵喵叫?
+遇见您真好,$PLAYER0!我们要把 $CIVNAME3 折在膝上!我能为您做什么?
+啊,是的,欢迎我最礼貌而尽职的朋友!我能为您做什么来协助您?
+我的能干朋友,有什么我能为您做的?有您的协助,$CIVNAME3 的侵略……
+$PLAYER0,您远道而来,联合反抗 $CIVNAME3 的暴政。我们将……
+欢迎,$PLAYER0,反抗卑鄙 $CIVADJ4 人民的战友。请告诉我您……
+来,$AI6,请坐在客厅,让我们分享我们英勇冒险的故事!
+啊,$PLAYER0,$CIVNAME7 的高贵 $AI6 向您致意。我们反抗 $CIVNAME3 的战役……
+致敬,$PLAYER0!强大的 $CIVADJ8 国家能以某种方式协助……
+啊,$PLAYER0,我的兄弟和亲密盟友。$CIVADJ8 人民能以何种方式……
+$PLAYER0,再次见到您真好!我们感谢您在我们正当……中的协助!
+再次见到您是我的荣幸,$PLAYER0。承蒙您来访,我有什么荣幸?
+致敬 $PLAYER0。我们摧毁 $CIVNAME3 好战分子的联盟仍然……
+啊,$PLAYER0,再次见到您真是愉快!我们反抗侵略者的共同事业……
+$CIVNAME7 礼貌地向您致意,$PLAYER0。我们光荣的战役……
+亲爱的朋友 $PLAYER0。再次见到您真好。从所有报道来看,我们反抗 $CIVNAME3 的战争……
+$CIVNAME1 和 $CIVNAME7 的英勇部队并肩作战,这很好……
+致敬,高贵的 $PLAYER0,强大 $CIVNAME1 的领袖。我能为您效劳?
+啊,$PLAYER0。再次见到您真好!来,让我们在我的花园中漫步……
+啊,$PLAYER0,我勇敢的盟友和 $CIVNAME1 的高贵领袖。告诉我……
+「反抗 $CIVNAME3 的战争进展如何,$PLAYER0?」
+「您来与我谈话真是很好,$PLAYER0。直到我们共同敌人的灭亡……」
+「歼灭 $CIVNAME3 的军队就像从我的城堡里清除蟑螂一样……」
+欢迎,$PLAYER0,反抗卑鄙 $CIVADJ4 人民的战友。请告诉我您最近的战况。
+来,在我小屋坐下,让我们分享我们英勇冒险的故事!
+啊,$PLAYER0,$CIVNAME7 的 $AI6 大地震撼者向您致意。我们反抗 $CIVNAME3 的战役……
+致敬,$PLAYER0!强大的 $CIVADJ8 国家能以某种方式协助……
+啊,$PLAYER0,我的兄弟和亲密盟友。$CIVADJ8 人民能以何种方式……
+$PLAYER0,再次见到您真好!我们感谢您在我们正当……中的协助!
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
