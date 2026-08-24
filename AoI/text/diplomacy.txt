@@ -4160,24 +4160,24 @@ $PLAYER0,如果您以为您能欺凌强大的……,您大错特错了。
 #power 0
 #mood 1
 #random 6
-"I'm afraid I cannot do that, $PLAYER0. Your regrettable treatment of us in the past makes that impossible."
-"Unfortunately, I must decline. Previous agreements we had with you did not work out very well for the $CIVADJ4 people."
-"My deep regrets, but I must refuse. $CIVNAME1 has broken deals with us in the past, remember?"
-"The $CIVADJ4 people still remember the outcome of other agreements with $CIVNAME1, and they will not allow me to enter into another one at this time."
-"I am sorry to say that that is impossible. Previous deals did not work out so well for $CIVNAME3, as you may recall."
-"That is impossible, I'm afraid. My people remember too well the deals you have broken with us in the past."
-"You have broken deals with us in the past. We will not risk another such insult."
-"No. $CIVNAME3 did not fare very well in our dealings with you in the past, $PLAYER0, and we have no desire to recreate that experience."
-"That will not happen, $PLAYER0. You have broken deals with us in the past, and the $CIVADJ4 people have long memories.'"
-"After what you have done to us in the past? I think not!"
-"$PLAYER0, you must have an especially low opinion of my intelligence. I remember very well how you cheated us in the past."
-"$CIVNAME3 will not enter into a deal with you, $PLAYER0. You have cheated us in the past and we cannot trust you at all."
-"You have broken deals with us in the past. We aren't going to fall for your shenanigans again."
-"We have not forgotten your treatment of us in the past. The $CIVNOUN6 have long memories, $PLAYER0!"
-"You expect us to fall for your lies again? You are stupider than I thought!"
-"Fool me once, shame on you. Fool me twice, shame on me. Forget it!"
-"Hah! After you have broken so many deals with $CIVNAME3 in the past? You arrogant toad!"
-"$CIVNAME3 declines $CIVNAME1's offer. We are not foolish enough to let you take advantage of us again, $PLAYER0!"
+$PLAYER0,恐怕我做不到。您过去对我们令人遗憾的对待……
+遗憾的是,我必须拒绝。我们与您之前的协议进行得不……
+深表遗憾,但我必须拒绝。$CIVNAME1 过去曾与我们打破协议……
+$CIVADJ4 人民仍记得与 $CIVNAME1 之前协议的结果。
+抱歉,这不可能。之前的交易进行得不太好……
+恐怕这不可能。我的人民太清楚地记得您与我们之前……
+您过去曾与我们打破协议。我们不会冒再次受辱之险。
+不。$CIVNAME3 与您过去的交往进行得不太好,$PLAYER0。
+$PLAYER0,这不会发生。您过去曾与我们打破协议,而且……
+在您过去对我们所做的之后?我想不会!
+$PLAYER0,您一定非常瞧不起我的智慧。我记得您……
+$CIVNAME3 不会与您达成交易,$PLAYER0。您过去欺骗过我们……
+您过去曾与我们打破协议。我们不会上您那花言巧语的当。
+我们没忘记您过去对我们的对待。$CIVNOUN6 一直……
+您期待我们再次上您谎言的当?您比我想象的更蠢!
+骗我一次,您可耻。骗我两次,我可耻。算了吧!
+哈!在您过去与 $CIVNAME3 打破那么多协议之后?您……
+$CIVNAME3 拒绝 $CIVNAME1 的提议。我们没蠢到让您……
 
 ; Discovered that you have broken a deal with someone else and doesn't trust you.
 ; $PLAYER0 = player's name
@@ -4192,24 +4192,24 @@ $PLAYER0,如果您以为您能欺凌强大的……,您大错特错了。
 #power 0
 #mood 1
 #random 6
-"I deeply regret that we cannot do that, $PLAYER0. $CIVNAME5 has informed me that you have broken deals with them in the past."
-"My spies have informed me of your treatment of $CIVNAME5, $PLAYER0. $CIVNAME3 cannot afford to risk the same outcome. I am sorry."
-"I must decline, $PLAYER0. I have heard of your dealings with $CIVNAME5. Now let us speak of other things, shall we?"
-"Unfortunately, rumors of $CIVNAME1's dealings with $CIVNAME5 have reached my people's ears, and they will not allow me to make such an arrangement with you."
-"Regretfully, I must refuse. Your broken deals with $CIVNAME5 make it impossible for $CIVNAME3 to come to such an arrangement with you at this time."
-"The $CIVADJ2 people have a reputation for breaking deals, I'm afraid. After what happened to $CIVNAME5, I cannot make any such agreement with you."
-"$CIVNAME5 tells me that you have broken deals in the past. We aren't going to let you do that to us."
-"Your reputation precedes you, $PLAYER0. You have broken deals with $CIVNAME5, and we shall not risk the same shabby treatment."
-"Certainly not. $CIVNAME5 has told us of your perfidy."
-"And what is to stop you from doing the same to $CIVNAME3 as you have done to $CIVNAME5?"
-"Not after the way you treated $CIVNAME5, $PLAYER0."
-"No. We know that you have broken deals with $CIVNAME5 and we will not let you do the same to us."
-"Forget it! Your treatment of $CIVNAME5 is infamous. You won't make a fool of $CIVNAME3 as well!"
-"Make a deal with you after what you did to $CIVNAME5? The $CIVADJ4 people would hang me as an idiot, and I wouldn't blame them!"
-"The $CIVNOUN6 are not total idiots, $PLAYER0. We have heard what you did to $CIVNAME5 and we want no part of you."
-"You are a liar and a cheat, $PLAYER0! I know you have broken deals with $CIVNAME5, and I won't let you do the same to $CIVNAME3!"
-"You arrogant whelp! You think you can betray us the same way you did to $CIVNAME5? That ain't gonna happen!"
-"Make a deal with you? Hah! We know that you have hosed over $CIVNAME5, $PLAYER0. $CIVNAME3 is not so easily cheated."
+$PLAYER0,我深感遗憾,我们不能那样。$CIVNAME5 已告知我……
+$PLAYER0,我的间谍已告知我您对 $CIVNAME5 的对待。$CIVNAME3 不能……
+$PLAYER0,我必须拒绝。我听说过您与 $CIVNAME5 的交往。现在……
+遗憾的是,$CIVNAME1 与 $CIVNAME5 交往的流言已传到我国……
+遗憾地,我必须拒绝。您与 $CIVNAME5 打破的协议使这……
+$CIVADJ2 人民恐怕有打破协议的名声。在您对 $CIVNAME5 所……
+$CIVNAME5 告诉我们您过去曾打破协议。我们不会让……
+$PLAYER0,您的名声先于您。您与 $CIVNAME5 打破了协议,而且……
+当然不行。$CIVNAME5 已告诉我们您的背信。
+有什么能阻止您对我做与您对 $CIVNAME5 所做的相同的事……
+$PLAYER0,在您对 $CIVNAME5 的对待之后不行。
+不。我们知道您与 $CIVNAME5 打破了协议,我们不会让您……
+算了吧!您对 $CIVNAME5 的对待臭名昭著。您不会让 $CIVNAME3……
+在对 $CIVNAME5 所做之后还与您达成交易?$CIVADJ4 人民会……
+$PLAYER0,$CIVNOUN6 不是彻底的白痴。我们听说过您对 $CIVNAME5 所……
+$PLAYER0,您是个骗子和小偷!我知道您与 $CIVNAME5 打破过协议……
+您这傲慢的小崽子!您以为您能用您对 $CIVNAME5 同样的方式……
+与您达成交易?哈!我们知道您耍了 $CIVNAME5,$PLAYER0!
 
 ; User asking for right of passage treaty after violating right of pass in previous
 ; $PLAYER0 = player's name
@@ -4224,24 +4224,24 @@ $PLAYER0,如果您以为您能欺凌强大的……,您大错特错了。
 #power 0
 #mood 1
 #random 6
-"Uh, well, the last time we had a right of passage treaty with $CIVNAME1, you sort of attacked us, didn't you?"
-"I don't think we can do that, $PLAYER0. The $CIVNOUN6 remember what $CIVNAME1 did to us when we had a right of passage treaty with you before..."
-"$CIVNAME3 cannot do that, $PLAYER0. After all, you DID sneak-attack us when we had such a treaty before."
-"My apologies to the $CIVADJ2 people, but $CIVNAME3 has bitter memories of your betrayal of us in the past."
-"I regret that we can't accommodate you. $CIVNAME3 remembers how you sneak-attacked us during a previous treaty."
-"I'm afraid not, $PLAYER0. After all, you DID attack us during a previous right of passage agreement..."
-"Remember what you did to us when we had a right of passage agreement with you before? Well, WE certainly do!"
-"Not a chance. You betrayed $CIVNAME3 the last time we had a right of passage agreement, and we won't get fooled again."
-"Do the $CIVADJ2 people take us for simpletons? You betrayed us before; you won't get another chance!"
-"Excuse me while I laugh. You hosed us once with a right of passage agreement, and now you want us to let you do it again? I have two words for you: get stuffed."
-"Go soak your head. We won't let you use a right of passage agreement to sneak-attack us again!"
-"We're not stupid, $PLAYER0! You sneak-attacked us before, remember? We have no desire at all to recreate the experience!"
-"WHAT? After what you did to us when we had such an agreement before? Liars and cheats are not welcome in $CIVNAME3, $PLAYER0. Find a way around us or don't go."
-"So you can sneak-attack us again, like you did before? If you want to enter our soil, you'll have to pay for it. In blood!"
-"We will not let you sneak-attack us again, $PLAYER0!"
-"If any of your troops set foot on $CIVADJ3 soil we will kill them. We remember what you did to us the last time we had this treaty, $PLAYER0!"
-"You self-delusional egomaniac! You sneak-attacked us when we had such an agreement before, and now you expect us to sign another one? Forget it!"
-"Do you believe that I do not remember what you did to us when we had such an agreement before? I won't let you betray us again!"
+呃,好吧,上次我们与 $CIVNAME1 有过境条约时,您……
+$PLAYER0,我想我们不能那样。$CIVNOUN6 还记得 $CIVNAME1 曾……
+$PLAYER0,$CIVNAME3 做不到。毕竟,我们有过境协议时您……
+我向 $CIVADJ2 人民致歉,但 $CIVNAME3 对您……的痛苦记忆挥之不去。
+遗憾地我们无法配合您。$CIVNAME3 还记得您在我们有过境……时偷袭我们。
+$PLAYER0,恐怕不行。毕竟,我们有过境协议时您确实攻击过我们。
+记得上次我们与您有过境协议时您对我们做了什么吗?……
+没门。上次我们有过境协议时您背叛了 $CIVNAME3。
+$CIVADJ2 人民把我们当傻瓜了吗?您以前背叛过我们;您不会……
+请容我先笑一下。您以前曾用一份过境协议耍过我们,而……
+去泡您的脑袋。我们不会让您用一份过境协议来偷袭……
+$PLAYER0,我们不傻!您以前偷袭过我们,记得吗?我们……
+什么?在以前我们有过此类协议时您对我们所做的之后?骗子和……
+所以您可以像以前那样再次偷袭我们?如果您想进入我们的……
+$PLAYER0,我们不会让您再次偷袭我们!
+如果您的任何部队踏上 $CIVADJ3 土地,我们将杀了他们。我们记得……
+您这自欺的狂人!在我们有过此类协议时您偷袭了我们。
+您以为我不记得我们有过此类协议时您对我们做了什么吗?
 
 ; AI knows that user has violated right of passage agreement with someone else.
 ; $PLAYER0 = player's name
