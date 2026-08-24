@@ -4255,24 +4255,24 @@ $PLAYER0,我们不会让您再次偷袭我们!
 #power 0
 #mood 1
 #random 6
-"I must politely decline, $PLAYER0. You failed to honor your agreement with $CIVNAME5, and we cannot risk such a betrayal."
-"That is impossible, I fear. We know that you sneak-attacked $CIVNAME5 while they had such a treaty with you, and $CIVNAME3 can ill-afford similar treatment."
-"Uh, well, see, there's a rumor going around that you attacked $CIVNAME5 while crossing their country under the protection of this treaty, and as much as we like $CIVNAME1, we can't risk it. No offense."
-"$CIVNAME5 has told us that you treated them very badly indeed when they made this treaty with you; we do not want to get the same treatment. I'm sorry."
-"I cannot do this, $PLAYER0. We know of your ill-advised sneak-attack against $CIVNAME5 under the protection of this treaty."
-"Unfortunately, you rendered such an agreement impossible when you broke your treaty with $CIVNAME5."
-"You sneak-attacked $CIVNAME5 while under the protection of this treaty, $PLAYER0. I can't possibly trust you."
-"You broke a similar treaty with $CIVNAME5, $PLAYER0. Why would anyone in their right mind believe that you wouldn't do it again?"
-"I'd rather eat a bug. Your shabby sneak-attack against $CIVNAME5 is well-known."
-"Keep your dirty, thieving troops off of our land. We know of your treatment of $CIVNAME5."
-"Do you take us for cretins? $CIVNAME5 has told us of your perfidy, $PLAYER0."
-"Can't do it. We know what you did to $CIVNAME5, and the $CIVADJ4 people don't want your troops anywhere near them."
-"Your troops are not welcome in $CIVNAME3. Your infamous sneak-attack against $CIVNAME5 is known to us!"
-"An agreement with you is not worth the paper it is written upon, $PLAYER0. The whole world knows of your betrayal of $CIVNAME5!"
-"Make a right of passage agreement with a treaty-breaker like you? We know about $CIVNAME5, $PLAYER0. Go peddle your lies elsewhere."
-"Yeah, sure. And perhaps we should give you the keys to our armory while we're at it. We know what happens to people who sign diplomatic agreements with you - remember $CIVNAME5?"
-"The arrogance of the $CIVADJ2 people! You attack $CIVNAME5 under the protection of this treaty, and then you expect US to sign one with you as well? I'll see you dead first!"
-"You DARE to come before me with this, this utter nonsense? We know full well about your treacherous attack against $CIVNAME5 when they had such an agreement with you! $CIVNAME3 does not treat with liars and cheats!"
+$PLAYER0,我必须礼貌地拒绝。您未能遵守与 $CIV……的协议。
+恐怕这不可能。我们知道您曾在有过境协议时偷袭……
+呃,好吧,您看,有个流言正在流传,说您在有过境……时攻击了……
+$CIVNAME5 告诉我们,当他们与您有过境协议时,您确实对待他们……
+$PLAYER0,我无法做到。我们知道您对 $CIVNAME5 的不明智偷袭……
+遗憾的是,当您打破了与 $CIVNAME5 的协议时,您已使这样的协议……
+$PLAYER0,您在 $CIVNAME5 享有此协议保护时偷袭了他们。
+$PLAYER0,您与 $CIVNAME5 打破了类似的协议。哪个头脑正常的人会……
+我宁吃虫子。您对 $CIVNAME5 令人不齿的偷袭广为人知。
+让您那些肮脏、偷窃的部队远离我们的土地。我们知道您对 $CIVNAME5 的……
+$PLAYER0,您把我们当傻瓜?$CIVNAME5 已告诉我们您的背信。
+做不到。我们知道您对 $CIVNAME5 所做的一切,$CIVADJ4 人民不想……
+$PLAYER0,您的部队不受 $CIVNAME3 欢迎。您对 $CIVNAME5 臭名昭著的……
+$PLAYER0,与您达成的协议连写它的纸都不值。
+与您这样一个条约破坏者达成过境协议?我们知道……
+是啊,当然。也许我们应该把武器库的钥匙给您,既然我们已经……
+$CIVADJ2 人民的傲慢!您在 $CIVNAME5 享有保护时攻击他们。
+您竟敢带着这,这彻头彻尾的废话来我面前?我们完全知道……
 
 ; User signed mil alliance/mut prot pact with this ai, then betrayed em and is asking for another.
 ; $PLAYER0 = player's name
@@ -4287,24 +4287,24 @@ $PLAYER0,我们不会让您再次偷袭我们!
 #power 0
 #mood 1
 #random 6
-"You have failed to fully honor diplomatic agreements with us in the past and we must therefore politely decline."
-"I'm afraid that $CIVNAME3 cannot sign such an agreement with you, $PLAYER0. We feel that you did not fully live up to your treaty obligations in the past."
-"Please convey my regrets to the $CIVADJ2 citizens, $PLAYER0. $CIVNAME3 is not quite happy with the outcome of previous treaties with you, and we must decline."
-"Previous treaties made with $CIVNAME1 have not worked out so well for $CIVNAME3, $PLAYER0. We regretfully decline."
-"Later, perhaps - after the $CIVNOUN6 have had enough time to forget how you have ill-used them in the past."
-"We are not interested, $PLAYER0. We feel that you did not fully live up to your treaties with us in the past."
-"Not a chance. $CIVNAME1 has broken agreements with $CIVNAME3 before, and we are not eager to repeat the experience."
-"Make another deal with you? Hah! Not a chance."
-"You've got a nerve, $PLAYER0. You didn't keep your previous treaties with $CIVNAME3; why would I trust you again?"
-"Have you forgotten your shabby treatment of us in the past? I haven't!"
-"The $CIVADJ4 people would never countenance such a deal with you, $PLAYER0. They too well remember your treachery in the past."
-"$CIVNAME1 has betrayed us before, $PLAYER0. We neither forgive nor forget."
-"Go jump in a volcano. You have hosed us before - we're not going to let you do it again!"
-"Deal with YOU? You've already stabbed $CIVNAME3 in the back once - do you REALLY expect us to give you another chance?"
-"$CIVNAME3 will not deal with a liar and a treaty-breaker, $PLAYER0. Go now before I create a diplomatic incident on your head with this large rock!"
-"You have betrayed us before, and we will not deal with you!"
-"You are a treacherous, scheming worm, and $CIVNAME3 will not let you betray us again!"
-"After you failed to live up to our previous agreements? Forget it!"
+您过去未能完全遵守与我们达成的外交协议,我们……
+$PLAYER0,恐怕 $CIVNAME3 不能与您签署这样的协议。我们……
+$PLAYER0,请代我向 $CIVADJ2 公民致歉。$CIVNAME3 不……
+与 $CIVNAME1 之前的协议对 $CIVNAME3 进行得不太好……
+以后吧,也许——在 $CIVNOUN6 有足够时间忘记您曾如何……
+$PLAYER0,我们不感兴趣。我们觉得您没完全信守……
+没门。$CIVNAME1 过去曾与 $CIVNAME3 打破协议,我们……
+再与您做一笔交易?哈!没门。
+$PLAYER0,您好大的胆子。您没遵守您与 $CIVNAME3 之前……
+您忘了您过去对我们那可鄙的对待了吗?我可没忘!
+$CIVADJ4 人民绝不会容忍与您这样的交易,$PLAYER0。
+$PLAYER0,$CIVNAME1 过去背叛过我们。我们既不原谅也不忘记。
+去跳进火山。您过去耍过我们——我们不会让您再……
+与您打交道?您已经背刺过 $CIVNAME3 一次——您真以为……
+$PLAYER0,$CIVNAME3 不会与骗子与条约破坏者打交道。在我……之前走开。
+您过去背叛过我们,我们不会与您打交道!
+您是个背信弃义的阴险蠕虫,$CIVNAME3 不会让您再背叛……
+在您未能信守我们之前的协议之后?算了吧!
 
 ; AI heard that user broke alliance/prot pact in past.
 ; $PLAYER0 = player's name
@@ -4318,24 +4318,24 @@ $PLAYER0,我们不会让您再次偷袭我们!
 #power 0
 #mood 1
 #random 6
-"$CIVNAME5 informed us that you did not live up to your treaty obligations with them. I'm sorry, but we must refuse."
-"Despite our friendship with $CIVNAME1, we must decline. We understand that you did not live up to your treaty obligations with $CIVNAME5, and we can't risk the same treatment."
-"The $CIVADJ4 people must regretfully refuse. Your reputation for keeping treaties is not exemplary, $PLAYER0. I speak of course of the unfortunate incident with $CIVNAME5..."
-"We cannot fully trust $CIVNAME1 - $CIVNAME5 has informed us of your betrayal. I'm sorry."
-"Unfortunately, $CIVNAME1 has a poor reputation when it comes to keeping treaties - remember $CIVNAME5? I must refuse."
-"This cannot happen. I know of your treatment of $CIVNAME5, and I cannot risk the same thing happening to $CIVNAME3."
-"After the way you betrayed $CIVNAME5? I think not."
-"We have heard of your shabby treatment of $CIVNAME5, $PLAYER0, and $CIVNAME3 will have nothing to do with you."
-"$CIVNAME5 tells us that a treaty with you is not worth the paper it is written upon, $PLAYER0. We decline."
-"Word of your betrayal of $CIVNAME5 has reached us, $PLAYER0. I would be foolish indeed to expect you to keep your word with $CIVNAME3, wouldn't I?"
-"$CIVNAME3 declines. We cannot be sure that you will live up to your treaty obligations now any better than you did with $CIVNAME5."
-"The $CIVADJ4 people refuse. You are known as a liar and a treaty-breaker, and we'll not deal with you."
-"Go jump in a quicksand patch. You betrayed $CIVNAME5 and you'll betray us."
-"Deal with you? We know that you betrayed $CIVNAME5, $PLAYER0! We don't like treaty-breakers around here. Go find someone else to lie to!"
-"You must be kidding! You hosed $CIVNAME5 and now you want to hose $CIVNAME3. You're either incredibly arrogant or incredibly stupid. Which is it?"
-"After the way you betrayed $CIVNAME5? $CIVNAME3 politely declines your lying, cheating, backstabbing offer. Have a nice day - elsewhere, preferably."
-"$PLAYER0, we know you for the lying, cheating, treacherous backstabber you are. After what you did to $CIVNAME5 I'd sooner make a treaty with the devil himself."
-"We are well-aware of your betrayal of $CIVNAME5, $PLAYER0. We cannot trust the $CIVADJ2 people and we cannot trust you."
+$CIVNAME5 告知我们,您没信守对他们的条约义务……
+尽管我们与 $CIVNAME1 有友谊,我们必须拒绝。我们听说您……
+$CIVADJ4 人民必须遗憾地拒绝。您在遵守条约方面的名声……
+我们无法完全信任 $CIVNAME1——$CIVNAME5 已告知我们您的背叛……
+遗憾的是,$CIVNAME1 在遵守条约方面名声不佳。
+这不可能。我对您对 $CIVNAME5 的对待有所了解,我不能冒险……
+在您背叛 $CIVNAME5 之后?我想不会。
+$PLAYER0,我们听说过您对 $CIVNAME5 那可鄙的对待,$CIVNAME3 将……
+$CIVNAME5 告诉我们,与您签的条约连写它的纸都不值。
+$PLAYER0,您背叛 $CIVNAME5 的消息已传到我们这里。签任何条约……
+$CIVNAME3 拒绝。我们无法确信您会信守条约义务。
+$CIVADJ4 人民拒绝。您以骗子与条约破坏者著称,我们……
+去跳进流沙坑。您背叛了 $CIVNAME5,您也会背叛我们。
+与您打交道?我们知道你背叛了 $CIVNAME5,$PLAYER0!我们不……
+您一定在开玩笑!您耍了 $CIVNAME5,现在又想耍 $CIVNAME3。
+在您背叛 $CIVNAME5 之后?$CIVNAME3 礼貌地拒绝您那说谎的……
+$PLAYER0,我们知道您是个说谎、欺骗、背叛的卑鄙小人。
+$PLAYER0,我们非常清楚您背叛了 $CIVNAME5。我们不能信任……
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
