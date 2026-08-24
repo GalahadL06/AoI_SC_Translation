@@ -90,28 +90,28 @@
 「吾,$CIVNAME5 的 $AI4,深感荣幸地向您提出这笔慷慨的交易——只有无足轻重之人才会拒绝。您是那种无足轻重的人吗?」
 「$PLAYER2,请考虑这个正义的提议,它受我的祭司们祝福。请考虑给予我们 $GET1。作为交换,我们将与您交易 $GIVE0。」
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's peoples' adjective
-; $GET3 = What the AI wants. 
-; $UNIT4 = AI civ's best military units.
-; $AI5 = AI's name
-; $CIVNAME6 = AI's Civ
-; $CIVADJ7 = AI's people (ADJ)
-; $CIVADJ8 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $GET3 = AI 想要的东西
+; $UNIT4 = AI 文明的最强军事单位
+; $AI5 = AI 的名称
+; $CIVNAME6 = AI 的文明
+; $CIVADJ7 = AI 的人民(形容词)
+; $CIVADJ8 = AI 的人民(名词)
 #AIDEMANDTRIBUTE
 #civ 1
 #power 0
 #mood 0
 #random 3
-"Hola, compenero! $CIVNAME6 has need of your assistance! Please give us $GET3, so that our friendship will continue."
-"$PLAYER0, here's the deal shorty: $CIVNAME6 is your superior, and you would do well to pay us homage. Give us $GET3."
-"That certainly is a nice little civilization you have there, $PLAYER0. It would be unfortunate if something were to happen to it..."
-"Ah, $PLAYER0. I have an excellent deal to offer you: give us what we want, and we will not crush you. Does that not sound fair?"
-"The superior $CIVADJ7 civilization is worthy of tribute. Dispense goods to us, and we'll refrain from sending our $UNIT4 to crush you."
-"Think well, $PLAYER0: if you give us tribute, our friendship will continue. If not, we will have to seriously re-evaluate our relationship."
-"$CIVADJ7 culture is the envy of the world. We hope that you'll make a small contribution to ensure its continued ascendancy..."
-"Conventional $CIVADJ7 wisdom suggests that you bequeath certain goods to us or be destroyed."
+「您好,朋友!$CIVNAME6 需要您的协助!请给我们 $GET3,让我们的友谊延续。」
+「$PLAYER0,长话短说:$CIVNAME6 是您的上主,向我们进贡对您有好处。给我们 $GET3。」
+「您那小文明确实不错,$PLAYER0。若是它出了什么意外,那可就遗憾了……」
+「啊,$PLAYER0。我有一笔绝妙的交易给您:给我们想要的东西,我们就不碾碎您。这听起来难道不公平吗?」
+「优越的 $CIVADJ7 文明理应获得贡品。向我们缴纳物资,我们将克制自己,不派 $UNIT4 碾碎您。」
+「想清楚,$PLAYER0:若您进贡,我们的友谊将延续。若不,我们将不得不认真重新评估我们的关系。」
+「$CIVADJ7 文化令世界艳羡。我们希望您略尽绵薄,以确保它的持续昌盛……」
+「$CIVADJ7 的传统智慧建议您把某些财物遗赠给我们,或者被毁灭。」
 "$PLAYER0, it's $GET3 or I send in my heavies and crush your panzie-ass!"
 "The delegates of $CIVNAME6 demand tribute. There is no negotitating either."
 "$PLAYER0, would you like to volunteer a small donation to the cause of world peace?"
