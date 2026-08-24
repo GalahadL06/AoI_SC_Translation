@@ -425,34 +425,34 @@
 
 
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ)
-; $LEADER3 = AI's leader.
-; $CIVNAME4 = AI's civ.
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $LEADER3 = AI 的领袖
+; $CIVNAME4 = AI 的文明
 #AIRENEGOTIATE
 #civ 0
 #power 0
 #mood 1
 #random 6
-"Friend $PLAYER0, this pact is about to expire. We believe that its usefulness is over. I hope you are not offended."
-"$PLAYER0, this deal is about to end. While we have enjoyed trading with you, I don't think that it would be useful to extend it."
-"This pact is about over, $PLAYER0. $CIVNAME4 salutes you for being a fair trading partner. Unfortunately, we do not believe that extending this deal is in our best interests."
-"This arrangement between $CIVNAME1 and $CIVNAME4 is about to expire. We thank you for dealing fairly with us, but we do not wish to extend the deal at this time."
-"Greetings from $LEADER3. Our trading agreement is about to expire. We hope you will understand if we do not wish to extend it at this time."
-"$PLAYER0, I regretfully inform you that this trade agreement is about to expire, and $CIVNAME4 does not wish to extend it."
-"Greetings. While we have enjoyed trading with you, we feel that this arrangement is not longer good for our people. It is time for the deal to end."
-"This agreement is about to expire, and I regret to inform you that we don't wish to extend it."
-"This agreement is about to expire. While we do not wish to extend it, we do thank you for dealing fairly with us."
-"This deal is about to expire, $PLAYER0. I believe we should let it do so."
-"This arrangement between $CIVNAME4 and $CIVNAME1 is about to expire, and frankly, not a moment too soon! I hope you will not be offended if $CIVNAME4 has no desire to extend it."
-"This deal is about to end. I recommend that we give it a decent burial and get on with business."
-"This agreement is about to end, $PLAYER0, and not a moment too soon. I have no desire to extend it."
-"This agreement is about to end. To be blunt, you might as well forget about extending it."
-"This arrangement between $CIVNAME4 and $CIVNAME1 is ending. I see no reason why we would want to extend it."
-"This deal is ending, thank heavens. $CIVNAME4 wants no further part of it."
-"This deal is over. Don't even think about extending it."
-"This arrangement is over, and we aren't going to extend it. Deal with it."
+「朋友 $PLAYER0,这份协定即将到期。我们认为它的用处已经到头了。希望您不要见怪。」
+「$PLAYER0,这笔交易即将结束。虽然我们乐于与您交易,但我不认为延长它有什么用处。」
+「这份协定快结束了,$PLAYER0。$CIVNAME4 向您这位公平的贸易伙伴致敬。遗憾的是,我们认为延长这笔交易不符合我们的最大利益。」
+「$CIVNAME1 与 $CIVNAME4 之间的这项安排即将到期。感谢您与我们公平交易,但我们此时不想延长这笔交易。」
+「$LEADER3 向您致意。我们的贸易协定即将到期。如果我们此时不想延长它,希望您能理解。」
+「$PLAYER0,我遗憾地通知您,这份贸易协定即将到期,而 $CIVNAME4 不愿延长它。」
+「致敬。虽然我们乐于与您交易,但我们觉得这项安排不再利于我国人民。是时候结束这笔交易了。」
+「这份协定即将到期,我遗憾地告知您,我们不想延长它。」
+「这份协定即将到期。虽然我们不想延长它,但我们感谢您与我们公平交易。」
+「这笔交易即将到期,$PLAYER0。我认为我们就让它到期吧。」
+「$CIVNAME4 与 $CIVNAME1 之间的这项安排即将到期,坦率地说,早该到期了!如果 $CIVNAME4 无意延长它,希望您不要见怪。」
+「这笔交易即将结束。我建议我们给它一个体面的葬礼,然后继续谈正事。」
+「这份协定即将结束,$PLAYER0,而且早该如此。我无意延长它。」
+「这份协定即将结束。直说吧,延长它的事您就别想了。」
+「$CIVNAME4 与 $CIVNAME1 之间的这项安排即将结束。我看不出我们有什么理由想延长它。」
+「这笔交易快结束了,谢天谢地。$CIVNAME4 不想再沾手了。」
+「这笔交易结束了。延长它的事想都别想。」
+「这项安排结束了,我们不打算延长它。接受现实吧。」
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
