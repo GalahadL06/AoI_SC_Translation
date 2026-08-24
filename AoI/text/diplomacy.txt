@@ -4701,102 +4701,102 @@ $PLAYER0,我确信您很忙。请别让我耽搁您。
 #power 0
 #mood 1
 #random 1
-"Of course. They were just, uh, looking around. They will...umm...leave soon."
-"We meant no offense. Our troops will return home immediately."
-"Ahh. You DO have a backbone - we were beginning to wonder. Our people will return home, for now."
-"I apologize for this unfortunate error. Our people will return home shortly."
-"Be assured that the $CIVADJ6 will leave your territory soon."
-"Right. We were only probing your defenses - you understand... They will be back home soon."
-"Whoa! How the heck did they get THERE? Of COURSE they will leave!"
-"They'll leave immediately. I apologize for the ardor of the $CIVADJ5 people. No hard feelings, I hope?"
-"$PLAYER0. My lads will leave. But there MAY soon come a day when they will return - for good."
-"Our people will leave your territory right away. You have my word on it."
-"My people have exceeded their orders. I will have them withdraw."
-"Ooooh. I'm shaking! The $CIVADJ6 WILL exit your territory - for now - but not because you desire it - because it suits OUR purposes!"
-"$CIVNAME4 deeply regrets this unfortunate incident, my friend $PLAYER0! I will have them executed immediately!"
-"I apologize for my overzealous people. We will withdraw."
-"You blustering fool! We will vacate your territory, for the moment. But we will return when the time is right!"
-"Don't mention it again, $PLAYER0. I have NO idea why they are there in the first place, but I'll see that they leave at once!"
-"I apologize for $CIVNAME4's accidental incursion into $CIVNAME1's territory. I do hope that we can put this regrettable incident behind us."
-"As you wish. We will leave - for the moment."
-"I deeply regret this unfortunate incident, $PLAYER0. Our men will be withdrawn right away!"
-"Hrmph. Well, we were just leaving anyway..."
-"We will leave immediately - if only to get away from your incessant yapping."
-"I apologize on behalf of our generals, $PLAYER0. They get lost easily."
-"Oh. Is that YOUR territory? How embarrassing. We'll leave immediately."
-"As you wish. This may not be the time, $PLAYER0. But the time WILL come, I assure you!"
-"What an appalling mistake! I'll see to it that the erring fools commit seppuku at once!"
+当然。他们只是,呃,四处看看。他们会……嗯……很快离开。
+我们无意冒犯。我国人民将立即回家。
+啊。您确实有骨气——我们正开始怀疑。我国人民将……
+我为这次不幸的错误道歉。我国人民将很快回家。
+请放心,$CIVADJ6 会很快离开您的领土。
+好。我们只是在试探您的防御——您懂的……他们很快会……
+哇!他们到底怎么到那里的?当然他们会离开!
+他们会立即离开。我为 $CIVADJ5 人民的热情致歉。不……
+$PLAYER0。我的小子们会离开。但也许有一天,他们会……
+我国人民将立即离开您的领土。我向您保证。
+我国人民已越权。我会让他们撤退。
+噢。我怕了!$CIVADJ6 会退出您的领土——暂时——但不……
+$CIVNAME4 深深遗憾这次不幸的事件,我的朋友 $PLAYER0!我会……
+我为我那过分热情的人民道歉。我们将撤退。
+您这吓唬人的傻瓜!我们将离开您的领土,暂时。但我们会……
+$PLAYER0,别再提了。我根本不知道他们首先为什么在那里。
+我为 $CIVNAME4 对 $CIVNAME1 领土的意外入侵道歉。我……
+如您所愿。我们将离开——暂时。
+$PLAYER0,我对这不幸的事件深感遗憾。我们的人将被撤出……
+哼。好吧,我们反正正要离开……
+我们将立即离开——只是为了摆脱您那喋喋不休的纠缠。
+$PLAYER0,我代表我们的将军们道歉。他们容易迷路。
+哦。那是您的领土?真尴尬。我们立即离开。
+如您所愿。现在可能不是时机,$PLAYER0。但那时机一定会来,我保证……
+多么可怕的错误!我会确保犯错者切腹……
 "They will leave at once. I deeply apologize for this unfortunate incident."
-"You show great courage in standing up to us, $PLAYER0. We will leave, for now."
-"I had no idea you were so sensitive on this subject. My bad."
-"Mighty $CIVNAME4 will grant your request. We will leave."
-"For the sake of world peace we will leave at once."
-"$CIVNAME4 humbly apologizes for her errors. Do forgive us!"
-"Ask and ye shall receive, $PLAYER0. We will go immediately."
-"In your weak position, I too would fear the incursion. We will grant your request."
-"We go immediately."
-"No problemo. We're outta here!"
-"$CIVNAME4 grants your request. For now."
-"Uh, certainly. They were just looking for 'volunteers' to join in the upcoming winter sacrifices. We'll try elsewhere, shall we?"
-"Your humble plea has not fallen on deaf ears, $PLAYER0. Our troops will leave immediately."
-"Very well. But we WILL meet again. The gods have ordained it!"
-"The $CIVADJ6 eagerly comply with $CIVNAME1's request."
-"$CIVADJ6 never stay where they are not wanted. We're gone."
-"$CIVNAME1 is right to fear: if I were as weak, I'd fear them too. We will withdraw."
-"We were just coming by to say 'hello.' But if you're uncomfortable with our visit, we'll leave immediately!"
-"Our people will withdraw at once."
-"We have seen all that we came to see. We'll leave, for now."
-"See? THIS is what happens when you pick leaders on the basis of their social standing rather than on their competency. I apologize. It shall not occur again!"
-"We will withdraw, as you wish."
-"We come and go as we please, $PLAYER0. Right now it pleases us to go."
-"Certainly, though beware of making too many demands. The staunchest ally is often the most treacherous foe."
-"They shall withdraw... for now."
-"Were it up to me they would push until they razed your capital, but my advisors suggest now is not the time for such righteous action. The $CIVADJ5 horde shall retreat."
-"We meant no offense, $PLAYER0."
-"We will leave immediately."
-"I hardly think it is necessary to shout, $PLAYER0. We will leave shortly."
-"We will not continue to loiter like unwelcome guests. I will instruct them to leave at once!"
-"My apologies, $PLAYER0. We will leave you to whatever it is that you do there, in peace."
-"There will be no raids today. Perhaps some other time."
-"Oh yes, right away... a thousand pardons!"
-"They must have missed a turn somewhere. I will redirect them at once."
-"We were just dropping off explo... er... I mean gifts, but if you do not want them I am certain that someone else will."
-"We merely wanted to bring sunshine to your people, $PLAYER0. Do you have something against sunshine?"
-"Yes, I will see to it that our naked hordes are removed at once!"
-"Our naked warriors appear to stir feelings of inferiority among your own soldiers, $PLAYER0? I will have them return immediately."
-"$PLAYER0, I will see to it personally that the troops are removed and will then have their generals stoned in the streets upon their return."
-"Very well, I will have them removed at once, $PLAYER0"
-"In your weak position, I too would fear the incursion. We will grant your request."
-"I will have them removed at once, $PLAYER0. We do not wish to quarrel with you at this time."
-"Those troops are uh... missionaries? Yes, missionaries, that's it!"
-"Yes, they will be removed, we have seen enough squalor for now."
-"Yes, I will make certain that they are disciplined appropriately upon their return."
-"Oh, them? Uh, yes... right away!"
-"Your territory, my territory... what's the difference?"
-"Certainly, my friend. Thank you for bringing this transgression to my attention. Rest assured that the commander of those troops will be duly reprimanded!"
-"They will be withdrawn. I trust that no harm has been caused by this minor transgression."
-"They will be withdrawn - for now. Rest assured, however: if you continue to anger the $CIVADJ6 you will be seeing them again."
-"Yes, my friend, they will soon be on their way. If you later discover that my warriors made off with any livestock I will be happy to reimburse."
-"Do not be alarmed, $PLAYER0, they shall soon depart. Rest assured that my warriors meant no harm."
-"Agreed; they will depart your miserable land. Surely even you did not think that we could possibly be interested in also living in such squalor?"
-"Pardons, my friend. We did not wish to trespass. It seems that my wife's favorite wiener dog got loose and my boys were merely tracking him."
-"Yes, yes, they will be departing soon. Obviously they did not realize they were trespassing on $CIVADJ2 land."
-"Well, the 'great' $PLAYER0 speaks. Sure, they will go - this time. But with the slightest provocation they will no doubt be back - with a vengeance!"
-“Ooops! You say that land is YOUR land? …and here I thought it was MY land. My bad. Sorry!”
-“A pity that they disturb you so, $PLAYER0, as they are harmless …uh, missionaries. Nevertheless, I shall see that they depart soon.”
-“They will go, but do not be surprised to see them return with a much more evil look in their eyes.”
-“My sincerest apologies, $PLAYER0. I assure you, they mean no harm and will quickly depart.”
-“An unfortunate mistake. They will depart soon.”
-“Agreed. But don’t be alarmed to see them return with vengeance in their eyes.”
-“Our apologies, $PLAYER0.  Of course the $CIVADJ5 forces will withdraw from your lands.”
-“There has been a misunderstanding; we thought there were barbarians lurking in that area.  Of course we will withdraw.”
-“Your alertness is perhaps prescient, $PLAYER0.  The armies of $CIVNAME4 will depart the lands you currently call your own.”
-“Certainly, my friend.  Thank you for bringing this transgression to my attention.  Rest assured that the commander of those troops will be duly reprimanded, and their backs will bleed from my lash!”
-“They will be withdrawn.  I trust that no harm has been caused by this minor transgression.”
-“They will be withdrawn - for now. Rest assured, however: if you continue to anger the $CIVADJ6 you will seeing the head feathers of my scouts.”
-“Yes, my friend, they will soon depart.  If you later discover that my warriors made off with any gold I will happily reimburse.”
-“Do not be alarmed, $PLAYER0, they shall fly like the eagle from your lands. Rest assured that my warriors meant no harm.”
-“Agreed; they will depart your miserable land, a land bereft of the jaguar, a land of arid soil and foul air.”
+$PLAYER0,面对我们您展示了巨大的勇气。我们将离开,暂时。
+我不知道您在此事上如此敏感。我的错。
+强大的 $CIVNAME4 将应允您的请求。我们将离开。
+为了世界和平,我们将立即离开。
+$CIVNAME4 谦卑地为她的错误道歉。请原谅我们!
+$PLAYER0,您开口我们就去。我们立即离开。
+在您这弱势的位置,我也会害怕入侵。我们将应允您的请求。
+我们立即走。
+没问题。我们走了!
+$CIVNAME4 应允您的请求。暂时。
+呃,当然。他们只是来寻找『志愿者』加入即将到来的……
+您谦卑的恳求并未落入聋耳,$PLAYER0。我们的部队将立即……
+很好。但我们还会再见的。神已命定!
+$CIVADJ6 热切服从 $CIVNAME1 的请求。
+$CIVADJ6 从不留在不受欢迎之处。我们走了。
+$CIVNAME1 有理由害怕:如果我如此虚弱,我也会害怕他们。我们将……
+我们只是路过来说『你好』。但如果您对我们的访问感到不舒服……
+我国人民将立即撤退。
+我们已看到了我们来要看的一切。我们将离开,暂时。
+看到了吧?这就是基于社交地位而非能力选领导人的下场。
+如您所愿,我们将撤退。
+$PLAYER0,我们来去自如。现在离开正合我们意。
+当然,但小心别提太多要求。最坚定的盟友往往……
+他们将撤退……暂时。
+如果由我做主,他们会推进直至烧毁您的首都,但我的顾问……
+$PLAYER0,我们无意冒犯。
+我们将立即离开。
+$PLAYER0,我认为没必要大喊。我们很快离开。
+我们不会继续像不受欢迎的客人般逗留。我会指示他们……
+$PLAYER0,抱歉。我们将让您去做您在那里做的任何事……
+今天不会有突袭。也许改天吧。
+哦,是吗,马上……千万个原谅!
+他们肯定在哪拐错弯了。我会立即重定向他们。
+我们只是来送开采……呃……我是说礼物,但如果您不想要……
+我们只不过想为您的人民带来阳光,$PLAYER0。您有什么……
+是的,我会立即确保我们赤裸的部队被撤走!
+我们赤裸的战士似乎在您的士兵中激起自卑感……
+$PLAYER0,我会亲自确保部队被撤走,然后……
+很好,$PLAYER0,我会立即让他们撤走。
+在您这弱势的位置,我也会害怕入侵。我们将应允您的请求。
+$PLAYER0,我会立即让他们撤走。我们不想与您争吵……
+那些部队呃……传教士?是的,传教士,就是这样!
+是的,他们将被撤走,我们目前已看够了污秽。
+是的,我会在他们返回时确保他们受到适当的……
+哦,他们?呃,是的……马上!
+您的领土,我的领土……有什么区别?
+当然,我的朋友。感谢您让我注意到这次违规。
+他们将被撤走。我相信这次小越界没造成伤害。
+他们将被撤走——暂时。但请放心:如果您继续……
+是的,我的朋友,他们很快就会离开。如果您后来发现……
+$PLAYER0,不必惊慌,他们很快就离开。请放心,我那战士……
+同意;他们将离开您那贫瘠的土地。当然您也不认为……
+抱歉,我的朋友。我们无意越界。看来我妻子最喜欢的……
+是的,是的,他们很快就会离开。显然他们没意识到……
+嗯,『伟大的』 $PLAYER0 发话了。当然,他们会走——这次。但……
+哎哟!您说那块地是您的地?……我还以为是我的呢。我的……
+$PLAYER0,他们打扰了您真可惜,因为他们是无害的……呃,传教士。
+他们会走,但别惊讶看到他们带着更多邪恶回来……
+$PLAYER0,我最诚挚的道歉。我向您保证,他们无意伤害,会很快……
+一个不幸的错误。他们很快会离开。
+同意。但别惊讶看到他们带着复仇回来。
+$PLAYER0,我们道歉。当然 $CIVADJ5 部队将从您的……
+曾有误会;我们以为那里潜伏着野蛮人……
+$PLAYER0,您的警觉也许有先见之明。$CIVNAME4 的军队将……
+当然,我的朋友。感谢您让我注意到这次违规。
+他们将被撤走。我相信这次小越界没造成伤害。
+他们将被撤走——暂时。但请放心:如果您继续……
+是的,我的朋友,他们很快就会离开。如果您后来发现……
+$PLAYER0,不必惊慌,他们将如鹰般飞离您的土地。请放心……
+同意;他们将离开您那贫瘠的土地,一片缺乏美洲豹的土地,……
 
 
 ; $PLAYER0 = $player's name
