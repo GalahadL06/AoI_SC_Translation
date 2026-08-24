@@ -685,59 +685,59 @@ $PLAYER0,身着 $CIVADJ2 华丽制服的鲁莽部队威胁着 $CIVADJ6 的城市 $CITY3。如果您现
 我的智囊团告知我,您的部队在我们的领土内。这显然是对 $CIVNAME1 的宣战。立即撤走他们,否则我们强大的军队将粉碎您的部队!
 您在跟我开玩笑吗?!要知道,您那自以为是的部队在我们领土内构成了对 $CIVNAME1 的宣战!请好自为之。
 
-; $PLAYER0 = player's name
-; $CIVNAME1 = player's civ
-; $CIVADJ2 = player's people (ADJ) 
-; $CIVNOUN3 = player's people (NOUN)
-; $AI4 = AI's name
-; $CIVNAME5 = AI's Civ
-; $CIVADJ6 = AI's people (ADJ)
-; $CIVADJ7 = AI's people (NOUN)
+; $PLAYER0 = 玩家的名称
+; $CIVNAME1 = 玩家的文明
+; $CIVADJ2 = 玩家的人民(形容词)
+; $CIVNOUN3 = 玩家的人民(名词)
+; $AI4 = AI 的名称
+; $CIVNAME5 = AI 的文明
+; $CIVADJ6 = AI 的人民(形容词)
+; $CIVADJ7 = AI 的人民(名词)
 #AIDONTTEST
 #civ 1
 #power 0
 #mood 1
 #random 1
-"We trust that you will do as promised. Kindly see that your generals are more careful in the future, will you?"
-"Very well. Withdraw them and we will ignore this violation. But do not let it happen again!"
-"We will overlook this intrusion because we attribute it to stupidity rather than to cunning."
-"Thank you for attending to this so quickly, $PLAYER0. $CIVNAME5 appreciates $CIVNAME1's friendship."
-"Thank you, $PLAYER0."
-"Very well. We shall ignore this violation for now. I recommend against future repetitions, though."
-"Excellent. Feel free to send them back real soon. We shall have a special reception prepared!"
-"What? Leaving so soon? Ah well. My soldiers will eagerly await your return!"
-"You have chosen wisely. Do not pollute $CIVADJ6 soil again!"
-"$CIVNAME5 thanks you."
-"You are too arrogant, $PLAYER0. Next time we may not be so forgiving!"
-"Excellent decision. You have saved the $CIVNOUN3 much suffering."
-"That is excellent. $CIVNAME5 thanks you!"
-"Do not let this happen again!"
-"The $CIVADJ6 people will not be so forgiving in the future!"
-"You show much wisdom, $PLAYER0. $CIVNAME5 thanks you!"
-"Very well. But our patience wears thin: do not test us so in the future!"
-"We accept your feeble apology for the moment. Now go!"
-"$CIVNAME5 humbly thanks you, $PLAYER0."
-"Very well. We shall ignore this insult - for now!"
-"See that you do. Or you shall suffer the consequences!"
-"Of course. I understand completely. And thank you for your quick resolution of this incident."
-"I recommend against future incursions, $PLAYER0. We can only be pushed so far!"
-"That is sensible. $CIVNAME5 will overlook your foolish arrogance this time. I recommend that you do not press your luck again."
-"May the friendship between the Mighty $CIVADJ2 citizens and Humble $CIVNAME5 last forever!"
-"Very well. But your arrogance will get you in trouble one day, $PLAYER0!"
-"I suggest that you do so, immediately. Now go!"
-"I understand completely, $PLAYER0! $CIVNAME5 thanks you for your continuing friendship!"
-"See that it does not occur again!"
-"Do not test $CIVNAME5 again, $PLAYER0. We grow tired of $CIVNAME1's arrogance. You may depart."
-"$CIVNAME5 thanks you. Go in peace and friendship!"
-"You have made a very good decision. $CIVNAME5 thanks you."
-"Peace is better than war, $PLAYER0. Think carefully before perpetrating any further incursions in the future!"
-"Thank you. I recommend that you provide your Generals with better maps in the future."
-"Your warriors are wise to flee from $CIVNAME5 as quickly as possible. Do not return!"
-"You are wise to choose discretion over valor, $PLAYER0. Do not return!"
-"Well, perhaps it is for the best. We have plenty of sacrifices already."
-"I'm sure we shall meet again."
-"Flee then, you coward! You have saved your wretched skin for now!"
-"The $CIVADJ7 thank the $CIVADJ2 people!"
+我们相信您会言而有信。请让您的将军们日后多加小心,好吗?
+很好。撤走他们,我们将无视这次侵犯。但不要让这种事再次发生!
+我们将无视这次闯入,因为我们把它归因于愚蠢,而非狡诈。
+感谢您如此迅速地处理此事,$PLAYER0。$CIVNAME5 珍视 $CIVNAME1 的友谊。
+谢谢您,$PLAYER0。
+很好。我们暂时无视这次侵犯。不过,我建议日后不要重演。
+好极了。随时欢迎他们很快再回来。我们会准备一场特别的『招待』!
+什么?这么快就要走了?唉。我的士兵们会热切盼望您的归来!
+您做出了明智的选择。不要再污染 $CIVADJ6 的土地!
+$CIVNAME5 感谢您。
+您太傲慢了,$PLAYER0。下次我们可不会这么宽宏大量!
+明智的决定。您为 $CIVNOUN3 省去了许多苦难。
+好极了。$CIVNAME5 感谢您!
+别让这种事再发生!
+$CIVADJ6 人民日后可不会这么宽宏大量!
+您展现了莫大的智慧,$PLAYER0。$CIVNAME5 感谢您!
+很好。但我们的耐心正在消磨:日后不要这样试探我们!
+我们暂且接受您那可悲的道歉。走吧!
+$CIVNAME5 谦卑地感谢您,$PLAYER0。
+很好。我们暂时无视这次侮辱!
+务必做到。否则您将承受后果!
+当然。我完全理解。感谢您迅速地解决了此事,$PLAYER0。
+我建议您日后不要再做这种入侵,$PLAYER0。我们只能被逼到这一步!
+这很明智。$CIVNAME5 将暂且放过您那愚蠢的傲慢。不过我建议您日后不要再犯。
+愿强大的 $CIVADJ2 公民与谦卑的 $CIVNAME5 之间的友谊长存!
+很好。但您的傲慢终有一天会让您惹祸上身,$PLAYER0!
+我建议您立刻这样做。走吧!
+我完全理解,$PLAYER0!$CIVNAME5 感谢您持续的友谊。
+确保这种事不再发生!
+别再试探 $CIVNAME5,$PLAYER0。$CIVNAME1 的傲慢让我们感到厌倦。走吧。
+$CIVNAME5 感谢您。愿您和平、友爱地离去!
+您做了一个非常好的决定。$CIVNAME5 感谢您。
+$PLAYER0,和平胜过战争。在再次发动任何入侵前,请仔细考虑。
+谢谢。我建议您日后给将军们提供更好的地图。
+您的战士明智地从 $CIVNAME5 尽快逃离。不要回来。
+您选择谨慎而非勇气,是明智的,$PLAYER0。不要回来!
+嗯,也许这样最好。我们已经有足够多的祭品了。
+我相信我们会再见的。
+那就逃吧,懦夫!您暂时救了自己这副可怜的小命!
+$CIVADJ7 感谢 $CIVADJ2 人民!
 "Remove them quickly, then. I have little patience in these matters."
 "Wise decision. Do not return unless you wish to face me in battle!"
 "$AI4 thanks his good friend, $PLAYER0!"
