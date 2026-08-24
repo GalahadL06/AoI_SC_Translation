@@ -64,11 +64,14 @@ def validate_translate_phase(src_lines: list, dst_lines: list) -> list:
         if extra:
             issues.append(('error', -1, f'多余 $LINK KEY: {sorted(extra)[:5]}{"..." if len(extra) > 5 else ""}'))
 
-    # 2. {} 是 ASCII
+    # 2. {} 是 ASCII(且【】、【】 等错误的全角符号不应出现)
     for i, line in enumerate(dst_lines):
         for ch in line:
-            if ch in '【】（）「」':  # 全角符号不应出现
-                issues.append(('error', i, f'含全角符号 {ch!r}, 应保留 ASCII 半角'))
+            # 【】 是绝对禁止(应保留 [] 半角)
+            # 「」 是允许的(用于 UI 元素名)
+            # （） 是必须的(全角括号是规则要求)
+            if ch in '【】':  # 错误的全角符号
+                issues.append(('error', i, f'含错误全角符号 {ch!r}, 应保留 ASCII 半角'))
 
     # 3. $NUM0/$HEX0/$LINK0/$DROPDOWN0/$PLAYERNAME1 等前缀保留
     for i, line in enumerate(dst_lines):
@@ -82,10 +85,16 @@ def validate_translate_phase(src_lines: list, dst_lines: list) -> list:
     # 4. [italic] 应已去除
     for i, line in enumerate(dst_lines):
         # 检查残留的纯 ASCII [...] (不含 $NUM/$LINK 的)
+        # 跳过 ^[...] 命令示例格式
         # 简单策略:找所有 [xxx] 但 xxx 不是 $ 开头
         for m in re.finditer(r'\[([^\]]+)\]', line):
             inner = m.group(1)
-            if inner.startswith('$') or inner.startswith('^'):
+            # 跳过 ^[...] 形式(命令示例)和 $[...] 形式(变量)
+            # 通过检查 [ 之前的字符
+            start = m.start()
+            if start > 0 and line[start-1] == '^':
+                continue
+            if inner.startswith('$'):
                 continue
             # 中文内容不应有 [italic]
             if re.search(r'[一-鿿]', inner):
