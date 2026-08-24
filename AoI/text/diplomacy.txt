@@ -73,22 +73,22 @@
 「$AI4,伟大的 $CIVADJ7 之一员,以和平与荣誉向您致意。您愿意与我们交易吗?」
 「吾乃伟大的 $AI4。$CIVADJ6 人民重荣誉。与我们公平交易,我们将享有和平。请接受这笔交换,作为未来友谊的信物。」
 「吾乃 $CIVADJ7 的 $AI4。我们给您一个选择:和平与友谊——或者血、汗、劳苦和眼泪。请接受以下交换,以示您对我国人民的友好意图。」
-"Your people continue to interest me. $AI4, Father of the $CIVNAME5, offers an exchange. Choose your answer carefully."
-"Enough of this senseless nattering, $PLAYER2. Let us get down to business."
-"Always rise to an early meal to eat your fill before a feast, $PLAYER2. If you attend hungry you will have no time to speak at the table."
-"$PLAYER2. I would like to extend to you, the following offer, with hope that it may be the seed for a long-standing relationship between our cultures."
-"At the advising of my druidic council I offer you soft words and this exchange, $PLAYER2."
-"I am no better than you. If I do well, help me; and if I do wrong, I ask that you set me right. I propose that this first offer be symbolic of our humble customs and benevolent intentions."
-"I threaten the hierarchy of power that is already forming, $PLAYER2. A deal with me is to flirt with danger. You're not afraid of a little danger, are you?"
-"$PLAYER2, please honor me and the $CIVADJ6 people with a simple exchange so that both of our civilizations may prosper."
-"It is with great honor that I, $AI4 of $CIVNAME5, humbly offer you this lucrative deal - one that only a greedy or selfish person could refuse."
-"$PLAYER2, consider this honest proposal, as it is blessed by the great storm king Kumarbis, father of the gods. Consider granting us $GET1. In exchange we will trade you $GIVE0."
-"$PLAYER2, let us begin a fruitful relationship by exchanging gifts. Please accept this proposal - unless you can come up with a better one."
-"As a sign of friendship, $PLAYER2, the beneficent $CIVADJ6 people are willing to exchange $GIVE0 for $GET1. Will you agree to this fair deal?"
-"The $CIVADJ7 are fond of bartering, $PLAYER2. I therefore propose that you give us $GET1. In return, I will see to it that you receive $GIVE0. Can we seal this deal with a handshake?"
-“I feel we can each grow stronger through exchange of valuable goods.  Will you help your empire grow, or will you take this first step towards decay?”
-"It is with great honor that I, $AI4 of the $CIVNAME5, offer you this generous deal – one that only an insignificant person could refuse. Are you that insignificant person?"
-"$PLAYER2, consider this righteous offer, as it is blessed by my priests.  Consider granting us $GET1. In exchange we will trade you $GIVE0."
+「您的人民持续引起我的兴趣。$AI4,$CIVNAME5 之父,提议一笔交换。请谨慎选择您的答复。」
+「别再无谓地闲扯了,$PLAYER2。让我们谈正事。」
+「赴宴前要早起吃饱,$PLAYER2。若您饿着肚子赴宴,席间便无暇开口说话。」
+「$PLAYER2,我谨向您提出以下提议,希望它成为我们文化之间长久关系的种子。」
+「奉我德鲁伊议事会之忠告,我向您致以温和的言辞和这笔交换,$PLAYER2。」
+「我并不比您高贵。若我做得好,请助我;若我做错了,请您指正。我提议这第一份提议象征着我们谦逊的风俗与善意的意图。」
+「我威胁着已然成形的权力阶层,$PLAYER2。与我交易无异于玩火。您不会害怕这点小危险吧?」
+「$PLAYER2,请以一笔简单的交易赐予我和 $CIVADJ6 人民荣誉,让我们两个文明都能繁荣。」
+「吾,$CIVNAME5 的 $AI4,深感荣幸地向您谦恭地提出这笔有利可图的交易——只有贪婪或自私之人才会拒绝。」
+「$PLAYER2,请考虑这个诚实的提议,它受众神之父、伟大风暴之王库马尔比祝福。请考虑给予我们 $GET1。作为交换,我们将与您交易 $GIVE0。」
+「$PLAYER2,让我们以互赠礼物开启一段富有成果的关系。请接受这个提议——除非您能想出更好的。」
+「作为友谊的象征,$PLAYER2,仁慈的 $CIVADJ6 人民愿意以 $GET1 交换 $GIVE0。您同意这笔公平的交易吗?」
+「$PLAYER2,$CIVADJ7 酷爱以物易物。因此我提议您给我们 $GET1。作为回报,我将确保您获得 $GIVE0。我们能握手成交吗?」
+「我觉得我们可以通过交换贵重物资让彼此更强大。您想让您的帝国成长,还是迈出衰败的第一步?」
+「吾,$CIVNAME5 的 $AI4,深感荣幸地向您提出这笔慷慨的交易——只有无足轻重之人才会拒绝。您是那种无足轻重的人吗?」
+「$PLAYER2,请考虑这个正义的提议,它受我的祭司们祝福。请考虑给予我们 $GET1。作为交换,我们将与您交易 $GIVE0。」
 
 ; $PLAYER0 = player's name
 ; $CIVNAME1 = player's civ
