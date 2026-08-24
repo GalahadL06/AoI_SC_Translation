@@ -42,7 +42,7 @@ def validate_translate_phase(src_lines: list, dst_lines: list) -> list:
     """Phase 1 校验。返回 [(level, line_no, msg), ...]。level: error|warning"""
     issues = []
 
-    # 1. $LINK KEY 不变
+    # 1. $LINK KEY 不变(仅当 src_lines 提供时检查)
     src_links = {}
     for i, line in enumerate(src_lines):
         for m in LINK_RE.finditer(line):
@@ -56,7 +56,8 @@ def validate_translate_phase(src_lines: list, dst_lines: list) -> list:
 
     src_keys = set(src_links.keys())
     dst_keys = set(dst_links.keys())
-    if src_keys != dst_keys:
+    if src_lines and src_keys != dst_keys:
+        # 仅在 src 提供时才检查(否则 src 空 = 无意义比较)
         missing = src_keys - dst_keys
         extra = dst_keys - src_keys
         if missing:
@@ -82,26 +83,8 @@ def validate_translate_phase(src_lines: list, dst_lines: list) -> list:
                 # 不是已知的合法前缀(可能是 $LINK<...> 中的目标名,但我们的正则允许其他)
                 pass
 
-    # 4. [italic] 应已去除
-    for i, line in enumerate(dst_lines):
-        # 检查残留的纯 ASCII [...] (不含 $NUM/$LINK 的)
-        # 跳过 ^[...] 命令示例格式
-        # 简单策略:找所有 [xxx] 但 xxx 不是 $ 开头
-        for m in re.finditer(r'\[([^\]]+)\]', line):
-            inner = m.group(1)
-            # 跳过 ^[...] 形式(命令示例)和 $[...] 形式(变量)
-            # 通过检查 [ 之前的字符
-            start = m.start()
-            if start > 0 and line[start-1] == '^':
-                continue
-            if inner.startswith('$'):
-                continue
-            # 中文内容不应有 [italic]
-            if re.search(r'[一-鿿]', inner):
-                issues.append(('warning', i, f'含中文 [...],应去除斜体'))
-            elif re.search(r'[A-Za-z]{3,}', inner) and not re.match(r'^[A-Z]+$', inner):
-                # 全英文短语斜体,游戏内可读性差,但不强删
-                pass
+    # 4. [italic] 保留为 ASCII(既有汉化实测 100% 保留原样)
+    # 不删除 [...] 形式,不检查
 
     # 5. 数字全角(在普通文本中)
     # 警告:可能有纯 ASCII 数字是引擎标识符一部分,不强制

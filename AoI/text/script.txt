@@ -1,0 +1,4759 @@
+;
+; Sid Meier's Civilization III: Conquests
+;
+; Dialog box scripts
+;
+; Copyright (c) 2000, 2003 by Firaxis Games, Inc.
+;
+;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;
+; INSTRUCTIONS FOR TRANSLATORS!
+;
+; 1) These files must not be saved in "Microsoft Word Format", or they will
+;    be ruined. They MUST be saved in "Text Only" format.
+;
+; 2) Please do not insert extra blank lines, nor remove existing blank
+;    lines, as this will cause the program to malfunction.
+;
+; 3) But it is normally okay to turn a long line into two shorter lines;
+;    for instance:
+;
+;    This is a very long sentence; it probably won't fit on one line in German.
+;
+;                       is equivalent to:
+;
+;    This is a very long sentence; It probably
+;    won't fit on one line in German.
+;
+; 4) It is also okay to have lines be pretty much as long as they need
+;    to be off the edge of the screen (up to, say, 150-200 characters
+;    long.
+;
+; 5) Lines beginning with "#" are control lines, and the FIRST WORD
+;    immediately following the # should NOT be translated. Subsequent
+;    words on the line SHOULD be translated. For example:
+;
+;    #caption Hello
+;         to
+;    #caption Bonjour
+;
+;    #button Yes
+;         to
+;    #button Oui
+;
+; 6) The "{" and "}" characters are used to indicate text which should
+;    be displayed in BOLD type. The "[" and "]" characters indicate
+;    text which should be displayed in ITALIC type. A {} sequence or
+;    a [] sequence can begin and end on different lines.
+;
+; 7) Lines beginning with "^" begin on new lines.
+;
+; 8) Lines beginning with "^^" are centered.
+;
+; 9) The "$" character indicates a string is to be substituted. The
+;    $ is followed by the name and ID of the string, as in:
+;
+;    Greetings, $PLAYERNAME1.
+;
+;    In this case, the ID of the string is 1. The name of the string
+;    is for informational purposes only, so $PLAYERNAME1, $NAME1,
+;    $STRING1, and $WHOZIT1 are all equivalent. The names themselves
+;    do NOT need to be translated, although translating them won't
+;    cause harm as long as the numerical ID is left alone (except in
+;    the case below).
+;
+;    An important EXCEPTION is that $NUM0 (or $NUM1, $NUM2, etc)
+;    indicate a numerical value is to be displayed, and $HEX0 $HEX1,
+;    etc indicate a hexadecimal value will be displayed. "NUM" and
+;    "HEX" must NOT be translated or their special meaning will be lost.
+;
+;    Other exceptions are $LINK0, $LINK1, etc., $DROPDOWN0, $DROPDOWN1, etc.,
+;    $DROPLINK0, $DROPLINK1, etc. These must NOT be translated or their
+;    special meaning will be lost.
+;
+; 10) Sequences enclosed in < > angle brackets are used to perform
+;     gender and plurality substitutions.
+;
+;     $<...> sequences must BEGIN AND END ON THE SAME LINE!
+;
+;     Here are the substitution forms, followed by some examples:
+;
+; $FACTION3          = Substitute string 3
+; $<3:has:have>      = Substitute based on plurality of string 3
+; $<3:le:la:les:les> = Substitute based on plurality & gender of string 3
+; $<3:masc:fem:neut:pmasc:pfem:pneut> = plurality & gender, includes neuter
+; $<3:$FACTIONADJ4>  = Inserts string 4 and parses based on
+;                      plurality & gender of string 3.
+; $<M1:$FACTIONADJ4> = Inserts string 4 and parses for the
+;                      masculine singular form.
+; $<F2:$FACTIONADJ4> = ...Feminine plural, etc.
+;
+; Since English doesn't have the masculine/feminine
+; problem, and no plural problem for "the", there will be cases where
+; YOU THE TRANSLATOR will have to add sequences of this type. For
+; example, you can convert the following sentences (For "faction",
+; imagine substituting any of "Barbarians", "The Roman Empire", etc)
+;
+; The $FACTION4 $<4:has:have> ...
+;
+; into:
+;
+; $<4:Le:La:Les:Les> $FACTION4 $<4:a:ont> ...
+;
+; and convert...
+;
+; $TITLE0 $NAME1 of the $FACTION2
+;
+; into:
+;
+; $TITLE0 $NAME1 $<2:du:de la:des:des> $FACTION2
+;
+; Note that the "4:" or "2:" is important as it tells the computer which word
+; in the sentence to take its gender/plurality from (there are often
+; several substitutions in a paragraph).
+;
+; FRENCH translators note that the program will AUTOMATICALLY handle
+; the L' and D' contractions for le, la, and de.
+;
+; 11. English also doesn't have adjective gender/plurality
+; issues (rah rah English!) which means you'll need to correct
+; those as you go along. There are two basic situations you'll
+; encounter. The first is adjectives present in the text and
+; used to modify words being substituted in:
+;
+; the pretty $ITEM3 that $NAME4 ...
+;
+; which you can convert to:
+;
+; $<3:le:la:les:les> $ITEM3 $<3:bel:belle:bels:belles> que $NAME4 ...
+;
+; Again the "3:" reminds the computer to substitute based on the
+; plurality and gender of $ITEM3 rather than (for instance) $NAME4.
+;
+; The other situation you'll encounter is where an ADJECTIVE is being
+; substituted in to modify words present in the text:
+;
+; $<M1:$FACTIONADJ0> sisters ...
+;
+; The "M1" calls for a masculine singular substitution (remember,
+; English doesn't have this problem so I've set everything to the
+; default). Obviously "sisters" is neither masculine nor singular,
+; so you'll want to call for the feminine plural form:
+;
+; soeurs $<F2:$FACTIONADJ0> ...
+;
+; 12. GERMAN translators can do the same thing, and simply use
+;     $<...> sequences with SIX items to take care of neuter forms.
+;     Unfortunately I don't know any German at all, so I can't give
+;     you any good examples.
+;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+#comment ______________________________________________________________________Standard Variables
+
+#comment DIFF = Seaman, Petty Officer, Ensign, Lieutenant, Captain, Commodore, Admiral
+#comment PLAYER = the player's name
+#comment CIVADJ = one of the civilizations Adjective Form.
+#comment CIVNOUN = one of the civilizations Noun Form.
+#comment CIVNAME = one of the civilizations Name Form.
+#comment CITY = one of the cities currently on the map
+#comment CITYSIZE = either town, city, or Metropolis
+#comment UNIT = one of the unit types (see the units list in the Unit Type Tab)
+#comment IMPROVEMENT = one of the city improvements (see the improvements list in Buildings Tab)
+#comment WONDER = on of the great wonders
+#comment SMALL_WONDER = one of the small wonders
+#comment SPACESHIP_PART = one of the spaceship parts
+#comment GOVERNMENT = one of the Government types, Despotism, Monarchy, Communism, Republic, Democracy
+#comment TERRAIN = one of the terrain types in the game (see Terrain on the Terrain Types Tab)
+#comment TECH = one of the Civilization Advances (see the Technologies Tab)
+#comment TECHS = the two technologies the player starts the game with, (always X and Y)
+#comment IMPROVEMENT_WONDER_OR_UNIT = Improvement, Wonder, or Unit
+#comment RULER_TITLE = What the people call the player (Depends upon Government type, see Ruler title on Governments Tab)
+#comment WISEMEN = What the people call their researchers (Depends upon the current era, see the Eras Tab)
+#comment ORDERS = One of the actions that require more than one turn (see Unit Orders Tab)
+#comment BARBARIAN = a barbarian tribe (See the Races Tab, select Barbarian Chiefdom, and look at the "city Names" list.
+#comment CULTURAL_LEVEL = Adjective describing the level of cultural development of a civilization (see MISC RULES Tab, Cultural Levels Box)
+#comment TITLE = The title of one of the enemy leaders (See RACES Tab, Leader Section)
+#comment LEADER = The name of an enemy leader (see RACES Tab, Leader Section)
+#comment CULTURAL_OPINION = How one civ feels about another's cultural development (See CULTURE Tab)
+#comment RESOURCES = one of the resources on the map (see GOOD TYPE Tab)
+#comment GREAT_LEADER = one of the nations Great Leaders (see RACES Tab, Leaders list)
+#comment GREAT_PERSON = one of the great people
+#comment MOOD = happy, indifferent, annoyed
+#comment DOES = Thrives, is growing very slowly, is not growing at all, is starving
+#comment PUNCT = Ending punctuation (ignore)
+#comment HAPPY = happy, unhappy, content
+#comment STRENGTH = civ-specific strength
+#comment YEARTIME = time of year
+
+#comment ________________________________________________________________________End Variables
+
+#comment _________________________________________________________________________________________CONSOLE MESSAGES
+
+#LANDCONQUER
+只有[地面]部队可以用来攻击殖民地。
+
+#COMBATCONQUER
+只有[战斗]部队能够占领城市和设施。
+
+#NOTAMPHIB
+只有[海军步兵和海军陆战队]部队可以从海上发起攻击。
+
+#NONCOMBATANT
+非战斗单位不能进攻。
+
+#BLITZLIMIT
+这个部队一回合最多只能攻击一次。
+
+#BARBARIAN_ATTACK
+$BARBARIAN0 的一支劫掠部队伏击了我方！
+
+#GLOBALWARMING_FOREST_JUNGLE
+#map_center 0
+"全球变暖"摧毁了 $TERRAIN0！
+
+#GLOBALWARMING
+#map_center 0
+全球变暖把 $TERRAIN0 变成了 $TERRAIN1！
+
+#GLOBALWARMING_RISING_COASTLINES
+全球变暖是个神话！
+
+#CAPTURE_BARBARIAN
+我们驱散了 $BARBARIAN0 的营地,获得 ２５ 金币！
+
+#NORM_ENSLAVE
+您的 $UNIT0 奴役了敌人,创造了一个新的 $UNIT1！
+
+#PRINCE_ENSLAVE
+您的 $UNIT0 奴役了敌船,俘获了船上的 $UNIT1！
+
+#VLC_ACTIVE
+天哪！有一座活火山！
+
+#VLC_ERUPTS
+小心！火山喷发了！
+
+#VLC_KILLS_UNIT
+我们的部队被熔岩流烧成了灰！
+
+#VLC_KILLS_CITY
+$CITY0 被火山喷发点燃了！
+
+#BLDG_PRODS_UNIT
+$CITY1 中的 $BLDG0 生产了一个 $UNIT2 单位。
+
+#STARVE
+$CITY0 出现饥荒！
+
+#CITYPRODUCE
+$CITY0 建造 $IMPROVEMENT_WONDER_OR_UNIT1。
+
+#WELOVEKING
+庆祝"我王 $TITLE0 节"。
+
+#WELOVEKINGOVER
+"我王 $TITLE0 节"庆祝结束。
+
+#HARVEST_FOREST
+森林被收获。$NUM0 $<#0:点生产力:点生产力>回到 $CITY0。
+
+#CULTUREBORDER
+我们的文化影响力正在扩张！
+
+#MYSTERIOUS
+#advisor Happy
+文化赋予我们的人民力量。它由所有生物创造,环绕我们,渗透一切。
+
+#DISBANDSHIELDS
+我们的 $UNIT0 已被转换为 $NUM0 $<#0:点生产力:点生产力>。
+
+#UNITPROMOTIONREG
+我们的新兵 $UNIT0 升级为正规军。
+
+#UNITPROMOTIONVET
+我们的正规军 $UNIT0 已成为老兵。
+
+#UNITPROMOTIONELITE
+我们的老兵 $UNIT0 已成为精锐！
+
+#UNITCAPTURED
+我们的 $UNIT0 被俘了！
+
+#UNITSCAPTURED
+我们的部队被俘了！
+
+#THEIRUNITCAPTURED
+我们俘获了敌方 $UNIT0！
+
+#THEIRUNITSCAPTURED
+我们俘获了敌方部队！
+
+#UNITDESTROYED
+我们的 $UNIT0 被摧毁了！
+
+#UNITSDESTROYED
+我们的部队被摧毁了！
+
+#SHIPSUNK
+糟糕！我们的 $UNIT0 因适航性差沉没了！
+
+#UNITJUNGLEDISEASE
+我们的 $UNIT0 死于丛林黄热病！
+
+#comment ___________________________________________________________________________Barbarian Stuff
+
+#GOODY_MONEY
+我们从 $BARBARIAN0 部落的村庄获得 $NUM0 金币。
+
+#GOODY_MAPS
+友好的 $BARBARIAN0 部落给了我们他们地区的地图。
+
+#GOODY_CITY
+一个先进的 $BARBARIAN0 村庄加入了我们的行列！
+
+#GOODY_NOTHING
+这个 $BARBARIAN0 村庄已无人居住。
+
+#GOODY_SETTLERS
+友好的 $BARBARIAN0 $UNIT1 想加入我们的 $GOVERNMENT2。
+
+#GOODY_MERCENARIES
+这个友好的 $BARBARIAN0 村庄给了我们一个熟练的 $UNIT1。
+
+#GOODY_BARBARIANS
+我们惊动了一个愤怒的 $BARBARIAN0 $UNIT1。
+
+#CIVIL_DISORDER
+$CITY0 的民众惊恐万分。
+
+#CIVIL_DISORDER_OVER
+$CITY0 恢复了秩序。
+
+#CIVIL_DISORDER_INTENSIFIES
+$CITYNAME0 的暴动加剧！暴民摧毁了 $IMPROVEMENT1！
+
+#SETTLEMENT_FOUNDED
+$CITY0 已建立：$DATE1
+
+#SUMMARY_DISEASE
+黄热病袭击 $CITY0。
+
+#POLLUTION
+污染袭击 $CITY0。
+
+#NEWLEADER
+我们的胜利催生了一位伟人单位，$GREAT_LEADER0！
+
+#NEWMILLEADER
+我们的胜利催生了一位伟人单位，$GREAT_LEADER0！
+
+#NEWSCILEADER
+我们近期的科技突破证明了一位伟大科学领袖的才华，$GREAT_LEADER0！
+
+#RESISTANCEQUELLED
+我们的部队已镇压 $NUM0 $<#0:名抵抗者:名抵抗者>！
+
+#RESISTANCEENDS
+$CITY0 的抵抗运动已结束！
+
+#POPDESTROYED
+$CITY0 的一些市民被杀！
+
+#FACDESTROYED
+$CITY0 的 $IMPROVEMENT1 被摧毁了！
+
+#comment ________________________________________________________________________________________WRA...
+
+#CUSTOMNAMES
+#xs 440
+#caption 自定义您的部落
+
+#CUSTOMGENDER
+$NAME0 的性别是什么？
+
+#PREFS
+#caption 偏好
+#y 3
+#itemlist
+   自动存档
+   在城市上显示单位
+   在地图上显示粮食与盾牌
+   显示队伍颜色圆盘
+   回合末始终等待
+   战斗动画
+   我方手动移动动画
+   显示我方手动移动
+   我方自动移动动画
+   显示我方自动移动
+   友军移动动画（建议关闭）
+   显示友军移动（建议关闭）
+   敌军移动动画（建议关闭）
+   显示敌军移动（建议关闭）
+   新手教学模式
+   友方战斗单位取消指令
+   敌方战斗单位取消指令
+   总是建造先前造过的单位
+   启用所有音效
+   启用音乐
+   启用音效
+   显示高级单位动作按钮
+   减少多人游戏弹出窗口
+   多人游戏中不自动选中单位
+   总是重新谈判协议
+   取消重复工人指令
+   总是重新部署空军
+   自动选择下一回合可行动单位
+   Show Wonder Initiation Pop-Up
+   Disable Population Limit Warning
+   Always Renegotiate Deals
+
+#CLEAN_MAP_PREFS
+#caption Clean Map Preferences
+#itemlist
+	Hide Rivers/Flood Plains
+	Hide Mountains
+	Hide Hills
+	Hide Forests/Jungles
+	Hide Terrain Buildings (Mines, Colonies, etc.)
+	Hide Roads/Railroads
+	Hide Irrigation
+	Hide Natural Resources
+	Hide Food/Shield Icons
+	Hide Pollution
+	Hide Territory Boundaries
+	Hide Cities
+	Hide Units
+
+#REALLYQUIT
+#wave 43
+#caption Oh No!
+Do you really want to quit AoI?
+#itemlist
+No, not really.
+Yes, immediately!
+
+#REALLYRETIRE
+#xs 320
+#caption Oh, Come on.
+Are you ready to retire?
+
+No. Why?
+Yes, end this nightmare.
+
+#LOADGAME
+#xs 320
+#caption Saved Game
+^^Difficulty Level: $DIFF0
+^^$TITLE1 $LEADER2 of the $CIVNOUN3
+^^$DATE4
+
+#GAMEOVERMAN
+#xs 440
+#caption Game Over, Man!
+So, this game is, like, over. No further score will be entered.
+
+Good! I'm done!
+Wait, lemme just play 'couple more turns...
+
+#END_GAME_WIN_TT
+#caption You Win!!
+#text
+^Congratulations $WHO1!  You have achieved $TYPE0.
+^
+^Time Spent: $NUM0 $<#0:hour:hours>, $NUM1 $<#1:minute:minutes>, and $NUM2 $<#2:second:seconds>.
+
+#END_GAME_WIN2_TT
+#caption Congratulations!
+#text
+^Time has run out, and you are the victor, $WHO1!
+^
+^Time Spent: $NUM0 $<#0:hour:hours>, $NUM1 $<#1:minute:minutes>, and $NUM2 $<#2:second:seconds>.
+
+#END_GAME_WIN
+#caption You Win!!
+#text
+^Congratulations $WHO1!  You have achieved $TYPE0.
+
+#END_GAME_WIN2
+#caption Congratulations!
+#text
+^Time has run out, and you are the victor, $WHO1!
+
+#END_GAME_LOSS_TT
+#caption We are disgraced!
+^You have suffered $TYPE0.
+^
+^Time Spent: $NUM0 $<#0:hour:hours>, $NUM1 $<#1:minute:minutes>, and $NUM2 $<#2:second:seconds>.
+
+#END_GAME_LOSS
+#caption We are disgraced!
+^You have suffered $TYPE0.
+
+#comment ________________________________________________________MENU "System"
+#comment {G}ame Menu removed, 8/15/01 - JS
+#comment Miscell{A}neous removed 8/27/01 - JS
+#comment {I}nfo Screens removed 09/16/01 - JS
+#comment {A}udio Preferences [(Shift-S)] removed 03/09/02
+#GMENU_MAIN
+#caption Main Menu
+#itemlist
+{M}ap
+{L}oad Game [(Ctrl-L)]
+{N}ew Game [(Ctrl-Shift-Q)]
+{P}references [(Ctrl-P)]
+{R}etire [(Ctrl-Q)]
+{S}ave Game [(Ctrl-S)]
+{Q}uit Game [(ESC)]
+
+#COMMENT canned 09/16 - JS
+#GMENU_INFO
+#caption Info Screens
+#itemlist
+{H}istograph Screen [(F8)]
+{P}alace Screen [(F9)]
+{S}pace Ship Screen [(F10)]
+{D}emographics Screen[(F11)]
+
+#GOTO_CITY
+#caption Goto City
+#itemlist
+
+#GMENU_MAP
+#caption Map
+#itemlist
+{G}rid Controls [(Ctrl-G)]
+{C}enter Screen [(C)]
+Clean {M}ap [(Ctrl-Shift-M)]
+Clean {M}ap Preferences [(Ctrl-Shift-N)]
+{L}ocate City [(Shift-L)]
+$ZOOM0 [(Z)]
+
+#comment Has gone away for now, left in case we change our minds 08/27 -JS 
+#GMENU_MISC
+#caption Miscellaneous 
+#itemlist
+{A}bout Civilization III
+
+#ABOUT_CIV3
+#caption About Civilization III
+Civ 3 was here...
+^Write me.
+
+#comment __________________________________________________________________________________End Menu System
+
+#DAWN_OF_MAN
+#caption Dawn of Civilization
+#xs 400
+#y 10
+^It is $YEARTIME5. Your nation has the following traits: {$STRENGTHS4}. The Age of Imperialism is at its zenith. Take control of your favorite colonial civilization
+and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination. 
+^
+^{$PLAYER0}, your people are {$STRENGTHS4} and have recently mastered $TECHS3.
+^
+^The people have vested [absolute power] in you, trusting that you can uphold your empire's global reputation!
+
+#DAWN_OF_MAN_NO_BONUS
+#caption Dawn of Civilization
+#xs 400
+#y 10
+^It is $YEARTIME5. Your nation has the following traits: {$STRENGTHS4}. The Age of Imperialism is at its zenith. Take control of your favorite colonial civilization
+and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination.  
+^
+^The people have vested [absolute power] in you, trusting that you can uphold your empire's global reputation!
+
+#DAWN_OF_MAN_NO_TECHS
+#caption The Dawn of Civilization
+#xs 400
+#x -5
+#y -5
+^It is $YEARTIME5. Your nation has the following traits: {$STRENGTHS4}. The Age of Imperialism is at its zenith. Take control of your favorite colonial civilization
+and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination.  
+^
+^The people have vested [absolute power] in you, trusting that you can uphold your empire's global reputation!
+
+#DAWN_OF_MAN_BARE
+#caption The Dawn of Civilization
+#xs 400
+#x -5
+#y -5
+^It is $YEARTIME5. Your nation has the following traits: {$STRENGTHS4}. The Age of Imperialism is at its zenith. Take control of your favorite colonial civilization
+and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination.  
+^
+^The people have vested [absolute power] in you, trusting that you can uphold your empire's global reputation!
+
+#DAWN_OF_SCENARIO
+#caption The Dawn of Civilization
+#xs 400
+#x -5
+#y -5
+^It is $YEARTIME5. Your nation has the following traits: {$STRENGTHS4}. The Age of Imperialism is at its zenith. Take control of your favorite colonial civilization
+and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination.  
+^
+^The people have vested [absolute power] in you, trusting that you can uphold your empire's global reputation!
+
+
+
+
+
+
+#comment __________________________________________________________VICTORY AND DEFEAT
+
+#RETIREWARNING
+#xs 440
+#caption End of Game
+^^
+^^AoI IS NEARLY OVER!
+^^
+^^GAME WILL END AT $YEAR0
+^^
+
+#TIMELIMIT
+#xs 440
+#caption End of Game
+^^
+^^AoI IS OVER!
+^^
+^^$YEAR0
+^^
+^^END OF GAME
+^^
+^^WINNER BY SCORE: $CIVNAME1
+^^
+
+#DIPLOVICTORYVOTEOPTION
+#caption League of Nations Vote
+Would you like to hold elections for LoN Secretary-General?
+#itemlist
+Yes.
+No.
+
+#DIPLOVICTORYVOTE
+#xs 400
+#caption Vote for the LoN Secretary-General...
+
+#DIPLOVICTORYVOTERESULTS
+#xs 400
+#caption Voting Results...
+
+#NODIPLOVICTORY
+#caption Voting Results...
+Election was inconclusive; no majority was found.
+
+#comment _______________________________________________________________________________________ADVISOR MESSAGES
+
+#comment ____________________________________________________________________DOMESTIC STATEMENTS
+
+#REVOLUTIONNOTAVAILABLE
+#advisor Domestic Happy
+There's no government switching in AoI!
+
+#REVOLUTION
+#advisor Domestic Surprised
+Our people are overthrowing our $GOVERNMENT0. Our Civilization is descending into Anarchy!
+
+#ALREADYREVOLTING
+#advisor Domestic Angry
+Sir! we are already undergoing a revolt..!
+^
+^Did you take your medication?
+
+#HURRY_CIVIL_DISORDER
+#advisor Domestic Angry
+We cannot hurry production while our city is in civil disorder.
+
+#HURRY_RESISTANCE
+#advisor Domestic Angry
+Silly rabbit! We cannot hurry production while our city is in resistance.
+
+#HURRY_CANNOT
+#advisor Domestic Sad
+We can't hurry $IMPROVEMENT_WONDER_OR_UNIT0, you dim-bulb.
+
+#HURRY_UNAVAILABLE
+#advisor Domestic Angry
+Our current government type prevents us from $LINK<hurrying production=GCON_Hurry>.
+
+#HURRY_NOT_ENOUGH_PEOPLE
+#advisor Domestic Sad
+Rushing this project would cost the lives of too many citizens!
+
+#GOVERNMENT_CANNOT_HURRY
+#advisor Domestic Angry
+We are in the midst of a revolt, sir. We cannot hurry production.
+
+#HURRY_NOT_NECESSARY
+#advisor Domestic Happy
+No need to hurry this, sir.
+
+#SUMMARY_LOW_TREASURY
+#advisor Domestic Sad
+We're running out of cash, Jack!
+
+#SUMMARY_GOLDEN_AGE
+#advisor Domestic Happy
+Our Great Nation has entered a Golden Age!
+
+#SUMMARY_END_GOLDEN_AGE
+#advisor Domestic Sad
+Our Nation's Golden Age has ended. So says our liberal-ass media...
+
+#SUMMARY_SCIENCE_AGE
+#advisor Science Happy
+Our Great Nation has entered an Age of Scientific Discovery!
+
+#SUMMARY_END_SCIENCE_AGE
+#advisor Science Sad
+Our Nation's Age of Scientific Discovery has ended. So says Howard Stern...
+
+
+#SUMMARY_NEW_SMALL_WONDER
+#advisor Domestic Happy
+You better build the $SMALL_WONDER0 before our peeps start freakin' out...
+
+#WONDERCHANGE
+#map_center 0
+#advisor Domestic
+Because $CITY0 can no longer work on $LINK0, production has been switched to $LINK1.
+#itemlist
+Those rascals! Lemme' pick another!
+Yea, that's good.
+
+#comment LINK = one of the Great Wonders
+#WONDERPRODUCE
+#map_center 0
+#advisor Domestic
+Our intel reports suggest that the $CIVADJ1 city of $CITY0 has completed a great project, the $LINK0.
+
+#SETTLEMENTTOONEAR
+#xs 320
+#wave 3
+#advisor Domestic Sad
+We cannot build cities so close to each other.
+
+#comment ___________________________________________________________________________________DOMESTIC GAME STOPPERS
+
+#MIMIMI
+#xs 320
+#advisor Domestic Sad
+^A previous terrain enhancement ($MINE_OR_IRRIGATION0) will be replaced by this
+operation. Do you wish to continue?
+
+Cancel action.
+Continue.
+
+#DISBAND_NONCOM
+#advisor Domestic 
+#xs 320
+Disband $UNIT0?
+Pardon me but these are OUR people. Do you really want to disband them?
+#itemlist
+Yes, we need to!
+No. Maybe you are right, advisor.
+
+#SACRIFICE_REPORT
+The Sacrifice of $UNIT0 has pleased the gods!  Culture rises $NUM1 in $CITY2
+
+
+#SACRIFICE
+#advisor Domestic 
+#xs 320
+Sacrifice $UNIT0?
+I know these people aren't native to our land, but do you really want to sacrifice them?  
+Sacrificing them will gain your city $NUM1 points of culture.
+#itemlist
+Yes, let the blood flow!
+No. Maybe you are right, advisor.
+
+#MELTDOWN
+#map_center 0
+#advisor Domestic Sad
+#xs 440
+#text
+There's been a cordite explosion in $CITY0! Many are dead,
+and pollution has crippled production!
+#itemlist
+Zoom to City.
+Oh well. Let's deal with it!
+
+#ABANDONBASE
+#map_center 0
+#xs 320
+#advisor Domestic Angry
+$CITY0 is not growing, yet it cannot complete the $UNIT1 until its population is higher.
+What shall we do?
+#itemlist
+Delay production.
+Zoom to $CITY0.
+Abandon $CITY0.
+
+#CONFIRM_ABANDON_CITY
+#comment This popup is displayed when the player chooses "Abandon City" from the context menu.
+#advisor Domestic Angry
+Are you sure you want to abandon $CITY0?
+#itemlist
+Yes, we don't want it anymore.
+No. Sorry.
+#active 1
+
+#MAINTSHORT
+#map_center 1
+#xs 400
+#wave 24
+#advisor Domestic Angry
+#text
+We can no longer support our $IMPROVEMENT0 at $CITY1. We must think more about our treasury!
+#itemlist
+Proceed
+What's the big picture?
+
+#NEW_GOVERNMENT_AVAILABLE
+#advisor Domestic Surprised
+#text
+$RULER_TITLE0, our people yearn for a change in government to
+^^$LINK0.
+^Shall we encourage a revolution?
+#itemlist
+Tell me more about governments.
+Yes, let the revolt begin!
+No. We are happy with [$GOVERNMENT2].
+#active 2
+
+#IMPROVEMENT_COMPLETE
+#map_center 1
+#advisor Domestic Happy
+#text
+$RULER_TITLE0, $CITY1 has produced
+^^$LINK0.
+^Shall we begin work on
+^^$DROPLINK0?
+#itemlist
+Zoom to [$CITY1].
+OK.
+#active 1
+
+#comment I have manually inserted a map_center here.  This is an odd beast because it is not a popup,
+#comment rather a graphicwin.
+#WONDERSPLASH
+$RULER_TITLE0, we have completed the $LINK0 in $CITY1.
+
+#IMPROVEMENT_SCRAP
+#advisor Domestic Sad
+#text
+Are you sure you want to sell this improvement for $NUM0 gold and $NUM1 $<#1:shield:shields>?
+#itemlist
+Sure I'm sure!
+No I've had second thoughts!
+
+#SUMMARY_PLAGUE
+Horrors! $PLAGUE1 strikes $CITY0!
+
+
+#PLAGUE_KILL
+$UNIT0 has been killed by $PLAGUE1!
+
+#VERBOSE_PLAGUE
+#map_center 0
+#advisor Domestic Sad
+#text
+$RULER_TITLE1, the citizens of $CITY0 are dying of $PLAGUE2. 
+Who knows how long this scourge will continue, but be wary of bringing other units into $CITY0 while it lasts!
+#itemlist
+Continue.
+Zoom to city.
+
+
+
+#VERBOSE_DISEASE_UNKNOWN
+#map_center 0
+#advisor Domestic Sad
+#text
+$RULER_TITLE1, the citizens of $CITY0 are dying of $LINK<Yellow Fever=GCON_Disease>. Our $WISEMEN2 think that we could cure this pestilence once and for all if we discover the $LINK<20th Century Medicine=TECH_20th_Century_Medicine> tech.
+#itemlist
+Continue.
+Zoom to city.
+
+#VERBOSE_DISEASE_TERRAIN
+#map_center 0
+#advisor Domestic Sad
+#text
+$RULER_TITLE1, the citizens of $CITY0 are dying of $LINK<Yellow Fever=GCON_Disease>. Our $WISEMEN2 think that conditions
+in the surrounding [$TERRAIN3] may be unhealthy although we could cure this pestilence once and for all if we discover 
+the $LINK<20th Century Medicine=TECH_20th_Century_Medicine> tech.
+#itemlist
+Zoom to city.
+Continue.
+#active 1
+
+#comment In this case IMPROVEMENT is either Aqueduct or Hospital.
+#POPULATION_LIMIT
+#map_center 1
+#advisor Domestic Happy
+#text
+$RULER_TITLE0, the city of $CITY1 does not have the sanitation it needs to support a larger population. It needs the
+[$IMPROVEMENT2] improvement. $CITY1 is currently working on [$IMPROVEMENT_WONDER_OR_UNIT3]; shall we switch to [$IMPROVEMENT2]?
+#itemlist
+Yes, switch immediately.
+Let $CITY1 complete its [$IMPROVEMENT_WONDER_OR_UNIT3] then start the [$IMPROVEMENT2.]
+No, $CITY1 is doing just fine.
+No, and don't ask me again!
+#active 2
+
+#CONFIRMREVOLUTION
+#advisor Domestic
+You say you want a Revolution?
+#itemlist
+Yes. You know it's gonna be alright.
+No. You can count me out.
+
+#CONFIRMSWITCH
+#advisor Domestic Happy
+Are you aware that switching to $IMPROVEMENT_WONDER_OR_UNIT0 will waste $NUM0 $<#0:shield:shields>.
+#itemlist
+Do it!!
+No way...We should reconsider.
+
+#HURRY_PEOPLE
+#advisor Domestic Sad
+#text
+Hurrying $IMPROVEMENT_WONDER_OR_UNIT0 could cost the lives of $NUM0 citizens...
+#itemlist
+What?! Get crackin'!
+No, no, no.
+
+#HURRY_NOT_ENOUGH_GOLD
+#advisor Domestic Angry
+Umm.. sir. We'd need at least $NUM0 gold to do that.
+
+#HURRY_GOLD
+#advisor Domestic Surprised
+#text
+Are you sure? Hurrying $IMPROVEMENT_WONDER_OR_UNIT0 will cost $NUM0 gold...
+#itemlist
+Don't argue with me. Start counting!
+Oh, I see. Never mind.
+
+#CONFIRMCANCELTERRAFORM
+#advisor Domestic
+This worker has been ordered to $ORDERS0 and will be done in $NUM0 turns.
+^Do you want them to stop?
+#itemlist
+Yes. There is more important work to do.
+No. Carry on.
+
+#CANCELGOVCITIZENS
+#advisor Domestic
+Are you sure you want to stop the governor from managing this city's citizens?
+#itemlist
+Yes.
+No.
+#active 1
+
+#comment _______________________________________________________________DOMESTIC Civil Disorder Reports
+
+#DISORDER_REPORT_ENTERTAINERS
+#map_center 1
+#advisor Domestic Angry
+#wave 1
+#text
+[$CITY1 has lost all productivity, due to demonstrations and general unrest!]
+^The people want entertainment, luxuries, and city improvements...
+^What shall we do?
+#itemlist
+I'll deal with "the people" of $CITY1, later.
+Give them some entertainment.
+Zoom to $CITY1.
+#active 1
+
+#DISORDERNEWS
+#advisor Sad
+$CITY0 in flames. Film at eleven.
+
+#DISORDER_REPORT
+#map_center 1
+#advisor Domestic Angry
+#wave 1
+#text
+$CITY1 has basically [Shut Down].
+^The people are rioting!
+^What shall we do?
+#itemlist
+Don't worry about it. I'll tend to $CITY1 later.
+#itemindex 2
+Zoom to $CITY1.
+#active 0
+
+#DISORDER_REPORT_ENTERTAINERS_WAR
+#map_center 1
+#advisor Domestic Angry
+#wave 1
+#text
+[$CITY1 has lost all productivity!]
+^The people are rioting because of the war.
+^What shall we do?
+#itemlist
+Let them riot! I don't care.
+Give them some entertainment.
+Zoom to $CITY1.
+#active 1
+
+#DISORDER_REPORT_WAR
+#map_center 1
+#advisor Domestic Sad
+#wave 1
+#text
+I am sorry to report that [$CITY1 has lost all productivity.]
+^The people are rioting because of the war.
+^What shall we do?
+#itemlist
+Let them demonstrate for all I care!
+#itemindex 2
+Zoom to $CITY1.
+#active 0
+
+#NOSUPPORT
+#xs 320
+#wave 24
+#advisor Military Angry
+We have insufficient gold to continue supporting all our units.
+^One $UNIT1 unit will be disbanded. (Someone should be looking after our treasury!)
+
+#WHICHICON
+#caption Which Action?
+What would you like to do?
+
+#comment ___________________________________________________________________________MILITARY STATEMENTS
+#comment __________________________________________________Barbarians
+
+#SUMMARY_BARBARIAN_EXPLOSION_CITY
+#advisor Military Surprised
+We have heard reports of a massive barbarian uprising near $CITY0!
+
+
+#BARBARIAN_CAPTURE_CITY_PRODUCTION
+#map_center 0
+#advisor Military Angry
+#wave 0
+$CITY0 has been $LINK<pillaged=GCON_Barbarians> by the $BARBARIAN1s!
+Our work on $IMPROVEMENT_WONDER_OR_UNIT2 has been destroyed!
+
+
+#BARBARIAN_CAPTURE_CITY_POPULATION
+#map_center 0
+#advisor Military Angry
+#wave 0
+$CITY0 has been $LINK<pillaged=GCON_Barbarians> by the $BARBARIAN1 tribe!
+Some of our people were lost!
+
+
+#BARBARIAN_CAPTURE_CITY_GOLD
+#map_center 0
+#advisor Military Angry
+#wave 0
+$CITY0 was $LINK<ransacked=GCON_Barbarians> by $BARBARIAN1 tribe!
+They have carried away $NUM0 gold! We [must build] our military!
+
+
+#BARBARIAN_DESTROY_WALLS
+#map_center 1
+#advisor Military Angry
+#wave 0
+$CITY1 has been attacked by $BARBARIAN2s! They have destroyed the $WALLS3!
+Let us build up our army, $TITLE0. Please!
+
+
+#COLONY_BARBS
+#advisor Military Angry
+Our $RESOURCE0 colony was overrun by a tribe of $BARBARIAN1s. We should be protecting our colonies better!
+
+
+#COLONY_CIV
+#advisor Military Angry
+Our $RESOURCE0 colony near $CITY2 was overrun by the evil $CIVNOUN1. We should be protecting our colonies!;
+
+#comment ______________________________________________________________________________________Conquest and Loss
+
+#WE_CONVERT_CITY
+#map_center 1
+#advisor Military Happy
+$RULER_TITLE0, the loyal citizens of $CITY1 have $LINK<overthrown=GCON_Conversion> their oppressors and have pledged allegiance to us!
+They yearn to be with us.
+#itemlist
+Great! Install a new governor.
+We don't want $CITY1. Rebuff the rebels.
+
+#WE_CAPTURE_FLAG
+#map_center 0
+#advisor Military Happy
+We have captured $CITY0's raw materials!
+
+#THEY_CAPTURE_FLAG
+#map_center 0
+#advisor Military Angry
+$CITY0 has captured our raw materials!
+
+#THEY_TOOK_FLAG
+#map_center 0
+#advisor Military Angry
+$CITY0 has taken our raw materials!  Let's get them back!
+
+#WE_RETURNED_FLAG
+#map_center 0
+#advisor Military Happy
+We have cashed in more $CITY0. 
+Click $LINK<here=GCON_El-J_RM_Strategies> to learn about raw material strategies.
+
+#THEY_RETURNED_FLAG
+#map_center 0
+#advisor Military Angy
+$CITY0 have cashed in more $CITY1.
+
+#WE_CONVERT_CITY_WITH_WONDER
+#map_center 1
+#advisor Military Happy
+$RULER_TITLE0, the citizens of $CITY1 have $LINK<overthrown=GCON_Conversion>their oppressors and pledged allegiance to us!
+^And I am honored to report that the city contains $WONDER3!
+#itemlist
+Wow! Install a new governor.
+Don't want $CITY1. Rebuff the rebels.
+
+#THEY_REFUSED_TO_CONVERT_CITY
+#map_center 1
+#advisor Military Happy
+$RULER_TITLE0, the people of $CITY1 have risen up in revolt and $LINK<pledged
+allegiance=GCON_Conversion> to the $CIVNOUN3!
+^However, the $CIVADJ2 government refuses to acknowledge their claim!
+^Thus, we have regained control of $CITY1!
+
+#THEY_CONVERT_CITY
+#map_center 1
+#advisor Military Angry
+#wave 2
+Terrible news, $RULER_TITLE0!
+^The people of $CITY1 have $LINK<deposed=GCON_Conversion> our governor and pledged allegiance to the treacherous $CIVNOUN2!
+^Word is, the people of $CITY1 "admire" the so called "culture" of the $CIVNOUN2... Imagine.
+
+#THEY_CONVERT_CITY_WITH_WONDER
+#map_center 1
+#advisor Military Angry
+#wave 2
+Terrible news, $RULER_TITLE0!
+^The people of $CITY1 have $LINK<deposed=GCON_Conversion> our governor and pledged allegiance to the treacherous $CIVNOUN2!
+^Because of this treachery, $RULER_TITLE0, we have lost control of $WONDER3!
+
+#WE_DESTROY_CITY_GOLD
+#map_center 1
+#advisor Military Happy
+$RULER_TITLE0, once again our magnificent armies are [victorious!]
+^We have destroyed $CITY1 and "liberated" $NUM0 gold.
+
+#THEY_DESTROY_CITY_GOLD
+#map_center 1
+#advisor Military Angry
+Terrible news, $RULER_TITLE0!
+^The evil $CIVNOUN2 have stolen [$NUM0 gold] from $CITY1 and burned it to the ground!
+^They should pay dearly for this atrocity!
+
+#WE_CAPTURE_CITY_GOLD
+#map_center 1
+#advisor Military Happy
+$RULER_TITLE0, once again our magnificent armies are [victorious!]
+^We captured $CITY1 and "liberated" $NUM0 gold.
+#itemlist
+Great! Install a new governor.
+We don't want it. Raze the city!
+
+#SEIZE_CITY_WITH_WONDER
+#map_center 1
+#advisor Military Happy
+$RULER_TITLE0, once again our magnificent armies are victorious!
+^We captured $CITY1 from which we "liberated" $NUM0 gold.
+^And I am honored to report that we now control $WONDER3!
+#itemlist
+Great! Install a new governor.
+We don't want it. Raze the city!
+
+#THEY_RAZE_CITY_GOLD
+#map_center 1
+#advisor Military Angry
+#wave 2
+Terrible news, $RULER_TITLE0!
+^The evil $CIVNOUN2 have stolen [$NUM0 gold] from $CITY1 and burned it to the ground!
+^They should pay dearly for this atrocity!
+
+#CITY_RAZED_WITH_WONDER
+#map_center 1
+#advisor Military Angry
+Terrible news, $RULER_TITLE0!
+^$CITY1 was razed by the [evil $CIVNOUN2!]
+^They have stolen [$NUM0 gold] from its vaults and [destroyed $WONDER3!]
+^They are beasts, and must be dealt with harshly.
+
+#THEY_CAPTURE_CITY_GOLD
+#map_center 1
+#advisor Military Angry
+#wave 2
+Terrible news, $RULER_TITLE0!
+^$CITY1 was captured by the [evil $CIVNOUN2!]
+^They have stolen [$NUM0 gold] from its vaults.
+
+#CITY_LOST_WITH_WONDER
+#map_center 1
+#advisor Military Angry
+Terrible news, $RULER_TITLE0!
+^The [evil $CIVNOUN2] have captured $CITY1 -- along with $WONDER3!
+^They have also stolen [$NUM0 gold] from its vaults.
+^We must make them pay!
+
+
+#comment ____________________________________________________________________________________Game Rules
+
+#RESISTERS
+#map_center 2
+#advisor Military Angry
+$RULER_TITLE0, there $<#0:is:are> $NUM0 $<#0:resister:resisters> in $CITY1.
+^We should garrison $CITY1 with strong units to smash the resistance.
+
+#comment _____________________________________________________________________________________MILITARY GAMESTOPPERS
+
+#CIV_DESTROYED_BY_PLAYER_NO_MODAL
+#advisor Military Happy
+#text
+We have destroyed the $CULTURAL_LEVEL3 $CIVNOUN0, $RULER_TITLE2.
+
+#CIV_DESTROYED_BY_PLAYER
+#advisor Military Happy
+#text
+We have destroyed the $CULTURAL_LEVEL3 $CIVNOUN0, $RULER_TITLE2.
+#itemlist
+What's the big picture?
+Good! They deserved it. Carry on...
+#active 1
+
+#DISBAND
+#xs 320
+#advisor Military Surprised
+Disband $UNIT0?
+^All due respect, but offense [is] the best defense.
+^Are you sure?
+#itemlist
+Yes, we need to!
+No. Maybe you are right, advisor.
+
+#UPGRADE
+#xs 320
+#advisor Military Happy
+Upgrade $UNIT0 to $UNIT1 for $NUM0 gold?
+#itemlist
+Yes.
+No.
+
+#NO_UNITS_TO_UPGRADE_ALL
+#advisor Military Sad
+We have not a single $UNIT0 which can be upgraded!
+
+#NO_GOLD_TO_UPGRADE_ALL
+#advisor Military Sad
+We would need $NUM0 gold in order to complete all the upgrades!
+
+#UPGRADE_ALL
+#advisor Military Happy
+Upgrade each $UNIT0 ($NUM0 total) for $NUM1 gold?
+#itemlist
+Yes.
+No.
+
+#CANTCONFIRMWAR
+#advisor Military Sad
+Sir, we can't break our locked alliance!
+
+#CONFIRMWAR
+#advisor Military Angry
+Let us destroy them, sir!
+#itemlist
+You're right! They [are] scum!
+No. We should respect our neighbors.
+#active 1
+
+#OURNUKEFAILED
+#advisor Military Angry
+Our [expensive] nuclear missile was intercepted by their +#@%! @+!#% [SDI Defense!]
+
+#MILITARYNUKE
+#advisor Surprised
+Good? Bad? You're the one with the nukes.
+
+#THEIRNUKEFAILEDBYUS
+#advisor Military Happy
+One of the $CIVADJ0 nuclear missiles was destroyed by our [superior SDI missile Defense system!]
+
+#THEIRNUKEFAILEDBYOTHERS
+#advisor Military Sad
+The $CIVADJ0 nuke was shot down by the $CIVADJ1 SDI Defense!
+
+#comment ________________________________________________________________________________________FOREIGN STATEMENTS
+
+#MUTUALPROTECTIONOURWAR
+#advisor Foreign Angry
+$CIVNAME0 has attacked our "brothers" in $CIVNAME1. Our $LINK<mutual protection pact=GCON_Agreements> requires
+us to declare war against $CIVNAME0.
+
+
+#MUTUALPROTECTIONWARONUS
+#advisor Foreign Angry
+Our righteous crusade against the sniveling $CIVNAME0, has caused the $CIVNAME1 to declare war on us!
+^They had a $LINK<mutual protection pact=GCON_Agreements>!
+
+
+#MILITARYALLIANCEOURWAR
+#advisor Foreign Happy
+We have agreed with $CIVNAME0 to punish $CIVNAME1. We declare war upon $CIVNAME1.
+
+
+#MILITARYALLIANCEWARONUS
+#advisor Foreign Angry
+The treacherous $CIVNAME0 and the evil $CIVNAME1 have declared war on us! They have a military alliance to destroy us!
+
+
+#MAKEPEACE
+#advisor Foreign Happy
+$CIVNAME0 and $CIVNAME1 have signed a peace treaty.
+
+
+#MUTUALPROTECTIONPACT
+#advisor Foreign
+$CIVNAME0 and $CIVNAME1 have signed a mutual protection pact.
+
+
+#MILITARYALLIANCEAGAINSTUS
+#advisor Foreign Angry
+$CIVNAME0 and $CIVNAME1 have signed a military alliance against us!
+
+
+#MILITARYALLIANCE
+#advisor Foreign
+$CIVNAME0 and $CIVNAME1 have signed a military alliance against $CIVNAME2.
+
+
+#TRADEEMBARGO
+#advisor Foreign Angry
+$CIVNAME0 and $CIVNAME1 have signed a trade embargo against us.
+^Didn't I tell you they were evil...?
+
+
+#TRADEEMBARGOENDS
+#advisor Foreign Happy
+The trade embargo against us between $CIVNAME0 and $CIVNAME1 has ended.
+
+
+#SUMMARY_CIV_DESTROYED_BY_CIV
+#advisor Foreign Sad
+The rampaging $CIVADJ1 forces have destroyed the $CIVNOUN0.
+
+
+#SUMMARY_CIV_DESTROYED
+#advisor Foreign Happy
+The $CIVNOUN0 have been destroyed.
+
+
+#SUMMARY_THEY_DECLARE_WAR_ON_US
+#advisor Foreign Angry
+The $CIVNOUN0 declared war on us!
+
+
+#SUMMARY_DECLARE_WAR
+#advisor Foreign Surprised
+$CIVNAME0 declared war on the $CIVNOUN1.
+
+
+#TECH_MUST_SELECT_FOR_STEALING
+#map_center 1
+#advisor Foreign Happy
+Our agent in $CITY1 needs to know what area of research to pursue, $RULER_TITLE0.
+
+#TECH_THEFT_CONFIRMATION
+#advisor Foreign Happy
+Would you like us to steal, $LINK0, $RULER_TITLE0?
+
+#TECH_HAS_NOT_LEARNED
+#advisor Foreign Happy
+$RULER_TITLE0, $TITLE1 $LEADER2 doesn't understand these secrets.
+
+
+#TECH_ALREADY_LEARNED_STEALING
+#advisor Foreign Happy
+$RULER_TITLE0, we've already learned these secrets.
+
+#CARROT
+#advisor Happy
+Compared to you, most people have the IQ of a carrot...
+
+
+#NODIPLOMACY
+#advisor Foreign Angry
+The $CIVNOUN0 refused to acknowledge our envoy!
+
+
+#FA_NO_KNOWLEDGE
+Sorry, but we have no knowledge of the $CIVADJ0 military.
+
+
+#FA_BEST_UNIT
+The best unit the $CIVNOUN0 have [-- that we know of --] is the $UNIT1.
+
+
+#FA_CULTURAL
+The $CIVADJ0 people are [$CULTURAL_OPINION1] our culture.
+
+
+#FA_NO_CAN_TRADE
+We cannot trade with the $CIVADJ0 people. We need a $LINK<viable trade route=GCON_Trade>.
+
+
+#FA_IMPORT_GOOD
+We could trade with the $CIVNOUN0 if you like, sire. They have some fine $RESOURCES1 to trade.
+
+
+#FA_NO_SURPLUS
+Unfortunately, the $CIVNOUN0 do not have any surplus resources to trade with us.
+
+
+#FA_WE_NO_SURPLUS
+We have no surplus goods to trade to the $CIVNOUN0.
+
+
+#FA_EXPORT_GOOD
+The $CIVNOUN0 might go for some of our $RESOURCES1.
+
+
+#comment MOOD = happy, indifferent, annoyed
+#FA_HAPPINESS_1
+The $CIVNOUN0 are $MOOD1 toward us.
+
+#FA_HAPPINESS_2
+The $CIVNOUN0 are $MOOD1 with us.
+
+#comment ________________________________________________________________________________________FOREIGN GAMESTOPPERS
+
+#CONFIRMDIPLOMACY
+#advisor Foreign Happy
+The $CIVNOUN0 have sent an envoy to meet with our diplomats. Will you see them?
+#itemlist
+Yes and break out the Montecristos and Johnny Walker Blue.
+No. Send them away at once!
+
+
+#CONFIRMRENEGOTIATEPEACE
+#advisor Foreign Surprised
+Are you sure we should renegotiate peace?
+#itemlist
+Yes. Absolutely.
+No. Maybe not.
+#active 1
+
+
+#DECLARE_WAR
+#advisor Foreign Sad
+#text
+$RULER_TITLE1, this will cause war with the $CIVADJ0 people.
+^Are you sure?
+#itemlist
+I said [DO IT!]
+No. You're right, perhaps we should re-consider.
+#active 1
+
+
+#VERBOSE_CIV_DESTROYED
+#advisor Foreign Sad
+#text
+$RULER_TITLE2, we have news, the $CULTURAL_LEVEL3 $CIVNOUN0 were destroyed.
+#itemlist
+What's the big picture?
+Well that's just too bad...
+#active 1
+
+
+#VERBOSE_CIV_DESTROYED_BY_CIV
+#advisor Foreign Sad
+#text
+$RULER_TITLE2, the $CULTURAL_LEVEL3 $CIVNOUN0 were destroyed by $CIVADJ1 forces.
+#itemlist
+What's the big picture?
+Well that's just too bad, isn't it?
+#active 1
+
+#comment _________________________________________________________________________________________SCIENCE STATEMENTS
+
+#TECH_FREE
+#advisor Science Happy
+$RULER_TITLE0, our $WISEMEN1 have mastered the secret of $LINK0.
+
+#GOODY_TECH
+#advisor Science Happy
+The $BARBARIAN0 tribe has taught us 
+^^$LINK0.
+
+#TECH_MUST_SELECT_FOR_RESEARCH
+#advisor Science Angry
+$RULER_TITLE0, our $WISEMEN1 need guidance. What shall we research?
+
+#TECH_ALREADY_LEARNED
+#advisor Science Angry
+$RULER_TITLE0, we know this technology already...you knucklehead.
+
+#TECH_CIVILOPEDIA_LINKS
+#advisor Science
+View the Deluxe Civilopedia entry for:
+
+#comment these next two popups are now graphic windows.  So the strings here in script are just
+#comment text strings.  Please do not add popup control lines to them.
+#TECH_NEW_ERA1
+$TITLE0, our historians agree, we have entered a distinctly new age in our development!
+
+#TECH_NEW_ERA2
+The discoveries of our $WISEMEN1 have led to a new era of prosperity for our people, $RULER_TITLE0!
+
+#LOSTSPACESHIP
+#advisor Science Angry
+The $CIVNOUN0 have destroyed our spaceship!
+
+#DESTROYEDSPACESHIP
+#advisor Science Happy
+We have destroyed the $CIVADJ0 spaceship!
+
+#SUMMARY_THEIR_SPACESHIP_PART
+#advisor Science Surprised
+The $CIVNOUN0 have added $SPACESHIP_PART1 to their ship.
+
+#SUMMARY_WONDER_OBSOLETE
+#advisor Science Sad
+The discovery of $TECH0 has rendered $WONDER1 obsolete.
+
+#SUMMARY_REVEAL_MAP
+#advisor Science Happy
+The discovery of $TECH0 has revealed the entire world to you!
+
+#comment _______________________________________________________________________________________SCIENCE GAMESTOPPERS
+
+#TECH_ADVANCED
+#advisor Science
+#text
+^$RULER_TITLE0, our $WISEMEN1 have learned the secret of
+^^$LINK0.
+^What shall we research now?
+^^$DROPLINK0.
+#itemlist
+OK. Sounds good.
+Show me the damn tech tree!
+
+
+#TECH_ACQUIRED_ONE_SOURCE
+#advisor Science
+#text
+$RULER_TITLE0, we learned the secrets of $TECH3 from the $CIVNOUN_OR_BARBARIAN2.
+So what should our $WISEMEN1 look into next?
+^^$DROPLINK0
+#itemlist
+OK.
+Show me the damn tech tree!
+
+
+#TECH_ACQUIRED_TWO_SOURCES
+#advisor Science
+#text
+$RULER_TITLE0, we learned the secrets of $TECH4 from the $CIVNOUN_OR_BARBARIAN2 and the $CIVNOUN_OR_BARBARIAN3.
+So what should our $WISEMEN1 look into next?
+^^$DROPLINK0
+#itemlist
+OK.
+Show me the damn tech tree!
+
+
+#TECH_FIRST
+#advisor Science
+#text
+$RULER_TITLE0, our $WISEMEN1 need direction.
+^Shall we look into the secrets of
+^^$DROPLINK0?
+#itemlist
+OK.
+Show me the damn tech tree!
+
+
+#comment ____________________________________________________________________________________________TRADE STATEMENTS
+
+#LOSTGOOD
+#advisor Trade Surprised
+We lost our supply of $RESOURCES0!
+
+
+#GOODDISAPPEARED
+#advisor Trade Surprised
+This source of $RESOURCES0 has been exhausted!
+
+
+#GOODAPPEARED
+#advisor Trade Happy
+We have discovered a new source of $RESOURCES0!
+
+
+#comment ___________________________________________________________________________________CULTURAL STATEMENTS
+
+#CULTUREBORDERVERBOSE
+#map_center 1
+#advisor Cultural happy
+$RULER_TITLE0, the borders of $CITY1 expand because of its high $LINK<culture=GCON_Culture>!
+
+#CULTUREBORDEROVER
+#advisor Cultural Sad
+Our borders have shrunk due to declining culture.
+
+
+#SUMMARY_TRAVELERS_REPORT
+#advisor Cultural
+The $CIVNOUN0 are building the $WONDER1 wonder.
+
+
+#VERBOSE_TRAVELERS_REPORT
+#advisor Cultural
+#text
+the $CIVNOUN0 have begun a great work,
+^^$LINK0.
+#itemlist
+Big Deal.
+What's the big picture?
+
+#comment _______________________________________________________________________________________OTHER STATEMENTS
+
+#comment ______________________________________________________________________________________OTHER GAMESTOPPERS
+
+#UNIT_PRODUCED_LEADER
+#advisor Military Happy
+#x 10
+#y 40
+#xs 320
+#caption Rename this bad-ass unit?
+
+Name:
+
+#RENAME_UNIT
+#advisor Military Surprised
+#x 10
+#y 40
+#xs 320
+#caption Rename $UNIT0?
+
+Name:
+
+#NOTENOUGHGOLD
+Not enough gold.
+
+#TOOMANYCITIES
+Too many cities.
+
+#NEWCITY
+#advisor Cultural Happy
+#x 10
+#y 40
+#xs 320
+#caption Name this town?
+
+Name:
+
+#BADCITYNAME
+#advisor Cultural Sad
+#text
+A city already exists with this name. 
+^{Please} choose a [unique] name.
+
+#RENAME_CITY
+#advisor Cultural Surprised
+#caption Rename $CITY0?
+#x 10
+#y 40
+#xs 320
+
+Name:
+
+#ENEMY_UNIT_DOUBLECLICK
+#caption $CIVADJ0 $UNIT1
+#text
+What is it?
+#itemlist
+We wish to meet with your diplomats.
+Nothing. Sorry!
+
+#GOODEVIL
+#advisor Happy
+$OURCIV0 will always triumph, because $ENEMYCIV1 is dumb.
+
+#DISEMBARK
+Disembark?
+#itemlist
+Never mind.
+Unload all.
+#active 1
+
+#SELECT_TRANSPORT
+#caption What Transport?
+Select a steam transport to board:
+
+#CREATE_UNIT
+#caption What type of unit?
+Select a unit type to create:
+
+#MOVE_AHEAD_PONY
+#xs 440
+#caption Select number of turns to advance
+#listbox
+#button Five
+#button Ten
+#button Twenty
+#button Fifty
+#button Hundred
+#button Cancel
+
+#SELECT_ASSASSIN
+#caption What should be targeted?
+Select a target for attack:
+
+#CHANGEMOBILIZATION
+#xs 400
+Set mobilization level to...
+#itemlist
+Normalcy
+War-Time
+
+#PICKWHOM
+#xs 400
+#caption Pick the civilization...
+
+#CHANGE_GOVERNMENT
+#caption Government Types
+#text
+Select a new government type.
+
+#comment____ This messages are displayed in the Foreign screen when a user wants to replace a leader in a circle with another leader
+#MORE_CIVS_FA_1
+#x 70
+#y 125
+#xs 130
+#caption Cannot Display Leader!
+#text
+^^You must select one (only one) leader other than yourself to replace.
+
+#comment __________________________________________________________________________________________ESPIONAGE
+
+#ESPIONAGE_DIPLOMATIC_MISSION_UNAVAILABLE
+#caption Foreign Ministry
+We cannot conduct diplomatic missions because we don't know of any other civilizations.
+
+#ESPIONAGE_DIPLOMATIC_MISSION_CURRENTLY_UNAVAILABLE
+#caption Foreign Ministry
+Diplomatic missions are currently unavailable.
+
+#ESPIONAGE_SPY_MISSION_UNAVAILABLE
+#caption Foreign Ministry
+We cannot conduct spy missions because we don't know of any other civilizations.
+
+#ESPIONAGE_SPY_MISSION_CURRENTLY_UNAVAILABLE
+#caption Foreign Ministry
+Spy missions are currently unavailable.
+
+#ESPIONAGE_DIPLOMATIC_MISSION_SELECT2
+#caption Foreign Ministry
+What shall we do, $RULER_TITLE0?
+
+#ESPIONAGE_DIPLOMATIC_MISSION_SELECT
+#caption Espionage in $CITY0
+What shall we do, $RULER_TITLE1?
+
+#ESPIONAGE_SPY_MISSION_SELECT
+#caption Espionage in $CITY0
+Select the spy mission to conduct.
+
+#ESPIONAGE_SAFETY_LEVEL
+#advisor Foreign Happy
+#text
+We should perform this mission:
+#itemlist
+[Immediately] ($NUM0 gold - low chance of success)
+[Carefully]   ($NUM1 gold - moderate chance of success)
+[Safely]      ($NUM2 gold - high chance of success)
+#itemindex -1
+[Wait!] These choices are too risky. Let's step back and reassess.
+
+#ESPIONAGE_START_MISSION_ESTABLISH_EMBASSY
+#caption Foreign Ministry
+Establish an embassy with whom?
+
+#ESPIONAGE_NO_EMBASSIES_AT_THIS_TIME
+#caption Foreign Ministry
+We cannot establish any new embassies at this time.
+
+#ESPIONAGE_MISSION_ESTABLISH_EMBASSY_SUCCESS
+#map_center 3
+#advisor Foreign Happy
+$TITLE0, we have successfully established an embassy in the
+$CIVADJ1 $CITYSIZE2 of $CITY3.
+
+#ESPIONAGE_FOREIGN_EMBASSY_ESTABLISHED
+#advisor Foreign Happy
+$TITLE0, $LEADER1 of the $CIVNOUN2 has established an embassy in our capital city.
+
+#ESPIONAGE_START_MISSION_INVESTIGATE_CITY
+#caption Espionage in $CITY0
+Choose a city to investigate.
+
+#ESPIONAGE_MISSION_INVESTIGATE_CITY_IMMUNE
+#caption Espionage in $CITY0
+The $CIVADJ1 people are immune to city investigations.
+
+#ESPIONAGE_MISSION_INVESTIGATE_CITY_SUCCESS
+#caption Espionage in $CITY0
+Our agents have conducted an investigation of the city of $CITY1.
+
+#comment ______________________________________________________________________________ESPIONAGE SPIES
+
+#ESPIONAGE_NO_CIVS_WITHOUT_MOLES
+#caption Foreign Ministry
+We have spies in every civilization we know.
+
+
+#ESPIONAGE_START_MISSION_PLANT_MOLE
+#caption Foreign Ministry
+Where do you want the spy.
+
+
+#ESPIONAGE_MISSION_PLANT_MOLE_SUCCESS
+#caption Foreign Ministry
+We now have an agent in $CITY0.
+
+
+#ESPIONAGE_MISSION_PLANT_MOLE_FAILURE
+#caption Foreign Ministry
+Our agent in $CITY0 was caught, interogated, and killed. $TITLE1 $LEADER2 is pretty pissed.
+
+
+#ESPIONAGE_CAUGHT_MOLE
+#advisor Foreign Angry
+We have caught that rat-fink $TITLE0 $LEADER1 of the $CIVNOUN2 attempting to plant a spy in our capital.
+
+
+#ESPIONAGE_START_MISSION_EXPOSE_MOLE
+#caption Foreign Ministry
+Choose a civilization from which to expose a spy.
+
+
+#ESPIONAGE_MISSION_EXPOSE_MOLE_IMMUNE
+#caption Espionage in $CITY0
+The $CIVADJ1 people are immune to exposing spies.
+
+
+#ESPIONAGE_MISSION_EXPOSE_MOLE_SUCCESS
+#map_center 0
+#advisor Foreign Happy
+Once again our investment in espionage has paid off.
+^We have exposed and neutralized $TITLE1 $LEADER2's spy in $CITY0.
+
+
+#ESPIONAGE_MISSION_EXPOSE_MOLE_SUCCESS_EXPOSED
+#advisor Foreign
+Our agent in $CITY0 (known only as Guido) managed to expose $TITLE1 $LEADER2's spy.
+^The threat has been neutralized but our agent's affiliation was compromised. 
+
+
+#ESPIONAGE_MISSION_EXPOSE_MOLE_FAILURE
+#map_center 0
+#advisor Foreign Angry
+Our sting operation against $TITLE1 $LEADER2's agent in $CITY0 failed, blowing our spy's cover.
+$TITLE1 $LEADER2 is threatening retaliation.
+
+
+#ESPIONAGE_CAUGHT_EXPOSING_MOLE_SUCCESS
+#map_center 3
+#advisor Foreign Sad
+Our spy in $CITY3 has been captured! We've also caught an agent of $TITLE0 $LEADER1 of the $CIVNOUN2.
+
+
+#ESPIONAGE_CAUGHT_EXPOSING_MOLE
+#advisor Foreign
+An Agent of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught attempting to expose our agent.
+
+
+#ESPIONAGE_MISSED_EXPOSING_MOLE
+#map_center 0
+#advisor Foreign
+Our spy in $CITY0 has been captured!
+
+#comment ________________________________________________________________________________ESPIONAGE PROPAGANDA
+
+#ESPIONAGE_START_MISSION_INITIATE_PROPAGANDA
+#caption Espionage in $CITY0
+Choose a city to bribe.
+
+
+#ESPIONAGE_MISSION_INITIATE_PROPAGANDA_IMMUNE
+#caption Espionage in $CITY0
+The $CIVADJ1 people are immune to propaganda.
+
+
+#ESPIONAGE_MISSION_INITIATE_PROPAGANDA_SUCCESS
+#map_center 0
+#caption Espionage in $CITY1
+The citizens of $CITY0 have overthrown their government and joined our cause!
+
+
+#ESPIONAGE_MISSION_INITIATE_PROPAGANDA_FAILURE
+#map_center 0
+#caption Espionage in $CITY1
+The citizens of $CITY0 are not sufficiently sympathetic to our cause. The propaganda campaign was unsuccessful.
+
+
+#ESPIONAGE_MISSED_PROPAGANDA_LOST_CITY
+#map_center 0
+#advisor Foreign
+We have lost $CITY0 because of a propaganda campaign!
+
+
+#ESPIONAGE_MISSED_PROPAGANDA
+#map_center 0
+#advisor Foreign
+A propaganda campaign in $CITY0 has upset its citizens.
+
+#comment _________________________________________________________________________ESPIONAGE SABOTAGE
+
+#ESPIONAGE_START_MISSION_SABOTAGE_PRODUCTION
+#caption Espionage in $CITY0
+Where shall we attempt the sabotage mission?
+
+
+#ESPIONAGE_MISSION_SABOTAGE_PRODUCTION_IMMUNE
+#caption Espionage in $CITY0
+The $CIVADJ1 people are immune to sabotage.
+
+
+#ESPIONAGE_MISSION_SABOTAGE_PRODUCTION_SUCCESS
+#map_center 0
+#caption Espionage in $CITY4
+Our spy in $CITY0 has sabotaged production. The city must restart its production of $ITEM1.
+
+
+#ESPIONAGE_MISSION_SABOTAGE_PRODUCTION_SUCCESS_EXPOSED
+#map_center 0
+#advisor Foreign
+We have successfully sabotaged $CITY0's production of $IMPROVEMENT1.
+^Unfortunately, our agent (known only as 'Gweeto') was [caught in the act] and removed.
+^$TITLE2 $LEADER3 is not pleased.
+
+
+#ESPIONAGE_MISSION_SABOTAGE_PRODUCTION_FAILURE
+#map_center 0
+#advisor Foreign
+Our sabotage attempt against $CITY0 failed, and our agent was caught.
+^$TITLE2 $LEADER3 is steaming...
+
+
+#ESPIONAGE_CAUGHT_SABOTAGING_SUCCESS
+#map_center 3
+#advisor Foreign
+Production in $CITY3 has been sabotaged! A spy of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught.
+
+
+#ESPIONAGE_CAUGHT_SABOTAGING
+#map_center 3
+#advisor Foreign
+An agent of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught sabotaging production in the city of $CITY3.
+
+
+#ESPIONAGE_MISSED_SABOTAGING
+#map_center 0
+#advisor Foreign
+Production in $CITY0 has been sabotaged!
+
+#comment __________________________________________________________________________ESPIONAGE STEALING
+
+#ESPIONAGE_MISSION_STEAL_PLANS_IMMUNE
+#caption Espionage in $CITY0
+The $CIVADJ1 people are immune to plan stealing.
+
+
+#ESPIONAGE_MISSION_STEAL_PLANS_SUCCESS
+#caption Foreign Ministry
+Our agent in $CITY0 was able to steal vital plans regarding the movements of $TITLE1 $LEADER2's troops. 
+We are now able to pinpoint the locations of all of $HIS_OR_HER3 troops.
+
+
+#ESPIONAGE_MISSION_STEAL_PLANS_SUCCESS_EXPOSED
+#map_center 0
+#caption Foreign Ministry
+Our agent in $CITY0 was able to steal vital plans regarding the movements of $TITLE1 $LEADER2's troops. 
+We are now able to determine where all of $HIS_OR_HER3 troops are located. However, our agent was 
+caught and executed. $TITLE1 $LEADER2 is not pleased.
+
+
+#ESPIONAGE_MISSION_STEAL_PLANS_FAILURE
+#map_center 0
+#caption Foreign Ministry
+Our agent in $CITY0 was caught attempting to steal vital plans. The agent has been executed. 
+$TITLE1 $LEADER2 is not pleased.
+
+
+#ESPIONAGE_CAUGHT_STEALING_PLANS_SUCCESS
+#advisor Foreign
+Our military plans have been stolen! An agent of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught.
+
+
+#ESPIONAGE_CAUGHT_STEALING_PLANS
+#advisor Foreign
+An agent of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught attempting to steal plans regarding our troop movements.
+
+
+#ESPIONAGE_MISSED_STEALING_PLANS
+#advisor Foreign
+The Horror! Our military plans have been stolen!!
+
+#comment __________________________________________________________________________________Technology
+
+#ESPIONAGE_MISSION_STEAL_TECH_IMMUNE
+#caption Espionage in $CITY0
+The $CIVADJ1 people are immune to tech stealing.
+
+
+#ESPIONAGE_MISSION_STEAL_TECH_UNABLE
+#caption Espionage in $CITY0
+$RULER_TITLE2, we have learned that the $CIVNOUN1 have made no technological advancements over us.
+We were, therefore, unable to steal a technology from them.
+
+
+#ESPIONAGE_MISSION_STEAL_TECH_SUCCESS
+#caption Espionage in $CITY0
+We have managed to steal a technology from the $CIVNOUN1.
+
+
+#ESPIONAGE_MISSION_STEAL_TECH_FAILURE
+#map_center 2
+#caption Espionage in $CITY0
+Our agent in $CITY1 failed to steal a technology. The agent, however, managed to escape without getting caught or attracting undue attention.
+
+
+#ESPIONAGE_MISSION_STEAL_TECH_FAILURE_CAUGHT
+#map_center 2
+#caption Espionage in $CITY0
+Our agent in $CITY1 was caught attempting to steal technology. $TITLE2 $LEADER3 is not pleased.
+
+
+#ESPIONAGE_CAUGHT_STEALING_TECH
+#advisor Foreign
+An agent of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught attempting to steal a technology.
+
+#comment __________________________________________________________________________________World Maps
+
+#ESPIONAGE_MISSION_STEAL_WORLD_MAP_IMMUNE
+#caption Espionage in $CITY0
+The $CIVADJ1 people are immune to world map stealing.
+
+
+#ESPIONAGE_MISSION_STEAL_WORLD_MAP_SUCCESS
+#caption Espionage in $CITY0
+We have managed to steal the world map from the $CIVNOUN1.
+
+
+#ESPIONAGE_MISSION_STEAL_WORLD_MAP_FAILURE
+#map_center 2
+#caption Espionage in $CITY0
+Our spy in $CITY1 failed to steal the world map. She, however, managed to escape without getting caught
+or attracting undue attention.
+
+
+#ESPIONAGE_MISSION_STEAL_WORLD_MAP_FAILURE_CAUGHT
+#map_center 2
+#caption Espionage in $CITY0
+We've lost our agent in $CITY1. She was caught attempting to steal their world map.
+$TITLE2 $LEADER3 is not pleased.
+
+
+#ESPIONAGE_CAUGHT_STEALING_MAP
+#advisor Foreign
+An agent of $TITLE0 $LEADER1 of the $CIVNOUN2 was caught attempting to steal our world map.
+
+#comment ________________________________________________________________________________Various
+
+#BOMBARDFAILED
+Dang it! We missed!
+
+#BOMBARDSUCCEEDED
+Oh! We got 'em! Improvements destroyed.
+
+#UNITBOMBARDSUCEEDED
+Our guns are on the mark! Enemy units injured.
+
+#UNITBOMBSUCEEDED
+Our bombing run was successful! Enemy units injured.
+
+#THEIRBOMBARDFAILED
+Enemy artillery bombardment failed.
+
+#THEIRBOMBARDSUCCEEDED
+Enemy artillery bombardment successful. Improvements destroyed.
+
+#THEIRUNITBOMBARDSUCEEDED
+Medic! Medic! Man down! Our units injured.
+
+#THEIRUNITBOMBSUCEEDED
+Enemy bombing run successful. Our units injured.
+
+#AIRINTERCEPTED
+We were shot down by an enemy interceptor!
+
+#AIRINTERCEPTORDESTROYED
+We shot down an enemy interceptor!
+
+#AIRINTERCEPTSUCCESS
+Tally-ho! We intercepted an enemy!
+
+#AIRINTERCEPTFAILURE
+Our interceptor was shot down!
+
+#AIRSAMINTERCEPTED
+We were shot down by an enemy SAM!
+
+#AIRFLAKINTERCEPTED
+We were shot down by an enemy anti-aircraft battery!
+
+#BOMBFAILED
+Damnit! We missed!
+
+#THEIRBOMBFAILED
+They missed!
+
+#BOMBSUCCEEDED
+Bombing run successful--improvements destroyed.
+
+#THEIRBOMBSUCCEEDED
+Enemy bombing run successful--improvements destroyed.
+
+
+#NEEDEMPTYSQUARE
+#xs 320
+That action cannot be performed on a square already containing a settlement.
+
+
+#NEEDGOOD
+#xs 320
+That action can only be performed on a square containing a $LINK<tradable good=GCON_NResources>.
+
+
+#HAVEDESTROYED
+#map_center 1
+The $CIVNOUN0 have destroyed our terrain improvements near $CITY1!
+
+
+#HAVEARTYDESTROYED
+#map_center 1
+$CIVADJ2 bombardment has destroyed improvements near $CITY1!
+
+
+#PAUSED
+#xs 300
+$NAME0 has paused.
+
+
+#UNPAUSED
+#xs 300
+$NAME0 has unpaused.
+
+
+#CHANGINGSERVERS
+#xs 300
+Please wait while a player is removed from the game...
+
+
+#AIRDROPFAILED
+Air drop failed!
+
+
+#MADEAIRDROP
+$CIVADJ0 Paratroopers have landed!
+
+
+#ALREADYMOVED
+This unit has already moved.
+
+#NOALLIANCE_AGGRESSION
+No aggression against alliance.
+
+#DEBUGGOODS
+#xs 500
+
+
+#comment _________________________________________________________________________________ADVISOR_ADVICE
+
+#comment ____________________________________________________________DIPLO_ADVICE
+
+#DIPLOADVICEMILITARY_MORETHANUS
+#advisor Foreign Sad
+The $CIVADJ0 military forces outnumber us! That's not good...
+
+
+#DIPLOADVICEMILITARY_EQUALWITHUS
+#advisor Foreign Happy
+The $CIVADJ0 military force is about the same size as ours.
+
+
+#DIPLOADVICEMILITARY_LESSTHANUS
+#advisor Foreign Happy
+Our forces outnumber the $CIVNOUN0. That's good...
+
+
+#DIPLOADVICESCIENCE_MORETHANUS
+#advisor Foreign Sad
+The $CIVADJ0 people are technologically advanced!
+
+
+#DIPLOADVICESCIENCE_EQUALWITHUS
+#advisor Foreign Happy
+The $CIVADJ0 scientific achievements match our own.
+
+
+#DIPLOADVICESCIENCE_LESSTHANUS
+#advisor Foreign Happy
+The $CIVADJ0 scientists are not very advanced.
+
+
+#DIPLOADVICETHEIRSCIENCE_MORETHANUS
+#advisor Foreign Happy
+The $CIVADJ0 people say we are technologically advanced!
+
+
+#DIPLOADVICETHEIRSCIENCE_EQUALWITHUS
+#advisor Foreign Happy
+The $CIVADJ0 people feel they are our scientific equals.
+
+
+#DIPLOADVICETHEIRSCIENCE_LESSTHANUS
+#advisor Foreign Sad
+The $CIVADJ0 people say we are technologically backwards.
+
+
+#ADVISORRANDDEF
+#advisor Happy
+Hail to the $TITLE0, baby!
+
+#DIPLOADVICEFEAR
+#advisor Foreign Happy
+The $CIVADJ0 army fears our $UNIT1.
+
+
+#DIPLOADVICETHEIRCULTURAL
+The $CIVADJ1 people are [$CULTURAL_OPINION0] our culture.
+
+
+#DIPLOADVICECULTURAL
+Our people are [$CULTURAL_OPINION0] the $CIVADJ1 cultural achievements.
+
+
+#DIPLOADVICEBESTUNIT
+#advisor Foreign Sad
+The $CIVADJ0 military has the [$UNIT1.]
+
+
+#DIPLOADVICEACTOFAGGRESSION
+#advisor Foreign Angry
+Don't forget, the $CIVADJ0 armies have attacked us before. I don't know that we should trust them.
+
+
+#DIPLOADVICEFOREIGN_HAVE_NOT_MET
+#advisor Foreign Happy
+We have not met this one before. [Be careful...]
+
+
+#DIPLOADVICEFOREIGN_LIAR
+#advisor Foreign Angry
+$LEADER0 is a [known liar and cheat.] Deal with $HIM_OR_HER1 carefully.
+
+
+#DIPLOADVICEFOREIGN_BETRAYAL
+#advisor Foreign Angry
+We know that $LEADER0 has [betrayed our friends] the $CIVNOUN1.
+
+
+#DIPLOADVICETRADE_LAND_ROUTE
+#advisor Foreign Sad
+We cannot trade luxuries or resources without a trade route. A road connecting our capitals would do it.
+
+
+#DIPLOADVICETRADE_SEA_ROUTE
+#advisor Foreign Happy
+Tests have shown that shutting off sea and air trade reduces turn times by up to 700%!
+
+
+#DIPLOADVICETRADE_OUREMBARGO
+#advisor Foreign Sad
+We have agreed not to trade with the $CIVNOUN0 -- we have a trade embargo against them.
+
+
+#DIPLOADVICETRADE_THEIREMBARGO
+#advisor Foreign Angry
+We cannot trade resources or luxuries with the $CIVNOUN0 -- they have a trade embargo against us.
+
+
+#DIPLOADVICETRADE_LAND
+#advisor Foreign Sad
+We cannot negotiate luxury or resource trade deals with the $CIVNOUN0. We need a road to their capital.
+
+
+#DIPLOADVICETRADE_WATER
+#advisor Foreign Happy
+Did you know that the primary reason for the "fast-ass turn times" in AoI is because there's no sea and air trade?
+
+
+#DIPLOADVICE_TRADE_HAS_ROUTE
+#advisor Foreign Happy
+We have a trade route with the $CIVNoun0... maybe we should offer them some of our excess $RESOURCE_OR_LUXURY1.
+
+
+#DIPLOADVICE_TRADE_HAS_ROUTE_THEM
+#advisor Foreign Happy
+The $CIVNoun0 have $RESOURCE_OR_LUXURY1 which they may be willing to trade to us.
+
+
+#DIPLOADVICE_TRADE_HAS_ROUTE_SURPLUS
+#advisor Foreign Happy
+We have $NUM0 excess $RESOURCE1, and the $CIVNoun0 would love to have it. Why don't we see what they'll offer...
+
+
+#DIPLOADVICETRADE_DEAL_ACCEPT
+#advisor Foreign Happy
+This deal will probably be acceptable.
+
+
+#DIPLOADVICETRADE_DEAL_WEAKREJECT
+#advisor Foreign Happy
+You might have to up the ante a smidge.
+
+
+#DIPLOADVICETRADE_DEAL_NEUTRALREJECT
+#advisor Foreign Sad
+I don't think that they'll accept this proposal.
+
+
+#DIPLOADVICETRADE_DEAL_STRONGREJECT
+#advisor Foreign Angry
+They'll laugh in your face if you offer this deal.
+
+
+#DIPLOADVICETRADE_DEAL_TOTALREJECT
+#advisor Foreign Angry
+They would never accept such a deal.
+
+
+#comment _________________________________________________________________DOMESTIC_ADVICE
+
+#DOMESTICADVICERANK
+Don't forget to micro-manage (MM) your cities!
+
+#comment DOES = Thrives, is growing very slowly, is not growing at all, is starving
+#comment PUNCT = Ending punctuation (ignore)
+#comment OPTIONALSTRING = This will just tell you if you need an aqueduct or not
+#DOMESTICADVICECITYSIZE
+$CITY0 $DOES1, $TITLE2$PUNCT3  $OPTIONALSTRING4
+
+
+#comment HAPPY = happy, unhappy, content
+#DOMESTICADVICEHAPPINESS
+$RULER_TITLE0, our citizens in $CITY1 are $HAPPY2.
+
+
+#DOMESTICADVICEANARCHY
+#advisor Domestic Surprised
+We are in a state of anarchy. It's touch and go... We should have the government back under control in about $NUM0 turns.
+
+
+#comment _________________________________________________________________TRADE_ADVICE
+
+#TRADEADVICERANK
+#advisor Trade Surprised
+Make more trades!
+
+
+#TRADEADVICEACQUIREMORE
+#advisor Trade Sad
+We should acquire more resources and luxuries.
+
+
+#TRADEADVICEMORE
+#advisor Trade Sad
+We have only one source of $RESOURCE0. Let's secure other sources and trade it with our friends.
+
+
+#TRADEADVICEROUTE
+#advisor Trade Happy
+We should try to establish a trade route with the $CIVNOUN0.
+
+
+#TRADEADVICEEMBARGO
+#advisor Trade Happy
+If we sign a trade embargo with the $CIVNOUN0, it may help us in our war with $CIVNAME1.
+
+
+#TRADEADVICEWEHAVENOTHING
+#advisor Trade Sad
+We have absolutely no resources to trade. We should acquire some as soon as possible before they are monopolized by others.
+
+
+#comment _________________________________________________________________MILITARY_ADVICE
+
+#MILITARYADVICERANK_WEAK
+#advisor Military Angry
+Compared to these guys, our military is weak!
+
+
+#MILITARYADVICERANK_AVERAGE
+#advisor Military Sad
+Compared to them, we have an average military.
+
+
+#MILITARYADVICERANK_STRONG
+#advisor Military Happy
+Compared to these guys, we have a strong military!
+
+
+#MILITARYADVICESUPPORT_TOO_COSTLY
+#advisor Military Sad
+Unless we get more gold, we cannot support more of our glorious armies.
+
+
+#MILITARYADVICESUPPORT_NOTENOUGHUNITS
+#advisor Military Happy
+We could support a larger military.
+
+
+#MILITARYADVICESUPPORT_NOTENOUGHUNITS_BESTUNIT
+#advisor Military Happy
+We can support a larger military. Let's build $UNIT0.
+
+
+#MILITARYADVICEBARBARIANS
+#advisor Military Angry
+There are $BARBARIAN0 tribes near $CITY1!
+
+
+#MILITARYADVICEMOLE
+#advisor Military Angry
+Let's plant spies to learn more about our enemies (and our allies)!
+
+
+#comment _______________________________________________________________FOREIGN_ADVICE
+
+#FOREIGNADVICERANK
+Make more friends!
+
+
+#comment _______________________________________________________________CULTURAL_ADVICE
+
+#CULTURALADVICERANK
+#advisor Cultural Happy
+Building cultural improvements in our cities will expand our empire! This is good.
+#comment $LINK<cultural improvements=GCON_Culture>
+
+#CULTURALADVICEOPINION
+The $CIVADJ2 people are $CULTURAL_OPINION1 our culture...
+
+
+#CULTURALADVICELIBRARIES
+#advisor Cultural Happy
+By providing our people with [books, music,] and the [other arts], we extend our influence around the world.
+Let’s build [Universities] and [Stadiums.]
+
+
+#CULTURALADVICEARTS
+#advisor Cultural Happy
+If we study the arts, we can build great intellectual wonders, spreading our influence and culture.
+
+
+#CULTURALADVICEWONDER
+#advisor Cultural Surprised
+We should build [$WONDER0!] We'd be the envy of the world.
+
+
+#CULTURALADVICEIMPROVEMENT
+We should build the [$IMPROVEMENT0] in all our cities and watch the people flock to us.
+
+
+#comment _______________________________________________________________SCIENCE_ADVICE
+
+#SCIENCEADVICERANK_WEAK
+#advisor Science Sad
+We are backward people. We [can't] allow this to continue!
+
+
+#SCIENCEADVICERANK_WEAK_FUNDING
+#advisor Science Sad
+We lack the funds to keep up in research. Please increase science spending.
+
+
+#SCIENCEADVICERANK_AVERAGE
+#advisor Science Happy
+We are moderately advanced.
+
+
+#SCIENCEADVICERANK_AVERAGE_FUNDING
+#advisor Science Happy
+Our scientific research is barely adequate. Please increase science funding.
+
+
+#SCIENCEADVICERANK_STRONG
+#advisor Science Happy
+We are technologically advanced!
+
+
+#SCIENCEADVICERANK_STRONG_FUNDING
+#advisor Science Happy
+Our scientific research is progressing well due to generous funding!
+
+#SCIENCEADVICETECHRECOMMEND
+#advisor Science Happy
+I recommend researching $TECH0.
+
+
+#comment ______________________________________________________________TECH BLURBS
+
+
+#SCIENCEADVICETECH0
+{Great Britain}
+
+
+#SCIENCEADVICETECH1
+{Germany}
+
+
+#SCIENCEADVICETECH2
+{United States}
+
+
+#SCIENCEADVICETECH3
+{The Great Powers}
+
+
+#SCIENCEADVICETECH4
+{Netherlands-Belgium}
+
+
+#SCIENCEADVICETECH5
+{France}
+
+
+#SCIENCEADVICETECH6
+{Naval Academy}
+
+
+#SCIENCEADVICETECH7
+{Japan}
+
+
+#SCIENCEADVICETECH8
+{Italy}
+
+
+#SCIENCEADVICETECH9
+{Austria-Hungry}
+
+
+#SCIENCEADVICETECH10
+{Constitutional Monarchy}
+
+
+#SCIENCEADVICETECH11
+{Colonialism}
+
+
+#SCIENCEADVICETECH12
+{Portugal}
+
+
+#SCIENCEADVICETECH13
+{Oligarchic Republic}
+
+
+#SCIENCEADVICETECH14
+{Absolute Monarchy}
+
+
+#SCIENCEADVICETECH15
+{Tasarist Monarchy}
+
+
+#SCIENCEADVICETECH16
+{Islamic Sultanate}
+
+
+#SCIENCEADVICETECH17
+{Baba Booey!!}
+
+
+#SCIENCEADVICETECH18
+If we researched {Protected Cruisers I} we could build stronger and better protected cruisers.
+
+
+#SCIENCEADVICETECH19
+{Colonial Admin I} will allow us to build Coaling Stations and Conscript Worker units in our colonies.
+
+
+#SCIENCEADVICETECH20
+If we researched {Pre-Drednoughts I} we could beef up our blue water navy. What say you?
+
+
+#SCIENCEADVICETECH21
+Ah yes, {Military Tradition} We could build a Military Academy and produce veteran ground units.
+
+
+#SCIENCEADVICETECH22
+Did you know that if we discovered {Armored Cruisers I} that we'd have a far more effective escort fleet for our merchant ships?
+
+
+#SCIENCEADVICETECH23
+With {Espionage} we can build an Intelligence Center and conduct espionage operations.
+
+
+#SCIENCEADVICETECH24
+{Destroyers I} would be a nice complement to our navy, you know.
+
+
+#SCIENCEADVICETECH25
+Perhaps we could get in touch with nature better and learn the nuances of {Agricultural Refining}?
+ 
+
+#SCIENCEADVICETECH26
+The Navy folks would be happy if you chose to research {Pre-Dreadnoughts II}.
+
+
+#SCIENCEADVICETECH27
+{Adv Mining Techniques} could open the door to a host of pretty cool production-oriented city improvements.
+
+
+#SCIENCEADVICETECH28
+I say we research {Field Guns I} so that we can better rain down shot and shell on our enemies.
+
+#SCIENCEADVICETECH29
+Did you know that the {Colonial Admin II} tech would allow for us to build colonial cavalry units?
+
+
+#SCIENCEADVICETECH30
+Did you know that if we discovered {Mountain Guns I} that we'd be able to build artillery pieces that can keep up with our cavalry units?
+
+
+#SCIENCEADVICETECH31
+We can become Certified Grade A Killing Machines if we learn {The Maxim Gun}. How 'bout it?
+
+
+#SCIENCEADVICETECH32
+Researching {Howitzers I} would certainly make our generals happy. Those guns kick ass!
+
+
+#SCIENCEADVICETECH33
+You know, {20th Century Medicine} will allow us to build the Red Cross small wonder. Let's do it!
+
+
+#SCIENCEADVICETECH34
+The {Chemical Engineering} tech would allow us to build Chemical Plants and those deadly Chlorine Gas Cylinders...
+
+
+#SCIENCEADVICETECH35
+The {Industrialization I} tech is one of the most important in the first era...let's build it!
+
+
+#SCIENCEADVICETECH36
+Speaking of kick-ass guns...how about the {Artillery Doctrine} tech? It would allow us to have an Artillery School.
+ 
+
+#SCIENCEADVICETECH37
+The Navy folks would be pleased as punch if you chose to research {Pre-Dreadnoughts III}.
+ 
+
+#SCIENCEADVICETECH38
+Our people have been clamoring for us to develop the {Theory of Flight}. Whadya' say, mate?
+
+
+#SCIENCEADVICETECH39
+We could [really] civilize the savages if we knew {Colonial Admin III}. Let's do it!
+
+
+#SCIENCEADVICETECH40
+Hey, we could bolster our fleet, sir, if we built {Armoured Cruisers II}. Perhaps we should consider it? 
+
+
+#SCIENCEADVICETECH41
+There's some Navy folks who say that sub-surface naval warfare is a real potential. Let's see what all the fuss is about and research {Submarines I}.
+
+
+#SCIENCEADVICETECH42
+{Light Cruisers I} would surely make the Admirals pretty amped...and would be great for fast escort and raiding. 
+
+
+#SCIENCEADVICETECH43
+Faster and more efficient torpedo boats are possible if we discovered {Destroyers II}. 
+
+
+#SCIENCEADVICETECH44
+The {Electronics} tech allows for a few pretty snazzy Great Wonders...
+
+
+#SCIENCEADVICETECH45
+Bigger guns, sir, for our battleships...if we only knew the secrets of {Pre-Dreadnoughts IV}.
+
+
+#SCIENCEADVICETECH46
+Let's research {Airships}. It would enable us to conduct aerial scouting missions!
+
+
+#SCIENCEADVICETECH47
+Our Admirals would be very excited to know the secrets of {Destroyers III}. They say that huge advances have been made with torpedo technology.
+
+
+#SCIENCEADVICETECH48
+The {Colonial Admin IV} tech would allow for us to build a Colonial Military Academy overseas...that means veteran ground units in the colonies!
+
+
+#SCIENCEADVICETECH49
+There's this really, really complicated Theory of something-or-another that is available with {Adv Physics}. Maybe we should look into it?
+
+
+#SCIENCEADVICETECH50
+Rumor has it that there's a beastly new tpye of battleship called a Dreadnought. Maybe we should research {Dreadnoughts I} and see what all the fuss is about?
+
+
+#SCIENCEADVICETECH51
+If we discovered the {Behavioral Sciences} tech, we could build a cool wonder: Classical Conditioning.
+
+
+#SCIENCEADVICETECH52
+We could negotiate entangling military alliances with other nations if we learned the nuances of {Industrialization II}.
+
+
+#SCIENCEADVICETECH53
+Our merchant marine fleet would be estatic if we learned the secrets of {Armored Cruisers III}. We could have some really buff escort vessels.
+
+
+#SCIENCEADVICETECH54
+Our geologists are clamoring for us to research {Precious Metals & Stones}. We could build some cool mining improvements. What do you think?
+
+
+#SCIENCEADVICETECH55
+Our cavalrymen insist that we learn {Mountain Guns II}. It would give them some pretty decent mobile artillery units...
+
+
+#SCIENCEADVICETECH56
+{Motorized Transportation} would enable us to build a [Motor Carraige Co.] Sounds pretty exotic to me...
+
+
+#SCIENCEADVICETECH57
+More torpedo tubes on our destroyer boats? Yup, it's possible if we discovered the {Destroyers IV} tech.
+
+
+#SCIENCEADVICETECH58
+If we discovered {Adv Biology}, we could build the Gentics great wonder. How 'bout it?
+
+
+#SCIENCEADVICETECH59
+Let's corner the world market with out agricultural resources and research {Intl Markets}.
+
+
+#SCIENCEADVICETECH60
+Imagine for a minute, sir, that we could sink [big] ships without being seen. It's possible, you know, if we knew {Submarines II}.
+
+
+#SCIENCEADVICETECH61
+You know, we could build schools in our colonies if we knew the secrets of {Colonial Admin V}.
+
+
+#SCIENCEADVICETECH62
+{Adv Airships} would enable us to drop fairly large bomb payloads on our enemies. Sounds cool, eh?
+
+
+#SCIENCEADVICETECH63
+Rumor has it that there's a brand new, bad-ass type of battleship design being contemplated among naval circles. Perhaps we should consider it as well and discover the secrets of {Dreadnoughts II}.
+
+
+#SCIENCEADVICETECH64
+Our people want to preserve our history and clamor for Museums. They suggest we discover the {Conservationism} tech.
+
+
+#SCIENCEADVICETECH65
+There's a new ship being constructed that combines the speed of a cruiser and the guns of a battleship. Let's research {Battlecruisers I} and find out.
+
+
+#SCIENCEADVICETECH66
+What better way to anihilate our enemies than with automatic weapons? We should discover {Machine Guns I} and start kicking some real ass.
+
+
+#SCIENCEADVICETECH67
+We could greatly improve the seaworthiness of our destroyers if only we knew the nuances of {Destroyers V}.
+
+
+#SCIENCEADVICETECH68
+We could blast the snot out of our enemies if we knew the secrets of {Field Guns II}. How 'bout it?
+
+
+#SCIENCEADVICETECH69
+New advances are being made in submarine warfare. Our Admirals think it would be a good idea to learn the secrets of {Submarines III}.
+
+
+#SCIENCEADVICETECH70
+Ha! Let's appease our Generals, sir, and consider researching {Howitzers II}.
+
+
+#SCIENCEADVICETECH71
+There's some that say that the aeroplane will revolutionize warfare (others are utterly dismiisve though). Perhaps we should look into {Biplane Fighters I}?
+
+
+#SCIENCEADVICETECH72
+Let's research {Colonial Admin VI}; if we did, we could build Intl Customs Ports in our colonial coastal cities.
+
+
+#SCIENCEADVICETECH73
+We could build some [real sweet] cruisers with some big-ass guns if we knew the secrets of {Battlecruisers II}. What say you, mate?
+
+
+#SCIENCEADVICETECH74
+They say that Antarctica is the planet's final frontier. Let's research {Polar Exploration} and win the race to the South Pole!
+
+
+#SCIENCEADVICETECH75
+Our naval architects are saying that we could build even bigger and better battleships if only we knew the secrets of {Dreadnoughts III}.
+
+
+#SCIENCEADVICETECH76
+There's a new field of science called {Biochemistry}. They say it allows for a great wonder called Vitamines. Sounds exotic... 
+
+
+#SCIENCEADVICETECH77
+We could build some pretty kick-ass infantry units if we learned {The Great War} tech. We should bee-line for this one!
+
+
+#SCIENCEADVICETECH78
+They say that there's a new breed of aeroplane being manufactured, one that delivers heavier bomb payloads. Perhaps we should research {Biplane Bombers I}.
+
+
+#SCIENCEADVICETECH79
+We could build an Oil Company if we researched {Industrialization III}.
+
+
+#SCIENCEADVICETECH80
+The {Aerial Combat} advance would allow for us to build the Army Air Corps...we could have veteran air units!
+
+
+#SCIENCEADVICETECH81
+We could lock up all of the derelicts in our overseas possessions in Colonial Prisons if we knew the secrets of {Colonial Admin VII}.
+
+
+#SCIENCEADVICETECH82
+I can hear it now, sir. Rat-tat-tat-tat-tat-tat!!! The sweet sound of death! Available with {Machine Guns II}. Let's get us some of that!
+
+
+#SCIENCEADVICETECH83
+We could really add some more punch to our ground troops if we discovered {Howitzers III}.
+
+
+#SCIENCEADVICETECH84
+Remarkably, our Admirals hint at even bigger, faster, and meaner battleships...maybe we should look into {Super Dreadnoughts I}.
+
+
+#SCIENCEADVICETECH85
+We could put armor plates on our automobiles and build armored cars if we knew {Adv Motorized Transportation}.
+
+
+#SCIENCEADVICETECH86
+Our Admirals think that a new breed of submarine might be able to sink battleships. They think that {Submarines IV} might allow for us to do this.
+
+
+#SCIENCEADVICETECH87
+{Colonial Admin VIII} would allow for us to build Colonial Universities in our overseas possessions.
+
+#SCIENCEADVICETECH88
+There is a new concept akin to "ironclad landships" called {Landships I}. Sounds intriguing. Let's find out!
+
+
+#SCIENCEADVICETECH89
+Our generals would surely approve of us researching {Field Guns III}. They say we need more fire support for the infantry.
+
+
+#SCIENCEADVICETECH90
+As if our super cruisers could get any more "super", the Naval Board suggests we further devlop this line of ship and research {Battlecruisers III}.
+
+
+#SCIENCEADVICETECH91
+Ahh...we could really pulverize our enemies if we researched {Siege Guns}.
+
+
+#SCIENCEADVICETECH92
+We need to stay on the cutting edge of aviation technology. I suggest that we do just that and research {Biplane Fighters II}.
+
+
+#SCIENCEADVICETECH93
+{Colonial Admin IX} would enable us to build a Colonial Postal Service in the colonies. This would make our colonists pretty happy.
+
+
+#SCIENCEADVICETECH94
+We could really enhance our air defense tactics if we discovered  {Adv Aerial Combat}. Word has it that there's a gun that can shoot aeroplanes from the sky!
+
+
+#SCIENCEADVICETECH95
+We could really improve our commerce raiding and escort fleets if we researched {Light Cruisers II}.
+
+
+#SCIENCEADVICETECH96
+Maybe we should consider {Destroyers VI}. Our Admirals think our fleets could use the close-in support and maneuverability that these ships offer.
+
+
+#SCIENCEADVICETECH97
+Wow! Bombs from above?! They say it's true but only if we knew {Biplane Bombers II}.
+
+
+#SCIENCEADVICETECH98
+We could build better fighter aeroplanes, sir, if we researched (Biplane Fighters III}. What do you say?
+
+
+#SCIENCEADVICETECH99
+For as crazy as it may seem, these battleships just keep getting bigger and faster. We should keep pace and research {Super Dreadnoughts II}.
+
+
+#SCIENCEADVICETECH100
+There's an insidious new weapon called Mustard Gas. Let's research {Adv Chemical Engineering} and find out what all of the fuss is about.
+
+
+#SCIENCEADVICETECH101
+Better suspension systems and improved engines would be possible if we knew {Landships II}.
+
+
+#SCIENCEADVICETECH102
+We should consider {Biplane Fighters IV}, sir, since it would let us build stronger and more powerful fighter planes.
+
+
+#SCIENCEADVICETECH103
+Big advances have been made in the field of automatic weaponry. Let's stay up to date and discover the {Machine Guns III} technology.
+
+
+#SCIENCEADVICETECH104
+What?! Bigger and even more powerful battleships?! So say the Admirals - they are calling for us to discover {Super Dreadnoughts III}. 
+
+
+#SCIENCEADVICETECH105
+They say that big-time advances are being made in sub-surface naval warfare. Maybe we should follow the trend and research {Submarines V}.
+
+
+#SCIENCEADVICETECH106
+Ooo! The Air Ministry is clamoring for us to discover {Biplane Fighters V}. We could rule the skies!!
+
+
+#SCIENCEADVICETECH107
+Improved airframes and more powerful engines for our bombers is possible if we discovered {Biplane Bombers III}.
+
+
+#SCIENCEADVICETECH108
+Our engineers wish to develop a finely tuned aeroplane engine that can travel much farther distances. Maybe we could cross oceans if we leanred {Long-Range Flight}.
+
+
+#SCIENCEADVICETECH109
+Cruiser? Battlehsip? What the hell's the difference?! Let's find out and research {Battlecruisers IV}.
+
+
+#SCIENCEADVICETECH110
+Our engineers believe that we could break the "trench stalemate" if we researched {Landships III}.
+
+
+#SCIENCEADVICETECH111
+Well, our Air Corps officials think we should discover {Biplane Bombers IV}.
+
+
+#SCIENCEADVICETECH112
+Our Admirals are pining for us to discover the secrets of {Adv Naval Warfare}. They say we can usher in an era of naval aviation.
+
+
+#SCIENCEADVICETECH113
+Faster and more powerful destroyers are being built. Perhaps we could research {Destroyers VII} and find out what we're missing.
+
+
+#SCIENCEADVICETECH114
+If we discovered {Light Cruisers III}, we could outclass our enemies' merchant marine fleet. What say you?
+
+
+#SCIENCEADVICETECH115
+We could become part of a global community if we discovered the {Intl Diplomacy} advance.
+
+
+#SCIENCEADVICETECH116
+The Naval Board recommends that we look into {Torpedo Bombers I} since it could supplement of fleets.
+
+
+#SCIENCEADVICETECH117
+Naval proponents have suggested that we find out about {Submarines VI}. They claim that it is the pinnacle of sub-surface naval warfare. 
+
+
+#SCIENCEADVICETECH118
+Yes, the lines have begun to blur a little but our Admirals assure us that we could be really bad-ass on the open water if we discovered {Battlecruisers V}.
+
+
+#SCIENCEADVICETECH119
+The {Industrialization IV} tech would allow for us to treat Diabtetes.
+
+
+#SCIENCEADVICETECH120
+We could build state of the art fighter aeroplanes if we only knew the secrets of {Biplane Fighters VI}. How 'bout it?
+
+
+#SCIENCEADVICETECH121
+{Super Dreadnoughts IV}?!?! Sounds like it'll kick some ass. Let's find out!
+
+
+#SCIENCEADVICETECH122
+Our colonies long for self-government. Maybe we could build Provincial Legislatures if we discovered the {Colonial Admin X} advance.
+
+
+#SCIENCEADVICETECH123
+Let us develop the most powerful anti-commerce ship afloat and discover the secrets of {Light Cruisers IV}.
+
+
+#SCIENCEADVICETECH124
+War colleges around the globe have been adopting {Adv Assault Tactics}. Perhaps we should follow suit?
+
+
+#SCIENCEADVICETECH125
+With the advances made in naval warfare, it would behoove us to make our fleets more potent and research {Destroyers VIII}.
+
+
+#SCIENCEADVICETECH126
+The efficiency of our bomber corps could be increased greatly if we discovered {Strategic Aerial Bombing}.
+
+
+#SCIENCEADVICETECH127
+Let's build upon our projection of naval power and research the secrets of {Torpedo Bombers II}.
+
+
+#ADVISORANGRY
+#advisor Angry
+I'm not even supposed to [be] here today!
+
+#comment ____________________________________________________________________________________________________
+
+
+#PALACE_VIEW_UPGRADE
+#caption The People Love You
+The people admire your achievements so much, they offer to expand the capital building.
+
+
+#SSVIEW_SWITCH_PROD
+#map_center 0
+#advisor Science Sad
+Assign $CITY0 to build $PART5.
+^$CITY0 is currently building $ITEM1, and has $NUM0 $TEXT3 in its queue
+#itemlist
+Zoom to city.
+Switch to producing $PART4.
+Finish $ITEM2, then build $PART4.
+Enqueue $PART4.
+#active 3
+
+
+#comment _______________________________________Tech Research__________________________________________________
+#comment These are all displayed after completing research on a tech. A popup can be added for any technology
+#comment as long as it is named ACHIEVED_[pedia_key]. The popup will then automatically be displayed when that
+#comment tech is researched. The popups CANNOT have any choices. They are for information only.
+#comment NOTE: These popups are not displayed when the techs are received through diplomacy or in multiplayer.
+
+
+#ACHIEVED_TECH_Great_Britain
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Germany
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_United_States
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Great_Powers
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Lowlands
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_France
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Naval_Academy
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Japan
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Italy
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Austria-Hungary
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Const_Monarchy
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Colonialism
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Portugal
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Oligarchic
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Absolute_Monarchy
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Tsar
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Sultanate
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Baba_Booey
+#advisor Military happy
+Dummy Tech
+
+
+#ACHIEVED_TECH_Protected_Cruisers_I
+#advisor Military happy
+#text
+^Sweet! We may very well be able to build stronger and more well protected cruisers now that we've learned the secrets of {Protected Cruisers I}.
+
+
+#ACHIEVED_TECH_Colonial_Admin_I
+#advisor Foreign happy
+#text
+Ahha! Now that we've learned {Colonial Admin I}, we can build $LINK<Coaling Stations=BLDG_Coaling_Station> and $LINK<Conscript Worker units=PRTO_Worker> in our colonies.
+
+
+#ACHIEVED_TECH_Pre-Drednoughts_I
+#advisor Military happy
+Check the build queue, sir. We may be able to build bigger and more powerful battleships now that we've learned {Pre-Dreadnoughts I}.
+
+
+#ACHIEVED_TECH_Military_Tradition
+#advisor Military happy
+#text
+You know, our Generals will be tickled pink, sir. We can now build a $LINK<Military Academy=BLDG_Military_Academy>. We could increase the chance of a $LINK<Great Leader=GCON_Leaders> as well if we build it. What say you?
+
+
+#ACHIEVED_TECH_Armoured_Cruisers_I
+#advisor Military happy
+#text
+Our Admirals are pretty psyched that we now know {Armored Cruisers I}. We can now build bigger and better designed cruisers. Check the build queue, sir.
+
+
+#ACHIEVED_TECH_Espionage
+#advisor Foreign happy
+#text
+Hmm...this is good news, sir. We can now construct an $LINK<Intelligence Agency=BLDG_Intelligence_Center>. This will allow for us to conduct $LINK<Espionage=GCON_Espionage> missions. Let's do it.
+
+
+#ACHIEVED_TECH_Destroyers_I
+#advisor Military happy
+#text
+Check the build queue, sir. We may be able to build better destroyers now that we've learned {Destroyers I}.
+
+
+#ACHIEVED_TECH_Agricultural_Refining
+#advisor Domestic happy
+#text
+Sweet. We are now able to build a pile of new "agricultural" improvements in our cites. Refer to the map and check to see which of our cities have the requisite resources within the prescribed city radii. 
+
+
+#ACHIEVED_TECH_Pre-Dreadnoughts_II
+#advisor Military happy
+#text
+Hmm...look in the build queue, sir. It's possible that we can now build a more powerful brand of battleship.
+
+
+#ACHIEVED_TECH_Adv_Mining_Techniques
+#advisor Domestic happy
+#text
+Excellent. We can now build $LINK<coal=BLDG_Coal_Mine>, $LINK<copper=BLDG_Copper_Mine>, and $LINK<tin=BLDG_Tin_Mine> mines!
+
+
+#ACHIEVED_TECH_Field_Guns_I
+#advisor Military happy
+#text
+Our Generals ought to be happy - we may now be able to build better artillery pieces now that we've discovered {Field Guns I}. Check the build queue for availability.
+
+
+#ACHIEVED_TECH_Colonial_Admin_II
+#advisor Foreign happy
+#text
+Ahh, yes. We can now build $LINK<Telegraph Stations=BLDG_Telegraph_Station> in our overseas holdings. And our Generals will surely like the fact that we can now equip our colonial armies with cavalry units.
+
+
+#ACHIEVED_TECH_Mountain_Guns_I
+#advisor Military happy
+#text
+Our cavalrymen will like this...it's likely that we can now build artillery pieces that can break down and keep up pace with the horses. Check the build queue to see what's new.
+
+
+#ACHIEVED_TECH_The_Maxim_Gun
+#advisor Military happy
+#text
+Excellent. Our Generals will be pumped to know that we may now be able to kill enemy attackers en masse. Check the build queue, sir.
+
+
+#ACHIEVED_TECH_Howitzers_I
+#advisor Military happy
+#text
+We may now be able to blast the snot out of our enemies with these new guns! Check the build queue, sir, for availability.
+
+
+#ACHIEVED_TECH_The_Maxim_Gun
+#advisor Military happy
+#text
+Excellent. Our Generals will be pumped to know that we may now be able to kill enemy attackers en masse. Check the build queue, sir.
+
+
+#ACHIEVED_TECH_20th_Century_Medicine
+#advisor Domestic Happy
+#text	
+This is big, sir. We can now build the $LINK<Red Cross small wonder=BLDG_Red_Cross>. We could also look into inventing some $LINK<very useful medicine=BLDG_Aspirin>. How 'bout it?
+
+
+#ACHIEVED_TECH_Chem_Eng
+#advisor Science happy
+#text
+You know what this means, sir. Right? We can now construct $LINK<Chemical Plants=BLDG_Chem_Plant> which, in turn, will allow for us to build a $LINK<Chemical Weapons Program=BLDG_Chem_Weapons_I>. Sounds pretty exotic to me.
+
+
+#ACHIEVED_TECH_Industrialization_I
+#advisor Domestic happy
+#text
+Great news, sir! We may now be able to build $LINK<Manufacturing Plants=BLDG_Manufacturing_Plant> in our more industrialized areas. Also, they are taking bids to host the $LINK<Olympic Games=BLDG_Olympics_I> and the $LINK<World's Fair=BLDG_World_Fair_I>.
+
+
+#ACHIEVED_TECH_Artillery_Doctrine
+#advisor Military happy
+#text
+Well, I'll be a monkey's uncle, sir. We can now build an $LINK<Artillery School=BLDG_Artillery_School>. We could increase the chane of a $LINK<Great Leader=GCON_Leaders> as well if we build it. How 'bout it?
+
+
+#ACHIEVED_TECH_Pre-Dreadnoughts_III
+#advisor Military happy
+#text
+Our Admirals will be excited to know that we may now be able to enhance our battleship fleet. Check the build queue, sir.
+
+
+#ACHIEVED_TECH_Theory_of_Flight
+#advisor Science happy
+#text
+Sir, there's a chance that we can now turn fantasy into reality! Knowing the fundamentals of flight like we now do may allow us to develop the $LINK<First Heavier Than Air Flight=BLDG_Wright_Brothers>.
+
+
+#ACHIEVED_TECH_Colonial_Admin_III
+#advisor Foreign happy
+#text
+Good news, sir - we can now $LINK<send our missionaries=BLDG_Missionary> to the colonies to convert the savage natives. Check the build queues in our overseas cities.
+
+
+#ACHIEVED_TECH_Armoured_Cruisers_II
+#advisor Military happy
+#text
+Check the build queue, sir. We may now be able to build bigger and more efficient cruisers. Our merchant marine fleet will surely approve. 
+
+
+#ACHIEVED_TECH_Submarines_I
+#advisor Military happy
+#text
+As dastardly as it may seem, we may now be able to sink enemy ships without even being seen! Check the build queue, sir, for availability.
+
+
+#ACHIEVED_TECH_Light_Cruisers_I
+#advisor Military happy
+#text
+Commerce raiding is en vougue, sir. Check the build queue to see if we can build these sleek and fast cruisers.  
+
+
+#ACHIEVED_TECH_Destroyers_II
+#advisor Military happy
+#text
+We might now be able to build better destroyers, sir. This means better torpedos and better seaworthiness of the ships. Check the build queue for more details. 
+
+
+#ACHIEVED_TECH_Electronics
+#advisor Science happy
+#text
+Great. We may now be able to build several Great Wonders: $LINK<Discovery of the Electron=BLDG_Electron>, $LINK<Invention of the Vacuum Tube=BLDG_Vacuum_Tube>, and the $LINK<First Trans-Atlantic Radio Signal=BLDG_Radio_Signal>.
+
+
+#ACHIEVED_TECH_Pre-Dreadnoughts_IV
+#advisor Military happy
+#text
+Ahha! We very well may be able to build a battleship unlike any other we've built! Check the build queue, sir.
+
+
+#ACHIEVED_TECH_Airships
+#advisor Military happy
+#text
+How cool is this?! We may now be able to build rigid airships and use them for scouting. Check the build queue for details.
+
+
+#ACHIEVED_TECH_Destroyers_III
+#advisor Military happy
+#text
+Whadya' know? Better torpedoes, more tubes...equals more effective destroyers. Check the build queue for availability.
+
+
+#ACHIEVED_TECH_Colonial_Admin_IV
+#advisor Foreign happy
+#text
+Hot damn! We can now build a $LINK<Colonial Military Academy=BLDG_Barracks>! Let's train those savage colonial subjects to fire a gun!!
+
+
+#ACHIEVED_TECH_Adv_Physics
+#advisor Science happy
+#text
+Ooo! This may allow us to achieve a major scientific breakthrough: the $LINK<Theory of Relativity=BLDG_Theory_of_Relativity>. We should get on this right away, sir!
+
+
+#ACHIEVED_TECH_Dreadnoughts_I
+#advisor Military happy
+#text
+Our Admirals have informed us that there's a revolutionary new class of battleship available called a [dreadnought]. Perhaps we have the capacity to build such a vessel?
+
+
+#ACHIEVED_TECH_Behaviorism
+#advisor Science happy
+#text
+Whadya' know? Our scientists say that we now possess the wherewithal to discover a new discipline in scientific research, $LINK<Classical Conditioning=BLDG_Pavlov>. I think it would be prudent for us to look into it, sir.
+
+
+#ACHIEVED_TECH_Industrialization_II
+#advisor Domestic happy
+#text
+Get ready for the madness...to ensue. We can now broker mutual protection pacts.
+
+
+#ACHIEVED_TECH_Armoured_Cruisers_III
+#advisor Military happy
+#text
+Hmm...it seems that we can now build state-of-the-art armored cruisers. Check the build queue, sir, for more details.
+
+
+#ACHIEVED_TECH_Precious_Metals_&_Stones
+#advisor Domestic happy
+#text
+Sweet! Let's build some $LINK<gold=BLDG_Gold_Mine>, $LINK<diamond=BLDG_Diamond_Mine>, and $LINK<silver=BLDG_Silver_Mine> mines. Maybe we could build discover the $LINK<Cullinan Diamond=BLDG_Cullinan_Diamond> or the $LINK<Great Gold Rush=BLDG_Klondike_Gold_Rush> too?
+
+
+#ACHIEVED_TECH_Mountain_Guns_II
+#advisor Military happy
+#text
+Well, our cavalry officers will be happy to know that we may now be able to build more effective pack guns. We should look in the build queue to see what's up.
+
+
+#ACHIEVED_TECH_Armoured_Cars_I
+#advisor Domestic happy
+#text
+You know, we might be able to build a $LINK<Motor Carriage Company=BLDG_Motor_Carriage_Co> now that we know the {Motorized Transportation} advance...maybe we could put armor and guns on these hogs?
+
+
+#ACHIEVED_TECH_Destroyers_IV
+#advisor Military happy
+#text
+Alas, we might be able to upgrade our anti-submarine capabilities. Look in the build queue, sir.
+
+
+#ACHIEVED_TECH_Adv_Biology
+#advisor Science happy
+#text
+There is some scuttlebutt making its way through our scientific circles that we can now try to discover a new field of study: $LINK<Genetics=BLDG_Genetics>. What do you think?
+
+
+#ACHIEVED_TECH_Intl_Markets
+#advisor Foreign happy
+#text
+Cha-ching! Great news, sir! We can now open [our] commodity markets around the globe (among other things). Click $LINK<here=TECH_Intl_Markets> for more details.
+
+
+#ACHIEVED_TECH_Submarines_II
+#advisor Military happy
+#text
+They say that subsurface naval warfare is [cowardly]. But you know what? I don't give a damn. We should check the build queue, sir, for the availability of any new submarines.
+
+
+#ACHIEVED_TECH_Colonial_Admin_V
+#advisor Foreign happy
+#text
+Our colonists will be happy to know that we can now build an overseas $LINK<Colonial Postal Service=BLDG_Colonial_Postal_Service>!
+
+
+#ACHIEVED_TECH_Advanced_Airships
+#advisor Military happy
+#text
+We're being told by our Air Corps officials that we may now possess the ability to attach bomb payloads onto larger and more advanced airships. Check our build queues to see if this is true.
+
+
+#ACHIEVED_TECH_Dreadnoughts_II
+#advisor Military happy
+#text
+Hard to believe, sir, but we may be able to build a bigger and stronger battleship. Look in the build queue to see if we have an improved class to build.
+
+
+#ACHIEVED_TECH_Conservationism
+#advisor Science happy
+#text
+I'm certain the the Tree Huggers will like this, sir. Our workers can now $LINK<Plant Forests=TFRM_Plant_Forest>. We can also build  the $LINK<Great Game Reserve=BLDG_Game_Reserve>, $LINK<Intl Antiquities Trade=BLDG_Intl_Antiquities> and $LINK<Museums=BLDG_Museum>.
+
+
+#ACHIEVED_TECH_Battlecruisers_I
+#advisor Military happy
+#text
+The Naval Revolution is here, sir! We should look in our build queues to see if we can construct some of those bad-ass new ships they call [battlecruisers]!
+
+
+#ACHIEVED_TECH_Machine_Guns_I
+#advisor Military happy
+#text
+A gun that can fire [hundreds] of rounds per minute?! That's what our engineers are telling us. Maybe we should look into our build queues to see if we can join this killing party.
+
+
+#ACHIEVED_TECH_Destroyers_V
+#advisor Military happy
+#text
+Very good. New destroyer models may be available to us. Look in the build queue.
+
+
+#ACHIEVED_TECH_Field_Guns_II
+#advisor Military happy
+#text
+Check the build queue, sir. We may now be able to build more effective quick-firing field guns.
+
+
+#ACHIEVED_TECH_Submarines_III
+#advisor Military happy
+#text
+Our Admirals are saying that we could incorporate more effective torpedos in our submarines. This may mean a new class of boats. Look at the build queue.
+
+
+#ACHIEVED_TECH_Howitzers_II
+#advisor Military happy
+#text
+These guns kick ass, sir. Let's take a gander into our build queue to see if we have the wherewithal to build these things.
+
+
+#ACHIEVED_TECH_Biplane_Fighters_I
+#advisor Military happy
+#text
+Shocking, yes. But we may now be able to construct aeroplanes for military purposes. Look in the build queue.
+
+
+#ACHIEVED_TECH_Colonial_Admin_VI
+#advisor Foreign happy
+#text
+Super. We can now build $LINK<Colonial School Systems=BLDG_Colonial_School_Syst> in our overseas holdings. Time to teach the savages the A-B-C's and 1-2-3's!
+
+
+#ACHIEVED_TECH_Battlecruisers_II
+#advisor Military happy
+#text
+Our naval architects believe that we can put even larger battleship-sized guns onto our big cruisers. Check the build queue to see if what they say is true.
+
+
+#ACHIEVED_TECH_Polar
+#advisor Science happy
+#text
+How cool is this, sir? We can now look into the possibility of reaching the planet's final frontier: $LINK<The South Pole=BLDG_Antarctic>. Let's do it!
+
+
+#ACHIEVED_TECH_Dreadnoughts_III
+#advisor Military happy
+#text
+You've got to see the size of the guns on these ships, sir. And these ships are [fast]. Look in the builid queue to see if we can build one of these third generation dreadnoughts.
+
+
+#ACHIEVED_TECH_Biochemistry
+#advisor Science happy
+#text
+Our scientists are saying that we can now try discover the biological phenomenon known as $LINK<Vitamines=BLDG_Vitamins>. We could make a great contribution to mankind if we did.
+
+
+#ACHIEVED_TECH_The_Great_War
+#advisor Military happy
+#text
+Oh! The horror!! The carnage! The loss of life!! Bah! Let's get in on this action. We can now build better ground units. Look in the build queue, sir. I guarantee we can upgrade our armies.
+
+
+#ACHIEVED_TECH_Biplane_Bombers_I
+#advisor Military happy
+#text
+Hmm...bombs from the air? It very well may be possible. Look in the build queue, sir, to see if what our engineers are saying is true.
+
+
+#ACHIEVED_TECH_Industrialization_III
+#advisor Domestic happy
+#text
+Our industrial sector keeps progressing sir. We are now able to build $LINK<Steel Plants=BLDG_Steel_Plant> and $LINK<Telephone Companies=BLDG_Telephone_Company> (among others).
+
+
+#ACHIEVED_TECH_Aerial_Combat
+#advisor Military happy
+#text
+Our aeroplane pilots will surely [love] this, sir. We can now send them to an $LINK<Army Air Corps training center=BLDG_Airport>. Also, we can now build $LINK<Anti-Aircraft Artillery=PRTO_AA_ARTILLERY>.
+
+
+#ACHIEVED_TECH_Colonial_Admin_VII
+#advisor Foreign happy
+#text
+This should make our overseas officials giddy, sir. We can now build $LINK<International Customs Ports=BLDG_Customs_Port> in our colonial cities.
+
+
+#ACHIEVED_TECH_Machine_Guns_II
+#advisor Military happy
+#text
+Killing fields? Yes! Let's do it!! These guns will mow 'em down! I promise.
+
+
+#ACHIEVED_TECH_Howitzers_III
+#advisor Military happy
+#text
+It's possible that we can now build more deadly artillery guns. Check for availability, sir.
+
+
+#ACHIEVED_TECH_Super_Dreadnoughts_I
+#advisor Military happy
+#text
+As if...these battleships could get any more powerful...unreal. We might be able to construct what our naval architects are calling [super dreadnoughts]. Check the build queue for availability.
+
+
+#ACHIEVED_TECH_Armoured_Cars_II
+#advisor Military happy
+#text
+What they've said is true, sir! We can mount better machine guns and attach thicker armored plates to these motor carriages! Check the build queue for availability.
+
+
+#ACHIEVED_TECH_Submarines_IV
+#advisor Military happy
+#text
+The recent advances made in subsurface naval warfare include improved propulsion. Maybe our shipyards can incorporate this into our submarine boats?
+
+
+#ACHIEVED_TECH_Colonial_Admin_VIII
+#advisor Foreign happy
+#text
+Aha! We can now lock up all of the vagrant savages in our colonies, sir. We're being told that we are able to build $LINK<Prisons=BLDG_Prison>.
+
+
+#ACHIEVED_TECH_Tanks_I
+#advisor Military happy
+#text
+Mr. Wells' "Land Ironclad" prophecy seems to be coming true! Check the build queue, sir. We might be able to break the trench stalemate...
+
+
+#ACHIEVED_TECH_Field_Guns_III
+#advisor Military happy
+#text
+More instruments of death may be available to our Field Generals, sir. We should check the build queue for availability.
+
+
+#ACHIEVED_TECH_Battlecruisers_III
+#advisor Military happy
+#text
+Well, we'll sacrifice armor thickness and hull compartmentalization for even [bigger] guns for our large cruisers. Chack the build queue for availability.
+
+
+#ACHIEVED_TECH_Siege_Guns
+#advisor Military happy
+#text
+Sir, our engineers have developed a high tech gun that is designed to pulverize. Let's build piles of them and anihilate our enemies.
+
+
+#ACHIEVED_TECH_Biplane_Fighters_II
+#advisor Military happy
+#text
+The recent improvements in airframe designs may enable us to build a stronger aeorplane. Maybe we should check the build queues to see if we're eligible?
+
+
+#ACHIEVED_TECH_Colonial_Admin_IX
+#advisor Foreign happy
+#text
+Kipling would certainly approve, sir! We can now build $LINK<Colonial Universities=BLDG_Colonial_University> in our overseas holdings!
+
+
+#ACHIEVED_TECH_Adv_Aerial_Combat
+#advisor Military happy
+#text
+Our engineers are suggesting that it may be possible to $LINK<synchronize a machine gun with the propeller of an aeroplane=BLDG_Interrupter_Gear>. In addition, we can now build $LINK<Anti-Aircraft Gun Batteries=PRTO_Vickers_AA> and $LINK<Airfields=BLDG_Airfield>.
+
+
+#ACHIEVED_TECH_Light_Cruisers_II
+#advisor Military happy
+#text
+Maybe we could now supplement our light cruiser forces with a better design? Check the build queue, sir, to see what is now available to us. 
+
+
+#ACHIEVED_TECH_Destroyers_VI
+#advisor Military happy
+#text
+Destroyer technology continues to evolve. Maybe we can keep up with the curve and build a better class of them?
+
+
+#ACHIEVED_TECH_Biplane_Bombers_II
+#advisor Military happy
+#text
+Bigger payloads and better accuracy is what we're being told...regarding any new aeroplane bomber models. Let's see what the deal is and check the build queue.
+
+
+#ACHIEVED_TECH_Biplane_Fighters_III
+#advisor Military happy
+#text
+Our aeroengineers insist that third generation fighter aircraft may have much better maneuverability and handling. Perhaps we can build them? 
+
+
+#ACHIEVED_TECH_Super_Dreadnoughts_II
+#advisor Military happy
+#text
+The [super dreadnoughts] just keep evolving...with even better protection and insanse gun mountings. Check our build queues to see if we're elegible.
+
+
+#ACHIEVED_TECH_Adv_Chem_Eng
+#advisor Science happy
+#text
+Heh, good news, sir. Our scientists can now devise even deadlier gas bombs. They want for us to build a better $LINK<Chemical Weapons Program=BLDG_Chem_Weapons_II>. Maybe we should.
+
+
+#ACHIEVED_TECH_Tanks_II
+#advisor Military happy
+#text
+These [landships] will revolutionize land warfare. I guarantee it, sir. That said, we [must] build some of these behemoths if they are available to us.
+
+
+#ACHIEVED_TECH_Biplane_Fighters_IV
+#advisor Military happy
+#text
+Sweet. These fighter aircraft just keep improving. Better guns, slicker handling, sturdier airframes, and more range...maybe we can get some of that?
+
+
+#ACHIEVED_TECH_Machine_Guns_III
+#advisor Military happy
+#text
+Our Generals are promoting a theory called [interlocking fields of fire]...and these new machine gun models will surely fit the bill. My question is: can we get some? 
+
+
+#ACHIEVED_TECH_Super_Dreadnoughts_III
+#advisor Military happy
+#text
+Sweet Jesus! Can these ships get any more buff?!
+
+
+#ACHIEVED_TECH_Submarines_V
+#advisor Military happy
+#text
+We're being advised that the ocean-going capabilities for our submarines could be improved now. Maybe there's a new class available to build?
+
+
+#ACHIEVED_TECH_Biplane_Fighters_V
+#advisor Military happy
+#text
+These aeroplanes just keep getting better and better...let's look in the build queue to see if we can produce a new model.
+
+
+#ACHIEVED_TECH_Biplane_Bombers_III
+#advisor Military happy
+#text
+Our new advances in aeronautics may allow for improved bomber aircraft, sir. Check for availability.
+
+
+#ACHIEVED_TECH_Long_Range_Flight
+#advisor Science happy
+#text
+Surprise! We can now try to become the first to $LINK<traverse an ocean in an aeroplane=BLDG_Transoceanic_Flight>. It could be a really public relations boon if we did.
+
+
+#ACHIEVED_TECH_Battlecruisers_IV
+#advisor Military happy
+#text
+Well, the race for the quintessential [battlecruiser] continues, sir. We should check our build queues to see what our shipyards can crank out.
+
+
+#ACHIEVED_TECH_Tanks_III
+#advisor Military happy
+#text
+Sir, this is [Big]! We may now be able to construct some [wicked hahd-core] armored death machines. Check the build queue for more details.
+
+
+#ACHIEVED_TECH_Biplane_Bombers_IV
+#advisor Military happy
+#text
+r, this may mean big things for our Air Corps. I mean, we just might be able to build bigger and better bomber aeroplanes. We should check the build queue for more details.
+
+
+#ACHIEVED_TECH_Adv_Naval_Warfare
+#advisor Military happy
+#text
+Well, it's no secret that the Admirality has been clamoring for us to further develop our naval aviation wing of the fleet. This may do the trick, sir. Check the build queue for more info.
+
+
+#ACHIEVED_TECH_DD_VII
+#advisor Military happy
+#text
+Seriously, how much better can our destroyer fleet get? Well, from what we're being told...a lot. Check the build queue.
+
+
+#ACHIEVED_TECH_Light_Cruisers_III
+#advisor Military happy
+#text
+I see. A better designed and upgunned light cruiser model may be available to us. We should check the build queue, sir.
+
+
+#ACHIEVED_TECH_Intl_Diplomacy
+#advisor Foreign happy
+#text
+Sir, our diplomats are predicting that some sort of $LINK<international institute for peace and order=BLDG_League_of_Nations> will soon be established. Maybe we should consider joining it.
+
+
+#ACHIEVED_TECH_TB_I
+#advisor Military happy
+#text
+Brilliant! Torpedoes attached to our aircraft!! Let's build piles of them!!!
+
+
+#ACHIEVED_TECH_Subs_VI
+#advisor Military happy
+#text
+It appears that our naval architects have reached the zenith of subsurface warfare designs. Maybe we should see what all the hub-bub is and look in our build queue.
+
+
+#ACHIEVED_TECH_Battlecruisers_V
+#advisor Military happy
+#text
+Sir, the lines have begun to blur a bit with regard to these so-called [battlecruisers] and the behemoths known as [super dreadnoughts]. Nonetheless, a new [-cruiser] model may be available to us. Let's check into it.
+
+
+#ACHIEVED_TECH_Ind_IV
+#advisor Domestic happy
+#text
+$LINK<Radio Broadcasting=BLDG_Radio Co> is now possible, sir. Aside from that, our scientists are on the cusp of discovering a method to $LINK<treat Diabetes=BLDG_Insulin>. Let's check it out.
+
+
+#ACHIEVED_TECH_Biplane_Fighters_VI
+#advisor Military happy
+#text
+Oh, we may now be capable of building state-of-the-art fighter aeroplanes, sir. Stronger engines, better airframes, more machine guns....you name it. Check the build queue for availability. 
+
+
+#ACHIEVED_TECH_Super_Dreds_IV
+#advisor Military happy
+#text
+Sweet Mother of Pearl! Yet another generation of these floating beasts?! This is surreal!!
+
+
+#ACHIEVED_TECH_Colonial_Admin_X
+#advisor Foreign happy
+#text
+Sir, we can now put our beneficence on full display and build $LINK<Colonial Legislatures=BLDG_Legislature>. Our colonial governors have said that the savages are indeed ready for self-government.
+
+
+#ACHIEVED_TECH_CL_IV
+#advisor Military happy
+#text
+Once again, sir, a new class of [light cruiser] has been designed. We're being told that there's been a sort of hybridization in that some of these new designs incorporate elements of both armored [and] light cruisers. Let's see what we've got.
+
+
+#ACHIEVED_TECH_Adv_Assault
+#advisor Military happy
+#text
+Hot dog! This means we may be able to build some pretty advanced tanks. Let's check the build queue, sir, to see what may be available to us.
+
+
+#ACHIEVED_TECH_DD_VIII
+#advisor Military happy
+#text
+Sir, this just in from the Department of Redundancy Department: potentially bigger and better [destroyers] for us to build.
+
+
+#ACHIEVED_TECH_Strategic_Bombing
+#advisor Military happy
+#text
+Our Air Corps officers are doing cartwheels, sir. They believe that we can now build devastatingly effective long-range bombers. Let's check the build queue to see what all the fuss is about.
+
+
+#ACHIEVED_TECH_TB_II
+#advisor Military happy
+#text
+Our naval aviation experts are predicting that we may be able to costruct an improved torpedo bomber model. Let's see if what they're predicting is true.
+
+
+#comment _______________________________________New Abilities__________________________________________________
+
+
+#Armoured_Cruisers_I
+#advisor Military happy
+Our Admirals are pretty psyched that we now know {Armored Cruisers I}. We can now build bigger and better designed cruisers. Check the build queue, sir.
+
+
+#WRITING
+#advisor Foreign Happy
+Now that we can $LINK<write=TECH_Writing>, we can establish $LINK<embassies=GCON_Embassies> with our neighbors. 
+Shall we do so?
+#itemlist
+Yes, let's do it.
+No, not now.
+
+
+#HAVE_RESOURCE
+#map_center 1
+#advisor Trade Happy
+Our workers have completed a road to bring $RESOURCE0 into $CITY1. This will make it possible for us to build $UNIT2. Great work!
+
+
+#HAVE_RESOURCE_NO_UNIT
+#map_center 1
+#advisor Trade Happy
+Our workers have completed a road to bring $RESOURCE0 into $CITY1. This will allow the construction of new units and/or improvements. Great work!
+
+
+#HAVE_LUXURY
+#map_center 1
+#advisor Trade Happy
+Our workers have completed a road to bring $LUX0 into $CITY1. This will make the citizens there $LINK<happy=GCON_Moods>. Good Work!
+
+#comment _________________________________________________________________________________________Multi-player Stuff
+
+#DIALOGUEMESS
+#x 300
+#y 280
+#xs 320
+#caption Enter You Message
+
+Message:
+
+
+#DIALOGUE
+#caption Select Leader
+#text
+Who would you like to send the message to?
+
+#INITIATETRADE
+#caption Select Leader
+#text
+Who would you like to trade with?
+
+#TRADECONFIRM
+#caption Trade Request
+#text
+$LEADER0 would like to trade with you, do you accept?
+
+#TRADEBUSY
+#caption Trade Request
+#text
+$LEADER0 is busy.
+
+#TRADEREJECT
+#caption Trade Denied
+#text
+$LEADER0 has denied your request for a trade.
+
+#TRADECANCEL
+#caption Trade Canceled
+#text
+$LEADER0 has broken off trade talks with you.
+
+#WAITINGFORSESSION
+#caption CIVILIZATION III
+#text
+Waiting for session to begin...
+
+#ASKGOLD
+#xs 150
+{Enter amount...}
+
+Gold:
+
+#PICKUNIT
+#xs 400
+#caption Select Unit to Activate
+
+
+#SERVERONLY
+#xs 440
+#caption Sorry!
+Only the host may change these settings.
+
+#BADTECHKEY
+#xs 440
+#caption Rules Parser
+^^A bad {technology} key was found in the following file:
+^^
+^^$FILENAME0
+^^
+^^The key that could not be deciphered was:
+^^
+^^$KEY1
+^^
+^^It occurred in the following line:
+^^
+^^$LINE2
+^^
+^^This is probably a result of an attempt to modify the file.
+^^The original file can be restored be re-installing Civilization III
+^^from the original CDROM.
+
+#DUPLICATETECH
+#xs 440
+#caption Rules Parser
+^^A {duplicate technology} key was found in the following file:
+^^
+^^$FILENAME1
+^^
+^^The key which occurred twice was:
+^^
+^^$KEY0
+^^
+^^It occurred for the second time in the following line:
+^^
+^^$LINE2
+^^
+^^The two techs are #$NUM0 and #$NUM1.
+^^
+^^This is probably a result of an attempt to modify the file.
+^^The original file can be restored be re-installing Civilization III
+^^from the original CDROM.
+
+
+#SENDPTWSCORES
+#advisor Military
+Would you like to go online and check your scores?
+#itemlist
+No
+Yes
+
+
+#PLAYERFILE
+#xs 440
+#caption Nation Parser
+^^Could not find the following entry in a nation file:
+^^
+^^NATION
+^^
+^^The nation file was:
+^^
+^^$FACTIONFILE1
+^^
+^^This entry is mandatory for nation files.
+
+#EDITVEHWHO
+#xs 400
+#caption Select Unit Owner
+
+#MPRECEIVEFILE
+#xs 400
+Receiving missing scenario file $FILENAME0 from server.
+$NUM0 file(s) remaining.
+Press [Esc] to exit scenario.
+
+#SAVEFAILED
+#xs 400
+#caption Save Error
+^^
+^^FAILED TO SAVE GAME
+^^
+^^$FILENAME0
+^^
+
+#VERSIONCONTROL
+#xs 440
+^^
+^^SID MEIER'S CIVILIZATION III
+^^
+^^VERSION: $VERSION0
+^^DATE: $VERSIONDATE1
+^^
+
+#SYNCHINGGAME2
+#xs 400
+Synchronizing game... Globals   ($NUM0/$NUM1)
+
+#SYNCHINGWORLD2
+#xs 400
+Synchronizing game... World Map ($NUM0/$NUM1)
+
+#SYNCHINGPLAYERS2
+#xs 400
+Synchronizing game... Leaders   ($NUM2: $NUM0/$NUM1)
+
+#SYNCHINGVEHICLES2
+#xs 400
+Synchronizing game... Vehicles ($NUM0/$NUM1)
+
+#SYNCHINGBASES2
+#xs 400
+Synchronizing game... Bases ($NUM0/$NUM1)
+
+#NOTALLREADY
+#xs 400
+#caption Not All Players are Ready
+Would you like to begin the game anyway?
+
+Yes
+No
+
+#SYNCHINGWORLD3
+#xs 400
+Synchronizing game... World Map $NUM2 ($NUM0/$NUM1)
+
+#comment ____________________________________________________________________________PassWords
+
+#SERVERLOSTINSETUP
+#xs 300
+#wave 12
+SERVER LOST DURING SETUP! Game canceled.
+
+#PASSWORDSNOTVALIDATED
+#xs 440
+#caption All Passwords not Validated
+Game cannot be launched until all non-empty passwords are
+validated.
+
+#PASSWORDOK
+#xs 340
+#caption Password not Required
+Your faction for this game is already unlocked.
+
+#ENTERPASSWORDFACTION
+#xs 440
+#caption Password
+Please enter password for the $FACTION0
+
+Password:
+
+#ENTERPASSWORDNEW
+#xs 440
+#caption Password
+Please Enter New Password (Leave blank for none). This
+will be your faction password for this new game.
+
+Password:
+
+#VERIFYPASSWORD
+#xs 440
+#caption Password
+Please Verify New Password
+
+Password:
+
+#DIFFERENTPASSWORDS
+#xs 440
+#caption Password not Verified
+Password was not verified. Please try again.
+
+#BADPASSWORD
+#xs 440
+#caption Password
+That is not the correct password.
+
+#LOADCLIENTNOFILE
+#xs 440
+#wave 12
+#caption Load Error
+^^
+^^FAILED TO OPEN FILE ON A CLIENTS MACHINE
+^^
+
+#LOADCLIENTBADID
+#xs 440
+#wave 12
+#caption Load Error
+^^
+^^SAVE ID ON CLIENT MACHINE INCORRECT
+^^
+
+#LOADNONE
+#xs 440
+#wave 12
+#caption Load Error
+^^
+^^FAILED TO OPEN FILE
+^^
+^^"$FILE0"
+^^
+
+#LOADNOT
+#xs 440
+#wave 12
+#caption Load Error
+^^
+^^NOT A VALID SAVE FILE
+^^
+^^"$FILE0"
+^^
+
+#LOADOLD
+#xs 440
+#wave 12
+#caption Load Error
+^^
+^^SAVE FILE IS OBSOLETE
+^^
+^^"$FILE0"
+^^
+
+#LOADERROR
+#xs 440
+#wave 12
+#caption Load Error
+^^
+^^ERROR READING FILE
+^^
+^^"$FILE0"
+^^
+
+#LOADNOTFOUND
+#xs 440
+#wave 12
+#caption Load Error
+^^
+^^FILE NOT FOUND
+^^
+^^"$FILE0"
+^^
+
+#PEDIAICONS_MISSING_ENTRY
+#xs 440
+#wave 12
+#caption Load Error
+^^
+^^ERROR READING FILE
+^^
+^^Missing entry in "$FILE0": $KEY1
+^^
+
+#LOADSECURITY
+#xs 440
+#wave 12
+#caption Load Error
+^^
+^^CANNOT LOAD PASSWORDED MULTIPLAYER GAME
+^^IN SINGLE PLAYER MODE
+^^
+^^"$FILE0"
+^^
+
+#START_LOC_ERROR
+#xs 440
+#wave 12
+#caption ERROR
+^^
+^^COULD NOT GENERATE ENOUGH STARTING LOCATIONS
+^^TO START A GAME
+^^
+
+#INSTALLATION_ERROR_CIV3
+#comment This popup is displayed if the civ3 installation is not detected.
+#caption INSTALLATION ERROR
+^^
+^^No Civilization III Installation Detected
+^^
+
+#FONT_ERROR
+#comment This popup is displayed if there is an error initializing the font.
+#caption FONT ERROR
+^^
+^^ Error loading font (Error Code: $NUM0)!!
+^^
+
+#ADDED
+#xs 300
+Player "$NAME0" added.
+
+#DROPPED
+#xs 300
+Player "$NAME0" dropped.
+
+#SERVERLOST
+#xs 300
+#wave 12
+SERVER LOST! Control being transferred to another player.
+
+#comment ___________________________________________________________END MULTIPLAYER
+
+#REPLAY_WIN
+#xs 135
+$String0.
+
+#comment __________________________________________________________Scenario Editor
+
+#EDITORUNIT
+#xs 440
+#caption Select type of unit to create
+#listbox
+#button All
+#button Player
+#button Experience
+
+#EDITORBLDG
+#xs 440
+#caption Select type of improvement/wonder to add
+#listbox
+
+#LOAD_SCENARIO_CUSTOMIZE_WORLD
+#comment This popup is displayed after a scenario is selected and loaded.
+#comment This popup is only displayed if there is a map in the file.
+#comment The caption will be the scenario title and the scenario description
+#comment will be added to the popup text.
+#popup_center
+#text
+^^
+^{Would you like to customize the world map?}
+#itemlist
+Yes. Take me to the world customization screen.
+No. Start the game already!
+#active 1
+
+#LOAD_SCENARIO_CUSTOMIZE_WORLD_MODIFIED
+#comment This popup is displayed after a scenario is selected and loaded.
+#comment This popup is only displayed if the loaded scenario has modified rules.
+#comment This popup is only displayed if there is a map in the file.
+#comment The caption will be the scenario title and the scenario description
+#comment will be added to the popup text.
+#popup_center
+#text
+^^
+^[***The game rules have been changed for this scenario.]
+^
+^{Would you like to customize the world map?}
+#itemlist
+Yes. Take me to the world customization screen.
+No. Start the game already!
+#active 1
+
+#LOAD_SCENARIO_ERROR
+#comment This popup is displayed if an attempt to load a scenario failed for any
+#comment reason other than an incompatible version.
+#caption Scenario Invalid!
+#text
+^^
+^Could not open scenario file. The file may be corrupt!
+
+#LOAD_SCENARIO_ERROR_VERSION
+#comment This popup is displayed if an attempt to load a scenario failed because
+#comment of an incompatible version.
+#caption Scenario Version Invalid!
+#text
+^^
+^Invalid scenario version!
+^Version $VERSION0 BIC-files are incompatible with this version of Civilization III.
+
+#LOAD_TOURNAMENT_ERROR
+#caption Invalid Rules!
+#text
+^^
+^Host has a different tournament file!  Using hosts rules for this game.
+
+#LOAD_SCENARIO_ERROR_NO_DEFAULT_RULES
+#comment This popup is displayed if the default rules file does not contain any rules.
+#caption Invalid Rules!
+#text
+^^
+^Could not locate default ruleset. Please re-install Civilization III.
+
+#LOAD_SCENARIO_ERROR_TUTORIAL_MODIFIED_RULES
+#comment This popup is displayed when attempting to use the tutorial with modified game rules.
+#caption Modified Rules Detected
+#text
+^^
+^The tutorial cannot be used with modified rules.
+
+#BIC_ERROR_DIFF
+#comment This popup is displayed when an incorrect number of difficulty levels is loaded from a BIC file.
+#caption Scenario Invalid!
+#text
+^^
+^^Error in BIC data! ($FILE0)
+^^
+^^There must be exactly $NUM0 difficulty levels in a scenario.
+^^
+
+#BIC_ERROR_ERAS
+#comment This popup is displayed when an incorrect number of eras is loaded from a BIC file.
+#caption Scenario Invalid!
+#text
+^^
+^^Error in BIC data! ($FILE0)
+^^
+^^There must be exactly $NUM0 eras in a scenario.
+^^
+
+#BIC_ERROR_ESPN
+#comment This popup is displayed when an incorrect number of espionage missions is loaded from a BIC file.
+#caption Scenario Invalid!
+#text
+^^
+^^Error in BIC data! ($FILE0)
+^^
+^^There must be exactly $NUM0 espionage missions in a scenario.
+^^
+
+#BIC_ERROR_EXPR
+#comment This popup is displayed when an incorrect number of experience levels is loaded from a BIC file.
+#caption Scenario Invalid!
+#text
+^^
+^^Error in BIC data! ($FILE0)
+^^
+^^There must be exactly $NUM0 experience levels in a scenario.
+^^
+
+#BIC_ERROR_TFRM
+#comment This popup is displayed when an incorrect number of worker jobs is loaded from a BIC file.
+#caption Scenario Invalid!
+#text
+^^
+^^Error in BIC data! ($FILE0)
+^^
+^^There must be exactly $NUM0 worker jobs in a scenario.
+^^
+
+#BIC_ERROR_TERR
+#comment This popup is displayed when an incorrect number of terrain types is loaded from a BIC file.
+#caption Scenario Invalid!
+#text
+^^
+^^Error in BIC data! ($FILE0)
+^^
+^^There must be exactly $NUM0 terrain types in a scenario.
+^^
+
+#BIC_ERROR_WSIZ
+#comment This popup is displayed when an incorrect number of world sizes is loaded from a BIC file.
+#caption Scenario Invalid!
+#text
+^^
+^^Error in BIC data! ($FILE0)
+^^
+^^There must be exactly $NUM0 world sizes in a scenario.
+^^
+
+#PALACE_INSTRUCTIONS
+#caption Upgrade Instructions
+#text
+^^
+^Move your mouse around to highlight sections of your palace that you may improve.  Click on a section to build it.
+
+#______________________________________________________HOTSEAT -- BEGIN MULTIPLAYER
+
+#MOVEMENT_PHASE
+$CIVNAME0 (Player $NUM0), it is your turn to move.
+
+#PRODUCTION_PHASE
+$CIVNAME0, (Player $NUM0), your production phase begins now.
+
+#TIMESLEEP
+#advisor Happy
+Sleep is for the weak.
+
+#______________________________________________________MULTIPLAYER
+
+#MP_DIALOG
+#x 10
+#y 450
+#xs 320
+#caption ENTER MESSAGE
+
+Message:
+
+#MP_DIPLOCONTACT
+#text
+$RULER_TITLE0, $CIV1 wishes to trade with us.  Should we attempt to trade with them?
+#itemlist
+Accept the envoy.
+Refuse to hear the envoy.
+Refuse the envoy, and do not contact me for 20 turns.
+
+#MP_DIPLOREJECT
+#text
+$RULER_TITLE0, $CIV1 has refused our envoy!
+
+#MP_DIPLOREJECT_TWENTY_TURNS
+#text
+$RULER_TITLE0, $CIV1 has refused our attempt at diplomacy, and asked us not to return for quite some time.
+
+#MP_DIPLOREJECT_BUSY
+#text
+$RULER_TITLE0, $CIV1 is busy conducting talks with another, perhaps we should try back later?
+
+#MP_DIPLO_BUSY
+#text
+$RULER_TITLE0, $CIV1 is currently engaged in matters of national importance, I dare not disturb $CIV1 at a time like this.  Perhaps, shortly, $CIV1 would be prepared to accept our envoy.
+
+#MP_NOT_EVERYONE_READY
+Not all players are ready for the game to begin.
+
+#MP_NEW_NICK_BAD_CHARS
+#x 10
+#y 40
+#xs 320
+#caption Illegal characters in Nickname.
+
+Please enter a New Nickname:
+
+#MP_NEW_NICK_IN_USE
+#x 10
+#y 40
+#xs 320
+#caption Nickname already in use
+
+Please choose another Nickname:
+
+#MP_NEW_NICK
+#x 10
+#y 40
+#xs 320
+#caption Enter New Nickname
+
+New Nickname:
+
+#MP_CHOOSE_NICK
+#x 10
+#y 40
+#xs 320
+#caption Choose a Nickname for Multiplayer Use
+
+Choose Nickname:
+
+#MP_TURN_BEGIN
+It is now your turn.
+
+#MP_NO_AI_IN_TURNLESS
+Computer players not allowed in Turnless Mode.
+
+#MP_TWO_PLAYERS_WITH_SAME_NUMBER
+Two players have the same player number.  Each player must have a unique number.
+
+#MP_PBEM_QUESTION
+Your turn is over.  Please Save & Exit Game, and e-mail the save to the next player ($PLAYERNAME0).
+#itemlist
+Save & Exit
+Continue Game
+
+#MP_ENTER_ADMIN_PASSWORD
+#xs 500
+#caption Enter a Password for Administration
+
+#MP_ENTER_PASSWORD
+#xs 500
+#caption Enter a Password for $CIVNAME1
+
+#MP_RETRIEVE_PASSWORD
+#xs 500
+#caption Enter Password for $CIVNAME1
+
+Password:
+
+#MP_INVALID_PASSWORD
+Invalid Password.
+
+#MP_WONDER_COMPLETION
+#caption Wonder Completed
+We have completed $WONDERNAME0 in $CITY1.
+
+#MP_ABANDON_CITY_TIMER
+#caption Abandon City Confirmed
+$CITYNAME0 will be abandoned in $NUM0 turns.
+
+#MP_QUERY_FOR_PASSWORD
+#caption Multiplayer Password
+
+Password:
+
+#MP_LOCKED_GAME
+#caption Game is Locked
+Cannot join a locked game.
+
+#MP_PASSWORD_QUERY
+#caption Enter Password for this Game
+
+Password:
+
+#MP_GOT_KICKED
+The host has removed you from the game.
+
+#MP_GAME_CANCELLED
+The host has canceled the game.
+
+#MP_BAD_PASSWORD
+The password entered was incorrect.
+
+#MP_BAD_VERSION
+The version you are running is not compatible with the host.
+
+#END_GAME_LIMITS
+#xs 440
+#ok_text Change selected limit
+#cancel_text Close
+#caption Game Limits
+Limit the game by:
+#itemlist
+Turns: $NUM0
+Victory Points: $NUM1
+Elimination City Count: $NUM2
+Culture Limit 1 City: $NUM3
+Culture Limit All Cities: $NUM4
+Domination % Terrain: $NUM5
+Domination % Population: $NUM6
+Wonder Completion Multiple: $NUM7
+Opposing Unit Elimination Multiple: $NUM8
+Advance Multiple: $NUM9
+City Conquest Multiple: $NUMA
+Victory Point Location Occupation Value: $NUMB
+Raw Materials Value: $NUMC
+Gold For Raw Materials: $NUMD
+
+#END_GAME_LIMITS_SCENARIO
+#xs 440
+#ok_text Change selected limit
+#cancel_text Close
+#caption Game Limits
+^Limit the game by:
+^Turns: $NUM0
+^Victory Points: $NUM1
+^Elimination City Count: $NUM2
+^Culture Limit 1 City: $NUM3
+^Culture Limit All Cities: $NUM4
+^Domination % Terrain: $NUM5
+^Domination % Population: $NUM6
+^Wonder Completion Multiple: $NUM7
+^Opposing Unit Elimination Multiple: $NUM8
+^Advance Multiple: $NUM9
+^City Conquest Multiple: $NUMA
+^Victory Point Location Occupation Value: $NUMB
+^Raw Materials Value: $NUMC
+^Gold For Raw Materials: $NUMD
+
+#MP_END_GAME_LIMITS
+#xs 440
+#ok_text Change selected limit
+#cancel_text Close
+#caption Multiplayer Game Limits
+^Limit the game by:
+^Turns: $NUM0
+^Time:  $NUM2 minutes
+^Victory Points: $NUM1
+^Elimination City Count: $NUM3
+^Culture Limit 1 City: $NUM4
+^Culture Limit All Cities: $NUM5
+^Domination % Terrain: $NUM6
+^Domination % Population: $NUM7
+^Wonder Completion Multiple: $NUM8
+^Opposing Unit Elimination Multiple: $NUM9
+^Advance Multiple: $NUMA
+^City Conquest Multiple: $NUMB
+^Victory Point Location Occupation Value: $NUMC
+^Raw Materials Value: $NUMD
+^Gold For Raw Materials: $NUME
+
+#MP_END_GAME_LIMITS_SERVER
+#xs 440
+#ok_text Change selected limit
+#cancel_text Close
+#caption Multiplayer Game Limits
+Game Limited By:
+#itemlist
+Turns: $NUM0
+Time:  $NUM2 minutes
+Victory Points: $NUM1
+Elimination City Count: $NUM3
+Culture Limit 1 City: $NUM4
+Culture Limit All Cities: $NUM5
+Domination % Terrain: $NUM6
+Domination % Population: $NUM7
+Wonder Completion Multiple: $NUM8
+Opposing Unit Elimination Multiple: $NUM9
+Advance Multiple: $NUMA
+City Conquest Multiple: $NUMB
+Victory Point Location Occupation Value: $NUMC
+Raw Materials Value: $NUMD
+Gold For Raw Materials: $NUME
+
+#MP_END_GAME_LIMITS_SERVER_SCENARIO
+#xs 440
+#ok_text Change selected limit
+#cancel_text Close
+#caption Multiplayer Game Limits
+Game Limited By:
+Turns: $NUM0
+Time:  $NUM2 minutes
+#itemlist
+Victory Points: $NUM1
+
+#LIMIT_VP
+#xs 440
+#caption Game Victory Point Limit
+
+#LIMIT_TURN
+#xs 440
+#caption Game Turn Limit
+
+#LIMIT_ELIM
+#xs 440
+#caption Game City Elimination Limit
+
+#LIMIT_CITY
+#xs 440
+#caption Game Culture 1 City Limit
+
+#LIMIT_CIV
+#xs 440
+#caption Game Culture Entire Civ Limit
+
+#LIMIT_DOMT
+#xs 440
+#caption Game Domination Territory Percent
+
+#LIMIT_DOMP
+#xs 440
+#caption Game Domination Population Percent
+
+#LIMIT_WONDER
+#xs 440
+#caption Game Wonder Multiple
+
+#LIMIT_KILLS
+#xs 440
+#caption Game Opposition Destroy Multiple
+
+#LIMIT_ADVANCE
+#xs 440
+#caption Game Technology Advance Multiple
+
+#LIMIT_CONQUEST
+#xs 440
+#caption Game City Conquest Multiple
+
+#LIMIT_VPLOC
+#xs 440
+#caption Game Victory Points Location
+
+#LIMIT_VPCAP
+#xs 440
+#caption Game Victory Points Special Unit Capture
+
+#LIMIT_TIME
+#xs 440
+#caption Game Time Limit
+
+#MP_CLIENT_RESYNCH
+#text
+Out of synch Message detected.  Please return to multiplayer lobby, and reconnect to game.
+
+#MP_SERVER_RESYNCH
+#text
+Out of synch Message detected.  Please return to multiplayer lobby, and reconnect to game.
+
+#MP_NO_LOAD
+#text
+Cannot load a game while currently running a multiplayer game.  Please exit to load.
+
+#MP_NO_NEW_GAME
+#text
+Cannot start a new game while currently running a multiplayer game.  Please exit to start another game.
+
+#MP_RESYNCH
+#text
+Out of synch message detected.  Saving synch file as "resynch.sav".  Please restart game, choose load, and load this save game.
+
+#MP_CONNECT_ATTEMPT
+Attempting to connect to multiplayer game
+
+#MP_CONNECT_FAILED
+Failed to connect to multiplayer game.  If you are behind a firewall, consult the readme for information about ports that need to be opened.  Additionally, be sure the host is not behind a firewall.
+
+#MP_TOO_MANY_PLAYERS
+Too many players are in this game (Scenario cannot handle this many).  Please remove some so the game can launch.
+
+#MP_OTHER_PLAYERS_CONNECTED
+Other players are currently connected to your hotseat game.  You must remove them before beginning.
+
+#MP_HOTSEAT_PLAYER_IN_NORMAL_GAME
+You currently have 'hotseat' players in a normal game, please set to computer, open, or close these slots.
+
+#MP_CHANGE_SESSION_NAME
+#caption Change Session Name
+
+New Name:
+
+#MP_NO_SAME_RACES
+You may not have multiple players of the same race in one game.  Please make the required changes.
+
+#MP_GAME_FULL
+This game is full -- you may not join.
+
+#DIRECT_IP_CONNECT
+#caption Enter IP to Connect to
+
+IP Address:
+
+#MP_NO_EXIT
+You may not launch or cancel the game at this point.  This may be due to a player loading a game or a player attempting a connection.
+
+#MP_NO_KICK_WHILE_LOADING
+You may not kick a player while he is receiving a game to be loaded.
+
+#MP_NO_KICK_WHILE_JOINING
+You may not kick a player until he has completed joining the game.
+
+#MP_NO_LOAD_WHILE_LOADING
+You may not alter any game settings until the current game has finished loading.
+
+#MP_CHOOSE_GAMETYPE
+#caption Choose Multiplayer Game Type
+ESRB Notice: Game experience may change during online play. 
+#itemlist 
+Internet 
+Local Area Network (LAN) 
+Hotseat 
+Play by E-mail
+
+#MP_NO_HOST_WHILE_IN_ROOM
+Host Error: Players remain in GameSpy Arcade room.
+
+#GAMESPY_WIN_FAILED
+Failed to connect to GameSpy (http://www.gamespy.com).  Please verify your internet connection, and try again in a few minutes.  You have been switched to viewing only local games.
+
+# ; This line must remain at end of file
+
+
