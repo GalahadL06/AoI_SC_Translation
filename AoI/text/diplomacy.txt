@@ -1983,7 +1983,7 @@ $PLAYER0,失去您对战争的骨气了吗?$CIVNAME5 的军团不会停歇……
 胡说!
 $PLAYER0,不可能,至少 $CIVNAME5 正在获胜的时候不行!
 $PLAYER0,您无意义的唠叨令我厌烦。您不应该试图……
-"No. It has been decided that only a thorough pounding of $CIVNAME1 will have the desired effect. Let the pounding continue!"
+不。已经决定,只有彻底猛击 $CIVNAME1 才能达到预期效果。让猛击继续!
 和平?不!!去吧,勇敢地与您的部队一起赴死吧。
 哈!我很少听到比这更荒唐的请求。
 $PLAYER0,对战争失去胃口了?太可惜了!让严酷的屠杀继续!
