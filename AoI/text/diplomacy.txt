@@ -4349,102 +4349,102 @@ $PLAYER0,我们非常清楚您背叛了 $CIVNAME5。我们不能信任……
 #power 1
 #mood 0
 #random 1
-"May the friendship between $CIVNAME4 and $CIVNAME1 last for many years!"
-"May the bond between $AI3 and $PLAYER0 grow stronger as we move forward."
-"Good decision. We must build a closer bond - or else!"
-"$CIVNAME4 salutes you, $PLAYER0!"
-"We work together well, $PLAYER0. I look forward to many more mutually profitable arrangements in the future!"
-"We thank our partner, $CIVNAME1, for coming to a fair and just arrangement."
-"I $AI3, Godlike Ruler of the Mighty $CIVADJ6, do hereby offer my sincerest thanks to my good friend, $PLAYER0."
-"$CIVNAME4 thanks you, $PLAYER0."
-"$CIVNAME4 salutes its friend, the tiny nation of $CIVNAME1."
-"You are wise beyond your years, friend $PLAYER0. $CIVNAME4 offers you its sincerest thanks."
-"I am glad that we have concluded this arrangement amicably, $PLAYER0."
-"That's done, then. Thanks and farewell!"
-"I am so happy that our two nations can rise above petty rivalries like this! We will set an example the whole world will follow!"
-"I congratulate you on your common sense, $PLAYER0."
-"Our work is concluded. You may go."
-"The sturdy $CIVADJ5 peasantry thanks the generous nation of $CIVNAME1!"
-"I am SO pleased that we have been able to come to a fair agreement, $PLAYER0!"
-"You have chosen wisely, $PLAYER0. It is important to maintain good relations with your betters, don't you agree?"
-"Like a mighty castle, our friendship will survive, though the very heavens rain, er, big rocks down upon it!"
-"You have our gratitude."
-"Yours is a friendly and accommodating little culture. We thank you."
-"I appreciate this, friend $PLAYER0. Thanks from all the $CIVADJ5 people!"
-"On behalf of the people of $CIVNAME4, I thank you and all the $CIVADJ2 people."
-"That's a job well done, don't you think?"
-"I bow before you in friendship, $PLAYER0!"
-"You have $CIVNAME4's thanks."
-"I thank you. Now I'm sure that you have pressing business elsewhere..."
-"$CIVNAME4 thanks you, fair and generous $PLAYER0!"
-"May the Almighty bless and sanctify the friendship between our two great people!"
-"$CIVNAME4 graciously acknowledges your friendship, $PLAYER0."
-"You show great wisdom and friendship. $CIVNAME4 thanks you!"
-"On behalf of the $CIVADJ5 people, I thank you!"
-"$CIVNAME4 thanks you, $PLAYER0."
-"Thank you, $PLAYER0. May both our people profit from our continued friendship!"
-"$CIVNAME4 acknowledges your friendship. Thank you."
-"We're done here, right? Well, don't let me keep you. Thanks and good bye."
-"You show great wisdom and acumen in picking your friends, $PLAYER0. The $CIVADJ6 thank you."
-"I will sacrifice fifty warriors in honor of your friendship!"
-"The $CIVADJ5 people graciously thank the people of - whatever your culture's name is."
-"We thank our friends and partners, the $CIVADJ2 people!"
-"It is good that we can come together as equals like this, $PLAYER0."
-"The $CIVADJ6 thank you, $PLAYER0. You may go now."
-"$AI3 thanks you on behalf of the grateful $CIVADJ5 people!"
-"$PLAYER0, my people thank you."
-"Thank you, $PLAYER0."
-"I, $AI3, Ruler of way too many places to mention, do hereby thank my good friend, $PLAYER0!"
-"Excellent! I'm quite pleased. Let's sit down and have a jolly cup of tea, shall we?"
-"Our work is finished here, is it not? Well, then, don't let me keep you. Ta!"
-"You are almost an equal in cunning and martial prowess, $PLAYER0. I, $AI3, thank you for your visit."
-"It was our pleasure in speaking with you. Odd, since you are so far inferior, but personality goes a long way"
-"Your visit was not a complete waste. Come back again when you have something to offer the $CIVADJ6."
-"You make me so happy, $PLAYER0!"
-"You have our thanks."
-"Thanks, I guess."
-"It has been a pleasure doing business with you, $PLAYER0."
-"Thank you, $PLAYER0. Is there anything else?"
-"Thanks. Will that be all?"
-"Thank me? No, no... thank YOU, $PLAYER0!"
-"Many thanks, may your days be sunny or something."
-"No, really, I mean it...from the bottom of my heart: thanks."
-"Thank you, $PLAYER0! Our bards are already creating compositions in your honor."
-"Thank you, $PLAYER0."
-"That will be all for now, $PLAYER0."
-"Lo! I am gracious unto you!"
-"Many thanks, $PLAYER0!"
-"Thanks, $PLAYER0."
-"You have my eternal gratitude, $PLAYER0."
-"Thank you. Your cooperation has been noted."
-"Thanks...a ton. Seriously."
-"Your fair and courteous dealings with the $CIVADJ5 people will not be forgotten, friend."
-"Yes, I believe we will both profit from this deal. I look forward to doing business with you again."
-"Thank you, $PLAYER0."
-"The nation of $CIVNAME4 thanks the $CIVADJ2 people and their brave leader for their generosity. We pray that this friendship between our peoples will continue unabated."
-"Your generosity is appreciated."
-"The mighty nation of $CIVNAME4 salutes you, $PLAYER0."
-"Nations of greater stature have shown lesser generosity than that recently exhibited by you and your people, $PLAYER0. It was a pleasure dealing with you."
-"I am glad that we could reach an agreement, $PLAYER0."
-"$CIVNAME4 cherishes all of its friends - even one so small as you."
-"$CIVNAME4 is grateful to have such a generous and powerful friend as $CIVNAME1. Now, about those wiener dogs you wanted..."
+愿 $CIVNAME4 与 $CIVNAME1 之间的友谊长存多年!
+愿 $AI3 与 $PLAYER0 之间的纽带在我们前进中日益增强。
+明智的决定。我们必须建立更紧密的纽带——否则!
+$CIVNAME4 向您致敬,$PLAYER0!
+$PLAYER0,我们合作良好。我期待更多互惠互利的……
+我们感谢我们的伙伴 $CIVNAME1 达成一项公平公正的安排。
+我,$CIVADJ6 的神一般统治者 $AI3,特此向您致以最诚挚的感谢……
+$CIVNAME4 感谢您,$PLAYER0。
+$CIVNAME4 向其朋友,小国 $CIVNAME1 致敬。
+$PLAYER0,您的智慧超越您的年纪。$CIVNAME4 向您致以最诚挚的……
+$PLAYER0,我很高兴我们能友好地达成这项安排。
+那就那样吧。谢谢并再见!
+我很高兴我们两国能够超越如此渺小的对立!我们……
+$PLAYER0,我祝贺您的常识。
+我们的工作结束了。您可以走了。
+强健的 $CIVADJ5 农民感谢慷慨的 $CIVNAME1!
+$PLAYER0,我非常高兴我们能达成一项公平协议!
+$PLAYER0,您做出了明智的选择。维持良好的关系很重要……
+如坚固的城堡,我们的友谊将永存,即使天空倾泻……
+我们心怀感激。
+您的小文化既友好又随和。我们感谢您。
+朋友 $PLAYER0,我感激这一切。来自所有 $CIVADJ5 人民的感谢!
+我代表 $CIVNAME4 人民,感谢您和所有 $CIVADJ2 人民。
+干得漂亮,您不这么认为吗?
+$PLAYER0,我以友谊向您鞠躬!
+您有 $CIVNAME4 的感谢。
+感谢您。现在我相信您有紧迫的事务在别处……
+$CIVNAME4 感谢您,公平而慷慨的 $PLAYER0!
+愿全能者祝福并神圣化我们两国伟大人民之间的友谊!
+$CIVNAME4 慷慨地承认您的友谊,$PLAYER0。
+您展现了伟大的智慧和友谊。$CIVNAME4 感谢您!
+我代表 $CIVADJ5 人民,感谢您!
+$CIVNAME4 感谢您,$PLAYER0。
+谢谢,$PLAYER0。愿我们两国人民从我们持续的友谊中受益!
+$CIVNAME4 承认您的友谊。谢谢。
+这里的事就完了,不是吗?好,别让我留住您。谢谢并再见。
+$PLAYER0,您在选择朋友方面展现了伟大的智慧和敏锐。$CIVADJ……
+我将献祭五十名战士以尊崇您的友谊!
+$CIVADJ5 人民慷慨地感谢——不管您的文化叫什么……
+我们感谢我们的朋友和伙伴,$CIVADJ2 人民!
+$PLAYER0,很高兴我们能像这样作为平等者聚在一起。
+$CIVADJ6 感谢您,$PLAYER0。您现在可以走了。
+$AI3 代表心怀感激的 $CIVADJ5 人民感谢您!
+$PLAYER0,我的人民感谢您。
+谢谢,$PLAYER0。
+我,$AI3,太多地方要提的统治者,特此感谢我的好朋友……
+好极了!我相当满意。让我们坐下来愉快地喝杯茶,好吗?
+我们的工作在这里结束了,对吧?好,那么,别让我留住您。回见!
+$PLAYER0,您在狡猾和武术方面几乎与我不相上下。我,$AI3,感谢……
+与您交谈是我们的荣幸。虽然奇怪,因为您远为低等,但……
+您的来访并非完全浪费时间。当您有什么可交易时再来。
+$PLAYER0,您令我如此高兴!
+我们心怀感激。
+谢谢,我猜。
+$PLAYER0,与您做生意很愉快。
+$PLAYER0,谢谢。还有别的事吗?
+谢谢。就这样吗?
+感谢我?不,不……谢谢您,$PLAYER0!
+多谢谢,愿您的日子阳光灿烂或诸如此类。
+不,真的,我发自内心:谢谢。
+$PLAYER0,谢谢!我们的吟游诗人已经在为您创作颂歌。
+$PLAYER0,谢谢。
+$PLAYER0,目前就到这里。
+看哪!我对您很慷慨!
+$PLAYER0,非常感谢!
+谢谢,$PLAYER0。
+$PLAYER0,您有我永恒的感激。
+谢谢。您的合作已被记录。
+谢谢……非常。真的。
+您与 $CIVADJ5 人民的公平礼貌交往不会被遗忘。
+是的,我想我们都将从这笔交易中受益。我期待与您……
+$PLAYER0,谢谢。
+$CIVNAME4 国家感谢 $CIVADJ2 人民和他们勇敢的领袖……
+您的慷慨令人感激。
+强大的 $CIVNAME4 国家向您致敬,$PLAYER0。
+更高地位的国家所展现的慷慨都少于您最近展现的。
+$PLAYER0,我很高兴我们能达成协议。
+$CIVNAME4 珍惜它所有的朋友——甚至像您这样渺小的。
+$CIVNAME4 为有像 $CIVNAME1 这样慷慨而强大的朋友而感激。
 "$CIVNAME4 sends her thanks."
-"Thank you, $PLAYER0. I hope your small 'empire' can afford such generosity."
-“$CIVNAME4 gives great thanks to the great nation of $CIVNAME1.”
-“On behalf of the $CIVADJ5 people I thank you.”
-“Generosity is a sure sign of greatness, $PLAYER0. Perhaps some day your civilization will also be ‘great’.”
-“The generosity of $CIVNAME1 is all the talk in $CIVNAME4.”
-“It is a good agreement, $PLAYER0, and will benefit both our peoples.”
-“$CIVNAME4 thanks you.”
-“It is thanks to powerful and generous nations such as $CIVNAME1 that the barbarians have not yet overrun all that is great and glorious in the world.”
-“$CIVNAME4 thanks you, $PLAYER0.  You have helped to ensure your nation’s prosperity at our side.”
-“It is good to see that at least some weak nations understand their place in the world, $PLAYER0.”
-“The nation of the $CIVNAME4 thanks the $CIVADJ2 people and their brave leader for their generosity.  We pray that this friendship between our peoples will continue unabated.”
-“Your generosity is appreciated.”
-“The mighty nation of the $CIVNAME4 salutes you, $PLAYER0. You have nobility in your veins. Perhaps a bloodletting ceremony in your honor will show my people just how noble you are?”
-“You are a noble creature, $PLAYER0.  It was a pleasure dealing with you.”
-“I am glad that we could reach an agreement, $PLAYER0. Now, let us go and watch a ball game.”
-“The $CIVNAME4 cherishes all of their friends – even one so small as you.”
+$PLAYER0,谢谢。我希望您那小小的『帝国』能承担得起这样的慷慨。
+$CIVNAME4 对伟大的 $CIVNAME1 国家致以崇高谢意。
+我代表 $CIVADJ5 人民感谢您。
+慷慨是伟大的确凿标志,$PLAYER0。也许有朝一日您的文明……
+$CIVNAME1 的慷慨是 $CIVNAME4 街头巷尾的谈资。
+$PLAYER0,这笔协议不错,将惠及我们两国人民。
+$CIVNAME4 感谢您。
+多亏了像 $CIVNAME1 这样强大而慷慨的国家,野蛮游牧部落才……
+$CIVNAME4 感谢您,$PLAYER0。您帮助确保了贵国的繁荣……
+很高兴看到至少一些弱小的国家明白它们在世界上的……
+$CIVNAME4 国家感谢 $CIVADJ2 人民和他们勇敢的领袖……
+您的慷慨令人感激。
+强大的 $CIVNAME4 国家向您致敬,$PLAYER0。您具有高贵……
+$PLAYER0,您是高贵的生物。与您打交道是件乐事。
+$PLAYER0,我很高兴我们能达成协议。现在,让我们去……
+$CIVNAME4 珍惜它所有的朋友——甚至像您这样渺小的。
 
 #AIWHATEVER
 #civ 0
