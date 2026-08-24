@@ -3298,86 +3298,86 @@ $PLAYER0,不要戏弄我们!您不愿改进您的提议与我们交易吗?
 我想我们非常接近达成协议。您能再多提供一点吗?
 我想我们非常接近,但您必须再多出一点。
 我不喜欢讨价还价。请改进您的提议,以便我们能尽快……
-"This offer is not acceptable. Bargain fairly with us and we will have a deal."
-"Do you take us for simpletons? $CIVNAME4 rejects your unfair offer! Will you not improve it?" 
-"If I were to take this offer to my people, they would demand an immediate declaration of war! Please increase your offer a little and save us all from much unpleasantness."
-"I think we are very close, but you must come up with a little more."
-"We are almost there, but not quite. Sweeten the deal and we'll talk."
-"Mighty $AI3, Ruler of the god-fearing $CIVADJ6, laughs at your amusing little offer. Would you care to improve it and avoid his righteous annoyance?"
-"Sorry, $PLAYER0. The gods mandate that we ask you to increase your offer - just a little."
-"The gods instruct me to reject your unfair offer and, unless you come up with a fairer one, to eat your liver."
-"Do not make me laugh! It's not nice to make sport of Mighty $AI3. I await a better offer."
-"I think we are very close to a deal. Can you provide a little more?"
-"Offer a little more, $PLAYER0, and we're in business."
-"Miserliness is not seemly in a ruler, $PLAYER0. Kindly increase your offer a bit and we'll talk further."
-"Not acceptable. Can you do no better?"
-"Unacceptable! I demand that you make a reasonable offer!"
-"Do you seek to cheat the honorable $CIVADJ5 people? Deal with us fairly or not at all! Come now: make us a fair offer and we can still do business."
-"I think we are very close to a deal. Can you provide a little more?"
-"Offer a little more, $PLAYER0, and we're in business."
-"We are almost there, but not quite. Sweeten the deal and we'll talk."
-"Please increase your offer a bit and earn the friendship of the $CIVADJ5 people."
-"Do you take the $CIVADJ5 people for simpletons? That deal is unfair. You must do better."
-"The $CIVADJ6 reject your unfair offer. You must increase it!"
-"I think we are very close to a deal. Can you provide a little more?"
-"Offer a little more, $PLAYER0, and we're in business."
-"I think we are very close, but you must come up with a little more."
-"No, $PLAYER0, we are not quite senile yet. Improve your offer if you want to do business with $CIVNAME4."
-"Do not make me laugh! Make a fair offer and we can move forward. Otherwise leave me."
-"Highway robbery! If $CIVNAME4 and $CIVNAME1 are to do business, you must increase your offer at least slightly."
-"I think we are very close to a deal. Can you provide a little more?"
-"Is the friendship of $CIVNAME4 worth NOTHING? Raise your offer a bit and we have a deal!"
-"We are very close, but you must come up with a little more."
-"My advisors tell me that this deal is not quite fair for the people of $CIVNAME4. Please increase your offer."
-"I insist that you bargain with us honestly! Make a reasonable offer or be gone!"
-"Do not insult my intelligence, $PLAYER0."
-"Add just a bit more, and we will have ourselves a deal, $PLAYER0."
-"A little more couldn't hurt."
-"I'm certain you could offer a bit more, $PLAYER0"
-"Be a little more giving, and I am sure we would happily accept."
-"I'm sorry, I can not accept that deal as is, $PLAYER0."
-"Hah!"
-"I think we are very close to a deal. Can you provide a little more?"
-"$CIVNAME1 is known for its generosity: can you throw in a bit more?"
-"We are very close, but you must come up with a little more."
-"We are almost there, but not quite. Sweeten the deal and we'll talk."
-"Is the friendship of $CIVNAME4 worth NOTHING? Raise your offer a bit and we have a deal!"
-"Cheapness ill-suits the leader of a great people. Come now: throw in a little more and we've got a deal!"
-"I think we are very close to a deal. Can you provide just a little more?"
-"Surely, just a little more would not hurt?"
-"That would seem reasonable if you offered just a little something extra."
-"Offer a little more, $PLAYER0, and we will consider it done."
-"Such a deal would make me look like a fool, $PLAYER0!"
-"This deal is unacceptable!"
-"Could you provide just a little more?"
-"A bit more and you will have yourself a deal."
-"I think we are close...just a bit more will seal the deal."
-"Is there something more that you could add?"
-"No, this will not do."
-"I can not accept this deal. Why do you insult me, $PLAYER0?"
-"I think we are very close to a deal. Can you provide a little more?"
-"Is the friendship of $CIVNAME4 worth NOTHING? Raise your offer a bit and we have a deal!"
-"We are very close, but you must come up with a little more."
-"My advisors tell me that this deal is not quite fair for the people of $CIVNAME4. Please increase your offer."
-"I insist that you bargain with us honestly! Make a reasonable offer or be gone!"
-"Do not insult my intelligence, $PLAYER0."
-"We are very close, but you must come up with a little more."
-"Have we not been friends thus far? Is that bond not worth just a little more in this deal?"
-"Could you provide just a little more?"
-"We are almost there, $PLAYER0, just a little more."
-"I dislike being cheated, $PLAYER0. Increase your offer so that it is fair to both of us."
-"Surely you forgot to include something else in this deal?"
-"I think we are very close to a deal. Can you provide a little more?"
-"I feel that if you offered just a bit more that this would be acceptable."
-"You bargain well, $PLAYER0. Increase your offer only slightly and we will trade."
-"I can not authorize such a deal. Do not be greedy, $PLAYER0. It will be your undoing."
-"This unfair offer is an insult to $CIVNAME4! Improve it."
-"Unacceptable! I demand that you make a reasonable offer!"
-"We are very close to striking a deal, $PLAYER0, my friend. Perhaps the $CIVADJ2 people can be just a BIT more generous."
-"If you can only be just a bit more generous, $PLAYER0, I think we will have a deal we can both live with."
-"We are almost there, but for me to agree to this you must offer up a bit more."
-"We are indeed close to a deal, but you must first increase your offer."
-"It would be an insult to accept this offer. Be reasonable or be gone!"
+这提议不可接受。与我们公平议价,我们就能成交。
+您把我们当傻瓜了吗?$CIVNAME4 拒绝您不公平的提议!您不愿……
+如果我把这份提议带给我的人民,他们会要求立即宣战。
+我想我们非常接近,但您必须再多出一点。
+我们差不多了,但还差一点。让这笔交易更甜一点,我们再谈。
+强大的 $AI3,敬畏神灵的 $CIVADJ6 之统治者,嘲笑您那有趣的……提议。
+抱歉,$PLAYER0。神明要求我们请您提高您的出价——只……
+神明指示我拒绝您不公平的提议,除非您出更多一点……
+不要让我发笑!戏弄强大的 $AI3 可不好。我等候一个更好的……
+我想我们非常接近达成协议。您能再多提供一点吗?
+$PLAYER0,再多出一点,我们就能成交。
+$PLAYER0,吝啬与统治者不相称。请稍微提高您的出价……
+不可接受。您不能做得更好吗?
+不可接受!我要求您提出合理的提议!
+您想欺骗光荣的 $CIVADJ5 人民吗?与我们公平交易,否则不交易!
+我想我们非常接近达成协议。您能再多提供一点吗?
+$PLAYER0,再多出一点,我们就能成交。
+我们差不多了,但还差一点。让这笔交易更甜一点,我们再谈。
+请稍微提高您的出价,赢得 $CIVADJ5 人民的友谊……
+您把 $CIVADJ5 人民当傻瓜吗?那笔交易不公平。您必须……
+$CIVADJ6 拒绝您不公平的提议。您必须提高!
+我想我们非常接近达成协议。您能再多提供一点吗?
+$PLAYER0,再多出一点,我们就能成交。
+我想我们非常接近,但您必须再多出一点。
+不,$PLAYER0,我们还没那么老糊涂。如果想做交易就改进您的出价。
+不要让我发笑!提出公平的提议,我们就能向前进。否则……
+拦路抢劫!如果 $CIVNAME4 与 $CIVNAME1 要做生意,您必须提高……
+我想我们非常接近达成协议。您能再多提供一点吗?
+$CIVNAME4 的友谊难道不值一文吗?提高您的出价一点,我们就有……
+我们非常接近,但您必须再多出一点。
+我的顾问告诉我,这笔交易对 $CIVNAME4 人民来说不太公平。
+我坚持您与我们诚实地议价!提出合理的提议,否则走开!
+$PLAYER0,不要侮辱我的智慧。
+再多出一点,$PLAYER0,我们就能成交。
+再多一点也无妨。
+$PLAYER0,我确信您能再多出一点
+再慷慨一点,我确信我们会愉快地接受。
+抱歉,$PLAYER0,我无法原样接受这笔交易。
+哈!
+我想我们非常接近达成协议。您能再多提供一点吗?
+$CIVNAME1 以慷慨闻名:您能再多出一点吗?
+我们非常接近,但您必须再多出一点。
+我们差不多了,但还差一点。让这笔交易更甜一点,我们再谈。
+$CIVNAME4 的友谊难道不值一文吗?提高您的出价一点,我们就有……
+吝啬不适合伟大人民的领袖。来吧:再多出一点……
+我想我们非常接近达成协议。您能再多提供一点吗?
+当然,再多一点不会有害吧?
+如果您多提供一点额外的东西,这看起来会很合理。
+$PLAYER0,再多出一点,我们会视为达成。
+这样的交易会让我看起来像个傻瓜,$PLAYER0!
+这笔交易不可接受!
+您能再多提供一点吗?
+再多一点,您就能成交。
+我想我们很接近了……再多一点就能敲定。
+您能再加一些吗?
+不,这不行。
+我无法接受这笔交易。$PLAYER0,为何您要侮辱我?
+我想我们非常接近达成协议。您能再多提供一点吗?
+$CIVNAME4 的友谊难道不值一文吗?提高您的出价一点,我们就有……
+我们非常接近,但您必须再多出一点。
+我的顾问告诉我,这笔交易对 $CIVNAME4 人民来说不太公平。
+我坚持您与我们诚实地议价!提出合理的提议,否则走开!
+$PLAYER0,不要侮辱我的智慧。
+我们非常接近,但您必须再多出一点。
+至今我们不一直是朋友吗?那份情谊不值得在您的出价中再多一点吗?
+您能再多提供一点吗?
+$PLAYER0,我们差不多了,再多一点。
+$PLAYER0,我不喜欢被骗。提高您的出价,使之对我们双方都公平。
+您肯定是忘了在这笔交易中加上一些别的东西?
+我想我们非常接近达成协议。您能再多提供一点吗?
+我觉得如果您再多出一点,这就可以接受。
+$PLAYER0,您议价能力不错。稍微提高您的出价,我们就会……
+我无法授权这样的交易。别贪心,$PLAYER0。这会是您的毁灭……
+这不公平的提议是对 $CIVNAME4 的侮辱!改进它。
+不可接受!我要求您提出合理的提议!
+$PLAYER0,我们非常接近达成交易,我的朋友。也许 $CIVADJ2……
+$PLAYER0,如果您能再多慷慨一点,我想我们会达成交易。
+我们差不多了,但要让我同意这笔交易,您必须再多出一点。
+我们确实很接近达成交易,但您必须先提高您的出价。
+接受这提议将是一种侮辱。请讲理,否则走开!
 "Do not anger me further, $PLAYER0. Up the ante or else..."
 "I am happy to see that we are close to agreeing, $PLAYER0. Be only a bit more generous and the deal will be done."
 "Sweeten up your offer slightly, $PLAYER0, and we shall then be able to have our ministers take care of the minor details."
