@@ -1320,64 +1320,64 @@ $PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现————这并非总是与野蛮人愉快的
 #power 0
 #mood 1
 #random 6
-「不幸的是,我们此时不能交易地图。」
-「谢谢您的提议,$PLAYER0,但 $CIVNAME3 此时不能交易地图。」
-「我们此时不能与您交易地图,$PLAYER0。但请向友好的 $CIVADJ2 人民转达我对这美好提议的感谢。」
-「遗憾 $CIVNAME3 此时不能与您交易地图,$PLAYER0。」
-「此时不可能,遗憾。」
-「我们此时不能与 $CIVNAME1 交易地图,$PLAYER0。」
-「我们此时不能交易地图。」
-「$CIVNAME3 此时不能交易地图。」
-「那不可能。」
-「我们没有什么可从 $CIVNAME1 的地图学到的。$CIVNAME3 已经比您知道得更多。」
-「智慧的 $CIVADJ4 人民对您的地图没有兴趣。」
-「您那原始的文明不可能有什么可教我们的。」
-「我们为什么要与我们无知的文明分享辛苦获得的知识?」
-「我们不需要您那愚蠢的地图。」
-「您的地图对我们毫无用处。等您学到了什么再来吧。」
-「我们对您那撒谎的地图没有兴趣。」
-「为什么?这样您可以侦察到 $CIVNAME3 的最佳入侵路线?算了吧。」
-「不可能。我们已经全知道了!」
+"Unfortunately, we cannot trade maps at this time."
+"Thank you for the offer, $PLAYER0, but $CIVNAME3 cannot trade maps at this time."
+"We are unable to trade maps with you at this time, $PLAYER0. But please convey my thanks for this fine offer to the friendly $CIVADJ2 people!"
+"I regret that $CIVNAME3 cannot trade maps with you at this time, $PLAYER0."
+"That is impossible at this time, I regret."
+"We are unable to trade maps with $CIVNAME1 at this time, $PLAYER0."
+"We cannot trade maps at this time."
+"$CIVNAME3 cannot trade maps at this time."
+"That is not possible."
+"We have nothing to learn from $CIVNAME1's maps. $CIVNAME3 already knows more than you do."
+"The wise $CIVADJ4 people have no interest in your maps."
+"Your primitive civilization can't possibly have anything to teach us."
+"Why would we share our hard-earned knowledge with your ignorant civilization?"
+"We have no need of your silly maps."
+"Your maps will be of no use to us. Come back when you have learned something."
+"We are not interested in your lying maps."
+"Why? So you can spy out the best invasion routes into $CIVNAME3? Forget it."
+"Impossible. We know it all already!"
 
-; $PLAYER0 = 玩家的名称
-; $CIVNAME1 = 玩家的文明
-; $CIVADJ2 = 玩家的人民(形容词)
-; $CIVNAME3 = AI 的文明
-; $CIVADJ4 = AI 的人民(形容词)
-; $CIVNAME5 = AI 的通讯提议
-; $GET6 = AI 索取的
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ) 
+; $CIVNAME3 = AI's Civ
+; $CIVADJ4 = AI's people (ADJ)
+; $CIVNAME5 = AI's communications offer
+; $GET6 = What AI wants
 #AICOMMUNICATIONS
 #civ 0
 #power 0
 #mood 1
 #random 6
-「问候 $PLAYER0。我们已与 $CIVNAME5 结盟,将乐于为您牵线。您愿给我们 $GET6 作为交换吗?」
-「朋友 $PLAYER0,您想扩展您的外交关系吗?我们能为您牵线 $CIVNAME5,只收一点点费用……」
-「朋友 $PLAYER0,我将介绍您认识 $CIVNAME5 以换取 $GET6。您怎么说?」
-「$CIVNAME3 与 $CIVNAME5 已建立外交关系。您想被介绍给他们吗?」
-「$CIVNAME1 想被介绍给 $CIVNAME5 吗?」
-「$CIVNAME3 已与 $CIVNAME5 建立关系。您愿给我们 $GET6 作为介绍费用吗?」
-「$CIVADJ2 外交官想与 $CIVNAME5 建立通讯吗?$CIVNAME3 可作为交换为您促成此事……
-「$CIVNAME3 能介绍您认识 $CIVNAME5。您有兴趣吗?」
-「让我们成交,$PLAYER0。如果您同意我们的条件,我们能将 $CIVNAME1 介绍给 $CIVNAME5。」
-「我们收到了 $CIVNAME5 的消息。我们将介绍您认识他们以换取 $GET6。」
-「$PLAYER0,我们能为您提供与 $CIVNAME5 的联系。您有兴趣吗?」
-「$CIVADJ4 人民能为您介绍 $CIVNAME5,只收一点点费用。」
-「您似乎不认识您周围的许多文明,$PLAYER0。我们能帮助您,只收一点点费用。您有兴趣吗?」
-「我们有关系网,$PLAYER0。我们将为您牵线 $CIVNAME5 以换取 $GET6。」
-「$CIVNAME1 想继续在辉煌的孤立中存在,还是您想会见一些其他世界领袖?」
-「我们已见过 $CIVNAME5。您愿给我们 $GET6 作为介绍费吗?」
-「我们与 $CIVNAME5 有持续关系。我们将以 $GET6 介绍您认识他们吗?」
-「$CIVNAME3 认识每个人,$PLAYER0。我们将以合理费用为您孤立的文明与 $CIVNAME5 建立联系。」
+"Greetings $PLAYER0. We have befriended $CIVNAME5 and will be happy to connect you with them. Will you give us $GET6 in exchange?"
+"Do you seek to expand your diplomatic relations, friend $PLAYER0? We can connect you with $CIVNAME5 for a small fee..."
+"Friend $PLAYER0, I will introduce you to $CIVNAME5 in return for $GET6. What do you say?"
+"$CIVNAME3 and $CIVNAME5 have established diplomatic relations. Would you like to be introduced to them?"
+"Does $CIVNAME1 wish to be introduced to $CIVNAME5?"
+"$CIVNAME3 has established relations with $CIVNAME5. Would you give us $GET6 in return for an introduction?"
+"Do the $CIVADJ2 diplomats wish to establish communications with $CIVNAME5? $CIVNAME3 can facilitate that in return for $GET6."
+"$CIVNAME3 can introduce you to $CIVNAME5. Are you interested?"
+"Let's make a deal, $PLAYER0. We can introduce $CIVNAME1 to $CIVNAME5 if you agree to our terms."
+"We have heard from $CIVNAME5. We will connect you to them in exchange for $GET6."
+"$PLAYER0, we can provide you with a connection to $CIVNAME5. Are you interested?"
+"The $CIVADJ4 people can introduce you to $CIVNAME5, for a price."
+"You don't seem to know many of the civilizations around you, $PLAYER0. We can help you, for a fee. Are you interested?"
+"We have connections, $PLAYER0. We'll hook you up with $CIVNAME5 in exchange for $GET6."
+"Does $CIVNAME1 wish to continue to exist in splendid isolation, or would you like to meet some of the other world leaders?"
+"We have met $CIVNAME5. Will you give us $GET6 in exchange for an introduction?"
+"We have ongoing relations with $CIVNAME5. We will connect you to them in exchange for $GET6?"
+"$CIVNAME3 knows everybody, $PLAYER0. We will connect your isolated civilization with $CIVNAME5 for a reasonable fee."
 
-; $PLAYER0 = 玩家的名称
-; $CIVNAME1 = 玩家的文明
-; $CIVADJ2 = 玩家的人民(形容词)
-; $GET3 = AI 索取的
-; $AI4 = AI 的名称
-; $CIVNAME5 = AI 的文明
-; $CIVADJ6 = AI 的人民(形容词)
-; $CIVADJ7 = AI 的人民(名词)
+; $PLAYER0 = player's name
+; $CIVNAME1 = player's civ
+; $CIVADJ2 = player's people (ADJ)
+; $GET3 = What the AI Wants
+; $AI4 = AI's name
+; $CIVNAME5 = AI's Civ
+; $CIVADJ6 = AI's people (ADJ)
+; $CIVADJ7 = AI's people (NOUN)
 #AIGIVEPEACETREATY
 #civ 1
 #power 1
@@ -1437,7 +1437,7 @@ $PLAYER0,我对他们的短暂逗留感到宽慰,我国公民发现————这并非总是与野蛮人愉快的
 "You are correct, this war is dull and pointless, $PLAYER0. Shall we kiss and make up? First, I require $GET3."
 "Why do we fight so? This war is so unbecoming a person of my stature. Let us end it now with this peace treaty."
 "Do you admit defeat, $PLAYER0? Will you accept the following treaty based on these terms?"
-"You offer sage advice, $PLAYER0. We could guarantee peace if we were to receive $GET3."
+「您提供明智的建议,$PLAYER0。如果我们能收到 $GET3,我们可以保证和平。」
 "I agree, it is time to end this strife between us. Are you willing to part with $GET3 to accomplish this?"
 "Your actions prove that even fools can make wise decisions, $PLAYER0. Concede $GET3 to us and we will agree to a truce."
 "The $CIVADJ6 tire of this war, $PLAYER0. This conflict renders both of us blind to others who might plot against us. Let us cease this petty scuffle and focus on more nefarious enemies."
