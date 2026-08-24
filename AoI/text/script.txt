@@ -405,91 +405,91 @@ $NAME0 的性别是什么？
    取消重复工人指令
    总是重新部署空军
    自动选择下一回合可行动单位
-   Show Wonder Initiation Pop-Up
-   Disable Population Limit Warning
-   Always Renegotiate Deals
+   显示奇观建造弹出窗口
+   禁用人口上限警告
+   总是重新谈判协议
 
 #CLEAN_MAP_PREFS
-#caption Clean Map Preferences
+#caption 简洁地图偏好
 #itemlist
-	Hide Rivers/Flood Plains
-	Hide Mountains
-	Hide Hills
-	Hide Forests/Jungles
-	Hide Terrain Buildings (Mines, Colonies, etc.)
-	Hide Roads/Railroads
-	Hide Irrigation
-	Hide Natural Resources
-	Hide Food/Shield Icons
-	Hide Pollution
-	Hide Territory Boundaries
-	Hide Cities
-	Hide Units
+	隐藏河流／泛滥平原
+	隐藏山脉
+	隐藏丘陵
+	隐藏森林／丛林
+	隐藏地形建筑（矿山、殖民地等）
+	隐藏道路／铁路
+	隐藏灌溉
+	隐藏自然资源
+	隐藏粮食／盾牌图标
+	隐藏污染
+	隐藏领土边界
+	隐藏城市
+	隐藏单位
 
 #REALLYQUIT
 #wave 43
-#caption Oh No!
-Do you really want to quit AoI?
+#caption 哦不！
+您真的想退出 AoI 吗？
 #itemlist
-No, not really.
-Yes, immediately!
+不，不是真的。
+是的，立即退出！
 
 #REALLYRETIRE
 #xs 320
-#caption Oh, Come on.
-Are you ready to retire?
+#caption 哦，来吧。
+您准备好退休了吗？
 
-No. Why?
-Yes, end this nightmare.
+不。为什么要？
+是的，结束这场噩梦。
 
 #LOADGAME
 #xs 320
-#caption Saved Game
-^^Difficulty Level: $DIFF0
-^^$TITLE1 $LEADER2 of the $CIVNOUN3
+#caption 载入存档
+^^难度等级：$DIFF0
+^^$TITLE1 $LEADER2,$CIVNOUN3 之主
 ^^$DATE4
 
 #GAMEOVERMAN
 #xs 440
-#caption Game Over, Man!
-So, this game is, like, over. No further score will be entered.
+#caption 游戏结束，伙计！
+所以，这场游戏就，呃，结束了。不会再记录分数。
 
-Good! I'm done!
-Wait, lemme just play 'couple more turns...
+好的！我受够了！
+等等，让我就再玩「几回合...」
 
 #END_GAME_WIN_TT
-#caption You Win!!
+#caption 您赢了！！
 #text
-^Congratulations $WHO1!  You have achieved $TYPE0.
+^恭喜 $WHO1！您取得了 $TYPE0。
 ^
-^Time Spent: $NUM0 $<#0:hour:hours>, $NUM1 $<#1:minute:minutes>, and $NUM2 $<#2:second:seconds>.
+^耗时：$NUM0 $<#0:小时:小时>,$NUM1 $<#1:分钟:分钟>,$NUM2 $<#2:秒:秒>。
 
 #END_GAME_WIN2_TT
-#caption Congratulations!
+#caption 恭喜！
 #text
-^Time has run out, and you are the victor, $WHO1!
+^时间已到,而您是胜利者,$WHO1！
 ^
-^Time Spent: $NUM0 $<#0:hour:hours>, $NUM1 $<#1:minute:minutes>, and $NUM2 $<#2:second:seconds>.
+^耗时：$NUM0 $<#0:小时:小时>,$NUM1 $<#1:分钟:分钟>,$NUM2 $<#2:秒:秒>。
 
 #END_GAME_WIN
-#caption You Win!!
+#caption 您赢了！！
 #text
-^Congratulations $WHO1!  You have achieved $TYPE0.
+^恭喜 $WHO1！您取得了 $TYPE0。
 
 #END_GAME_WIN2
-#caption Congratulations!
+#caption 恭喜！
 #text
-^Time has run out, and you are the victor, $WHO1!
+^时间已到,而您是胜利者,$WHO1！
 
 #END_GAME_LOSS_TT
-#caption We are disgraced!
-^You have suffered $TYPE0.
+#caption 我们蒙羞了！
+^您遭受了 $TYPE0。
 ^
-^Time Spent: $NUM0 $<#0:hour:hours>, $NUM1 $<#1:minute:minutes>, and $NUM2 $<#2:second:seconds>.
+^耗时：$NUM0 $<#0:小时:小时>,$NUM1 $<#1:分钟:分钟>,$NUM2 $<#2:秒:秒>。
 
 #END_GAME_LOSS
-#caption We are disgraced!
-^You have suffered $TYPE0.
+#caption 我们蒙羞了！
+^您遭受了 $TYPE0。
 
 #comment ________________________________________________________MENU "System"
 #comment {G}ame Menu removed, 8/15/01 - JS
@@ -497,101 +497,101 @@ Wait, lemme just play 'couple more turns...
 #comment {I}nfo Screens removed 09/16/01 - JS
 #comment {A}udio Preferences [(Shift-S)] removed 03/09/02
 #GMENU_MAIN
-#caption Main Menu
+#caption 主菜单
 #itemlist
-{M}ap
-{L}oad Game [(Ctrl-L)]
-{N}ew Game [(Ctrl-Shift-Q)]
-{P}references [(Ctrl-P)]
-{R}etire [(Ctrl-Q)]
-{S}ave Game [(Ctrl-S)]
-{Q}uit Game [(ESC)]
+{M} 地图
+{L} 载入游戏 [(Ctrl-L)]
+{N} 新建游戏 [(Ctrl-Shift-Q)]
+{P} 偏好 [(Ctrl-P)]
+{R} 退休 [(Ctrl-Q)]
+{S} 存储游戏 [(Ctrl-S)]
+{Q} 退出游戏 [(ESC)]
 
 #COMMENT canned 09/16 - JS
 #GMENU_INFO
-#caption Info Screens
+#caption 信息界面
 #itemlist
-{H}istograph Screen [(F8)]
-{P}alace Screen [(F9)]
-{S}pace Ship Screen [(F10)]
-{D}emographics Screen[(F11)]
+{H} 历史图界面 [(F8)]
+{P} 宫殿界面 [(F9)]
+{S} 飞船界面 [(F10)]
+{D} 人口界面 [(F11)]
 
 #GOTO_CITY
-#caption Goto City
+#caption 跳转城市
 #itemlist
 
 #GMENU_MAP
-#caption Map
+#caption 地图
 #itemlist
-{G}rid Controls [(Ctrl-G)]
-{C}enter Screen [(C)]
-Clean {M}ap [(Ctrl-Shift-M)]
-Clean {M}ap Preferences [(Ctrl-Shift-N)]
-{L}ocate City [(Shift-L)]
+{G} 网格控制 [(Ctrl-G)]
+{C} 居中屏幕 [(C)]
+简洁 {M} 地图 [(Ctrl-Shift-M)]
+简洁 {M} 地图偏好 [(Ctrl-Shift-N)]
+{L} 定位城市 [(Shift-L)]
 $ZOOM0 [(Z)]
 
 #comment Has gone away for now, left in case we change our minds 08/27 -JS 
 #GMENU_MISC
-#caption Miscellaneous 
+#caption 其他
 #itemlist
-{A}bout Civilization III
+{A} 关于文明 ３
 
 #ABOUT_CIV3
-#caption About Civilization III
-Civ 3 was here...
-^Write me.
+#caption 关于文明 ３
+文明 ３ 曾经在此...
+^给我写信。
 
 #comment __________________________________________________________________________________End Menu System
 
 #DAWN_OF_MAN
-#caption Dawn of Civilization
+#caption 文明之黎明
 #xs 400
 #y 10
-^It is $YEARTIME5. Your nation has the following traits: {$STRENGTHS4}. The Age of Imperialism is at its zenith. Take control of your favorite colonial civilization
-and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination. 
+^现在是 $YEARTIME5。您的国家拥有以下特质：{$STRENGTHS4}。帝国主义时代正处于巅峰！您需要领导您的文明扩展殖民势力,管理海外领地,建立强大海军,或抵御邻国以达到世界霸权。
+^管理她的海外领地,建立强大海军,或抵御邻国以达到世界霸权。
 ^
-^{$PLAYER0}, your people are {$STRENGTHS4} and have recently mastered $TECHS3.
+^{$PLAYER0},您的人民 {$STRENGTHS4},最近掌握了 $TECHS3。
 ^
-^The people have vested [absolute power] in you, trusting that you can uphold your empire's global reputation!
+^人民已将[绝对权力]托付于您,相信您能维护帝国的全球声誉！
 
 #DAWN_OF_MAN_NO_BONUS
-#caption Dawn of Civilization
+#caption 文明之黎明
 #xs 400
 #y 10
-^It is $YEARTIME5. Your nation has the following traits: {$STRENGTHS4}. The Age of Imperialism is at its zenith. Take control of your favorite colonial civilization
+^现在是 $YEARTIME5。您的国家拥有以下特质：{$STRENGTHS4}。帝国主义时代正处于巅峰！
 and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination.  
 ^
-^The people have vested [absolute power] in you, trusting that you can uphold your empire's global reputation!
+^人民已将[绝对权力]托付于您,相信您能维护帝国的全球声誉！
 
 #DAWN_OF_MAN_NO_TECHS
-#caption The Dawn of Civilization
+#caption 文明之黎明
 #xs 400
 #x -5
 #y -5
-^It is $YEARTIME5. Your nation has the following traits: {$STRENGTHS4}. The Age of Imperialism is at its zenith. Take control of your favorite colonial civilization
+^现在是 $YEARTIME5。您的国家拥有以下特质：{$STRENGTHS4}。帝国主义时代正处于巅峰！
 and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination.  
 ^
-^The people have vested [absolute power] in you, trusting that you can uphold your empire's global reputation!
+^人民已将[绝对权力]托付于您,相信您能维护帝国的全球声誉！
 
 #DAWN_OF_MAN_BARE
-#caption The Dawn of Civilization
+#caption 文明之黎明
 #xs 400
 #x -5
 #y -5
-^It is $YEARTIME5. Your nation has the following traits: {$STRENGTHS4}. The Age of Imperialism is at its zenith. Take control of your favorite colonial civilization
+^现在是 $YEARTIME5。您的国家拥有以下特质：{$STRENGTHS4}。帝国主义时代正处于巅峰！
 and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination.  
 ^
-^The people have vested [absolute power] in you, trusting that you can uphold your empire's global reputation!
+^人民已将[绝对权力]托付于您,相信您能维护帝国的全球声誉！
 
 #DAWN_OF_SCENARIO
-#caption The Dawn of Civilization
+#caption 文明之黎明
 #xs 400
 #x -5
 #y -5
-^It is $YEARTIME5. Your nation has the following traits: {$STRENGTHS4}. The Age of Imperialism is at its zenith. Take control of your favorite colonial civilization
+^现在是 $YEARTIME5。您的国家拥有以下特质：{$STRENGTHS4}。帝国主义时代正处于巅峰！
 and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination.  
 ^
-^The people have vested [absolute power] in you, trusting that you can uphold your empire's global reputation!
+^人民已将[绝对权力]托付于您,相信您能维护帝国的全球声誉！
 
 
 
@@ -602,44 +602,44 @@ and manage her overseas holdings, build a massive navy, or fend off your neighbo
 
 #RETIREWARNING
 #xs 440
-#caption End of Game
+#caption 游戏结束
 ^^
-^^AoI IS NEARLY OVER!
+^^AoI 即将结束！
 ^^
-^^GAME WILL END AT $YEAR0
+^^游戏将于 $YEAR0 结束
 ^^
 
 #TIMELIMIT
 #xs 440
-#caption End of Game
+#caption 游戏结束
 ^^
-^^AoI IS OVER!
+^^AoI 已结束！
 ^^
 ^^$YEAR0
 ^^
-^^END OF GAME
+^^游戏结束
 ^^
-^^WINNER BY SCORE: $CIVNAME1
+^^按分数获胜者：$CIVNAME1
 ^^
 
 #DIPLOVICTORYVOTEOPTION
-#caption League of Nations Vote
-Would you like to hold elections for LoN Secretary-General?
+#caption 国际联盟投票
+您想举行国际联盟秘书长选举吗？
 #itemlist
-Yes.
-No.
+是。
+否。
 
 #DIPLOVICTORYVOTE
 #xs 400
-#caption Vote for the LoN Secretary-General...
+#caption 投票选举国际联盟秘书长...
 
 #DIPLOVICTORYVOTERESULTS
 #xs 400
-#caption Voting Results...
+#caption 投票结果...
 
 #NODIPLOVICTORY
-#caption Voting Results...
-Election was inconclusive; no majority was found.
+#caption 投票结果...
+选举无果,未达成多数。
 
 #comment _______________________________________________________________________________________ADVISOR MESSAGES
 
@@ -647,57 +647,57 @@ Election was inconclusive; no majority was found.
 
 #REVOLUTIONNOTAVAILABLE
 #advisor Domestic Happy
-There's no government switching in AoI!
+AoI 中没有政府切换！
 
 #REVOLUTION
 #advisor Domestic Surprised
-Our people are overthrowing our $GOVERNMENT0. Our Civilization is descending into Anarchy!
+我们的人民正在推翻我们的 $GOVERNMENT0。我们的文明正陷入无政府状态！
 
 #ALREADYREVOLTING
 #advisor Domestic Angry
-Sir! we are already undergoing a revolt..!
+长官！我们已经在革命中了...！
 ^
-^Did you take your medication?
+^您吃药了吗？
 
 #HURRY_CIVIL_DISORDER
 #advisor Domestic Angry
-We cannot hurry production while our city is in civil disorder.
+我们的城市处于内乱状态,无法加速生产。
 
 #HURRY_RESISTANCE
 #advisor Domestic Angry
-Silly rabbit! We cannot hurry production while our city is in resistance.
+傻兔子！我们的城市处于抵抗状态,无法加速生产。
 
 #HURRY_CANNOT
 #advisor Domestic Sad
-We can't hurry $IMPROVEMENT_WONDER_OR_UNIT0, you dim-bulb.
+我们无法加速 $IMPROVEMENT_WONDER_OR_UNIT0,你这个笨蛋。
 
 #HURRY_UNAVAILABLE
 #advisor Domestic Angry
-Our current government type prevents us from $LINK<hurrying production=GCON_Hurry>.
+当前的政府类型不允许我们 $LINK<加速生产=GCON_Hurry>。
 
 #HURRY_NOT_ENOUGH_PEOPLE
 #advisor Domestic Sad
-Rushing this project would cost the lives of too many citizens!
+赶工这个项目会牺牲太多市民的生命！
 
 #GOVERNMENT_CANNOT_HURRY
 #advisor Domestic Angry
-We are in the midst of a revolt, sir. We cannot hurry production.
+长官,我们正在革命中,无法加速生产。
 
 #HURRY_NOT_NECESSARY
 #advisor Domestic Happy
-No need to hurry this, sir.
+长官,这个项目无需加速。
 
 #SUMMARY_LOW_TREASURY
 #advisor Domestic Sad
-We're running out of cash, Jack!
+我们快没钱了,杰克！
 
 #SUMMARY_GOLDEN_AGE
 #advisor Domestic Happy
-Our Great Nation has entered a Golden Age!
+我们的伟大国家进入了黄金时代！
 
 #SUMMARY_END_GOLDEN_AGE
 #advisor Domestic Sad
-Our Nation's Golden Age has ended. So says our liberal-ass media...
+我国的黄金时代已经结束。我们的自由派媒体就是这么说的...
 
 #SUMMARY_SCIENCE_AGE
 #advisor Science Happy
