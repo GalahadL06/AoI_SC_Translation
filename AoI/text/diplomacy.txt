@@ -278,35 +278,35 @@
 「我看得出您真诚地渴望和平,这令祂十分喜悦。」
 「$PLAYER0,您的慷慨与谅解或许刚刚扭转了灾难的走向。」
 「您在此事上的谅解已记录在案。您将得到宽宥。」
-"The lion's leash grows slack, $PLAYER0. His hungry eyes are now fixated on your tribute rather than your throat. Rest easy for now."
-"Thank you, $PLAYER0. We will overlook your puny cities in our march across all of creation."
-"You honor me, and thus, live just a little while longer."
-"Thank you. I believe your gift will assuage the temper of the $CIVADJ3 people for now."
-"A very wise move, $PLAYER0! You will be spared."
-"So very wise - and pragmatic - of you to honor my people with your gracious gifts. It will not soon be forgotten."
-"Your tribute is accepted, and your fealty is duly noted."
-"Your generous tribute is much appreciated by the powerful $CIVADJ3 people. Unnecessary bloodshed has thus been averted - for now..."
-"Because of your generosity the warriors of $CIVNAME2 stay their weapons."
-"The arrival of your tribute was a disappointment to some of my warriors who thirsted for a taste of your people's blood."
-"It is well that you have honored my just demand, $PLAYER0. It is also well that you don't reside in $CIVNAME2, as cowards enjoy only a short life span here."
-"We graciously accept what you have so thoughtfully tendered. We hope you enjoy the Vienna sausages."
-"The tribute is accepted. Obviously the tales I had heard of your stubbornness were, at best, untruths."
-"Thank you! By honoring the noble $CIVADJ3 race with this just demand for tribute needless bloodshed has been avoided."
-"It is a wise decision you have made, $PLAYER0. Let us hope that your wisdom continues."
-"The adventurous people of $CIVNAME2 thank you."
-"Wisely, $PLAYER0, you have recognized the superiority of $CIVADJ3 arms."
-"The people of $CIVNAME2 thank you."
-"Thank you, $PLAYER0. Here, please accept this beautiful bouquet of tulips as a small token of our gratitude."
-"Let it never be said that the $PLAYER0 is not without a heart - even though you may indeed lack a strong spine."
-“$CIVNAME2 accepts your tribute.  Rest assured it will be used to further the cause of civilization.”
-“By giving us this tribute, $PLAYER0, you take your place on the side of the awe-inspiring $CIVNAME2, and against the barbarian hordes.”
-“You have acted wisely, $PLAYER0.  It is always less painful to kneel than to be knelt.”
-"It is very magnanimous of you to honor my people with your gracious gifts. It will not soon be forgotten."
-"Your tribute is accepted, and your fealty is duly noted."
-"Your generous tribute is much appreciated by the powerful $CIVADJ3 people. Unnecessary bloodshed has thus been averted – for now... but our scouts have their eyes trained to the horizon, so take caution."
-"Because of your generosity the warriors of the $CIVNAME2 stay their javelins."
-"The arrival of your tribute was a welcome gift, but also a disappointment, for some of my warriors thirsted for a taste of your people’s blood."
-"I’m glad that you’ve honored my just demand, $PLAYER0.  It is also well that you don’t reside in the land of the $CIVNAME2. Cowards enjoy a short life span here. Come, let me show you my altar of human sacrifice…"
+「狮子的锁链松了,$PLAYER0。他饥饿的目光现在盯着您的贡品,而非您的喉咙。暂时安心吧。」
+「谢谢您,$PLAYER0。在我们横扫万物的行军中,将放过您那些卑微的城市。」
+「您给了我荣誉,因此,您能再多活一小会儿。」
+「谢谢。我相信您的礼物暂时平息了 $CIVADJ3 人民的怒气。」
+「非常明智的一步,$PLAYER0!您将得到宽宥。」
+「您以厚礼惠赐我的人民,如此明智而务实。这不会很快被遗忘。」
+「您的贡品已接受,您的效忠已正式记录在案。」
+「强大的 $CIVADJ3 人民非常感激您慷慨的贡品。不必要的流血由此得以避免——目前……」
+「由于您的慷慨,$CIVNAME2 的战士们收起了武器。」
+「您的贡品送达令我的某些战士失望,他们渴望尝尝您人民的鲜血。」
+「您遵守了我公正的要求,这样很好,$PLAYER0。您不住在 $CIVNAME2 也很好,因为懦夫在这里的寿命很短。」
+「我们慨然接受您如此周到奉上的贡品。愿您喜欢这些维也纳香肠。」
+「贡品已接受。显然,我之前听说的关于您顽固的传闻,充其量只是不实之言。」
+「谢谢您!您以这公正的贡品要求致敬尊贵的 $CIVADJ3 种族,避免了不必要的流血。」
+「您做了一个明智的决定,$PLAYER0。愿您的智慧持续下去。」
+「$CIVNAME2 的冒险精神人民感谢您。」
+「$PLAYER0,您明智地认可了 $CIVADJ3 武力的优越性。」
+「$CIVNAME2 的人民感谢您。」
+「谢谢您,$PLAYER0。来,请收下这束美丽的郁金香,作为我们感激之情的小小信物。」
+「愿人们永远不要说 $PLAYER0 没有心肠——尽管您确实可能缺乏强硬的脊梁。」
+「$CIVNAME2 接受您的贡品。请放心,它将被用于推进文明事业。」
+「$PLAYER0,通过向我们进贡,您站到了令人敬畏的 $CIVNAME2 一边,与野蛮游牧部落划清了界限。」
+「您做得明智,$PLAYER0。下跪总比被踩在脚下要少些痛苦。」
+「您以厚礼惠赐我的人民,实在宽宏大量。这不会很快被遗忘。」
+「您的贡品已接受,您的效忠已正式记录在案。」
+「强大的 $CIVADJ3 人民非常感激您慷慨的贡品。不必要的流血由此得以避免——目前……但我们的斥候目光紧盯地平线,还请小心。」
+「由于您的慷慨,$CIVNAME2 的战士们收起了标枪。」
+「您的贡品送达是一份受欢迎的礼物,但也是一份失望,因为我的某些战士渴望尝尝您人民的鲜血。」
+「我很高兴您遵守了我公正的要求,$PLAYER0。您不住在 $CIVNAME2 的土地上也很好——懦夫在我们这里寿命很短。来,让我向您展示我的人祭坛……」
 
 
 ; $PLAYER0 = player's name
