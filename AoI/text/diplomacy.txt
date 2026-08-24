@@ -1098,76 +1098,76 @@ $CIVNAME4 乐于授予 $CIVNAME1 一笔小额贷款,$PLAYER0。这些条件您能接受吗?
 您知道,如果您不再把贵国的钱转入那些秘密的瑞士银行账户……
 $CIVADJ5 人民乐于借给 $CIVADJ2 人民一些我们的财富!
 很好。这是 $CIVNAME4 的条件。您同意吗?
-"Hmmm. You're not an especially good credit risk, $PLAYER0. This will cost you plenty..."
-"Money is important only insofar as it can help others, $PLAYER0. Generous $CIVNAME4 will happily loan $CIVNAME1 what we can!"
-"We are not generally known for our generosity, $PLAYER0, but let's see if we can't work something out."
-"I recommend that you behead your financial advisor, $PLAYER0. Then perhaps you'll be able to balance your country's books. Here are $CIVNAME4's terms."
-"$CIVNAME4's generosity is known throughout the world, $PLAYER0! Of course we'll grant you a loan!"
-"If we must... Here are $CIVNAME4's terms."
-"I suppose we must. Here are our terms. Agree to them or not - it is all the same to me."
-"Our war chests are ALWAYS open to you, $PLAYER0! Are these terms agreeable?"
-"I suppose it's better to loan you the money than it would be to let you go bankrupt and destroy the entire world's economy..."
-"I hate lending money, $PLAYER0. So it's going to cost $CIVNAME1 plenty..."
-"Mighty $AI3 will gladly share his wealth with the impoverished $CIVADJ2 people! Our terms are quite reasonable, don't you agree?"
-"For a small fee, of course..."
-"Certainly, but it will cost you an arm and a leg..."
-"Mighty $AI3 will grant the request of $CIVNAME1, certainly! Now, let us agree on terms."
-"The $CIVADJ6 will loan you the money you require, $PLAYER0, if you will meet our terms."
-"You realize what will happen if you don't pay us back promptly, don't you? Here are our terms."
-"Here are our terms, friend $PLAYER0. I trust that they are agreeable?"
-"As long as you promise not to repay us in glass beads, $PLAYER0! We're onto that trick!"
-"We will - as long as you understand how bad it would be if you were to default on the loan. Here are our terms."
-"Do not say another word! Our coffers are open to our good friends, the people of $CIVNAME1! For a very, very small fee, of course..."
-"Haven't your ignorant people learned the secrets of banking yet, $PLAYER0? Oh very well. Here are $CIVNAME4's terms."
-"I don't like you very much, $PLAYER0, so this will cost you. Here are $CIVNAME4's terms."
-"Let no man say the $CIVADJ5 people are without mercy. Look into the face of this deal and see it for yourself."
-"Perhaps one day the $CIVNAME1 will take responsibility for their own well being. Until that distant time, perhaps this arrangement will allow you to see another sunrise."
-"I have no reason to demonstrate such generosity, but you will no doubt accept it nonetheless."
-"Our exploits in the new world have provided us with a small surplus of money. We can offer you a loan based on the following terms."
-"Yes, we can grant you a loan, on our terms of course."
-"A loan? I suppose that it would be a nice gesture on our part to help those who are far less fortunate."
-"My horde of gold does me no good if I am unable to aid my friends, $PLAYER0. I will gladly offer this loan to you."
-"Certainly. You too may be able to enjoy the fruits of our labor. Do these terms suit you, $PLAYER0?"
-"Sometimes it is better to ask for too little, than for too much, $PLAYER0. We can offer you this loan, on our terms."
-"$PLAYER0, after taking a refreshing swim in the gold heaps located throughout my treasury, I realized that we currently have a surplus of money! I can indeed offer you a loan at this time if that is what you truly desire."
-"We do have some spare coin in our coffers, $PLAYER0. Here is what I propose."
-"I know that I will regret it, but I will provide you with a loan based upon the following terms."
-"Yes, $PLAYER0, we are able to provide you with a loan on the following terms. Enough business! Sit now, and drink with me!"
-"Ok, let us discuss the terms quickly. I have ritual combat to attend directly after this."
-"I do in fact have some extra gold, $PLAYER0. Perhaps you would like to wrestle for it? No? Weakling! You must accept it on the following terms then!"
-"Lo! A believer requires the assistance of $AI3, and I can not turn them away. Please, accept this loan with my gratitude."
-"Accept this offering and bestow its bounty upon your offspring."
-"Though you have been scornful of my beliefs and methods in the past, I still have faith that you will someday see the error of your ways. I can provide you with this loan."
-"$CIVNAME4 war exploits have been very profitable, $PLAYER0. I can indeed offer you this loan, at this time."
-"Yes, shall we discuss the terms of this arrangement?"
-"Yes, here is what we are prepared to offer you. Please use this to supplement your meager armies, $PLAYER0. I have my own struggles and will not always be able to bail you out."
-"I would gladly help out a dutiful friend in a time of need."
-"Yes, of course, here are our terms."
-"Perhaps you should manage your money a bit more cautiously. Regardless, here is what we are prepared to offer you."
-"My most trusted advisor informs me that meeting your polite request would not be unwise. Here is what you wish, noble $PLAYER0."
-"Let it not be uttered that the people of $CIVNAME4 are ungenerous. Take this and be off."
-"It disturbs me, the mighty $AI3 of $CIVNAME4, that my council suggests that I honor your greedy demand. It is most unlikely that you will be so fortunate again."
-"As always, the $CIVADJ5 kingdom is always willing to help out a friend. Is this acceptable, $PLAYER0?"
-"After consulting with the $CIVADJ5 High Council, I - the Great $AI3 - have decided to grant what you request... but it will cost you!"
-"We will grant what you desire, but these are our stringent terms. Accept them or don't trouble me again with your pandering."
-"It is truly a shame that the $CIVADJ2 economy is in such a shambles. Here is what we are prepared to offer, $PLAYER0."
-"You are indeed fortunate that $CIVNAME4 has money to spare. Agree to these fair terms, $PLAYER0, and the money is yours."
-"Well, well, well, look who has come begging for money! Yes, $PLAYER0, $CIVNAME4 will help to bail you out this time - but only if you agree to these terms."
-"The beneficent $AI3 of $CIVNAME4 will grant you a loan, $PLAYER0. Will you agree to these generous terms?"
-"Yes, I believe a loan can be arranged, $PLAYER0, but it comes at a small price. Are these terms acceptable?"
-"Against my better judgment I will grant you a loan $PLAYER0. Fault on these terms and the price may be your head. Do you agree?"
-"$PLAYER0, perhaps a small loan from $CIVNAME4 will help to ease the financial burdens of $CIVNAME1?"
-"Agreed, but first - here are my terms."
-"It leaves a bad taste in my mouth, but - just this once - I will grant you a loan. But be advised, $PLAYER0, there are a few strings attached."
-“In troubled times it is essential for the forces of order and civilization to assist one another when the barbarians come knocking.  We will help you now.”
-“The vast $CIVADJ5 treasury can barely notice the loss of this bagatelle, $PLAYER0.  Nonetheless, do not take our generosity for granted.”
-“We hand over this treasure against our better judgment, $PLAYER0.  Ensure the repayment is swift and sufficient, or there will be dire consequences.”
-"My most trusted priests inform me that meeting your polite request would be wise. Here is what you desire, noble $PLAYER0. May the sun god have mercy on your soul."
-"Let it not be uttered that the people of the $CIVNAME4 are ungenerous. Take this and be off. Go quickly, and do not let the shadows of the Andes fall upon your minions again."
-"It disturbs me, Earth Shaker $AI3 of the $CIVNAME4, that my council suggests that I honor your greedy demand. It is most unlikely that you will be so fortunate again."
-"As always, the $CIVADJ5 kingdom is always willing to help out a friend.  Is this acceptable, $PLAYER0?"
-"After consulting with the $CIVADJ5 priests, I - the ethereal $AI3 - have decided to grant what you request  ... but it will cost you!"
-"We will grant what you desire, but our terms are thus.  Accept them or don't trouble me again with your wining."
+嗯。$PLAYER0,您并不是特别好的信用对象。这会让您付出沉重的代价……
+$PLAYER0,金钱之所以重要,只在它能助人。慷慨的 $CIVNAME4 很乐意帮助 $CIVNAME1 的有需之士!
+$PLAYER0,我们一般不以慷慨著称,但让我们看看能否达成协议……
+$PLAYER0,我建议您砍掉您的财政顾问的脑袋。也许那时您的财政能走上正轨!
+$PLAYER0,$CIVNAME4 的慷慨举世闻名!当然我们愿意……
+如果我们必须……这是 $CIVNAME4 的条件。
+我想我们必须。这是我们的条件。同意与否——反正都一样!
+我们的金库永远对您敞开,$PLAYER0!这些条件您能接受吗?
+我想与其让您破产,不如把钱借给您。
+$PLAYER0,我讨厌借钱。因此这会让 $CIVNAME1 付出沉重代价……
+强大的 $AI3 乐于与贫穷的 $CIVADJ2 人民分享他的财富!
+当然,微薄的费用是要的……
+当然,但这会让您付出巨大代价……
+强大的 $AI3 当然会应允 $CIVNAME1 的请求!现在,让我们就条件达成一致。
+$CIVADJ6 会借给您所需的资金,$PLAYER0,如果您能满足我们的条件。
+您知道如果您不按时还钱会发生什么,对吧?这是我们的条件。
+这是我们的条件,朋友 $PLAYER0。我相信这些条件您能接受?
+只要您承诺不用玻璃珠还我们,$PLAYER0!我们已经识破这一招了!
+我们会的——只要您明白若违约后果会有多糟……
+别说啦!我们的金库向我们好朋友 $CIVNAME1 人民敞开!这是条件!
+$PLAYER0,您那无知的国民还没学会银行业的秘密吗?哦,好吧……
+$PLAYER0,我不太喜欢您,所以这会让您付出代价。这是 $CIVNAME4 的条件……
+谁也不许说 $CIVADJ5 人民没有怜悯。看看这慷慨的……
+也许有一天 $CIVNAME1 会为自己的福祉承担责任……
+我没有理由展现这样的慷慨,但您无疑会接受。这是条件。
+我们在新世界的功绩为我们积攒了一小笔余钱。我们愿意借给您。
+是的,我们可以按我们的条件给您贷款。
+一笔贷款?我想这对我们来说是个不错的姿态,可以帮助……
+$PLAYER0,如果不能帮助朋友,我的金堆对我毫无用处。条款在此。
+当然。您也能享受我们劳动的果实。这些条件您能接受吗?
+有时少要一点比多要好得多,$PLAYER0。我们就……
+$PLAYER0,在我那些遍布我……的金堆中畅游之后,让我……
+$PLAYER0,我们的金库确实有些余钱。这是我提议的。
+我知道我会后悔,但我会按以下条款给您贷款。
+是的,$PLAYER0,我们能按以下条款给您贷款。请……
+好,让我们迅速讨论条款。我有仪式斗技要立即参加。
+事实上我确实有一些多余的金子,$PLAYER0。也许您愿意和我们的 $CIVADJ6 勇士摔跤……
+看哪!一位信徒需要 $AI3 的援助,我不能将他拒之门外。请接受这……
+接受这份奉献,把它的财富赐予您的后代。
+虽然您过去曾嘲笑过我的信仰和方法,但我仍有……
+$PLAYER0,$CIVNAME4 的战争功绩获利丰厚。我确实能提供……
+是的,我们要讨论一下这笔安排的条件吗?
+是的,这是我们准备给您的。请用它来……
+我很乐意帮助一位需要帮助的尽职朋友。
+是的,当然,这是我们的条件。
+也许您应该更谨慎地管理您的钱。无论如何,这是我们的条件。
+我最信任的顾问告诉我,答应您礼貌的请求对我们人民不公平。
+可别说 $CIVNAME4 的人民不慷慨。收下这份……
+我,$CIVNAME4 强大的 $AI3,对我的议会建议我……感到不安。
+一如既往,$CIVADJ5 王国总愿帮助朋友。这些条件您能接受吗?
+在咨询 $CIVADJ5 最高议会后,我——伟大的 $AI3——已决定……
+我们会应允您的愿望,但这是我们严苛的条件。接受或不要……
+$CIVADJ2 经济如此混乱,真是耻辱。这是我们……
+您确实幸运,$CIVNAME4 有余钱可借。同意这些公平的条件……
+哎呀呀,看看谁来讨钱了!是的,$PLAYER0,$CIVNAME4 愿施以援手……
+$PLAYER0,慷慨的 $AI3,$CIVNAME4 会借给您一笔钱。您会同意……
+是的,$PLAYER0,我想可以安排一笔贷款,但要付出一点代价。
+违背我的判断,我还是会借给您,$PLAYER0。请仔细阅读……
+$PLAYER0,也许 $CIVNAME4 的一笔小额贷款能缓解……
+同意,但首先——这是我的条件。
+这让我很不是滋味,但——就这一次——我会借给您一笔钱……
+在动荡的时代,秩序与文明的力量必须援助其盟友……
+$PLAYER0,广袤的 $CIVADJ5 国库几乎察觉不到这区区小钱袋的损失……
+我们违背自己的判断交出了这笔财富,$PLAYER0。请确保……
+我最信任的祭司们告诉我,答应您礼貌的请求是明智之举。
+可别说 $CIVNAME4 的人民不慷慨。收下这份……
+我,$CIVNAME4 的大地震撼者 $AI3,对我的议会建议我……感到不安。
+一如既往,$CIVADJ5 王国总愿帮助朋友。这些条件您能接受吗?
+在咨询 $CIVADJ5 祭司们后,我——飘渺的 $AI3——已决定……
+我们会应允您的愿望,但这就是我们的条件。接受或不要……
 
 
 ; AI refuses to grant player a loan.
