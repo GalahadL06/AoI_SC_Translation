@@ -22,7 +22,7 @@ from gbk_codec import decode_1252_file
 
 # 块标记正则:# 开头,后接 PRTO_/BLDG_/GCON_/TECH_/TERR_/GOVT_/RACE_/GOOD_/RULE_/ERAS_/DIFF_/ESPN_/EXPR_/CULT_/LEAD_/DESC_/GAME_
 BLOCK_RE = re.compile(
-    r'^#(PRTO|BLDG|GCON|TECH|TERR|GOVT|RACE|GOOD|RULE|ERAS|DIFF|ESPN|EXPR|CULT|LEAD|DESC_|GAME_)[A-Za-z0-9_]+'
+    r'^#(PRTO|BLDG|GCON|TECH|TERR|GOVT|RACE|GOOD|RULE|ERAS|DIFF|ESPN|EXPR|CULT|LEAD|DESC_|GAME_)[A-Za-z0-9_ ]+'
 )
 
 
@@ -34,14 +34,14 @@ def split_blocks(lines: list) -> list:
     current_lines = []
 
     for i, line in enumerate(lines):
-        stripped = line.lstrip()
+        stripped = line.lstrip().rstrip('\r\n')
         m = BLOCK_RE.match(stripped)
         if m:
             # 新块开始
             if current_lines:
                 blocks.append((current_start, current_key, current_lines))
             # 提取 KEY(去掉换行)
-            key_match = re.match(r'^(#[A-Za-z0-9_]+)', stripped)
+            key_match = re.match(r'^(#[A-Za-z0-9_ ]+?) *$', stripped)
             current_key = key_match.group(1) if key_match else stripped.split()[0]
             current_start = i
             current_lines = [line]
