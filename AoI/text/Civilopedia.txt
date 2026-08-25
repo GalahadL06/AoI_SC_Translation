@@ -6836,7 +6836,7 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 #PRTO_Mioma_Rifleman
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 常规:} ５ (More...)
 
 #DESC_PRTO_Mioma_Rifleman
 ^
@@ -6844,7 +6844,7 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 #PRTO_Mioma_Warrior
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值 @ 常规:} ４ (More...)
 
 #DESC_PRTO_Mioma_Warrior
 ^
@@ -6854,14 +6854,14 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 #PRTO_Wassoulou_Mounted_Warrior
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值 @ 常规:} ３ (More...)
 
 #DESC_PRTO_Wassoulou_Mounted_Warrior
 ^
 
 #PRTO_Wassoulou_Rifleman
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 常规:} ５ (More...)
 
 #DESC_PRTO_Wassoulou_Rifleman
 ^
@@ -6869,7 +6869,7 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 #PRTO_Wassoulou_Warrior
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值 @ 常规:} ４ (More...)
 
 #DESC_PRTO_Wassoulou_Warrior
 ^
@@ -6880,14 +6880,14 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 #PRTO_Sahrawi_Mounted_Warrior
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值 @ 常规:} ３ (More...)
 
 #DESC_PRTO_Sahrawi_Mounted_Warrior
 ^
 
 #PRTO_Sahrawi_Rifleman
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 常规:} ５ (More...)
 
 #DESC_PRTO_Sahrawi_Rifleman
 ^
@@ -6895,7 +6895,7 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 #PRTO_Sahrawi_Warrior
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值 @ 常规:} ４ (More...)
 
 #DESC_PRTO_Sahrawi_Warrior
 ^
@@ -6906,14 +6906,14 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 #PRTO_Ashanti_Mounted_Warrior
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值 @ 常规:} ３ (More...)
 
 #DESC_PRTO_Ashanti_Mounted_Warrior
 ^
 
 #PRTO_Ashanti_Rifleman
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 常规:} ５ (More...)
 
 #DESC_PRTO_Ashanti_Rifleman
 ^
@@ -6921,7 +6921,7 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 #PRTO_Ashanti_Warrior
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值 @ 常规:} ４ (More...)
 
 #DESC_PRTO_Ashanti_Warrior
 ^
@@ -6932,14 +6932,14 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 #PRTO_Rabih_Mounted_Warrior
 ^
-^{Total Hit Points @ Regular:} 3
+{总生命值 @ 常规:} ３
 
 #DESC_PRTO_Rabih_Mounted_Warrior
 ^
 
 #PRTO_Rabih_Rifleman
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 常规:} ５
 
 #DESC_PRTO_Rabih_Rifleman
 ^
@@ -6947,7 +6947,7 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 #PRTO_Rabih_Warrior
 ^
-^{Total Hit Points @ Regular:} 4
+{总生命值 @ 常规:} ４
 
 #DESC_PRTO_Rabih_Warrior
 ^
@@ -6957,50 +6957,49 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 
 #PRTO_Herero_Rifleman
-^This unit representS the resistance of several natives of the area to German occupation.
+^此单位代表该地区多个原住民对德国占领的抵抗。
 ^
-^Note that this unit can create copies of itself in the event of victory.
+^注意:此单位在胜利后可复制自身。
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 常规:} ５
 
 #DESC_PRTO_Herero_Rifleman
 ^
-^In 1903, the tensions lead to open revolt from the Khoi and Hehero tribes, later joined by several others. In the end, the German general Lothar von Trotha prevailed. What followed can be considered a genocide.
+^１９０３年，紧张局势引发了科伊族与赫雷罗族的公开起义，其他多个部落随后加入。最终德国将领洛塔尔·冯·特罗塔获胜，随后发生的事件可被视为种族灭绝。
 
 
 #PRTO_Herero_Warrior
-^This unit representS the resistance of several natives of the area to German occupation.
+^此单位代表该地区多个原住民对德国占领的抵抗。
 ^
-^Note that this unit can create copies of itself in the event of victory.
+^注意:此单位在胜利后可复制自身。
 ^
-^{Total Hit Points @ Regular:} 4
+{总生命值 @ 常规:} ４
 
 #DESC_PRTO_Herero_Warrior
 ^
-^In 1903, the tensions lead to open revolt from the Khoi and Hehero tribes, later joined by several others. ^In the end, the German general Lothar von Trotha prevailed. What followed can be considered a genocide.
+^１９０３年，紧张局势引发了科伊族与赫雷罗族的公开起义，其他多个部落随后加入。^最终德国将领洛塔尔·冯·特罗塔获胜，随后发生的事件可被视为种族灭绝。
 
 ;   ____________________________________________ BATAK FACTION_____________________________________________
 
-
 #PRTO_Batak_Rifleman
-^The Aceh War was an armed military conflict between the Kingdom of Netherlands and the Sultanate of Aceh, and ragged intermittently from 1873 to 1905. Incidentally, this conflict encouraged Dutch annexation of Bali, Moluccas, Borneo and Sulawesi between 1901 and 1910.
-^This unit represents the struggle between the local Muslim kingdom and the Dutch colonial interest's.
+^亚齐战争是荷兰王国与亚齐苏丹国之间的军事武装冲突，从１８７３年持续到１９０５年，期间时断时续。顺便一提，这场冲突促使荷兰在１９０１至１９１０年间吞并了巴厘岛、马鲁古群岛、婆罗洲和苏拉威西。
+^此单位代表当地穆斯林王国与荷兰殖民者利益之间的斗争。
 ^
-^Note that it can create copies of itself in the event of victory.
+^注意:此单位在胜利后可复制自身。
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 常规:} ５
 
 #DESC_PRTO_Batak_Rifleman
 ^
 
 
 #PRTO_Batak_Warrior
-^The Aceh War was an armed military conflict between the Kingdom of Netherlands and the Sultanate of Aceh, and ragged intermittently from 1873 to 1905. Incidentally, this conflict encouraged Dutch annexation of Bali, Moluccas, Borneo and Sulawesi between 1901 and 1910.
-^This unit represents the struggle between the local Muslim kingdom and the Dutch colonial interest's.
+^亚齐战争是荷兰王国与亚齐苏丹国之间的军事武装冲突，从１８７３年持续到１９０５年，期间时断时续。顺便一提，这场冲突促使荷兰在１９０１至１９１０年间吞并了巴厘岛、马鲁古群岛、婆罗洲和苏拉威西。
+^此单位代表当地穆斯林王国与荷兰殖民者利益之间的斗争。
 ^
-^Note that it can create copies of itself in the event of victory.
+^注意:此单位在胜利后可复制自身。
 ^
-^{Total Hit Points @ Regular:} 4
+{总生命值 @ 常规:} ４
 
 #DESC_PRTO_Batak_Warrior
 ^
@@ -7009,22 +7008,22 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 
 #PRTO_Makassarese_Rifleman
-^The Island of Sulawesi was not fully under Dutch control until 1905. This unit reflects that fact.
+^苏拉威西岛直至１９０５年才完全处于荷兰控制之下。此单位反映了这一事实。
 ^
-^Note that it can create copies of itself in the event of victory.
+^注意:此单位在胜利后可复制自身。
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 常规:} ５
 
 #DESC_PRTO_Makassarese_Rifleman
 ^
 
 
 #PRTO_Makassarese_Warrior
-^The Island of Sulawesi was not fully under Dutch control until 1905. This unit reflects that fact.
+^苏拉威西岛直至１９０５年才完全处于荷兰控制之下。此单位反映了这一事实。
 ^
-^Note that it can create copies of itself in the event of victory.
+^注意:此单位在胜利后可复制自身。
 ^
-^{Total Hit Points @ Regular:} 4
+{总生命值 @ 常规:} ４
 
 #DESC_PRTO_Makassarese_Warrior
 ^
@@ -7033,24 +7032,24 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 
 #PRTO_Balinese_Rifleman
-^This unit represents the Balinese kingdoms' resistance to Dutch domination.
-^At this point in time, the Dutch had military intervened 5 times into Balinese affairs, the last having ended on November 1894. 
+^该单位代表巴厘岛诸王国对荷兰统治的抵抗。
+^在此时期,荷兰已五次军事介入巴厘事务,最后一次于１８９４年１１月结束。
 ^
-^Note that it can create copies of itself in the event of victory.
+^注意,它在胜利时可创建自身的副本。
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 普通：} ５
 
 #DESC_PRTO_Balinese_Rifleman
 ^
 
 
 #PRTO_Balinese_Warrior
-^This unit represents the Balinese kingdoms' resistance to Dutch domination.
-^At this point in time, the Dutch had military intervened 5 times into Balinese affairs, the last having ended on November 1894. 
+^该单位代表巴厘岛诸王国对荷兰统治的抵抗。
+^在此时期,荷兰已五次军事介入巴厘事务,最后一次于１８９４年１１月结束。
 ^
-^Note that it can create copies of itself in the event of victory.
+^注意,它在胜利时可创建自身的副本。
 ^
-^{Total Hit Points @ Regular:} 4
+{总生命值 @ 普通：} ４
 
 #DESC_PRTO_Balinese_Warrior
 ^
@@ -7063,2116 +7062,2096 @@ $LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
 
 
 #PRTO_Armoured_Cruiser
-^This is a second generation protected/armored cruiser class. It does not upgrade.
+^这是第二代防护／装甲巡洋舰级别,无法升级。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励：}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值 @ 普通：} ３ (More...)
 
 #DESC_PRTO_Armoured_Cruiser
-^The evolution of the armoured cruiser follows that of their larger cousins, generally growing in size and capability.
-The conversion from sail to steam resulted in the armored cruiser, essentially a small battleship. This occurred so
-rapidly during the late nineteenth century battleships only a few years old could be outperformed by cruisers of the
-next building run. The USA's Great White Fleet was rendered obsolete in this fashion only a few years after it sailed.
-During this time it was not uncommon for fleets to contain the very latest of an older generation as well as the latest
-designs, which were generally much larger.
+^装甲巡洋舰的演进与其更大同类相似,总体上在尺寸与性能上不断增大。
+从帆船到蒸汽的转变催生了装甲巡洋舰,本质上就是一艘小型战列舰。这一转变发生得
+如此迅速,以至于十九世纪晚期仅数年之龄的战列舰性能便可被下一批次建造的巡洋舰
+超越。美国的大白舰队在其航行短短数年后便以这种方式过时。
+在这一时期,舰队中同时包含上一代最新型号与最新
+设计并不罕见,后者通常体积要大得多。
 
 
 #PRTO_CL
-^This is a single generation light cruiser available to several civs and it does not upgrade.
+^这是单一代次的轻巡洋舰,可供多个文明使用,且无法升级。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR>  
+{奖励：}$LINK<快速护航／商船袭击=GCON_FE_CR>  
 ^
-^{Total Hit Points @ Regular:} 4
+{总生命值 @ 普通：} ４
 
 
 #PRTO_Coastal_BB
-^This is the only battleship unit available to the non-colonial powers, and it cannot be upgraded. It is limited to
-coastal and sea areas.
+^这是非殖民列强唯一可用的战列舰单位,且无法升级。其活动范围仅限于
+沿海与近海水域。
 ^
-^{Bonuses:} None 
+{奖励：}无 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告！}该单位在海洋地块将$LINK<沉没=GCON_Sink>！
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 普通：} ５
 
 
 #PRTO_Coastal_SS
-^This is a single generation submarine that's available to many different civs and it cannot be upgraded.
+^这是单一代次的潜艇,可供多个不同文明使用,且无法升级。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+{奖励：}$LINK<隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT> 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告！}该单位在海洋地块将$LINK<沉没=GCON_Sink>！
 ^
-^{Total Hit Points @ Regular:} 2
+{总生命值 @ 普通：} ２
 
 
 #PRTO_Convoy
-^This is a transport convoy, composed of multiple ships, with higher defense and attack values. They can defend themselves against smaller vessels such as submarines and convoy raiders, and are meant to be used in high-risk areas. They carry 4 units. Additional high-speed escort is recommended.
+^这是一支运输船队,由多艘船只组成,拥有较高的防御与攻击数值。它们能抵御潜艇与商船袭击舰等小型舰只,适用于高危海域。其运载量为４个单位。建议额外配备高速护航。
 ^
-^{Bonuses:} None 
+{奖励：}无 
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 普通：} ５
 
 
 #PRTO_Early_Destroyer
-^This single generation unit is available to many different civs and cannot be upgraded.
+^这是单一代次的单位,可供多个不同文明使用,且无法升级。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励：}$LINK<探测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<护航=GCON_Convoy_Escort> 
 ^
-^{Total Hit Points @ Regular:} 3
+{总生命值 @ 普通：} ３
 
 
 #PRTO_Huascar
-^The Coastal Defence gunboat is available to many different civs and cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<generic Coastal Battleships=PRTO_Coastal_BB> are able to be built.
+^海岸防御炮舰可供多个不同文明使用,且无法升级。该单位将从建造队列中$LINK<消失=GCON_Obsolete>,一旦可建造$LINK<通用海岸战列舰=PRTO_Coastal_BB>。
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告！}该单位在海洋地块将$LINK<沉没=GCON_Sink>！
 ^
-^{Bonuses:} None  
+{奖励：}无  
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{总生命值 @ 普通：} ２ (More...)
 
 #DESC_PRTO_Huascar
-^In the later 19th century and early 20th century, "gunboat" was the common name for smaller armed vessels, often
-called "patrol gunboats". In the US Navy, these boats had the hull classification symbol "PG"; they usually displaced
-under 2,000 tons, were about 200 ft long, and had a draft of 10-15 feet (sometimes much less), and mounted several guns
-of caliber up to 5-6 inches. An important characteristic of these was the ability to operate in rivers, enabling them
-to reach inland targets in a way not otherwise possible before the development of aircraft. In this period, gunboats
-were used by the naval powers for police actions in colonies or weaker countries, for example in China. It is this
-category of gunboat that inspired the term "gunboat diplomacy". With the addition of torpedoes they became torpedo
-gunboats.
+^在十九世纪末与二十世纪初,炮舰是较小武装船只的通称,通常
+称为巡逻炮舰。在美国海军中,这些舰艇的船体分类符号为PG;其排水量通常
+不足２０００吨,船长约２００英尺,吃水１０至１５英尺(有时更浅),并装备数门
+口径不超过５至６英寸的火炮。其一个重要特征是具备在河流中活动的能力,从而
+能够在飞机出现之前以其他方式无法实现的方式打击内陆目标。在此期间,
+海军列强使用炮舰在殖民地或弱国执行警察行动,例如在中国。正是这种
+炮舰类别催生了炮舰外交一词。加上鱼雷后,它们便成为
+鱼雷炮舰。
 
 
 #PRTO_Protected_Cruiser
-^This is the first generation of cruiser available to many different civs. They $LINK<upgrade=GCON_Upgrade> to the $LINK<Armoured Cruiser=PRTO_Armoured_Cruiser>.
+^这是第一代巡洋舰,可供多个不同文明使用。它们可$LINK<升级=GCON_Upgrade>为$LINK<装甲巡洋舰=PRTO_Armoured_Cruiser>。
 ^
-^{Bonuses:} None 
+{奖励：}无 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值 @ 普通：} ３ (More...)
 
 #DESC_PRTO_Protected_Cruiser
-^Most of the armor of this type of vessel was used on the special deck inside the vessel, protecting the boilers and
-steam engines. It was often angled, and appeared trapezoid in cross-section, which gave the best protection for the
-least amount of armour. Protected cruisers also used armor for the guns and the conning tower. The armor tended to
-range from 2 to 3 inches (5 to 7.5 cm) in thickness. Typically, Protected Cruisers displaced from 2,500 to 7,000 tons.
-Their main armament consisted of up to a dozen single guns between 3.9 and 6 inches (10cm - 15.2cm) in calibre. They
-were capable of 18 - 23 knots.
+^此类型舰艇的大部分装甲用于舰内特殊甲板上,以保护锅炉与
+蒸汽机。它通常呈斜角,横截面呈梯形,以最少的装甲提供最佳防护。
+防护巡洋舰也将装甲用于火炮与指挥塔。其装甲厚度
+一般在２至３英寸（５至７．５厘米）之间。典型防护巡洋舰的排水量为２，５００至７，０００吨。
+其主要武器为最多一打的单装炮,口径介于３．９至６英寸（１０至１５．２厘米）之间。其
+速度可达１８至２３节。
 ^
-^The first protected cruisers appeared about 1880 and production stopped around 1910, when countries started to build
-"light armoured cruisers", which had an armoured belt and armoured decks instead of the single deck.
+^第一代防护巡洋舰约于１８８０年问世,生产于１９１０年前后停止,当时各国开始建造
+轻装甲巡洋舰,其以装甲带与装甲甲板取代了单一甲板。
 
 
 #PRTO_Seaplane_Tender
-^These slow and minimally armed ships are designed to transport two $LINK<naval aircraft=GCON_NavAv>.
+^这些航速缓慢、武装薄弱的舰只用于运载两架$LINK<海军航空兵=GCON_NavAv>。
 ^
-^{Bonuses:} $LINK<Carrier=GCON_Carrier> 
+{奖励：}$LINK<航母=GCON_Carrier> 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{总生命值 @ 普通：} ２ (More...)
 
 #DESC_PRTO_Seaplane_Tender
-^{Estimated Specifications}
+{估计规格}
 ^
-^Length: 366 feet (112m) overall 
-^Beam: 50 feet (15.5m) 
-^Draft: 18 feet (5.5m) 
-^Displacement: 7,080 tons standard
-^Propulsion: 1 shaft Vertical Triple Expansion, 3,000 ihp, 11kts
-^Armament: 2 x 12 pounder, 2 7.7 Maxim
-^Complement: 180
+^全长：３６６英尺（１１２米）总体 
+^舰宽：５０英尺（１５．５米） 
+^吃水：１８英尺（５．５米） 
+^排水量：７，０８０吨标准
+^动力：１轴立式三胀式蒸汽机,３，０００指示马力,１１节
+^武装：２门１２磅炮、２挺７．７毫米马克沁机枪
+^舰员：１８０
 
 
 #PRTO_Steam_Frigate
-^The Wooden Screw Frigate is a modestly armed, wooden hulled warship available only to the $LINK<non-colonial powers=GCON_Neutral_Powers>. It does not upgrade.
+^木壳螺旋护卫舰是武装简朴的木壳战舰,仅$LINK<非殖民列强=GCON_Neutral_Powers>可用。它无法升级。
 ^
-^{Bonuses:} None 
+{奖励：}无 
 ^
-^{Total Hit Points @ Regular:} 2
+{总生命值 @ 普通：} ２
 ^
-^When viewed in hindsight, wooden hulls and steam propulsion would only be used in warships for a brief period before
-the advances in technology allowed steel hulls. However, for lesser nations of the early twentieth century, they played
-a crucial role in the defense of territorial waters.
+^事后看来,木壳与蒸汽推进在战舰上的应用仅是昙花一现,不久
+技术进步便使钢铁舰壳成为可能。然而,对二十世纪初的弱小国家而言,它们在
+保卫领海方面发挥了关键作用。
 
 
 #PRTO_Steam_Transport
-^This is the standard seaborne transport unit for this scenario. It carries four (4) units, and it is essentially a
-sitting duck without some sort of protection. ESCORT IS RECOMMENDED!
+^这是本剧本的标准海上运输单位。其运载量为４个单位,且在缺乏
+任何防护的情况下基本就是活靶。建议配备护航！
 ^
-^{Bonuses:} None 
+{奖励：}无 
 ^
-^{Total Hit Points @ Regular:} 1
+{总生命值 @ 普通：} １
 
 
 #PRTO_TB
-^This is the $LINK<Non-colonial powers=GCON_Neutral_Powers> torpedo boat. They $LINK<upgrade=GCON_Upgrade> to the $LINK<generic Destroyer=PRTO_Early_Destroyer>.
+^这是$LINK<非殖民列强=GCON_Neutral_Powers>的鱼雷艇。可$LINK<升级=GCON_Upgrade>为$LINK<通用驱逐舰=PRTO_Early_Destroyer>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励：}$LINK<探测隐形=GCON_Invisible_Units>;$LINK<护航=GCON_Convoy_Escort> 
 ^
-^{Total Hit Points @ Regular:} 2
+{总生命值 @ 普通：} ２
 
 
 ; _______________________________________________ ARGENTINAN NAVAL UNITS ________________________________________
 
 
 #PRTO_Garibaldi_Export
-^The Garibaldi-class is an Italian designed armored cruiser. It $LINK<disappears=GCON_Obsolete> from the build queue when the $LINK<generic Armoured Cruiser=PRTO_Armoured_Cruiser> is available.
+^加里波第级是意大利设计的装甲巡洋舰。当 $LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser> 可建造时，本单位将从建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^Only Italy and Argentina can build this unit although Spain and Japan have a few of these pre-placed.
+^仅意大利与阿根廷可建造该单位，但西班牙和日本各预置有数艘。
 ^
-^{Bonuses:} $LINK<convoy escort=GCON_Convoy_Escort> 
+^{奖励:} $LINK<护航任务=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Sea_Argentina> to learn more about sea units for Argentina in AoI.
+^点击 $LINK<此处=GCON_Sea_Argentina> 了解更多帝国时代(AoI)中阿根廷的海军单位。
 ^
-^{Total Hit Points @ Regular:} 9 (More...)
+^{常规总生命值:} ９ （更多...）
 
 #DESC_PRTO_Garibaldi_Export
-^The Garibaldi class was another outstanding design, and were largely responsible for the popularity of armoured cruisers as additions to the battle line in the late 1890s. In an unusual combination for Italian ships, the Garibaldis sacrificed speed for fairly extensive armouring, while retaining a very heavy armament on a reasonable displacement. The design was so successful that the Italians had a hard time keeping the ships for their own navy--the first ships, to be named Giuseppe Garibaldi and Varese, were sold to Argentina. The second Giuseppe Garibaldi went to Spain, while Argentina returned to collect the second Varese and third  Giuseppe Garibaldi as well. The sixth, seventh, and eighth units of the class were finally commissioned into the Regia Marina.
+^加里波第级是另一项杰出设计，并在很大程度上推动了装甲巡洋舰在１８９０年代末作为战列舰编队补充舰种的流行。对于意大利舰艇而言罕见的是，加里波第级牺牲了航速以换取相当厚实的装甲，同时在合理的排水量上保留了相当强大的武器装备。该设计极为成功，以致意大利人难以将本级舰留作本国海军所用——首批以朱塞佩·加里波第号和瓦雷泽号命名的舰艇被卖给了阿根廷。第二艘朱塞佩·加里波第号转入西班牙，而阿根廷回购了第二艘瓦雷泽号和第三艘朱塞佩·加里波第号。本级的第六、第七、第八艘最终编入意大利皇家海军（Regia Marina）服役。
 ^
-^{General Characteristics}:
+^{总体参数}:
 ^
-^Laid down: 1898
-^Completed: 1901
-^Displacement: 7,234 tons
-^Armament: Primary weapons: 1 x 10-inch (254mm) 40 cal. 
-^Secondary weapons: 2 x 8-inch (203mm) 45 cal. quick-firing;
-^Tertiary weapons: 14 x 6-inch (152mm) 40 cal.
-^Maximum armor belt thickness: 4.8-inch (122mm)
-^Maximum speed: 19.3 - 20.02 knots (37 km/h)
+^铺设龙骨: １８９８
+^完工: １９０１
+^排水量: ７,２３４吨
+^武器: 主炮: １门 １０英寸（２５４毫米）口径 ４０倍径 
+^副炮: ２门 ８英寸（２０３毫米）口径 ４５倍径 速射炮;
+^第三级武器: １４门 ６英寸（１５２毫米）口径 ４０倍径
+^最大装甲带厚度: ４.８英寸（１２２毫米）
+^最大航速: １９.３ - ２０.０２节（３７公里/小时）
 
 
 #PRTO_TB_Argentina
-^Some are pre-placed; they can be built and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Catamarca-class destroyer=PRTO_Catamarca>.
+^部分预置;可建造，并可 $LINK<升级=GCON_Upgrade> 为 $LINK<卡塔马卡级驱逐舰=PRTO_Catamarca>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>
+^{奖励:} $LINK<控制区=GCON_ZOC>
 ^
-^Click $LINK<here=GCON_Sea_Argentina> to learn more about sea units for Argentina in AoI.
+^点击 $LINK<此处=GCON_Sea_Argentina> 了解更多帝国时代(AoI)中阿根廷的海军单位。
 ^
-^{Total Hit Points @ Regular:} 2
+^{常规总生命值:} ２
 
 
 #PRTO_Catamarca
-^The Catamarca-class is a first generation Argentine destroyer. It $LINK<upgrades=GCON_Upgrade> to the $LINK<San Luis-class=PRTO_San_Luis>.
+^卡塔马卡级是阿根廷第一代驱逐舰。其可 $LINK<升级=GCON_Upgrade> 为 $LINK<圣路易斯级=PRTO_San_Luis>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{奖励:} $LINK<探测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<护航任务=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Sea_Argentina> to learn more about sea units for Argentina in AoI.
+^点击 $LINK<此处=GCON_Sea_Argentina> 了解更多帝国时代(AoI)中阿根廷的海军单位。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:} ３ （更多...）
 
 #DESC_PRTO_Catamarca
-^{General Characteristics}:
+^{总体参数}:
 ^
-^Complete 1911
-^Displacement: 950 tons 
-^Length 288 feet, 8 inches 
-^Beam 27 feet 
-^Draught 8 1/2 feet. 
-^Armament: 4 4" guns, 4 21" torpedo tubes
-^Machinery: 2 shaft turbines, 18,000 SHP 
-^Speed 32 knots
-^Range 3000 miles at 15 knots
-^Crew 99
+^完工: １９１１
+^排水量: ９５０吨 
+^全长 ２８８英尺 ８英寸 
+^船宽 ２７英尺 
+^吃水 ８ １/２英尺 
+^武器: ４门 ４英寸炮、４具 ２１英寸鱼雷发射管
+^动力装置: ２轴涡轮机 １８,０００轴马力 
+^航速 ３２节
+^续航 ３,０００英里/１５节
+^乘员 ９９人
 
 
 #PRTO_San_Luis
-^The San Luis-class is a second generation Argentine destroyer. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Mendoza-class=PRTO_Mendoza>.
+^圣路易斯级是阿根廷第二代驱逐舰。其可 $LINK<升级=GCON_Upgrade> 为 $LINK<门多萨级=PRTO_Mendoza>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{奖励:} $LINK<探测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<护航任务=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Sea_Argentina> to learn more about sea units for Argentina in AoI.
+^点击 $LINK<此处=GCON_Sea_Argentina> 了解更多帝国时代(AoI)中阿根廷的海军单位。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:} ３ （更多...）
 
 #DESC_PRTO_San_Luis
-^{General Characteristics}:
+^{总体参数}:
 ^
-^Complete 1911
-^Displacement:1175 full load
-^Length 293 feet 
-^Beam 27 3/4 feet 
-^Draught 81/2 feet. 
-^Armament: 4 4" guns, 1 6 pdr AA, 4 18" torpedo tubes. 
-^Machinery: 2 shaft turbines. 19,750 shp. 
-^Speed: 32 knots
-^Range: 3000 miles at 15 knots
-^Crew 99
+^完工: １９１１
+^排水量: １１７５满载
+^全长 ２９３英尺 
+^船宽 ２７ ３/４英尺 
+^吃水 ８ １/２英尺 
+^武器: ４门 ４英寸炮、１门 ６磅高射炮、４具 １８英寸鱼雷发射管 
+^动力装置: ２轴涡轮机 １９,７５０轴马力 
+^航速: ３２节
+^续航: ３,０００英里/１５节
+^乘员 ９９人
 
 
 #PRTO_Mendoza
-^The Mendoza-class is a third and final generation Argentine destroyer. 
+^门多萨级是阿根廷第三代也是最后一代驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{奖励:} $LINK<探测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<护航任务=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Sea_Argentina> to learn more about sea units for Argentina in AoI.
+^点击 $LINK<此处=GCON_Sea_Argentina> 了解更多帝国时代(AoI)中阿根廷的海军单位。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:} ４ （更多...）
 
 #DESC_PRTO_Mendoza
-^{General Characteristics}:
+^{总体参数}:
 ^
-^1180 tons full load 
-^Length: 284 1/2 feet 
-^Beam: 28 1/4 feet 
-^Draught: 8 5/6 feet. 
-^Armament: 4 4 inch guns, 4 18" torpedo tubes. 
-^Machinery: 2 shaft turbines; 18,000 shp. 
-^Speed: 32 knots
-^Range: 3000 miles at 15 knots
-^Crew: 99
+^满载 １１８０吨 
+^全长: ２８４ １/２英尺 
+^船宽: ２８ １/４英尺 
+^吃水: ８ ５/６英尺 
+^武器: ４门 ４英寸炮、４具 １８英寸鱼雷发射管 
+^动力装置: ２轴涡轮机 １８,０００轴马力 
+^航速: ３２节
+^续航: ３,０００英里/１５节
+^乘员: ９９人
 
 
 
 #PRTO_Rivadavia_Immobile
-^This is a pre-placed and immobile $LINK<"King"=GCON_King> unit for Argentina, and it $LINK<upgrades=GCON_Upgrade> to the
-$LINK<Rivadavis-class Battleship=PRTO_Rivadavia>.
+^这是阿根廷预置且不可移动的 $LINK<国王=GCON_King> 单位，其可 $LINK<升级=GCON_Upgrade> 为
+$LINK<里瓦达维亚级战列舰=PRTO_Rivadavia>。
 ^
-^{Bonuses:} None 
+^{奖励:} 无 
 ^
-^Click $LINK<here=GCON_Sea_Argentina> to learn more about sea units for Argentina in AoI.
+^点击 $LINK<此处=GCON_Sea_Argentina> 了解更多帝国时代(AoI)中阿根廷的海军单位。
 ^
-^{Total Hit Points @ Regular:} 1
+^{常规总生命值:} １
 
 
 #PRTO_Rivadavia
-^The Rivadavia-class is an Argentinian dreadnought battleship class. It does not upgrade.
+^里瓦达维亚级是阿根廷的无畏级战列舰。其不可升级。
 ^
-^{Bonuses:} $LINK<naval gunfire support=GCON_NGFS>; $LINK<convoy escort=GCON_Convoy_Escort> 
+^{奖励:} $LINK<舰炮火力支援=GCON_NGFS>;$LINK<护航任务=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Sea_Argentina> to learn more about sea units for Argentina in AoI.
+^点击 $LINK<此处=GCON_Sea_Argentina> 了解更多帝国时代(AoI)中阿根廷的海军单位。
 ^
-^{Total Hit Points @ Regular:} 9 (More...)
+^{常规总生命值:} ９ （更多...）
 
 #DESC_PRTO_Rivadavia
-^{General Characteristics}:
+^{总体参数}:
 ^
-^Laid down: 1914
-^Displacement: 27,940 tons
-^Length: 577ft (181.2m) 
-^Beam: 95ft (30m) 
-^Draft: 28ft (8.4m)
-^Machinery: Turbine engines, 18 boilers, 3 shafts, 40,000 shp,
-^Speed: 23 knots
-^Complement: 1215
-^Armament: 12 12" (305mm), 12 6" (152mm), 16 4" (102mm); 2 21" (533mm) torpedo tubes.
-^Armor: 11in (27.5cm) belt amidships, 4in (10.2cm) ends, 12in (30,5cm) turrets, 3in (7.6cm) deck, 12in (30.5cm) CT
+^铺设龙骨: １９１４
+^排水量: ２７,９４０吨
+^全长: ５７７英尺（１８１.２米） 
+^船宽: ９５英尺（３０米） 
+^吃水: ２８英尺（８.４米）
+^动力装置: 涡轮机 １８台锅炉 ３轴 ４０,０００轴马力
+^航速: ２３节
+^编制: １２１５人
+^武器: １２门 １２英寸（３０５毫米）、１２门 ６英寸（１５２毫米）、１６门 ４英寸（１０２毫米）; ２具 ２１英寸（５３３毫米）鱼雷发射管
+^装甲: 舷侧中部 １１英寸（２７.５厘米）、两端 ４英寸（１０.２厘米）、炮塔 １２英寸（３０.５厘米）、甲板 ３英寸（７.６厘米）、司令塔 １２英寸（３０.５厘米）
 
 
 
-;   ______________________________________  NAVAL UNITS _____________________________________________
+;   ______________________________________  海军单位 _____________________________________________
 
 
 
 #PRTO_Kaiser_Max
-^The Kaiser Max-class is a pre-placed Austrian coastal gunship, and it cannot upgrade.
+^凯撒·马克斯级是预置的奥匈海岸炮舰，且不可升级。
 ^
-^{Bonuses:} None 
+^{奖励:} 无 
 ^
-^Click $LINK<here=GCON_BB_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine battleships in AoI.
+^点击 $LINK<此处=GCON_BB_Austrian> 了解更多帝国时代(AoI)中奥匈帝国 Kriegsmarine 战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:} ２ （更多...）
 
 #DESC_PRTO_Kaiser_Max
-^For political reasons, new ships were at times not approved in the budget, but the rebuilding of existing ships was generally passed without opposition. Therefore the three obsolete armoured frigates of the Kaiser Max class were "officially rebuilt". In fact the rotten wooden hulls were scrapped, only the machinery without boilers, parts of the armour and serviceable parts of the equipment being used on completely new iron casemate ships with the same names. This often leads to confusion between old and "rebuilt" ships. However, one conversion was three times as expensive as the building of a new warship, so the policy was ill advised. 
+^出于政治原因，新舰艇的建造预算有时不予批准，但现有舰艇的重建通常会毫无阻碍地通过。因此，凯撒·马克斯级的三艘老式装甲护卫舰被“正式重建”。实际上，那些腐朽的木质船体被拆毁，仅原动力机（不含锅炉）、部分装甲以及设备中尚可使用的部件被用于以同名建造的全新铁质炮塔舰。这常导致新旧“重建”舰艇之间产生混淆。然而，一次改装的花费是建造一艘新军舰的三倍，因此该政策并不明智。
 ^
-^{General Characteristics}:
+^{总体参数}:
 ^
-^Laid down: 14.2.1874, launched 28.12.1875, completed 26.10.1876.
-^Displacement3548 ts, 2.755 ihp 
-^Speed: 13,28 kts
-^Armour: W1 belt 203 mm, armoured bulkheads 115 mm, casemate 125 mm 
-^Armament: 8-21 cm L/20 Krupp BL, 4-9cm L/24 Uchatius BL, 2-7cm L/15 (landing gun), 6-47 mm L/33 QF guns, 3-47 mm MGs, 2-25 mm MGs, 4-35 cm TT (1 bow, 1 stern, 2 beam). 
+^铺设龙骨: １８７４.２.１４、下水 １８７５.１２.２８、完工 １８７６.１０.２６
+^排水量 ３５４８吨、２,７５５指示马力 
+^航速: １３.２８节
+^装甲: 水线带 ２０３毫米、装甲隔壁 １１５毫米、炮塔 １２５毫米 
+^武器: ８门 ２１厘米 L/２０ 克虏伯后装炮、４门 ９厘米 L/２４ 乌查蒂乌斯后装炮、２门 ７厘米 L/１５（登陆炮）、６门 ４７毫米 L/３３ 速射炮、３挺 ４７毫米机枪、２挺 ２５毫米机枪、４具 ３５厘米鱼雷发射管（１艏、１艉、２舷）。 
 
 
 #PRTO_Monarch
-^The Monarch-class is Austro-Hungary's first generation pre-dreadnought battleship, and it cannot upgrade. It is $LINK<obsoleted=GCON_Obsolete> from the build queue by the $LINK<Habsburg-class battleship=PRTO_Habsburg>.
+^君主级是奥匈帝国的第一代前无畏级战列舰，且不可升级。当 $LINK<哈布斯堡级战列舰=PRTO_Habsburg> 可建造时，本单位将从建造队列中 $LINK<过时=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+^{奖励:} 无 
 ^
-^Click $LINK<here=GCON_BB_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine battleships in AoI.
+^点击 $LINK<此处=GCON_BB_Austrian> 了解更多帝国时代(AoI)中奥匈帝国 Kriegsmarine 战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:} ２ （更多...）
 
 #DESC_PRTO_Monarch
-^{General Characteristics}:
+^{总体参数}:
 ^
-^Laid down: July ３１, １８９３ 
-^Launched: May ９, １８９５ 
-^Commissioned: May １１, １８９８
-^Displacement: ５,５４７ tons; ５,７８５ tons loaded
-^Length: ９９.２２m (３２５ft ６in) 
-^Beam: １７m (５５ft ９in) 
-^Draft: ６.６６m (２１ft １０in)
-^Machinery: ２ VTE - ２ shafts; ５ cylinder-boilers
-^Max. Speed: １７.８ knots (３３ km/h)
-^Range: ２,２００ miles  (４０５０ km) at １２ kts
-^Fuel: ５００ tons coal Complement: ４２３
-^Armament: １０脳４７ cal ４４ Skoda; ４x４７ cal ３３ Hotchkiss QF; ２x７０ cal １５
+^铺设龙骨: １８９３年 ７月 ３１日 
+^下水: １８９５年 ５月 ９日 
+^服役: １８９８年 ５月 １１日
+^排水量: ５,５４７吨; 满载 ５,７８５吨
+^全长: ９９.２２米（３２５英尺 ６英寸） 
+^船宽: １７米（５５英尺 ９英寸） 
+^吃水: ６.６６米（２１英尺 １０英寸）
+^动力装置: ２台立式三涨机 - ２轴; ５台圆筒锅炉
+^最大航速: １７.８节（３３公里/小时）
+^续航: ２,２００英里（４,０５０公里）/１２节
+^燃料: 煤 ５００吨; 编制: ４２３人
+^武器: １０门 ４７倍径 ４４型 斯柯达炮; ４门 ４７倍径 ３３型 哈奇开斯速射炮; ２门 ７０倍径 １５型
 ^
-^Monarch Class Ships -SMS Wien, SMS Budapest, SMS Monarch
+^君主级各舰 - 维也纳号、布达佩斯号、君主号
 
 
 #PRTO_Habsburg
-^The Habsburg-class is Austro-Hungary's second generation pre-dreadnought battleship, and it does not upgrade. Instead, it $LINK<disappears=GCON_Obsolete> from the build queue once the $LINK<Erzherzog-class Battleships=PRTO_Erzherzog> are able to be built.
+^哈布斯堡级是奥匈帝国的第二代前无畏级战列舰，且不可升级。相反，当 $LINK<大公级战列舰=PRTO_Erzherzog> 可建造时，本单位将从建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+^{奖励:} 无 
 ^
-^Click $LINK<here=GCON_BB_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine battleships in AoI.
+^点击 $LINK<此处=GCON_BB_Austrian> 了解更多帝国时代(AoI)中奥匈帝国 Kriegsmarine 战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:} ３ （更多...）
 
 #DESC_PRTO_Habsburg
-^{General Characteristics}:
+^{总体参数}:
 ^
-^Built at: at Stabilimento Tecnico Triestino, Trieste
-^Laid down: March 13, 1900
-^Launched: September 9, 1902
-^Commissioned: December 31, 1903
-^Displacement: 8,363.80 tons, 8.944.20 tons loaded
-^Machinery: 16 Belleville boilers; 2 VTE; 2 shafts
-^Max speed: 19.63 kts (36,3 km/h)
-^Range: 3,600 miles (6700km) at 12 kts / 800 tons coal
-^Armament: 3x 9,44" (240mm) 12×150 mm(6")cal 40 12x1, 10×70 mm(2,75") cal 45; 2x70 cal 18; 6x47 cal 44; 2x37 cal 33
-^Armor: belt: 220 (8,65"); deck: 63 (2,5"); turrets: 210 (8,3"); 2x450 (sides, below waterline)
-^Complement: 1900
+^建造厂: 的里雅斯特斯塔比利门托技术厂（Stabilimento Tecnico Triestino）
+^铺设龙骨: １９００年 ３月 １３日
+^下水: １９０２年 ９月 ９日
+^服役: １９０３年 １２月 ３１日
+^排水量: ８,３６３.８０吨; 满载 ８,９４４.２０吨
+^动力装置: １６台贝勒维尔锅炉; ２台立式三涨机; ２轴
+^最大航速: １９.６３节（３６.３公里/小时）
+^续航: ３,６００英里（６,７００公里）/１２节/煤 ８００吨
+^武器: ３门 ９.４４英寸（２４０毫米）、１２×１５０毫米（６英寸）口径 ４０、１２×１、１０×７０毫米（２.７５英寸）口径 ４５; ２×７０口径 １８; ６×４７口径 ４４; ２×３７口径 ３３
+^装甲: 舷侧: ２２０（８.６５英寸）; 甲板: ６３（２.５英寸）; 炮塔: ２１０（８.３英寸）; ２×４５０（水线下两舷）
+^编制: １,９００人
 ^
-^Hapsburg Class Ships - SMS Hapsburg, SMS Arpad, SMS Babenberg
+^哈布斯堡级各舰 - 哈布斯堡号、阿尔帕德号、巴本贝格号
 
 
 #PRTO_Erzherzog
-^The Erzherzog Ferdinand Max-class is Austro-Hungary's third and final generation pre-dreadnought class battleship. It doesn't upgrade, and it $LINK<disappears=GCON_Obsolete> from the build queue once the $LINK<Radetzky-class Dreadnoughts=PRTO_Radetzky> are able to be built.
+^费迪南·马克斯大公级是奥匈帝国的第三代也是最后一代前无畏级战列舰。其不可升级，且当 $LINK<拉德茨基级无畏舰=PRTO_Radetzky> 可建造时，本单位将从建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+^{奖励:} 无 
 ^
-^Click $LINK<here=GCON_BB_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine battleships in AoI.
+^点击 $LINK<此处=GCON_BB_Austrian> 了解更多帝国时代(AoI)中奥匈帝国 Kriegsmarine 战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:} ４
 ^
-^These ships were well protected and subdivided, but armament was inferior to foreign ships due to financial
-restrictions limiting displacement. (More...)
+^这些舰艇防护良好且水密隔舱划分充分，但受限于经费导致的排水量限制，武器装备逊于外
+国舰艇。（更多...）
 
 #DESC_PRTO_Erzherzog
-^{General Characteristics}:
+^{总体参数}:
 ^
-^Builder; Stabilimento Tecnico, Triestino
-^Launched: 1905 
-^Completed: 1907
-^Displacement: 10,472 tons; 11,596 burdened
-^Length: 124.35m (408ft) 
-^Beam: 21.78m (71ft 5in) 
-^Draft: 7.51m (24ft 8in)
-^Complement: 700
-^Machinery: 2 shafts, 2-4 cyl VTE engines,18000 ihp (13237 kW)
-^Speed: 20.5 knots (38 km/h)
-^Range: 2600 nm (4800km)
-^Armour: belt: 210; deck: 40...55; turrets: 150...240; CT
-^Armament: 4-240mm (9,44") L/40 (2x2); 12-190mm (7,48") L/42 (12x1); 12-70mm (2,76") L/45; 4-47mm (1,85mm) L/44 Skoda
-QF guns; 2-47mm L/33 Skoda QF guns 4-37mm Vickers Mgs; 4-8mm Skoda Mgs; 2-45cm (17,7") Torpedo Tubes; added 1916: 1-70
-mm (2,76") L/45 Skoda AA
+^建造厂: 斯塔比利门托技术厂, 的里雅斯特
+^下水: １９０５ 
+^完工: １９０７
+^排水量: １０,４７２吨; 满载 １１,５９６吨
+^全长: １２４.３５米（４０８英尺） 
+^船宽: ２１.７８米（７１英尺 ５英寸） 
+^吃水: ７.５１米（２４英尺 ８英寸）
+^编制: ７００人
+^动力装置: ２轴、２-４缸立式三涨式蒸汽机、１８,０００指示马力（１３,２３７千瓦）
+^航速: ２０.５节（３８公里/小时）
+^续航: ２,６００海里（４,８００公里）
+^装甲: 舷侧: ２１０; 甲板: ４０...５５; 炮塔: １５０...２４０; 司令塔
+^武器: ４门 ２４０毫米（９.４４英寸）L/４０（２×２）; １２门 １９０毫米（７.４８英寸）L/４２（１２×１）; １２门 ７０毫米（２.７６英寸）L/４５; ４门 ４７毫米（１.８５毫米）L/４４ 斯柯达速
+射炮; ２门 ４７毫米 L/３３ 斯柯达速射炮 ４挺 ３７毫米维克斯机枪; ４挺 ８毫米斯柯达机枪; ２具 ４５厘米（１７.７英寸）鱼雷发射管; １９１６年加装: １门 ７０
+毫米（２.７６英寸）L/４５ 斯柯达高射炮
 ^
-^Erzherzog Class Ships _ SMS Erzherzog Karl, SMS Erzherzog Ferdinand Max, SMS Erzherzog Friedrich
+^大公级各舰 _ 卡尔大公号、费迪南·马克斯大公号、弗里德里希大公号
 
 
 #PRTO_Radetzky
-^The Radetzky-class is Austro-Hungary's first generation dreadnought battleship. It cannot be upgraded, and it $LINK<disappears=GCON_Obsolete> from the build queue once the $LINK<Ersatz Monarch-class Super Dreadnoughts=PRTO_Ersatz_Monarch> are able to be built.
+^拉德茨基级是奥匈帝国的第一代无畏战列舰。本舰无法升级,一旦可建造$LINK<代用君主级超级无畏舰=PRTO_Ersatz_Monarch>,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^Click $LINK<here=GCON_BB_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine battleships in AoI.
+^点击$LINK<此处=GCON_BB_Austrian>了解奥匈帝国海军（K.u.K. Kriegsmarine）战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+{常规生命值：}６(More...)
 
 #DESC_PRTO_Radetzky
-^{General Characteristics}:
+{基本参数：}
 ^
-^Laid down: November 26, 1907 
-^Launched: July 3, 1909 
-^Commissioned: January 15, 1911
-^Displacement: 14,279 tons; 15,596.96 tons loaded
-^Length: 138.79m (455ft 4in) 
-^Beam: 24.57m (80ft 7in) 
-^Draft: 4.14m (13ft 7in)
-^Machinery: 12 Yarrow boilers, 2 4cyl VTE; 2 shafts
-^Speed: 20.16 kts (37,3 km/h)
-^Range: 5,000 miles (9.300 km) at 10 kts / 1,854 tons coal and 188 tons oil
-^Armament: 4 x 12" (305mm) (2 x 2), 8 x 9.4" (240mm)(4 x 2), 20×100 mm(3,94")cal 50 in single casemates, 6×70 cal 45;
-2x70 cal 18; 4x47 cal 44; 1x47 cal 33, 3 x 17.7" TT.
+^安放龙骨:１９０７年１１月２６日 
+^下水:１９０９年７月３日 
+^服役:１９１１年１月１５日
+^排水量:１４２７９吨;满载１５５９６.９６吨
+^全长:１３８.７９米（４５５英尺４英寸） 
+^型宽:２４.５７米（８０英尺７英寸） 
+^吃水:４.１４米（１３英尺７英寸）
+^动力:１２座雅罗式锅炉,２台四缸三胀式蒸汽机;２轴
+^航速:２０.１６节（３７.３公里/小时）
+^航程:５０００英里（９３００公里）/１０节,载煤１８５４吨及燃油１８８吨
+^武器:４门 １２英寸（３０５毫米）主炮（２座双联装）,８门 ９.４英寸（２４０毫米）副炮（４座双联装）,２０门单装１００毫米（３.９４英寸）５０倍径炮廓炮,６门７０倍径４５毫米炮;
+２门７０倍径１８毫米炮;４门４７倍径４４毫米炮;１门４７倍径３３毫米炮,３具１７.７英寸鱼雷发射管。
 ^
-^Radetzky Class Ships - SMS Radetzky , SMS Erzherzog Franz Ferdinand, SMS Zrinyi
+^拉德茨基级战舰 - 拉德茨基号,弗朗茨·斐迪南大公号,兹里尼号
 
 
 #PRTO_Tegetthoff
-^The Tegetthoff-class is Austro-Hungary's first Super Dreadnought battleship. It cannot be upgraded and it $LINK<disappears=GCON_Obsolete> from the build queue once the $LINK<Ersatz Monarch-class Super Dreadnoughts=PRTO_Ersatz_Monarch> are able to be built.
+^特格特霍夫级是奥匈帝国的第一代超级无畏战列舰。本舰无法升级,一旦可建造$LINK<代用君主级超级无畏舰=PRTO_Ersatz_Monarch>,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS> 
+{加成：}$LINK<海军炮火支援=GCON_NGFS> 
 ^
-^Click $LINK<here=GCON_BB_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine battleships in AoI.
+^点击$LINK<此处=GCON_BB_Austrian>了解奥匈帝国海军（K.u.K. Kriegsmarine）战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 7 (More...)
+{常规生命值：}７(More...)
 
 #DESC_PRTO_Tegetthoff
-^On ２ March １９１１ the mutual financial delegations of Austria-Hungary approved a big naval budget allowing the construction of the four dreadnoughts of the Tegetthoff class, three scout cruisers and six modern turbine destroyers. SMS Tegetthoff was named after Wilhelm von Tegetthoff, a １９th century Austrian admiral. 
+^１９１１年３月２日,奥匈帝国双方的财政代表团批准了一项大型海军预算,允许建造特格特霍夫级四艘无畏舰、三艘侦察巡洋舰及六艘现代化涡轮驱逐舰。特格特霍夫号以１９世纪奥地利海军上将威廉·冯·特格特霍夫命名。 
 ^
-^{General Characteristics}:
+{基本参数：}
 ^
-^Built at Stabilimento Tecnico Triestino yard, Trieste
-^Laid down: ２４ September １９１０
-^Launched: ２１ March １９１２ 
-^Commissioned: １４ July １９１３
-^Displacement: ２０,０００t standard
-^Length: １５２m (４９８ft ８in); Beam: ２７.９m (９１ft ６in); Draft: ８.７m (２８ft ７in)
-^Propulsion: １２ Yarrow fitted with ４ Parsons steam turbines, totaling ２７０００hp on ４ shafts
-^Speed: ２０.４kts (３７,８ km/h)
-^Range: ４,２００nm (７.８００ km) at １０kts
-^Armament: １２ x １２" (３０５ mm) guns in triple turrets, １２ x ５.９" (１５０mm) guns in single casemates, １８ x １１ pdr guns in
-single mountings, ４ x ２１" (５３cm) torpedo tubes
-^Armor: １１ inch (２８cm) belt, barbettes, turrets and conning tower; １.４ inch (３,５cm) deck
+^建造地:的里雅斯特 Stabilimento Tecnico Triestino 船厂
+^安放龙骨:１９１０年９月２４日
+^下水:１９１２年３月２１日 
+^服役:１９１３年７月１４日
+^排水量:标准２００００吨
+^全长:１５２米（４９８英尺８英寸）;型宽:２７.９米（９１英尺６英寸）;吃水:８.７米（２８英尺７英寸）
+^动力:１２座雅罗式锅炉,装配４台帕森斯蒸汽轮机,总功率２７０００马力,４轴
+^航速:２０.４节（３７.８公里/小时）
+^航程:４２００海里（７８００公里）/１０节
+^武器:１２门 １２英寸（３０５毫米）主炮（三联装炮塔）,１２门 ５.９英寸（１５０毫米）副炮（单装炮廓）,１８门单装１１磅炮,
+４具２１英寸（５３厘米）鱼雷发射管
+^装甲:１１英寸（２８厘米）装甲带、炮座、炮塔及指挥塔;甲板装甲１.４英寸（３.５厘米）
 ^
-^Tegetthoff Class Ships - SMS Viribus Unitis, SMS Tegetthoff, SMS Prinz Eugen, SMS Szent Istv谩n
+^特格特霍夫级战舰 - 联合力量号、特格特霍夫号、欧根亲王号、圣伊斯特万号
 
 
 #PRTO_Ersatz_Monarch
-^The Ersatz Monarch-class battleship is the final super dreadnought design for Austro-Hungary. It does not upgrade.
+^代用君主级战列舰是奥匈帝国的最后一款超级无畏舰设计,无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成：}$LINK<海军炮火支援=GCON_NGFS>;$LINK<快速护航/袭击商船=GCON_FE_CR>;$LINK<防空防御加成=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_BB_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine battleships in AoI.
+^点击$LINK<此处=GCON_BB_Austrian>了解奥匈帝国海军（K.u.K. Kriegsmarine）战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+{常规生命值：}６(More...)
 
 #DESC_PRTO_Ersatz_Monarch
-^This class was a class of battleship which was to be constructed for the  Navy in １９１７-１９２０. The  Navy authorized in May １９１４ four new dreadnoughts to replace the Monarch class, therefore often dubbed as Ersatz-Monarch class. In the approved budget estimates the ships were named Battleship VIII - XI, according to the dual status of the Habsburg-monarchy two of them were to be built by the Stabilimento Tecnico Triestino and two at Ganz & Co - Danubius.
+^该级战列舰本应在１９１７至１９２０年间为海军建造。１９１４年５月,海军批准建造四艘新无畏舰以取代君主级,因此常被称为代用君主级。在通过的预算估算中,这些舰艇被命名为战列舰八号至十一号,鉴于哈布斯堡君主国的双重国体,其中两艘由的里雅斯特 Stabilimento Tecnico Triestino 船厂建造,另两艘由 Ganz & Co - Danubius 船厂建造。
 ^
-^{General Characteristics}:
+{基本参数：}
 ^
-^Displacement: ２４,５００ t standard
-^Length: １７５ m Beam: ２８.５ m 
-^Draught: １５.５ m
-^Propulsion: ４ shaft steam turbines with ３１,０００ shp, １５ Yarrow WT Boilers (９ coal + ６ oil)
-^Speed: ２１.０ knots (３８.９ km/h)
-^Range: ５,０００ nautical miles (９,０００ km) at １０ knots (１９ km/h)
-^Complement: １,１００
-^Armament: １０ 脳 ３５０ mm guns; １４ 脳 １５０ mm guns; ２０ 脳 ９０ mm guns; ２ x ４７ mm guns; ６ 脳 ５３３ mm torpedo tubes
-^Armor: ３１０ mm belt, barbettes, turrets and conning tower; ７２ mm deck
+^排水量:标准２４５００吨
+^全长:１７５米;型宽:２８.５米 
+^吃水:１５.５米
+^动力:４轴蒸汽轮机,功率３１０００轴马力,１５座雅罗式水管锅炉（９座燃煤＋６座燃油）
+^航速:２１.０节（３８.９公里/小时）
+^航程:５０００海里（９０００公里）/１０节（１９公里/小时）
+^编制:１１００人
+^武器:１０门 ３５０毫米炮;１４门 １５０毫米炮;２０门 ９０毫米炮;２门 ４７毫米炮;６具 ５３３毫米鱼雷发射管
+^装甲:３１０毫米装甲带、炮座、炮塔及指挥塔;甲板装甲７２毫米
 
 
 #PRTO_Cruiser_Austria
-^This is a pre-1895 protected protected cruiser design. It $LINK<upgrades=GCON_Upgrade> to the $LINK<generic Armored Cruiser=PRTO_Armoured_Cruiser>.
+^这是一款１８９５年前的防护巡洋舰设计。它$LINK<升级=GCON_Upgrade>为$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_Austrian>了解奥匈帝国海军（K.u.K. Kriegsmarine）巡洋舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2
+{常规生命值：}２
 
 
 #PRTO_Zenta
-^The Zenta-class is an  protected cruiser design. It cannot be upgraded and it $LINK<disappears=GCON_Obsolete> from the build queue once the $LINK<Spaun-class Light Cruisers=PRTO_Spaun> are able to be built. 
+^茨坦扎级是一款防护巡洋舰设计,无法升级,一旦可建造$LINK<斯帕恩海军上将级轻巡洋舰=PRTO_Spaun>,它将从建造队列中$LINK<消失=GCON_Obsolete>。 
 ^
-^{Bonuses:} none
+{加成：}无
 ^
-^Click $LINK<here=GCON_Cruisers_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_Austrian>了解奥匈帝国海军（K.u.K. Kriegsmarine）巡洋舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值：}３(More...)
 
 #DESC_PRTO_Zenta
-^{General Characteristics}:
+{基本参数：}
 ^
-^Displacement: ２５００ tonnes full load 
-^Length: ３１７ feet １０ inches 
-^Beam: ３４ feet ６ inches 
-^Draft: １３ feet １１ inches 
-^Propulsion: ４ cyl VTE engines 
-^Speed: ２０.８ knots 
-^Range: ３８００ miles (１２ knots) 
-^Armor: Belt - ２５ mm, Casemates - ３５ mm, Conning Tower - ２５ mm 
-^Complement: ３０８ officers and men 
-^Armament: ８ 脳 ４.７ in guns, ８ 脳 ４７ mm guns, ２ 脳 ４２ mm guns, ２ 脳 Torpedo tubes
+^排水量:２５００吨（满载） 
+^全长:３１７英尺１０英寸 
+^型宽:３４英尺６英寸 
+^吃水:１３英尺１１英寸 
+^动力:四缸三胀式蒸汽机 
+^航速:２０.８节 
+^航程:３８００英里/１２节 
+^装甲:装甲带２５毫米,炮廓３５毫米,指挥塔２５毫米 
+^编制:３０８名军官与士兵 
+^武器:８门 ４.７英寸炮,８门 ４７毫米炮,２门 ４２毫米炮,２具鱼雷发射管
 
 
 
 #PRTO_Spaun
-^The Admiral Spaun-class is an  light cruiser design, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Modified Admiral
-Spaun-class Light Cruiser=PRTO_Novara>.
+^斯帕恩海军上将级是一款轻巡洋舰设计,$LINK<升级=GCON_Upgrade>为$LINK<改进型斯帕恩
+海军上将级轻巡洋舰=PRTO_Novara>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_Austrian>了解奥匈帝国海军（K.u.K. Kriegsmarine）巡洋舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值：}４(More...)
 
 #DESC_PRTO_Spaun
-^SMS Admiral Spaun was a unique light cruiser of the  Navy. Three other ships were built to similar specifications as the Admiral Spaun, but with different propulsion, and increased armament. Design of the new  ship started in １９０６ and it was commissioned in １９１０. The ship was fast ３,５００ tons turbine driven scout with light belt armour. 
+^斯帕恩海军上将号是海军中独一无二的一艘轻巡洋舰。另外三艘舰艇按相近规格建造,但采用了不同的动力装置,武器也略有加强。新舰的设计始于１９０６年,于１９１０年服役。该舰是一艘装备轻型装甲带、排水量３５００吨、以涡轮驱动的快速侦察舰。 
 ^
-^{General Characteristics}:
+{基本参数：}
 ^
-^Displacement: ３,３８３ tonnes (designed) ３,９４３ tonnes (full load)
-^Length: １３０.６４ m (４２８.６ ft) 
-^Beam: １２.７９ m (４２.０ ft) 
-^Draught: ５ m (１６ ft)
-^Propulsion: ４ shafts, １６ x Yarrow boilers, ６ x Parsons steam turbines, ２５,１３０ shp
-^Speed: ２７ knots (５０ km/h)
-^Complement: ３２７
-^Armament: ７ 脳 １０ cm (３.９ in) guns; １ 脳 ７ cm (２.８ in) gun; ６ 脳 ５３.３ cm (２１.０ in) torpedo tubes
-^Armour: Belt ６０mm, Deck ２０mm, conning tower ５０mm
+^排水量:设计３３８３吨,满载３９４３吨
+^全长:１３０.６４米（４２８.６英尺） 
+^型宽:１２.７９米（４２.０英尺） 
+^吃水:５米（１６英尺）
+^动力:４轴,１６座雅罗式锅炉,６台帕森斯蒸汽轮机,２５１３０轴马力
+^航速:２７节（５０公里/小时）
+^编制:３２７人
+^武器:７门 １０厘米（３.９英寸）炮;１门 ７厘米（２.８英寸）炮;６具 ５３.３厘米（２１.０英寸）鱼雷发射管
+^装甲:装甲带６０毫米,甲板２０毫米,指挥塔５０毫米
 
 
 #PRTO_Novara
-^The Modified Admiral Spaun-class is an upgrade from the $LINK<Admiral-Spaun-class of light cruisers=PRTO_Spaun>. It doesn't upgrade further.
+^改进型斯帕恩海军上将级是$LINK<斯帕恩海军上将级轻巡洋舰=PRTO_Spaun>的升级型号,无法进一步升级。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{加成：}$LINK<快速护航/袭击商船=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_Cruisers_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_Austrian>了解奥匈帝国海军（K.u.K. Kriegsmarine）巡洋舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值：}４(More...)
 
 #DESC_PRTO_Novara
-^In １９１２, the cruiser Novara was constructed for the  Navy, of the improved Spaun class design. As a smaller cruiser, the four-funnel Novara had a displacement of ３,５００ tons, a length of ４２４ feet, beam ４２ feet, and a complement of ３１８ crew. It carried armament of nine ３.９ inch and one ４７mm landing gun, plus four １７.７ inch torpedoes. Its power/speed was ２５０００ hp/２７ knots, and it had an armour belt of ２.５ inches and deck armour of ０.７５ inches. 
+^１９１２年,诺瓦拉号巡洋舰按改进型斯帕恩级设计为海军建造。作为一艘较小的巡洋舰,四烟囱的诺瓦拉号排水量３５００吨,长４２４英尺,宽４２英尺,编制３１８人。舰载武器包括九门 ３.９英寸炮和一门 ４７毫米登陆炮,另加四枚 １７.７英寸鱼雷。动力/航速为２５０００马力/２７节,装备２.５英寸装甲带与０.７５英寸甲板装甲。 
 ^
-^{General Characteristics}:
+{基本参数：}
 ^
-^Displacement: ３,３８３ tonnes (designed) ３,９４３ tonnes (full load)
-^Length: １３０.６４ m (４２８.６ ft) 
-^Beam: １２.７９ m (４２.０ ft) 
-^Draught: ５ m (１６ ft)
-^Propulsion: ４ shafts, １６ x Yarrow boilers, ６ x Parsons steam turbines, ２５,１３０ shp
-^Speed: ２７ knots (５０ km/h)
-^Complement: ３２７
-^Armament: ９ 脳 １０ cm (３.９ in) guns; １ 脳 ７ cm (２.８ in) gun; ６ 脳 ５３.３ cm (２１.０ in) torpedo tubes
-^Armour: Belt ６０mm, Deck ２０mm, conning tower ５０mm
+^排水量:设计３３８３吨,满载３９４３吨
+^全长:１３０.６４米（４２８.６英尺） 
+^型宽:１２.７９米（４２.０英尺） 
+^吃水:５米（１６英尺）
+^动力:４轴,１６座雅罗式锅炉,６台帕森斯蒸汽轮机,２５１３０轴马力
+^航速:２７节（５０公里/小时）
+^编制:３２７人
+^武器:９门 １０厘米（３.９英寸）炮;１门 ７厘米（２.８英寸）炮;６具 ５３.３厘米（２１.０英寸）鱼雷发射管
+^装甲:装甲带６０毫米,甲板２０毫米,指挥塔５０毫米
 
 
 #PRTO_Huszar
-^The Huszar-class is Austro-Hungary's first destroyer class, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Tatra-class destroyer=PRTO_Tatra>.
+^胡萨尔级是奥匈帝国的第一代驱逐舰,$LINK<升级=GCON_Upgrade>为$LINK<塔特拉级驱逐舰=PRTO_Tatra>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+{加成：}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制范围=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine destroyers in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Austrian>了解奥匈帝国海军（K.u.K. Kriegsmarine）驱逐舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值：}３(More...)
 
 #DESC_PRTO_Huszar
-^{General Characteristics}:
+{基本参数：}
 ^
-^Completed: １９０５-０９
-^Displacement: ３８９ tonnes (designed) ４１４ tonnes (full load)
-^Length: ２２０ ft ３ in (６７.１m) 
-^Beam: ２０ft ６ in (６.３m) 
-^Draught: ６ft ３in (１.９m)
-^Propulsion: ２ shafts, ４ x Yarrow boilers, Vertical Triple Expansion ６,０００ihp
-^Speed: ２８ knots (５２ km/h)
-^Armament: １ 脳 ６６mm/４５ (２.６in) guns; ７ 脳 ４７mm/４４ (１.８５in) gun; ２ 脳 １７.７ inch (４５cm) torpedo tubes
-^Complement: ６５
+^建成:１９０５－０９年
+^排水量:设计３８９吨,满载４１４吨
+^全长:２２０英尺３英寸（６７.１米） 
+^型宽:２０英尺６英寸（６.３米） 
+^吃水:６英尺３英寸（１.９米）
+^动力:２轴,４座雅罗式锅炉,三胀式蒸汽机,６０００指示马力
+^航速:２８节（５２公里/小时）
+^武器:１门 ６６毫米/４５倍径（２.６英寸）炮;７门 ４７毫米/４４倍径（１.８５英寸）炮;２具 １７.７英寸（４５厘米）鱼雷发射管
+^编制:６５人
 
 
 #PRTO_Tatra
-^The Tatra-class is Austro-Hungary's second and final destroyer design, and $LINK<upgrades=GCON_Upgrade> to the German $LINK<Type
-1918-class=PRTO_Type_1918> Destroyer.
+^塔特拉级是奥匈帝国的第二代也是最后一款驱逐舰设计,$LINK<升级=GCON_Upgrade>为德制$LINK<１９１８
+型级=PRTO_Type_１９１８>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制范围=GCON_ZOC>;$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Austrian> to learn more about the generational evolution of K.u.K. Kriegsmarine destroyers in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Austrian>了解奥匈帝国海军（K.u.K. Kriegsmarine）驱逐舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值：}４(More...)
 
 #DESC_PRTO_Tatra
-^The Tatra Class destroyers comprised six ships - Tatra, Balaton, Csepel, Lika, Triglav and Orjen. Built by Porto R茅, a subsidiary of Danubius & Ganz, they were launched in the years １９１２ and １９１３. Unfortunately, both Triglav and Lika were sunk by mines near Durazzo on ２９ December １９１５. Six further destroyers had been authorized in May １９１４ to increase the number of destroyers but never started before the outbreak of the war. Four units were authorised in １９１６ to replace the losses during war. These four ships were named Triglav II, Lika II, Dukla and Uzsok and classified as the Replacement Triglav Class. They were also built by Danubius and launched in １９１７, so their wartime careers were rather short. Propelled by two steam turbines these four vessels were the most modern ships of the Austro Hungarian Navy.
+^塔特拉级驱逐舰共六艘——塔特拉号、巴拉顿号、切佩尔号、利卡号、特里格拉夫号及奥尔延号。该级舰由 Danubius & Ganz 的子公司波尔托雷船厂建造,于１９１２至１９１３年间下水。不幸的是,特里格拉夫号与利卡号均于１９１５年１２月２９日在都拉索附近被水雷击沉。１９１４年５月曾批准再建造六艘驱逐舰以扩充驱逐舰数量,但在战争爆发前未能开工。１９１６年又授权建造四艘以替换战时损失,这四艘舰被命名为特里格拉夫二号、利卡二号、杜克拉号及乌若克号,归类为替代特里格拉夫级。这些舰同样由 Danubius 船厂建造并于１９１７年下水,因此其战时服役期相当短暂。这四艘舰以两台蒸汽轮机驱动,是奥匈帝国海军中最为现代化的舰艇。
 ^
-^{General Characteristics}:
+{基本参数：}
 ^
-^Type: Destroyer
-^Displacement: １,０４５ tonnes full load
-^Length: ８５.２８ metres
-^Beam: ７.８ metres
-^Propulsion: ２,５００ shp
-^Speed: ３３.８ knots
-^Complement: １３０ officers and men
+^类型:驱逐舰
+^排水量:满载１０４５吨
+^全长:８５.２８米
+^型宽:７.８米
+^动力:２５００轴马力
+^航速:３３.８节
+^编制:１３０名军官与士兵
 
 
 
-;   ___________________________________________ BALKANS NAVAL UNITS _____________________________________________
+;   ___________________________________________ 巴尔干海军单位 _____________________________________________
 
 
 #PRTO_TB_Greece
-^Some are pre-placed; they can be built and they $LINK<upgrade=GCON_Upgrade> to the $LINK<Niki-class destroyer=PRTO_Niki>.
+^部分单位为预放置;它们可建造,且$LINK<升级=GCON_Upgrade>为$LINK<尼基级驱逐舰=PRTO_Niki>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>
+{加成：}$LINK<控制范围=GCON_ZOC>
 ^
-^{Total Hit Points @ Regular:} 2
+{常规生命值：}２
 
 
 #PRTO_Niki
-^The Niki is a first generation Greek destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Aetos-class destroyer=PRTO_Aetos>.
+^尼基号是希腊第一代驱逐舰,$LINK<升级=GCON_Upgrade>为$LINK<阿托斯级驱逐舰=PRTO_Aetos>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制范围=GCON_ZOC>;$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Sea_Balcan> to learn more about the generational evolution of Greek destroyers in AoI.
+^点击$LINK<此处=GCON_Sea_Balcan>了解希腊驱逐舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值：}３(More...)
 
 #DESC_PRTO_Niki
-^The Niki class of destroyers were ordered by the Royal Hellenic Navy before World War I when the Greek government embarked on a naval buildup after losing the Greco-Turkish War of 1897. These four ships were ordered from Germany in 1905 and was built in the Vulcan shipyard at Stettin. During World War I, these ships were seized by the French Navy when Greece did not enter the war on the side of the allies, and were returned to the Hellenic Royal Navy in 1917 when Greece declared war.
+^尼基级驱逐舰由希腊皇家海军在第一次世界大战前订购,当时希腊政府在１８９７年希土战争失利后开始进行海军建设。这四艘舰于１９０５年从德国订购,由斯德丁的伏尔甘船厂建造。在第一次世界大战期间,这些舰艇在希腊未加入协约国一方作战时被法国海军扣押,直至１９１７年希腊宣战后才交还希腊皇家海军。
 ^
-^The class consisted of four destroyers: Niki, Aspis, Doxa and Velos.
+^该级共四艘驱逐舰:尼基号、阿斯皮斯号、多克萨号及韦洛斯号。
 ^
-^{General Characteristics}:
+{基本参数：}
 ^
-^Displacement: 350 tonnes 
-^Length: 67 m 
-^Beam: 6.1 m 
-^Draught: 2.7 m 
-^Speed: 30 knots 
-^Armament: Gun 2 X FR 3in 7.6cm 12pdr Hotchkiss Single & Gun 4 X FR 57mm 6pdr 40cal Hotchkiss QF Single & Torpedo 2 X FR 18in 45cm 
-^Armour: 2-7.6cm/2-5.7cm/2-45.7cm tt
+^排水量:３５０吨 
+^全长:６７米 
+^型宽:６.１米 
+^吃水:２.７米 
+^航速:３０节 
+^武器:炮 ２ 门 法国 ３英寸 ７.６厘米 １２磅 哈奇开斯 单装 & 炮 ４ 门 法国 ５７毫米 ６磅 ４０倍径 哈奇开斯 QF 单装 & 鱼雷 ２ 具 法国 １８英寸 ４５厘米 
+^装甲:２-７.６cm/２-５.７cm/２-４５.７cm 鱼雷
 
 
 #PRTO_Aetos
-^The Aetos is a second generation Greek destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Improved Type 1906 class destroyer=PRTO_V_Greek>.
+^阿托斯级是希腊第二代驱逐舰，$LINK<升级=GCON_Upgrade>为$LINK<改进型１９０６型级驱逐舰=PRTO_V_Greek>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制范围=GCON_ZOC>;$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Sea_Balcan> to learn more about the generational evolution of Greek destroyers in AoI.
+^点击$LINK<此处=GCON_Sea_Balcan>了解希腊驱逐舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值：}３(More...)
 
 #DESC_PRTO_Aetos
-^The Wild Beast class, or Aetos class, of destroyers were bought by the Royal Hellenic Navy before World War I when the Greek government expanded its navy after losing the Greco-Turkish War of 1897 and in anticipation of the Balkan Wars. These four ships had originally been ordered by Argentina from the English shipyards Cammell Laird in Liverpool. They were bought by Greece just as they were about to sail for Argentina. During World War I, these ships were seized by the French Navy when Greece did not enter the war on the side of the allies, but were returned to the Hellenic Royal Navy in 1917 when Greece declared war.
+^野兽级（亦称阿托斯级）驱逐舰是希腊皇家海军在第一次世界大战前购入的，当时希腊政府在１８９７年希土战争失利后开始扩建海军，并为即将到来的巴尔干战争做准备。这四艘舰最初由阿根廷向英国利物浦的坎梅尔·莱尔德船厂订购，在它们即将启航驶往阿根廷时被希腊购入。在第一次世界大战期间，由于希腊未加入协约国一方参战，这些舰艇被法国海军扣押，直至１９１７年希腊宣战后方交还希腊皇家海军。
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Displacement: 1,050 tons (standard) 1,300t (full load)
-^Length: 89.4 m 
-^Beam: 8.45 m (17ft 9in) 
-^Draught: 2.59 m (8ft 6in) 
-^Speed: 32 knots 
-^Armament: 1912 as built
-^3 x 4 inch guns (3x1)
-^4 x 21 inch torpedo tubes (4x1)
+^排水量：１，０５０吨（标准） １，３００吨（满载）
+^全长：８９.４米 
+^型宽：８.４５米（１７英尺９英寸） 
+^吃水：２.５９米（８英尺６英寸） 
+^航速：３２节 
+^武器：１９１２年建造时
+^３门 ４英寸炮（３×１）
+^４具 ２１英寸鱼雷发射管（４×１）
 
 
 
 #PRTO_V_Greek
-^The Niki is a third and final generation Greek destroyer.
+^尼基号是第三代也是最后一代希腊驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制范围=GCON_ZOC>;$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Sea_Balcan> to learn more about the generational evolution of Greek destroyers in AoI.
+^点击$LINK<此处=GCON_Sea_Balcan>了解希腊驱逐舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值：}４(More...)
 
 #DESC_PRTO_V_Greek
-^The Type 1906-class continued improvements in German destroyer design. They were armed with two 24-pdr guns, 2 machine guns, and three 18-inch (45.7cm) torpedo tubes. The ships were commissioned in 1907-1908. These ships were nearly identical to the Type 1902-class.
+^１９０６型级沿袭了德国驱逐舰设计的改进路线。其装备有两门２４磅炮、２挺机枪以及三具１８英寸（４５.７厘米）鱼雷发射管。这些舰艇于１９０７至１９０８年间服役，与１９０２型级几乎完全相同。
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Laid down:1906 
-^Launched: 1906 
-^Commissioned: 1907
-^Displacement: 684-875 tons
-^Length: 231 feet, 4 inches (70.5m) 
-^Beam: 25 feet, 7 inches (7.8 m) 
-^Draft: 9 feet, 10 inches (3m)
-^Complement: 80-84
-^Armament: 1-3x 3.46-inch (8.8cm) L/35; 1-3x17.7-inch (45cm) torpedo tubes
-^Propulsion: Engines/turbines: 2; 10,600-19,130 shp
-^Speed:  29.9 to 33.9 knots (55-63 km/h)
-^Range: 895-1,250 miles at 17 knots (1,400-2,000 km at 31.5km/h)
+^铺设：１９０６年 
+^下水：１９０６年 
+^服役：１９０７年
+^排水量：６８４—８７５吨
+^全长：２３１英尺 ４英寸（７０.５米） 
+^型宽：２５英尺 ７英寸（７.８米） 
+^吃水：９英尺 １０英寸（３米）
+^编制：８０—８４人
+^武器：１—３门 ３.４６英寸（８.８厘米）Ｌ／３５炮;１—３具 １７.７英寸（４５厘米）鱼雷发射管
+^动力：发动机／涡轮机：２台；１０，６００—１９，１３０轴马力
+^航速：２９.９至３３.９节（５５—６３千米／小时）
+^航程：８９５—１，２５０英里／１７节（１，４００—２，０００千米／３１.５千米每小时）
 
 
 
 #PRTO_Mississippi_Immobile
-^This is a pre-placed and immobile $LINK<"King"=GCON_King> unit for the Balkans, and it $LINK<upgrades=GCON_Upgrade> to the
-$LINK<Mississippi-class=PRTO_Mississippi> battleship.
+^这是巴尔干预设且不可移动的$LINK<“国王”=GCON_King>单位，其$LINK<升级=GCON_Upgrade>为
+$LINK<密西西比级=PRTO_Mississippi>战列舰。
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^Click $LINK<here=GCON_Sea_Balcan> to learn more about the generational evolution of Greek battleships in AoI.
+^点击$LINK<此处=GCON_Sea_Balcan>了解希腊战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 1
+{常规生命值：}１
 
 
 #PRTO_Mississippi
-^The Mississippi-class is a Balkan Nations battleship unit, and cannot be upgraded.
+^密西西比级是巴尔干国家战列舰单位，无法升级。
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^{Total Hit Points @ Regular:} 5
+{常规生命值：}５
 ^
-^Click $LINK<here=GCON_Sea_Balcan> to learn more about the generational evolution of Greek battleships in AoI.
+^点击$LINK<此处=GCON_Sea_Balcan>了解希腊战列舰在帝国时代(AoI)中的世代演变。
 ^
-^This ship was originally built in the US and then sold to Greece in 1914 along with her sister ship USS Idaho. The ships were renamed Kilkis and Lemnos in Greek service. (More...)
+^此舰最初在美国建造，后于１９１４年与其同级舰爱达荷号一同售予希腊。这两艘舰在希腊海军中分别更名为基尔基斯号与利姆诺斯号。(More...)
 
 #DESC_PRTO_Mississippi
-^{General Characteristics}:
+{基本参数}：
 ^
-^Laid down: 12 May 1904 
-^Launched: 30 Sept 1905 
-^Completed: Feb 1908
-^Displacement: 13,000 tons
-^Length: 382ft (116m) 
-^Beam: 77ft (23m) 
-^Draft: 24.7ft (8m)
-^Machinery: Reciprocating engines, 8 boilers, 2 shafts, 10,000 shp,
-^Speed: 17 knots (31km/h)
-^Complement: 900
-^Armament: 4 12" (305mm), 8 8" (203mm), 8 7" (178mm), 12 3" (76mm) guns; 2 21" (533mm) torpedo tubes.
-^Armor: 9in (23cm) belt amidships, 4in (10.2cm) ends, 12in (30,5cm) turrets, 3in (7.6cm) deck, 9in (23cm) CT
-^Crew: 802
+^铺设：１９０４年５月１２日 
+^下水：１９０５年９月３０日 
+^建成：１９０８年２月
+^排水量：１３，０００吨
+^全长：３８２英尺（１１６米） 
+^型宽：７７英尺（２３米） 
+^吃水：２４.７英尺（８米）
+^动力：往复式蒸汽机，８台锅炉，２轴，１０，０００轴马力，
+^航速：１７节（３１千米／小时）
+^编制：９００人
+^武器：４门 １２英寸（３０５毫米）炮，８门 ８英寸（２０３毫米）炮，８门 ７英寸（１７８毫米）炮，１２门 ３英寸（７６毫米）炮；２具 ２１英寸（５３３毫米）鱼雷发射管。
+^装甲：舷侧９英寸（２３厘米）中部，舷侧４英寸（１０.２厘米）首尾，炮塔１２英寸（３０.５厘米），甲板３英寸（７.６厘米），司令塔９英寸（２３厘米）
+^乘员：８０２人
 
 
 #PRTO_Pisa
-^The Pisa-class is an Italian Cruiser design in use by the Balkan Nations, and does not upgrade.
+^比萨级是巴尔干国家使用的意大利巡洋舰设计，无法升级。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Sea_Balcan> to learn more about the generational evolution of Greek cruisers in AoI.
+^点击$LINK<此处=GCON_Sea_Balcan>了解希腊巡洋舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值：}４(More...)
 
 #DESC_PRTO_Pisa
-^These large and fast ships were heavily armed for their size. Indeed, the Royal Italian Navy originally classified them as second class battleships and in some ways they were similar in concept to the British Invincible Class Battle cruisers. At the beginning of the 20th century, Greece decided to reinforce its fleet, whose ships were fast becoming obsolete due to the fast-moving naval arms race of the era. The authorities procured four destroyers (then a relatively new type of ship), but the most important addition was Averof. The vessel, belonging to the Pisa class, like her Italian sisters Amalfi and Pisa [1], was being built at Orlando Shipyards at Livorno in Italy. When the Italian government cancelled the third ship of the class due to budgetary concerns, the Greek government immediately stepped in and acquired the ship with a 1/3 down payment (ca. 300,000 gold pound sterling), paid with the help of a wealthy Greek benefactor, George Averoff, whose name she consequently received. The ship was fitted with an extraordinary combination of French engines, British artillery and German instrumentation.
+^这些大型且快速的舰艇在同尺寸舰船中火力强劲。事实上，意大利皇家海军最初将其归类为二级战列舰，在某些方面其设计理念与英国无敌级战列巡洋舰相近。２０世纪初，希腊决定加强其舰队——当时的舰艇正因该时代快速推进的海军军备竞赛而迅速过时。当局采购了四艘驱逐舰（彼时仍属较新舰种），但最重要的补充则是阿韦罗夫号。该舰属于比萨级，与意大利同级姊妹舰阿马尔菲号和比萨号[１]一样，在意大利利沃诺的奥兰多船厂建造。当意大利政府因预算原因取消该级第三艘舰的建造时，希腊政府立即介入，以三分之一的预付款（约３０万英镑）购入此舰，款项由希腊富商乔治·阿韦罗夫协助支付，该舰因而以其名命名。该舰装配了极其独特的组合——法国发动机、英国火炮、德国仪器。
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Built: Orlando At Livorno 
-^Laid Down:  1905 Jul 01
-^Displacement: 10,200 tons
-^Length Overall: 459ft 4in (140m) 
-^Beam: 69ft (21m) 
-^Draft: 24ft (7.3m)
-^Main Engines Horsepower:  20,200 ihp, 2 shafts.
-^Max Speed: 23.3 knots (43 km/h)
-^Bunkerage: 1,570 tons
-^Range: 6,270 miles (11.600 km)
-^Complement:  684
-^Cruising Endurance: 23 days at 10 knots
-^Armor:  8 In (20cm) Belt | 1.75 (4,5cm) In Deck | 6.5 in (16,5cm) Barbette | 8 in Turret | 7 in (18cm) Conning Tower
+^建造：奥兰多船厂（利沃诺） 
+^铺设：１９０５年７月１日
+^排水量：１０，２００吨
+^全长：４５９英尺 ４英寸（１４０米） 
+^型宽：６９英尺（２１米） 
+^吃水：２４英尺（７.３米）
+^主机马力：２０，２００指示马力，２轴。
+^最高航速：２３.３节（４３千米／小时）
+^载煤量：１，５７０吨
+^航程：６，２７０英里（１１，６００千米）
+^编制：６８４人
+^续航：１０节航速下可续航２３天
+^装甲：舷侧８英寸（２０厘米）｜甲板１.７５英寸（４.５厘米）｜炮座６.５英寸（１６.５厘米）｜炮塔８英寸｜司令塔７英寸（１８厘米）
 
 
 
 
-; _______________________________________________ BRAZILIAN NAVAL UNITS ________________________________________
+; _______________________________________________ 巴西海军单位 ________________________________________
 
 
 #PRTO_Gunboat_Brazil
-^This is a first generation coastal gunboat for Brazil. It $LINK<disappears=GCON_Obsolete> from the build queue once the $LINK<Marshal Deodoro Class battleship=PRTO_Deodoro> is available.
+^这是巴西的第一代海岸炮舰。一旦可建造$LINK<马夏尔·德奥多罗级战列舰=PRTO_Deodoro>，它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None  
+{加成：}无  
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{注意！}该单位将于海洋地块中$LINK<沉没=GCON_Sink>！
 ^
-^Click $LINK<here=GCON_Sea_Brazil> to learn more about sea units for the Brazilian position in AoI. 
+^点击$LINK<此处=GCON_Sea_Brazil>了解巴西在帝国时代(AoI)的海军单位。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值：}２(More...)
 
 #DESC_PRTO_Gunboat_Brazil
-^In the later 19th century and early 20th century, "gunboat" was the common name for smaller armed vessels, often
-called "patrol gunboats". In the US Navy, these boats had the hull classification symbol "PG"; they usually displaced
-under 2,000 tons, were about 200 ft long, and had a draft of 10-15 feet (sometimes much less), and mounted several guns
-of caliber up to 5-6 inches. An important characteristic of these was the ability to operate in rivers, enabling them
-to reach inland targets in a way not otherwise possible before the development of aircraft. In this period, gunboats
-were used by the naval powers for police actions in colonies or weaker countries, for example in China. It is this
-category of gunboat that inspired the term "gunboat diplomacy". With the addition of torpedoes they became torpedo
-gunboats.
+^在１９世纪末至２０世纪初，“炮舰”一词常用于指代较小的武装舰艇，也常
+被称作“巡逻炮舰”。在美国海军中，这类舰艇的船体分类符号为“PG”；其排水量一般
+在２，０００吨以下，全长约２００英尺，吃水１０—１５英尺（有时更浅），配备若干门
+口径最大可达５—６英寸的舰炮。这类舰艇的一个重要特征是能够在内河航行，从而
+能在飞机出现之前抵达内陆目标——这在飞机出现之前是其他方式难以实现的。在这一时期，炮舰
+被列强海军用于在殖民地或弱小国家的警察行动，例如在中国。正是这类
+炮舰催生了“炮舰外交”一词。在加装鱼雷后，它们演变为鱼雷
+炮舰。
 
 
 #PRTO_TB_Brazil
-^Some are pre-placed; they can be built and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Para-class destroyer=PRTO_Para>.
+^部分单位为预设；它们可以建造，且$LINK<升级=GCON_Upgrade>为$LINK<帕拉级驱逐舰=PRTO_Para>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>
+{加成：}$LINK<控制范围=GCON_ZOC>
 ^
-^Click $LINK<here=GCON_Sea_Brazil> to learn more about Brazilian sea units in AoI.
+^点击$LINK<此处=GCON_Sea_Brazil>了解巴西在帝国时代(AoI)的海军单位。
 ^
-^{Total Hit Points @ Regular:} 2
+{常规生命值：}２
 
 
 #PRTO_Para
-^The Para-class is a Brazilian light cruiser design, and it does not upgrade.
+^帕拉级是巴西轻巡洋舰设计，无法升级。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制范围=GCON_ZOC>;$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Sea_Brazil> to learn more about Brazilian sea units in AoI.
+^点击$LINK<此处=GCON_Sea_Brazil>了解巴西在帝国时代(AoI)的海军单位。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值：}３(More...)
 
 #DESC_PRTO_Para
-^According to Conway's, this class closely resembled the British [River class] destroyers. They were ordered as part of the 1907 Naval Programme which was designed to improve and modernize the Brazilian Navy.
+^据《康威年鉴》记载，该级与英国[河级]驱逐舰非常相似。它们是作为１９０７年海军计划的一部分被订购的，旨在改进和现代化巴西海军。
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Built by: Yarrow, England
-^Displacement: 560 tons
-^Length: 240 feet
-^Speed: 27 knots
-^Complement: 130
-^Armament: 2 x 4", 2 x 3 pdr, 2 x 18" TT
+^建造方：亚罗公司（英国）
+^排水量：５６０吨
+^全长：２４０英尺
+^航速：２７节
+^编制：１３０人
+^武器：２门 ４英寸炮，２门 ３磅炮，２具 １８英寸鱼雷发射管
 
 
 #PRTO_Bahia
-^The Bahia-class is a Brazilian light cruiser design, and it does not upgrade.
+^巴伊亚级是巴西轻巡洋舰设计，无法升级。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR>
+{加成：}$LINK<快速护航／袭击商船=GCON_FE_CR>
 ^
-^Click $LINK<here=GCON_Sea_Brazil> to learn more about Brazilian sea units in AoI.
+^点击$LINK<此处=GCON_Sea_Brazil>了解巴西在帝国时代(AoI)的海军单位。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值：}４(More...)
 
 #DESC_PRTO_Bahia
-^Design based on the British scout cruiser Adventure. Bahia made 27,016 kn on trials, Rio Grande do Sul 27,41. When completed they were the world's fastest light cruisers. Both were part of the Brazilian Squadron that operated off the NW African coast in 1917-18. Re-engined and reboilered respectively in 1925 and 1926, their speed was increased to 28 kn. Both saw extensive WWII service. 
+^本设计基于英国侦察巡洋舰探险号。巴伊亚号试航时跑出２７，０１６节，南里奥格兰德号则为２７.４１节。建成时它们是世界上速度最快的轻巡洋舰。两舰均为巴西分舰队成员，于１９１７—１９１８年间在西北非海岸活动。分别于１９２５年和１９２６年更换发动机与锅炉后，航速提升至２８节。两舰在二战期间均经历了大量服役。
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Displacement: 3100 BRT 
-^Length 122.5 m oa 
-^Complement 350 men 
-^Armament 10 4.7" guns
-^6 47mm
-^2 18" torpedo tubes 
-^Max speed 26.5 knots 
-^Engines 3-shaft Parsons geared turbines, Yarrow boilers Power 18,000 SHP 
+^排水量：３１００ 总吨 
+^全长：１２２.５米（全长） 
+^编制：３５０人 
+^武器：１０门 ４.７英寸炮
+^６门 ４７毫米炮
+^２具 １８英寸鱼雷发射管 
+^最高航速：２６.５节 
+^动力：三轴帕森斯减速齿轮蒸汽轮机，亚罗式锅炉，功率１８，０００轴马力 
 
 
 
 #PRTO_Sao_Paulo
-^The Sao Paulo-class is a Brazilian battleship design, and it does not upgrade.
+^圣保罗级是巴西战列舰设计，无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS> 
+{加成：}$LINK<海军炮火支援=GCON_NGFS> 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值：}５(More...)
 
 #DESC_PRTO_Sao_Paulo
-^The Sao Paulo was a key element in Brazil's effort to achieve South American naval supremacy. The Sao Paulo Battleship was named after the Brazilian State and the City of Sao Paulo. The Sao Paulo was the second of the Minas Gerais Class. 
+^圣保罗号是巴西追求南美海上霸权的关键一环。圣保罗号战列舰以巴西的圣保罗州及圣保罗市命名。圣保罗号为米纳斯吉拉斯级二号舰。
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Built by: Vickers, Barrow, England
-^Laid down: April 30, 1907 
-^Launched: April 19, 1909 
-^Completed: July 1910
-^Displacement: 19,821 tons normal; 21,500 tons full load
-^Length: 543ft (165,5m) 
-^Beam: 83ft (25,3m) 
-^Draft: 28ft (8,5m)
-^Machinery: Reciprocating engines, 18 boilers, 2 shafts, 23.500 hp, 21 knots
-^Complement: 900
-^Armament: 6 dual 12" (305mm)/45, 22 single 4.7 (120mm)/50, 8 3 pound
-^Armor: 4-9 inch (10-23cm) belt, 12 inch (30,5cm) turrets, 12 inch CT
+^建造方：维克斯公司（巴罗，英国）
+^铺设：１９０７年４月３０日 
+^下水：１９０９年４月１９日 
+^建成：１９１０年７月
+^排水量：１９，８２１吨（标准）；２１，５００吨（满载）
+^全长：５４３英尺（１６５.５米） 
+^型宽：８３英尺（２５.３米） 
+^吃水：２８英尺（８.５米）
+^动力：往复式蒸汽机，１８台锅炉，２轴，２３，５００马力，２１节
+^编制：９００人
+^武器：６座双联 １２英寸（３０５毫米）／４５倍径炮，２２门单装 ４.７英寸（１２０毫米）／５０倍径炮，８门 ３磅炮
+^装甲：舷侧４—９英寸（１０—２３厘米），炮塔１２英寸（３０.５厘米），司令塔１２英寸
 ^
-^Minas Gerais Class Ships - BNS Minas Gerais, BNS Sao Paulo
+^米纳斯吉拉斯级舰艇：巴海军米纳斯吉拉斯号、巴海军圣保罗号
 
 
 #PRTO_Deodoro
-^The Marshal Deodoro-class is a Brazilian coastal battleship, and it does not upgrade. It $LINK<disappears=GCON_Obsolete> from the build queue once the $LINK<Sao Paulo-class battleships=PRTO_Sao_Paulo> are able to be built. 
+^马夏尔·德奥多罗级是巴西海岸战列舰，无法升级。一旦可建造$LINK<圣保罗级战列舰=PRTO_Sao_Paulo>，它将从建造队列中$LINK<消失=GCON_Obsolete>。 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in Ocean tiles!
+{注意！}该单位将于海洋地块中$LINK<沉没=GCON_Sink>！
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^{Total Hit Points @ Regular:} 3
+{常规生命值：}３
 
 
 
-;   ____________________________________________ BRITISH NAVAL UNITS_______________________________________________
+;   ____________________________________________ 英国海军单位_______________________________________________
 
 
 
 #PRTO_RS
-^The Royal Sovereign-class is the British Empire's first generation pre-Dreadnought battleship. It cannot be built but
-is pre-placed in this scenario. It cannot be upgraded, but it $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Majestic-class Battleships=PRTO_Majestic>.
+^皇家主权级是大英帝国的第一代前无畏战列舰。它无法建造，但
+在本剧本中为预设。它无法升级，但当你可以建造$LINK<宏伟级战列舰=PRTO_Majestic>时，它将从你的建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^Click $LINK<here=GCON_BB_British> to learn more about the generational evolution of Royal Navy battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_British>了解皇家海军战列舰在帝国时代(AoI)中的世代演变。(More...)
 ^
-^{Total Hit Points @ Regular:} 4
+{常规生命值：}４
 
 #DESC_PRTO_RS
-^HMS Royal Sovereign, launched in 1891, was the name ship of her class of eight 15,000-ton pre-Dreadnought battleships built under the 1889 Naval Defence Act. When new, this class set a new standard for battleship design, and the basic format remained largely unchanged until the $LINK<HMS Dreadnought=PRTO_Dreadnought> was built. When the 14,150-ton Royal Sovereign was completed in 1892, she was the largest warship in the world. Her design dispelled the notion that guns and torpedoes were more effective in defence than attack and confirmed the pivotal role of the battleship. Royal Sovereign was the fifth British warship to carry the name. The first Royal Sovereign was a 100 gun ship of the line commissioned in 1637.
+^皇家主权号于１８９１年下水,是依据１８８９年《海军防御法》建造的同级８艘１５,０００吨前无畏战列舰的首舰。该级作为新型号,为战列舰设计树立了全新标杆,基本布局一直沿用到$LINK<无畏号=PRTO_Dreadnought>建造后才基本未变。１４,１５０吨的皇家主权号于１８９２年建成时,是当时世界上最大的军舰。她的设计摒弃了火炮与鱼雷防御优于进攻的旧观念,确立了战列舰的核心地位。皇家主权号是第五艘使用此舰名的英国军舰,首艘皇家主权号是于１６３７年服役的搭载１００门炮的战列舰。
 ^
-^{General Characteristics}:
+{基本参数:}
 ^
-^Built: Portsmouth Dockyard
-^Laid down: September 1889 
-^Completed May 1892
-^Complement: 670
-^Length: 410 feet, 6 inches (125.1m) overall 
-^Beam: 75 feet (22.9m) 
-^Draft: 28 feet (8.5m) 
-^Displacement: 14,262 loaded, 14,860 tons deep
-^Propulsion: 2 shaft Vertical Triple Expansion, 9,000 ihp, 16kts
-^Armour: 14-18 inches (35.5-45.5cm) belt, 11-17 inches (28-43cm) barbettes, 2.5-33 inches (64-76mm) on decks.
-^Armament: 4 x 13.50-inch (34cm) .30-cal BL (2 x 2), 10 x 6-inch (15cm) .40 cal QF (12 x 1), 16 x 6-pounder QF (16 x
-1), 12 x 3-pounder (12 x 1),  7 x 18-inch (46cm) Torpedo Tubes
+^建造:朴茨茅斯船厂
+^铺设龙骨:１８８９年９月 
+^建成:１８９２年５月
+^乘员:６７０
+^全长:４１０英尺 ６英寸（１２５.１米） 总长 
+^型宽:７５英尺（２２.９米） 
+^吃水:２８英尺（８.５米） 
+^排水量:１４,２６２吨 正常,１４,８６０吨 满载
+^动力:２轴 立式三胀式蒸汽机,９,０００指示马力,１６节
+^装甲:１４－１８英寸（３５.５－４５.５厘米） 舷带,１１－１７英寸（２８－４３厘米） 炮座,２.５－３３英寸（６４－７６毫米） 甲板
+^武器:４门 １３.５０英寸（３４厘米） .３０倍径 后装炮（２座双联）,１０门 ６英寸（１５厘米） .４０倍径 速射炮（１２座单装）,１６门 ６磅 速射炮（１６座
+单装）,１２门 ３磅 速射炮（１２座单装）, ７具 １８英寸（４６厘米） 鱼雷发射管
 ^
-^Royal Sovereign-Class Ships: HMS Emperor of India, HMS Ramillies, HMS Repulse, HMS Resolution, HMS Revenge, HMS Royal
-Oak. Half-sister: HMS Hood
+^皇家主权级 舰艇:印度皇帝号、拉米利号、反击号、决心号、复仇号、皇家
+橡树号. 半姊妹舰:胡德号
 
 
 #PRTO_Majestic
-^HMS Majestic was the lead ship of a class of second generation pre-Dreadnought battleships for the Royal Navy, and it
-cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Canopus-class battleships=PRTO_Canopus>.
+^宏伟号是英国皇家海军第二代前无畏战列舰的首舰,且不
+可升级。当你能建造$LINK<卡诺珀斯级战列舰=PRTO_Canopus>时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成:}无 
 ^
-^Click $LINK<here=GCON_BB_British> to learn more about the generational evolution of Royal Navy battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_British>了解英国皇家海军战列舰在帝国时代(AoI)中的世代演变。(More...)
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+{常规生命值 @ 普通:}６ (More...)
 
 #DESC_PRTO_Majestic
-^{General Characteristics}:
+{基本参数:}
 ^
-^Built: Portsmouth Dockyard 
-^Commissioned: December 1895
-^Displacement: 14,900 tons
-^Speed: 16.5 knots (30.6 km/h)
-^Complement: 757
-^Armament: 4 x 12-inch (30cm) guns; 12 x 6-inch (15cm) guns; 16 x 12-pdr guns; 12 x 3-pdr guns; 5 torpedo tubes
+^建造:朴茨茅斯船厂 
+^服役:１８９５年１２月
+^排水量:１４,９００吨
+^航速:１６.５节（３０.６公里/小时）
+^乘员:７５７
+^武器:４门 １２英寸（３０厘米） 炮;１２门 ６英寸（１５厘米） 炮;１６门 １２磅 炮;１２门 ３磅 炮;５具 鱼雷发射管
 ^
-^Majestic Class Ships: HMS Caesar, HMS Hannibal, HMS Illustrious, HMS Jupiter, HMS Magnificent, HMS Majestic, HMS
-Mars, HMS Prince George, HMS Victorious
+^宏伟级 舰艇:凯撒号、汉尼拔号、光辉号、朱庇特号、壮丽号、宏伟号、火
+星号、乔治亲王号、胜利号
 
 
 #PRTO_Canopus
-^The Canopus-class is the third generation pre-Dreadnought battleship for the British Empire, and it cannot be
-upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Duncan-class battleships=PRTO_Duncan>.
+^卡诺珀斯级是不列颠帝国第三代前无畏战列舰,且不可
+升级。当你能建造$LINK<邓肯级战列舰=PRTO_Duncan>时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成:}无 
 ^
-^Click $LINK<here=GCON_BB_British> to learn more about the generational evolution of Royal Navy battleships in AoI. 
+^点击$LINK<此处=GCON_BB_British>了解英国皇家海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 5
+{常规生命值 @ 普通:}５
 ^
-^She was named after Canopus, the second brightest star in the sky after the Sun. (More...)
+^该舰以卡诺珀斯命名,卡诺珀斯是天空中仅次于太阳的第二亮星。(More...)
 
 #DESC_PRTO_Canopus
-^{General Characteristics}:
+{基本参数:}
 ^
-^Built: Portsmouth Dockyard
-^Laid down: 4 January 1897 
-^Launched: 21 June 1898 
-^Completed: December 1899
-^Displacement: 12,950 tons
-^Length: 431 ft (131.4m) 
-^Beam: 74 ft (22.5m) 
-^Draught: 26 ft  (7.9m)
-^Propulsion: 2 shafts, water tube boilers, vertical triple expansion steam engines, 15,400ihp
-^Speed: 18 kts (33.3 km/h)
-^Complement: 750
-^Armament: four 12-inch (31cm) and twelve six-inch (15cm) guns, 10-3 inch (76mm) guns, 4 18-inch (46cm) torpedo tubes
+^建造:朴茨茅斯船厂
+^铺设龙骨:１８９７年１月４日 
+^下水:１８９８年６月２１日 
+^建成:１８９９年１２月
+^排水量:１２,９５０吨
+^全长:４３１英尺（１３１.４米） 
+^型宽:７４英尺（２２.５米） 
+^吃水:２６英尺（７.９米）
+^动力:２轴,水管锅炉,立式三胀式蒸汽机,１５,４００指示马力
+^航速:１８节（３３.３公里/小时）
+^乘员:７５０
+^武器:４门 １２英寸（３１厘米） 与 １２门 ６英寸（１５厘米） 炮,１０门 ３英寸（７６毫米） 炮,４具 １８英寸（４６厘米） 鱼雷发射管
 ^
-^Canopus Class Ships: HMS Albion, HMS Canopus, HMS Glory, HMS Goliath, HMS Ocean, HMS Vengeance
+^卡诺珀斯级 舰艇:阿尔比恩号、卡诺珀斯号、荣光号、歌利亚号、海洋号、复仇号
 
 
 #PRTO_Duncan
-^The Duncan-class is the fourth generation pre-Dreadnought battleship for the British, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<King Edward VII-class battleships=PRTO_KEVII>.
+^邓肯级是英国第四代前无畏战列舰,且不可升级。当你能建造$LINK<爱德华七世级战列舰=PRTO_KEVII>时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成:}无 
 ^
-^Click $LINK<here=GCON_BB_British> to learn more about the generational evolution of Royal Navy battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_British>了解英国皇家海军战列舰在帝国时代(AoI)中的世代演变。(More...)
 ^
-^{Total Hit Points @ Regular:} 6
+{常规生命值 @ 普通:}６
 
 #DESC_PRTO_Duncan
-^These vessels were designed to be fast battleships in response to new warship designs of the Russian and French Navies. They had a higher speed, but the same armament, and a smaller displacement compared to their similar predecessor, the Majestic-class. To compensate for this, the Duncans had far less armour, which could potentially be deadly in an engagement. The ships of the class were named after famous Admirals of the Royal Navy, the lead ship being named after Adam Duncan, 1st Viscount Duncan of Camperdown.
+^这些舰艇是为应对俄国与法国海军新式军舰设计而打造的高速战列舰。相比类似的先驱宏伟级,它们航速更高,武器相同,排水量更小。为弥补这一点,邓肯级装甲大幅缩减,这在战斗中可能带来致命危险。该级舰艇以英国皇家海军的著名海军上将命名,首舰以第一代邓肯卡姆珀当子爵亚当·邓肯命名。
 ^
-^{General Characteristics}:
+{基本参数:}
 ^
-^Displacement: 14,000 tons
-^Length: 432 ft (131.7m) 
-^Beam: 75 ft (22.85m) 
-^Draught: 25 ft (7.62m)
-^Armament: 4 x 12-inch (31cm) guns, 12 6-inch (15cm) QF guns, 12 x 3-inch (76mm) guns, 4 x 18-inch (46cm) torpedo
-tubes (Some sources state 12 pdr-QF instead of the 3-inch and add 6 x 3-pdr QF.)
-^Complement: 720
-^Speed: 19 knots (35.2 km/h)
-^Propulsion: Water tube boilers, 2 x vertical triple expansion, 18,000 hp, 2 shafts
+^排水量:１４,０００吨
+^全长:４３２英尺（１３１.７米） 
+^型宽:７５英尺（２２.８５米） 
+^吃水:２５英尺（７.６２米）
+^武器:４门 １２英寸（３１厘米） 炮,１２门 ６英寸（１５厘米） 速射炮,１２门 ３英寸（７６毫米） 炮,４具 １８英寸（４６厘米） 鱼雷发射
+管（部分资料记述为 １２磅 速射炮 而非 ３英寸 炮,并加装 ６门 ３磅 速射炮。）
+^乘员:７２０
+^航速:１９节（３５.２公里/小时）
+^动力:水管锅炉,２台 立式三胀式蒸汽机,１８,０００马力,２轴
 ^
-^Ship names: HMS Duncan, HMS Albemarle, HMS Cornwallis, HMS Exmouth, HMS Montagu, HMS Russell
+^舰艇名:邓肯号、阿尔比马尔号、康沃利斯号、埃克斯茅斯号、蒙塔古号、罗素号
 
 
 #PRTO_KEVII
-^King Edward VII-class is the British Empire's final generation of the pre-Dreadnought battleships. It cannot be
-upgraded and it $LINK<disappears=GCON_Obsolete> from your build queue once you discover $LINK<Dreadnoughts I=TECH_Dreadnoughts_I>.
+^爱德华七世级是不列颠帝国前无畏战列舰的末代型号。它不可
+升级,一旦你发现$LINK<无畏舰 I=TECH_Dreadnoughts_I>,它就从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成:}无 
 ^
-^Click $LINK<here=GCON_BB_British> to learn more about the generational evolution of Royal Navy battleships in AoI.
+^点击$LINK<此处=GCON_BB_British>了解英国皇家海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 6
+{常规生命值 @ 普通:}６
 ^
-^HMS King Edward VII was named after King Edward VII, Queen Victoria's eldest son and successor to the British throne. (More...)
+^爱德华七世号以维多利亚女王的长子及王位继承人爱德华七世命名。(More...)
 
 #DESC_PRTO_KEVII
-^{General Characteristics}:
+{基本参数:}
 ^
-^Ordered: 1903 
-^Launched: 23 July 1903 at Devonport Dockyard
-^Displacement: normal 16,350 tons, full draft 17,500 tons
-^Length: 453 feet 6 inches (138m) 
-^Beam: 78 feet (23.7m) 
-^Draught: 26 feet 9 inches (8.2m)
-^Propulsion: Coal fired (with oil sprayers) water tube boilers, Two 4-cylinder vertical compound expansion stream
-engines, 2 screws, 18,000 hp
-^Speed: 18 knots  (33.3 km/h)
-^Complement: 777
-^Armament: four 12-inch (30.5cm) guns (2 main turrets), four 9.2-inch (23.4cm) guns (4 secondary turrets), ten 6-inch
-(15cm) guns, five 18-inch (46cm) torpedo tubes (4 broadside, one stern), fourteen 12-pounder guns, fourteen 3-pounder
-guns, two Maxim machine guns
-^Armour: belt amidships: 9 inches (23cm), barbettes: 12 inches (30.5cm), main turrets: 9 inches, secondary turrets:
-7-inches (18cm), deck: 2 inches (5cm).
+^订购:１９０３年 
+^下水:１９０３年７月２３日 于 德文波特船厂
+^排水量:正常 １６,３５０吨,满载 １７,５００吨
+^全长:４５３英尺 ６英寸（１３８米） 
+^型宽:７８英尺（２３.７米） 
+^吃水:２６英尺 ９英寸（８.２米）
+^动力:燃煤（带燃油喷射器） 水管锅炉,两台 ４缸 立式复合膨胀式蒸汽
+机,２螺旋桨,１８,０００马力
+^航速:１８节（３３.３公里/小时）
+^乘员:７７７
+^武器:４门 １２英寸（３０.５厘米） 炮（２座主炮塔）,４门 ９.２英寸（２３.４厘米） 炮（４座副炮塔）,１０门 ６英寸
+（１５厘米） 炮,５具 １８英寸（４６厘米） 鱼雷发射管（４舷侧,１艉部）,１４门 １２磅 炮,１４门 ３磅
+炮,２挺 马克沁机枪
+^装甲:舷带 中部:９英寸（２３厘米）,炮座:１２英寸（３０.５厘米）,主炮塔:９英寸,副炮塔:
+７英寸（１８厘米）,甲板:２英寸（５厘米）
 ^
-^King Edward VII Class Ships: HMS Commonwealth, HMS Hindustan, HMS Britannia, HMS Dominion, HMS New Zealand, HMS
-Africa,  HMS Hibernia, HMS King Edward VII
+^爱德华七世级 舰艇:联邦号、印度斯坦号、不列颠号、自治领号、新西兰号、非
+洲号、爱尔兰号、爱德华七世号
 
 
 #PRTO_Dreadnought_BB
-^The Dreadnought-class is the British Empire's first generation Dreadnought battleship, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you're able to build the $LINK<St. Vincent-class Dreadnoughts=PRTO_St_Vincent>.
+^无畏级是不列颠帝国第一代无畏战列舰,且不可升级。一旦你能建造$LINK<圣文森特级无畏舰=PRTO_St_Vincent>,它就从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>
+{加成:}$LINK<海军炮火支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>
 ^ 
-^{Total Hit Points @ Regular:} 7
+{常规生命值 @ 普通:}７
 ^
-^Click $LINK<here=GCON_BB_British> to learn more about the generational evolution of Royal Navy battleships in AoI.
+^点击$LINK<此处=GCON_BB_British>了解英国皇家海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^The sixth HMS Dreadnought of the British Royal Navy was the first battleship to have a uniform main battery, rather
-than having a secondary battery of similar sized guns. (More...)
+^英国皇家海军的第六艘无畏号是首艘主炮统一口径的战列舰,而非
+另设同口径的副炮。(More...)
 
 #DESC_PRTO_Dreadnought_BB
-^She was also the first large warship to be powered by steam turbines, making her the fastest warship of her size. So advanced was Dreadnought that her name became  a generic term for modern battleships, whilst the ships she made obsolete were known as "pre-dreadnoughts". Her introduction sparked off a major naval arms race as navies around the world rushed to match her, particularly the Germans, in the build up to the First World War.
+^她也是首艘以蒸汽轮机为动力的大型军舰,使她成为同级别中速度最快的战舰。无畏号如此先进,以至于她的名字成为现代战列舰的通称,而她所淘汰的舰艇则被称为前无畏舰。她的出现引发了大规模海军军备竞赛,各国海军争相效仿,尤其是德国,在第一次世界大战爆发前尤为激烈。
 ^
-^{General Characteristics}:
+{基本参数:}
 ^
-^Ordered: 1905
-^Laid down: October 2, 1905 
-^Launched on February 10, 1906
-^Commissioned December 1906
-^Displacement: 18,420 tons
-^Length: 527ft oa x 82ft x 26ft (160m x 25m x 8m )
-^Armour: Belt: 4-11 inches (10 to 28cm) midship, 2.5 inches (64mm) at ends, Deck: up to 3 inches (75mm), Turrets: 11
-inches (28cm), Barbettes: up to 11 inches (28cm), Conning tower: 11 inches (28cm)
-^Armament: Main: 10 x 12-inch (30.5cm) 45-cal (5×2) (one forward, two aft, two amidships), 27 x 12-pounder (4 inch/102mm),  5 x 18-inch (46cm) submerged torpedo tubes
-^Propulsion: Boilers: 18 Babcock & Wilcox 3 drum type Turbines: 4 Parsons geared steam turbines
-^Power: 22,500 shp (17 MW) Speed: 21 knots (39 km/h) Bunkerage: 900/2,900 tons coal, 1,120 tons oil
-^Range: 6,620 nautical miles (12,260 km) at 10 knots (19 km/h), 4,910 nautical miles (9,090 km) at 18.4 knots (34 km/h)
-^Complement: 695-773
+^订购:１９０５年
+^铺设龙骨:１９０５年１０月２日 
+^下水:１９０６年２月１０日
+^服役:１９０６年１２月
+^排水量:１８,４２０吨
+^全长:５２７英尺 总长 × ８２英尺 × ２６英尺（１６０米 × ２５米 × ８米）
+^装甲:舷带:４－１１英寸（１０－２８厘米） 中部,２.５英寸（６４毫米） 端部,甲板:最高 ３英寸（７５毫米）,炮塔:１１
+英寸（２８厘米）,炮座:最高 １１英寸（２８厘米）,指挥塔:１１英寸（２８厘米）
+^武器:主炮:１０门 １２英寸（３０.５厘米） ４５倍径（５×２）（一前,二后,二舷侧）,２７门 １２磅（４英寸/１０２毫米）,５具 １８英寸（４６厘米） 水下鱼雷发射管
+^动力:锅炉:１８座 巴布科克及威尔科克斯 三鼓式 汽轮机:４台 帕森斯 减速蒸汽轮机
+^功率:２２,５００轴马力（１７兆瓦） 航速:２１节（３９公里/小时） 煤舱:９００/２,９００吨 煤,１,１２０吨 燃油
+^航程:６,６２０海里（１２,２６０公里） １０节（１９公里/小时）,４,９１０海里（９,０９０公里） １８.４节（３４公里/小时）
+^乘员:６９５－７７３
 ^
-^Dreadnought-class ships: HMS Dreadnought was the single ship of this class.
+^无畏级 舰艇:无畏号是该级唯一的一艘舰艇。
 
 
 #PRTO_St_Vincent
-^The St. Vincent-class is the British Empire's second generation Dreadnought battleship, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Iron Duke-class Super Dreadnoughts=PRTO_Iron_Duke>.
+^圣文森特级是不列颠帝国第二代无畏战列舰,且不可升级。一旦你能建造$LINK<铁公爵级超级无畏舰=PRTO_Iron_Duke>,它就从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>
+{加成:}$LINK<海军炮火支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>
 ^ 
-^{Total Hit Points @ Regular:} 8
+{常规生命值 @ 普通:}８
 ^
-^Click $LINK<here=GCON_BB_British> to learn more about the generational evolution of Royal Navy battleships in AoI.
+^点击$LINK<此处=GCON_BB_British>了解英国皇家海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^The St. Vincent was the third and final class of the basic Dreadnought layout. The forward tripod has been moved
-forward of the funnels reducing interference from smoke. (More...)
+^圣文森特级是基础无畏舰布局的第三级,也是最后一级。前部三脚桅已前移至
+烟囱之前,以减少烟气干扰。(More...)
 
 #DESC_PRTO_St_Vincent
-^One of the problems during this period was that a new class was designed before the previous class had entered service, so that problems with a previous design may not have been learnt yet. Again, this was an incremental improvement on the preceding class. The main improvement this time was a new model of 12-inch (30.5cm) gun with a longer barrel and a higher firing velocity, although this weapon was not as successful as hoped.
+^这一时期的一个问题是,新一级舰艇在前一级服役之前就已开始设计,因此可能尚未吸取上一级设计的经验教训。圣文森特级同样是对前一级的小幅改进。本次主要改进是采用了新型 １２英寸（３０.５厘米） 炮,炮管更长、初速更高,但这种武器的效果并未如预期般理想。
 ^
-^{General Characteristics}:
+{基本参数:}
 ^
-^Built: Devonport Dockyard
-^Laid down: December 1907 
-^Completed: May 1909
-^Length: 531 feet waterline 536 feet overall (161.8m/163.4m)
-^Beam: 84 feet, 1 inch (25.6 m)  
-^Draught: 28 feet, 11 inches (8.8 m) loaded
-^Displacement: 19,700 tons load 22,800 tons deep
-^Propulsion: 4 shaft Parsons turbines, 24,500 shp, 21kts. 28,218 shp = 21.66 knots (40.1 km/h)
-^Complement: 680
-^Armour: 7-10 inches (18-25cm) belt, 5-9 inches (13-23cm) barbettes, 11 inches (28cm) turret faces, 0.75-3 inches
-(2-8cm) decks
-^Armament: 10 x 12-inch (30.5cm) .50cal MK XI (5 x 2), 20 x 4-inch (10.2cm) (20 x 1), 4 x 3-pounder (4 x 1), 3 x
-18-inch (46cm) torpedo tubes
+^建造:德文波特船厂
+^铺设龙骨:１９０７年１２月 
+^建成:１９０９年５月
+^全长:５３１英尺 水线,５３６英尺 总长（１６１.８米/１６３.４米）
+^型宽:８４英尺 １英寸（２５.６米）  
+^吃水:２８英尺 １１英寸（８.８米） 满载
+^排水量:１９,７００吨 正常,２２,８００吨 满载
+^动力:４轴 帕森斯汽轮机,２４,５００轴马力,２１节. ２８,２１８轴马力 = ２１.６６节（４０.１公里/小时）
+^乘员:６８０
+^装甲:７－１０英寸（１８－２５厘米） 舷带,５－９英寸（１３－２３厘米） 炮座,１１英寸（２８厘米） 炮塔正面,０.７５－３英寸
+（２－８厘米） 甲板
+^武器:１０门 １２英寸（３０.５厘米） .５０倍径 MK XI（５座双联）,２０门 ４英寸（１０.２厘米）（２０座单装）,４门 ３磅（４座单装）,３具
+１８英寸（４６厘米） 鱼雷发射管
 ^
-^St. Vincent Class Ships: HMS St. Vincent, HMS Collingwood, HMS Vanguard
+^圣文森特级 舰艇:圣文森特号、科林伍德号、先锋号
 
 
 #PRTO_Iron_Duke
-^The Iron Duke-class is the British Empire's first generation super dreadnought battleship. It cannot be
-upgraded, but $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Queen Elizabeth-class Super Dreadnoughts=PRTO_QE>.
+^铁公爵级是不列颠帝国第一代超级无畏战列舰。它不可
+升级,但当你可建造$LINK<伊丽莎白女王级超级无畏舰=PRTO_QE>时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+{加成:}$LINK<海军炮火支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空防御加成=GCON_AAA>
 ^
-^{Total Hit Points @ Regular:} 10
+{常规生命值 @ 普通:}１０
 ^
-^Click $LINK<here=GCON_BB_British> to learn more about the generational evolution of Royal Navy battleships in AoI.
+^点击$LINK<此处=GCON_BB_British>了解英国皇家海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^The Iron Duke was the first British battleship to be fitted with anti-aircraft guns in 1914 when two 12 pounder guns
-were fitted to the after superstructure. (More...)
+^铁公爵号是首艘于１９１４年加装防空炮的英国战列舰,两门 １２磅 炮
+被安装在舰尾上层建筑。(More...)
 
 #DESC_PRTO_Iron_Duke
-^HMS Iron Duke was named in honour of Arthur Wellesley, 1st Duke of Wellington who defeated Napoleon at the Battle of Waterloo. 
+^铁公爵号以在滑铁卢战役中击败拿破仑的阿瑟·韦尔斯利、第一代威灵顿公爵命名。
 ^
-^{General Characteristics}:
+{基本参数:}
 ^
-^Ordered: 1911
-^Laid down: January 1912 at Portsmouth dockyard 
-^Launched: 12 October 1912 
-^Commissioned: March 1914
-^Displacement: 25,000 tons (normal), 29,500 deep load
-^Length: 622 feet 9 inches (190m) 
-^Beam: 90 feet (27.5m) 
-^Draft: 32 feet 9 inches (10m)
-^Propulsion: 4 shaft Parsons Turbines, driving four propellers, 18 Babcock & Wilcox or Yarrow boilers delivering
-29,000 hp
-^Speed: 21.25 knots (39,4 km/h)
-^Range: 14,000 nm (26.000 km) at 10 knots (18,5 km/h)
-^Complement: 925
-^Armament: Main battery: ten 13.5-inch (34cm) guns in five twin turrets
-^Secondary battery: twelve 6-inch (15cm)/45 guns in single casemate mountings; two 3-inch (76mm) anti-aircraft guns;
-Four 21-inch (53 cm) submerged beam torpedo tubes
+^订购:１９１１年
+^铺设龙骨:１９１２年１月 于 朴茨茅斯船厂 
+^下水:１９１２年１０月１２日 
+^服役:１９１４年３月
+^排水量:２５,０００吨（正常）,２９,５００吨 满载
+^全长:６２２英尺 ９英寸（１９０米） 
+^型宽:９０英尺（２７.５米） 
+^吃水:３２英尺 ９英寸（１０米）
+^动力:４轴 帕森斯汽轮机,驱动四螺旋桨,１８座 巴布科克及威尔科克斯 或 亚罗 锅炉,提供
+２９,０００马力
+^航速:２１.２５节（３９.４公里/小时）
+^航程:１４,０００海里（２６,０００公里） １０节（１８.５公里/小时）
+^乘员:９２５
+^武器:主炮:１０门 １３.５英寸（３４厘米） 炮,装于 ５座 双联炮塔
+^副炮:１２门 ６英寸（１５厘米）/４５ 炮,装于单装炮廓座;２门 ３英寸（７６毫米） 防空炮;
+４具 ２１英寸（５３厘米） 水下舷侧鱼雷发射管
 ^
-^Iron Duke Class Ships:  HMS Iron Duke, HMS Marlborough, HMS Benbow, HMS Emperor of India
+^铁公爵级 舰艇:铁公爵号、马尔伯勒号、本鲍号、印度皇帝号
 
 
 #PRTO_QE
-^The Queen Elizabeth-class is the British Empire's second generation Super Dreadnought, and it cannot be
-upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Revenge-class Super Dreadnoughts=PRTO_Revenge>.
+^伊丽莎白女王级是不列颠帝国第二代超级无畏战列舰,且不可
+升级。一旦你能建造$LINK<复仇级超级无畏舰=PRTO_Revenge>,它就从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+{加成:}$LINK<海军炮火支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空防御加成=GCON_AAA>
 ^
-^{Total Hit Points @ Regular:} 11
+{常规生命值 @ 普通:}１１
 ^
-^Click $LINK<here=GCON_BB_British> to learn more about the generational evolution of Royal Navy battleships in AoI.
+^点击$LINK<此处=GCON_BB_British>了解英国皇家海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^HMS Queen Elizabeth incorporated many lessons learned from earlier class ships and also from observations of fleet
-actions during the Russo-Japanese War. (More...)
+^伊丽莎白女王号融入了从前级舰艇汲取的众多经验,以及对日俄战争中舰队
+交锋的观察心得。(More...)
 
 #DESC_PRTO_QE
-^Manoeuvres and experience from the Russo-Japanese war indicated the advantages of being able to bring heavy fire on
-the front of an enemy battle line. These ships were designed to fulfill that role with a mix of high speed and heavy
-firepower, along with battleship scale protection. They introduced the 15-inch gun, and although they carried two fewer
-weapons than previous ships, had a greater broadside with greater penetration. Protection was generally similar to the
-Iron Duke class although there was some re-distribution. The anti-torpedo bulkhead was increased and now covered the
-full length from the forward magazine to the rear magazine. In order to achieve the high speed (for a battleship),
-these were the first battleships to be oil fired. Not only did this enable higher speeds but also produced less smoke,
-was easier to refuel, enabled better acceleration and increased range.
+^日俄战争的演习与经验表明,能够在敌战列线正面集中重炮射击具有显著优势。本级舰正是为胜任这一角色而设计,
+兼具高航速、重火力与战列舰级别的防护。该级舰首装 １５英寸 炮,虽比前级少装两门炮,但舷侧齐射火力更猛、
+穿甲能力更强。整体防护与铁公爵级相当,但有所重新分配:防鱼雷隔舱加强,现已覆盖从前弹药库到尾弹药库的
+全部长度。为达到高航速（对战列舰而言）,本级舰是首批以燃油为动力的战列舰。这不仅带来更高航速,还减少
+了烟雾,便于补给、加速度更佳、航程更远。
+
+
+
 ^
-^{General Characteristics}:
+{基本参数:}
 ^
-^Built: Portsmouth Dockyard
-^Laid down: October 1912 
-^Completed: January 1915
-^Length: 634.5 feet (193.4m) waterline, 639.75 feet (195m) overall 
-^Beam: 90 8 inches feet (27.6m) 
-^Draft: 33 feet (10m)
-^Displacement: 27,470 tons light, 33,260 tons deep
-^Propulsion: 4 shaft Parsons/Brown Curtis turbines, 56,000/75,000 (normal/overload) shp, 23/24 kts
-^Armour: 6-13 inch belt, 4-10 inch barbettes, 13 inch (33cm) turret faces, 2-3 inch decks
-^Armament: 8 x 15-inch (38cm) .45cal MK I (4 x 2), 14 x 6-inch (15cm) (14 x 1), 4 x 3-pounder (4 x 1), 2 x 3-inch
-(76mm) (2 x 1), 4 x 21-inch (53.3 cm) torpedo tubes
-^Complement: 923
+^建造:朴茨茅斯船厂
+^铺设龙骨:１９１２年１０月 
+^建成:１９１５年１月
+^全长:６３４.５英尺（１９３.４米） 水线,６３９.７５英尺（１９５米） 总长 
+^型宽:９０英尺 ８英寸（２７.６米） 
+^吃水:３３英尺（１０米）
+^排水量:２７,４７０吨 空载,３３,２６０吨 满载
+^动力:４轴 帕森斯/布朗·柯蒂斯 汽轮机,５６,０００/７５,０００（正常/超载）轴马力,２３/２４节
+^装甲:６－１３英寸 舷带,４－１０英寸 炮座,１３英寸（３３厘米） 炮塔正面,２－３英寸 甲板
+^武器:８门 １５英寸（３８厘米） .４５倍径 MK I（４座双联）,１４门 ６英寸（１５厘米）（１４座单装）,４门 ３磅（４座单装）,２门 ３英寸
+（７６毫米）（２座单装）,４具 ２１英寸（５３.３厘米） 鱼雷发射管
+^乘员:９２３
 ^
-^Queen Elizabeth Class Ships: HMS Queen Elizabeth, HMS Warspite, HMS Barham, HMS Valiant, HMS Malaya
+^伊丽莎白女王级 舰艇:伊丽莎白女王号、厌战号、巴汉姆号、勇士号、马来亚号
 
 
 #PRTO_Revenge
-^The Revenge-class is the British Empire's third generation Super Dreadnought design, and it does not upgrade. It $LINK<disappears=GCON_Obsolete> from your build queue once you can construct the $LINK<N3-class Super Dreadnoughts=PRTO_N3>.
+^复仇级是不列颠帝国第三代超级无畏舰设计,且不可升级。一旦你能建造$LINK<N３ 级超级无畏舰=PRTO_N３>,它就从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Caval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+{加成:}$LINK<海军炮火支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空防御加成=GCON_AAA>
 ^
-^{Total Hit Points @ Regular:} 11
+{常规生命值 @ 普通:}１１
 ^
-^Click $LINK<here=GCON_BB_British> to learn more about the generational evolution of Royal Navy battleships in AoI.
+^点击$LINK<此处=GCON_BB_British>了解英国皇家海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^The Royal Sovereign-class is were very similar to their predecessors, the Queen Elizabeth-class. (More...)
+^皇家主权级与其前身伊丽莎白女王级非常相似。(More...)
 
 #DESC_PRTO_Revenge
-^The Royal Sovereign class is very easy to distinguish from the similar looking Queen Elizabeth class by the single funnel (The Royal Sovereign is the only class of British battleships of World War 1 with a single funnel). The secondary guns were mounted further back than in previous classes in an attempt to reduce interference from the sea. These ships were intended to be the standard design for battleships for many years to come. A speed of 21 knots was considered acceptable,and so it was originally proposed that the ships would be mixed coal and oil fired as oil had to be imported whilst coal did not.
+^皇家主权级与外形相似的伊丽莎白女王级很容易区分,凭借的是单烟囱（皇家主权级是英国一战中唯一采用单烟囱的战列舰级别）。副炮安装位置较前级更靠后,以减少海浪干扰。这些舰艇本欲成为未来多年战列舰的标准设计。２１节航速被认为可以接受,因此最初提议采用煤油混烧动力,因为当时必须进口燃油,而煤炭则有国内供应。
 ^
-^{General Characteristics}:
+{基本参数:}
 ^
-^Built: Portsmouth Dockyard
-^Laid down: January 1914 
-^Completed: May 1916
-^Length: 614.5 feet (187.5m) waterline 620.5 feet (189m) overall 
-^Beam: 88.5 feet (27m)
-^Draft: 33.5 feet(10.2 m)(deep)
-^Displacement: 29,590 tons, loaded 32,820 tons
-^Propulsion: 4 shaft Parsons turbines, 40,000 shp, 21kts
-^Speed: 41,938 shp = 21.9 knots (40.5 km/h)
-^Armour: 1-13 inch (2.5-33cm) belt, 4-10 inch (10-25cm) barbettes, 13 inch (33cm) turret faces, 1-4 inch (2.5-10cm)
-decks.
-^Armament: 8 x 15-inch (38cm) .45cal MK I (4 x 2), 14 x 6-inch (15cm) (14 x 1), 4 x 3-pounder (4 x 1), 2 x 3-inch
-(76mm) (2 x 1), 4 x 21-inch (53.3cm) torpedo tubes
-^Complement: 936
+^建造:朴茨茅斯船厂
+^铺设龙骨:１９１４年１月 
+^建成:１９１６年５月
+^全长:６１４.５英尺（１８７.５米） 水线,６２０.５英尺（１８９米） 总长 
+^型宽:８８.５英尺（２７米）
+^吃水:３３.５英尺（１０.２米）（满载）
+^排水量:２９,５９０吨,满载 ３２,８２０吨
+^动力:４轴 帕森斯汽轮机,４０,０００轴马力,２１节
+^航速:４１,９３８轴马力 = ２１.９节（４０.５公里/小时）
+^装甲:１－１３英寸（２.５－３３厘米） 舷带,４－１０英寸（１０－２５厘米） 炮座,１３英寸（３３厘米） 炮塔正面,１－４英寸（２.５－１０厘米）
+甲板
+^武器:８门 １５英寸（３８厘米） .４５倍径 MK I（４座双联）,１４门 ６英寸（１５厘米）（１４座单装）,４门 ３磅（４座单装）,２门 ３英寸
+（７６毫米）（２座单装）,４具 ２１英寸（５３.３厘米） 鱼雷发射管
+^乘员:９３６
 ^
-^Royal Sovereign Class Ships: HMS Revenge, HMS Resolution, HMS Royal Oak, HMS Ramillies
+^皇家主权级 舰艇:复仇号、决心号、皇家橡树号、拉米利号
 
 
-#PRTO_N3
-^The N3-class is the British Empire's final Super Dreadnought design, and it cannot be upgraded.
+#PRTO_N３
+^N３ 级是不列颠帝国最终款超级无畏战列舰设计,且不可升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+{加成:}$LINK<海军炮火支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空防御加成=GCON_AAA>
 ^
-^{Total Hit Points @ Regular:} 16
+{常规生命值 @ 普通:}１６
 ^
-^Click $LINK<here=GCON_BB_British> to learn more about the generational evolution of Royal Navy battleships in AoI.
+^点击$LINK<此处=GCON_BB_British>了解英国皇家海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^The N3-class was a battleship class designed for the Royal Navy after the First World War. They were to a similar
-design but heavier armed than the G3 battlecruiser planned at the same time. (More...)
+^N３ 级是英国皇家海军于第一次世界大战后设计的战列舰级别。与同时规划的 G３ 战列巡洋舰相比,
+本级设计相似,但武备更为厚重。(More...)
 
 #DESC_PRTO_N３
-^They were never ordered due to signing of the Washington Naval Treaty in １９２１, which placed restrictive limits on the size and armament of battleships and the total tonnage of capital ships permitted in each signatory's fleet. 
+^由于 １９２１ 年签署的《华盛顿海军条约》对各国主力舰的尺寸、武器装备及总吨位设定了严格限制,它们从未被下令建造。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Displacement: ４８,４００ tons
-^Length: ８６２ feet, ６ inches (２６２.９m) 
-^Beam: １０６ feet (３２ m) 
-^Draught: ３２ feet, ６ inches (９.９m)
-^Propulsion: ２０ boilers in ９ boiler rooms, geared steam turbines １６０,０００ shp
-^Speed: ３１.５/３２ knots (５８-５９ km/h)
-^Complement: １,７１６ (design)
-^Armament: Main: ９ 脳 BL １８-inch (４５.７cm) in ３ triple turrets; １６ 脳 ６-inch (１５cm) guns in ８ twin turrets; ６ 脳 QF ４.７
-inch (１２cm); ４ 脳 １０ barrelled QF ２-pounder naval gun  on (４０ mm) mountings. Armour: Belt: １４ inches ３５.６cm); Barbettes:
-１４ inches (３５.６cm);  Deck: ４.５-９ inches (１１.４-２２.９cm).
-
+^排水量:４８,４００ 吨
+^全长:８６２ 英尺 ６ 英寸（２６２.９ 米）
+^船宽:１０６ 英尺（３２ 米）
+^吃水:３２ 英尺 ６ 英寸（９.９ 米）
+^动力:９ 个锅炉舱内的 ２０ 台锅炉,齿轮传动蒸汽轮机,１６０,０００ 轴马力
+^航速:３１.５/３２ 节（５８-５９ 公里/小时）
+^编制:１,７１６ 人（设计）
+^武器:主炮:９ 门 １８ 英寸（４５.７ 厘米）BL 舰炮,装于 ３ 座三联装炮塔;１６ 门 ６ 英寸（１５ 厘米）舰炮,装于 ８ 座双联装炮塔;６ 门 ４.７
+英寸（１２ 厘米）QF 速射炮;４ 座 １０ 管 QF ２ 磅海军炮（４０ 毫米）炮架。装甲:舷侧:１４ 英寸（３５.６ 厘米）;炮座:１４
+英寸（３５.６ 厘米）;甲板:４.５-９ 英寸（１１.４-２２.９ 厘米）。
+^
 
 #PRTO_Invincible
-^The Invincible-class is the British Empire's first generation Battlecruiser, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can construct the $LINK<Indefatigable-class Battlecruiser=PRTO_Indefatigable>.
+^无敌级是大英帝国的第一代战列巡洋舰,且无法升级。一旦你能够建造 $LINK<不倦级战列巡洋舰=PRTO_Indefatigable>,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR>
+^{奖励:}$LINK<快速护航/商船袭击=GCON_FE_CR>
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击 $LINK<此处=GCON_Cruisers_British> 了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 7 (More...)
+^{常规总生命值:}７ (More...)
 
 #DESC_PRTO_Invincible
-^The fifth Invincible of the Royal Navy was the lead ship of her class of three, and the first battlecruiser to be built by any country in the world. The "mother of all the battlecruisers" was designed as a complement to the new dreadnought based battle line of the Royal Navy. 
+^皇家海军的第五代无敌号是同级三舰中的首舰,也是世界上任何国家建造的第一艘战列巡洋舰。作为所有战列巡洋舰的母亲,它的设计意图是与皇家海军以无畏舰为基础的新战列线相配合。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Displacement: 17,373 tons average load, 20,078 tons average deep load 
-^Length: 567 ft (173 m) overall 
-^Beam: 78.5 ft (23.9 m) 
-^Draught: 26.16 ft (8.0 m) 
-^Propulsion: Parsons turbines, four shafts, 31 Babcock & Wilcox or Yarrow boilers, 41,000 ihp (31,000 kW) 
-^Speed: 25.5 knots (47.2 km/h) 
-^Range: 3,090 nmi (5,720 km) at 10 knots (19 km/h) 
-^Complement: 784 
-^Armament: 8 × BL 12-inch (304.8 mm) Mk X guns (4 × 2), 16 × QF 4-in (102mm) Mk III guns, 7 Maxim machine guns
-5 × 18 inch (450 mm) torpedo tubes, submerged 
-^Armour: 4-6 in (100-150 mm) belt, 2-7 in (50-180 mm) barbettes, 6-10 in (150-250 mm) conning tower, 7 in (180 mm) turret, 0.75-2.5 in (20-65 mm) deck
+^排水量:１７,３７３ 吨 平均载荷,２０,０７８ 吨 平均满载
+^全长:５６７ 英尺（１７３ 米）总长
+^船宽:７８.５ 英尺（２３.９ 米）
+^吃水:２６.１６ 英尺（８.０ 米）
+^动力:帕森斯式涡轮机,四轴,３１ 台巴布科克-威尔科克斯或雅罗式锅炉,４１,０００ 指示马力（３１,０００ 千瓦）
+^航速:２５.５ 节（４７.２ 公里/小时）
+^航程:３,０９０ 海里（５,７２０ 公里）,以 １０ 节（１９ 公里/小时）航行
+^编制:７８４ 人
+^武器:８ × BL １２ 英寸（３０４.８ 毫米）Mk Ｘ 火炮（４ × ２）,１６ × QF ４ 英寸（１０２ 毫米）Mk ＩＩＩ 火炮,７ 挺马克沁机枪
+５ × １８ 英寸（４５０ 毫米）鱼雷发射管,水下
+^装甲:舷侧 ４-６ 英寸（１００-１５０ 毫米）,炮座 ２-７ 英寸（５０-１８０ 毫米）,指挥塔 ６-１０ 英寸（１５０-２５０ 毫米）,炮塔 ７ 英寸（１８０ 毫米）,甲板 ０.７５-２.５ 英寸（２０-６５ 毫米）
 
 
 
 #PRTO_Indefatigable
-^The Indefatigable-class is the British Empire's second generation battlecruiser, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Lion-class Battlecruisers=PRTO_Lion>.
+^不倦级是大英帝国的第二代战列巡洋舰,且无法升级。一旦你能够建造 $LINK<狮级战列巡洋舰=PRTO_Lion>,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+^{奖励:}$LINK<舰炮火力支援=GCON_NGFS>;$LINK<快速护航/商船袭击=GCON_FE_CR>
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击 $LINK<此处=GCON_Cruisers_British> 了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 7 (More...)
+^{常规总生命值:}７ (More...)
 
 #DESC_PRTO_Indefatigable
-^HMS Indefatigable was essentially a lengthened version of HMS Invincible, with additional room added amidships to allow both  'P' and 'Q' turrets to fire on either broadside. (More...)
+^不倦号本质上是不屈号的加长版本,在舰体中部增加了空间,使 'P' 和 'Q' 两座炮塔均可向任意一侧舷齐射。（更多内容...）
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Laid down: 23 February 1909 
-^Launched: 28 October 1909 
-^Commissioned: February 1911
-^Displacement: 18,470 tons (22,080 tons fully loaded)
-^Length: 590 feet (180m) overall 
-^Beam: 80 feet (24.4m) 
-^Draft: 27 feet (8m)
-^Propulsion: 32 Babcock & Wilcok boilers.
-^Parsons turbines, 43,000 ihp, four screws
-^Speed: 25.8 knots (48 km/h) normal draft; 26.9 knots (50 km/h) forced draft (trials)
-^Range: 6,300 miles (10.100 km) at 10 knots (18.5 km/h)
-^Complement: 820 - 1,200
-^Armament: Eight 12-inch (30.5cm) (4x2); sixteen 4-inch (1.2cm) ( 16x1); four 3-pounder (4x1); three 18-inch (46cm)
-torpedo tubes (3x1); From 1915: two 3-inch (76mm) AA guns
+^开工:１９０９ 年 ２ 月 ２３ 日
+^下水:１９０９ 年 １０ 月 ２８ 日
+^服役:１９１１ 年 ２ 月
+^排水量:１８,４７０ 吨（满载 ２２,０８０ 吨）
+^全长:５９０ 英尺（１８０ 米）总长
+^船宽:８０ 英尺（２４.４ 米）
+^吃水:２７ 英尺（８ 米）
+^动力:３２ 台巴布科克-威尔科克斯式锅炉。
+^帕森斯式涡轮机,４３,０００ 指示马力,四桨
+^航速:２５.８ 节（４８ 公里/小时）正常吃水;２６.９ 节（５０ 公里/小时）强制通风（试航）
+^航程:６,３００ 英里（１０,１００ 公里）,以 １０ 节（１８.５ 公里/小时）航行
+^编制:８２０-１,２００ 人
+^武器:八门 １２ 英寸（３０.５ 厘米）舰炮（４×２）;十六门 ４ 英寸（１.２ 厘米）舰炮（１６×１）;四门 ３ 磅炮（４×１）;三具 １８ 英寸（４６ 厘米）
+鱼雷发射管（３×１）;１９１５ 年起:两门 ３ 英寸（７６ 毫米）防空炮
 ^
-^Indefatigable Class Ships: HMS Indefatigable, HMS New Zealand, HMS Australia
+^不倦级舰艇:不倦号、新西兰号、澳大利亚号
 
 
 #PRTO_Lion
-^The Lion-class is the British Empire's third generation battle cruiser, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<G3-class Battlecruisers=PRTO_G3>.
+^狮级是大英帝国的第三代战列巡洋舰,且无法升级。一旦你能够建造 $LINK<Ｇ３ 级战列巡洋舰=PRTO_G３>,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{奖励:}$LINK<舰炮火力支援=GCON_NGFS>;$LINK<快速护航/商船袭击=GCON_FE_CR>;$LINK<防空=GCON_AAA>
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击 $LINK<此处=GCON_Cruisers_British> 了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 10 (More...)
+^{常规总生命值:}１０ (More...)
 
 #DESC_PRTO_Lion
-^Lion-class was originally constructed with her foremast and spotting top behind her forefunnel; the heat and fumes made access to the spotting top difficult and after her initial trials she was rebuilt with the foremast and fore funnel switched in position. 
+^狮级最初建造时,前桅与观测平台位于前烟囱之后;烟囱的热气与烟雾使观测平台难以进出,因此在初次试航后被改装,将前桅与前烟囱位置互换。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Laid down: 25 November 1909, Devonport Dockyard, England
-^Launched: 6 August 1910 
-^Commissioned: 4 June 1912
-^Displacement: 26,250 tons standard/29,680 tons full load
-^Length: 700 ft (213m) 
-^Beam: 88.6 ft (27m) 
-^Draft: 27.5 ft (8.4m)
-^Propulsion: Parsons geared steam turbines, 4 shafts, 42 boilers, 70,000 shp (52 MW)
-^Speed: 27.5 knots (51 km/h)
-^Range: 5,610 nautical miles (10,390 km) at 10 knots (19 km/h)
-^Complement: 997-1,267
-^Armament: 8 x 13.5 in (343 mm) guns, 16 x 4 in (102 mm) guns, 2 x 21 in (533 mm) submerged torpedo tubes
+^开工:１９０９ 年 １１ 月 ２５ 日,德文波特船厂,英格兰
+^下水:１９１０ 年 ８ 月 ６ 日
+^服役:１９１２ 年 ６ 月 ４ 日
+^排水量:２６,２５０ 吨 标准/２９,６８０ 吨 满载
+^全长:７００ 英尺（２１３ 米）
+^船宽:８８.６ 英尺（２７ 米）
+^吃水:２７.５ 英尺（８.４ 米）
+^动力:帕森斯式齿轮传动蒸汽轮机,４ 轴,４２ 台锅炉,７０,０００ 轴马力（５２ 兆瓦）
+^航速:２７.５ 节（５１ 公里/小时）
+^航程:５,６１０ 海里（１０,３９０ 公里）,以 １０ 节（１９ 公里/小时）航行
+^编制:９９７-１,２６７ 人
+^武器:８ × １３.５ 英寸（３４３ 毫米）火炮,１６ × ４ 英寸（１０２ 毫米）火炮,２ × ２１ 英寸（５３３ 毫米）水下鱼雷发射管
 ^
-^Lion Class Ships -HMS Lion, HMS Princess Royal, HMS Queen Mary
+^狮级舰艇-狮号、皇家公主号、玛丽女王号
 
 
 #PRTO_Hood
-^The Hood-class is the British Empire's fourth generation battlecruiser, and it cannot be upgraded.
+^胡德级是大英帝国的第四代战列巡洋舰,且无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{奖励:}$LINK<舰炮火力支援=GCON_NGFS>;$LINK<快速护航/商船袭击=GCON_FE_CR>;$LINK<防空=GCON_AAA>
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击 $LINK<此处=GCON_Cruisers_British> 了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 12 (More...)
+^{常规总生命值:}１２ (More...)
 
 #DESC_PRTO_Hood
-^HMS Hood was one of four Admiral-class battlecruisers ordered in mid-１９１６ under the Emergency War Programme, but her sisters were never completed, and the Hood was Britain's last battlecruiser. She was named after the １８th century Admiral Samuel Hood. The  "Gallant" Hood sailed on into World War II, when on May ２４, １９４１ she was sunk by the German battleship Bismarck with the loss of all hands save three.
-^ 
-^{General Characteristics}:
+^胡德号是 １９１６ 年中期根据应急战争计划订购的四艘 admiral 级战列巡洋舰之一,但其余三艘姐妹舰从未完工,胡德号因此成为英国最后一艘战列巡洋舰。该舰以 １８ 世纪海军上将塞缪尔·胡德命名。这艘英勇的胡德号一直服役至二战,于 １９４１ 年 ５ 月 ２４ 日被德国战列舰俾斯麦号击沉,全舰仅 ３ 人生还。
 ^
-^Laid down: １ September １９１６ 
-^Launched: ２２ August １９１８ 
-^Commissioned: １５ May １９２０
-^Displacement: １９１８: ４５,２００ tons full load
-^Length: ８６０ft, ７in. (２６２.３m) 
-^Beam: １０４ft, ２in. (３１.７m) 
-^Draft: ３３ ft, １in. (１０.１m)
-^Propulsion: ２４ Yarrow small tube boilers; ４ Brown-Curtiss Geared oil fired turbines, ４ shafts, ３-bladed propellers -
-１５ ft. diameter;  SHP: Designed - １４４,０００ shp (１０７ MW); １９２０ trials: １５１,２００ shp
-^Speed: ３１ knots (５７ km/h)
-^Range: ５,３３２ nm (９,９００km) at ２０ knots
-^Complement: １,１６９
-^Armament: ８ 脳 １５-inch (３８.１cm) (４脳２); １２ 脳 ５.５-inch (１４cm) (１２脳１); ８ 脳 ４-inch (１０cm) dual purpose guns (４脳２); ４ 脳
-２１-inch (５３cm) torpedo tubes, above water
+^{总体特性}:
 ^
-^Badge: A crow bearing an anchor facing left over the date １８５９
-^Motto: Ventis Secundis (Latin: "With the Winds Favourable") 
+^开工:１９１６ 年 ９ 月 １ 日
+^下水:１９１８ 年 ８ 月 ２２ 日
+^服役:１９２０ 年 ５ 月 １５ 日
+^排水量:１９１８ 年:４５,２００ 吨 满载
+^全长:８６０ 英尺 ７ 英寸（２６２.３ 米）
+^船宽:１０４ 英尺 ２ 英寸（３１.７ 米）
+^吃水:３３ 英尺 １ 英寸（１０.１ 米）
+^动力:２４ 台雅罗式小管径锅炉;４ 台布朗-柯蒂斯式齿轮传动燃油涡轮机,４ 轴,三叶螺旋桨 - 直径 １５ 英尺;
+轴马力:设计 １４４,０００ 轴马力（１０７ 兆瓦）;１９２０ 年试航:１５１,２００ 轴马力
+^航速:３１ 节（５７ 公里/小时）
+^航程:５,３３２ 海里（９,９００ 公里）,以 ２０ 节航行
+^编制:１,１６９ 人
+^武器:８ × １５ 英寸（３８.１ 厘米）舰炮（４×２）;１２ × ５.５ 英寸（１４ 厘米）舰炮（１２×１）;８ × ４ 英寸（１０ 厘米）双用途火炮（４×２）;４ ×
+２１ 英寸（５３ 厘米）鱼雷发射管,水上
+^
+^徽章:一只向左的乌鸦衔着船锚,下方有 １８５９ 年字样
+^箴言:顺风而行（拉丁语:借风之利）
 
 
-#PRTO_G3
-^The G3-class is the British Empire's final battlecruiser design, and it cannot be upgraded.
+#PRTO_G３
+^Ｇ３ 级是大英帝国最终的战列巡洋舰设计方案,且无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+^{奖励:}$LINK<舰炮火力支援=GCON_NGFS>;$LINK<快速护航/商船袭击=GCON_FE_CR>
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击 $LINK<此处=GCON_Cruisers_British> 了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 13 (More...)
+^{常规总生命值:}１３ (More...)
 
 #DESC_PRTO_G３
-^The G３-class battlecruisers were a class of battlecruiser planned for the Royal Navy after the end of World War I and news of naval expansion programs by the United States and Japan. The four ships of this class would have been larger, faster and more heavily-armed than any existing battleship (although several projected foreign ships would be larger). The "battlecruiser" designation came from their higher speed and lesser firepower and armour relative to the planned N３-class battleship design. The G３s were expected to achieve ３２ knots and carry nine １６ inch guns, while the N３s would carry nine １８ inch guns (４５.７ cm) on the same displacement at the expense of a slower speed. While generally referred to as "battlecruisers", the G３s have also been considered "fast battleships".
+^Ｇ３ 级战列巡洋舰是皇家海军在一战结束后,获悉美国与日本正在扩充海军计划后计划建造的一级战列巡洋舰。本级四艘舰艇的尺寸、航速与火力均将超过任何现役战列舰（尽管一些外国设计中的舰艇体积更大）。所谓战列巡洋舰的称谓,是相对于同期规划的 Ｎ３ 级战列舰而言的,因为本级舰艇具有更高的航速,但火力与装甲较弱。Ｇ３ 级预期航速可达 ３２ 节,搭载 ９ 门 １６ 英寸火炮,而 Ｎ３ 级在相同排水量下搭载 ９ 门 １８ 英寸火炮（４５.７ 厘米）,代价是航速较慢。Ｇ３ 级通常被称为战列巡洋舰,但也有人将其视作快速战列舰。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Displacement: ４８,０００ tons
-^Length: ８１５ feet (２４８m) 
-^Beam: １０６ feet (３２m) 
-^Draught: ３３ feet (１０m)
-^Propulsion: ２ shafts ５６,０００ shp
-^Speed: ２３.５ knots (４３.５ km/h)
-^Armament: Main: ９ 脳 １６-inch (４０.６cm) /L４５ in three turrets; １６ 脳 ６-inch (１５cm) guns in ８ twin turrets; ６ 脳 HA
-４.７-inch (１２cm);  ４ 脳 ten-barrel ２ pdr "pom-pom" mounts;  ２ 脳 ２４.５-inch (６２cm) underwater torpedo tubes
-^Armour: Belt: １５ inches (３８.１cm); Barbettes: １５ inches (３８.１cm);  Deck: ８ inches (２０.３cm)
-^Aircraft carried: ２ for spotting and reconnaissance
+^排水量:４８,０００ 吨
+^全长:８１５ 英尺（２４８ 米）
+^船宽:１０６ 英尺（３２ 米）
+^吃水:３３ 英尺（１０ 米）
+^动力:２ 轴,５６,０００ 轴马力
+^航速:２３.５ 节（４３.５ 公里/小时）
+^武器:主炮:９ × １６ 英寸（４０.６ 厘米）/Ｌ４５ 舰炮,装于 ３ 座炮塔;１６ × ６ 英寸（１５ 厘米）舰炮,装于 ８ 座双联装炮塔;６ × HA
+４.７ 英寸（１２ 厘米）炮;４ × 十管 ２ 磅砰砰炮炮架;２ × ２４.５ 英寸（６２ 厘米）水下鱼雷发射管
+^装甲:舷侧:１５ 英寸（３８.１ 厘米）;炮座:１５ 英寸（３８.１ 厘米）;甲板:８ 英寸（２０.３ 厘米）
+^搭载飞机:２ 架,用于观测与侦察
 
 
 #PRTO_Cruiser_GB
-^This is a [pre-1890] model Royal Navy protected cruiser design. They $LINK<upgrade=GCON_Upgrade> to the $LINK<Diadem class cruiser=PRTO_Pelorus>. 
+^这是一艘[１８９０ 年前]型号的皇家海军防护巡洋舰设计。它们将$LINK<升级=GCON_Upgrade>为 $LINK<王冠级巡洋舰=PRTO_Pelorus>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{奖励:}$LINK<商船护航=GCON_Convoy_Escort>
 ^
-^{Total Hit Points @ Regular:} 2
+^{常规总生命值:}２
 
 
 #PRTO_Pearl
-^The Pearl-class is the British Empire's only protected cruiser design. It is pre-placed and cannot be built. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Cressy-class Cruiser=PRTO_Cressy>.
+^珍珠级是大英帝国唯一的防护巡洋舰设计。它为预置单位,无法建造。它将$LINK<升级=GCON_Upgrade>为 $LINK<克雷西级巡洋舰=PRTO_Cressy>。
 ^
-^{Bonuses:} None 
+^{奖励:无}
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击 $LINK<此处=GCON_Cruisers_British> 了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:}２ (More...)
 
 #DESC_PRTO_Pearl
-^The Pearl-class cruiser was a class of nine third-class cruisers designed by Sir William White, five of which were paid for by Australia under the terms of the Imperial Defence Act of 1887 to serve in Australian waters. 
+^珍珠级巡洋舰是由威廉·怀特爵士设计的九艘三等巡洋舰,其中五艘由澳大利亚根据 １８８７ 年《帝国防务法案》的条款出资建造,以便在澳大利亚海域服役。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Built by: Armstrong at Elswick Shipyard, England
-^Laid down: Jan 01, 1888
-^Standard Displacement: 2575 tons
-^Length Overall: 278 feet, 84.73m 
-^Beam: 47 feet, 14.32m 
-^Draft: 15 feet 6 inches, 4.7m
-^Main Engines: 7500 hp, with 2 shafts
-^Max Speed: 19 knots (35 km/h)
-^Complement:  217
-^Armor: Deck 2 inches (5cm); Turret 2 inches (5cm); Conning Tower 3 inches (7.5cm)
-^Armament: 8 x 4.7-inch (12cm) guns; 2 x 14-inch (36cm) torpedo tubes
+^建造方:阿姆斯特朗,英格兰埃尔斯威克船厂
+^开工:１８８８ 年 １ 月 １ 日
+^标准排水量:２,５７５ 吨
+^全长:２７８ 英尺（８４.７３ 米）
+^船宽:４７ 英尺（１４.３２ 米）
+^吃水:１５ 英尺 ６ 英寸（４.７ 米）
+^主机:７,５００ 马力,２ 轴
+^最大航速:１９ 节（３５ 公里/小时）
+^编制:２１７ 人
+^装甲:甲板 ２ 英寸（５ 厘米）;炮塔 ２ 英寸（５ 厘米）;指挥塔 ３ 英寸（７.５ 厘米）
+^武器:８ × ４.７ 英寸（１２ 厘米）舰炮;２ × １４ 英寸（３６ 厘米）鱼雷发射管
 ^
-^Pearl Class Ships: HMS Pallas, HMS Pandora (1889), HMS Pearl (1890), HMS Pelorus (1889), HMS Persian (1890), HMS
-Philomel (1890), HMS Phoebe (1890), HMS Phoenix (1889), HMS Psyche (1889)
+^珍珠级舰艇:帕拉斯号、潘多拉号（１８８９ 年）、珍珠号（１８９０ 年）、佩洛鲁斯号（１８８９ 年）、波斯号（１８９０ 年）、非洛梅尔号
+（１８９０ 年）、菲比号（１８９０ 年）、凤凰号（１８８９ 年）、普赛奇号（１８８９ 年）
 
 
 #PRTO_Pelorus
-^The Diadem-class is the British Empire's first generation cruiser class. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Monmouth-class Cruiser=PRTO_Monmouth>.
+^王冠级是大英帝国的第一代巡洋舰。它将$LINK<升级=GCON_Upgrade>为 $LINK<蒙茅斯级巡洋舰=PRTO_Monmouth>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{奖励:}$LINK<商船护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击 $LINK<此处=GCON_Cruisers_British> 了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:}２ (More...)
 
 #DESC_PRTO_Pelorus
-^This class was well armed for its size, but it was a smaller follow-on to the Pearl-class protected cruiser. This class was also used to experiment with different types of machinery and boilers. 
+^该级舰虽然体积不大,但火力较强,是珍珠级防护巡洋舰的小型后继型号。该级舰还用于试验不同类型的机械装置和锅炉。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^First Laid Down:  January, 1896
-^Standard Displacement: 11,000 tons
-^Length Overall: 462 ft, 6 inches (131.8m)
-^Propulsion: 2 shaft triple expansion engines, 16.500/18,000 ihp, 20/20.5 knots on 2 shafts
-^Armor: 6 inches (15.2cm) on the gun shields, 2-4.5 inches (5.1-11.4cm) on the decks
-^Armament: 16 x 6-inch (15.2cm) Mk VII (16 x 1), 14 x 12-pounder (14 x 1), 3 x 3-pounder (3 x 1), 2 x 18-inch (46cm)
-torpedo tubes
+^首次开工:１８９６ 年 １ 月
+^标准排水量:１１,０００ 吨
+^全长:４６２ 英尺 ６ 英寸（１３１.８ 米）
+^动力:２ 轴三胀式蒸汽机,１６,５００/１８,０００ 指示马力,２ 轴航速 ２０/２０.５ 节
+^装甲:炮盾 ６ 英寸（１５.２ 厘米）,甲板 ２-４.５ 英寸（５.１-１１.４ 厘米）
+^武器:１６ × ６ 英寸（１５.２ 厘米）Mk ＶＩＩ 舰炮（１６ × １）,１４ × １２ 磅炮（１４ × １）,３ × ３ 磅炮（３ × １）,２ × １８ 英寸（４６ 厘米）
+鱼雷发射管
 ^
-^Diadem Class Ships: HMS Diadem, HMS Amphitrite, HMS Andromeda, HMS Argonot, HMS Ariadne, HMS Europa, HMS Niobe, HMS Spartiate
+^王冠级舰艇:王冠号、安菲特律特号、安德洛墨达号、阿尔戈号、阿里阿德涅号、欧罗巴号、尼俄伯号、斯帕提亚特号
 
 
 
 #PRTO_Cressy
-^The Cressy-class is the British Empire's second generation cruiser design, and it $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Monmouth-class Cruiser=PRTO_Monmouth> is available.
+^克雷西级是大英帝国的第二代巡洋舰设计,一旦 $LINK<蒙茅斯级巡洋舰=PRTO_Monmouth> 可用,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{奖励:}$LINK<商船护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击 $LINK<此处=GCON_Cruisers_British> 了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Cressy
-^The Cressy-class reintroduced the 9.2 inch (23.4cm) gun, but were criticized for only carrying two of them. The lower 6 inch (15.2cm) casemate guns became wet in a seaway and large waves. This class was built to defend merchant shipping against raids by French cruisers, and to operate with the battle fleet. They were all sheathed for tropical service. The introduction of Krupp armour enabled this class to re-introduce side armour in British cruisers, making them the first modern Armoured Cruisers in their navy. This class was also the first British ships to use treated fire-proofed wood.
+^克雷西级重新采用了 ９.２ 英寸（２３.４ 厘米）舰炮,但因仅配备两门而受到批评。下层 ６ 英寸（１５.２ 厘米）炮廓炮在风浪与涌浪中容易进水。该级舰建造目的是为抵御法国巡洋舰对商船的袭击,并可与主力舰队协同作战。所有舰艇均加装了热带海域航行用的包覆层。克虏伯装甲的引入使英国巡洋舰得以重新装备侧装甲,使该级舰成为英国海军中首批现代装甲巡洋舰。该级舰也是首批使用经防火处理木材的英国舰艇。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Built at Fairfield, Govan 
-^Laid Down: October 1898
-^Completed: May 1901
-^Length: 472 feet (144m) overall 
-^Beam: 69 feet 6 inches (21.1m)  
-^Draft: 26 feet (8m)
-^Displacement: 12,000 tons load
-^Propulsion: 2 shaft triple expansion engines, 21,000 ihp, 21 knots (38.9 km/h)
-^Trials: 21,200 ihp = 20.79 knots
-^Armour: 2-6 inches (5-15cm) belt, 6 inches (15cm) barbettes, 6 inches (15cm) turret faces, 1- inches (2.5-7.6cm)
-decks
-^Armament: 2 x 9.2-inch (23.4cm) Mk VIII (2 x 1), 12 x 6-inch (15.2cm) Mk VII (12 x 1), 3 x 3-pounder (3 x 1), 2 x
-18-inch (46cm) torpedo tubes
-^Complement: 760
+^建造方:费尔菲尔德,戈万
+^开工:１８９８ 年 １０ 月
+^完工:１９０１ 年 ５ 月
+^全长:４７２ 英尺（１４４ 米）总长
+^船宽:６９ 英尺 ６ 英寸（２１.１ 米）
+^吃水:２６ 英尺（８ 米）
+^排水量:１２,０００ 吨 载荷
+^动力:２ 轴三胀式蒸汽机,２１,０００ 指示马力,航速 ２１ 节（３８.９ 公里/小时）
+^试航:２１,２００ 指示马力,达到 ２０.７９ 节
+^装甲:舷侧 ２-６ 英寸（５-１５ 厘米）,炮座 ６ 英寸（１５ 厘米）,炮塔正面 ６ 英寸（１５ 厘米）,甲板 １- 英寸（２.５-７.６ 厘米）
+^武器:２ × ９.２ 英寸（２３.４ 厘米）Mk ＶＩＩＩ 舰炮（２ × １）,１２ × ６ 英寸（１５.２ 厘米）Mk ＶＩＩ 舰炮（１２ × １）,３ × ３ 磅炮（３ × １）,２ ×
+１８ 英寸（４６ 厘米）鱼雷发射管
+^编制:７６０ 人
 ^
-^Cressy Class Ships: HMS Cressy, HMS Aboukir, HMS Bacchante, HMS Hogue, HMS Sutlej, HMS Euryalus
+^克雷西级舰艇:克雷西号、阿布基尔号、巴克斯号、霍格号、萨特莱杰号、欧律阿洛斯号
+
 
 
 #PRTO_Monmouth
-^The Monmouth-class is the British Empire's third generation cruiser design, and it $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Hawkins-class Cruiser=PRTO_Hawkins> is available.
+^蒙茅斯级是大英帝国的第三代巡洋舰设计,一旦 $LINK<霍金斯级巡洋舰=PRTO_Hawkins> 可用,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{奖励:}$LINK<商船护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击 $LINK<此处=GCON_Cruisers_British> 了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Monmouth
-^The HMS Monmouth was the sixth of the Monmouth name in British Royal Navy history. Owing to increased cruiser production by foreign powers, especially France, this class (also known as the Counties-class cruiser) was created as a cheaper design that could be produced in greater numbers for trade protection. It was the only British armoured cruisers with three funnels, and they were smaller (9800 tons displacement) vessels. They didn't have a main gun and had reduced armour protection, but similar speed to the larger and more expensive earlier armoured cruisers. Early in their service, these ships were outfitted with new propellers which significantly improved their speed, but most of her guns were situated so close to the waterline that were unusable in all but the calmest weather.
+^蒙茅斯号是英国皇家海军历史上第六艘以蒙茅斯命名的舰艇。由于外国列强（尤其是法国）巡洋舰产量增加,该级舰（亦称郡级巡洋舰）应运而生,作为可大量建造、价格更低廉的设计方案,用于贸易保护。该级舰是唯一采用三烟囱的英国装甲巡洋舰,舰体也较小（９,８００ 吨排水量）。它们没有主炮,装甲防护也较弱,但航速与较大且造价更高的早期装甲巡洋舰相当。该级舰服役初期,换装了新型螺旋桨,显著提升了航速,但大部分火炮位置过于接近水线,仅在风平浪静时方可使用。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Built: London and Glasgow, Glasgow
-^Laid down: August 1899 
-^Completed: December 1903.
-^Length: 463 feet, 6 inches (141m); Beam: 66 feet (20.1m); Draft: 25 feet (7.6m)
-^Displacement: 9,800 tons loaded
-^Propulsion: 2 shaft triple expansion engines, 22,000 ihp
-^Speed: 22.6 knots
-^Armour: 2-4 inches (5-10cm) belt, 5 inch (13cm) barbettes, 5 inch (13cm) turret faces, 0.5-2 inch (13-51mm) decks
-^Armament: 14 x 6-inch (15.2cm) Mk VII (2 x 2, 10 x 1), 10 x 12-pounder (10 x 1), 3 x 3-pounder (3 x 1), 2 x 18-inch
-(46cm) torpedo tubes
-^Complement: 678
+^建造:伦敦与格拉斯哥,格拉斯哥
+^开工:１８９９ 年 ８ 月
+^完工:１９０３ 年 １２ 月
+^全长:４６３ 英尺 ６ 英寸（１４１ 米）;船宽:６６ 英尺（２０.１ 米）;吃水:２５ 英尺（７.６ 米）
+^排水量:９,８００ 吨 满载
+^动力:２ 轴三胀式蒸汽机,２２,０００ 指示马力
+^航速:２２.６ 节
+^装甲:舷侧 ２-４ 英寸（５-１０ 厘米）,炮座 ５ 英寸（１３ 厘米）,炮塔正面 ５ 英寸（１３ 厘米）,甲板 ０.５-２ 英寸（１３-５１ 毫米）
+^武器:１４ × ６ 英寸（１５.２ 厘米）Mk ＶＩＩ 舰炮（２ × ２,１０ × １）,１０ × １２ 磅炮（１０ × １）,３ × ３ 磅炮（３ × １）,２ × １８ 英寸
+（４６ 厘米）鱼雷发射管
+^编制:６７８ 人
 ^
-^Monmouth Class Ships: HMS Monmouth, HMS Bedford, HMS Essex, HMS Kent, HMS Berwick, HMS Cornwall, HMS Cumberland, HMS 
-Donegal, HMS Lancaster, HMS Suffolk
+^蒙茅斯级舰艇:蒙茅斯号、贝德福德号、埃塞克斯号、肯特号、贝里克号、康沃尔号、坎伯兰号、多尼戈尔号、
+兰开斯特号、萨福克号
 
 
 #PRTO_Hawkins
-^The Hawkins-class is the fourth and last generation of British heavy cruisers and does not upgrade.
+^霍金斯级是英国重巡洋舰的第四代也是最后一代设计,无法升级。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{奖励:}$LINK<快速护航／袭击商船=GCON_FE_CR>;$LINK<防空防御加成=GCON_AAA>
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_British>了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
-
+^{常规总生命值:}５ (More...)
 #DESC_PRTO_Hawkins
-^The Hawkins-class was a class of five heavy cruisers of the Royal Navy designed in 1915 and constructed throughout the First World War. All ships were named after Elizabethan sea captains. The three ships remaining as cruisers in 1939 served in the Second World War, with Effingham being an early war loss through wreck; this was unusual since Raleigh was lost in a similar shipwreck on uncharted rocks in 1922 (and Vindictive was nearly lost to grounding in 1919). Vindictive, though no longer a cruiser, also served throughout the War. This class formed the basis for the definition of the heavy cruiser type under the Washington Naval Treaty of 1922.
+^霍金斯级是皇家海军于１９１５年设计的五艘重巡洋舰,在第一次世界大战期间陆续建造。全部舰艇以伊丽莎白时代的海上船长命名。１９３９年仍作为巡洋舰服役的三艘舰艇参与了第二次世界大战,其中埃芬汉姆号因事故沉没成为战争早期损失之一;这颇为罕见,因为拉利号曾于１９２２年因类似原因触礁沉没（而复仇号也险些在１９１９年因搁浅而损失）。复仇号虽已不再是巡洋舰,但仍服役至战争结束。该级舰艇构成了１９２２年华盛顿海军条约对重巡洋舰类型定义的基础。
 ^
-^{General Characteristics}:
+^{一般特性}:
 ^
-^Displacement: 9,750 tons (standard), 12,190 tons (full load)
-^Length: 565 ft
-^Beam: 58 feet 
-^Draught: 17.25 ft 
-^Propulsion: Ten Yarrow-type oil-fired water-tube boilers (eight oil, two coal-fired in Hawkins until 1929); Parsons
-(Brown-Curtis in Frobisher, Effingham) geared steam turbines, Four shafts, 70,000 shp (60,000 shp in Hawkins)
-^Speed: 31 knots 
-^Range: 5,400 nmi (10,000 km) at 14 knots
-^Complement: 712 / 750 flag
-^Armament: (Except Vindictive)  7 x BL 7.5-inch (19cm) Mark VI in single mounts CP Mk.V;  3 x QF 4-inch (10cm) Mk.V in
-single mounts HA Mk.III (not Hawkins); 4 x QF 3-inch (7.6cm) 20 cwt Mk.I on single mounts HA Mk.II (Hawkins only); 4 x
-QF 3-inch (7.6cm) 20 cwt Mk.I on single mounts HA Mk.II; 2 x QF 2-pdr Mk.II on single mounts HA Mk.I; 2 x submerged & 4
-x fixed above water 21-inch (53cm) torpedo tubes
-^Armour: Main belt: 1.5-2.5 inches (4-6cm) forward, 3 inches (7.6cm) amidships, 1.5-2.25 inches ( 4-5.7cm) aft;  Upper
-belt: 1.5 inches (4cm) forward, 2 inches (5cm) amidships; Upper deck: 1-1.5 inches (2.5-3.8cm), Main deck: 1-1.5 inches
-(4cm) over engines, 1 inch (4cm) over steering gear; Gunshields: 2 inch (5cm) face, 1 inch (4cm) crown & sides
-
+^排水量:９,７５０吨（标准）,１２,１９０吨（满载）
+^全长:５６５英尺
+^船宽:５８英尺
+^吃水:１７.２５英尺
+^动力:十台亚罗型燃油水管锅炉（霍金斯号于１９２９年前为八台燃油、两台燃煤）;帕森斯
+（弗罗比舍、埃芬汉姆为布朗-柯蒂斯）齿轮蒸汽轮机,四轴,７０,０００轴马力（霍金斯号为６０,０００轴马力）
+^航速:３１节
+^续航:５,４００海里（１０,０００公里）@１４节
+^编制:７１２／７５０（旗舰）
+^武器:（复仇号除外）７门ＢＬ ７.５英寸（１９厘米）Ｍｋ ＶＩ型单装炮（ＣＰ Ｍｋ.Ｖ）;３门
+ＱＦ ４英寸（１０厘米）Ｍｋ.Ｖ型单装炮（霍金斯号除外,ＨＡ Ｍｋ.ＩＩＩ）;４门ＱＦ ３英寸
+（７.６厘米）２０英担Ｍｋ.Ｉ型单装炮（仅霍金斯号,ＨＡ Ｍｋ.ＩＩ）;４门ＱＦ ３英寸
+（７.６厘米）２０英担Ｍｋ.Ｉ型单装炮（ＨＡ Ｍｋ.ＩＩ）;２门ＱＦ ２磅炮Ｍｋ.ＩＩ单装炮（ＨＡ Ｍｋ.Ｉ）;２具水下与４具水上固定２１英寸（５３厘米）鱼雷发射管
+^装甲:主装甲带:舷前１.５-２.５英寸（４-６厘米）,舷中３英寸（７.６厘米）,舷后１.５-２.２５英寸（４-５.７厘米）;上层
+装甲带:舷前１.５英寸（４厘米）,舷中２英寸（５厘米）;上甲板:１-１.５英寸（２.５-３.８厘米）,主甲板:机舱上方
+１-１.５英寸（４厘米）,舵机舱上方１英寸（４厘米）;炮盾:正面２英寸（５厘米）,顶盖与侧面１英寸（４厘米）
 
 #PRTO_Arethusa
-^The Arethusa-class are the British Empire's first generation of light cruiser classes, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Caledon-class Light Cruiser=PRTO_Caledon>.
+^阿雷图萨级是大英帝国的第一代轻巡洋舰,可$LINK<升级=GCON_Upgrade>为$LINK<卡里敦级轻巡洋舰=PRTO_Caledon>。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+^{奖励:}$LINK<快速护航／袭击商船=GCON_FE_CR>
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_British>了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
+^{常规总生命值:}４ (More...)
 #DESC_PRTO_Arethusa
-^{General Characteristics}:
+^{一般特性}:
 ^
-^Built: Chatham Dockyard, Chatham, England.
-^Laid Down: October 1912 
-^Launched: October 1913 
-^Commissioned: August 1914
-^Displacement: 3,500 tons standard
-^Length: 410 feet (120m) 
-^Beam: 39 feet (12m)
-^Draught: 13.6 feet (4.1m)
-^Propulsion: Eight Yarrow-type water-tube boilers Parsons geared steam turbines. Two shafts 40,000 shp
-^Speed: 28.5 knots (53.7km/h)
-^Range: 2,300 nmi (4,260km) at 27 knots (50km/h) 
-^Complement: 318
-^Armament: 2 x BL 6-inch (15.2cm) L/45 Mark XII guns on single mountings; 6 x QF 4-inch (101.6cm) Mk.V on mounts
-1 x QF 4-inch Mk.V AA;  4 21-inch (53cm) torpedoes
-^Armour:  Main belt: 1.5-2.25 inches (3.8-5.7cm) forwards, 3 inches (7.6cm) amidships, 2-2.25 inches (5-5.7cm) aft;
-Upper deck; 1 inch (2.5cm) over machinery;  Main deck; 1 inch (2.5cm) over steering gear; 6 inch (14.5cm) conning tower
+^建造地:英格兰查塔姆的查塔姆船厂。
+^铺设龙骨:１９１２年１０月
+^下水:１９１３年１０月
+^服役:１９１４年８月
+^排水量:３,５００吨（标准）
+^全长:４１０英尺（１２０米）
+^船宽:３９英尺（１２米）
+^吃水:１３.６英尺（４.１米）
+^动力:八台亚罗型水管锅炉,帕森斯齿轮蒸汽轮机,双轴,４０,０００轴马力
+^航速:２８.５节（５３.７公里／小时）
+^续航:２,３００海里（４,２６０公里）@２７节（５０公里／小时）
+^编制:３１８
+^武器:２门ＢＬ ６英寸（１５.２厘米）Ｌ／４５ Ｍｋ ＸＩＩ型单装炮;６门ＱＦ ４英寸（１０１.６厘米）Ｍｋ.Ｖ型炮,１门
+ＱＦ ４英寸Ｍｋ.Ｖ防空炮;４具２１英寸（５３厘米）鱼雷发射管
+^装甲:主装甲带:舷前１.５-２.２５英寸（３.８-５.７厘米）,舷中３英寸（７.６厘米）,舷后２-２.２５英寸（５-５.７厘米）;
+上甲板:机舱上方１英寸（２.５厘米）;主甲板:舵机舱上方１英寸（２.５厘米）;指挥塔６英寸（１４.５厘米）
 ^
-^Arethusa Class Ships: HMS Arethusa, HMS Aurora, HMS Galatea, HMS Inconstant, HMS Penelope, HMS Phaeton, HMS Royalist, HMS Undaunted
-
+^阿雷图萨级舰艇:阿雷图萨号、欧若拉号、伽拉忒亚号、康斯坦特号、佩涅洛佩号、法厄同号、保皇党号、无畏号
 
 #PRTO_Caledon
-^The Caledon-class ships is the British Empire's second generation of light cruiser class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Danae-class cruisers=PRTO_Danae>.
+^卡里敦级是大英帝国的第二代轻巡洋舰设计,可$LINK<升级=GCON_Upgrade>为$LINK<达尼级巡洋舰=PRTO_Danae>。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+^{奖励:}$LINK<快速护航／袭击商船=GCON_FE_CR>
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_British>了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
+^{常规总生命值:}４ (More...)
 #DESC_PRTO_Caledon
-^The C-class had a number of sub-classes, such as  the Caroline- (six ships), Cambrian- (six ships), Centaur- (two ships), Caledon- (four ships), Ceres- (five ships) and Carlisle- (five ships) classes. They  were built for the rough conditions of the North Sea and proved to be rugged and capable vessels, though they were quite small and cramped. 
+^Ｃ级巡洋舰拥有若干子级,如卡罗琳级（六艘）、坎布里亚级（六艘）、半人马级（两艘）、卡里敦级（四艘）、谷神星级（五艘）与卡莱尔级（五艘）。它们为应对北海的恶劣海况而建造,事实证明是坚固且性能良好的舰艇,尽管它们相当小巧且空间狭窄。
 ^
-^{General Characteristics}:
+^{一般特性}:
 ^
-^Displacement: 4,180 tons standard, 4950 full
-^Length: 450 feet (140m) 
-^Beam: 43 feet (13m) 
-^Draught: 14 feet (4.3m)
-^Propulsion: Six boilers Parsons geared steam turbines. Two shafts 40,000 shp
-^Speed: 29 knots (54 km/h)
-^Range: 5,900 nmi (10,930 m) at 10 knots (20km/h) 
-^Complement: 334
-^Armament:  5 x BL 6-inch (15.2cm) L/45 Mark XII guns on single mountings; 2 x QF 3-inch (76cm) Mk.1 on mounts
-^2 x QF 2 pounder;   8 21-inch (53cm) torpedoes
-^Armour:  magazines 2.25 inches (5.7cm), 3 inches (7.6cm) machinery spaces, main deck 1 inch (2.5cm)
+^排水量:４,１８０吨（标准）,４,９５０吨（满载）
+^全长:４５０英尺（１４０米）
+^船宽:４３英尺（１３米）
+^吃水:１４英尺（４.３米）
+^动力:六台锅炉,帕森斯齿轮蒸汽轮机,双轴,４０,０００轴马力
+^航速:２９节（５４公里／小时）
+^续航:５,９００海里（１０,９３０米）@１０节（２０公里／小时）
+^编制:３３４
+^武器:５门ＢＬ ６英寸（１５.２厘米）Ｌ／４５ Ｍｋ ＸＩＩ型单装炮;２门ＱＦ ３英寸（７６厘米）Ｍｋ.１型炮
+^２门ＱＦ ２磅炮;８具２１英寸（５３厘米）鱼雷发射管
+^装甲:弹药库２.２５英寸（５.７厘米）,机舱３英寸（７.６厘米）,主甲板１英寸（２.５厘米）
 ^
-^Caledon Class Ships: HMS Cairo, HMS Calcutta, HMS Caledon, HMS Calliope, HMS Calypso, HMS Cambrian, HMS Canterbury,
-HMS Cape Town, HMS Caradoc, HMS Cardiff HMS, Carlisle, HMS Caroline, HMS Carysfort, HMS Cassandra, HMS Castor, HMS
-Centaur, HMS Ceres ,  HMS Champion, HMS Cleopatra, HMS Colombo, HMS Comus, HMS Concord, HMS Conquest, HMS Constance,
-HMS Cordelia, HMS Coventry, HMS Curacoa, HMS Curlew
-
+^卡里敦级舰艇:开罗号、加尔各答号、卡里敦号、卡里俄佩号、卡吕普索号、坎布里亚号、坎特伯雷号、
+开普敦号、卡拉道克号、加的夫号、卡莱尔号、卡罗琳号、卡里斯福特号、卡桑德拉号、卡斯托号、
+半人马号、谷神星号、挑战者号、克利奥帕特拉号、科伦坡号、科穆斯号、协和号、征服号、康斯坦斯号、
+科迪莉亚号、考文垂号、库拉索号、柯利乌号
 
 #PRTO_Danae
-^The Danae-class is the final generation of British Empire light cruiser designs, and they cannot be upgraded.
+^达尼级是大英帝国最后一代轻巡洋舰设计,无法升级。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+^{奖励:}$LINK<快速护航／袭击商船=GCON_FE_CR>
 ^
-^Click $LINK<here=GCON_Cruisers_British> to learn more about the generational evolution of Royal Navy cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_British>了解帝国时代(AoI)中皇家海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
+^{常规总生命值:}４ (More...)
 #DESC_PRTO_Danae
-^The Danaes were light cruisers based on the design of the preceding C class series, but were lengthened by 20 feet (6m) to allow a sixth 6-inch (15.2cm) gun to be worked in between the bridge and the forefunnel. This gave an 'A', 'B', 'P', 'Q', 'X', 'Y' arrangement. Additionally, the twin torpedo tubes in the C class were replaced by triples, giving the Danaes a total of twelve tubes, the heaviest torpedo armament for a cruiser at the time. 
+^达尼级是以前Ｃ级系列设计为基础的轻巡洋舰,但舰体延长了２０英尺（６米）,以便在舰桥与前烟囱之间增设第六门６英寸（１５.２厘米）主炮。这使其火炮排列呈Ａ、Ｂ、Ｐ、Ｑ、Ｘ、Ｙ布局。此外,Ｃ级的双联装鱼雷发射管被三联装取代,使达尼级共配备１２具发射管,为当时巡洋舰中最强的鱼雷武装。
 ^
-^{General Characteristics}:
+^{一般特性}:
 ^
-^Displacement: 4,850 tons standard, 5,925 tons full.
-^Length: 445 feet 
-^Beam: 46.5feet (47 ft in Despatch and Diomede)
-^Draught: 14.5 feet (16.5 ft full)  
-^Propulsion: Six Yarrow-type water-tube boilers Parsons (Brown-Curtis in Dauntless, Diomede) geared steam turbines Two
-shafts 40,000 shp
-^Speed: 29 knots (53.7km/h); 27 knots full (50km/h)
-^Range: 2,300 nmi (4,260km) at 27 knots (50km/h) 
-^Complement: 450 / 469
-^Armament:  6 x BL 6-inch (15.2cm) L/45 Mark XII guns on single mountings; CP Mark XIV (Diomede 1 x mount CP Mk.XVI);
-2 x QF 3-inch (7.6cm) 20 cwt L/45 Mk.I on mounts HA Mk.II;  2 x QF 2-pdr L/39 Mk.II on mounts; HA Mk.II  4 x triple
-tubes for 21-inch (53cm) torpedoes
-^Armour:  Main belt: 1.5-2.25 inches (3.8-5.7cm) forwards, 3 inches (7.6cm) amidships, 2-2.25 inches (5-5.7cm) aft;
-Upper deck; 1 inch (2.5cm) over machinery;  Main deck; 1 inch (2.5cm) over steering gear; Gunshields,  1 inch (2.5cm)
-
+^排水量:４,８５０吨（标准）,５,９２５吨（满载）。
+^全长:４４５英尺
+^船宽:４６.５英尺（德斯帕奇号与代俄墨得号４７英尺）
+^吃水:１４.５英尺（满载１６.５英尺）
+^动力:六台亚罗型水管锅炉,帕森斯（无畏号与代俄墨得号为布朗-柯蒂斯）齿轮蒸汽轮机,双轴,
+４０,０００轴马力
+^航速:２９节（５３.７公里／小时）;满载２７节（５０公里／小时）
+^续航:２,３００海里（４,２６０公里）@２７节（５０公里／小时）
+^编制:４５０／４６９
+^武器:６门ＢＬ ６英寸（１５.２厘米）Ｌ／４５ Ｍｋ ＸＩＩ型单装炮（ＣＰ Ｍｋ.ＸＩＶ;代俄墨得号１座ＣＰ Ｍｋ.ＸＶＩ）;
+２门ＱＦ ３英寸（７.６厘米）２０英担Ｌ／４５ Ｍｋ.Ｉ型炮（ＨＡ Ｍｋ.ＩＩ）;２门ＱＦ ２磅炮Ｌ／３９ Ｍｋ.ＩＩ（ＨＡ Ｍｋ.ＩＩ）
+４座三联装２１英寸（５３厘米）鱼雷发射管
+^装甲:主装甲带:舷前１.５-２.２５英寸（３.８-５.７厘米）,舷中３英寸（７.６厘米）,舷后２-２.２５英寸（５-５.７厘米）;
+上甲板:机舱上方１英寸（２.５厘米）;主甲板:舵机舱上方１英寸（２.５厘米）;炮盾１英寸（２.５厘米）
 
 #PRTO_TB_GB
-^This is a [pre-1890] model Royal Navy torpedo boat. It's pre-placed and they $LINK<upgrade=GCON_Upgrade> to the $LINK<Quail-class destroyer=PRTO_Earnest>.
+^这是一艘[１８９０年前]型号的皇家海军鱼雷艇。它为预设单位,可$LINK<升级=GCON_Upgrade>为$LINK<夸尔级驱逐舰=PRTO_Earnest>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>
+^{奖励:}$LINK<控制区=GCON_ZOC>
 ^
-^{Total Hit Points @ Regular:} 2
-
+^{常规总生命值:}２
 
 #PRTO_River
-^The River-class is the British Empire's first generation destroyer unit, and they $LINK<upgrade=GCON_Upgrade> to the $LINK<M-class destroyer=PRTO_M>.
+^江河级是大英帝国的第一代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<Ｍ级驱逐舰=PRTO_M>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{奖励:}$LINK<探测隐形单位=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>;$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_British>了解帝国时代(AoI)中皇家海军鱼雷艇、驱逐舰和潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 3
-
+^{常规总生命值:}３
 #DESC_PRTO_River
-^The HMS River Class Destroyers were an intermediate stage between torpedo boats and true destroyers built for the Royal Navy around 1905. (More...)
+^江河级驱逐舰是皇家海军于１９０５年前后建造的、介于鱼雷艇与真正驱逐舰之间的过渡型舰艇。(More...)
 ^
-^First Laid Down: 1903
-^Standard Displacement: 555 tons
-^Length: 225 feet (69m); Beam: 23 ft, 6 inches (7.2m)
-^Draft: 10 feet 10 inches (3.3m)
-^Main Engines: Vertical triple expansion: 7,000 ihp, 2 shafts
-^Max Speed: 25.5 knots
-^Armament: 4 12 pounder QF, 2 18 inch (45.5cm) torpedo tubes
-^Complement: 72
+^首舰铺设龙骨:１９０３年
+^标准排水量:５５５吨
+^全长:２２５英尺（６９米）;船宽:２３英尺６英寸（７.２米）
+^吃水:１０英尺１０英寸（３.３米）
+^主机:立式三胀式蒸汽机,７,０００指示马力,双轴
+^最高航速:２５.５节
+^武器:４门１２磅速射炮,２具１８英寸（４５.５厘米）鱼雷发射管
+^编制:７２
 
-^River Class Ships: HMS Ribble, HMS Teviot, HMS Usk, HMS Derwent, HMS Eden, HMS Foyle, HMS Itchen, HMS Kennet, HMS 
-Jed,  HMS Welland, HMS Cherwell, HMS Dee, HMS Arun, HMS Blackwater, HMS Waveney, HMS Chelmer, HMS Colne, HMS Ure, HMS 
-Wear, HMS Liffey, HMS Moy, HMS Ouse, HMS Boyne, HMS Doon, HMS Kale, HMS Rother, HMS Gala, HMS Garry, HMS Ness, HMS 
-Nith, HMS Swale,  HMS Stour, HMS Test
-
+^江河级舰艇:里布尔号、泰维厄特号、乌斯克号、德文特号、伊登号、福利号、伊钦号、肯尼特号、
+杰德号、韦兰号、彻韦尔号、迪河号、阿伦号、布莱克沃特号、韦弗尼号、切尔默号、科尔恩号、于尔河号、
+沃尔号、利菲河号、莫伊号、乌斯河、博因号、杜恩号、卡尔号、罗瑟号、加拉号、加里号、尼斯号、
+尼思号、斯韦尔号、斯陶尔号、特斯特号
 
 
 #PRTO_Acheron
-^The Acheron-class is the second generation destroyer unit for the British Empire, and $LINK<upgrades=GCON_Upgrade> to the $LINK<R-class Destroyer=PRTO_R>.
+^阿克龙级是大英帝国的第二代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<Ｒ级驱逐舰=PRTO_R>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+^{奖励:}$LINK<探测隐形单位=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>
 ^
-^{Total Hit Points @ Regular:} 3
+^{常规总生命值:}３
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_British>了解帝国时代(AoI)中皇家海军鱼雷艇、驱逐舰和潜艇的代际演进。
 ^
-^The Acherons had more powerful machinery and were capable of higher speeds than their predecessors. HMS Acheron was named for a river of Hades in Greek mythology. (More...)
-
+^阿克龙级主机功率更为强劲,航速也高于其前辈舰艇。阿克龙号以希腊神话中冥河的一条支流命名。(More...)
 #DESC_PRTO_Acheron
-^{General Characteristics}:
+^{一般特性}:
 ^
-^First Laid Down: January 1910
-^Standard Displacement: 790 tons
-^Length: 255 feet (77.7m) 
-^Beam: 26 ft (7.9m) 
-^Draft: 9 feet (2.7m)
-^Main Engines: Steam turbines; 15,500 hp, 3 shafts
-^Max Speed: 29 knots
-^Armament: 2 4in (101mm); 2 12 pounder QF; 2 21in (53.3cm) torpedo tubes
-^Complement: 72
+^首舰铺设龙骨:１９１０年１月
+^标准排水量:７９０吨
+^全长:２５５英尺（７７.７米）
+^船宽:２６英尺（７.９米）
+^吃水:９英尺（２.７米）
+^主机:蒸汽轮机,１５,５００马力,三轴
+^最高航速:２９节
+^武器:２门４英寸（１０１毫米）炮;２门１２磅速射炮;２具２１英寸（５３.３厘米）鱼雷发射管
+^编制:７２
 ^
-^Acheron Class Ships: HMS Acheron, HMS Archer, HMS Ariel, HMS Attack, HMS Badger, HMS Beaver
-
+^阿克龙级舰艇:阿克龙号、射手号、精灵号、攻击号、獾号、海狸号
 
 #PRTO_M
-^The M-Class Destroyers are the British Empire's third generation destroyers, and they $LINK<upgrade=GCON_Upgrade> to the $LINK<W-class=PRTO_W> destroyer.
+^Ｍ级驱逐舰是大英帝国的第三代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<Ｗ级=PRTO_W>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{奖励:}$LINK<探测隐形单位=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>;$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_British>了解帝国时代(AoI)中皇家海军鱼雷艇、驱逐舰和潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
+^{常规总生命值:}４ (More...)
 #DESC_PRTO_M
-^{General Characteristics}:
+^{一般特性}:
 ^
-^First Laid Down: 1913
-^Standard Displacement: 994 tons
-^Length: 269 feet (82m) 
-^Beam: 27 ft (8.4m) 
-^Draft: 9 feet (2.7m)
-^Main Engines: Steam turbines; 25,000 hp, 3 shafts
-^Max Speed: 34 knots
-^Armament: 3 4in (101mm); 2 21in (53.3cm) torpedo tubes
-^Complement: 85
-
+^首舰铺设龙骨:１９１３年
+^标准排水量:９９４吨
+^全长:２６９英尺（８２米）
+^船宽:２７英尺（８.４米）
+^吃水:９英尺（２.７米）
+^主机:蒸汽轮机,２５,０００马力,三轴
+^最高航速:３４节
+^武器:３门４英寸（１０１毫米）炮;２具２１英寸（５３.３厘米）鱼雷发射管
+^编制:８５
 
 #PRTO_R
-^The R-class is the British Empire's fourth generation destroyer design, and they $LINK<upgrade=GCON_Upgrade> to the $LINK<S-class destroyer=PRTO_S>.
+^Ｒ级是大英帝国的第四代驱逐舰设计,可$LINK<升级=GCON_Upgrade>为$LINK<Ｓ级驱逐舰=PRTO_S>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{奖励:}$LINK<探测隐形单位=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>;$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_British>了解帝国时代(AoI)中皇家海军鱼雷艇、驱逐舰和潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
+^{常规总生命值:}４ (More...)
 #DESC_PRTO_R
-^{General Characteristics}:
+^{一般特性}:
 ^
-^First Laid Down: 1916
-^Standard Displacement: 975 tons
-^Length: 276 feet (84m) 
-^Beam: 27 ft (8.4m) 
-^Draft: 9 feet 10 inches (3m)
-^Main Engines: Steam turbines; 27,000 hp, 2 shafts
-^Max Speed: 36 knots
-^Armament: 3 4in (101mm); 4 21in (53.3cm) torpedo tubes
-^Complement: 82
-
+^首舰铺设龙骨:１９１６年
+^标准排水量:９７５吨
+^全长:２７６英尺（８４米）
+^船宽:２７英尺（８.４米）
+^吃水:９英尺１０英寸（３米）
+^主机:蒸汽轮机,２７,０００马力,双轴
+^最高航速:３６节
+^武器:３门４英寸（１０１毫米）炮;４具２１英寸（５３.３厘米）鱼雷发射管
+^编制:８２
 
 
 #PRTO_W
-^The W-class destroyer is the British Empire's fifth generation destroyer, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Modified W-class=PRTO_Modified_W> destroyer.
+^Ｗ级驱逐舰是大英帝国的第五代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<改良Ｗ级=PRTO_Modified_W>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{奖励:}$LINK<探测隐形单位=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空防御加成=GCON_AAA>
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_British>了解帝国时代(AoI)中皇家海军鱼雷艇、驱逐舰和潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
+^{常规总生命值:}４ (More...)
 #DESC_PRTO_W
-^The Admiralty W-class comprised 21 vessels, all ordered in December 1916, although the two ships ordered from Yarrow were cancelled in April 1917, and replaced by orders for two Yarrow S class (Tomahawk and Torch). The Admiralty W-class ships were a follow on from the Admiralty V class, with minimal changes, primarily a triple torpedo tube mounting replacing the original two-tube mounting. Another difference was that they had a taller mainmast. 
+^海军部Ｗ级共２１艘舰艇,均于１９１６年１２月订购,但向亚罗船厂订购的两艘于１９１７年４月取消,改由两艘亚罗Ｓ级（战斧号与火炬号）订单取代。海军部Ｗ级是海军部Ｖ级的后续型号,改动甚微,主要变化是以三联装鱼雷发射管取代了原先的双联装发射管。另一变化是其主桅更高。
 ^
-^{General characteristics}:
+^{一般特性}:
 ^
-^Displacement: 1,100 tons
-^Speed: 34 knots (63 km/h)
-^Draught: 9 feet (2.7m) standard, 11 feet, 3 inches (3.4m) deep
-^Propulsion: 3 Yarrow type Water-tube boilers (White-Forster type in Winchelsea, Winchester),   Brown-Curtis steam
-turbines (Parsons in Waterhen, Wrestler, Wryneck), 2 shafts, 27,000 shp
-^Complement: 110
-^Armament:  4 x QF 4 in Mk.V (10.2cm L/45), mount P Mk.I  2 x QF 2-pdr Mk.II "pom-pom" (40 mm L/39) or;  1 x QF 12-pdr
-20 cwt Mk.I (76 mm), mount HA Mk.II 6 (2x3) tubes for 21-inch (53cm) torpedoes
-
+^排水量:１,１００吨
+^航速:３４节（６３公里／小时）
+^吃水:９英尺（２.７米,标准）,１１英尺３英寸（３.４米,满载）
+^动力:３台亚罗型水管锅炉（温切尔西号、温彻斯特号为怀特-福斯特型）,布朗-柯蒂斯蒸汽
+轮机（水鸡号、摔跤者号、歪脖子号为帕森斯型）,双轴,２７,０００轴马力
+^编制:１１０
+^武器:４门ＱＦ ４英寸Ｍｋ.Ｖ（１０.２厘米Ｌ／４５）炮,Ｐ Ｍｋ.Ｉ型炮座;２门ＱＦ ２磅炮Ｍｋ.ＩＩ式乒乓炮（４０毫米Ｌ／３９）或;１门
+ＱＦ １２磅２０英担Ｍｋ.Ｉ（７６毫米）炮,ＨＡ Ｍｋ.ＩＩ型炮座;６（２×３）具２１英寸（５３厘米）鱼雷发射管
 
 #PRTO_S
-^The S-class destroyer is the British Empire's sixth generation of Destroyer designs, and it $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Modified W-class=PRTO_Modified_W> destroyers are available. 
+^Ｓ级驱逐舰是大英帝国的第六代驱逐舰设计,一旦$LINK<改良Ｗ级=PRTO_Modified_W>驱逐舰可用时,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{奖励:}$LINK<探测隐形单位=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>;$LINK<快速护航／袭击商船=GCON_FE_CR>;$LINK<防空防御加成=GCON_AAA>
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_British>了解帝国时代(AoI)中皇家海军鱼雷艇、驱逐舰和潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
+^{常规总生命值:}４ (More...)
 #DESC_PRTO_S
-^These ships were a group of ６７ vessels built from １９１７ for the Royal Navy. The design was based on the Admiralty modified R-class, and had names beginning with S and T. They were built in three discrete groups; the Admiralty S-class comprised ５５ vessels (excluding two that were cancelled), built in two batches that were ordered in May and June １９１７ respectively, while ７ vessels were built to a distinct design by Yarrow, and ５ more to another distinct design by Thornycroft.  All ships had ２ funnels, a long fo'c'sle and a tall bridge which, unusually, was located behind the break in the main deck. Most of these ships commissioned after World War I, but only eleven survived to serve in World War II. The remainder were scrapped in the mid to late １９３０s.
+^这些舰艇是为英国皇家海军建造的一批６７艘舰艇，于１９１７年开始建造。其设计基于海军部改良型Ｒ级，舰名以Ｓ和Ｔ开头。它们分三组建造：海军部Ｓ级共５５艘（不包括两艘已取消的），分两批于１９１７年５月与６月分别订购；另有７艘由亚罗船厂按独特设计建造，５艘由桑尼克罗夫特船厂按另一独特设计建造。所有舰艇均设有２个烟囱、一段长艏楼和高耸的舰桥，舰桥异常地设置在主甲板断阶之后。这些舰艇大多于一战后才服役，但只有１１艘存活至二战时仍在役。其余于１９３０年代中后期被报废。
 ^
-^{General characteristics}:
+^{总体特征}：
 ^
-^Displacement: １,０７５ tons
-^Length: ２７６ feet (８４ m)
-^Beam: ２６ feet ９ inches (８.２ m) 
-^Draught: １０ feet １０ inches (３.３ m)
-^Propulsion: Brown-Curtis, steam turbines, ２ shafts, ２７,０００ shp
-^Speed: ３６ knots
-^Range: ２５０-３００ tons of oil
-^Complement: ９０
-^Armament:   ３ 脳 QF ４-inch (１０.２cm) Mark IV guns, mount P Mk. IX  １ 脳 QF ２-pdr Mark II "pom-pom"  ４ 脳 Lewis Guns;  ２ 脳
-twin tubes for ２１-inch (５３cm) torpedoes;  ２ 脳 fixed １４-inch (３６cm) tubes for torpedoes (later removed)
+^排水量：１，０７５吨
+^全长：２７６英尺（８４米）
+^船宽：２６英尺９英寸（８.２米） 
+^吃水：１０英尺１０英寸（３.３米）
+^动力：布朗-柯蒂斯蒸汽轮机，２轴，２７，０００轴马力
+^速度：３６节
+^航程：２５０—３００吨燃油
+^编制：９０人
+^武备：  ３ × QF ４英寸（１０.２厘米）Mark IV 炮，IX 型 P 座； １ × QF ２磅 Mark II 砰砰炮； ４挺路易斯机枪； ２具双联
+２１英寸（５３厘米）鱼雷发射管； ２具固定１４英寸（３６厘米）鱼雷发射管（后拆除）
 
 
 #PRTO_Modified_W
-^The British Empire's Modified W-class destroyers are upgraded versions of the $LINK<W-class Destroyers=PRTO_W>, and may not be upgraded further.
+^英国帝国的改良型 W 级驱逐舰是$LINK<W 级驱逐舰=PRTO_W>的升级型号，且不能再升级。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{加成：}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制范围=GCON_ZOC>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空加成=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_British>了解皇家海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规生命值：}４(More...)
 
 #DESC_PRTO_Modified_W
-^The two batches of orders placed in 1918 introduced the new BL 4.7-inch (11.9cm) Mark I gun, as well as providing triple torpedo tubes as a standard armament. Fourteen vessels were ordered to this revised design in January 1918 (as well as the two Thornycroft ships to a variant design), of which seven were subsequently canceled. 
+^１９１８年下达的两批订单引入了新型 BL ４.７英寸（１１.９厘米）Mark I 炮，并将三联装鱼雷发射管作为标准武备。１９１８年１月据此改良设计订购了１４艘（另有两艘桑尼克罗夫特舰艇采用变型设计），其中７艘随后被取消。
 ^
-^{General characteristics}:
+^{总体特征}：
 ^
-^Other $LINK<upgrades=GCON_Upgrade> over the original W class -
-^Displacement: 1,140 tons standard, 1,550 tons full
-^Beam: 30 feet (9.1m) 
-^Draught: 10 feet, 11 inches (3.1m)
-^Propulsion: 3 Yarrow type Water-tube boilers, Brown-Curtis steam turbines, 2 shafts, 30,000 shp
-^Speed: 32 knots (59.3km/h)
-^Range: 320-370 tons oil, 3,500 nmi at 15 knots, 900 nmi at 32 knots
-^Complement: 134
+^对原 W 级的其他$LINK<升级项目=GCON_Upgrade>—
+^排水量：１，１４０吨（标准），１，５５０吨（满载）
+^船宽：３０英尺（９.１米） 
+^吃水：１０英尺１１英寸（３.１米）
+^动力：３台亚罗式水管锅炉，布朗-柯蒂斯蒸汽轮机，２轴，３０，０００轴马力
+^速度：３２节（５９.３千米/小时）
+^航程：３２０—３７０吨燃油，１５节时３，５００海里，３２节时９００海里
+^编制：１３４人
 
 
 #PRTO_Banshee
-^The Charger-class is the British Empire's first generation of torpedo boats. They are pre-placed and cannot be built. It $LINK<upgrades=GCON_Upgrade> to the $LINK<River-class destroyer=PRTO_River>.
+^冲锋者级是英国帝国的第一代鱼雷艇。它们为预设单位，不可建造，可$LINK<升级=GCON_Upgrade>为$LINK<江河级驱逐舰=PRTO_River>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC> 
+^{加成：}$LINK<控制范围=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_British>了解皇家海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规生命值：}２(More...)
 
 #DESC_PRTO_Banshee
-^The invention of the self-propelled torpedo by Robert Whitehead and Austrian Navy Captain Giovanni Luppis in 1866, combined with the swift and small torpedo boat invented by John Ericsson in the late 19th century, posed a threat to battleships. Large numbers of torpedo boats could overwhelm a battleship's defenses and sink it, or distract the battleship and make it vulnerable to  opposing capital ships. Torpedo boats proved devastatingly effective in the Chilean Civil War of 1891. The defense against torpedo boats was clear: small warships accompanying the fleet that could screen and protect it from attack  by torpedo boats. Several European navies developed vessels variously known as torpedo boat "catchers", "hunters" and "destroyers".  However, the early designs lacked the range and speed to keep up with the fleet they were supposed to protect. In 1892, the Third Sea Lord, Rear Admiral Jackie Fisher, ordered the development of a new design of ships equipped with the then novel water-tube boilers and quick-firing small calibre guns.
+^１８６６年，罗伯特·怀特海德与奥地利海军上尉乔瓦尼·卢皮斯共同发明了自航鱼雷；约翰·埃里克森则在１９世纪末发明了迅捷小巧的鱼雷艇，二者对战列舰构成威胁。大量鱼雷艇可压垮战列舰防御并将其击沉，或分散其注意力，使对方主力舰获得可乘之机。鱼雷艇在１８９１年的智利内战中表现出毁灭性的效果。对抗鱼雷艇的防御方法显而易见：派遣小型军舰随行舰队，警戒并保护舰队免遭鱼雷艇攻击。多支欧洲海军开发出各种被称为鱼雷艇捕捉者、猎手和驱逐舰的舰艇。然而早期设计航速不足，无法跟上本应保护的舰队。１８９２年，第三海务大臣杰克·费舍尔海军少将下令研发一种采用当时新颖的水管锅炉与速射小口径火炮的新舰型。
 ^
-^{General Characteristics}:
+^{总体特征}：
 ^
-^Displacement: 240 tons
-^Speed: 26.78 knots (49.60 km/h)
-^Range 3,000 nautical miles (5,600 km)
-^Complement: 46
-^Armament: 1 x 12-pounder gun; three torpedo tubes (bow tube later removed).
+^排水量：２４０吨
+^速度：２６.７８节（４９.６０千米/小时）
+^航程：３，０００海里（５，６００千米）
+^编制：４６人
+^武备：１门 １２磅炮；三具鱼雷发射管（舰首发射管后拆除）
 ^
-^Charger-class ships: HMS Havock, HMS Hornet, HMS Daring, HMS Decoy, HMS Banshee, HMS Ferret, HMS Lynx
+^冲锋者级舰艇：HMS Havock、HMS Hornet、HMS Daring、HMS Decoy、HMS Banshee、HMS Ferret、HMS Lynx
 
 
 #PRTO_Earnest
-^The Quail-class is the second generation torpedo boat available to the British Empire, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Acheron-class destroyer=PRTO_Acheron>.
+^鹌鹑级是英国帝国的第二代鱼雷艇，可$LINK<升级=GCON_Upgrade>为$LINK<阿克隆级驱逐舰=PRTO_Acheron>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC> 
+^{加成：}$LINK<控制范围=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_British>了解皇家海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 3
+^{常规生命值：}３
 ^
-^The Quails were launched in 1895. They were transitional ships between the torpedo boat and the destroyer. (More...)
+^鹌鹑级于１８９５年下水。它们是从鱼雷艇过渡到驱逐舰的过渡型舰艇。(More...)
 
 #DESC_PRTO_Earnest
-^{General Characteristics}:
+^{总体特征}：
 ^
-^First Laid Down: 1895
-^Standard Displacement: 350 tons
-^Length: 210ft (64m)
-^Machinery: Triple Expansion; 6,000 ihp
-^Max Speed: 30 knots
-^Armament: 1 12 pounder: 5 6 pounder: 2 18in (46cm) torpedo tubes
+^铺设：１８９５年
+^标准排水量：３５０吨
+^全长：２１０英尺（６４米）
+^机械：三段膨胀式蒸汽机；６，０００指示马力
+^最大速度：３０节
+^武备：１门１２磅炮；５门６磅炮；２具１８英寸（４６厘米）鱼雷发射管
 
-^Quail Class Ships: HMS Quail, HMS Sparrowhawk, HMS Thrasher, and HMS Virago
+^鹌鹑级舰艇：HMS Quail、HMS Sparrowhawk、HMS Thrasher 与 HMS Virago
 
 
 #PRTO_A
-^The A-class is the British Empire's first generation submarine design, and $LINK<upgrades=GCON_Upgrade> to the $LINK<E-class
-Submarine=PRTO_E>. 
+^A 级是英国帝国的第一代潜艇设计，$LINK<升级=GCON_Upgrade>为$LINK<E 级
+潜艇=PRTO_E>。
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+^{警告！}本单位将在深海地块$LINK<沉没=GCON_Sink>！
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units> 
+^{加成：}$LINK<隐形=GCON_Invisible_Units> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_British>了解皇家海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规生命值：}２(More...)
 
 #DESC_PRTO_A
-^HMS A 1 was the first British designed submarine and was built to the specifications drawn up by the Submarine Flotilla's Captain Bacon, R.N., and Vickers. These boats were essentially improved Holland 1 boats with enhancements such at a conning tower. The last ships in the class were built with heavy oil engines instead of the highly volatile gasoline engines. Although suitable only for coastal use, the A 1 Class Submarine was a success and provided a major advance in the Royal Navy's build-up of a submarine arm. 
+^HMS A １ 是第一艘英国设计的潜艇，按潜艇中队培根海军上校与维克斯公司共同拟订的规格建造。这些艇本质上是 Holland １ 型艇的改进型，增设了指挥塔等改进。该级最后建造的艇以重油发动机替代了高挥发性的汽油发动机。尽管仅适用于沿海使用，A １ 级潜艇仍属成功之作，为皇家海军潜艇部队的建立作出了重大推进。
 ^
-^{General Characteristics}:
+^{总体特征}：
 ^
-^First Laid Down:  January 1902
-^Standard Displacement: 190 tons; Submerged Displacement: 205.5 tons
-^Length Overall: 105 feet, 6 inches (32.1m) 
-^Beam: 12 feet, 9 inches (3.8m) 
-^Draft: 12 feet, 5 inches (3.8m)
-^Shafts:  1
-^Max Speed: 11 knots/ (20km/h); Max speed submerged: 7 knots (13 km/h)
-^Range: 320 miles (600km) 
-^Submerged range: 30 miles (55km)
-^Cruising Speed: 10 knots (18km/h)
-^Cruising Endurance: 1 day at 5 knots
-^Armament: 1 torpedo tube with 4 torpedoes
+^铺设：１９０２年１月
+^标准排水量：１９０吨；水下排水量：２０５.５吨
+^全长：１０５英尺６英寸（３２.１米） 
+^船宽：１２英尺９英寸（３.８米） 
+^吃水：１２英尺５英寸（３.８米）
+^轴数：１
+^最大速度：１１节（２０千米/小时）；水下最大速度：７节（１３千米/小时）
+^航程：３２０英里（６００千米） 
+^水下航程：３０英里（５５千米）
+^巡航速度：１０节（１８千米/小时）
+^续航力：５节航速下１天
+^武备：１具鱼雷发射管，备雷４枚
 ^
-^A 1 Class Ships: HMS A 1, HMS A 10, HMS A 11, HMS A 12, HMS A 13, HMS A 2, HMS A 3, HMS A 4, HMS A 5, HMS A 6,  HMS A
-7, HMS A 8, HMS A 9
+^A １ 级舰艇：HMS A １、HMS A １０、HMS A １１、HMS A １２、HMS A １３、HMS A ２、HMS A ３、HMS A ４、HMS A ５、HMS A ６、HMS A
+７、HMS A ８、HMS A ９
 
 
 #PRTO_C
-^The C-class is the British Empire's second generation submarine design, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<H-class Submarine=PRTO_H>. 
+^C 级是英国帝国的第二代潜艇设计，$LINK<升级=GCON_Upgrade>为$LINK<H 级潜艇=PRTO_H>。
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+^{警告！}本单位将在深海地块$LINK<沉没=GCON_Sink>！
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units> 
+^{加成：}$LINK<隐形=GCON_Invisible_Units> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_British>了解皇家海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规生命值：}２(More...)
 
 #DESC_PRTO_C
-^The C-class submarine was virtually identical to the B-class. Both classes were a major improvement over the the earlier A-class, particularly in terms of endurance, but were not open-ocean capable boats.
+^C 级潜艇与 B 级几乎完全相同。这两级均较此前的 A 级有大幅改进，尤其在续航力方面，但仍无法远洋作战。
 ^
-^{General Characteristics}:
+^{总体特征}：
 ^
-^Built By Shipbuilder:  Vickers At Barrow
-^First Laid Down:  Jan. 1905
-^Standard Displacement: 290 tons; submerged displacement: 320 tons
-^Length Overall: 142 feet, 2 inches (43.3m) 
-^Beam: 13 feet, 7 inches (4.14m) 
-^Draft: 13 feet, 6 inches (4.14m)
-^Shafts: 1
-^Speeds: Max 13 knots (24km/h) 
-^Cruising: 9 knots (17km/h); Max submerged: 8 knots (15km/h)
-^Range: 1300 miles (2400km); Submerged Range: 16 miles (30km)
-^Complement: 16
-^Cruising Endurance: 5 days
-^Armament: 2 x bow torpedo tubes, 4 torpedoes
+^建造方：维克斯公司（巴罗船厂）
+^铺设：１９０５年１月
+^标准排水量：２９０吨；水下排水量：３２０吨
+^全长：１４２英尺２英寸（４３.３米） 
+^船宽：１３英尺７英寸（４.１４米） 
+^吃水：１３英尺６英寸（４.１４米）
+^轴数：１
+^速度：最大１３节（２４千米/小时）
+^巡航：９节（１７千米/小时）；水下最大：８节（１５千米/小时）
+^航程：１，３００英里（２，４００千米）；水下航程：１６英里（３０千米）
+^编制：１６人
+^续航力：５天
+^武备：舰首２具鱼雷发射管，备雷４枚
 ^
-^C-class submarines (Total 38): HMS C 1 through HMS C 38.
+^C 级潜艇（共３８艘）：HMS C １ 至 HMS C ３８。
 
 
 #PRTO_E
-^The E-class is the British Empire's third generation submarine design, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<L-class submarine=PRTO_L>. 
+^E 级是英国帝国的第三代潜艇设计，$LINK<升级=GCON_Upgrade>为$LINK<L 级潜艇=PRTO_L>。
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+^{警告！}本单位将在深海地块$LINK<沉没=GCON_Sink>！
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+^{加成：}$LINK<隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI. (More...)
+^点击$LINK<此处=GCON_DD_and_SS_British>了解皇家海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。(More...)
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规生命值：}２(More...)
 
 #DESC_PRTO_E
-^The E-class submarines were very similar to the D-class but they were fitted with a twelve-pounder gun and had additional torpedo tubes. The E-class was the main submarine used by the Submarine Service in World War One, and it saw action in the Atlantic, Baltic, Dardanelles and the North Sea. In all, 58 were built. The design was so successful that the L-class that was used in World War Two was near enough a carbon-copy of the  E-class, only bigger in all dimensions. These boats were completed between 1913-1916, 20 of them in the Barrow shipyard. The need for these submarines was so great once the war had started that work was shared amongst 13 shipyards. The most unusual feature of this class were the two beam torpedo tubes designed to fire at a 90-degree angle from the ship's centerline.
+^E 级潜艇与 D 级潜艇非常相似，但配备了一门１２磅炮，并增设了鱼雷发射管。E 级是一战期间潜艇部队的主力潜艇，曾在大西洋、波罗的海、达达尼尔海峡与北海作战。总共建造了５８艘。其设计极为成功，二战中使用的 L 级几乎就是 E 级的翻版，只是所有尺寸均更大。这些艇于１９１３—１９１６年间完工，其中２０艘在巴罗船厂建造。战争爆发后对这些潜艇需求迫切，工程由１３家船厂分担。该级最不同寻常的特点是两具舷侧鱼雷发射管，设计为可与船中线成９０度角发射。
 ^
-^{General Characteristics}:
+^{总体特征}：
 ^
-^First Laid Down  Feb. 1911
-^Standard Displacement: 667 tons: Submerged Displacement: 807 tons
-^Length Overall: 180 feet, 11 inches (55.1m) 
-^Beam: 15 feet, 1 inch (4.6m) 
-^Draft: 15 feet (4.6m)
-^Shafts: 2
-^Max Speed: 15 knots (28 km/h); maximum submerged: 10 knots (18km/h) 
-^Cruising Speed: 10 knots (18km/h)
-^Range: 3000 miles (5500km); Submerged: 65 miles (120km)
-^Complement: 30 
-^Cruising Endurance: 11 days
-^Torpedo Tubes:  4x (1 bow, 1 stern, 2 beam and 8 torpedoes) or 5x (2 bow, 1 stern, 2 beam and 10 torpedoes)
-^Other Armament: 1 x 12 pounder gun (76mm)
+^铺设：１９１１年２月
+^标准排水量：６６７吨；水下排水量：８０７吨
+^全长：１８０英尺１１英寸（５５.１米） 
+^船宽：１５英尺１英寸（４.６米） 
+^吃水：１５英尺（４.６米）
+^轴数：２
+^最大速度：１５节（２８千米/小时）；水下最大：１０节（１８千米/小时） 
+^巡航速度：１０节（１８千米/小时）
+^航程：３，０００英里（５，５００千米）；水下：６５英里（１２０千米）
+^编制：３０人 
+^续航力：１１天
+^鱼雷发射管：４具（１艏、１艉、２舷侧，共８雷）或５具（２艏、１艉、２舷侧，共１０雷）
+^其它武备：１门１２磅（７６毫米）炮
 ^
-^E Class Ships: HMS E 1 though HMS E 57
+^E 级舰艇：HMS E １ 至 HMS E ５７
 
 
 #PRTO_H
-^The H-class is the British Empire's fourth generation submarine design, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<L-class submarines=PRTO_L>.
+^H 级是英国帝国的第四代潜艇设计，$LINK<升级=GCON_Upgrade>为$LINK<L 级潜艇=PRTO_L>。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+^{加成：}$LINK<隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI. (More...)
+^点击$LINK<此处=GCON_DD_and_SS_British>了解皇家海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。(More...)
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规生命值：}２(More...)
 
 #DESC_PRTO_H
-^The British H-class submarines were identical in all respects to the American H-class Submarine, and was designed for short-range coastal use. The components of the boats were built in the United States and then shipped to Canada where they were assembled.These boats were popular in the Royal Navy, as they were excellent sea-keepers, very stable and easy to control, with quick diving characteristics. They had four watertight compartments, reliable machinery, and the four forward tubes gave them impressive firepower.
+^英国 H 级潜艇在所有方面均与美国 H 级潜艇相同，专为短程沿海使用设计。这些艇的部件在美国制造，然后运到加拿大组装。这些艇在皇家海军中颇受欢迎，因其航海性能优良、稳定性高且易于控制，下潜迅速。它们设有四个水密舱，机械可靠，前部四具鱼雷发射管赋予强大火力。
 ^
-^{General Characteristics}:
+^{总体特征}：
 ^
-^First Laid Down: Jan. 1917
-^Standard Displacement: 440 tons; 500 tons submerged
-^Length Overall: 171 feet (52.12m) 
-^Beam: 15 feet, 9 inches (4.8m) 
-^Draft: 12 feet, 6 inches (3.81m)
-^Main Engines: 480 Horsepower; submerged: 380 hp, 2 shafts
-^Max Speed: 13 knots (24km/h)
-^Bunkerage Ton: 16
-^Range: 1900 miles (3500km); submerged 23 miles (43km)
-^Speed: 8 knots (14.8km/h); Submerged: 10.5 knots (19.5km/h)
-^Complement: 22
-^Endurance: 9 Days
-^Maximum diving depth: 100 feet (30 m)
-^Armament: 4 torpedo tubes, 2 X BR 0.303in Lewis Gun
-^Hull Type:  Single Hull
+^铺设：１９１７年１月
+^标准排水量：４４０吨；水下：５００吨
+^全长：１７１英尺（５２.１２米） 
+^船宽：１５英尺９英寸（４.８米） 
+^吃水：１２英尺６英寸（３.８１米）
+^主机：４８０马力；水下３８０马力，２轴
+^最大速度：１３节（２４千米/小时）
+^燃油舱容：１６吨
+^航程：１，９００英里（３，５００千米）；水下２３英里（４３千米）
+^速度：８节（１４.８千米/小时）；水下：１０.５节（１９.５千米/小时）
+^编制：２２人
+^续航力：９天
+^最大下潜深度：１００英尺（３０米）
+^武备：４具鱼雷发射管；２挺 BR ０.３０３ 英寸路易斯机枪
+^船体型式：单壳
 ^
-^H Class Ships: A total of 43 H Class and improved H Class submarine were completed.
+^H 级舰艇：共计４３艘 H 级及改进型 H 级潜艇建成。
 
 
 #PRTO_L
-^The L-class is the British Empire's fifth generation submarine class, and they $LINK<upgrade=GCON_Upgrade> to the $LINK<Improved
-L-class=PRTO_Improved_L> submarine.
+^L 级是英国帝国的第五代潜艇级，它们$LINK<升级=GCON_Upgrade>为$LINK<改进型
+L 级=PRTO_Improved_L>潜艇。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+^{加成：}$LINK<隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI. (More...)
+^点击$LINK<此处=GCON_DD_and_SS_British>了解皇家海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。(More...)
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规生命值：}２(More...)
 
 #DESC_PRTO_L
-^The British L-class submarines were designed for medium range ocean use. An enlarged development on the previously successful E-class, the L-class were built in three groups with variations of the armament. They were the first Royal Navy submarines to carry a proportion of their diesel fuel in their external ballast tanks. 
+^英国 L 级潜艇专为中程远海使用而设计。它是在此前成功的 E 级基础上放大的发展型号，分三批建造，武备略有差异。它们是首批将部分柴油燃料携带于外部压载水舱的皇家海军潜艇。
 ^
-^{General Characteristics}:
+^{总体特征}：
 ^
-^First Laid Down: Jan. 1917
-^Standard Displacement: 890 tons; submerged, 1080 tons
-^Length Overall: 238 feet, 6 inches (72.7m) 
-^Beam: 23 feet, 6 inches (7.1m) 
-^Draft: 11 feet, 2 inches (3.4m)
-^Main Engines: 2400 hp, 2 shafts
-^Max Speed: 18 knots (33.3km/h)
-^Bunkerage: 76 tons
-^Range Mile 3800 miles (7100km); submerged 75 miles (121km)
-^Speed: 10 knots (18.5km/h); submerged 7 knots (13 km/h)
-^Complement:  35
-^Cruising Endurance: 14 days
-^Hull Type: Single Hull
-^Armament: 4 x torpedo tubes; 1 X 4-inch (1.2cm); . 40-cal QF Mark IV; 2 X BR 0.303-inch Lewis Gun
+^铺设：１９１７年１月
+^标准排水量：８９０吨；水下：１，０８０吨
+^全长：２３８英尺６英寸（７２.７米） 
+^船宽：２３英尺６英寸（７.１米） 
+^吃水：１１英尺２英寸（３.４米）
+^主机：２，４００马力，２轴
+^最大速度：１８节（３３.３千米/小时）
+^燃油舱容：７６吨
+^航程：３，８００英里（７，１００千米）；水下７５英里（１２１千米）
+^速度：１０节（１８.５千米/小时）；水下７节（１３千米/小时）
+^编制：３５人
+^续航力：１４天
+^船体型式：单壳
+^武备：４具鱼雷发射管；１门４英寸（１０.２厘米）.４０-cal QF Mark IV 炮；２挺 BR ０.３０３ 英寸路易斯机枪
 ^
-^L Class Ships:  28 non-consecutive pennant numbers commencing with HMS L1
+^L 级舰艇：自 HMS L１ 起的２８个非连续舷号
 
 
 #PRTO_Improved_L
-^The British Empire's improved L-class is a modification of the $LINK<L-class Submarine=PRTO_L>, and it cannot be upgraded.
+^英国帝国的改进型 L 级是$LINK<L 级潜艇=PRTO_L>的改装型号，不可再升级。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+^{加成：}$LINK<隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_British> to learn more about the generational evolution of Royal Navy torpedo boats, destroyers, and submarines in AoI. (More...)
+^点击$LINK<此处=GCON_DD_and_SS_British>了解皇家海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。(More...)
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规生命值：}２(More...)
 
 #DESC_PRTO_Improved_L
-^The British L-class submarines were designed for medium range ocean use. An enlarged development on the previously successful E-class, the L-class were built in three groups with variations of the armament. They were the first Royal Navy submarines to carry a proportion of their diesel fuel in their external ballast tanks.
+^英国 L 级潜艇专为中程远海使用而设计。它是在此前成功的 E 级基础上放大的发展型号，分三批建造，武备略有差异。它们是首批将部分柴油燃料携带于外部压载水舱的皇家海军潜艇。
 ^
-^{General Characteristics}:
+^{总体特征}：
 ^
-^First Laid Down: August 1918
-^Standard Displacement: 890 tons; submerged: 1080 tons
-^Length Overall: 238 feet, 6 inches (72.7m) 
-^Beam: 23 feet, 6 inches (7.1m) 
-^Draft: 11 feet, 2 inches (3.4m)
-^Main Engines: 2400 hp, 2 shafts
-^Max Speed: 18 knots (33.3km/h); submerged 10 knots (18.5km/h)
-^Bunkerage: 76 tons
-^Range: 3800 miles (7100km); submerged 75 miles (140km)
-^Cruising Speed: 10 knots (18.5km/h); submerged: 7 knots (13 km/h)
-^Complement: 35
-^Cruising Endurance: 14 days
-^Hull Type:  Single Hull
-^Armament: 4 x torpedo tubes; Gun 1 X BR 4-in (10.2cm); .40-cal. QF Mark IV; Gun 2 X BR 0.303-incj Lewis Gun
+^铺设：１９１８年８月
+^标准排水量：８９０吨；水下：１，０８０吨
+^全长：２３８英尺６英寸（７２.７米） 
+^船宽：２３英尺６英寸（７.１米） 
+^吃水：１１英尺２英寸（３.４米）
+^主机：２，４００马力，２轴
+^最大速度：１８节（３３.３千米/小时）；水下１０节（１８.５千米/小时）
+^燃油舱容：７６吨
+^航程：３，８００英里（７，１００千米）；水下７５英里（１４０千米）
+^巡航速度：１０节（１８.５千米/小时）；水下：７节（１３千米/小时）
+^编制：３５人
+^续航力：１４天
+^船体型式：单壳
+^武备：４具鱼雷发射管；火炮１门 BR ４英寸（１０.２厘米）.４０-cal. QF Mark IV；火炮２门 BR ０.３０３ 英寸路易斯机枪
 ^
-^The armament was increased when the 21-inch torpedoes came into service. The Group 3 boats had two QF 4-inch guns
-fore and aft of the lengthened conning tower. Also, 76 tons of fuel oil was carried in external wing tanks for the
-first time in British submarines.
+^当２１英寸鱼雷投入使用后，武备得到了加强。第３组艇在加长指挥塔前后各装一门 QF ４英寸炮。此外，７６吨燃油首次
+以潜艇外部翼舱形式装载，这在
+英国潜艇史上尚属首次。
 
 
 #PRTO_Argus_Hull
-^This British carrier is a $LINK<"King"=GCON_King> unit and cannot be built, but it $LINK<upgrades=GCON_Upgrade> to the $LINK<Argus-class=PRTO_Argus> aircraft carrier.
+^这艘英国航母是$LINK<王=GCON_King>级单位，不可建造，可$LINK<升级=GCON_Upgrade>为$LINK<Argus 级=PRTO_Argus>航母。
 ^
-^{Bonuses:} $LINK<Carrier=GCON_Carrier>
+^{加成：}$LINK<航母=GCON_Carrier>
 ^
-^Click $LINK<here=GCON_Naval_Aviation_British> to learn more about the generational evolution of the Royal Naval Air Service in AoI. (More...) 
+^点击$LINK<此处=GCON_Naval_Aviation_British>了解皇家海军航空队在帝国时代(AoI)中的世代演变。(More...) 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规生命值：}２(More...)
 
 #DESC_PRTO_Argus_Hull
 ^{General characteristics}:
