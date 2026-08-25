@@ -13355,6 +13355,7 @@ $LINK<雷沙迪耶=PRTO_Reshadiye>级无畏战列舰。
 ^波罗底诺级舰艇:波罗底诺号、沙皇亚历山大三世号、鹰号、基辅公爵号、苏沃洛夫号、光荣号
 
 
+
 #PRTO_Pavel
 ^沙皇保罗一世级是俄国第一代无畏战列舰,且无法升级。一旦$LINK<甘古特级无畏舰=PRTO_Gangut>可用,它便从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
@@ -14737,769 +14738,769 @@ Rhode Island (BB-１７)
 ^{常规总生命值:} １３（更多...）
 
 #DESC_PRTO_Tennessee_BB
-^Tennessee and her sister ship California, already incorporating many of the innovations of the New Mexico-class, were the first American battleships built to a "post-Jutland" hull design.As a result of extensive experimentation and testing, her underwater hull protection was much greater than that of previous battleships; and both her main and secondary batteries had fire-control systems. The Tennessee-class, and the three ships of the Colorado-class which followed, were identified by two heavy cage masts supporting large fire-control tops. This feature was to distinguish the "Big Five" from the rest of the battleship force until World War II.
+^田纳西号与其姊妹舰加利福尼亚号已采用新墨西哥级的多项创新,是为首款按日德兰后船体设计的美国战列舰。由于经过大量实验和测试,其水下船体防护远超此前的战列舰,且主副炮均配备射击控制系统。田纳西级及随后建造的三艘科罗拉多级战列舰均以两座重型笼式桅杆支撑大型射击指挥舱为标志。这一特征使五大舰在二战前区别于其他战列舰部队。
 ^
-^Since Tennessee's 14-inch (35.6cm) turret guns
-could be elevated to 30 degrees (rather than to the 15 degrees of earlier battleships) her heavy guns could reach out
-an additional 10,000 yards (9 km). Because battleships were then beginning to carry airplanes to spot long-range
-gunfire, Tennessee's ability to shoot "over the horizon" had a practical value.
+^由于田纳西号的１４英寸（３５.６厘米）炮塔炮
+仰角可达３０度（早期战列舰仅为１５度）,其重炮射程
+增加了１００００码（９公里）。由于战列舰开始搭载飞机以校正远程
+炮击,田纳西号超视距射击能力具有实战价值。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Displacement: 33,190 tons (40,950 after refit)
-^Length: 624 ft (190m) 
-^Beam: 97 ft 3 in (19.6m) 
-^Draft: 31 ft (9.4m)
-^Propulsion: Turbo-electric, 4 screws, 26,800  horsepower
-^Speed: 21 knots (39 km/h)
-^Capacity: (Fuel) 4,893 tons Oil (1,467,900 gallons)
-^Complement: 57 officers, 1,026 enlisted (peacetime), 1,407 (wartime)
-^Armament:   Main Battery: 12 x 14-inch (35.6Cm) .50 caliber Mark 4 in four triple turrets; 14 x 5-inch (12.7cm)
-.51-caliber in single Casemate mountings (7 per side)
+^排水量:３３１９０吨（改装后４０９５０吨）
+^全长:６２４英尺（１９０米） 
+^船宽:９７英尺３英寸（１９.６米） 
+^吃水:３１英尺（９.４米）
+^动力:涡轮电动,４轴,２６８００马力
+^航速:２１节（３９公里/小时）
+^燃油储量:４８９３吨燃油（１４６７９００加仑）
+^舰员:军官５７人,士兵１０２６人（和平时期）,１４０７人（战时）
+^武器:主炮:１２门１４英寸（３５.６厘米）/５０倍径４型炮,分装于４座三联装炮塔;１４门５英寸（１２.７厘米）
+/５１倍径炮,单装舷侧炮座（每舷７门）
 
 
 #PRTO_Colorado
-^The Colorado-class is the USA's third generation modern (oil-fired) battleship design, and it cannot be upgraded.
+^科罗拉多级是美国第三代现代（燃油）战列舰,不可升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+{加成:}$LINK<舰炮火力支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空=GCON_AAA>
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI. 
+^点击$LINK<此处=GCON_BB_American>了解帝国时代(AoI)中美国海军战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 13 (More...)
+{常规生命值:}１３(More...)
 
 #DESC_PRTO_Colorado
-^Built with FY １９１７ appropriations, and delayed by higher priorities during World War I, two of the Colorados were the last new U.S. battleships to enter service for nearly two decades, and the last U.S. battleships ever built to use the twin turrets. The fourth of the class, Washington, was the only new U.S. ship cancelled under the Washington Naval Treaty for the Limitation of Naval Armaments that had actually been launched when the treaty was signed.The three Colorados' ３２,６００-ton standard displacement was slightly heavier than that of the Tennessee class, and the power and accuracy of their １６-inch (４１cm) guns represented a notable improvement. The multi-layered anti-torpedo side protection system, armor, turbo-electric drive, and improved fire controls of the Tennessees were repeated in the Colorado, which were typical U.S. battleships of the day: robust, heavily-armed and armored but relatively slow. During the １９２０s and １９３０s, the five ships of these two classes were popularly known as the Battle Fleet's "Big Five."
+^科罗拉多级战列舰由１９１７财年拨款建造,并因一战期间的优先事项而延迟。其中的两艘是近二十年来美国入役的最后一型新战列舰,也是最后一批采用双联装炮塔的美国战列舰。该级第四艘华盛顿号是华盛顿海军军备限制条约签订时唯一实际已下水却被取消建造的美国新舰。科罗拉多级三艘舰３２０００吨的标准排水量略高于田纳西级,其１６英寸（４１厘米）炮的威力和精度是显著改进。多层防鱼雷舷侧防护系统、装甲、涡轮电力驱动和改进的射击指挥均沿袭自田纳西级,是当时典型的美国战列舰:坚固、重武装重装甲但相对缓慢。在二十世纪二三十年代,这两级的五艘舰被俗称为战斗舰队的五大舰。
 ^
-^{General characteristics}:
+{总体特征}:
 ^
-^Displacement: ３２,６００ tons
-^Length: ６２４ ft ３ in (１９０.２m) 
-^Beam: ９７ ft ４ in (２９.７m)  
-^Draft: ３８ ft (１１.６m).
-^Propulsion: ４ screws, Steam turbines with electric drive, ２８,９００ shp (２２ MW)
-^Speed: ２１ knots (３９ km/h)
-^Range: ８,０００ nautical miles (１５,０００ km) at １０ knots (１９ km/h) (design)
-^Complement: １,０８０ 
-^Armament:   Main battery: ８ 脳 １６-inch (４０.６cm) / ４５ caliber guns in four twin turrets;  １２ or １４ ５-inch (１２.７cm) / ５１
-caliber guns in single casemate mountings (six or seven guns on each side of the ship);  In the １９２０s ８ 脳 ５-inch / ２５
-anti-aircraft guns were added.
+^排水量:３２６００吨
+^全长:６２４英尺３英寸（１９０.２米） 
+^船宽:９７英尺４英寸（２９.７米）  
+^吃水:３８英尺（１１.６米）。
+^动力:４轴,蒸汽轮机带电力驱动,２８９００轴马力（２２兆瓦）
+^航速:２１节（３９公里/小时）
+^航程:８０００海里（１５０００公里）/１０节（１９公里/小时）（设计）
+^舰员:１０８０人 
+^武器:主炮:８门１６英寸（４０.６厘米）/４５倍径炮,分装于４座双联装炮塔;１２或１４门５英寸（１２.７厘米）/５１
+倍径炮,单装舷侧炮座（每舷６或７门）;二十年代又增装８门５英寸/２５
+倍径高射炮。
 
 
 #PRTO_Lexington
-^The Lexington-class is the USA's only battlecruiser class, and it cannot be upgraded.
+^列克星敦级是美国唯一的战列巡洋舰级,不可升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:}$LINK<舰炮火力支援=GCON_NGFS>;$LINK<快速护航/商船队袭击=GCON_FE_CR>;$LINK<防空=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_Cruisers_American> to learn more about the generational evolution of U.S. Navy cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_American>了解帝国时代(AoI)中美国海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 12 (More...)
+{常规生命值:}１２(More...)
 
 #DESC_PRTO_Lexington
-^The USS Lexington and was laid down as an advanced battlecruiser with increased armor and more powerful guns. In 1922 it was decided to convert it into an aircraft carrier. This is a "what if" unit which considers what might have happened if the Lexington had remained a battle cruiser.
+^列克星敦号原作为一款先进战列巡洋舰开工建造,增强了装甲并换装更强大的火炮。１９２２年决定将其改建为航空母舰。这是一个假设单位,设想若列克星敦号仍作为战列巡洋舰使用的情况。
 ^
-^{General Characteristics - as originally designed}:
+{总体特征——原设计方案}:
 ^
-^Laid down: 8 January 1921 
-^Reclassified: 1 July 1922 (Battlecruiser to CV)
-^Displacement: 44,200 tons
-^Length: 874 feet (overall) 
-^Beam: 105 feet 5.25 inches (32.1m) 
-^Draft: 31 feet (9m)
-^Propulsion and power: 16 × boilers at 300 psi; Geared turbines and electric drive; 4 × shafts; 180,000 shp
-^Speed: 33.25 knots
-^Range: 12,000 nautical miles at 10 knots
-^Armament: 8 × 16-inch (406 mm)/50 cal (4 × 2); 16 × 6-inch (152 mm)/53 cal.;  4 × 3-inch (76 mm)/50 cal.; 8 × 21-inch (533 mm) torpedo tubes, 4 submerged
-^Armor: 7 in (178 mm) belt; 5-9 in (130-230 mm) barbettes; 12 in (305 mm) conning tower; 11 in (280 mm) turret; 6 in (152 mm) side
+^开工:１９２１年１月８日 
+^重新分类:１９２２年７月１日（由战列巡洋舰改为航母）
+^排水量:４４２００吨
+^全长:８７４英尺（总长） 
+^船宽:１０５英尺５.２５英寸（３２.１米） 
+^吃水:３１英尺（９米）
+^动力:１６台锅炉,３００磅/平方英寸;齿轮减速轮机带电力驱动;４轴;１８００００轴马力
+^航速:３３.２５节
+^航程:１２０００海里/１０节
+^武器:８门１６英寸（４０６毫米）/５０倍径（４座双联装）;１６门６英寸（１５２毫米）/５３倍径;４门３英寸（７６毫米）/５０倍径;８具２１英寸（５３３毫米）鱼雷发射管（４具水下）
+^装甲:舷侧７英寸（１７８毫米）;炮座５至９英寸（１３０至２３０毫米）;指挥塔１２英寸（３０５毫米）;炮塔１１英寸（２８０毫米）;侧舷６英寸（１５２毫米）
 
 
 #PRTO_Atlanta
-^The Atlanta-class is the USA's first generation protected cruiser class. It is pre-placed and cannot be built. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Pennsylvania-class Armoured Cruiser=PRTO_PennsylvaniaAC>.
+^亚特兰大级是美国第一代防护巡洋舰级。预放置,无法建造。可通过$LINK<升级=GCON_Upgrade>为$LINK<宾夕法尼亚级装甲巡洋舰=PRTO_PennsylvaniaAC>。
 ^
-^{Bonuses:} None 
+{加成:}无 
 ^
-^Click $LINK<here=GCON_Cruisers_American> to learn more about the generational evolution of U.S. Navy cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_American>了解帝国时代(AoI)中美国海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值:}２(More...)
 
 #DESC_PRTO_Atlanta
-^The second USS Atlanta was a protected cruiser and one of the first steel warships of the "New Navy" of the 1880's. USS Atlanta was named in honor of the city of Atlanta, Georgia. U.S. Naval Modernization began during the administration of President Chester Arthur in the early 1880s. Rapid growth in overseas markets and a foreign policy aimed at U.S. control of communications across the isthmus of Central America drove the country towards naval expansion. President Arthur addressed a receptive Congress in his first annual message, "I cannot too strongly urge upon you my conviction, that every consideration of national safety, economy, and honor imperatively demands a thorough rehabilitation of the navy." The distinction between "Old" Navy and "Steel" Navy is somewhat artificial, the former being the old iron-hulled vessels with early steam engines, while the latter term covers (with a few exceptions) the new steel-hulled triple-expansion steam engine warships that become the standard ships of 20th-century navies. The New Navy's need for steel armor and ordnance forged the military-industrial bonds that mutually benefited U.S. industry and national defense.
+^第二代亚特兰大号为防护巡洋舰,是１８８０年代新海军中最早建造的钢制军舰之一。亚特兰大号以佐治亚州亚特兰大市命名。美国海军现代化始于１８８０年代初切斯特·阿瑟总统任内。海外市场的快速扩张以及旨在控制中美洲地峡通讯的美国对外政策,推动了国家走向海军扩张。阿瑟总统在首份年度咨文中对国会说道:我无法过于强烈地向诸位强调我的信念,即出于国家安全、经济和荣誉的每一项考虑,都迫切要求对海军进行彻底重建。旧海军与钢制海军之间的区分多少有些人为,前者是装早期蒸汽机的旧式铁壳舰,而后者（除少数例外）指新建造的钢壳三胀式蒸汽机军舰,成为２０世纪海军标准舰型。新海军对钢甲和军械的需求,锻造了互惠互利的军工纽带,使美国工业与国防共同受益。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Laid down: 8 November 1883 
-^Launched: 9 October 1884
-^Commissioned: 19 July 1886 
-^Displacement: 3,189 tons
-^Length: 288 ft 6 in (88m); Beam: 42 ft 2 in (12,8m); Draught: 19 ft 10 in (6m)
-^Speed: 16.3 knots (30 km/h)
-^Complement: 284
-^Armament: 2 x 8-inch (20.3cm); 6 x 6-inch (15.2cm); 2 x 6-pounders; 2 x 3-pounders; 2 x 1-pounders; 2 x 47mm; 2 x 37mm; 2 Gatling guns
+^开工:１８８３年１１月８日 
+^下水:１８８４年１０月９日
+^服役:１８８６年７月１９日 
+^排水量:３１８９吨
+^全长:２８８英尺６英寸（８８米）;船宽:４２英尺２英寸（１２.８米）;吃水:１９英尺１０英寸（６米）
+^航速:１６.３节（３０公里/小时）
+^舰员:２８４人
+^武器:２门８英寸（２０.３厘米）;６门６英寸（１５.２厘米）;２门６磅炮;２门３磅炮;２门１磅炮;２门４７毫米炮;２门３７毫米炮;２挺加特林机枪
 
 
 #PRTO_Columbia
-^The Columbia-class is the USA's second generation protected cruiser class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Tenneseee-class Cruiser=PRTO_Tennessee>.
+^哥伦比亚级是美国第二代防护巡洋舰级,可通过$LINK<升级=GCON_Upgrade>为$LINK<田纳西级巡洋舰=PRTO_Tennessee>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_American> to learn more about the generational evolution of U.S. Navy cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_American>了解帝国时代(AoI)中美国海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值:}３(More...)
 
 #DESC_PRTO_Columbia
-^The fourth USS Columbia (C-12/CA-16) was an unarmored cruiser built as a commerce raider. This type of cruiser, typified by the USS Minneapolis & Columbia, was characterized by high speed, long endurance, moderate protection, and light armament. They were designed for one purpose, commerce destruction. The fast protected cruiser, Columbia,  was claimed to be the most formidable war-vessel in the world when she was launched in 1892.
+^第四代哥伦比亚号（C-１２/CA-１６）为建造用作商船袭击舰的无装甲巡洋舰。此类巡洋舰以明尼阿波利斯号和哥伦比亚号为典型,特征是高速、长航程、中等防护和轻型武器,专为破坏商业运输而设计。１８９２年下水的快速防护巡洋舰哥伦比亚号被誉为当时世界上最令人生畏的军舰。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Launched: 26 July 1892 
-^Commissioned: 23 April 1894
-^Displacement: 7,375 tons
-^Length: 413 ft 1 in (126m); Beam: 58 ft 2 in (17.7m); Draught: 24 ft 6 in (7.5m)
-^Speed: 23 kts (42.6 km/h)
-^Complement: 472 officers and enlisted men
-^Armament: 1 x 8-inch (20.3cm); 2 x 6-inch (15.2cm); 8 x 4-inch (10.2cm); 4 x 18-inch (46cm) torpedo tubes
+^下水:１８９２年７月２６日 
+^服役:１８９４年４月２３日
+^排水量:７３７５吨
+^全长:４１３英尺１英寸（１２６米）;船宽:５８英尺２英寸（１７.７米）;吃水:２４英尺６英寸（７.５米）
+^航速:２３节（４２.６公里/小时）
+^舰员:军官及士兵４７２人
+^武器:１门８英寸（２０.３厘米）;２门６英寸（１５.２厘米）;８门４英寸（１０.２厘米）;４具１８英寸（４６厘米）鱼雷发射管
 ^
-^Columbia Class Ships: USS Columbia C-12) renamed (CA-16), USS Minneapolis C-13) renamed (CA-17)
+^哥伦比亚级舰艇:哥伦比亚号（C-１２,后改名CA-１６）,明尼阿波利斯号（C-１３,后改名CA-１７）
 
 
 #PRTO_PennsylvaniaAC
-^The Pennsylvania-class is the USA's first generation cruiser class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Tennessee-class cruiser=PRTO_Tennessee>.
+^宾夕法尼亚级是美国第一代巡洋舰级,可通过$LINK<升级=GCON_Upgrade>为$LINK<田纳西级巡洋舰=PRTO_Tennessee>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_American> to learn more about the generational evolution of U.S. Navy cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_American>了解帝国时代(AoI)中美国海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值:}５(More...)
 
 #DESC_PRTO_PennsylvaniaAC
-^The second USS Pennsylvania (ACR-4), also referred to "Armored Cruiser No. 4", was named in honor of the second state. Perhaps the ship's greatest claim to fame was its role in the inauguration of the era of naval aviation. On January 18, 1911, while anchored in San Francisco, pioneer aviator Eugene B. Ely flew and landed a Curtis pusher biplane on a specially constructed platform on the Pennsylvania's afterdeck. It was history's first shipboard landing and take-off.
+^第二代宾夕法尼亚号（ACR-４）,亦称装甲巡洋舰４号,以美国第二州命名。该舰最大的历史功绩或许在于其见证了海军航空时代的开启。１９１１年１月１８日,在停泊于旧金山期间,先驱飞行员尤金·B·伊利驾驶一架柯蒂斯推进式双翼机在宾夕法尼亚号后甲板特制平台上起飞并降落,完成了人类历史上首次舰载机起降。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Laid down: 7 August 1901 
-^Launched: 22 August 1903 
-^Commissioned: 9 March 1905
-^Displacement: 13,400 tons
-^Length: 504 ft (154m) 
-^Beam: 69.5 ft (21.2m) 
-^Draft: 24.1 ft (7.3m)
-^Speed: 22 knots (41 km/h)
-^Complement: 829 officers and men
-^Armament: 4 x 8-inch (20.3cm); 14 x 6-inch (15.2cm); 18 x 3-inch (76 mm); 2 x 18-inch (45.7cm) torpedo tubes
+^开工:１９０１年８月７日 
+^下水:１９０３年８月２２日 
+^服役:１９０５年３月９日
+^排水量:１３４００吨
+^全长:５０４英尺（１５４米） 
+^船宽:６９.５英尺（２１.２米） 
+^吃水:２４.１英尺（７.３米）
+^航速:２２节（４１公里/小时）
+^舰员:军官及士兵８２９人
+^武器:４门８英寸（２０.３厘米）;１４门６英寸（１５.２厘米）;１８门３英寸（７６毫米）;２具１８英寸（４５.７厘米）鱼雷发射管
 ^
-^Pennsylvania Class Ships: USS Pennsylvania (ACR-4), renamed Pittsburgh (CA-4);  USS West Virginia (ACR-5), renamed
-Huntington (CA-5); USS California (ACR-6), renamed San Diego (CA-6); USS Colorado (ACR-7), renamed Pueblo (CA-7);  USS
-Maryland (ACR-8), renamed Frederick (CA-8); USS South Dakota (ACR-9), renamed Huron (CA-9)
+^宾夕法尼亚级舰艇:宾夕法尼亚号（ACR-４,后改名匹兹堡号CA-４）;西弗吉尼亚号（ACR-５,后改
+名亨廷顿号CA-５）;加利福尼亚号（ACR-６,后改名圣迭戈号CA-６）;科罗拉多号（ACR-７,后改名普韦布洛号CA-７）;马里兰号（ACR-８,
+后改名弗雷德里克号CA-８）;南达科他号（ACR-９,后改名休伦号CA-９）
 
 
 #PRTO_Tennessee
-^The Tennessee-class is the USA's second (and last) generation cruiser design, and it cannot be upgraded.
+^田纳西级是美国第二代（也是最后一代）巡洋舰设计,不可升级。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_American> to learn more about the generational evolution of U.S. Navy cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_American>了解帝国时代(AoI)中美国海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+{常规生命值:}６(More...)
 
 #DESC_PRTO_Tennessee
-^The second USS Tennessee (ACR-10), also referred to "Armored Cruiser No. 10", and later renamed Memphis and renumbered CA-10, was a United States Navy armored cruiser, the lead ship of her class. The Tennessee was named after the sixteenth state.
+^第二代田纳西号（ACR-１０）,亦称装甲巡洋舰１０号,后改名孟菲斯号并重新编号为CA-１０,是美国海军一艘装甲巡洋舰,为同级首舰。田纳西号以美国第十六州命名。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Laid down: 20 June 1903 
-^Launched: 3 December 1904 
-^Commissioned: 17 July 1906
-^Displacement: 13,712 tons
-^Length: 504.4 ft (153.7m) 
-^Beam: 72.8 ft (22.2m) 
-^Draft: 25 ft (7.6m)
-^Speed: 22.16 knots (41 km/h)
-^Complement: 887 officers and men
-^Armament: 4 x 10-inch (25.4cm); 16 x 6-inch (15.2cm); 22 x 3-inch (76mm); 2 x 21-inch (53.3cm) torpedo tubes
+^开工:１９０３年６月２０日 
+^下水:１９０４年１２月３日 
+^服役:１９０６年７月１７日
+^排水量:１３７１２吨
+^全长:５０４.４英尺（１５３.７米） 
+^船宽:７２.８英尺（２２.２米） 
+^吃水:２５英尺（７.６米）
+^航速:２２.１６节（４１公里/小时）
+^舰员:军官及士兵８８７人
+^武器:４门１０英寸（２５.４厘米）;１６门６英寸（１５.２厘米）;２２门３英寸（７６毫米）;２具２１英寸（５３.３厘米）鱼雷发射管
 ^
-^Tennessee Class Ships: USS Tennessee (ACR-10), renamed Memphis (CA-10); USS Washington (ACR-11), renamed Seattle
-(CA-11); USS North Carolina (ACR-12), renamed Charlotte (CA-12); USS Montana (ACR-13), renamed Missoula (CA-13)
+^田纳西级舰艇:田纳西号（ACR-１０,后改名孟菲斯号CA-１０）;华盛顿号（ACR-１１,后改名西雅
+图号CA-１１）;北卡罗来纳号（ACR-１２,后改名夏洛特号CA-１２）;蒙大拿号（ACR-１３,后改名米苏拉号CA-１３）
 
 #PRTO_Chester
-^The Chester-class is the USA's first generation light cruiser design. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Omaha-class light cruiser=PRTO_Omaha>.
+^切斯特级是美国第一代轻型巡洋舰设计。可通过$LINK<升级=GCON_Upgrade>为$LINK<奥马哈级轻巡洋舰=PRTO_Omaha>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_American> to learn more about the generational evolution of U.S. Navy cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_American>了解帝国时代(AoI)中美国海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值:}３(More...)
 
 #DESC_PRTO_Chester
-^The Chester-class was experimental, each ship being built with different types of engines. Chester was the first U.S. warship built with reaction-type steam turbines, making her one of the fastest ships of her time. The Navy authorized the construction of three scout cruisers in １９０５; these were the Salem, Birmingham, and Chester. All three were delivered to the Navy in １９０８. They were to have Curtis and Parsons engines respectively. Both the Salem and Birmingham had two screws. The Chester had a Parsons turbine with four screws and was actually completed at Bath Iron Works, Bath, Maine, before delivery to the Navy. All three vessels were extensively tested by the Navy in order to compare the efficiency of their power plants. The Salem proved to be the best of these third class cruisers, though the Curtis turbines did not live up to expectations.
+^切斯特级为试验性质,每艘舰配备不同类型发动机。切斯特号是美国首艘采用反作用式蒸汽轮机的军舰,使其成为当时最快的军舰之一。１９０５年海军部批准建造三艘侦察巡洋舰,即塞勒姆号、伯明翰号和切斯特号,均于１９０８年交付海军。原计划分别安装柯蒂斯和帕森斯发动机。塞勒姆号和伯明翰号均为双轴。切斯特号采用帕森斯轮机四轴,实际上在缅因州巴斯钢铁厂完工后才交付海军。海军部对三舰进行了广泛测试以比较动力装置效率。塞勒姆号表现最佳,但柯蒂斯轮机的性能未达预期。
 ^
-^{General characteristics}:
+{总体特征}:
 ^
-^Displacement: ３,７５０ long tons (３,８１０ tons)
-^Length: ４２３.１ ft (１２９.０m)  
-^Beam: ４７.１ ft (１４.４m)  
-^Draft: １６.８ ft (５.１m)
-^Speed: ２４ knots (２８ mph; ４４ km/h)
-^Complement: ３５９ 
-^Armament:   ２ 脳 ５-inch (１３０cm); ６ 脳 ３-inch (７６ mm); ２ 脳 ２１-in (５３３ mm) torpedo tubes
+^排水量:３７５０长吨（３８１０吨）
+^全长:４２３.１英尺（１２９.０米）  
+^船宽:４７.１英尺（１４.４米）  
+^吃水:１６.８英尺（５.１米）
+^航速:２４节（２８英里/小时;４４公里/小时）
+^舰员:３５９人 
+^武器:２门５英寸（１３０厘米）;６门３英寸（７６毫米）;２具２１英寸（５３３毫米）鱼雷发射管
 
 
 
 #PRTO_Omaha
-^The Omaha-class is the USA's second generation light cruiser class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Modified Omaha-class light cruiser=PRTO_Omaha_Mod>.
+^奥马哈级是美国第二代轻型巡洋舰级,可通过$LINK<升级=GCON_Upgrade>为$LINK<改进型奥马哈级轻巡洋舰=PRTO_Omaha_Mod>。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{加成:}$LINK<快速护航/商船队袭击=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_Cruisers_American> to learn more about the generational evolution of U.S. Navy cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_American>了解帝国时代(AoI)中美国海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值:}５(More...)
 
 #DESC_PRTO_Omaha
-^The Omahas were a class of light cruisers built for the United States Navy. The oldest class of cruiser still in service with the Navy at the outbreak of World War II, the Omaha class was a post-World War I design. Built to scout for a fleet of battleships, they featured a high speed (35 knots) for cooperation with destroyers, and 6-inch (15.2cm) guns to fend off any destroyers the enemy might send against them. Displacing 7,050 tons, they were just over 555 feet long. Due to their age, the Omaha class mounted four smokestacks, a look remarkably similar to the old four-stacker destroyers. Their armament showed the slow change from casemate-mounted weapons to turret-mounted guns. They carried 12 6-inch guns, of which four were mounted in two twin turrets, one fore and one aft, and the remaining eight in casemates; four on each side.
+^奥马哈级是美国海军建造的一级轻型巡洋舰。在二战爆发时仍是美国海军服役的最老一级巡洋舰,奥马哈级为战后设计。该级专为战列舰舰队侦察而建,具备高速（３５节）以便与驱逐舰协同,搭载６英寸（１５.２厘米）炮以应对敌方驱逐舰。排水量７０５０吨,全长略超过５５５英尺。因舰龄较长,奥马哈级装设四根烟囱,外观与旧式四烟囱驱逐舰颇为相似。其武器配置体现了从舷侧炮座到炮塔式火炮的缓慢过渡。搭载１２门６英寸炮,其中４门装于两座双联装炮塔,前后各一,其余８门装于舷侧炮座,每舷４门。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Displacement: 7,050 tons
-^Length: 556 ft 6 in (169.6m)  
-^Beam: 55 ft 4 in (16.9m) 
-^Draft: 20 ft 0 in (6.1m)
-^Speed: 34.7 knots
-^Complement: 458 officers and enlisted
-^Armament:  12 x  6-inch (15.2cm) /53; 4 x 3-inch/50;  6 x 21-inch torpedo tubes
+^排水量:７０５０吨
+^全长:５５６英尺６英寸（１６９.６米）  
+^船宽:５５英尺４英寸（１６.９米） 
+^吃水:２０英尺０英寸（６.１米）
+^航速:３４.７节
+^舰员:军官及士兵４５８人
+^武器:１２门６英寸（１５.２厘米）/５３倍径;４门３英寸/５０倍径;６具２１英寸鱼雷发射管
 
 
 #PRTO_Omaha_Mod
-^The Modified Omaha-class light cruiser is a upgrade from the $LINK<Omaha-class light cruiser=PRTO_Omaha>. They do not upgrade any further.
+^改进型奥马哈级轻巡洋舰由$LINK<奥马哈级轻巡洋舰=PRTO_Omaha>升级而来,无法继续升级。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:}$LINK<快速护航/商船队袭击=GCON_FE_CR>;$LINK<防空=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_Cruisers_American> to learn more about the generational evolution of U.S. Navy cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_American>了解帝国时代(AoI)中美国海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 5  (More...)
+{常规生命值:}５ (More...)
 
 #DESC_PRTO_Omaha_Mod
-^The Omahas were a class of light cruisers built for the United States Navy. The oldest class of cruiser still in service with the Navy at the outbreak of World War II, the Omaha class was a post-World War I design. Built to scout for a fleet of battleships, they featured a high speed (35 knots) for cooperation with destroyers, and 6-inch (15.2cm) guns to fend off any destroyers the enemy might send against them. Displacing 7,050 tons, they were just over 555 feet long. Due to their age, the Omaha class mounted four smokestacks, a look remarkably similar to the old four-stacker destroyers. Their armament showed the slow change from casemate-mounted weapons to turret-mounted guns. They carried 12 6-inch guns, of which four were mounted in two twin turrets, one fore and one aft, and the remaining eight in casemates; four on each side.
+^奥马哈级是美国海军建造的一级轻型巡洋舰。在二战爆发时仍是美国海军服役的最老一级巡洋舰,奥马哈级为战后设计。该级专为战列舰舰队侦察而建,具备高速（３５节）以便与驱逐舰协同,搭载６英寸（１５.２厘米）炮以应对敌方驱逐舰。排水量７０５０吨,全长略超过５５５英尺。因舰龄较长,奥马哈级装设四根烟囱,外观与旧式四烟囱驱逐舰颇为相似。其武器配置体现了从舷侧炮座到炮塔式火炮的缓慢过渡。搭载１２门６英寸炮,其中４门装于两座双联装炮塔,前后各一,其余８门装于舷侧炮座,每舷４门。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Displacement: 7,050 tons
-^Length: 556 ft 6 in (169.6m)  
-^Beam: 55 ft 4 in (16.9m) 
-^Draft: 20 ft 0 in (6.1m)
-^Speed: 36.0 knots
-^Complement: 469 officers and enlisted
-^Armament:   12 x  6-inch (15.2cm) /53; 4 x 3-inch/50;  6 x 21-inch torpedo tubes
+^排水量:７０５０吨
+^全长:５５６英尺６英寸（１６９.６米）  
+^船宽:５５英尺４英寸（１６.９米） 
+^吃水:２０英尺０英寸（６.１米）
+^航速:３６.０节
+^舰员:军官及士兵４６９人
+^武器:１２门６英寸（１５.２厘米）/５３倍径;４门３英寸/５０倍径;６具２１英寸鱼雷发射管
 ^
-^Modifications: Improved torpedo design, 2 x 3-inch /50 AA guns (2 x 1) added, capacity for 256 naval mines
+^改进项目:改进鱼雷设计,增装２门３英寸/５０倍径防空炮（２×１）,可携带２５６枚水雷
 
 
 #PRTO_Bainbridge
-^The Bainbridge-class is the USA's first generation destroyer class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Monaghan-class
-Destroyer=PRTO_Monaghan>.
+^班布里奇级是美国第一代驱逐舰级,可通过$LINK<升级=GCON_Upgrade>为$LINK<莫纳汉级
+驱逐舰=PRTO_Monaghan>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+{加成:}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰及潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值:}３(More...)
 
 #DESC_PRTO_Bainbridge
-^The US Navy destroyer program originated from analysis of the Chilean Civil War of 1894 and the Sino-Japanese War of 1894, during which fast torpedo craft were used with devastating results to larger ships. At the Battle of Santiago, 3 July 1898, the Spanish Navy used destroyers against the US squadron, though both were sunk -- the Navy realized that these ships could well have carried out their mission and, impressed with the speed and handling of these ships, the American destroyer program  was accelerated. The first of these ships to be commissioned was USS Decatur (Torpedo-Boat Destroyer No. 5), on May 19, but the honor of being the first American destroyer is usually given to USS Bainbridge (Torpedo-Boat Destroyer No. 1), which the Navy commissioned on Nov. 24. The ship was named for Commodore William Bainbridge, a notable officer of the early Navy. These ships were quickly made obsolete by subsequent advances and new destroyer classes. The Bainbridge Class was a government design, and proved to be the most successful of the first four classes of Destroyers for the USN. On 24 February 1916, the Navy Department decided that destroyers numbered 1 through 16 were "no longer serviceable for duty with the fleet at which point they were redesignated "coast torpedo vessels". However, they served patrol and convoy escort duties during World War I.
+^美国海军的驱逐舰计划源于对１８９４年智利内战和１８９４年甲午战争的总结,期间快速鱼雷艇对大型军舰造成毁灭性打击。１８９８年７月３日的圣地亚哥之战中,西班牙海军使用驱逐舰攻击美国分舰队,双方均被击沉——美国海军意识到此类舰艇完全可以执行任务,且对其速度与操控印象深刻,于是加速推进美国驱逐舰计划。首批服役的该型舰艇是USS德卡特号(鱼雷艇驱逐舰５号),于５月１９日服役,但首艘美国驱逐舰的荣誉通常归于USS班布里奇号(鱼雷艇驱逐舰１号),海军于１１月２４日将其编入现役。该舰以早期海军著名军官威廉·班布里奇准将命名。这些舰艇迅速因后续技术进步和新型驱逐舰的出现而过时。班布里奇级为政府设计,被证明是美国海军首批四型驱逐舰中最成功者。１９１６年２月２４日,海军部决定１至１６号驱逐舰已不适合舰队服役,遂将其重新划定为「海岸鱼雷艇」。然而,它们在第一次世界大战中执行了巡逻与护航任务。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Launched: 27 August 1901 
-^Commissioned: 12 February 1903
-^Displacement: 420 tons
-^Length: 250 ft (76m) 
-^Beam: 23.7 ft (7.2m) 
-^Draft: 9.5 ft (2.9m)
-^Speed: 29 knots (54 km/h)
-^Complement: 75 officers and enlisted
-^Armament: 2 x 3-inch (76 mm); 2 x 18-inch (45.7cm) torpedo tubes
+^下水:１９０１年８月２７日 
+^服役:１９０３年２月１２日
+^排水量:４２０吨
+^全长:２５０英尺(７６米) 
+^舰宽:２３.７英尺(７.２米) 
+^吃水:９.５英尺(２.９米)
+^航速:２９节(５４公里/小时)
+^乘员:７５名军官与水兵
+^武器:２门３英寸(７６毫米)炮;２具１８英寸(４５.７厘米)鱼雷发射管
 ^
-^Bainbridge Class Ships: Bainbridge, Barry, Chauncey, Dale, Decatur, Hopkins, Hull, Lawrence, Macdonough,
-Paul Jones, Perry, Preble, Stewart
+^班布里奇级舰艇:班布里奇、巴里、昌西、戴尔、德卡特、霍普金斯、赫尔、劳伦斯、麦克多诺、
+保罗·琼斯、佩里、普雷布尔、斯图尔特
 
 
 #PRTO_Smith
-^The Smith-class is the USA's second generation destroyer class, and $LINK<upgrades=GCON_Upgrade> to the $LINK<O'Brien-class
-Destroyer=PRTO_OBrien>.
+^史密斯级是美国的第二代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<奥布莱恩级
+驱逐舰=PRTO_OBrien>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+{奖励:} $LINK<探测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{标准生命值:} ３ (More...)
 
 #DESC_PRTO_Smith
-^The Smith (DD-17) class was the first class of destroyers designed to protect the battle line from hostile torpedo craft. A more robust gun armament of five 3-inch guns (versus 2 in prevous classes) and increased endurance and stability were introduced with this class. At 700 tons standard displacement, they were considerably larger than the earlier 420-ton designs and could range 2,800 nm (5200km) at 10 knots. They were the last class of destroyer to use coal-fired boilers. [USS Smith] was the first destroyer to bear the name of Capt. Joseph B. Smith, who gave his life in the defense of the steam frigate [USS Congress] during her one-sided-fight against the Confederate ironclad ram [CSS Virginia] (ex-[USS Merrimack]) in one of the opening actions of the Civil War at sea.
+^史密斯(DD-１７)级是首批为保护战列线免受敌鱼雷艇攻击而设计的驱逐舰。该级舰引入了更强劲的５门３英寸炮武备(此前各级仅２门),以及更高的续航与稳定性。标准排水量达７００吨,远超早期４２０吨级设计,并能以１０节航速续航２,８００海里(５,２００公里)。它们是最后一级使用燃煤锅炉的驱逐舰。[USS史密斯号]是第一艘以约瑟夫·B·史密斯上校命名的驱逐舰,他在美国内战初期的一场海战中,为保护蒸汽护卫舰[USS国会号]而献身,与邦联铁甲舰[CSS弗吉尼亚号](原[USS梅里马克号])英勇交战。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid down: 18 March 1908 
-^Launched: 20 April 1909 
-^Commissioned: 26 November 1909
-^Displacement: 700 tons
-^Length: 293 ft 10 in (90m) 
-^Beam: 26 ft 5 in (8.1m) 
-^Draft: 10 ft 7 in (3.2m)
-^Speed: 31 knots (57 km/h)
-^Complement: 89 officers and enlisted
-^Armament: 5 x 3-inch (76 mm), 6 x 18-inch (45.7cm) torpedo tubes
+^开工:１９０８年３月１８日 
+^下水:１９０９年４月２０日 
+^服役:１９０９年１１月２６日
+^排水量:７００吨
+^全长:２９３英尺１０英寸(９０米) 
+^舰宽:２６英尺５英寸(８.１米) 
+^吃水:１０英尺７英寸(３.２米)
+^航速:３１节(５７公里/小时)
+^乘员:８９名军官与水兵
+^武器:５门３英寸(７６毫米)炮,６具１８英寸(４５.７厘米)鱼雷发射管
 ^
-^Smith Class Ships: USS Smith, USS Lamson, USS Preston, USS Flusser, USS Reid
+^史密斯级舰艇:USS史密斯号、USS拉姆森号、USS普雷斯顿号、USS弗卢瑟号、USS里德号
 
 
 #PRTO_Monaghan
-^The Monaghan-class is the USA's third destroyer class, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Sampson Class Destroyer=PRTO_Sampson>.
+^莫纳汉级是美国的第三代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<桑普森级驱逐舰=PRTO_Sampson>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励:} $LINK<探测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{标准生命值:} ３ (More...)
 
 #DESC_PRTO_Monaghan
-^The Monaghans were a modified Paulding-class destroyer.
+^莫纳汉级是改良型保尔丁级驱逐舰。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: 742 tons
-^Length: 293 ft 11 in (89.6m) 
-^Beam: 26 ft 11 in (8.20m) 
-^Draught: 8 ft 4 in (2.50m)
-^Propulsion: Oil burner
-^Speed: 29.5 kts (54.6 km/h)
-^Complement: 89 officers and enlisted
-^Armament: 5 x 3-inch (76mm); 6 x 18-inch (46cm) torpedo tubes
+^排水量:７４２吨
+^全长:２９３英尺１１英寸(８９.６米) 
+^舰宽:２６英尺１１英寸(８.２０米) 
+^吃水:８英尺４英寸(２.５０米)
+^动力:燃油锅炉
+^航速:２９.５节(５４.６公里/小时)
+^乘员:８９名军官与水兵
+^武器:５门３英寸(７６毫米)炮;６具１８英寸(４６厘米)鱼雷发射管
 
 
 #PRTO_OBrien
-^The O'Brien-class is the USA's fourth generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Wickes-class
-Destroyer=PRTO_Wickes>.
+^奥布莱恩级是美国的第四代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<威克斯级
+驱逐舰=PRTO_Wickes>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励:} $LINK<探测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{标准生命值:} ４ (More...)
 
 #DESC_PRTO_OBrien
-^For FY 1913 the General Board wanted a more powerful destroyer. The new design of the DD-51 O'BRIEN-class sacrificed one of the guns of the earlier ships, but added a larger number of larger 21-inch torpedo tubes instead.[USS O'Brien] (DD-51) was the lead ship of her class of destroyers in the United States Navy. She was named for Jeremiah O'Brien and his five brothers who carried out one of the first naval actions of the American Revolution.
+^１９１３财年,海军总委员会希望获得更强大的驱逐舰。DD-５１奥布莱恩级的新设计牺牲了一门早期舰艇的舰炮,但换装了更多且更大的２１英寸鱼雷发射管。[USS奥布莱恩号](DD-５１)是美国海军同级驱逐舰的领舰,以杰里迈亚·奥布莱恩及其五兄弟命名——他们在美国独立战争中实施了首场海军行动之一。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid down: 8 September 1913 
-^Launched: 20 July 1914 
-^Commissioned: 22 May 1915
-^Displacement: 1,050 tons
-^Length: 305 ft 3 in (93m) 
-^Beam: 31 ft 1 in (9,5m) 
-^Draft: 9 ft 6 in (2,9m)
-^Speed: 29 kts (54km/h)
-^Complement: 101
-^Armament: 4 x 4-inch (10.2cm) guns; 8 x 21-inch (53cm) torpedo tubes
+^开工:１９１３年９月８日 
+^下水:１９１４年７月２０日 
+^服役:１９１５年５月２２日
+^排水量:１,０５０吨
+^全长:３０５英尺３英寸(９３米) 
+^舰宽:３１英尺１英寸(９.５米) 
+^吃水:９英尺６英寸(２.９米)
+^航速:２９节(５４公里/小时)
+^乘员:１０１
+^武器:４门４英寸(１０.２厘米)炮;８具２１英寸(５３厘米)鱼雷发射管
 ^
-^O'Brien Class Ships: USS O'Brien, USS Nicholson, USS Winslow, USS McDougal, USS Cushing, USS Ericsson
+^奥布莱恩级舰艇:USS奥布莱恩号、USS尼科尔森号、USS温斯洛号、USS麦克杜格尔号、USS库欣号、USS埃里克森号
 
 
 #PRTO_Sampson
-^The Sampson-class is the USA's fifth generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Clemson-class Destroyer=PRTO_Clemson>.
+^桑普森级是美国的第五代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<克莱姆森级驱逐舰=PRTO_Clemson>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励:} $LINK<探测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{标准生命值:} ４ (More...)
 
 #DESC_PRTO_Sampson
-^The US Navy's destroyer programs featured rapid growth of numbers and individual size. Tonnage increased as greater offensive and screening capacities were needed, and new fields of action opened up in anti-submarine warfare. With its four 4-inch guns, two 1-inch pom-pom AA mounts, mine-laying capacity, and endurance of some 2,500 miles at 20 knots, the new Sampson-class was superior to any destroyer then in use in the world. USS Sampson (DD-63) named for Admiral William T. Sampson (1840-1902).
+^美国海军的驱逐舰计划以数量与单舰吨位的快速增长为特色。随着攻防与护航需求增加,以及反潜战开辟的新作战领域,吨位不断提升。桑普森级装备四门４英寸炮、两座１英寸砰砰防空炮、具备布雷能力,并能以２０节航速续航约２,５００英里,超越了当时世界上任何在役驱逐舰。USS桑普森号(DD-６３)以海军上将威廉·T·桑普森(１８４０—１９０２)命名。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid down: 21 April 1915 
-^Launched: 4 March 1916 
-^Commissioned: 27 June 1916
-^Displacement: 1,071 tons
-^Length: 315.3 ft (96m) 
-^Beam: 29.11 ft (8.9m) 
-^Draft: 9.925 ft (3.0m)
-^Speed: 30 knots (56 km/h)
-^Complement: 130 officers and enlisted
-^Armament: 4 x 4-inch (10.2cm); 2 x 1-pdrs (450g); 12 x 21-inch (53cm) torpedo tubes
+^开工:１９１５年４月２１日 
+^下水:１９１６年３月４日 
+^服役:１９１６年６月２７日
+^排水量:１,０７１吨
+^全长:３１５.３英尺(９６米) 
+^舰宽:２９.１１英尺(８.９米) 
+^吃水:９.９２５英尺(３.０米)
+^航速:３０节(５６公里/小时)
+^乘员:１３０名军官与水兵
+^武器:４门４英寸(１０.２厘米);２门１磅炮(４５０克);１２具２１英寸(５３厘米)鱼雷发射管
 ^
-^Sampson Class Ships: USS Sampson, USS Rowan, USS Davis, USS Allen, USS Wilkes, USS Shaw.
+^桑普森级舰艇:USS桑普森号、USS罗文号、USS戴维斯号、USS艾伦号、USS威尔克斯号、USS肖号。
 
 
 #PRTO_Wickes
-^The Wickes-class is the USA's sixth generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Clemson-class destroyer=PRTO_Clemson>.
+^威克斯级是美国的第六代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<克莱姆森级驱逐舰=PRTO_Clemson>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{奖励:} $LINK<探测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<快速护航/袭击商船=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{标准生命值:} ４ (More...)
 
 #DESC_PRTO_Wickes
-^The Wickes Class were known as "four-stackers" or "four pipers" from their distinctive arrangement of four stacks. These  ships were built too close to the end of World War I to see any service, however, many of them would be pressed into service in the next war, either loaned to Britain under lend lease or used as high speed destroyer transports (APDs).
+^威克斯级因其独特的四烟囱布局被称为「四烟囱」或「四管笛」。这些舰艇建造过晚,未能赶上第一次世界大战服役;然而,它们中的许多将在下一场战争中被投入使用——或根据租借法案借给英国,或改装为高速驱逐舰运输舰(APD)。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid down: June 26, 1917 
-^Launched: June 25, 1918 
-^Commissioned: July 31, 1918
-^Displacement: 1,247 tons
-^Length: 314 ft 4 1/2 in 
-^Beam: 30 ft 11 1/4 in 
-^Draft: 9 ft  
-^Complement: 100 officers and enlisted
-^Armament: 4 x 4-inch (10.2cm); 2 x 1-pdrs.; 12 x 21-inch (53cm) torpedo tubes; 2 depth charge launchers
+^开工:１９１７年６月２６日 
+^下水:１９１８年６月２５日 
+^服役:１９１８年７月３１日
+^排水量:１,２４７吨
+^全长:３１４英尺４.５英寸 
+^舰宽:３０英尺１１.２５英寸 
+^吃水:９英尺  
+^乘员:１００名军官与水兵
+^武器:４门４英寸(１０.２厘米)炮;２门１磅炮;１２具２１英寸(５３厘米)鱼雷发射管;２座深水炸弹发射器
 ^
-^Wickes Class Ships: Wickes | Philip | Woolsey | Evans | Little | Kimberly | Sigourney | Gregory | Stringham | Dyer |
-Colhoun | Stevens | McKee | Robinson | Ringgold | McKean | Harding | Gridley | Fairfax | Taylor | Bell | Stribling |
-Murray | Israel | Luce | Maury | Lansdale | Mahan | Schley | Champlin | Mugford | Chew | Hazelwood | Williams | Crane |
- Hart | Ingraham | Ludlow | Rathburne | Talbot | Waters | Dent | Dorsey | Lea | Lamberton | Radford | Montgomery |
-Breese |  Gamble | Ramsay | Tattnall | Badger | Twiggs | Babbitt | DeLong | Jacob Jones | Buchanan | Aaron Ward | Hale
-|  Crowninshield | Tillman | Boggs | Kilty | Kennison | Ward | Claxton | Hamilton | Tarbell | Yarnall | Upshur | Greer
-|  Elliot | Roper | Breckinridge | Barney | Blakeley | Biddle | Du Pont | Bernadou | Ellis | Cole | J. Fred Talbott |
-Dickerson | Leary | Schenck | Herbert | Palmer | Thatcher | Walker | Crosby | Meredith | Bush | Cowell | Maddox |
-Foote | Kalk | Burns | Anthony | Sproston | Rizal | MacKenzie | Renshaw | O'Bannon | Hogan | Howard | Stansbury |
-Hopewell | Thomas | Haraden | Abbot | Bagley
+^威克斯级舰艇:威克斯 | 菲利普 | 伍尔西 | 埃文斯 | 利特尔 | 金伯利 | 西戈尼 | 格雷戈里 | 斯特林汉 | 戴尔 |
+科尔霍恩 | 史蒂文斯 | 麦基 | 罗宾逊 | 林戈尔德 | 麦基恩 | 哈丁 | 格里德利 | 费尔法克斯 | 泰勒 | 贝尔 | 斯特里布林 |
+默里 | 以色列 | 卢斯 | 莫里 | 兰斯代尔 | 马汉 | 施莱 | 尚普兰 | 马格福德 | 丘 | 黑兹尔伍德 | 威廉姆斯 | 克雷恩 |
+ 哈特 | 英格拉汉姆 | 勒德洛 | 拉斯伯恩 | 塔尔博特 | 沃特斯 | 登特 | 多西 | 利 | 兰伯顿 | 拉德福德 | 蒙哥马利 |
+布里斯 | 甘布尔 | 拉姆齐 | 塔特纳尔 | 巴杰 | 特威格斯 | 巴比特 | 德朗 | 雅各布·琼斯 | 布坎南 | 亚伦·沃德 | 哈尔
+|  克劳宁希尔德 | 蒂尔曼 | 博格斯 | 基尔蒂 | 肯尼森 | 沃德 | 克拉克斯顿 | 汉密尔顿 | 塔贝尔 | 亚纳尔 | 厄普舍 | 格里尔
+|  埃利奥特 | 罗珀 | 布雷肯里奇 | 巴尼 | 布莱克利 | 比德尔 | 杜邦 | 伯纳杜 | 埃利斯 | 科尔 | J·弗雷德·塔尔博特 |
+迪克森 | 利里 | 申克 | 赫伯特 | 帕尔默 | 撒切尔 | 沃克 | 克罗斯比 | 梅雷迪斯 | 布什 | 考威尔 | 马多克斯 |
+富特 | 卡尔克 | 伯恩斯 | 安东尼 | 斯普罗斯顿 | 黎刹 | 麦肯齐 | 伦肖 | 奥班农 | 霍根 | 霍华德 | 斯坦斯伯里 |
+霍普韦尔 | 托马斯 | 哈拉登 | 阿博特 | 巴格利
 
 
 #PRTO_Clemson
-^The Clemson-class is the USA's seven and final destroyer class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Modified Clemson-class=PRTO_Clemson_Mod> destroyer.
+^克莱姆森级是美国第七代也是最后一代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<改良克莱姆森级=PRTO_Clemson_Mod>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{奖励:} $LINK<探测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<快速护航/袭击商船=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{标准生命值:} ４ (More...)
 
 #DESC_PRTO_Clemson
-^These ships were commissioned by the United States Navy from １９１９ to １９２２, built by Newport News Shipbuilding & Dry Dock Company, New York Shipbuilding Corporation, William Cramp and Sons, Bethlehem Steel Corporation, Mare Island Naval Shipyard, Norfolk Naval Shipyard and Bath Iron Works, some with alarming speed.The Clemson-class was a redesign of the Wickes-class, and was the last pre-WWII class of flush-decker destroyers to be built for the United States. Until the Fletcher class-destroyer, the Clemsons were the most numerous class of destroyers ever commissioned in the United States Navy, and were known colloquially as "four-stackers" or "four-pipers".
+^这些舰艇由美国海军于１９１９至１９２２年间服役,由纽波特纽斯造船与干船坞公司、纽约造船公司、威廉·克拉姆父子公司、伯利恒钢铁公司、马雷岛海军造船厂、诺福克海军造船厂及巴斯钢铁厂建造,部分建造速度惊人。克莱姆森级是威克斯级的改进型,是美国建造的最后一级二战前平甲板驱逐舰。在弗莱彻级驱逐舰出现之前,克莱姆森级是美国海军服役数量最多的驱逐舰,俗称「四烟囱」或「四管笛」。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: １,２１５ tons (normal) １,３０８ tons (full load)
-^Length: ３１４ ft ４.５ in (９５.８２m) 
-^Beam: ３０ ft １１.５ in 
-^Draft: ９ ft ４ in
-^Propulsion: ４x３００ psi (２０ atm) unsuperheated Boilers, ２ Westinghouse Geared Turbines, ２７,６００ horsepower (２０,６００ kW)
-^Speed: ３５.５ knots (６５.７ km/h)
-^Range: ４,９００ nmi (９,１００ km) @ １５ kn (２８ km/h)
-^Crew: ８ Officers, ８ Chief Petty Officers, １０６ Enlisted
-^Armament: ４ 脳 ４-inch/５０ (１０.２cm);  １ 脳 ３-inch/２３ (７６ mm);  １２ 脳 ２１-inch (５３３mm) torpedo tubes
+^排水量:１,２１５吨(标准)１,３０８吨(满载)
+^全长:３１４英尺４.５英寸(９５.８２米) 
+^舰宽:３０英尺１１.５英寸 
+^吃水:９英尺４英寸
+^动力:４台３００psi(２０大气压)非过热锅炉,２台西屋齿轮涡轮,２７,６００马力(２０,６００千瓦)
+^航速:３５.５节(６５.７公里/小时)
+^续航:４,９００海里(９,１００公里)@１５节(２８公里/小时)
+^乘员:８名军官、８名军士长、１０６名水兵
+^武器:４门４英寸/５０(１０.２厘米);１门３英寸/２３(７６毫米);１２具２１英寸(５３３毫米)鱼雷发射管
 
 
 #PRTO_Clemson_Mod
-^The Modified Clemson-class destroyer is an upgrade of the $LINK<Clemson-class Destroyer=PRTO_Clemson>, and cannot be further upgraded.
+^改良克莱姆森级驱逐舰是$LINK<克莱姆森级驱逐舰=PRTO_Clemson>的升级版,无法再升级。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{奖励:} $LINK<探测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<快速护航/袭击商船=GCON_FE_CR>; $LINK<防空防御加成=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{标准生命值:} ４ (More...)
 
 #DESC_PRTO_Clemson_Mod
-^The Clemson-class ships were commissioned by the United States Navy from １９１９ to １９２２, built by Newport News Shipbuilding & Dry Dock Company, New York Shipbuilding Corporation, William Cramp and Sons, Bethlehem Steel Corporation, Mare Island Naval Shipyard, Norfolk Naval Shipyard and Bath Iron Works, some with alarming speed. The Clemson class was a redesign of the Wickes class, and was the last pre-WWII class of flush-decker destroyers to be built for the United States. Until the Fletcher class destroyer, the Clemsons were the most numerous class of destroyers ever commissioned in the United States Navy, and were known colloquially as "four-stackers" or "four-pipers".
+^克莱姆森级舰艇由美国海军于１９１９至１９２２年间服役,由纽波特纽斯造船与干船坞公司、纽约造船公司、威廉·克拉姆父子公司、伯利恒钢铁公司、马雷岛海军造船厂、诺福克海军造船厂及巴斯钢铁厂建造,部分建造速度惊人。克莱姆森级是威克斯级的改进型,是美国建造的最后一级二战前平甲板驱逐舰。在弗莱彻级驱逐舰出现之前,克莱姆森级是美国海军服役数量最多的驱逐舰,俗称「四烟囱」或「四管笛」。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: １,２１５ tons (normal) １,３０８ tons (full load)
-^Length: ３１４ ft ４.５ in (９５.８２m) 
-^Beam: ３０ ft １１.５ in  
-^Draft: ９ ft ４ in
-^Propulsion: ４x３００ psi (２０ atm) unsuperheated Boilers, ２ Westinghouse Geared Turbines, ２７,６００ horsepower (２０,６００ kW)
-^Speed: ３５.５ knots (６５.７ km/h)
-^Range: ４,９００ nmi (９,１００ km) @ １５ kn (２８ km/h)
-^Crew: ８ Officers, ８ Chief Petty Officers, １０６ Enlisted
-^Armament: ４ 脳 ４-inch/５０ (１０.２cm); １ 脳 ３-inch/２３ (７６ mm);  １２ 脳 ２１-inch (５３３ mm) torpedo tubes
+^排水量:１,２１５吨(标准)１,３０８吨(满载)
+^全长:３１４英尺４.５英寸(９５.８２米) 
+^舰宽:３０英尺１１.５英寸  
+^吃水:９英尺４英寸
+^动力:４台３００psi(２０大气压)非过热锅炉,２台西屋齿轮涡轮,２７,６００马力(２０,６００千瓦)
+^航速:３５.５节(６５.７公里/小时)
+^续航:４,９００海里(９,１００公里)@１５节(２８公里/小时)
+^乘员:８名军官、８名军士长、１０６名水兵
+^武器:４门４英寸/５０(１０.２厘米);１门３英寸/２３(７６毫米);１２具２１英寸(５３３毫米)鱼雷发射管
 ^
-^Modifications: Improved torpedo design, ２ x ３-inch/５０ AA guns (２ x １) added
+^改装内容:改进型鱼雷设计,加装２门３英寸/５０高射炮(２×１)
 
 
 #PRTO_Stiletto
-^The Stiletto-class is the USA's first generation torpedo boat. It is pre-placed and cannot be built, but it $LINK<upgrades=GCON_Upgrade> to the $LINK<Bainbridge-class destroyer=PRTO_Bainbridge>.
+^短刀级是美国的第一代鱼雷艇。它为预置单位,无法建造,但可$LINK<升级=GCON_Upgrade>为$LINK<班布里奇级驱逐舰=PRTO_Bainbridge>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC> 
+{奖励:} $LINK<控制范围=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{标准生命值:} ２ (More...)
 
 #DESC_PRTO_Stiletto
-^Stiletto was the Navy's first torpedo boat capable of launching self-propelled torpedoes. Purchased for experimental evaluation, Stiletto was based throughout her career at Newport, R.I. Torpedo boats were fast, inexpensive craft that could evade the shells of larger warships, close the range, and deliver lethal blows using the new self-propelled torpedo.
+^短刀号是海军首艘能够发射自航鱼雷的鱼雷艇。为试验评估而购买,短刀号服役期间一直驻扎在罗德岛州纽波特。鱼雷艇是一种快速、廉价的舰艇,能规避大型军舰的炮火,逼近射程,并使用新型自航鱼雷给予致命一击。
 ^
-^{General Characteristics:}
+{总体性能:}
 ^
-^Built: Herreshoff Mfg. Co., Briston, R.I.
-^Purchased: 3 March 1887 
-^Commissioned: July 1887
-^Machinery: Coal fired boilers
-^Displacement: 31 tons
-^Length: 94 feet (28.6m); Beam: 11 feet 6 inches (3.5m); draft 5 feet (1.5m)
-^Speed: 18.2 knots (34km/h)
-^Armament: 1 torpedo tube
-^Complement: 6
+^建造方:赫瑞肖夫制造公司,罗德岛州布里斯托
+^购买日期:１８８７年３月３日 
+^服役:１８８７年７月
+^动力:燃煤锅炉
+^排水量:３１吨
+^全长:９４英尺(２８.６米);舰宽:１１英尺６英寸(３.５米);吃水:５英尺(１.５米)
+^航速:１８.２节(３４公里/小时)
+^武器:１具鱼雷发射管
+^乘员:６
 
 
 #PRTO_Foote
-^The Foote-class is the USA's second generation torpedo boat, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Smith-class destroyer=PRTO_Smith>.
+^富特级是美国的第二代鱼雷艇,可$LINK<升级=GCON_Upgrade>为$LINK<史密斯级驱逐舰=PRTO_Smith>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC> 
+{奖励:} $LINK<控制范围=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{标准生命值:} ２ (More...)
 
 #DESC_PRTO_Foote
-^The USS Foote (TB-3), was the lead ship of her class of torpedo boat. Launched in 1896, Foote was named in honor of Rear Admiral Andrew Hull Foote (1806-1863), who served during the American Civil War.
+^USS富特号(TB-３)是同级鱼雷艇的领舰。富特号于１８９６年下水,是为纪念在美国内战中服役的海军少将安德鲁·赫尔·富特(１８０６—１８６３)而命名的。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: 142 tons
-^Length: 160 ft (48.9m) 
-^Beam: 16 ft 1 in (4.90m)
-^Draft: 5 ft (1.5m)
-^Speed: 25 knots (46.3km/h)
-^Complement: 20
-^Armament: 2 torpedo tubes
+^排水量:１４２吨
+^全长:１６０英尺(４８.９米) 
+^舰宽:１６英尺１英寸(４.９０米)
+^吃水:５英尺(１.５米)
+^航速:２５节(４６.３公里/小时)
+^乘员:２０
+^武器:２具鱼雷发射管
 
 
 #PRTO_A-usa
-^The A-class (or Plunger) submarine is the USA's first generation submarine, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<C-class submarine=PRTO_C-usa>. 
+^A 级(或称普伦格号)潜艇是美国的第一代潜艇,可$LINK<升级=GCON_Upgrade>为$LINK<C 级潜艇=PRTO_C-usa>。 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{注意!} 本单位将在海洋地块$LINK<沉没=GCON_Sink>!
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units> 
+{奖励:} $LINK<隐形=GCON_Invisible_Units> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{标准生命值:} ２ (More...)
 
 #DESC_PRTO_A-usa
-^The "A" Class followed up the success of John Holland's first submarine for the U.S. Navy, and it was a slightly larger design. The "A" Class boats were essentially experimental vessels and were designed for harbor defense. They had limited  endurance, and the crews lived ashore or on tenders. Despite these drawbacks, Holland was able to sell quite a few of these boats to Japan, Great Britain, and Russia. All the foreign sale boats were built in the U.S. except for those sold to  the U.K. which were built in British shipyards under license.
+^"A"级潜艇是美国海军约翰·霍兰德首艘潜艇成功之后续型号,设计略大。"A"级潜艇基本上是实验性舰艇,专为港口防御设计。其续航力有限,艇员居于岸上或供应船上。尽管有这些缺点,霍兰德仍成功将相当数量的此类潜艇售予日本、英国及俄罗斯。除售予英国者外,所有外销潜艇均在美国建造;售予英国者则在英国船厂按许可证建造。
 ^
-^{General Characteristics}:
+^{一般参数}:
 ^
-^Builders: Crescent Shipyard in Elizabethport, New Jersey
-^Laid down: 21 May 1901 
-^Launched: 1 February 1902
-^Commissioned: 19 September 1903
-^Length: 63 feet 10 inches (19.5m) 
-^Beam: 11' feet 11 inches (3.6m) 
-^Draft: 10 feet 7 inches (3.2m)
-^Speed: 8 knots (surfaced); 7 knots (submerged) 
-^Complement: 7
-^Armament: 1 18-inch (46cm) torpedo tube with five torpedoes
+^建造方:新泽西州伊丽莎白港新月船厂
+^铺设龙骨:１９０１年５月２１日
+^下水:１９０２年２月１日
+^服役:１９０３年９月１９日
+^全长:６３英尺１０英寸(１９.５米)
+^型宽:１１英尺１１英寸(３.６米)
+^吃水:１０英尺７英寸(３.２米)
+^速度:水上８节;水下７节
+^乘员:７人
+^武器:１具１８英寸(４６厘米)鱼雷发射管,配备５枚鱼雷
 ^
-^"A" Class submarines: USS Plunger A-1 (SS-2), USS Adder A-2 (SS-3), USS Grampus A-3 (SS-4), USS Pike A-5 (SS-5),  USS
-Porpoise A-6 (SS-6), USS Shark A-7 (SS-7)
+^"A"级潜艇:USS Plunger A-１ (SS-２)、USS Adder A-２ (SS-３)、USS Grampus A-３ (SS-４)、USS Pike A-５ (SS-５)、  USS
+Porpoise A-６ (SS-６)、USS Shark A-７ (SS-７)
 
 
 #PRTO_B
-^The B-class is the USA's second generation submarine, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<K-class Submarine=PRTO_K>. 
+^B 级潜艇为美国第二代潜艇,可$LINK<升级=GCON_Upgrade>为$LINK<K 级潜艇=PRTO_K>。
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+^{当心!}此单位会在海洋地块$LINK<沉没=GCON_Sink>!
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units> 
+^{加成:}$LINK<隐形=GCON_Invisible_Units>
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:}２(More...)
 
 #DESC_PRTO_B
-^These were the final development of the "Holland" design. They introduced a more extensive  superstructure which improved seakeeping abilities. Originally fitted with one periscope in the conn, a hull periscope was later added. One reload was carried for their two forward torpedo tubes. In 1911, these submarines became known as the "B" class (B-1 thru 3) when the Navy abolished submarine names. They were deployed to the Philippines 1913-15 and remained there until withdrawn from service 1919-21. In 1920, they received the designations SS-10 thru 12.
+^这些是"霍兰德"设计的最终发展型号。它们引入了更广泛的上层建筑,改善了航海性能。最初在指挥台装有一具潜望镜,后来又加装了一具艇体潜望镜。其两具前部鱼雷发射管各装有一次再装填。１９１１年,这些潜艇被命名为"B"级(B-１ 至 B-３),当时海军废除了潜艇命名。１９１３－１９１５年间部署至菲律宾,直至１９１９－１９２１年退役。１９２０年,这些潜艇获得 SS-１０ 至 SS-１２ 的编号。
 ^
-^{General Characteristics}:
+^{一般参数}:
 ^
-^Completed: 1906
-^Length: 82 ft 5 in (25m) 
-^Beam: 12 ft 6 in (3.8m) 
-^Draft: 10 ft 7 in (3.2m).
-^Displacement: 145 tons (surfaced), 173 tons (submerged)
-^Speed: 9 knots (surfaced), 8 knots (submerged)
-^Range: 800 miles (1,500km) at 8 knots (surfaced); 12 miles (22km) at 4 knots (submerged)
-^Max Depth: 150 ft (45m)
-^Armament: 2 x bow torpedo tubes, 4 torpedoes
-^Complement: 10
+^完工:１９０６年
+^全长:８２英尺５英寸(２５米)
+^型宽:１２英尺６英寸(３.８米)
+^吃水:１０英尺７英寸(３.２米)
+^排水量:水面１４５吨,水下１７３吨
+^速度:水面９节,水下８节
+^航程:水面８节时８００英里(１,５００公里);水下４节时１２英里(２２公里)
+^最大潜深:１５０英尺(４５米)
+^武器:２具舰首鱼雷发射管,４枚鱼雷
+^乘员:１０人
 ^
-^"B" Class submarines:  B-1 (SS-10), B-2 (SS-11), B-3 (SS-12)
+^"B"级潜艇:B-１ (SS-１０)、B-２ (SS-１１)、B-３ (SS-１２)
 
 
 #PRTO_C-usa
-^The C-class is the USA's third generation submarine, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<L-class=PRTO_L-usa> submarine.
+^C 级潜艇为美国第三代潜艇,可$LINK<升级=GCON_Upgrade>为$LINK<L 级=PRTO_L-usa>潜艇。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+^{加成:}$LINK<隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:}２(More...)
 
 #DESC_PRTO_C-usa
-^The C-class submarines were significantly larger than the "A" and "B" class boats. These were designed by L.Y. Spear, and they were originally known as the "Octopus" class. Although Holland and L.Y. Spear  likely collaborated during the early phases of the B-class design, the ensuing C-class boats - and their successors - were entirely Spear's designs. Thus, in the evolution of the A-, B-, and C-class configurations, one can trace the waning of John Holland's influence and the increasing shift toward L.Y. Spear's own technical vision.Spear was quick to retreat from Holland's ideal concept of the "true" submarine - shaped like a fish and more at home underwater than on the surface. This position prompted Holland's famous observation that "The Navy does not like submarines because there is no deck to strut on." Rather, he - and the Navy - saw the submarine primarily as a submersible surface ship, to be optimized for  operating above water. Consequently, to improve sea-keeping and to provide greater visibility, a larger, free-flooding superstructure  with a sail-like conning tower was grafted onto the pressure hull, and surface buoyancy was significantly enhanced to decrease  wetness. To Holland's dismay, these changes inevitably diminished the boats' inherent underwater maneuverability and lengthened  the time it took them to submerge.
+^C 级潜艇比"A"级和"B"级大得多。这些潜艇由 L.Y. Spear 设计,最初称为"章鱼"级。虽然霍兰德和 L.Y. Spear 可能在 B 级设计早期阶段进行过合作,但随后的 C 级潜艇及其后继型号完全出自 Spear 之手。因此,从 A 级、B 级到 C 级构型的演变过程中,可以追溯到约翰·霍兰德影响力的衰退以及 L.Y. Spear 自身技术视野的日益凸显。Spear 迅速抛弃了霍兰德的"真正"潜艇理念——形似鱼、在水下比水面更自在。这一立场引出了霍兰德那句名言:"海军不喜欢潜艇,因为没有甲板可踱步。"相反,他——以及海军——将潜艇主要视为可潜水的舰面船,使其在水面上的性能达到最优。因此,为改善航海性能并提供更好的视野,一个更大的、可进水的上层建筑被附加到耐压壳上,带有帆式指挥塔,水面浮力显著增强以减少湿性。令霍兰德沮丧的是,这些改变不可避免地削弱了潜艇固有的水下机动性,并延长了下潜所需时间。
 ^
-^Completed: 1908.
-^Length: 105 ft 4 in (32.1m) 
-^Beam: 13 ft 11 in (4.2m) 
-^Draft: 10 ft (3.0m)
-^Displacement: 238 tons (surfaced), 275 tons (submerged).
-^Speed: 10 knots (surfaced), 9 knots (submerged)
-^Max Depth: 200 ft (60m)
-^Armament: 2 x bow torpedo tubes, 4 torpedoes
-^Complement: 15
+^完工:１９０８年
+^全长:１０５英尺４英寸(３２.１米)
+^型宽:１３英尺１１英寸(４.２米)
+^吃水:１０英尺(３.０米)
+^排水量:水面２３８吨,水下２７５吨
+^速度:水面１０节,水下９节
+^最大潜深:２００英尺(６０米)
+^武器:２具舰首鱼雷发射管,４枚鱼雷
+^乘员:１５人
 
 
 
 #PRTO_K
-^The K-class is the USA's fourth generation submarine class, and $LINK<upgrades=GCON_Upgrade> to the $LINK<O-class Submarine=PRTO_O>.
+^K 级潜艇为美国第四代潜艇,$LINK<升级=GCON_Upgrade>为$LINK<O 级潜艇=PRTO_O>。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+^{加成:}$LINK<隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:}２(More...)
 
 #DESC_PRTO_K
-^In June 1910, Congress authorized four Haddock (K-class) submarines, and in March 1911 authorized four more and a tender (Fulton). The first four submarines were named prior to beginning of construction in 1912 but all were renamed K-1 thru 8 in November 1911. All eight submarines were commissioned in 1912. They used the same machinery as the H-boats, but with better fuel bunkerage could  cruise 3,150nm (5,900km) at 11 knots; test depth was 200 feet (60m). Early submarine classes such as E, H, K, L, M, N, O, and R, were known as "pig boats" or "boats" because of their unusual hull shape and foul living conditions. Ranging in displacement from 287 to 510 tons, the fastest "boats" achieved top surface speeds of 14 knots under diesel power. During World War I, US submarines were divided into two groups according to mission. Boats of  the N and O classes, as well as some of the E type, patrolled American coasts and harbors in a defensive role. Some K, L, O,  and E class boats conducted offensive, open-sea operations from the Azores and Bantry Bay in Ireland. They supported the Allied effort to maintain open sea lanes along the European coast and in the approaches to the British Isles.
+^１９１０年６月,国会批准建造４艘鼠由鱼级(K 级)潜艇;１９１１年３月又批准建造４艘,以及一艘供应船(Fulton)。前４艘在１９１２年开始建造前已命名,但于１９１１年１１月全部更名为 K-１ 至 K-８。全部８艘于１９１２年服役。它们使用与 H 级相同的机械,但改进了燃料舱容,可于１１节航速下续航３,１５０海里(５,９００公里);测试潜深２００英尺(６０米)。E、H、K、L、M、N、O、R 等早期潜艇级别因其独特的艇体形状和恶劣的居住条件,被称为"猪艇"(pig boats)或"艇"。排水量从２８７吨到５１０吨不等,最快的"艇"在柴油动力下达到１４节的水面最高航速。第一次世界大战期间,美国潜艇按任务分为两组:N 级、O 级以及部分 E 级艇负责美国海岸和港口的防御性巡逻;而一些 K、L、O 和 E 级艇则从亚速尔群岛和爱尔兰班特里湾出发执行进攻性远海作战,支援盟军维护欧陆海岸和英伦三岛附近海域的海上通道。
 ^
-^{General Characteristics}:
+^{一般参数}:
 ^
-^Completed: 1914
-^Displacement: 329 tons (surfaced), 521 tons (submerged).
-^Length: 153 ft 7 in (47m) 
-^Beam: 16 ft 8 in (5m) 
-^Draft: 13 ft 1 in (4m)
-^Machinery: 2 x NLSE diesels, 2 shafts, 2 electric motors, 120 cell battery
-^Power: 950hp (surfaced), 680hp (submerged)
-^Speed: 14 knots (surfaced); 10.5 knots (submerged)
-^Range: 4,500 miles at 10.5 knots (surfaced), 120 miles (220km) at 5 knots (submerged).
-^Max Depth: 200 ft (60m)
-^Armament: 4 bow torpedo tubes; 8 torpedoes
-^Complement: 28
+^完工:１９１４年
+^排水量:水面３２９吨,水下５２１吨
+^全长:１５３英尺７英寸(４７米)
+^型宽:１６英尺８英寸(５米)
+^吃水:１３英尺１英寸(４米)
+^动力:２台 NLSE 柴油机,双轴,２台电动机,１２０单元电池
+^功率:水面９５０马力,水下６８０马力
+^速度:水面１４节;水下１０.５节
+^航程:水面１０.５节时４,５００英里,水下５节时１２０英里(２２０公里)
+^最大潜深:２００英尺(６０米)
+^武器:４具舰首鱼雷发射管;８枚鱼雷
+^乘员:２８人
 ^
-^K Class Ships: K-1 (SS-31, K-2 (SS-32), K-3 (SS-34), K-4 (SS-35), K-5 (SS-36), K-6 (SS-37), K-7 (SS-38), K-8 (SS-39).
+^K 级舰艇:K-１ (SS-３１)、K-２ (SS-３２)、K-３ (SS-３４)、K-４ (SS-３５)、K-５ (SS-３６)、K-６ (SS-３７)、K-７ (SS-３８)、K-８ (SS-３９)
 
 
 #PRTO_L-usa
-^The L-class is the USA's fifth generation submarine, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<S-class=PRTO_S_SS> submarine.
+^L 级潜艇为美国第五代潜艇,可$LINK<升级=GCON_Upgrade>为$LINK<S 级=PRTO_S_SS>潜艇。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+^{加成:}$LINK<隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:}２(More...)
 
 #DESC_PRTO_L-usa
-^In August １９１２, the US Navy authorized eight more "K" class boats, however, the design was altered in favor of stronger internal bulkheads. The Electric Boat Company's L-class submarines introduced the first strengthened internal bulkheads in submarines, which allowed the boats to dive to deeper depths. The L-boats introduced air purification to the submarine fleet. Stale air was blown over chemicals, and compressed oxygen was released into the submarine to supplement the interior atmosphere.
+^１９１２年８月,美国海军又批准建造８艘"K"级艇,但设计有所更改,采用更坚固的内部舱壁。电船公司的 L 级潜艇在潜艇上首次引入加强型内部舱壁,使潜艇能潜至更深深度。L 级艇为潜艇舰队引入了空气净化装置:污浊空气吹过化学物质,压缩氧气被释放至潜艇内以补充内部空气。
 ^
-^{General Characteristics}:
+^{一般参数}:
 ^
-^Displacement: 
-^Group １: ４５０ long tons (４５７ t) surfaced, ５４８ long tons (５５７ t) submerged
-^Group ２: ４５６ long tons (４６３ t) surfaced, ５２４ long tons (５３２ t) submerged
-^Length: 	
-^Group １: １６７ ft ５ in (５１.０ m)
-^Group ２: １６５ ft (５０ m)
-^Beam: 
-^Group １: １７ ft ５ in (５.３ m)
-^Group ２: １４ ft ９ in (４.５ m)
-^Draft: 	
-^Group １: １３ ft ７ in (４.１ m)
-^Group ２: １３ ft ３ in (４.０ m)
-^Propulsion: Diesel-electric
-^Group １: ２ 脳 ６５０ hp Niseco, Diesel, ６００ hp electric
-^Group ２: ２ 脳 ６００ hp Busch Sulzer, Diesel, ６００ hp electric
-^Speed: １４ knots (２６ km/h; １６ mph) surfaced, １０.５ knots (１９.４ km/h; １２.１ mph) submerged
-^Range: ４,５００ nmi (８,３００ km) at ７ kn (１３ km/h; ８.１ mph), １５０ nmi (２８０ km) at ５ kn (９.３ km/h; ５.８ mph)
-^Complement: ２８ officers and men
-^Armament: ４ 脳 １８ in (４５７ mm) torpedo tubes, ８ torpedoes, １ 脳 ３"/２３ caliber deck gun
+^排水量:
+^第１组:水面４５０长吨(４５７吨),水下５４８长吨(５５７吨)
+^第２组:水面４５６长吨(４６３吨),水下５２４长吨(５３２吨)
+^全长:
+^第１组:１６７英尺５英寸(５１.０米)
+^第２组:１６５英尺(５０米)
+^型宽:
+^第１组:１７英尺５英寸(５.３米)
+^第２组:１４英尺９英寸(４.５米)
+^吃水:
+^第１组:１３英尺７英寸(４.１米)
+^第２组:１３英尺３英寸(４.０米)
+^推进:柴油-电力
+^第１组:２台×６５０马力 Niseco 柴油机,６００马力电动机
+^第２组:２台×６００马力 Busch Sulzer 柴油机,６００马力电动机
+^速度:水面１４节(２６公里/小时;１６英里/小时),水下１０.５节(１９.４公里/小时;１２.１英里/小时)
+^航程:７节(１３公里/小时;８.１英里/小时)时４,５００海里(８,３００公里),５节(９.３公里/小时;５.８英里/小时)时１５０海里(２８０公里)
+^乘员:２８名军官与水兵
+^武器:４具×１８英寸(４５７毫米)鱼雷发射管,８枚鱼雷,１门×３英寸/２３倍径甲板炮
 
 #PRTO_O
-^The "O" Class is the USA's sixth submarine class. It $LINK<upgrades=GCON_Upgrade> to the $LINK<S-class submarine=PRTO_S_SS>.
+^"O"级潜艇为美国第六代潜艇。可$LINK<升级=GCON_Upgrade>为$LINK<S 级潜艇=PRTO_S_SS>。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+^{加成:}$LINK<隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:}２(More...)
 
 #DESC_PRTO_O
-^Early American submarine design followed a general evolution pattern with slight improvements in each succeeding class, and this class featured the usual two saddle tank design. Introduced shortly before the Armistice with Germany in 1918, these were the first US submarines with reliable diesel engines and incorporated significant enhanced habitability improvements, for example, every man had his own berth and locker. Evaporators were first incorporated on the "O" boats as well though they were rarely used since they wasted battery power.On average for much of 1918, three of the seven U.S. submarines would be at sea on eight-day patrols, while the others were enjoying refit periods in port. The basic patrol tactic was to cruise at periscope depth during the day, searching the assigned area for German submarines transiting on the surface and then to come up at night to recharge batteries.
+^早期美国潜艇设计遵循一个总体演进模式,每一级别略有改进,本级仍采用常见的双鞍箱设计。"O"级潜艇于１９１８年与德国停战前不久服役,是首批装备可靠柴油机的美国潜艇,并在居住性方面有显著改善,例如每名水兵都拥有自己的铺位和储物柜。"O"级也首次装备了蒸发器,但因耗电严重而极少使用。１９１８年大部分时间,平均而言,美国７艘潜艇中有３艘出海执行为期８天的巡逻任务,其余则在港口进行维修。其基本战术是白天在潜望镜深度巡航,搜索指定海域内以水面状态航渡的德国潜艇,夜间上浮为电池充电。
 ^
-^{General Characteristics}:
+^{一般参数}:
 ^
-^Laid down: 26 March 1917 
-^Launched: 9 July 1918 
-^Commissioned: 5 November 1918
-^Displacement: 521 tons (surfaced), 629 tons (submerged)
-^Length: 172ft 3in (52.5m) 
-^Beam: 18ft 1in (5.5m) 
-^Draft: 14ft 6in (4.4m)
-^Machinery: 2 x NLSE diesels or 2x Sulzer diesels, 2 x electric motors; 2 shafts; 120 cell battery
-^Power: 880hp (surfaced); 740hp (submerged)
-^Speed: 14 knots (surfaced); 10.5 knots (submerged)
-^Range: 5,500 miles at 11.5 knots (10,200km at 21.3 km/h) (surfaced)
-^Max Depth: 200 ft (60m)
-^Armament: 4 bow torpedo tubes, 8 torpedoes
-^Complement: 29
+^铺设龙骨:１９１７年３月２６日
+^下水:１９１８年７月９日
+^服役:１９１８年１１月５日
+^排水量:水面５２１吨,水下６２９吨
+^全长:１７２英尺３英寸(５２.５米)
+^型宽:１８英尺１英寸(５.５米)
+^吃水:１４英尺６英寸(４.４米)
+^动力:２台 NLSE 柴油机或２台 Sulzer 柴油机,２台电动机;双轴;１２０单元电池
+^功率:水面８８０马力;水下７４０马力
+^速度:水面１４节;水下１０.５节
+^航程:１１.５节时５,５００英里(２１.３公里/小时下１０,２００公里)(水面)
+^最大潜深:２００英尺(６０米)
+^武器:４具舰首鱼雷发射管,８枚鱼雷
+^乘员:２９人
 ^
-^"O" Class Ships: O-1 (SS-62), O-2 (SS-63), O-3 (SS-64), O-4 (SS-65), O-5 (SS-66), O-6 (SS-67), O-7 (SS-68), O-8
-(SS-69),  O-9 (SS-70), O-10 (SS-71), O-11 (SS-72), O-12 (SS-73), O-13 (SS-74), O-14 (SS-75), O-15 (SS-76), O-16 (SS-77)
+^"O"级舰艇:O-１ (SS-６２)、O-２ (SS-６３)、O-３ (SS-６４)、O-４ (SS-６５)、O-５ (SS-６６)、O-６ (SS-６７)、O-７ (SS-６８)、O-８
+(SS-６９)、 O-９ (SS-７０)、O-１０ (SS-７１)、O-１１ (SS-７２)、O-１２ (SS-７３)、O-１３ (SS-７４)、O-１４ (SS-７５)、O-１５ (SS-７６)、O-１６ (SS-７７)
 
 
 #PRTO_S_SS
-^The S-class is the USA's final submarine class, and may not be upgraded.
+^S 级潜艇为美国最终潜艇型号,无法升级。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+^{加成:}$LINK<隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>
 ^
-^Click $LINK<here=GCON_DD_and_SS_American> to learn more about the generational evolution of U.S. Navy torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_American>了解帝国时代(AoI)中美国海军鱼雷艇、驱逐舰与潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:}２(More...)
 
 #DESC_PRTO_S_SS
-^The United States' S-class submarines, often simply called S-boats (sometimes "Sugar" boats, after the contemporary Navy phonetic alphabet for "S"), were the first class of submarines built to a United States Navy design. The first S-boat, S-１, was launched on ２６ September １９１８, by Bethlehem at Fore River, but not commissioned until ５ June １９２０. The S-boats were improvements over the O- and R-boats. They were substantially larger. Compared to the R-boats, Group I S-boats were ３３ feet (１０.１m) longer, with ３ feet ３ inches (１.０m) more beam, ２ feet ３ inches (０.７m) more draft, and ６０% greater displacement. This allowed for greater range, larger engines and higher speed, and more torpedo reloads, though the number of forward torpedo tubes was still four. Seven of the Group II and all the Group IV boats had an additional stern tube. Group IV was also longer and had less draft. In １９２３, USS S-１ (SS-１０５) experimented with a seaplane (an idea the Japanese would adopt)
+^美国 S 级潜艇通常简称为 S-boat(有时称为"糖艇",源于当时海军"S"的字母读音"Sugar"),是首批按美国海军设计建造的潜艇级别。首艘 S 艇 S-１ 由福尔河伯利恒船厂于１９１８年９月２６日下水,但直到１９２０年６月５日才服役。S 级是 O 级和 R 级的改进型,体积显著增大。与 R 级相比,第 I 组 S 艇全长多出３３英尺(１０.１米),型宽多出３英尺３英寸(１.０米),吃水多出２英尺３英寸(０.７米),排水量增加６０%。这些改进使其拥有更大航程、更大功率主机和更高速度,以及更多的鱼雷再装填量,尽管前部鱼雷发射管仍为４具。第 II 组的７艘及全部第 IV 组艇额外装备了一具舰尾发射管。第 IV 组艇也加长了艇身并减小了吃水。１９２３年,USS S-１ (SS-１０５) 曾试验搭载一架水上飞机(此想法后被日本采纳)。
 ^
-^{General Characteristics}:
+^{一般参数}:
 ^
-^Displacement: ８７６ tons surfaced; １,０９２ tons submerged
-^Length: ２３１ feet (７０.４m) 
-^Beam: ２１ feet ９ inches (６.６m) 
-^Draft: １３ feet ４ inches (４.１m)
-^Propulsion: ２ 脳 M.A.N (S-３ through S-１３) or Busch-Sulzer (S-１４ through S-１７) diesels, １,０００ hp (７４６ kW) each;  ２ 脳 Westinghouse electric motors, ６００ hp (４４７ kW) each; １２０-cell Exide battery; two shafts
-^Speed: １５ knots (２８ km/h) surfaced, １１ knots (２０ km/h) submerged
-^Bunkerage: １４８ tons oil fuel
-^Range: ５,０００ nautical miles (９,０００ km) at １０ knots (１９ km/h) surfaced
-^Test depth: ２００ ft (６１ m)
-^Armament (as built): ４ 脳 ２１-inch (５３３ mm) torpedo tubes (bow, １２ torpedoes) or (S-１１ through S-１３) ５ (four forward, one aft, １４ torpedoes); １ 脳 ４-inch (１０２ mm) .５０-cal deck gun
-^Crew: ４２ officers and men
+^排水量:水面８７６吨;水下１,０９２吨
+^全长:２３１英尺(７０.４米)
+^型宽:２１英尺９英寸(６.６米)
+^吃水:１３英尺４英寸(４.１米)
+^推进:２台 M.A.N(S-３ 至 S-１３)或 Busch-Sulzer(S-１４ 至 S-１７)柴油机,各１,０００马力(７４６千瓦);２台 Westinghouse 电动机,各６００马力(４４７千瓦);１２０单元 Exide 电池;双轴
+^速度:水面１５节(２８公里/小时),水下１１节(２０公里/小时)
+^燃料舱容:１４８吨燃油
+^航程:１０节(１９公里/小时)时５,０００海里(９,０００公里)(水面)
+^测试潜深:２００英尺(６１米)
+^武器(建成时):４具×２１英寸(５３３毫米)鱼雷发射管(舰首,１２枚鱼雷)或(S-１１ 至 S-１３)５具(舰首４具、舰尾１具,１４枚鱼雷);１门×４英寸(１０２毫米).５０ 口径甲板炮
+^乘员:４２名军官与水兵
 
 
 #PRTO_Langley
-^The Langley-class is the United States's only aircraft carrier in this scenario, and it cannot be upgraded. They can carry six $LINK<naval aircraft=GCON_NavAv>.
+^兰利级为美国在本剧本中唯一的航空母舰,无法升级。可搭载６架$LINK<海军航空兵=GCON_NavAv>。
 ^
-^{Bonuses:} $LINK<Carrier=GCON_Carrier> 
+^{加成:}$LINK<航母=GCON_Carrier>
 ^
-^Click $LINK<here=GCON_Naval_Aviation_American> to learn more about the generational evolution of U.S. Navy aircraft in AoI. (More...) 
+^点击$LINK<此处=GCON_Naval_Aviation_American>了解帝国时代(AoI)中美国海军飞机的代际演进。(More...)
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值:}５(More...)
 
 #DESC_PRTO_Langley
-^The USS Jupiter, a collier, was converted into the first U.S. aircraft carrier for the purpose of conducting experiments in the new idea of seaborne aviation. Her name was changed to Langley in honor of Samuel Pierpont Langley, an American astronomer, physicist, aeronautics pioneer and aircraft engineer, and she was given hull classification symbol CV-１. She recommissioned ２０ March １９２２. As the first American aircraft carrier, Langley was the scene of numerous momentous events. On １７ October １９２２, Lieutenant  Virgil C. Griffin piloted the first plane, a Vought VE-７, launched from her decks. Though this was not the first time an airplane had taken off from a ship, and though Langley was not the first ship with an installed flight-deck, this one launching was of  monumental importance to the modern U.S. Navy. The era of the aircraft carrier was born introducing into the Navy what was to  become the vanguard of its forces in the future.
+^USS Jupiter 号原为一艘运煤船,被改装为美国首艘航空母舰,旨在实验海上航空这一全新概念。为纪念美国天文学家、物理学家、航空先驱与飞机工程师塞缪尔·皮尔庞特·兰利,该舰更名为兰利号,舰船分类符号 CV-１,于１９２２年３月２０日重新服役。作为美国首艘航空母舰,兰利号见证了众多重大历史时刻。１９２２年１０月１７日,Virgil C. Griffin 中尉驾驶首架飞机 Vought VE-７ 从其甲板上起飞。虽然这并非飞机首次从舰上起飞,兰利号也并非首艘设有飞行甲板的舰艇,但此次起飞对美国现代海军具有划时代意义——航空母舰时代由此诞生,海军未来力量的先锋由此开启。
 ^
-^{General Characteristics:}
+^{一般参数:}
 ^
-^Displacement: １９,３６０ tons (as Jupiter); １１,５００ tons (as Langley); １３,０００ tons (normal as Langley).
-^Length: ５４２.３ ft (１６５.３m)  
-^Beam: ６５.３ ft (１９.９m)   
-^Draught: ２０.７ ft (６.３m)  
-^Draft: ２７ ft ８ in (８.４m)(as Jupiter), １８ feet １１ inches (５.８ m) (as Langley)
-^Propulsion: General Electric turbo-electric drive, two shafts, three boilers; ６,５００ shp
-^Speed: １５.５ knots (２８.７ km/h)
-^Complement: １６３ officers and men (as Jupiter), ４６８ officers and men (as Langley)
-^Armament: ４ 脳 ４-inch guns (as Jupiter),  ４ 脳 ５-inch .５１ caliber guns (as Langley)
-^Armor: None
-^Aircraft carried: ５５ (as Langley)
+^排水量:１９,３６０吨(Jupiter 时期);１１,５００吨(Langley 时期);１３,０００吨(Langley 时期正常)
+^全长:５４２.３英尺(１６５.３米)
+^型宽:６５.３英尺(１９.９米)
+^吃水:２０.７英尺(６.３米)
+^吃水:２７英尺８英寸(８.４米)(Jupiter 时期),１８英尺１１英寸(５.８米)(Langley 时期)
+^推进:通用电气涡轮电力驱动,双轴,三台锅炉;６,５００轴马力
+^速度:１５.５节(２８.７公里/小时)
+^乘员:１６３名军官与水兵(Jupiter 时期),４６８名军官与水兵(Langley 时期)
+^武器:４门×４英寸炮(Jupiter 时期),４门×５英寸.５１ 口径炮(Langley 时期)
+^装甲:无
+^载机:５５架(Langley 时期)
 
 
 
@@ -15512,102 +15513,102 @@ Porpoise A-6 (SS-6), USS Shark A-7 (SS-7)
 
 
 #PRTO_Zeppelin
-^The Advanced Airship is a lighter-than-air craft available to the $LINK<Colonial Powers=GCON_Colonial_Powers>. It does not upgrade.
+^高级飞艇为$LINK<殖民国=GCON_Colonial_Powers>可用的轻于空气的飞行器,无法升级。
 ^
-^{Bonuses:} $LINK<Scouting and bombing missions=GCON_Air_Missions> 
+^{加成:}$LINK<侦察与轰炸任务=GCON_Air_Missions>
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４(More...)
 
 #DESC_PRTO_Zeppelin
-^An airship is a buoyant aircraft that can be steered and propelled through the air. Unlike aerodynamic craft (e.g. airplanes and helicopters) which stay aloft by moving an airfoil through the air in order to produce lift, aerostatic craft such as airships stay aloft primarily by means of a cavity (usually quite large) filled with a gas of lesser density than the surrounding atmosphere.The Advanced Airship is a {rigid} airship which has rigid frames containing multiple, non-pressurized gas cells or balloons to provide lift. Rigid airships do not depend on internal pressure to maintain their shape. In the early days of airships, the primary lifting gas was hydrogen. These craft are commonly referred to as {Dirigibles} or in Germany, {Zeppelins}.
+^飞艇是一种可在空中操纵并推进的浮力飞行器。与依赖机翼在空气中运动以产生升力的空气动力飞行器(如飞机与直升机)不同,飞艇等空气静力飞行器主要依靠一个(通常相当大的)充满密度低于周围大气之气体的气囊维持升空。高级飞艇为{硬式}飞艇,其刚性骨架内含多个非加压气囊以提供升力;硬式飞艇不依赖内部气压维持形状。在飞艇发展早期,主要升力气体为氢气。这些飞行器通常称为{可操纵气球}(Dirigibles),在德国则称为{齐柏林飞艇}(Zeppelins)。
 
 
 #PRTO_Sea_Scout
-^The Sea Scout Airship (or Blimp) is a lighter-than-air craft available to many civilizations, and it does not upgrade.
+^海上侦察飞艇(或软式飞艇)为多国可用的轻于空气的飞行器,无法升级。
 ^
-^{Bonuses:} $LINK<Scouting=GCON_Air_Missions> 
+^{加成:}$LINK<侦察=GCON_Air_Missions>
 ^
-^{Total Hit Points @ Regular:} 2
+^{常规总生命值:}２
 ^
-^An airship is a buoyant aircraft that can be steered and propelled through the air. Unlike aerodynamic craft (e.g. airplanes and helicopters) which stay aloft by moving an airfoil through the air in order to produce lift, aerostatic craft such as airships stay aloft primarily by means of a cavity (usually quite large) filled with a gas of lesser density than the surrounding atmosphere. (More...)
+^飞艇是一种可在空中操纵并推进的浮力飞行器。与依赖机翼在空气中运动以产生升力的空气动力飞行器(如飞机与直升机)不同,飞艇等空气静力飞行器主要依靠一个(通常相当大的)充满密度低于周围大气之气体的气囊维持升空。(More...)
 
 #DESC_PRTO_Sea_Scout
-^The Sea Scout is a {Semi-rigid} airship which requires internal pressure to maintain its shape, but has an extended, usually articulated keel frame running along the bottom of the envelope to distribute suspension loads into the envelope and allow lower envelope pressures.
+^海上侦察飞艇为{半硬式}飞艇,需内部气压维持其形状,但沿气囊底部设有延伸的(通常铰接式)龙骨框架,以将悬挂载荷分布到气囊中,并允许更低的气囊压力。
 
 #PRTO_Seaplane
-^This generic unit is the first generation of generic $LINK<naval aviation aircraft=GCON_NavAv>. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Seaplane Fighter=PRTO_Seaplane_Mod>.
+^此通用单位为第一代通用$LINK<海军航空兵飞机=GCON_NavAv>,可$LINK<升级=GCON_Upgrade>为$LINK<水上飞机战斗机=PRTO_Seaplane_Mod>。
 ^
-^{Bonuses:} $LINK<Scouting=GCON_Air_Missions> 
+^{加成:}$LINK<侦察=GCON_Air_Missions>
 ^
-^{Total Hit Points @ Regular:} 2
+^{常规总生命值:}２
 
 
 #PRTO_Seaplane_Mod
-^This generic unit is the second (and final) generation of generic $LINK<naval aviation aircraft=GCON_NavAv>, and it does not upgrade.
+^这是一款通用单位的第二代（也是最后一代）通用 $LINK<海军航空兵=GCON_NavAv> 飞机,无法升级。
 ^
-^{Bonuses:} $LINK<Scouting, dogfighting/strafing, and bombing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察、缠斗/扫射与轰炸任务=GCON_Air_Missions> 
 ^
-^{Total Hit Points @ Regular:} 2
+^{常规总生命值：} ２
 
 
 #PRTO_Torpedo_Bomber
-^This generic unit is the first generation $LINK<torpedo-bomber aircraft=GCON_Torpedo_Bomber>, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Improved Torpedo Bomber=PRTO_Torpedo_Bomber_Mod>.
+^这是一款第一代通用 $LINK<鱼雷轰炸机=GCON_Torpedo_Bomber>,可$LINK<升级=GCON_Upgrade>为 $LINK<改良型鱼雷轰炸机=PRTO_Torpedo_Bomber_Mod>。
 ^
-^{Bonuses:} $LINK<Torpedo attacks=GCON_Air_Missions> 
+^{加成：} $LINK<鱼雷攻击=GCON_Air_Missions> 
 ^
-^{Total Hit Points @ Regular:} 2
+^{常规总生命值：} ２
 
 
 #PRTO_Torpedo_Bomber_Mod
-^This generic unit is the second (and final) generation of $LINK<torpedo-bomber aircraft=GCON_Torpedo_Bomber>, and they do not upgrade.
+^这是一款第二代（也是最后一代）通用 $LINK<鱼雷轰炸机=GCON_Torpedo_Bomber>,无法升级。
 ^
-^{Bonuses:} $LINK<Torpedo attacks=GCON_Air_Missions> 
+^{加成：} $LINK<鱼雷攻击=GCON_Air_Missions> 
 ^
-^{Total Hit Points @ Regular:} 2
+^{常规总生命值：} ２
 
 
 #PRTO_SPADXIII_Export
-^The SPAD XIII is a fifth and final generation fighter aircraft, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Potez 25 fighter=PRTO_Potez_25>. 
+^SPAD XIII 是第五代（也是最后一代）战斗机,可$LINK<升级=GCON_Upgrade>为 $LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>。 
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
-^* The US model has 6 Total HP @ Regular and $LINK<upgrades=GCON_Upgrade> to the 
-^$LINK<Curtiss P-1=PRTO_P1>. 
-^* The Italian model has 5 Total HP @ Regular and $LINK<upgrades=GCON_Upgrade> to 
-^the $LINK<Piaggio P.2=PRTO_P2>. 
+^{常规总生命值：} ５ （更多...）
+^* 美国型号的常规总生命值为 ６,可$LINK<升级=GCON_Upgrade>为 
+^$LINK<柯蒂斯 P-１=PRTO_P１>。 
+^* 意大利型号的常规总生命值为 ５,可$LINK<升级=GCON_Upgrade>为 
+^$LINK<比亚乔 P.２=PRTO_P２>。 
 
 #DESC_PRTO_SPADXIII_Export
-^The SPAD XIII was a French biplane fighter aircraft of World War I, developed by Soci茅t茅 Pour L'Aviation et ses D茅riv茅s from the earlier highly successful SPAD S.VII. It was one of the most capable fighters of the war, and one of the most-produced, with ８,４７２ built and orders for around １０,０００ more cancelled at the Armistice. The SPAD XIII differed from its predecessor by incorporating a number of aerodynamic refinements, larger wings and rudder, and a more powerful Hispano-Suiza engine, all leading to a great increase in performance. It was faster than its main contemporaries; the Sopwith Camel and Fokker D.VII, and renowned for its ruggedness and diving ability, however its maneuverability was inferior, especially at low speeds. Poor gliding characteristics and a very sharp stall made it a difficult aircraft for novice pilots to land safely. The S.VII had entered service in September of １９１６ but by early １９１７ it had been surpassed by the latest German scouts.
+^SPAD XIII 是第一次世界大战期间法国研制的双翼战斗机,由斯帕德航空器及其衍生公司（Société Pour L'Aviation et ses Dérivés）在早前大获成功的 SPAD S.VII 基础上改进而来。它是战争中性能最出色、产量也最大的战斗机之一,共生产了 ８,４７２ 架,另有约 １０,０００ 架的订单在停战时取消。SPAD XIII 较其前身进行了多项气动优化,采用了更大的机翼与方向舵,并换装了功率更大的伊斯帕诺-苏伊萨发动机,使其性能大幅提升。它比同时期的主要对手——索普维斯骆驼式战斗机和福克 D.VII——飞得更快,以坚固耐用与优异的俯冲能力著称,但其机动性较差,尤其在低速时更甚。糟糕的滑翔特性与极为陡峭的失速特性,使新手飞行员难以安全着陆。S.VII 于 １９１６ 年 ９ 月开始服役,但到 １９１７ 年初已被德国最新的侦察机超越。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: one, pilot
-^Length: ６.３０ m (２０ ft ８ in)
-^Wingspan: ８.１０ m (２６ ft ７ in)
-^Height: ２.３５ m (７ ft ９ in)
-^Wing area: ２１.１ m虏 (２２７ ft虏)
-^Empty: ５６６ kg (１,２４５ lb)
-^Maximum takeoff: ８４５ kg (１,８６３ lb)
-^Powerplant: １x Hispano-Suiza ８Be, １６４ kW (２２０ hp)
-^Maximum speed: ２２４ km/h (１３９ mph)
-^Service ceiling: ６,６５０ m (２１,８１５ ft)
-^Rate of climb: １１７ m/min (３８４ ft/min)
-^２x .３０３ Vickers machine guns
+^乘员：一人,飞行员
+^长度：６.３０ 米（２０ 英尺 ８ 英寸）
+^翼展：８.１０ 米（２６ 英尺 ７ 英寸）
+^高度：２.３５ 米（７ 英尺 ９ 英寸）
+^翼面积：２１.１ 平方米（２２７ 平方英尺）
+^空重：５６６ 公斤（１,２４５ 磅）
+^最大起飞重量：８４５ 公斤（１,８６３ 磅）
+^动力装置：１台 伊斯帕诺-苏伊萨 ８Be 发动机,１６４ 千瓦（２２０ 马力）
+^最大速度：２２４ 公里/小时（１３９ 英里/小时）
+^升限：６,６５０ 米（２１,８１５ 英尺）
+^爬升率：１１７ 米/分钟（３８４ 英尺/分钟）
+^２挺 .３０３ 维克斯机枪
 
 
-;   ____________________________________________ AUSTRIAN AIR UNITS _____________________________________________
+;   ____________________________________________ 奥地利空军单位 _____________________________________________
 
 
 
-#PRTO_Gotha4_Austria
-^The Gotha G IV is Austria's first generation bomber, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Gotha G.V Bomber=PRTO_Gotha5>. 
+#PRTO_Gotha４_Austria
+^哥达 G IV 是奥匈帝国的第一代轰炸机,可$LINK<升级=GCON_Upgrade>为 $LINK<哥达 G.V 轰炸机=PRTO_Gotha５>。 
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_Austrian> to learn more about the generational evolution of the K.u.K. Luftfahrtruppen in AoI. 
+^点击 $LINK<此处=GCON_Air_Austrian> 了解帝国时代(AoI)中奥匈帝国航空兵（K.u.K. Luftfahrtruppen）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值：} ３ （更多...）
 
 #DESC_PRTO_Gotha４
 ^The Gotha G series of bombers were the main German twin-engine bombers of World War I. Built by Gothaer Waggonfabrik, the first unsuccessful variant was the G.I. It had an unusual shape, with the fuselage upon the upper wing of the biplane, and only a small number were built. 
@@ -15631,508 +15632,508 @@ Porpoise A-6 (SS-6), USS Shark A-7 (SS-7)
 
 
 
-#PRTO_DH2
-^The Airco DH.2 is the British Empire's first generation fighter plane. It $LINK<upgrades=GCON_Upgrade> to the $LINK<S.E.5a=PRTO_SE5a>.
+#PRTO_DH２
+^艾尔科 DH.２ 是大英帝国的第一代战斗机。可$LINK<升级=GCON_Upgrade>为 $LINK<S.E.５a=PRTO_SE５a>。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队（Royal Flying Corps）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值：} ３ （更多...）
 
-#DESC_PRTO_DH2
-^The DH.2 was a single-seat biplane "pusher" aircraft. It was the second pusher design by Geoffrey de Havilland for Airco based on his earlier DH.1 two-seater. Nicknamed the "Spinning Incinerator", the DH.2 was the first British single-seatfighter and enabled Royal Flying Corps pilots to counter the Fokker Scourge that had given the Germans the advantage in the air during much of 1915. Until the British developed an effective interrupter gear to match the German system, pushers such as the DH.2 and the FE.2 carried the burden of scouting and escort duties.
+#DESC_PRTO_DH２
+^DH.２ 是一种单座双翼推进式飞机。它是杰弗里·德·哈维兰为艾尔科公司设计的第二种推进式飞机,基于其早期的 DH.１ 双座机改进而来。DH.２ 绰号「旋转焚化炉」（Spinning Incinerator）,是英国首款单座战斗机,使皇家飞行队的飞行员得以扭转 １９１５ 年大部分时间福克灾难（Fokker Scourge）所带来的德军空中优势。在英国研制出可与德军系统匹配的可靠协调器之前,DH.２ 与 FE.２ 这类推进式飞机承担了主要的侦察与护航任务。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: one, pilot
-^Length: 25 ft 2 in (7.68 m)
-^Wingspan: 28 ft 3 in (8.61 m)
-^Height: 9 ft 6 in (2.91 m)
-^Empty: 942 lb (428 kg)
-^Maximum takeoff: 1,441 lb (654 kg)
-^Powerplant: 1x Gnome Monosoupape rotary engine, 100 hp (75 kW)
-^Maximum speed: 93 mph (150 km/h)
-^Range: 250 miles (400 km)
-^Service ceiling: 14,000 ft (4,265 m)
-^Rate of climb: 545 ft/min (166 m/min)
-^Armament: 1x .303 in (7.7 mm) Lewis gun using 47-round drum magazines
+^乘员：一人,飞行员
+^长度：２５ 英尺 ２ 英寸（７.６８ 米）
+^翼展：２８ 英尺 ３ 英寸（８.６１ 米）
+^高度：９ 英尺 ６ 英寸（２.９１ 米）
+^空重：９４２ 磅（４２８ 公斤）
+^最大起飞重量：１,４４１ 磅（６５４ 公斤）
+^动力装置：１台 Gnome Monosoupape 转缸发动机,１００ 马力（７５ 千瓦）
+^最大速度：９３ 英里/小时（１５０ 公里/小时）
+^航程：２５０ 英里（４００ 公里）
+^升限：１４,０００ 英尺（４,２６５ 米）
+^爬升率：５４５ 英尺/分钟（１６６ 米/分钟）
+^武器：１挺 .３０３ 英寸（７.７ 毫米）刘易斯机枪,使用 ４７ 发弹鼓
 
 
-#PRTO_SE5a
-^The S.E.5a is the British Empire's second generation fighter aircraft, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Sopwith Camel=PRTO_Sopwith_Camel>.
+#PRTO_SE５a
+^S.E.５a 是大英帝国的第二代战斗机,可$LINK<升级=GCON_Upgrade>为 $LINK<索普维斯骆驼战斗机=PRTO_Sopwith_Camel>。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队（Royal Flying Corps）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
-#DESC_PRTO_SE5a
-^The Royal Aircraft Factory S.E.5a biplane fighter was not as glamorous as the Sopwith Camel, nor did it achieve the same iconic status, but it was one of the most important and influential aircraft of the war. The S.E.5a was instrumental in ensuring that the period of German dominance known as Bloody April 1917 was not repeated.
+#DESC_PRTO_SE５a
+^皇家飞机制造厂（Royal Aircraft Factory）研制的 S.E.５a 双翼战斗机虽不像索普维斯骆驼战斗机那样光彩夺目,也未获得同样的标志性地位,但它却是大战中最为重要且影响深远的飞机之一。S.E.５a 在确保 １９１７ 年「血腥四月」的德国空中优势不再重演方面功不可没。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: one, pilot
-^Length: 20 ft 11 in (6.38 m)
-^Wingspan: 26 ft 7 in (8.11 m)
-^Height: 9 ft 6 in (2.89 m)
-^Empty: 1,410 lb (639 kg)
-^Loaded: 1,935 lb ( 880 kg)
-^Maximum takeoff: 1,988 lb (902 kg)
-^Powerplant: 1x Wolseley Viper V8 engine, 200-hp (149 kW)
-^Maximum speed: 138 mph (222 km/h)
-^Range: 300 miles (483 km)
-^Service ceiling: 17,000 ft (5,185 m)
-^Armament: 1x .303 in (7.7 mm) forward-firing Vickers machine gun with Constantinesco interrupter gear  1x .303 in
-(7.7 mm) Lewis gun on Foster mount on upper wing.
+^乘员：一人,飞行员
+^长度：２０ 英尺 １１ 英寸（６.３８ 米）
+^翼展：２６ 英尺 ７ 英寸（８.１１ 米）
+^高度：９ 英尺 ６ 英寸（２.８９ 米）
+^空重：１,４１０ 磅（６３９ 公斤）
+^载重：１,９３５ 磅（８８０ 公斤）
+^最大起飞重量：１,９８８ 磅（９０２ 公斤）
+^动力装置：１台 沃尔西尔 Viper V８ 发动机,２００ 马力（１４９ 千瓦）
+^最大速度：１３８ 英里/小时（２２２ 公里/小时）
+^航程：３００ 英里（４８３ 公里）
+^升限：１７,０００ 英尺（５,１８５ 米）
+^武器：１挺 .３０３ 英寸（７.７ 毫米）前射维克斯机枪,配 Constantinesco 协调器
+^（７.７ 毫米）刘易斯机枪,装于上翼 Foster 支架。
 
 
 #PRTO_Sopwith_Camel
-^This is the British Empire's third generation fighter, and it does not upgrade. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Bristol F.2=PRTO_F2>.
+^这是大英帝国的第三代战斗机,无法升级。它 $LINK<升级=GCON_Upgrade> 为 $LINK<布里斯托 F.２=PRTO_F２>。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队（Royal Flying Corps）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值：} ５ （更多...）
 
 #DESC_PRTO_Sopwith_Camel
-^Intended as a replacement for the Sopwith Pup, the Sopwith Camel prototype first flew in December １９１６. It was known as the "Big Pup" early on in its development. It was armed with two .３０３ in (７.７ mm) Vickers  machine guns mounted in front of the cockpit, firing forward through the propeller disc. A fairing surrounding the gun installation created a hump that led to the aircraft acquiring the name Camel. The Camel entered squadron service in June １９１７. Approximately ５,５００ Camels were produced. Unlike the preceding Pup and Triplane, the Camel was not considered to have pleasant handling characteristics.  The strong gyroscopic effect of the rotary engine resulted in strange handling, and the Camel was notoriously difficult to fly in the hands of a novice (many were crashed due to mishandling on landing approach). The Camel was particularly noted for its vicious spinning characteristics. In level flight, the Camel was tail-heavy. It turned sharply to the right with a nose down attitude, while it turned slowly to the left with a nose up attitude. Turns in either direction required left rudder. Nevertheless, agility in combat made the Sopwith Camel one of the best remembered Allied aircraft of World War I. Among its survivors it was known as providing a choice between a "wooden cross, red cross, and Victoria Cross." T together with the S.E.５a, the Camel wrested aerial superiority away from the German Albatross scouts. The Camel was credited with shooting down １２９４ enemy aircraft, more than any other Allied scout.
+^索普维斯骆驼战斗机的研制意在取代索普维斯幼犬式战斗机,原型机于 １９１６ 年 １２ 月首飞。它在研制早期被称为「大幼犬」（Big Pup）。它配备两挺 .３０３ 英寸（７.７ 毫米）维克斯机枪,安装在座舱前方,射击时弹道穿过螺旋桨桨盘。枪座周围的整流罩形成了一个凸起,使该机得名「骆驼」。骆驼战斗机于 １９１７ 年 ６ 月进入中队服役,共生产约 ５,５００ 架。与此前的幼犬式战斗机和三轮战斗机不同,骆驼战斗机的操控特性并不被视作良好。强大的转缸发动机陀螺效应带来了奇特的操控感受,骆驼战斗机对新手飞行员而言极难驾驭（许多飞机因飞行员进场着陆时操作失误而坠毁）。骆驼战斗机还以其凶猛的尾旋特性而著称。在平飞时,骆驼战斗机呈机头偏重状态。它向右急转时机头下俯,而向左转时机头上仰,两种方向的转弯都需使用左舵。尽管如此,其出色的空战机动性使索普维斯骆驼战斗机成为第一次世界大战中最令人难忘的盟军飞机之一。在幸存飞行员中,该机被称为提供「木质十字架、红色十字架与维多利亚十字勋章」三种选择。索普维斯骆驼战斗机与 S.E.５a 联手,将空中优势从德国信天翁侦察机手中夺回。骆驼战斗机共击落 １２９４ 架敌机,超过了任何其他盟军侦察机。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: １
-^Length: １８ ft ９ in (５.７ m)
-^Wingspan:２８ ft (８.５ m)
-^Height:８ ft ６ in (２.５ m)
-^Wing area: m虏 ( ft虏)
-^Empty: ９５０ lb (４３０ kg)
-^Loaded: １４８２ lb (６７２ kg)
-^Powerplant: Gnome ９ cylinder rotary engine, １５０ hp (１１０ kW)
-^Maximum speed: １１５ mph (１８０ km/h)
-^Stall speed: ５０ knots (９２.６ km/h)
-^Ferry range: ３００ miles (４８３ km)
-^Service ceiling: ２１,０００ ft (６,４００m)
+^乘员：１
+^长度：１８ 英尺 ９ 英寸（５.７ 米）
+^翼展：２８ 英尺（８.５ 米）
+^高度：８ 英尺 ６ 英寸（２.５ 米）
+^翼面积：平方米（平方英尺）
+^空重：９５０ 磅（４３０ 公斤）
+^载重：１４８２ 磅（６７２ 公斤）
+^动力装置：Gnome ９ 缸转缸发动机,１５０ 马力（１１０ 千瓦）
+^最大速度：１１５ 英里/小时（１８０ 公里/小时）
+^失速速度：５０ 节（９２.６ 公里/小时）
+^转场航程：３００ 英里（４８３ 公里）
+^升限：２１,０００ 英尺（６,４００ 米）
 
 
-#PRTO_F2
-^The Bristol F.2 is the British Empire's fourth generation fighter plane. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Sopwith Snipe=PRTO_Sopwith_Snipe>.
+#PRTO_F２
+^布里斯托 F.２ 是大英帝国的第四代战斗机。可$LINK<升级=GCON_Upgrade>为 $LINK<索普维斯鹬战斗机=PRTO_Sopwith_Snipe>。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队（Royal Flying Corps）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值：} ５ （更多...）
 
-#DESC_PRTO_F2
-^The Bristol F.2 Fighter was a two-seat biplane fighter and reconnaissance aircraft of the First World War flown by the Royal Flying Corps. It is often simply called the Bristol Fighter or popularly the "Brisfit" or "Biff". Despite being a two-seater, the F.2B proved an agile aircraft that was able to hold its own against single-seat scouts.
+#DESC_PRTO_F２
+^布里斯托 F.２ 战斗机是第一次世界大战中由皇家飞行队使用的一款双座双翼战斗机兼侦察机。它常被简称为布里斯托战斗机,或俗称为「Brisfit」或「Biff」。尽管是一款双座机,F.２B 仍被证明是一款灵活的飞机,能够与单座侦察机抗衡。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: two, pilot & observer/gunner
-^Length: 25 ft 10 in (7.87 m)
-^Wingspan: 39 ft 3 in (11.96 m)
-^Height: 9 ft 9 in (2.97 m)
-^Empty: 2,145 lb (975 kg); Loaded: lb ( kg)
-^Maximum takeoff: 3,243 lb (1,474 kg)
-^Powerplant: 1 x Rolls-Royce Falcon 12 cylinder inline engine, 275 hp (205 kW)
-^Maximum speed: 123 mph (198 km/h) at 5,000 ft (1,525 m)
-^Service ceiling: 18,000 ft (5,485 m)
-^Rate of climb: 889 ft/min (271 m/min) to 10,000 ft (3,048 m)
-^Armament:
-^*1 x .303 in (7.7 mm) forward-firing Vickers machine gun in upper fuselage
-^*2 x .303 in (7.7 mm) Lewis guns in observer's cockpit
-^*240 lb (108 kg) bombs
+^乘员：两人,飞行员与观察员/射手
+^长度：２５ 英尺 １０ 英寸（７.８７ 米）
+^翼展：３９ 英尺 ３ 英寸（１１.９６ 米）
+^高度：９ 英尺 ９ 英寸（２.９７ 米）
+^空重：２,１４５ 磅（９７５ 公斤）；载重：磅（公斤）
+^最大起飞重量：３,２４３ 磅（１,４７４ 公斤）
+^动力装置：１台 罗尔斯·罗伊斯隼式（Falcon）１２ 缸直列发动机,２７５ 马力（２０５ 千瓦）
+^最大速度：１２３ 英里/小时（１９８ 公里/小时）@ ５,０００ 英尺（１,５２５ 米）
+^升限：１８,０００ 英尺（５,４８５ 米）
+^爬升率：８８９ 英尺/分钟（２７１ 米/分钟）至 １０,０００ 英尺（３,０４８ 米）
+^武器：
+^*１ 挺 .３０３ 英寸（７.７ 毫米）前射维克斯机枪,装于上部机身
+^*２ 挺 .３０３ 英寸（７.７ 毫米）刘易斯机枪,装于观察员座舱
+^*２４０ 磅（１０８ 公斤）炸弹
 
 
 #PRTO_Sopwith_Snipe
-^The Sopwith Snipe is the British Empire's fifth (and last) generation fighter plane. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Armstrong Whitworth Siskin=PRTO_Siskin>.
+^索普维斯鹬战斗机是大英帝国的第五代（也是最后一代）战斗机。可$LINK<升级=GCON_Upgrade>为 $LINK<阿姆斯特朗·惠特沃斯红鹫=PRTO_Siskin>。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队（Royal Flying Corps）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+^{常规总生命值：} ６ （更多...）
 
 #DESC_PRTO_Sopwith_Snipe
-^The Sopwith Snipe was a single-seat biplane fighter of the Royal Air Corps (RAC), designed and built by the Sopwith Aviation Company during the First World War and was arguably the definitive fighter of the Allied side by the end of World War I.The Snipe was designed by Herbert Smith, the chief designer of the Sopwith Company, in １９１７. It was intended to be the replacement for the Sopwith Camel, which had performed remarkably well during the First World War since it had entered service in １９１６, and gained much fame for its exploits during the war. The Snipe began production in １９１８, with over ４５００ being ordered. It began to enter service that year, the last year of the war and saw limited service with several Commonwealth air forces. The Snipe's structure gave far better visibility for the pilot in the cockpit compared to the Camel. It was a quite a maneuverable aircraft and was much easier to handle compared to the Camel. The Snipe also had a superior rate of climb compared to its predecessor allowing it to fight Germany's newer fighters on more equal terms.  Its armament consisted of two forward ０.３０３ in (７.７ mm) Vickers machine guns and was also able to be armed with up to four ２５ lb (１１ kg) bombs, identical to the Camel's armament.
+^索普维斯鹬战斗机是英国皇家飞行队（Royal Flying Corps, RAC）的单座双翼战斗机,由索普维斯航空公司在第一次世界大战期间设计制造,堪称第一次世界大战结束时盟军一方最具决定性的战斗机。鹬战斗机由索普维斯公司首席设计师赫伯特·史密斯于 １９１７ 年设计,意在取代索普维斯骆驼战斗机——后者自 １９１６ 年服役以来在一战中表现卓越并屡建功勋。鹬战斗机于 １９１８ 年开始量产,订购总数超过 ４５００ 架。该机于同年（战争的最后一年）开始服役,在若干英联邦空军中获得了有限的使用。鹬战斗机的结构为飞行员提供了远优于骆驼战斗机的座舱视野。它是一架相当灵活的飞机,与骆驼战斗机相比易于操控得多。鹬战斗机的爬升率也优于其前身,使之能与德国较新型的战斗机较量得更势均力敌。其武器为两挺前射的 ０.３０３ 英寸（７.７ 毫米）维克斯机枪,并可加挂最多四枚 ２５ 磅（１１ 公斤）炸弹,与骆驼战斗机的武器配置相同。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: １ 
-^Length: １９ ft ２ in (５.８４ m) 
-^Wingspan: ３１ ft １ in (９.４７ m) 
-^Height: ９ ft ６ in (２.９０ m) 
-^Wing area: ２７４ ft虏 (２５.４６ m虏) 
-^Empty weight: １,３０５ lb (５９０ kg) 
-^Loaded weight: ２,１０５ lb (９５５ kg) 
-^Powerplant: １脳 Bentley BR２ rotary engine, ２３０ hp (１７２ kW) 
-^Maximum speed: １２１ mph (１９５ km/h) at １０,０００ ft (３,０５０ m) 
-^Service ceiling: ２０,０００ ft (６,１００ m) 
-^Rate of climb: ９７０ ft/min (２９６ m/min) 
-^Endurance: ３ hours 
-^Time to altitude: ９ min ２５ sec to １０,０００ ft (３,０５０ m) 
-^Armament: Two ０.３０３ in (７.７ mm) Vickers machine guns
-^ Four ２５ lb (１１ kg) bombs 
+^乘员：１ 
+^长度：１９ 英尺 ２ 英寸（５.８４ 米） 
+^翼展：３１ 英尺 １ 英寸（９.４７ 米） 
+^高度：９ 英尺 ６ 英寸（２.９０ 米） 
+^翼面积：２７４ 平方英尺（２５.４６ 平方米） 
+^空重：１,３０５ 磅（５９０ 公斤） 
+^载重：２,１０５ 磅（９５５ 公斤） 
+^动力装置：１台 宾利 BR２ 转缸发动机,２３０ 马力（１７２ 千瓦） 
+^最大速度：１２１ 英里/小时（１９５ 公里/小时）@ １０,０００ 英尺（３,０５０ 米） 
+^升限：２０,０００ 英尺（６,１００ 米） 
+^爬升率：９７０ 英尺/分钟（２９６ 米/分钟） 
+^续航时间：３ 小时 
+^爬升至指定高度所需时间：９ 分 ２５ 秒至 １０,０００ 英尺（３,０５０ 米） 
+^武器：两挺 ０.３０３ 英寸（７.７ 毫米）维克斯机枪
+^ 四枚 ２５ 磅（１１ 公斤）炸弹 
 
 
 
 #PRTO_Siskin
-The Armstrong Whitworth Siskin is the British Empire's first modern fighter, and it does not upgrade.
+阿姆斯特朗·惠特沃斯红鹫战斗机是大英帝国的首款现代化战斗机,无法升级。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队（Royal Flying Corps）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+^{常规总生命值：} ６ （更多...）
 
 #DESC_PRTO_Siskin
-^The design was a development of the Siddeley-Deasy S.R.２ Siskin, which was designed by Major F.M. Green (formerly chief engineer of the Royal Aircraft Factory) of the Siddeley-Deasy Motor Car Company, to meet the requirements of RAF Specification Type １ for a single-seat fighter powered by the promising ABC Dragonfly radial engine. Unfortunately, despite the expectations piled on it, the Dragonfly proved to be a disaster, far less powerful than expected and very unreliable, being prone to overheating and vibration. The Siskin first flew in May １９１９, powered by a Dragonfly engine delivering ２７０ hp, far less than the promised ３２０ hp.Despite the engine problems, the Siskin displayed good performance and handling, and it was decided to fit an alternative engine. The engine chosen was the Siddeley Jaguar, the Jaguar-powered Siskin first flying on ２０ March １９２１. It is notable in being the first modern (steel) fighter.
+^该机由西德利-德西（Siddeley-Deasy）公司的 S.R.２ 红鹫（Siskin）发展而来,S.R.２ 由西德利-德西汽车公司的 F.M. 格林少校（前皇家飞机制造厂的总工程师）设计,以满足英国皇家空军 １ 型规范（RAF Specification Type １）的要求——一架以颇有前景的 ABC Dragonfly 星型发动机为动力的单座战斗机。然而,尽管人们对其寄予厚望,Dragonfly 发动机却成了一场灾难——它的实际功率远低于预期,且极不可靠,容易过热并产生强烈振动。红鹫战斗机于 １９１９ 年 ５ 月首飞,当时装配的是一台 Dragonfly 发动机,输出 ２７０ 马力,远低于所承诺的 ３２０ 马力。尽管发动机存在问题,红鹫战斗机仍展现出了良好的性能与操控性,因此决定为其换装另一种发动机。所选发动机为西德利美洲豹式（Siddeley Jaguar）,换装美洲豹发动机的红鹫战斗机于 １９２１ 年 ３ 月 ２０ 日首飞。该机以首款现代（钢制）战斗机而著称。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: １
-^Length: ２５ ft ４ in (７.７２ m)
-^Wingspan: ３３ ft ２ in (１０.１１ m)
-^Height: １０ ft ２ in (３.１０ m)
-^Wing area: ２９３ ft虏 (２７.２２ m虏)
-^Empty weight: ２,０６１ lb (９３５ kg)
-^Max takeoff weight: ３,０１２ lb (１３６６ kg)
-^Powerplant: １脳 Armstrong Siddeley Jaguar IV radial engine, ４５０ hp (３３６ kW)
-^Maximum speed: １３６ knots (１５６ mph, ２５１ km/h) at sea level
-^Range: ２４３ nm (２８０ mi, ４５０ km)
-^Service ceiling: ２７,０００ ft (８２３０ m)
-^Rate of climb: ２９５３ ft per minute (９００ m per minute)
-^Endurance: １ hour １２ minutes
-^Climb to １０,０００ ft: ７ min ５ sec
-^Armament: Two ０.３０３ in Vickers machine guns with Provision for up to four ２０lb bombs under the wings
+^乘员：１
+^长度：２５ 英尺 ４ 英寸（７.７２ 米）
+^翼展：３３ 英尺 ２ 英寸（１０.１１ 米）
+^高度：１０ 英尺 ２ 英寸（３.１０ 米）
+^翼面积：２９３ 平方英尺（２７.２２ 平方米）
+^空重：２,０６１ 磅（９３５ 公斤）
+^最大起飞重量：３,０１２ 磅（１３６６ 公斤）
+^动力装置：１台 阿姆斯特朗·西德利美洲豹 IV（Siddeley Jaguar IV）星型发动机,４５０ 马力（３３６ 千瓦）
+^最大速度：１３６ 节（１５６ 英里/小时,２５１ 公里/小时）@ 海平面
+^航程：２４３ 海里（２８０ 英里,４５０ 公里）
+^升限：２７,０００ 英尺（８２３０ 米）
+^爬升率：２９５３ 英尺/分钟（９００ 米/分钟）
+^续航时间：１ 小时 １２ 分钟
+^爬升至 １０,０００ 英尺：７ 分 ５ 秒
+^武器：两挺 ０.３０３ 英寸 维克斯机枪,翼下可挂载最多四枚 ２０ 磅炸弹
 
 
 #PRTO_Salamander
-The Sopwith Salamander is the British Empire's only $LINK<Ground Attack fighter=GCON_Ground_Attack>, and it does not upgrade.
+索普维斯蝾螈式战斗机是大英帝国唯一的 $LINK<对地攻击战斗机=GCON_Ground_Attack>,无法升级。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队（Royal Flying Corps）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
 #DESC_PRTO_Salamander
-^By 1917, the use of close support aircraft had become an essential part of an infantry attack. On the German side, specialist aircraft were designed specifically for the task, such as the armoured Junkers J.I - the British however relied for this work on ordinary fighters such as the DH 5, and the Camel, and general purpose two seaters such as the F.K.8. Ground fire took a heavy toll of aircrew involved, and an equivalent to the armoured German machines was sought. The first British aircraft to be built specifically for "ground strafing" was an armoured version of the Camel, known  by the company as the "TF.1". This did not go into production, but information gained in testing it was used for the  Salamander design.
+^至 １９１７ 年,近距离支援飞机已成为步兵进攻中不可或缺的一环。德军专为该任务设计了专用机型,如装甲强化型的容克斯 J.I——而英军则依靠 DH ５、骆驼式等普通战斗机以及 F.K.８ 等通用双座机来执行此任务。地面火力给参战飞行员造成了惨重伤亡,因此英军开始寻求与德军装甲机相当的机型。英军首款专门为「地面扫射」而制造的飞机是骆驼式战斗机的装甲改进型,该公司内部称为「TF.１」。该机未投入量产,但试飞中获得的数据被用于蝾螈式战斗机的设计。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: 1
-^Length: 19 ft 6 in (5.94 m)
-^Wingspan: 31 ft 3 in (9.53 m)
-^Height: 9 ft 4 in (2.84 m)
-^Wing area: 272 sq ft (25.27 sq m)
-^Airfoil: *Chord: 5 ft (1.5 m)
-^Empty weight: 1,844 lb (836 kg)
-^Loaded weight: 2,512 lb (1.140 kg)
-^Powerplant: 1× Bentley BR2 rotary, 230 hp (172 kw)
-^Fuel: 29 gallons (110 litres)
-^Maximum speed: 117 mph at 10,000 ft, 125 mph at low altitude (188 km/h at 3,048 m, 201 km/h at low altitude)
-^Service ceiling: 13,000 (4,000 m)
-^Rate of climb: 17 minutes to 10,000 ft (3,048 m)
-^Endurance: 1.5 hours
-^Armament
-^ 2 x 0.303 Vickers machine guns
-^ 4 light bombs
+^乘员：１
+^长度：１９ 英尺 ６ 英寸（５.９４ 米）
+^翼展：３１ 英尺 ３ 英寸（９.５３ 米）
+^高度：９ 英尺 ４ 英寸（２.８４ 米）
+^翼面积：２７２ 平方英尺（２５.２７ 平方米）
+^翼型：*弦长 ５ 英尺（１.５ 米）
+^空重：１,８４４ 磅（８３６ 公斤）
+^载重：２,５１２ 磅（１,１４０ 公斤）
+^动力装置：１台 宾利 BR２ 转缸发动机,２３０ 马力（１７２ 千瓦）
+^燃油：２９ 加仑（１１０ 升）
+^最大速度：１１７ 英里/小时 @ １０,０００ 英尺,１２５ 英里/小时 @ 低空（１８８ 公里/小时 @ ３,０４８ 米,２０１ 公里/小时 @ 低空）
+^升限：１３,０００ 英尺（４,０００ 米）
+^爬升率：１７ 分钟至 １０,０００ 英尺（３,０４８ 米）
+^续航时间：１.５ 小时
+^武器
+^ ２ 挺 ０.３０３ 维克斯机枪
+^ ４ 枚轻型炸弹
 
 
-#PRTO_Avro_504
-^The Avro 504 is the British Empire's first generation bomber aircraft. It cannot be upgraded, but it $LINK<disappears=GCON_Obsolete> from your build queue once you're capable of building the $LINK<Handley Page 0/100 Bomber=PRTO_O100>.
+#PRTO_Avro_５０４
+^阿芙罗 ５０４ 是大英帝国的第一代轰炸机。无法升级,一旦你能够建造 $LINK<汉德利·佩奇 O/１００ 轰炸机=PRTO_O１００>,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
 #DESC_PRTO_Avro_５０４
-^The Avro ５０４ was a World War I biplane aircraft made by the Avro aircraft company and under license by others. The first ５０４ was built in １９１３. Production totalled ８,３４０ and continued for almost twenty years. It was used by both the Royal Flying Corps and the Royal Naval Air Service as a trainer, bomber and reconnaissance plane. The plane was withdrawn from frontline service in the summer of １９１５ but remained the standard British trainer for the rest of the war. The ５０４ was the first airplane to strafe troops on the ground as well as the first to make a bombing raid over Germany. It was also the first Allied airplane to be downed by enemy anti-aircraft fire.
+^阿芙罗 ５０４ 是第一次世界大战期间由阿芙罗飞机公司制造、并由其他厂商按许可证生产的双翼飞机。首架 ５０４ 制造于 １９１３ 年,总产量达 ８,３４０ 架,生产延续了近二十年。该机被英国皇家飞行队和英国皇家海军航空勤务部队同时用作教练机、轰炸机和侦察机。该机于 １９１５ 年夏从前线退役,但在大战余下时间里始终是英军标准教练机。５０４ 是首款对地面部队进行扫射的飞机,也是首次空袭德国的飞机,同时也是首款被敌方防空火力击落的协约国飞机。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Role: trainer, bomber, reconnaissance
-^Crew: ２
-^Entered service: July １９１３
-^Manufacturer: Avro
-^Length: ２９ ft ６ in (９.０ m)
-^Wingspan: ３６ ft (１１.０ m)
-^Height: １０ ft ５ in (３.２ m)
-^Wing area: ft虏 m虏
-^Empty: １,２３０ lb (５６０ kg)
-^Engines: Gn么me Monosoupape rotary, Le Rh么ne rotary or Clerget ９B
-^Power: １００, １１０ or １３０ hp ７５, ８２ or ９７ kW
-^Maximum speed: ８２, ９５ or ９４ mph １３２, １５３ or １５１ km/h
+^用途：教练机、轰炸机、侦察机
+^乘员：２
+^服役时间：１９１３ 年 ７ 月
+^制造商：阿芙罗
+^长度：２９ 英尺 ６ 英寸（９.０ 米）
+^翼展：３６ 英尺（１１.０ 米）
+^高度：１０ 英尺 ５ 英寸（３.２ 米）
+^翼面积：平方英尺（平方米）
+^空重：１,２３０ 磅（５６０ 公斤）
+^发动机：Gnome Monosoupape 转缸发动机、Le Rh么ne 转缸发动机或 Clerget ９B
+^功率：１００、１１０ 或 １３０ 马力（７５、８２ 或 ９７ 千瓦）
+^最大速度：８２、９５ 或 ９４ 英里/小时（１３２、１５３ 或 １５１ 公里/小时）
 
 
-#PRTO_O100
-^The Handley Page O100 is the British Empire's second generation bomber aircraft. It does not upgrade, but $LINK<disappears=GCON_Obsolete> from your build queue once you can construct the $LINK<Handley Page 0/400 Bomber=PRTO_O400>.
+#PRTO_O１００
+^汉德利·佩奇 O１００ 是大英帝国的第二代轰炸机。无法升级,但一旦你能够建造 $LINK<汉德利·佩奇 O/４００ 轰炸机=PRTO_O４００>,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
-#DESC_PRTO_O100
-^During the First World War Handley Page produced a series of bombers for the Royal Navy to bomb the German Zeppelin yards and ultimately to bomb Berlin in revenge for the Zeppelin attacks on London. These aircraft included the O/100, the O/400 and the four engined V/1500 with the range to reach Berlin. The v/1500, unfortunately, only just reached operational service as the war ended in 1918.The Handley Page Type O was an early bomber aircraft used by Britain during World War I. At the time, it was the largest aircraft that had been built in the UK and one of the largest in the world. It was built in two major versions, the Handley Page O/100 (H.P.11) and Handley Page O/400 (H.P.12). The threat posed by German Zeppelin bombers seemed very real, and the Admiralty had been given the task of defending Britain from air attack, something for which it was completely unprepared. Since the difficulty of intercepting the Zeppelins themselves was an unknown quantity, the Admiralty decided to focus on a strategy of attacking their bases and factories instead. In practice, this proved difficult, given the limitations in range of the aircraft of the day and the small bombloads they could carry. It was clear that in order to be effective, the Royal Naval Air Service needed a much larger aircraft. Against this background, then, a specification was issued in December 1914 for a long-range patrol bomber.
+#DESC_PRTO_O１００
+^第一次世界大战期间,汉德利·佩奇公司为英国皇家海军生产了一系列轰炸机,用于轰炸德国齐柏林飞艇制造厂,并最终为报复齐柏林飞艇对伦敦的袭击而空袭柏林。这些机型包括 O/１００、O/４００ 以及航程可达柏林的四发 V/１５００。V/１５００ 不幸在 １９１８ 年战争结束时才刚刚投入作战使用。汉德利·佩奇 Type O 是英国在一战中使用的一款早期轰炸机。当时,它是英国建造的最大飞机,也是世界上最大的飞机之一。该机主要有两个主要型号,即汉德利·佩奇 O/１００（H.P.１１）和汉德利·佩奇 O/４００（H.P.１２）。德国齐柏林轰炸机所造成的威胁看似切实存在,海军部领受了保卫英国免遭空袭的任务,而对这一任务却毫无准备。由于拦截齐柏林飞艇本身的难度尚属未知,海军部决定转而采取攻击其基地与工厂的战略。实际执行时,鉴于当时飞机的航程有限且载弹量小,这一战略被证明困难重重。显然,皇家海军航空勤务部队若要有效完成任务,就需要一款大得多的飞机。在此背景下,１９１４ 年 １２ 月发布了一项长程巡逻轰炸机的规格要求。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: three - pilot, co-pilot, observer/gunner
-^First flight: December 7 1915 (O/100)
-^Entered service: August 1916
-^Length: 62 ft 10 in 19.16 m
-^Wingspan: 100 ft 30.48 m
-^Height: 22 ft 6.71 m
-^Empty: 8,200 lb 3,719 kg
-^Loaded: 13,000 lb 5,909 kg
-^Maximum takeoff: 14,000 lb 6,350 kg
-^Powerplant: Engines 2x Rolls-Royce Eagle VIII
-^Power: 720 hp 537 kW
-^Maximum speed: 97 mph 156 km/h
-^Range: 700 miles 1,120 km
-^Service ceiling: 8,500 ft 2,590 m
+^乘员：三人——飞行员、副驾驶、观察员/射手
+^首飞：１９１５ 年 １２ 月 ７ 日（O/１００）
+^服役时间：１９１６ 年 ８ 月
+^长度：６２ 英尺 １０ 英寸（１９.１６ 米）
+^翼展：１００ 英尺（３０.４８ 米）
+^高度：２２ 英尺（６.７１ 米）
+^空重：８,２００ 磅（３,７１９ 公斤）
+^载重：１３,０００ 磅（５,９０９ 公斤）
+^最大起飞重量：１４,０００ 磅（６,３５０ 公斤）
+^动力装置：２台 罗尔斯·罗伊斯 鹰式 VIII 发动机
+^功率：７２０ 马力（５３７ 千瓦）
+^最大速度：９７ 英里/小时（１５６ 公里/小时）
+^航程：７００ 英里（１,１２０ 公里）
+^升限：８,５００ 英尺（２,５９０ 米）
 
 
-#PRTO_O400
-^The Handley Page O400 is the British Empire's third generation bomber. It may not be upgraded, but it $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Handley Page V/1500 Bomber=PRTO_V1500> becomes available.
+#PRTO_O４００
+^汉德利·佩奇 O４００ 是大英帝国的第三代轰炸机。可能无法升级,但一旦 $LINK<汉德利·佩奇 V/１５００ 轰炸机=PRTO_V１５００> 可供建造,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值：} ４
 ^
-^Note: $LINK<France=GCON_Air_French> and the $LINK<U.S.=GCON_Air_American> may also build the export model of this unit (with different upgrade paths; check the upgrade line for specifics). (More...)
+^注：$LINK<法国=GCON_Air_French> 和 $LINK<美国=GCON_Air_American> 也可建造该机的出口型号（升级路径不同；具体细节请查阅升级路线）。 （更多...）
 
 #DESC_PRTO_O４００
-^The success of the Handley Page O/１００ prompted the development of an uprated version with more powerful engines and other refinements, designated the O/４００. First flying in １９１８, over ４００ were supplied before the Armistice. Another １０７ were licence-built in the USA by the Standard Aircraft Corporation (out of a total order of １,５００ by the air corps). In service, the O/４００s could carry a new １,６５０ lb (７５０ kg) bomb and were deployed in force, with up to ４０ aircraft participating in a raid.
+^O/１００ 的成功促使汉德利·佩奇公司开发了换装更强劲发动机并作出其他改进的升级版,即 O/４００。O/４００ 于 １９１８ 年首飞,在停战前已交付 ４００ 余架。此外,美国标准飞机公司（Standard Aircraft Corporation）按许可证生产了 １０７ 架（航空勤务部队订购总数为 １,５００ 架）。在服役期间,O/４００ 可搭载新式的 １,６５０ 磅（７５０ 公斤）炸弹并大规模部署使用,单次出击最多可达 ４０ 架飞机。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: ４ or ５ 
-^Length: ６２ ft １０录 in (１９.１６ m) 
-^Wingspan: １００ ft (３０.４８ m) 
-^Height: ２２ ft (６.７１ m) 
-^Wing area: １,６４８ ft虏 (１５３.１ m虏) 
-^Empty weight: ８,５０２ lb (３,８５６ kg) 
-^Max takeoff weight: １３,３６０ lb (６,０６０ kg) 
-^Powerplant: ２脳 Rolls-Royce Eagle VIII inline piston, ３６０ hp (２６８ kW) each 
-^Maximum speed: ９７.５ mph (８４.７ kn, １５７ km/h)
-^Range: ６０８ nmi (７００ mi, １,１２０ km) 
-^Service ceiling: ８,５００ ft (２,６００ m) 
-^Rate of climb: ２３ min to ５,０００ ft 
-^Endurance: ８ hours 
-^Armament: ５ 脳 ０.３０３ in (７.７ mm) Lewis Guns (２ on nose Scarff ring, ２ on dorsal position and １ at ventral hatch) 
-^Bombs: Up to ２,０００ lb (９０７ kg) of bombs 
-^Avionics: Drift Sight Mark IA, an early mechanical bombsight
+^乘员：４ 或 ５ 人 
+^长度：６２ 英尺 １０ １/４ 英寸（１９.１６ 米） 
+^翼展：１００ 英尺（３０.４８ 米） 
+^高度：２２ 英尺（６.７１ 米） 
+^翼面积：１,６４８ 平方英尺（１５３.１ 平方米） 
+^空重：８,５０２ 磅（３,８５６ 公斤） 
+^最大起飞重量：１３,３６０ 磅（６,０６０ 公斤） 
+^动力装置：２台 罗尔斯·罗伊斯 鹰式 VIII 直列活塞发动机,每台 ３６０ 马力（２６８ 千瓦） 
+^最大速度：９７.５ 英里/小时（８４.７ 节,１５７ 公里/小时）
+^航程：６０８ 海里（７００ 英里,１,１２０ 公里） 
+^升限：８,５００ 英尺（２,６００ 米） 
+^爬升率：２３ 分钟至 ５,０００ 英尺 
+^续航时间：８ 小时 
+^武器：５ 挺 ０.３０３ 英寸（７.７ 毫米）刘易斯机枪（机头 Scarff 环上 ２ 挺,背部 ２ 挺,腹口 １ 挺） 
+^炸弹：最多 ２,０００ 磅（９０７ 公斤）炸弹 
+^航电：Drift Sight Mark IA 型早期机械轰炸瞄准具
 
 
 
-#PRTO_V1500
-^The Handley Page V1500 is the British Empire's final generation bomber aircraft. It may not be upgraded, but it $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Vickers Vimy Bomber=PRTO_Vimy> becomes available.
+#PRTO_V１５００
+^汉德利·佩奇 V１５００ 是大英帝国的末代轰炸机。可能无法升级,但一旦 $LINK<维克斯 Vimy 轰炸机=PRTO_Vimy> 可供建造,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值：} ５ （更多...）
 
-#DESC_PRTO_V1500
-^The Handley Page V/1500 was an uprated design from the O/400 built with the intention of bombing Berlin from England. It was known as the "Super Handley". It had four of the Rolls-Royce Eagle VIII engines used in the O/400, but in only two nacelles, so two engines were pulling in the conventional manner and two pushing. A forward-looking design feature was the gunner's position at the extreme rear of the fuselage, between the four fins. Final production of the V/1500 totalled sixty aircraft.
+#DESC_PRTO_V１５００
+^汉德利·佩奇 V/１５００ 是 O/４００ 的升级型号,设计目的是从英国空袭柏林。该机绰号「超级汉德利」（Super Handley）。它装有四台 O/４００ 所用的罗尔斯·罗伊斯 鹰式 VIII 发动机,但仅装于两个发动机舱内,因而两台以常规方式拉进,另两台以推进方式工作。前瞻性的设计特点之一是机枪手位置位于机身尾端,处于四片垂直尾翼之间。V/１５００ 的最终产量合计为 ６０ 架。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: seven
-^Length: 64 ft 9 in (19.51 m)
-^Wingspan: 126 ft 0 in (31.40 m)
-^Height: 23 ft 0 in (7.01 m)
-^Empty: 17,600 lb (7,983 kg)
-^Maximum takeoff: 30,000 lb (13,608 kg)
-^Powerplant: 4x Rolls-Royce Eagle VIII, 375 hp (280 kW) each
-^Maximum speed: 99 mph (159 km/h)
-^Range: 1,300 miles (2,092 km)
-^Service ceiling: 11,000 ft (3,355 m)
-^Rate of climb: 308 ft/min (94 m/min)
-^Armament:
-^*1x or 2x trainable .303 Lewis guns in nose
-^*1x or 2x trainable .303 Lewis guns in dorsal position
-^*2x trainable .303 Lewis guns in ventral position
-^*1x or 2x trainable .303 Lewis guns in tail
-^*Up to 7,500 lb (3,402 kg) of bombs carried internally or on two underfuselage hardpoints
+^乘员：七人
+^长度：６４ 英尺 ９ 英寸（１９.５１ 米）
+^翼展：１２６ 英尺 ０ 英寸（３１.４０ 米）
+^高度：２３ 英尺 ０ 英寸（７.０１ 米）
+^空重：１７,６００ 磅（７,９８３ 公斤）
+^最大起飞重量：３０,０００ 磅（１３,６０８ 公斤）
+^动力装置：４ 台 罗尔斯·罗伊斯 鹰式 VIII 发动机,每台 ３７５ 马力（２８０ 千瓦）
+^最大速度：９９ 英里/小时（１５９ 公里/小时）
+^航程：１,３００ 英里（２,０９２ 公里）
+^升限：１１,０００ 英尺（３,３５５ 米）
+^爬升率：３０８ 英尺/分钟（９４ 米/分钟）
+^武器：
+^*１ 或 ２ 挺 .３０３ 可旋转刘易斯机枪（机头）
+^*１ 或 ２ 挺 .３０３ 可旋转刘易斯机枪（背部）
+^*２ 挺 .３０３ 可旋转刘易斯机枪（机腹）
+^*１ 或 ２ 挺 .３０３ 可旋转刘易斯机枪（机尾）
+^*最多 ７,５００ 磅（３,４０２ 公斤）炸弹,可内置或挂载于机身下两个硬挂点
 
 
 #PRTO_Vimy
-^The Vickers Vimy is the British Empire's first generation of heavy bomber aircraft. It does not upgrade, but it $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Vickers Virginia Heavy Bomber=PRTO_Virginia_Bomber>.
+^维克斯 Vimy 是大英帝国的第一代重型轰炸机。无法升级,但一旦你能够建造 $LINK<维克斯 Virginia 重型轰炸机=PRTO_Virginia_Bomber>,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
 #DESC_PRTO_Vimy
-^The Vimy achieved success as both a military and civil aircraft, setting several notable records in long-distance flights in the interwar period, the most celebrated of which was the first non-stop crossing of the Atlantic Ocean by Alcock and Brown in June １９１９. 
+^Vimy 作为军用机和民用机都获得了成功,在两次大战之间的年代里创下多项远程飞行纪录,其中最为人称道的是阿尔科克和布朗于 １９１９ 年 ６ 月完成首次跨大西洋不着陆飞行。 
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Length: ４３ ft ７ in (１３.２８ m)
-^Wingspan: ６８ ft １ in (２０.７５ m)
-^Height: １５ ft ８ in (４.７７ m)
-^Wing area: １,３３０ ft虏 (１２３.５６ m虏)
-^Empty weight: ７,１０４ lb (３,２２２ kg)
-^Max takeoff weight: １０,８８４ lb (４,９３７ kg)
-^Powerplant: ２脳 Rolls-Royce Eagle VIII, ３６０ hp (２６８.４５ kW) each
-^Maximum speed: １００ mph (１６１ km/h)
-^Range: ９００ miles (１,４４８ km)
-^Service ceiling: ７,０００ ft (２,１３４ m)
-^Power/mass: ０.０７ hp/lb (０.１１ kW/kg)
-^Armament:
-^ １x .３０３ (７.７ mm) Lewis gun in Scarff ring in nose and １ in Scarff ring in mid-fuselage
-^ ２,４７６ lb (１,１２３ kg) of bombs
+^长度：４３ 英尺 ７ 英寸（１３.２８ 米）
+^翼展：６８ 英尺 １ 英寸（２０.７５ 米）
+^高度：１５ 英尺 ８ 英寸（４.７７ 米）
+^翼面积：１,３３０ 平方英尺（１２３.５６ 平方米）
+^空重：７,１０４ 磅（３,２２２ 公斤）
+^最大起飞重量：１０,８８４ 磅（４,９３７ 公斤）
+^动力装置：２台 罗尔斯·罗伊斯 鹰式 VIII 发动机,每台 ３６０ 马力（２６８.４５ 千瓦）
+^最大速度：１００ 英里/小时（１６１ 公里/小时）
+^航程：９００ 英里（１,４４８ 公里）
+^升限：７,０００ 英尺（２,１３４ 米）
+^功率/质量：０.０７ 马力/磅（０.１１ 千瓦/公斤）
+^武器：
+^ １挺 .３０３（７.７ 毫米）刘易斯机枪,装于机头 Scarff 环;另 １挺 装于机身中部 Scarff 环
+^ ２,４７６ 磅（１,１２３ 公斤）炸弹
 
 
 #PRTO_Virginia_Bomber
-^The Virginia Bomber is the British Empire's second generation heavy bomber, and does not upgrade.
+^Virginia 轰炸机是大英帝国的第二代重型轰炸机,无法升级。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_British> to learn more about the generational evolution of the Royal Flying Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_British> 了解帝国时代(AoI)中英国皇家飞行队的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
 #DESC_PRTO_Virginia_Bomber
-^The work on the Virginia was started in １９２１ as a replacement to the Vimy. The Virginia was similar to the Vimy, but notably had a lowered front gunner's pulpit to allow the pilot a greater field of view, ２０ feet (６ meter) greater wingspan, and a ９ ft (２.７ m) longer fuselage. The Virginia was powered by twin Napier Lion engines. The Virginia flew for the first time on ２４ November １９２２. The first squadron of Mark I Virginias was assembled in １９２４. Despite mediocre performance the aircraft served frontline units until １９３８, when it was replaced by the newer Wellingtons, Hampdens and Whitleys. Newer designs such as the Fairey Hendon and Handley Page Heyford supplemented rather than replaced the Virginia.
+^Virginia 的研制工作始于 １９２１ 年,旨在取代 Vimy。Virginia 与 Vimy 类似,但显著的特点是前机枪手观察位降低,使飞行员拥有更大的视野范围;翼展增加了 ２０ 英尺（６ 米）;机身加长了 ９ 英尺（２.７ 米）。Virginia 采用双台纳皮尔狮式（Napier Lion）发动机。该机于 １９２２ 年 １１ 月 ２４ 日首飞。首批 Mark I 型的 Virginia 于 １９２４ 年完成组装。尽管性能平庸,该机却一直服役至 １９３８ 年,被更新的威灵顿、汉普登与惠特利所取代。Fairy Hendon 与汉德利·佩奇 Heyford 等更新的设计并未取代 Virginia,而是对其加以补充。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: Four
-^Length: ５２ ft ３ in (１５.９３ m)
-^Wingspan: ８７ ft ８ in (２６.７７ m)
-^Height: １８ ft ２ in (５.５４ m)
-^Wing area: ２,１７８ ft虏 (２０２.４ m虏)
-^Empty weight: ９,６５０ lb (４,３７７ kg)
-^Max takeoff weight: １７,６２０ lb (７,９９３ kg)
-^Powerplant: ２脳 Napier Lion VB inline piston, ５８０ hp (４３３ kW) each
-^Maximum speed: １０８ mph (１７３ km/h) at ５,０００ ft (１,５２０ m)
-^Range: ９８５ miles (１,５８５ km)
-^Service ceiling: １３,８００ ft (４,２１０ m)
-^Climb to ５,０００ft (１,５２０ m): １０ min
-^Armament:
-^ Guns: ３脳 .３０３ Vickers machine guns
-^ Bombs: ３,０００ lb (１,３６０ kg) of bombs
+^乘员：四人
+^长度：５２ 英尺 ３ 英寸（１５.９３ 米）
+^翼展：８７ 英尺 ８ 英寸（２６.７７ 米）
+^高度：１８ 英尺 ２ 英寸（５.５４ 米）
+^翼面积：２,１７８ 平方英尺（２０２.４ 平方米）
+^空重：９,６５０ 磅（４,３７７ 公斤）
+^最大起飞重量：１７,６２０ 磅（７,９９３ 公斤）
+^动力装置：２台 纳皮尔狮式 VB 直列活塞发动机,每台 ５８０ 马力（４３３ 千瓦）
+^最大速度：１０８ 英里/小时（１７３ 公里/小时）@ ５,０００ 英尺（１,５２０ 米）
+^航程：９８５ 英里（１,５８５ 公里）
+^升限：１３,８００ 英尺（４,２１０ 米）
+^爬升至 ５,０００ 英尺（１,５２０ 米）：１０ 分钟
+^武器：
+^ 机枪：３ 挺 .３０３ 维克斯机枪
+^ 炸弹：３,０００ 磅（１,３６０ 公斤）炸弹
 
 
 
-; __________________________________ BRITISH NAVAL AIR UNITS _____________________________________
+; __________________________________ 英国海军航空兵部队 _____________________________________
 
 
 
-#PRTO_Sopwith_Camel_2F1
-^The Sopwith Camel 2.F1 is a British $LINK<naval fighter=GCON_NavAv>. It cannot be upgraded, but it $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Fairey Flycatcher naval fighter=PRTO_Flycatcher>.
+#PRTO_Sopwith_Camel_２F１
+^索普维斯骆驼 ２.F１ 是一款英制 $LINK<海军战斗机=GCON_NavAv>。无法升级,但一旦你能够建造 $LINK<费尔雷捕蝇者海军战斗机=PRTO_Flycatcher>,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_British> to learn more about the generational evolution of Royal Naval Air Service in AoI.
+^点击 $LINK<此处=GCON_Naval_Aviation_British> 了解帝国时代(AoI)中英国皇家海军航空勤务部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值：} ２ （更多...）
 
-#DESC_PRTO_Sopwith_Camel_2F1
-^Intended as a replacement for the Sopwith Pup, the Sopwith Camel prototype first flew in December 1916. It was known as the "Big Pup" early on in its development, and it was armed with two .303 in (7.7 mm) Vickers machine guns mounted in front of the cockpit, firing forward through the propeller disc. A fairing surrounding the gun installation created a hump that led to the aircraft acquiring the name Camel. The Camel entered squadron service in June 1917, and approximately 5,500 Camels were produced.
+#DESC_PRTO_Sopwith_Camel_２F１
+^索普维斯骆驼战斗机的研制意在取代索普维斯幼犬式战斗机,原型机于 １９１６ 年 １２ 月首飞。它在研制早期被称为「大幼犬」（Big Pup）,装有两挺 .３０３ 英寸（７.７ 毫米）维克斯机枪,安装在座舱前方,射击时弹道穿过螺旋桨桨盘。枪座周围的整流罩形成了一个凸起,使该机得名「骆驼」。骆驼战斗机于 １９１７ 年 ６ 月进入中队服役,共生产约 ５,５００ 架。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: 1
-^Length: 18 ft 9 in (5.7 m)
-^Wingspan:25 ft (8.5 m)
-^Height:8 ft 2 in (2.5 m)
-^Empty: 890 lb
-^Loaded: 1298 lb
-^Powerplant: Bentley BR1, 130 hp (97 kW)
-^Maximum speed: 110 mph (180 km/h)
-^Stall speed: 50 knots (92.6 km/h)
-^Ferry range: 300 miles (483 km)
-^Service ceiling: 21,000 ft (6,400 m)
+^乘员：１
+^长度：１８ 英尺 ９ 英寸（５.７ 米）
+^翼展：２５ 英尺（８.５ 米）
+^高度：８ 英尺 ２ 英寸（２.５ 米）
+^空重：８９０ 磅
+^载重：１,２９８ 磅
+^动力装置：宾利 BR１ 发动机,１３０ 马力（９７ 千瓦）
+^最大速度：１１０ 英里/小时（１８０ 公里/小时）
+^失速速度：５０ 节（９２.６ 公里/小时）
+^转场航程：３００ 英里（４８３ 公里）
+^升限：２１,０００ 英尺（６,４００ 米）
 
 
 #PRTO_Flycatcher
-^The Fairey Flycatcher is a $LINK<naval fighter=GCON_NavAv>, and the successor to the $LINK<Sopwith Camel 2F1=PRTO_Sopwith_Camel_2F1>. It may not be upgraded.
+^费尔雷捕蝇者是一款 $LINK<海军战斗机=GCON_NavAv>,是 $LINK<索普维斯骆驼 ２F１=PRTO_Sopwith_Camel_２F１> 的后继机型。可能无法升级。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_British> to learn more about the generational evolution of Royal Naval Air Service in AoI. 
+^点击 $LINK<此处=GCON_Naval_Aviation_British> 了解帝国时代(AoI)中英国皇家海军航空勤务部队的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值：} ２ （更多...）
 
 #DESC_PRTO_Flycatcher
-^This aircraft was made by Fairey Aviation, and served from １９２３ to １９３４, with １９２ produced. It was produced in both landplane (carrier use) and floatplane (catapult use aboard capital ships) forms. Production of the Flycatcher began at Fairey's Hayes factory in １９２３, entering service with the ４０２th Flight Royal Naval Air Service, and went on to be flown from all the British carriers of its era. A typical deployment was on the aircraft carrier HMS Courageous, where １６ Flycatchers would serve alongside １６ Blackburn Ripons and １６ reconnaissance aircraft. Very popular with pilots, the Flycatchers were easy to fly and very manoeuvrable. It was in them that the Navy developed the combat tactics used in the Second World War. The Flycatcher saw service with the Home, Mediterranean, East Indies and China fleets. During its service on the China station, the Flycatcher was active against Chinese pirates in the waters near Hong Kong.
+^该机由费尔雷航空公司（Fairey Aviation）制造,自 １９２３ 年至 １９３４ 年间服役,共生产 １９２ 架。其生产型号涵盖陆机（供航母使用）与浮筒机（供主力舰弹射器使用）两种。捕蝇者的生产始于费尔雷海斯（Hayes）工厂 １９２３ 年,随即服役于第 ４０２ 飞行队英国皇家海军航空勤务部队,并在该时代装备英国所有航母。其典型部署是在勇敢号航母（HMS Courageous）上,１６ 架捕蝇者与 １６ 架布莱克本·瑞普恩（Ripon）及 １６ 架侦察机一同服役。捕蝇者深受飞行员喜爱,易于操纵且机动性极佳。海军正是在这些飞机上发展出了二战中所使用的空战战术。捕蝇者曾在本土舰队、地中海舰队、东印度舰队与中国舰队中服役。在中国站服役期间,捕蝇者曾活跃于香港附近水域清剿中国海盗。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: １
-^Length: ２３ ft ０ in (７.０１ m)
-^Wingspan: ２９ ft ０ in (８.８４ m)
-^Height: １２ ft ０ in (３.６６ m)
-^Wing area: ２８８ ft虏 (２６.８ m虏)
-^Empty weight: ２,０３８ lb (９２６ kg)
-^Loaded weight: ３０２８ lb (１３７７ kg)
-^Powerplant: １脳 Armstrong Siddeley Jaguar IV two row, １４ cylinder radial engine, ４００ hp (２９８ kW)
-^Maximum speed: １１６ knots (１３３ mph, ２１４ km/h) at sea level
-^Range: ２７０ nm (３１０ mi, ４９９ km)
-^Service ceiling: １９,０００ ft (５７９０ m)
-^Rate of climb: １０９０ ft/min [２] (５.５３ m/s)
-^Wing loading: １０.５ lb/ft虏 (５１.４ kg/m虏)
-^Power/mass: ０.１３２ hp/lb (２１６ W/kg)
-^Climb to １０,０００ ft (３０５０ m): ９ min ２９ sec
-^Armament:
-^Two fixed forward firing Vickers machine guns
-^Provision for four ２０ lb (９.１ kg) bombs under wings.
+^乘员：１
+^长度：２３ 英尺 ０ 英寸（７.０１ 米）
+^翼展：２９ 英尺 ０ 英寸（８.８４ 米）
+^高度：１２ 英尺 ０ 英寸（３.６６ 米）
+^翼面积：２８８ 平方英尺（２６.８ 平方米）
+^空重：２,０３８ 磅（９２６ 公斤）
+^载重：３,０２８ 磅（１,３７７ 公斤）
+^动力装置：１台 阿姆斯特朗·西德利美洲豹 IV 双排 １４ 缸星型发动机,４００ 马力（２９８ 千瓦）
+^最大速度：１１６ 节（１３３ 英里/小时,２１４ 公里/小时）@ 海平面
+^航程：２７０ 海里（３１０ 英里,４９９ 公里）
+^升限：１９,０００ 英尺（５,７９０ 米）
+^爬升率：１,０９０ 英尺/分钟[２]（５.５３ 米/秒）
+^翼载荷：１０.５ 磅/平方英尺（５１.４ 公斤/平方米）
+^功率/质量：０.１３２ 马力/磅（２１６ 瓦/公斤）
+^爬升至 １０,０００ 英尺（３,０５０ 米）：９ 分 ２９ 秒
+^武器：
+^两挺固定前射维克斯机枪
+^可在翼下挂载 ４ 枚 ２０ 磅（９.１ 公斤）炸弹。
 
 
 #PRTO_Cuckoo
-^The Sopwith T.1 Cuckoo Bomber is a British $LINK<naval aviation=GCON_NavAv> $LINK<torpedo bomber=GCON_Torpedo_Bomber>. It does not upgrade, but $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Blackburn Dart torpedo bomber=PRTO_Dart>.
+^索普维斯 T.１ 杜鹃鱼雷轰炸机是一款英制 $LINK<海军航空兵=GCON_NavAv> $LINK<鱼雷轰炸机=GCON_Torpedo_Bomber>。无法升级,但一旦你能够建造 $LINK<布莱克本·达特鱼雷轰炸机=PRTO_Dart>,它便会从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Torpedo attacks=GCON_Air_Missions> 
+^{加成：} $LINK<鱼雷攻击=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_British> to learn more about the generational evolution of the Royal Naval Air Service in AoI.
+^点击 $LINK<此处=GCON_Naval_Aviation_British> 了解帝国时代(AoI)中英国皇家海军航空勤务部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2
+^{常规总生命值：} ２
 ^
-^Note: The $LINK<Japanese=GCON_Naval_Aviation_Japanese> can build an export version of this unit, and they upgrade to the $LINK<Mitsubishi B1M Bomber=PRTO_B1M>. (More...)
+^注：$LINK<日本=GCON_Naval_Aviation_Japanese> 可建造该机的出口型号,其升级路线为 $LINK<三菱 B１M 轰炸机=PRTO_B１M>。 （更多...）
 
 #DESC_PRTO_Cuckoo
-^The Sopwith T.１ Cuckoo was a British biplane torpedo bomber used by the Royal Naval Air Service (RNAS), and its successor organization, the Royal Air Force (RAF). The T.１ was the first landplane specifically designed for carrier operations, but it was completed too late for service in the First World War.
+^索普维斯 T.１ 杜鹃式是一款英国双翼鱼雷轰炸机,曾被英国皇家海军航空勤务部队（RNAS）及其后继机构英国皇家空军（RAF）使用。T.１ 是首款专为航母作战设计的陆基机,但完成时间过晚,未能赶上在一战中服役。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: one, pilot
-^Length: ２８ ft ６ in (８.６８ m)
-^Wingspan: ４６ ft ９ in (１４.２５ m)
-^Height: １０ ft ８ in (３.２５ m)
-^Wing area: ５６６ ft虏 (５２.６ m虏)
-^Empty weight: ２,１９９ lb (１,０００ kg)
-^Loaded weight: ３,８８３ lb (１,７６５kg)
-^Powerplant: １脳 Sunbeam Arab V８ engine, ２００ hp (１４９ kW)
-^Maximum speed: １０５.５ mph (９２ kts, １７１ km/h)
-^Range: ２９１ nm (３３５ mi, ５３９ km)
-^Service ceiling: １２,１００ ft (３,６９０ m)
-^Armament: １脳 １８ inch Mk. IX torpedo
+^乘员：一人,飞行员
+^长度：２８ 英尺 ６ 英寸（８.６８ 米）
+^翼展：４６ 英尺 ９ 英寸（１４.２５ 米）
+^高度：１０ 英尺 ８ 英寸（３.２５ 米）
+^翼面积：５６６ 平方英尺（５２.６ 平方米）
+^空重：２,１９９ 磅（１,０００ 公斤）
+^载重：３,８８３ 磅（１,７６５ 公斤）
+^动力装置：１台 Sunbeam Arab V８ 发动机,２００ 马力（１４９ 千瓦）
+^最大速度：１０５.５ 英里/小时（９２ 节,１７１ 公里/小时）
+^航程：２９１ 海里（３３５ 英里,５３９ 公里）
+^升限：１２,１００ 英尺（３,６９０ 米）
+^武器：１枚 １８ 英寸 Mk. IX 鱼雷
 
 
 #PRTO_Dart
-^The Blackburn Dart is a British $LINK<naval aviation=GCON_NavAv> $LINK<torpedo bomber=GCON_Torpedo_Bomber>, and it cannot be upgraded.
+^布莱克本·达特是一款英制 $LINK<海军航空兵=GCON_NavAv> $LINK<鱼雷轰炸机=GCON_Torpedo_Bomber>,无法升级。
 ^
-^{Bonuses:} $LINK<Torpedo attacks=GCON_Air_Missions> 
+^{加成：} $LINK<鱼雷攻击=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_British> to learn more about the generational evolution of the Royal Naval Air Service in AoI.
+^点击 $LINK<此处=GCON_Naval_Aviation_British> 了解帝国时代(AoI)中英国皇家海军航空勤务部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值：} ２ （更多...）
 
 #DESC_PRTO_Dart
 ^The Blackburn Dart was a British carrier-based torpedo-bomber biplane, manufactured by Blackburn Aircraft, which first flew in １９２１, and it was the standard single-seat torpedo bomber used by the Royal Naval Air Service from １９２３ until １９３３. A modified variant was also sold to Greece, where they served with the Greek Navy.The Dart T.２ entered service with the Royal Naval Air Service in １９２３ with No. ４６０ Flight aboard HMS Eagle, stationed in the Mediterranean, and with ４６１and ４６２ Flights on HMS Furious, based in home waters. Shore training was conducted by "D３" Flight at Gosport. In １９２８, the Blackburn Dart flew with Nos. ４６３ and ４６４ Flights embarked on HMS Courageous in the Mediterranean fleet. The following year, a single Dart was delivered to No. ３６ Squadron RAF (Coastal Defence Torpedo Flight), initially for smoke-screen trials and later to form part of the complement of torpedo bombers in the first fully operational Royal Air Force torpedo bomber squadron.
