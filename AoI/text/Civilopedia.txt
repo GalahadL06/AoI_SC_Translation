@@ -16136,26 +16136,26 @@ Porpoise A-６ (SS-６)、USS Shark A-７ (SS-７)
 ^{常规总生命值：} ２ （更多...）
 
 #DESC_PRTO_Dart
-^The Blackburn Dart was a British carrier-based torpedo-bomber biplane, manufactured by Blackburn Aircraft, which first flew in １９２１, and it was the standard single-seat torpedo bomber used by the Royal Naval Air Service from １９２３ until １９３３. A modified variant was also sold to Greece, where they served with the Greek Navy.The Dart T.２ entered service with the Royal Naval Air Service in １９２３ with No. ４６０ Flight aboard HMS Eagle, stationed in the Mediterranean, and with ４６１and ４６２ Flights on HMS Furious, based in home waters. Shore training was conducted by "D３" Flight at Gosport. In １９２８, the Blackburn Dart flew with Nos. ４６３ and ４６４ Flights embarked on HMS Courageous in the Mediterranean fleet. The following year, a single Dart was delivered to No. ３６ Squadron RAF (Coastal Defence Torpedo Flight), initially for smoke-screen trials and later to form part of the complement of torpedo bombers in the first fully operational Royal Air Force torpedo bomber squadron.
+^布莱克本·达特是英国舰载鱼雷轰炸双翼机,由布莱克本飞机公司制造,首次飞行于１９２１年,是英国皇家海军航空兵自１９２３年至１９３３年间使用的标准单座鱼雷轰炸机。一种改进型号亦售予希腊,服役于希腊海军。达特 T.２型于１９２３年随第４６０飞行队搭载于驻扎地中海的鹰号航母加入英国皇家海军航空兵服役,同时第４６１和第４６２飞行队则以本土水域的暴怒号航母为基地。在戈斯波特由「D３」飞行队进行岸基训练。１９２８年,布莱克本·达特随第４６３和第４６４飞行队搭载于地中海舰队的勇敢号航母。次年,一架达特被交付给皇家空军第３６中队（海岸防御鱼雷飞行队）,最初用于烟幕试验,后编入首支全面作战的皇家空军鱼雷轰炸机中队的鱼雷轰炸机编队。
 ^
-^{General Characteristics}:
+{一般特征}:
 ^
-^Crew: １
-^Length: ３５ ft ４.５ in (１０.７８ m)
-^Wingspan: ４５ ft ５.７５ in (１３.８６ m)
-^Height: １２ ft １１ in (３.９１m)
-^Wing area: ６５４ ft虏 (１９９ m虏)
-^Empty weight: ３,５９９ lb (１,９００ kg)
-^Loaded weight: ６,３８３ lb (３,０００ kg)
-^Powerplant: １脳 Napier Lion IIB １２ cylinder broad arrow piston engine, ４５０ hp (３３６ kW)
-^Maximum speed: １０７ mph (１７０ km/h) with dummy torpedo at ３,０００ ft
-^Cruise speed: １００ mph (１６１ km/h)
-^Stall speed: ４３.５ mph (７０.５ km/h)
-^Range: ３５６ nm (４１０ mi, ６６０ km)
-^Service ceiling: １２,７００ ft (４,０００ m)
-^Rate of climb: ６００ ft/min (３.０ m/s)
-^Guns: １ fixed, forward firing Vickers gun (not Mk II) and one Lewis gun in rear cockpit.
-^Bombs: One Mark VIII or IX, １８ in torpedo or up to two ５２０ lb bombs under each wing.
+^乘员:１
+^长度:３５英尺４.５英寸（１０.７８米）
+^翼展:４５英尺５.７５英寸（１３.８６米）
+^高度:１２英尺１１英寸（３.９１米）
+^翼面积:６５４平方英尺（１９９平方米）
+^空重:３,５９９磅（１,９００千克）
+^载重:６,３８３磅（３,０００千克）
+^动力装置:１台纳皮尔狮 IIB 型１２缸阔头活塞发动机,４５０马力（３３６千瓦）
+^最大速度:１０７英里／小时（１７０公里／小时）于３,０００英尺携假鱼雷
+^巡航速度:１００英里／小时（１６１公里／小时）
+^失速速度:４３.５英里／小时（７０.５公里／小时）
+^航程:３５６海里（４１０英里,６６０公里）
+^升限:１２,７００英尺（４,０００米）
+^爬升率:６００英尺／分（３.０米／秒）
+^机枪:１挺固定前射维克斯机枪（非 Mk II 型）及后座舱１挺路易斯机枪。
+^炸弹:１枚８型或９型１８英寸鱼雷,或每翼下挂载最多２枚５２０磅炸弹。
 
 
 
@@ -16164,277 +16164,277 @@ Porpoise A-６ (SS-６)、USS Shark A-７ (SS-７)
 
 
 #PRTO_Morane
-^The Morane-Saulnier Type L is France's first generation fighter aircraft. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Spad VII fighter=PRTO_SPADVII>. Various other nations may build the export version of this aircraft with different upgrade paths; check the upgrade line for specifics.
+^莫拉纳-索尔尼埃 L 型是法国的第一代战斗机。可$LINK<升级=GCON_Upgrade>为$LINK<斯帕德 VII 战斗机=PRTO_SPADVII>。其他国家可建造该机的出口型号,升级路线各异;具体可查看升级路线。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+{加成:} $LINK<侦察与空战／对地扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_French> to learn more about the generational evolution of the Arm茅e de l'Air in AoI. 
+^点击 $LINK<此处=GCON_Air_French> 了解帝国时代(AoI)中法国航空兵的代际演进。 
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_Morane
-^The Morane-Saulnier Type L was a French parasol wing one or two-seat aeroplane of the First World War. The Type L became the first successful fighter aircraft when it was fitted with a single machine gun that fired through the arc of the propeller which was protected by armoured deflector wedges. Its immediate effectiveness in this role launched an arms race of fighter development and the Type L was swiftly rendered obsolete. Built by Morane-Saulnier, large numbers of the Type L were ordered by the French Aviation Militaire at the outbreak of the war, being designated the MS.３. In total about ６００ Type Ls were built and in addition to the French air force, they served with the Royal Flying Corps, Royal Naval Air Service and the Imperial Russian Air Service.
+^莫拉纳-索尔尼埃 L 型是第一次世界大战期间法国的单座或双座伞翼机。当 L 型装上１挺机枪、通过螺旋桨旋转弧线射击（以装甲偏导楔块保护螺旋桨）后,即成为首款成功的战斗机。其在该角色中的直接效力引发了战斗机研制的军备竞赛,L 型随即落伍。由莫拉纳-索尔尼埃制造,战争爆发时大量 L 型被法国航空军事部门订购,代号 MS.３。总共建造了约６００架 L 型,除法国外,还服务于英国皇家飞行队、英国皇家海军航空勤务和俄国帝国航空勤务。
 ^
-^{General Characteristics}:
+{一般特征}:
 ^
-^Crew: １ or ２ 
-^Length: ６.８８ m (２２ ft ６ in) 
-^Wingspan: １１.２０ m (３６ ft ９ in) 
-^Height: ３.９３ m (１２ ft １０ in) 
-^Loaded weight: ６５５ kg (１,４４０ lb) 
-^Powerplant: １脳 Gnome Lambda ７-cylinder rotary engine, ６０ kW (８０ hp) 
-^Maximum speed: １１５ km/h (７１ mph) 
-^Service ceiling: ４,０００ m (１３,１００ ft) 
-^Endurance: ２ h ３０ min 
-^Armament: Guns: １ 脳 ０.３１ in (７.９２ mm) Hotchkiss machine gun 
+^乘员:１或２ 
+^长度:６.８８米（２２英尺６英寸） 
+^翼展:１１.２０米（３６英尺９英寸） 
+^高度:３.９３米（１２英尺１０英寸） 
+^载重:６５５千克（１,４４０磅） 
+^动力装置:１台诺姆 Lambda 型７缸旋转发动机,６０千瓦（８０马力） 
+^最大速度:１１５公里／小时（７１英里／小时） 
+^升限:４,０００米（１３,１００英尺） 
+^续航:２小时３０分 
+^武装:机枪:１挺０.３１英寸（７.９２毫米）哈奇开斯机枪 
 
 #PRTO_Nie１１
-^The Nieuport １１ is France's second generation fighter aircraft, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Nieuport １７ fighter=PRTO_Nie１７>. Various other nations can built the export version of this aircraft (with various upgrade paths; check upgrade line for specifics).
+^纽波特１１是法国的第二代战斗机,可$LINK<升级=GCON_Upgrade>为$LINK<纽波特１７战斗机=PRTO_Nie１７>。其他国家可建造该机的出口型号（升级路线各异;具体可查看升级路线）。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+{加成:} $LINK<侦察与空战／对地扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_French> to learn more about the generational evolution of the Arm茅e de l'Air in AoI. 
+^点击 $LINK<此处=GCON_Air_French> 了解帝国时代(AoI)中法国航空兵的代际演进。 
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规总生命值:} ４ (More...)
 
-#DESC_PRTO_Nie11
-^The Nieuport 11 was designed in response to the Fokker Scourge of 1915. Anthony Fokker's Eindecker aircraft were handing air superiority to the Central Powers, making Allied aerial observation very difficult. Gustave Delage's answer to the Fokker menace was a scaled down version of the Nieuport 10 fighter. This small, lightly loaded sesquiplane was not only faster than the Eindeckers, it could literally fly circles around the German design. The designation "sesquiplane" meant that the lower wing was half the area of the upper wing, and despite the "Vee-strut" stabilizing, tended to twist and bend under very high stress. The airplane was controlled by ailerons, compared to the  Fokker's obsolete wing-warping technology. The Fokker Eindecker's main advantage in combat was that the armament was synchronized to fire through the aircraft's propeller. While at the time, the Allies did not possess a similar gun system, the Nie 11's biplane design meant that a Lewis or Hotchkiss machine gun could be mounted on the top wing to fire over the propeller, achieving similar results.
+#DESC_PRTO_Nie１１
+^纽波特１１是为应对１９１５年的福克灾难而设计的。安东尼·福克的埃因德克单翼机正将空中优势拱手让给同盟国,使盟军的空中侦察极为困难。古斯塔夫·德拉热对福克威胁的回应是按比例缩小版的纽波特１０型战斗机。这种小巧、载荷轻的半双翼机不仅比埃因德克快,还能绕着德国设计的飞机做圆周机动。所谓「半双翼」意指下翼面积为上翼的一半,尽管采用 V 形支柱稳定,但在极高应力下仍易于扭转弯曲。该机用副翼操控,而福克机则用过时的翼身缠绕技术。福克埃因德克在战斗中的主要优势是其武器与螺旋桨同步射击。虽然当时盟军不具备类似的枪械系统,纽波特１１的双翼设计意味着一挺路易斯或哈奇开斯机枪可安装在上翼越过螺旋桨射击,达到类似的效果。
 ^
-^{General Characteristics}:
+{一般特征}:
 ^
-^Length: 18 ft 6 in 5.64 m
-^Wingspan: 24 ft 8 in 7.52 m
-^Height: 7 ft 10.5 in 2.4 m
-^Empty: 705 lb 320 kg
-^Loaded: 1,058 lb 480 kg
-^Maximum takeoff: lb kg
-^Engines: 1 x Le Rhone rotary
-^Power: 80 hp
-^Maximum speed: 104 mph 167 km/h
-^Service ceiling: 17390 ft 5300 m
-^Rate of climb: 15 min to 3,000 m (9,840 ft)
-^Guns: 1 Hotchkiss or Lewis machine gun
+^长度:１８英尺６英寸 ５.６４米
+^翼展:２４英尺８英寸 ７.５２米
+^高度:７英尺１０.５英寸 ２.４米
+^空重:７０５磅 ３２０千克
+^载重:１,０５８磅 ４８０千克
+^最大起飞:磅 千克
+^发动机:１×勒罗恩旋转式
+^功率:８０马力
+^最大速度:１０４英里／小时 １６７公里／小时
+^升限:１７,３９０英尺 ５,３００米
+^爬升率:１５分钟至３,０００米（９,８４０英尺）
+^机枪:１挺哈奇开斯或路易斯机枪
 
 
 #PRTO_Nie１７
-^The Nieuport １７ is France's third generation fighter aircraft, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Spad VII fighter=PRTO_SPADVII>. Various other nations may build the export model of this aircraft (with different upgrade paths; check the upgrade line for specifics).
+^纽波特１７是法国的第三代战斗机,$LINK<升级=GCON_Upgrade>为$LINK<斯帕德 VII 战斗机=PRTO_SPADVII>。其他国家可建造该机的出口型号（升级路线各异;具体可查看升级路线）。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+{加成:} $LINK<侦察与空战／对地扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_French> to learn more about the generational evolution of the Arm茅e de l'Air in AoI. 
+^点击 $LINK<此处=GCON_Air_French> 了解帝国时代(AoI)中法国航空兵的代际演进。 
 ^
-^{Total Hit Points @ Regular:} ５ (More...)
+{常规总生命值:} ５ (More...)
 
 #DESC_PRTO_Nie１７
-^The Nieuport １７ was a biplane fighter aircraft manufactured by Nieuport, and prominent during the World War I era.
-The Nie. １７ was directly developed from the Nieuport １２, with a more powerful engine, larger wings, and a more
-effective structure in general. At first, it was equipped with a １１０ hp engine, then later it was upgraded to a １３０ hp
-engine. It had outstanding maneuverability (compared to other fighters of the era), but the lower wing tended to snap
-under heavy loads.
+^纽波特１７是纽波特公司制造的双翼战斗机,在第一次世界大战时期占据重要地位。
+尼.１７直接由纽波特１２型发展而来,采用了更强劲的发动机、
+更大的机翼和总体上更有效的结构。最初装备１１０马力发动机,后升级为１３０马力
+发动机。其机动性出众（相比同时代其他战斗机）,但下翼在
+重载下易于折断。
 ^
-^{General Characteristics}:
+{一般特征}:
 ^
-^Crew: one, pilot 
-^Length: ５.８ m (１９ ft) 
-^Wingspan: ８.２ m (２６ ft ９ in) 
-^Height: ２.４ m (７ ft １０ in) 
-^Wing area: １４.７５ m虏 (１５８.７７ ft虏) 
-^Empty weight: ３７５ kg (８２７ lb) 
-^Loaded weight: ５６０ kg (１,２３５ lb) 
-^Powerplant: １脳 Le Rh么ne ９J ９-cylinder rotary engine, ８２ kW (１１０ hp) 
-^Maximum speed: １６４ km/h (８９ kn, １０２ mph) 
-^Range: ２４９ km (１３５ nmi, １５５ mi) 
-^Service ceiling: ５,３００ m (１７,３９０ ft) 
-^Rate of climb: １１.５ min to ３,０００ m (９,８４０ ft) () 
-^Wing loading: ３７.９ kg/m虏 (７.７７ lb/ft虏) 
-^Power/mass: ０.１５ kW/kg (０.０９ hp/lb) 
-^Armament:
-^*(French service) １ 脳 synchronized Vickers machine gun 
-^*(British service) １ 脳 Lewis gun on Foster mounting on upper wing 
+^乘员:１名飞行员 
+^长度:５.８米（１９英尺） 
+^翼展:８.２米（２６英尺９英寸） 
+^高度:２.４米（７英尺１０英寸） 
+^翼面积:１４.７５平方米（１５８.７７平方英尺） 
+^空重:３７５千克（８２７磅） 
+^载重:５６０千克（１,２３５磅） 
+^动力装置:１台勒罗恩 ９J 型９缸旋转发动机,８２千瓦（１１０马力） 
+^最大速度:１６４公里／小时（８９节,１０２英里／小时） 
+^航程:２４９公里（１３５海里,１５５英里） 
+^升限:５,３００米（１７,３９０英尺） 
+^爬升率:１１.５分钟至３,０００米（９,８４０英尺）（） 
+^翼载荷:３７.９千克／平方米（７.７７磅／平方英尺） 
+^功率／质量:０.１５千瓦／千克（０.０９马力／磅） 
+^武装:
+^*(法国服役) １挺同步维克斯机枪 
+^*(英国服役) 上翼福斯特支架上１挺路易斯机枪 
 
 
 
 #PRTO_SPADVII
-^The Spad VII is France's fourth generation fighter aircraft, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Spad XIII fighter=PRTO_SPADXIII>. Many other nations can build the export model of this unit (check the upgrade line for upgrade specifics).
+^斯帕德 VII 是法国的第四代战斗机,可$LINK<升级=GCON_Upgrade>为$LINK<斯帕德 XIII 战斗机=PRTO_SPADXIII>。许多其他国家可建造该机的出口型号(具体升级路线可查看升级栏)。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+{加成:} $LINK<侦察与空战／对地扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_French> to learn more about the generational evolution of the Arm茅e de l'Air in AoI. 
+^点击 $LINK<此处=GCON_Air_French> 了解帝国时代(AoI)中法国航空兵的代际演进。 
 ^
-^{Total Hit Points @ Regular:} ５ (More...)
+{常规总生命值:} ５ (More...)
 
 #DESC_PRTO_SPADVII
-^The SPAD VII was the first of a series of highly successful biplane fighter aircraft produced by Soci茅t茅 Pour L'Aviation et ses D茅riv茅s during the First World War. Like its successors, the S.VII was renowned as a sturdy and rugged aircraft with good climbing and diving characteristics.SPAD began development of a single-seat tractor biplane in early １９１５, known as the S.V. It was powered by the newly developed ８Aa ８-cylinder Vee engine from Hispano-Suiza which supplied １５０ hp (１１２ kW) and enabled the aircraft to reach １１９ mph (１９２ km/h). The French air force were sufficiently impressed with the performance of the prototype when it first flew in April １９１６ that they placed an order for ２６８ aircraft. The production model was designated the S.VII. Later aircraft were fitted with the １８０ hp (１３４ kW) ８Ac engine. The engines' only flaws were that they were prone to overheating. The S.VII entered service in August １９１６.
+^斯帕德 VII 是第一次世界大战期间航空与衍生公司（Société Pour L'Aviation et ses Dérivés）生产的一系列极成功的双翼战斗机的首款。与其后续机型一样,S.VII 以坚固耐用、爬升和俯冲性能良好而著称。斯帕德于１９１５年初开始研制一款单座牵引式双翼机,称 S.V。该机由新研制的８缸 V 型 Hispano-Suiza ８Aa 发动机驱动,提供１５０马力（１１２千瓦）,使飞机可达１１９英里／小时（１９２公里／小时）。１９１６年４月原型机首飞时,法国空军对其性能印象深刻,随即订购了２６８架。生产型号被命名为 S.VII。后期机型换装１８０马力（１３４千瓦）的８Ac 发动机。该发动机的唯一缺陷是易过热。S.VII 于１９１６年８月服役。
 ^
-^{General Characteristics}:
+{一般特征}:
 ^
-^Crew: one, pilot
-^Length: ６.０８ m (１９ ft １１ in)
-^Wingspan: ７.８１ m (２５ ft ８ in)
-^Height: ２.２０ m (７ ft ２ in)
-^Empty: ５１０ kg (１,１２４ lb)
-^Maximum takeoff: ７４０ kg (１,６３２ lb)
-^Powerplant: １x Hispano-Suiza ８Aa, １５０ hp (１１２ kW)
-^Maximum speed: １９２ km/h (１１９ mph)
-^Range: ３６０ km (２２５ miles)
-^Service ceiling: ５,３３４ m (１７,５００ ft)
-^Rate of climb: m/min ( ft/min)- ２０００m/４,５min
-^Armament: １x .３０３ Vickers machine gun
+^乘员:１名飞行员
+^长度:６.０８米（１９英尺１１英寸）
+^翼展:７.８１米（２５英尺８英寸）
+^高度:２.２０米（７英尺２英寸）
+^空重:５１０千克（１,１２４磅）
+^最大起飞:７４０千克（１,６３２磅）
+^动力装置:１× Hispano-Suiza ８Aa 型,１５０马力（１１２千瓦）
+^最大速度:１９２公里／小时（１１９英里／小时）
+^航程:３６０公里（２２５英里）
+^升限:５,３３４米（１７,５００英尺）
+^爬升率:米／分（英尺／分）— ２,０００米／４.５分
+^武装:１×.３０３维克斯机枪
 
 
 #PRTO_SPADXIII
-^The SPAD XIII was France's fifth generation fighter aircraft, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Potez ２５ fighter=PRTO_Potez_２５>.
+^斯帕德 XIII 是法国的第五代战斗机,可$LINK<升级=GCON_Upgrade>为$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+{加成:} $LINK<侦察与空战／对地扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_French> to learn more about the generational evolution of the Arm茅e de l'Air in AoI. 
+^点击 $LINK<此处=GCON_Air_French> 了解帝国时代(AoI)中法国航空兵的代际演进。 
 ^
-^{Total Hit Points @ Regular:} ６ (More...)
+{常规总生命值:} ６ (More...)
 
 #DESC_PRTO_SPADXIII
-^The SPAD XIII was a French biplane fighter aircraft of World War I, developed by Soci茅t茅 Pour L'Aviation et ses D茅riv茅s from the earlier highly successful SPAD S.VII. It was one of the most capable fighters of the war, and one of the most-produced, with ８,４７２ built and orders for around １０,０００ more cancelled at the Armistice. The SPAD XIII differed from its predecessor by incorporating a number of aerodynamic refinements, larger wings and rudder, and a more powerful Hispano-Suiza engine, all leading to a great increase in performance. It was faster than its main contemporaries; the Sopwith Camel and Fokker D.VII, and renowned for its ruggedness and diving ability, however its maneuverability was inferior, especially at low speeds. Poor gliding characteristics and a very sharp stall made it a difficult aircraft for novice pilots to land safely. The S.VII had entered service in September of １９１６ but by early １９１７ it had been surpassed by the latest German scouts.
+^斯帕德 XIII 是第一次世界大战中的法国双翼战斗机,由航空与衍生公司（Société Pour L'Aviation et ses Dérivés）从此前极成功的斯帕德 S.VII 改进而来。它是战争中性能最强的战斗机之一,产量也最大,共制造８,４７２架,在停战时还有约１０,０００架的订单被取消。斯帕德 XIII 与前型不同之处在于引入了一系列气动改进、更大的机翼和方向舵,以及更强劲的 Hispano-Suiza 发动机,使其性能大幅提升。其速度超过同期主要对手:索普威斯骆驼和福克 D.VII,以坚固耐用和俯冲性能著称,但机动性较差,尤其在低速时。糟糕的滑翔特性和非常陡的失速使新手飞行员难以安全着陆。S.VII 于１９１６年９月服役,但到１９１７年初即被最新的德国侦察机超越。
 ^
-^{General Characteristics}:
+{一般特征}:
 ^
-^Crew: one, pilot
-^Length: ６.３０ m (２０ ft ８ in)
-^Wingspan: ８.１０ m (２６ ft ７ in)
-^Height: ２.３５ m (７ ft ９ in)
-^Wing area: ２１.１ m虏 (２２７ ft虏)
-^Empty: ５６６ kg (１,２４５ lb)
-^Maximum takeoff: ８４５ kg (１,８６３ lb)
-^Powerplant: １x Hispano-Suiza ８Be, １６４ kW (２２０ hp)
-^Maximum speed: ２２４ km/h (１３９ mph)
-^Service ceiling: ６,６５０ m (２１,８１５ ft)
-^Rate of climb: １１７ m/min (３８４ ft/min)
-^２x .３０３ Vickers machine guns
+^乘员:１名飞行员
+^长度:６.３０米（２０英尺８英寸）
+^翼展:８.１０米（２６英尺７英寸）
+^高度:２.３５米（７英尺９英寸）
+^翼面积:２１.１平方米（２２７平方英尺）
+^空重:５６６千克（１,２４５磅）
+^最大起飞:８４５千克（１,８６３磅）
+^动力装置:１× Hispano-Suiza ８Be 型,１６４千瓦（２２０马力）
+^最大速度:２２４公里／小时（１３９英里／小时）
+^升限:６,６５０米（２１,８１５英尺）
+^爬升率:１１７米／分（３８４英尺／分）
+^２挺.３０３维克斯机枪
 
 
 #PRTO_Potez_２５
-^The Potez ２５ (also written as Potez XXV) is France's first modern fighter, and cannot be upgraded. Many other civilizations may build the export model of this aircraft.
+^波泰 ２５（亦写作 Potez XXV）是法国的第一架现代战斗机,不可升级。许多其他文明可建造该机的出口型号。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions>
+{加成:} $LINK<侦察与空战／对地扫射任务=GCON_Air_Missions>
 ^
-^Click $LINK<here=GCON_Air_French> to learn more about the generational evolution of the Arm茅e de l'Air in AoI. 
+^点击 $LINK<此处=GCON_Air_French> 了解帝国时代(AoI)中法国航空兵的代际演进。 
 ^
-^{Total Hit Points @ Regular:} ６ (More...)
+{常规总生命值:} ６ (More...)
 
 #DESC_PRTO_Potez_２５
-^The Potez ２５ (also written as Potez XXV) was a French twin-seat, single-engine biplane designed during the １９２０s. A multi-purpose fighter-bomber, it was designed as a line plane and used in a variety of roles, ranging from fighter and escort missions, through tactical bombing, to reconnaissance. In late １９２０s and early １９３０s Potez ２５ was the standard multi-purpose plane of over ２０ air forces, including French, Polish, Soviet and American. It was also popular among private operators, notably mail transport companies.
+^波泰 ２５（亦写作 Potez XXV）是１９２０年代设计的法国双座单发双翼机。作为多用途战斗轰炸机,设计为前线飞机并用于多种角色,涵盖战斗机、护航任务、战术轰炸到侦察。１９２０年代末至１９３０年代初,波泰 ２５ 是超过２０个空军（包括法国、波兰、苏联和美国）的标准多用途飞机。在私人运营商中也颇受欢迎,尤其是邮政运输公司。
 ^
-^{General characteristics}:
+{一般特征}:
 ^
-^Crew: ２
-^Length: ９.２ m (３０ ft ２ in)
-^Wingspan: １４.１４ m (４６ ft ５ in)
-^Height: ３.５９ m (１１ ft ９ in)
-^Wing area: ５１.４ m虏 (５５３ ft虏)
-^Empty weight: １,４９０ kg (３,２７８ lb)
-^Loaded weight: ２,５５８ kg (５,２６８ lb)
-^Useful load: １,０６８ kg (２,３５０ lb)
-^Powerplant: １脳 Lorraine-Dietrich １２ Eb water-cooled W１２ inline engine, ３５７ kW (４７８ hp)
-^Maximum speed: ２１４ km/h (１１５ knots, １３２ mph)
-^Range: ６００ km (３２４ nm, ３７３ mi)
-^Service ceiling: ５,５００ m (１８,０００ ft)
-^Rate of climb: ３.５ m/s (６９０ ft/min)
-^Wing loading: ４９.８ kg/m虏 (９.５３ lb/ft虏)
-^Power/mass: ０.１４ kW/kg (０.９１ hp/lb)
+^乘员:２
+^长度:９.２米（３０英尺２英寸）
+^翼展:１４.１４米（４６英尺５英寸）
+^高度:３.５９米（１１英尺９英寸）
+^翼面积:５１.４平方米（５５３平方英尺）
+^空重:１,４９０千克（３,２７８磅）
+^载重:２,５５８千克（５,２６８磅）
+^有效载荷:１,０６８千克（２,３５０磅）
+^动力装置:１台 Lorraine-Dietrich １２ Eb 型水冷 W１２ 直列发动机,３５７千瓦（４７８马力）
+^最大速度:２１４公里／小时（１１５节,１３２英里／小时）
+^航程:６００公里（３２４海里,３７３英里）
+^升限:５,５００米（１８,０００英尺）
+^爬升率:３.５米／秒（６９０英尺／分）
+^翼载荷:４９.８千克／平方米（９.５３磅／平方英尺）
+^功率／质量:０.１４千瓦／千克（０.９１马力／磅）
 
 
 #PRTO_Breguet
-^The Breguet １４ is France's first generation bomber aircraft, and it $LINK<upgrades=GCON_Upgrade> to the British export model of the $LINK<Handley Page ０/４００ Bomber=PRTO_O４００>. Many other countries may build the export model (upgrade paths are different; check the upgrade line).
+^布雷盖 １４ 是法国的第一代轰炸机,可$LINK<升级=GCON_Upgrade>为$LINK<汉德利·佩奇 ０／４００ 轰炸机=PRTO_O４００>的英国出口型号。许多其他国家可建造该机的出口型号（升级路线各异;具体可查看升级路线）。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+{加成:} $LINK<轰炸=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_French> to learn more about the generational evolution of the Arm茅e de l'Air in AoI. 
+^点击 $LINK<此处=GCON_Air_French> 了解帝国时代(AoI)中法国航空兵的代际演进。 
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_Breguet
-^The Breguet 14 was a French biplane bomber and reconnaissance aircraft of World War I. It was built in very large numbers and  production continued for many years after the end of the war. Apart from its wide-spread usage, it was noteworthy for becoming the first aircraft in mass production to use large amounts of metal rather than wood in its structure. This allowed the airframe to be lighter than a wooden airframe of the same strength, in turn making the aircraft very fast and agile for its size  able to outrun many of the fighters of the day. Its strong construction was able to sustain much damage, it was easy to handle a and had good performance. Breguet 14 is considered as one of the best aircraft of the WWI.
+^布雷盖 １４ 是第一次世界大战中的法国双翼轰炸／侦察机。该机产量巨大,战后多年仍在持续生产。除广泛使用外,值得注意的还有它是大规模量产中率先在其结构中大量使用金属而非木材的飞机。这使得机身比同等强度的木质机身更轻,反过来使该机速度极快、机动灵活,能够摆脱当时许多战斗机的追击。其坚固的结构能够承受大量损伤,易于操控且性能良好。布雷盖 １４ 被认为是一战最佳飞机之一。
 ^
-^{General Characteristics}:
+{一般特征}:
 ^
-^Crew: Two, pilot and observer
-^First Flight: November 21, 1916
-^Manufacturers: Breguet
-^Length: 8.87 m 29 ft 1 in
-^Wingspan: 14.36 m 47 ft 1 in
-^Height: 3.30m 10 ft 10 in
-^Empty: 1,010 kg 2,227 lb
-^Maximum takeoff: 1,536 kg 3,386 lb
-^Engines: 1x Renault 12Fe
-^Power: 224 kW 300 hp Renault 12 Fcy water-cooled inline engine.
-^Maximum speed: 175 km/h 109 mph
-^Range: 900 km 560 miles
-^Service ceiling: 6,000 m 19,685 ft
-^Rate of climb: 292 m/min 960 ft/min
-^Guns:
-^*1x fixed .303 Vickers machine gun (7.7 mm)
-^*2x flexible .303 Lewis machine guns (7.7 mm) for observer
-^*Bombs 300 kg (661 lb)
+^乘员:２人,飞行员和观察员
+^首飞:１９１６年１１月２１日
+^制造商:Breguet
+^长度:８.８７米 ２９英尺１英寸
+^翼展:１４.３６米 ４７英尺１英寸
+^高度:３.３０米 １０英尺１０英寸
+^空重:１,０１０千克 ２,２２７磅
+^最大起飞:１,５３６千克 ３,３８６磅
+^发动机:１×雷诺 １２Fe 型
+^功率:２２４千瓦 ３００马力 雷诺 １２ Fcy 型水冷直列发动机。
+^最大速度:１７５公里／小时 １０９英里／小时
+^航程:９００公里 ５６０英里
+^升限:６,０００米 １９,６８５英尺
+^爬升率:２９２米／分 ９６０英尺／分
+^机枪:
+^*１挺固定.３０３维克斯机枪（７.７毫米）
+^*２挺活动.３０３路易斯机枪（７.７毫米）供观察员使用
+^*炸弹 ３００千克（６６１磅）
 
 
 #PRTO_F６０
-^The Farman F.６０ Goliath is France's first heavy bomber unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Farman F.１４０ heavy bomber=PRTO_F１４０>. Other countries may build this unit as an export model (which do not upgrade).
+^法尔曼 F.６０ 大力神是法国的第一代重型轰炸机,可$LINK<升级=GCON_Upgrade>为$LINK<法尔曼 F.１４０ 重型轰炸机=PRTO_F１４０>。其他国家可建造该机作为出口型号（不可升级）。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+{加成:} $LINK<轰炸=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_French> to learn more about the generational evolution of the Arm茅e de l'Air in AoI. 
+^点击 $LINK<此处=GCON_Air_French> 了解帝国时代(AoI)中法国航空兵的代际演进。 
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_F６０
-^The Goliath was initially designed in １９１８ as a heavy bomber capable of carrying １０００ kg of bombs with a range of １５００ km. It was a conventional fixed-undercarriage biplane of wooden construction with canvas covering, powered by two Salmson Z.９ engines. It had a simple and robust, yet light structure. The wings were rectangular with a constant profile. Hollow wooden main wing spars were used for the first time. It was undergoing initial testing when World War I came to an end and Farman realized there would be no orders for his design. Nonetheless he was quick to understand that the big, box-like, fuselage of the Goliath could be easily modified to convert the aircraft into an airliner. Commercial aviation was beginning to appear and was in need of purpose-built aircraft. With the new passenger cabin arrangement, the Goliath could carry up to １２ or １４ passengers. It had large windows to give the passengers a view of the surroundings. The Salmson engines could be replaced by other types (Renault, Lorraine) if a customer desired it. Approximately sixty F.６０ Goliath were built.
+^大力神最初于１９１８年设计,是一款能携带１０００千克炸弹、航程达１５００公里的重型轰炸机。它是传统的固定起落架木质双翼机,蒙布蒙皮,由两台 Salmson Z.９ 发动机驱动。其结构简单坚固,同时又很轻盈。机翼为矩形,翼型恒定。首次采用中空木质主翼梁。当第一次世界大战结束时,大力神正在进行初步测试,法尔曼意识到他的设计将不会获得订单。尽管如此,他很快意识到大力神的大箱形机身可被轻松改装为客机。商业航空正在兴起,需要专用的飞机。配以新的客舱布局,大力神可搭载多达１２或１４名乘客。它设有大窗户供乘客眺望周围环境。Salmson 发动机可根据客户需要更换为其他型号（雷诺、洛林等）。总共建造了约６０架 F.６０ 大力神。
 ^
-^{General characteristics}:
+{一般特征}:
 ^
-^Crew: ２
-^Capacity: １２-１４ passengers
-^Length: １４.３３ m (４７ ft)
-^Wingspan: ２６.５０ m (８６ ft １１ in)
-^Height: ５.００ m (１６ ft ５ in)
-^Wing area: １６１ m虏 (１７３２ ft虏)
-^Empty weight: ２５００ kg (５,５０６ lb)
-^Loaded weight: ４７７０ kg (１０,５０６ lb)
-^Useful load: ３０００ kg (６,６０７ lb)
-^Powerplant: ２脳 Salmson Z.９ water-cooled radial engines, ３１２ kW (２３０ hp) each
-^Maximum speed: １４０ km/h (８７ mph)
-^Cruise speed: １２０ km/h (７５ mph)
-^Range: ４００ km (２４８ mi)
-^Service ceiling: ４０００ m (１３,１２３ ft)
+^乘员:２
+^载客量:１２-１４名乘客
+^长度:１４.３３米（４７英尺）
+^翼展:２６.５０米（８６英尺１１英寸）
+^高度:５.００米（１６英尺５英寸）
+^翼面积:１６１平方米（１７３２平方英尺）
+^空重:２,５００千克（５,５０６磅）
+^载重:４,７７０千克（１０,５０６磅）
+^有效载荷:３,０００千克（６,６０７磅）
+^动力装置:２台 Salmson Z.９ 型水冷星型发动机,每台３１２千瓦（２３０马力）
+^最大速度:１４０公里／小时（８７英里／小时）
+^巡航速度:１２０公里／小时（７５英里／小时）
+^航程:４００公里（２４８英里）
+^升限:４,０００米（１３,１２３英尺）
 ^
-^The factory name for this version: F.６０ Bn.２
+^该版本的工厂名称:F.６０ Bn.２
 
 
 #PRTO_F１４０
-The Farman F.１４０ Super Goliath is France's second generation heavy bomber, and it does not upgrade.
+法尔曼 F.１４０ 超级大力神是法国的第二代重型轰炸机,不可升级。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+{加成:} $LINK<轰炸=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_French> to learn more about the generational evolution of the Arm茅e de l'Air in AoI. 
+^点击 $LINK<此处=GCON_Air_French> 了解帝国时代(AoI)中法国航空兵的代际演进。 
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_F１４０
-^This was a Super-heavy bomber prototype, powered by four ５００-hp (３７３-kW) Farman engines in tandem pairs, a natural evolution from the F.６０ Goliath. A total of ２１０ were delivered to French naval and army aviation.
+^这是一款超重型轰炸机原型,采用４台５００马力（３７３千瓦）法尔曼发动机前后串列安装,从 F.６０ 大力神自然演进而来。总共向法国海军和陆军航空队交付了２１０架。
 ^
-^{General characteristics}
+{一般特征}
 ^
-^Crew: ２
-^Capacity: １２-１４ passengers
-^Length: １４.３３ m (４７ ft)
-^Wingspan: ２６.５０ m (８６ ft １１ in)
-^Height: ５.００ m (１６ ft ５ in)
-^Wing area: １６１ m虏 (１７３２ ft虏)
-^Empty weight: ２５００ kg (５,５０６ lb)
-^Loaded weight: ４７７０ kg (１０,５０６ lb)
-^Useful load: ３０００ kg (６,６０７ lb)
-^Powerplant: ４脳 ５００-hp (３７３-kW) Farman engines in tandem pairs
-^Maximum speed: １４０ km/h (９４ mph)
-^Cruise speed: １２０ km/h (７７ mph)
-^Range: ８００ km (４９６ mi)
-^Service ceiling: ２１,１００ ft
+^乘员:２
+^载客量:１２-１４名乘客
+^长度:１４.３３米（４７英尺）
+^翼展:２６.５０米（８６英尺１１英寸）
+^高度:５.００米（１６英尺５英寸）
+^翼面积:１６１平方米（１７３２平方英尺）
+^空重:２,５００千克（５,５０６磅）
+^载重:４,７７０千克（１０,５０６磅）
+^有效载荷:３,０００千克（６,６０７磅）
+^动力装置:４台前后串列的法尔曼发动机,每台５００马力（３７３千瓦）
+^最大速度:１４０公里／小时（９４英里／小时）
+^巡航速度:１２０公里／小时（７７英里／小时）
+^航程:８００公里（４９６英里）
+^升限:２１,１００英尺
 ^
 
 
@@ -16444,35 +16444,35 @@ The Farman F.１４０ Super Goliath is France's second generation heavy bomber, an
 
 
 #PRTO_E１
-^The Fokker E.１ is Germany's first generation combat fighter, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Fokker E.３ fighter=PRTO_E３>. The Boer Republics, Scandinavia, Ottomans, and Austria-Hungary build an export version of this venerable fighter (check upgrade line for upgrade specifics).
+^福克 E.１ 是德国的第一代作战战斗机,$LINK<升级=GCON_Upgrade>为$LINK<福克 E.３ 战斗机=PRTO_E３>。布尔共和国、北欧诸国、奥斯曼和奥匈可建造这款老式战斗机的出口版本（升级路线各异;具体可查看升级路线）。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+{加成:} $LINK<侦察与空战／对地扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_German> to learn more about the generational evolution of the Luftstreitkr盲fte in AoI. 
+^点击 $LINK<此处=GCON_Air_German> 了解帝国时代(AoI)中德国空中作战力量的代际演进。 
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_E１
-^The Fokker E.I was the first successful fighter aircraft, entering combat with the German Army Air Service in mid-１９１５ which marked the start of a period known as the "Fokker Scourge" during which the E.I and its Fokker Eindecker successors ruled the skies over the  Western Front.The E.I was essentially a Fokker M.５K single-seat reconnaissance aircraft (military designation A.III) fitted with the newly-developed interrupter gear firing a single Parabellum lMG １４ or Spandau lMG ０８ machine gun. Indeed the first five E.Is had been ordered and were under construction as A.IIIs but were completed as M.５K/MG aircraft, retaining the earlier "shoulder-wing" placement of the A.III type. Subsequent production E.Is had their wings lowered from the M.５'s shoulder configuration (level with the top of the fuselage) to a central position which improved pilot visibility.
+^福克 E.I 是首架成功的战斗机,于 １９１５ 年中期随德国陆军航空队投入战斗,标志着「福克灾难」时期的开始。其间 E.I 及其后续的福克单翼机型号统治了西线天空。E.I 实质上是一架福克 M.５K 单座侦察机（军用代号 A.III）,加装新研制的射击协调器,可发射一挺 Parabellum lMG １４ 或 Spandau lMG ０８ 机枪。事实上,首批订购的 ５ 架 E.I 原以 A.III 在建,但最终以 M.５K/MG 型完工,保留了 A.III 型的早期「上单翼」布局。后续生产的 E.I 将机翼从 M.５ 的肩部配置（与机身顶部齐平）下调至中部位置,改善了飞行员的视野。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: one
-^Length: ２３ ft ７ in (７,２ m)
-^Wingspan: ３２ ft １１陆 in (１０ m)
-^Height: ９ ft ５陆 in (２,９ m)
-^Wing area: １７２.２ ft虏 (１６,０ m虏)
-^Empty: ７８９ lb (３５８ kg)
-^Loaded: １,２４１ lb (５６３ kg)
-^Maximum takeoff: lb ( kg)
-^Powerplant: １x Oberursel U.０ ７-cylinder air-cooled radial engine, ８０ hp ( kW)
-^Maximum speed: ８１ mph (１３０ km/h)
-^Range: １２４miles (１９８ km) at ６８ mph
-^Service ceiling: ９,８４０ ft (３０００ m)
-^Rate of climb: ２０ min to ６,５００ ft
-^Wing loading: lb/ft虏 ( kg/m虏)
-^Power/Mass: hp/lb ( kW/kg)
-^Armament: １x forward-firing Spandau lMG ０８ machine gun
+^乘员:一人
+^长度:２３ 英尺 ７ 英寸（７.２ 米）
+^翼展:３２ 英尺 １１.５ 英寸（１０ 米）
+^高度:９ 英尺 ５.５ 英寸（２.９ 米）
+^翼面积: １７２.２ 平方英尺（１６.０ 平方米）
+^空重:７８９ 磅（３５８ 公斤）
+^载重:１,２４１ 磅（５６３ 公斤）
+^最大起飞重量:磅（公斤）
+^动力装置:１ 台 Oberursel U.０ ７ 缸气冷星型发动机,８０ 马力（千瓦）
+^最大速度:８１ 英里/小时（１３０ 公里/小时）
+^航程:１２４ 英里（１９８ 公里）@ ６８ 英里/小时
+^升限:９,８４０ 英尺（３０００ 米）
+^爬升率:２０ 分钟达 ６,５００ 英尺
+^翼载荷:磅/平方英尺（公斤/平方米）
+^功率/质量:马力/磅（千瓦/公斤）
+^武器:１ 挺前射 Spandau lMG ０８ 机枪
 
 
 #PRTO_E３
@@ -16484,21 +16484,21 @@ The Farman F.１４０ Super Goliath is France's second generation heavy bomber, an
 ^
 ^{Total Hit Points @ Regular:} ４ (More...)
 
-#DESC_PRTO_E3
-^The Fokker E.III was the main variant of the Dutch Fokker Eendekker fighter aircraft of the First World War. It was the first type to arrive in sufficient numbers to form specialist fighter units, Kampfeinsitzer Kommandos (KEK) in early 1916 -  previously Eindeckers were allocated singly to the front-line Feldflieger Abteilungen that carried out reconnaissance duties. On 10 August, 1916, the first German Jagdstaffeln (single-seat fighter squadrons) were formed, equipped with the E.III.The E.III was basically an E.II fitted with larger, newly designed wings and it was a far greater success than the E.II. It retained the same 100 hp Oberursel U.I engine but had a larger 21.5 gal main fuel tank which increased the Eindecker's endurance to about 2? hours; an hour more than the E.II. Most E.IIIs were armed with a single Spandau lMG 08 machine gun with 500 rounds of ammunition however after the failure of the twin-gun Fokker E.IV as a viable successor, some E.IIIs were fitted with twin guns.
+#DESC_PRTO_E３
+^福克 E.III 是第一次世界大战中荷兰福克单翼机（Eendekker）战斗机的主要改型,也是首批以足够数量编成专业战斗机部队——单座战斗机指挥部（Kampfeinsitzer Kommandos,缩写 KEK）——的机型,时间为 １９１６ 年初。在此之前,单翼机均以单机形式配给前线野战航空队（Feldflieger Abteilungen）执行侦察任务。１９１６ 年 ８ 月 １０ 日,德国首批狩猎中队（Jagdstaffeln,单座战斗机中队）成立,即装备 E.III。E.III 基本上是在 E.II 上换装更大、新设计的机翼,远比 E.II 成功。它保留了相同的 １００ 马力 Oberursel U.I 发动机,但配备了更大的 ２１.５ 加仑主油箱,将单翼机的续航延长至约 ２.５ 小时,比 E.II 多一小时。多数 E.III 装有一挺 Spandau lMG ０８ 机枪,备弹 ５００ 发。然而,在双枪型福克 E.IV 作为后继型号失败后,部分 E.III 也改装为双枪配置。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: one, pilot
-^Length: 7.30 m (23 ft 11 in)
-^Wingspan: 9.52 m (31 ft 3 in)
-^Height: 2.89 m (9 ft 6 in)  6Wing area: m2 ( ft2)  6Empty: 500 kg (1,100 lb)
-^Loaded: 635 kg (1,400 lb)
-^Powerplant: 1x Oberursel U.I 9-cylinder air-cooled rotary engine, 100-hp (75 kW)
-^Maximum speed: 134 km/h (83 mph)
-^Range: endurance of 2 hr 45 min
-^Service ceiling: 3,500 m (11,500 ft)
-^Armament: 1 or 2x 7.92 mm (0.31 in) Spandau lMG 08 machine guns
+^乘员:一人,飞行员
+^长度:７.３０ 米（２３ 英尺 １１ 英寸）
+^翼展:９.５２ 米（３１ 英尺 ３ 英寸）
+^高度:２.８９ 米（９ 英尺 ６ 英寸）  ６ 翼面积:平方米（平方英尺）  ６ 空重:５００ 公斤（１,１００ 磅）
+^载重:６３５ 公斤（１,４００ 磅）
+^动力装置:１ 台 Oberursel U.I ９ 缸气冷转缸发动机,１００ 马力（７５ 千瓦）
+^最大速度:１３４ 公里/小时（８３ 英里/小时）
+^航程:续航 ２ 小时 ４５ 分钟
+^升限:３,５００ 米（１１,５００ 英尺）
+^武器:１ 或 ２ 挺 ７.９２ 毫米（０.３１ 英寸）Spandau lMG ０８ 机枪
 
 
 #PRTO_D２
@@ -16538,20 +16538,20 @@ The Farman F.１４０ Super Goliath is France's second generation heavy bomber, an
 ^
 ^{Total Hit Points @ Regular:} ５ (More...)
 
-#DESC_PRTO_D3
-^The Albatros D.III was a highly successful single seat, biplane fighter aircraft used by the German Air Service and the  Air Service during the First World War. Manufactured by Albatros-Flugzeugwerke and its subsidiary, Ostdeutsche Albatros Werke (OAW), it was introduced in December 1916.Though production was phased out in favor of the D.V in mid-1917, the D.III continued in service until the end of the war. The D.III was used by many top German aces. Manfred von Richthofen, Eric Lowenhardt, Kurt Wolfe, Karl Emil Schaeffer, and others, significantly increased their score flying the D.III. It was the preemininent fighter during during the period of German aerial dominance known as "Bloody April" 1917. The D.III was designed by Robert Thelen and Dipl-Ing Schubert. It was powered by an in-line six-cylinder 160 horsepower Mercedes D.III, giving a top speed of 165 km/h (103 mph). Later production examples received an uprated 170 hp Mercedes. The armament consisted of two LMG 08/15 machine guns in 7.92 mm (0,31in) caliber, synchronized to fire through the propeller.
+#DESC_PRTO_D３
+^信天翁 D.III 是第一次世界大战中德国航空队使用的极为成功的单座双翼战斗机,由信天翁飞机制造厂及其子公司东德意志信天翁工厂（OAW）制造,于 １９１６ 年 １２ 月投入使用。尽管 １９１７ 年中期生产逐渐被 D.V 取代,D.III 仍服役至战争结束。D.III 为众多德国顶级王牌所使用——曼弗雷德·冯·里希特霍芬、埃里克·洛文哈特、库尔特·沃尔夫、卡尔·埃米尔·谢弗等人在驾驶 D.III 时大幅提升了战绩。该机是 １９１７ 年德国空中优势期「血腥四月」期间最杰出的战斗机。D.III 由 Robert Thelen 与 Dipl-Ing Schubert 设计,采用直列六缸 １６０ 马力梅赛德斯 D.III 发动机,最高速度 １６５ 公里/小时（１０３ 英里/小时）。后期生产型换装升级的 １７０ 马力梅赛德斯发动机。武器为两挺 LMG ０８/１５ 机枪,口径 ７.９２ 毫米（０.３１ 英寸）,经协调器通过螺旋桨同步射击。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: one, pilot
-^Length: 7.33 m (24 ft 0 in); Wingspan: 9.00 m (29 ft 6 in); Height: 2.90 m (9 ft 6 in)
-^Empty: 695 kg (1,532 lb); Loaded: 886 kg (1,949 lb)
-^Maximum takeoff: 955 kg (2,105 lb)
-^Powerplant: 1x Mercedes D.III, (160 hp); Maximum speed: 165 km/h (103 mph)
-^Range: 300 km (480 miles)
-^Service ceiling: 5,500 m (18,044 ft)
-^Rate of climb: 270 m/min (886 ft/min) (3.75 minutes to 1000m/3,280ft)
-^Armament: 2 x 7.92 mm LMG 08/15 machine guns
+^乘员:一人,飞行员
+^长度:７.３３ 米（２４ 英尺 ０ 英寸）;翼展:９.００ 米（２９ 英尺 ６ 英寸）;高度:２.９０ 米（９ 英尺 ６ 英寸）
+^空重:６９５ 公斤（１,５３２ 磅）;载重:８８６ 公斤（１,９４９ 磅）
+^最大起飞重量:９５５ 公斤（２,１０５ 磅）
+^动力装置:１ 台梅赛德斯 D.III（１６０ 马力）;最大速度:１６５ 公里/小时（１０３ 英里/小时）
+^航程:３００ 公里（４８０ 英里）
+^升限:５,５００ 米（１８,０４４ 英尺）
+^爬升率:２７０ 米/分钟（８８６ 英尺/分钟）（３.７５ 分钟达 １０００ 米/３,２８０ 英尺）
+^武器:２ 挺 ７.９２ 毫米 LMG ０８/１５ 机枪
 
 
 #PRTO_D５
@@ -16563,54 +16563,54 @@ The Farman F.１４０ Super Goliath is France's second generation heavy bomber, an
 ^
 ^{Total Hit Points @ Regular:} ６ (More...)
 
-#DESC_PRTO_D5
-^The Albatros Company received an order in April 1917 from the Idflieg (Inspektion der Fliegertruppen) for an improved version of the D.III. The resulting D.V featured a new fuselage with an elliptical cross-section. The flat fuselage sides of the D.III were eliminated. The D.V also used the enlarged rudder of the OAW (Ostdeutsche Albatros Werke) D.III. The gap between the wings was narrowed slightly and the lower wings attached to the fuselage without a fairing. The wings themselves were similar to those of the standard D.III, except for a revised linkage of the aileron cables. The D.V entered service in May 1917 and, like the preceding D.III, immediately began experiencing structural failures of the lower wing. Furthermore, the D.V offered very little improvement in performance. This caused some dismay among frontline pilots. Manfred von Richthofen denounced the D.V as "obsolete" and "ridiculously inferior" to Allied scouts such as the Camel and S.E.5a. Nevertheless, 400 D.Vs were ordered in May and 300 more in July. In October 1917, production switched to the D.Va, which reverted to the D.III's aileron cable linkage, perhaps because a more positive control response was achieved. Unfortunately, German aircraft designers were never able to completely solve the Albatross wing problems. Germany produced 1,612 D.Va aircraft. It was the last Albatros fighter to see operational service during World War I. Peak service was in May 1918 with 928 D.Va and 131 D.V aircraft were in use.
+#DESC_PRTO_D５
+^信天翁公司于 １９１７ 年 ４ 月收到航空兵监察部（Idflieg,即 Inspektion der Fliegertruppen）关于改进 D.III 的订单。由此诞生的 D.V 采用了椭圆形截面的新机身,去除了 D.III 的平直机身侧面。D.V 还采用了东德意志信天翁工厂（OAW）D.III 的加大方向舵。机翼间距略有收窄,下翼直接与机身相连而无整流罩。机翼本身与标准 D.III 类似,仅副翼钢索联动机构进行了修改。D.V 于 １９１７ 年 ５ 月服役,与之前的 D.III 一样,立即开始出现下翼的结构故障。此外,D.V 的性能提升微乎其微,令前线飞行员颇为失望。曼弗雷德·冯·里希特霍芬抨击 D.V「过时」且「荒唐地劣于」骆驼式与 S.E.５a 等协约国侦察机。尽管如此,５ 月仍订购 ４００ 架 D.V,７ 月再订 ３００ 架。１９１７ 年 １０ 月,生产转至 D.Va,恢复 D.III 的副翼钢索联动机构——可能因为这种联动能获得更灵敏的操纵响应。不幸的是,德国飞机设计师始终未能彻底解决信天翁系列飞机的机翼问题。德国共计生产 １,６１２ 架 D.Va。它是最后一款在第一次世界大战中投入作战的信天翁战斗机。服役峰值出现在 １９１８ 年 ５ 月,共有 ９２８ 架 D.Va 与 １３１ 架 D.V 在役。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: one
-^Length: 24 ft 0.6 in (7.33 m)
-^Wingspan: 29 ft 8 in (9.04 m)
-^Height: 8 ft 10.5 in (2.70m)
-^Empty: 1,515 lb (687 kg)
-^Loaded: 2,066 lb (937 kg)
-^Maximum takeoff: lb ( kg)
-^Powerplant: 1x180 Hp Mercedes D.IIIa six cylinder watercooled inline engine
-^Maximum speed: 115 mph (185 km/h)
-^Endurance: 2.0 hours
-^Service ceiling: 9,840 ft (3000 m)
-^Time to climb: 4.35 min to 3,280 ft
-^Armament: 2x forward-firing 7.92 mm (0,31in) LMG 08/15 machine gun
+^乘员:一人
+^长度:２４ 英尺 ０.６ 英寸（７.３３ 米）
+^翼展:２９ 英尺 ８ 英寸（９.０４ 米）
+^高度:８ 英尺 １０.５ 英寸（２.７０ 米）
+^空重:１,５１５ 磅（６８７ 公斤）
+^载重:２,０６６ 磅（９３７ 公斤）
+^最大起飞重量:磅（公斤）
+^动力装置:１ 台 １８０ 马力梅赛德斯 D.IIIa 直列六缸水冷发动机
+^最大速度:１１５ 英里/小时（１８５ 公里/小时）
+^续航:２.０ 小时
+^升限:９,８４０ 英尺（３０００ 米）
+^爬升时间:４.３５ 分钟达 ３,２８０ 英尺
+^武器:２ 挺前射 ７.９２ 毫米（０.３１ 英寸）LMG ０８/１５ 机枪
 
 
 #PRTO_D７
-^The Fokker D.VII is Germany's sixth (and final pre-modern) generation of fighter aircraft. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Arado SD １ fighter=PRTO_Arado>. The Boer Republics, Scandinavia, Ottomans, and Austria-Hungary build an export version of this aircraft (check upgrade line for upgrade specifics).
+^福克 D.VII 是德国的第六代（也是最后的前现代）战斗机。可$LINK<升级=GCON_Upgrade>为$LINK<阿拉多 SD １ 战斗机=PRTO_Arado>。布尔共和国、斯堪的纳维亚、奥斯曼与奥匈帝国可建造本机的出口版本（具体升级请见升级链）。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+{奖励:} $LINK<侦察与空战/对地扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_German> to learn more about the generational evolution of the Luftstreitkr盲fte in AoI. 
+^点击$LINK<此处=GCON_Air_German>了解帝国时代(AoI)中德国空军力量的世代演进。
 ^
-^{Total Hit Points @ Regular:} ６ (More...)
+{常规生命值总计:} ６ (More...)
 
-#DESC_PRTO_D7
-^The D.VII was a late World War I fighter aircraft designed by Reinhold Platz at the Fokker company. When introduced
-into combat in 1918 it quickly proved to be superior to existing Allied fighters, leading to a second Fokker Scourge.
-So infamous was the airplane, that it was the only weapon specifically demanded by name by the Allies in the armistice
-agreements at the end of the war.
+#DESC_PRTO_D７
+^D.VII 是第一次世界大战后期由福克公司的 Reinhold Platz 设计的战斗机。１９１８ 年首次投入战斗后,
+迅速证明其优于当时盟军的战斗机,引发了第二次福克灾难。
+该机声名狼藉,以至于它是停战协定中唯一被协约国点名索取的战
+争结束时的武器。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: one, pilot
-^Length: 22 ft 9 in 6.93 m
-^Wingspan: 29 ft 3 in 8.93 m
-^Height: 9 ft 2 in 2.80 m
-^Empty: 1,540 lb 698 kg
-^Maximum take-off: 1,936 lb 878 kg
-^Engines: 1x BMW IIIa
-^Power: 185 hp 134 kW
-^Maximum speed: 116 mph 186 km/h
-^Service ceiling: 19,600 ft 5,970 m
-^Armament: Guns 2x 7.92 mm (0,31in) Spandau machine guns
+^乘员:一人,飞行员
+^长度:２２ 英尺 ９ 英寸（６.９３ 米）
+^翼展:２９ 英尺 ３ 英寸（８.９３ 米）
+^高度:９ 英尺 ２ 英寸（２.８０ 米）
+^空重:１,５４０ 磅（６９８ 公斤）
+^最大起飞重量:１,９３６ 磅（８７８ 公斤）
+^发动机:１ 台 BMW IIIa
+^功率:１８５ 马力（１３４ 千瓦）
+^最大速度:１１６ 英里/小时（１８６ 公里/小时）
+^升限:１９,６００ 英尺（５,９７０ 米）
+^武器:２ 挺 ７.９２ 毫米（.３１ 英寸）Spandau 机枪
 
 
 #PRTO_Arado
@@ -16623,24 +16623,24 @@ agreements at the end of the war.
 ^{Total Hit Points @ Regular:} ６ (More...)
 
 #DESC_PRTO_Arado
-^The Arado SD I was a fighter biplane developed in Germany in the １９２０s. It was intended to equip the clandestine air force that Germany was assembling at Lipetsk. The layout owed something to designer Walter Rethel's time with Fokker. Of conventional configuration, the SD I featured a welded steel tube frame, metal-covered ahead of the cockpit, and fabric-covered aft. The wooden sesquiplane wings were braced with N-type interplane struts without any wires - typical Fokker.
+^阿拉多 SD I 是 １９２０ 年代在德国研制的双翼战斗机。该机旨在装备德国当时在利佩茨克秘密组建的空军。其布局借鉴了设计师 Walter Rethel 在福克公司工作时的经验。SD I 沿用常规布局,采用焊接钢管骨架,座舱前方覆盖金属蒙皮,后部覆盖织物蒙皮。木制半双翼机翼以 N 形翼间支柱支撑,无任何张线——典型的福克风格。
 ^
-^In flight, performance and handling proved disappointing at anything but very low speeds. Questions also arose as to the structural soundness of the design, and development was terminated very soon thereafter.
+^试飞中,除极低速度外,该机的性能与操控均令人失望。同时,其结构完整性也受到质疑,研制工作随即终止。
 ^
-^{General characteristics}:
+{总体特性}:
 ^
-^Crew: one, pilot
-^Length: ６.７５ m (２２ ft ２ in)
-^Wingspan: ８.４０ m (２７ ft ７ in)
-^Height: ２.９０ m (９ ft ６ in)
-^Wing area: １６.８ m虏 (１８１ ft虏)
-^Empty weight: ８５０ kg (１,８７０ lb)
-^Gross weight: １,２３０ kg (２,７１０ lb)
-^Powerplant: １ 脳 Bristol Jupiter, ３１７ kW (４２５ hp)
-^Maximum speed: ２７５ km/h (１７１ mph)
-^Service ceiling: ８,０００ m (２６,２００ ft)
-^Rate of climb: １０.４ m/s (２,０５０ ft/min)
-^Armament: ２ 脳 fixed, forward-firing ７.９２ mm (.３１２ in) machine guns
+^乘员:一人,飞行员
+^长度:６.７５ 米（２２ 英尺 ２ 英寸）
+^翼展:８.４０ 米（２７ 英尺 ７ 英寸）
+^高度:２.９０ 米（９ 英尺 ６ 英寸）
+^翼面积:１６.８ 平方米（１８１ 平方英尺）
+^空重:８５０ 公斤（１,８７０ 磅）
+^总重:１,２３０ 公斤（２,７１０ 磅）
+^动力装置:１ 台 Bristol Jupiter,３１７ 千瓦（４２５ 马力）
+^最大速度:２７５ 公里/小时（１７１ 英里/小时）
+^升限:８,０００ 米（２６,２００ 英尺）
+^爬升率:１０.４ 米/秒（２,０５０ 英尺/分钟）
+^武器:２ 挺固定前射 ７.９２ 毫米（.３１２ 英寸）机枪
 
 
 #PRTO_Gotha４
@@ -16670,63 +16670,63 @@ agreements at the end of the war.
 
 
 #PRTO_Gotha５
-^The Gotha G.V is Germany's second generation bomber, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Zeppelin Staaken.R VI Bomber=PRTO_Staaken>. The export version of this bomber can be built by the $LINK<Boer Republics=GCON_Air_Boer>, $LINK<Scandinavia=GCON_Air_Scandinavian>, $LINK<Ottomans=GCON_Air_Ottoman>, and $LINK<Austira-Hungary=GCON_Air_Austrian> (See upgrade line for upgrade path).
+^戈塔 G.V 是德国的第二代轰炸机,可$LINK<升级=GCON_Upgrade>为$LINK<齐柏林 施塔肯 R VI 轰炸机=PRTO_Staaken>。本轰炸机的出口版本可由$LINK<布尔共和国=GCON_Air_Boer>、$LINK<斯堪的纳维亚=GCON_Air_Scandinavian>、$LINK<奥斯曼=GCON_Air_Ottoman>与$LINK<奥匈帝国=GCON_Air_Austrian>建造（升级路线请见升级链）。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+{奖励:} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_German> to learn more about the generational evolution of the Luftstreitkr盲fte in AoI. 
+^点击$LINK<此处=GCON_Air_German>了解帝国时代(AoI)中德国空军力量的世代演进。
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规生命值总计:} ４ (More...)
 
 #DESC_PRTO_Gotha５
-^The Gotha G series of bombers were the main German twin-engine bombers of World War I. Built by Gothaer Waggonfabrik, the first unsuccessful variant was the G.I. It had an unusual shape, with the fuselage upon the upper wing of the biplane, and only a small number were built. The next Gotha planes were completely different from G.I, and were similar to each other, the main difference being in the engines used. 
+^戈塔 G 系列轰炸机是第一次世界大战中德国的主要双发轰炸机。由哥达车辆制造厂（Gothaer Waggonfabrik）生产,首型未成功的 G.I 外形奇特——机身置于双翼机的上翼之上,产量极少。后续的戈塔飞机与 G.I 完全不同,且彼此相似,主要差异在于所使用的发动机。
 ^
-^{General characteristics}:
+{总体特性}:
 ^
-^Crew: ３ 
-^Length: １２.４２ m (４０ ft ８ in) 
-^Wingspan: ２３.７０ m (７７ ft ９ in) 
-^Height: ４.５ m (１４ ft) 
-^Wing area: ８９.５ m虏 (９６３.６ ft虏) 
-^Empty weight: ２,７３９ kg (６,０３９ lb) 
-^Max takeoff weight: ３,９６７ kg (８,７４５ lb) 
-^Powerplant: ２脳 Mercedes D.IVa inline engine, ２６０ hp (１９１ kW) each 
-^Maximum speed: １４０ km/h (８７ mph) 
-^Range: ８４０ km (５２２ miles) 
-^Service ceiling: ６,５００ m (２１,３２５ ft) 
-^Armament: ２ or ３ 脳 ７.９２ mm (.３１２ in) Parabellum MG１４ machine guns
+^乘员:３ 人 
+^长度:１２.４２ 米（４０ 英尺 ８ 英寸） 
+^翼展:２３.７０ 米（７７ 英尺 ９ 英寸） 
+^高度:４.５ 米（１４ 英尺） 
+^翼面积:８９.５ 平方米（９６３.６ 平方英尺） 
+^空重:２,７３９ 公斤（６,０３９ 磅） 
+^最大起飞重量:３,９６７ 公斤（８,７４５ 磅） 
+^动力装置:２ 台梅赛德斯 D.IVa 直列发动机,每台 ２６０ 马力（１９１ 千瓦） 
+^最大速度:１４０ 公里/小时（８７ 英里/小时） 
+^航程:８４０ 公里（５２２ 英里） 
+^升限:６,５００ 米（２１,３２５ 英尺） 
+^武器:２ 或 ３ 挺 ７.９２ 毫米（.３１２ 英寸）Parabellum MG１４ 机枪
 
 
 
 #PRTO_Staaken
-^The Zeppelin Staaken R VI Bomber is Germany's heavy long-range bomber aircraft, and it $LINK<upgrades=GCON_Upgrade> to the Zeppelin Staaken R VII Bomber (see below). The export version of this bomber can be built by The Boer Republics, Scandinavia, Ottomans, and Austria-Hungary, but they do not upgrade to the R.VII version.
+^齐柏林 施塔肯 R VI 轰炸机是德国的重型远程轰炸机,可$LINK<升级=GCON_Upgrade>为齐柏林 施塔肯 R VII 轰炸机（见下文）。本轰炸机的出口版本可由布尔共和国、斯堪的纳维亚、奥斯曼与奥匈帝国建造,但其不可升级至 R.VII 版本。
 ^
-^The R VII model is an improvement over the VI.
+^R VII 是相对 VI 的升级。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+{奖励:} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_German> to learn more about the generational evolution of the Luftstreitkr盲fte in AoI. 
+^点击$LINK<此处=GCON_Air_German>了解帝国时代(AoI)中德国空军力量的世代演进。
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规生命值总计:} ４ (More...)
 
 #DESC_PRTO_Staaken
-^The Staaken R VII is the improved version of this bomber, and it is only buildable by Germany. It doesn't upgrade, and has slightly increased range and bombardment strength over the VI bomber.The Zeppelin-Staaken R.VI was a four-engined German biplane strategic bomber of World War I, and the only so-called Riesenflugzeug ("giant aircraft") design built in any quantity. The R.VI was the most numerous of the R-bombers built by Germany, and also one of the first closed-cockpit military aircraft. The bomber was reputedly the largest wooden aircraft ever built until the advent of the Hughes H-４ Hercules built by Howard Hughes, its wingspan of １３８ feet ５.５ inches (４２.２ m) nearly equaling that of the World War II B-２９ Superfortress.
+^施塔肯 R VII 是该轰炸机的改进版本,仅德国可建造,不可升级,与 VI 相比航程与轰炸威力略有提升。齐柏林-施塔肯 R.VI 是第一次世界大战中德国的四发双翼战略轰炸机,也是唯一一款以可观数量建造的所谓「巨人飞机」（Riesenflugzeug,德语「巨型飞机」）。R.VI 是德国建造数量最多的 R 系列轰炸机之一,也是最早采用封闭式座舱的军用飞机之一。据称,该机在霍华德·休斯所造休斯 H-４「大力神」问世前是世界上最大的木制飞机,其翼展 １３８ 英尺 ５.５ 英寸（４２.２ 米）几乎与二战时期的 B-２９「超级空中堡垒」相当。
 ^
-^{General characteristics}:
+{总体特性}:
 ^
-^Crew: Seven (commander, pilot, copilot, radio operator, and fuel attendant in the cockpit, one mechanic in each engine nacelle)
-^Length: ７６ ft １ in (２２.１ m)
-^Wingspan: １３８ ft ５.５ in (４２.２ m)
-^Height: ２０ ft ８ in (６.３ m)
-^Wing area: ３５７３.６ ft虏 (３３２ m虏)
-^Empty weight: １７,４６３ lb (７,９２１ kg)
-^Loaded weight: ２６,１２０ lb (１１,８４８ kg)
-^Powerplant: ４ (２ pusher and ２ tractor)脳 Mercedes D.IVa or Maybach Mb.IVa, ２６０ hp [３] (１９０ kW) each.
-^Maximum speed: ８３.９ mph (１３５ km/h)
-^Range: ５００ mi (８００ km)
-^Service ceiling: １４,１７３ ft (４,３２０ m)
-^Rate of climb: ３５０ ft/min (１０１ m/min)
-^Armament: Guns: Up to ５ machine guns of varying types. Bombs: ４,４０９ lbs (２,０００ kg) of bombs
+^乘员:７ 人（座舱内含指挥官、飞行员、副驾驶员、无线电员与加油员,各发动机舱另有 １ 名机械师）
+^长度:７６ 英尺 １ 英寸（２２.１ 米）
+^翼展:１３８ 英尺 ５.５ 英寸（４２.２ 米）
+^高度:２０ 英尺 ８ 英寸（６.３ 米）
+^翼面积:３５７３.６ 平方英尺（３３２ 平方米）
+^空重:１７,４６３ 磅（７,９２１ 公斤）
+^载重:２６,１２０ 磅（１１,８４８ 公斤）
+^动力装置:４ 台（２ 台推进式 + ２ 台拉进式）梅赛德斯 D.IVa 或 Maybach Mb.IVa,每台 ２６０ 马力 [３]（１９０ 千瓦）
+^最大速度:８３.９ 英里/小时（１３５ 公里/小时）
+^航程:５００ 英里（８００ 公里）
+^升限:１４,１７３ 英尺（４,３２０ 米）
+^爬升率:３５０ 英尺/分钟（１０１ 米/分钟）
+^武器:枪械——最多 ５ 挺各型机枪;炸弹——４,４０９ 磅（２,０００ 公斤）
 
 
 #PRTO_J１
@@ -16739,876 +16739,876 @@ agreements at the end of the war.
 ^{Total Hit Points @ Regular:} ４ (More...)
 
 #DESC_PRTO_J１
-The AEG J.I was a biplane ground attack aircraft of １９１６, a development of the AEG C.IV reconnaissance aircraft. It featured armour protection for the pilot and for the more powerful engine that was fitted to the heavier aircraft.
+AEG J.I 是 １９１６ 年的双翼地面攻击机,由 AEG C.IV 侦察机发展而来。它为飞行员和更强劲的发动机提供装甲防护,以适应这架更重的飞机。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: two
-^Length: ７.２０ m (２３ ft ７ in)
-^Wingspan: １３.４６ m (４４ ft ２ in)
-^Height: ３.３５ m (１１ ft)
-^Wing area: ３３.２ m虏 (３５７ ft虏)
-^Empty: １,４５５ kg (３,２０１ lb)
-^Loaded: kg ( lb)
-^Maximum takeoff: １,７４０ kg (３,８２８ lb)
-^Powerplant: １x Benz Bz.IV, １４９ kW (２００ hp)
-^Maximum speed: １５０ km/h (９４ mph)
-^Range: ３７５ km (２３４ miles)
-^Service ceiling: ４,５００ m (１４,７６０ ft)
-^Rate of climb: １６８ m/min (５５１ ft/min)
-^Armament:
-^*２x ７.９２ mm LMG ０８/１５ machine guns
-^*１x ７.９２ mm Parabellum machine gun
+^乘员：两人
+^长度：７.２０ 米（２３ 英尺 ７ 英寸）
+^翼展：１３.４６ 米（４４ 英尺 ２ 英寸）
+^高度：３.３５ 米（１１ 英尺）
+^翼面积：３３.２ 平方米（３５７ 平方英尺）
+^空重：１,４５５ 公斤（３,２０１ 磅）
+^载重：公斤（磅）
+^最大起飞重量：１,７４０ 公斤（３,８２８ 磅）
+^动力装置：１ 台 Benz Bz.IV,１４９ 千瓦（２００ 马力）
+^最大速度：１５０ 公里/小时（９４ 英里/小时）
+^航程：３７５ 公里（２３４ 英里）
+^升限：４,５００ 米（１４,７６０ 英尺）
+^爬升率：１６８ 米/分钟（５５１ 英尺/分钟）
+^武器：
+^*２ 挺 ７.９２ 毫米 LMG ０８/１５ 机枪
+^*１ 挺 ７.９２ 毫米 Parabellum 机枪
 
 
 #PRTO_J２
-^The AEG J.II is Germany's second (and final) generation of $LINK<Ground-Attack fighters=GCON_Ground_Attack>. It doesn't upgrade.
+^AEG J.II 是德国第二代（也是最后一代） $LINK<对地攻击机=GCON_Ground_Attack>。无法升级。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_German> to learn more about the generational evolution of the Luftstreitkr盲fte in AoI. 
+^点击 $LINK<此处=GCON_Air_German> 了解帝国时代(AoI)中帝国飞行队的代际演进。 
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+^{常规总生命值：} ４ （更多...）
 
-#DESC_PRTO_J2
-^The AEG J.II was a biplane ground attack aircraft of 1918, a further development of the $LINK<AEG J.I=PRTO_J1> with
-improved control surfaces. After the war, several J.II's served the first sustained daily passenger aeroplane service in the world, between Berlin and Weimar. This route began on 5 February 1919. Early commercial J.II's retained open cockpits, but modified versions with enclosed cabins for the two passengers quickly replaced them.
+#DESC_PRTO_J２
+^AEG J.II 是 １９１８ 年的双翼地面攻击机,是 $LINK<AEG J.I=PRTO_J１> 的进一步发展型号,改
+进了操控面。战后,数架 J.II 投入了世界上首条定期民航客机航线——往返于柏林与魏玛之间——的运营。该航线于 １９１９ 年 ２ 月 ５ 日开通。早期商用型 J.II 仍保留开放式座舱,但改进型加装了可容纳两名乘客的封闭式客舱,迅速取代了前者。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^CREW: 2 
-^ENGINE: 1 x Bz IV, 147kW 
-^WEIGHTS: Take-off weight 1808 kg/3986 lb 
-^Empty weight: 1398 kg 3082 lb 
-^DIMENSIONS: Wingspan 14.1 m 46 ft 3 in 
-^Length: 8.8 m 28 ft 10 in 
-^Height: 3.3 m 10 ft 10 in 
-^Wing area: 42.8 m2 460.69 sq ft 
-^Max. speed: 140 km/h 87 mph 
-^Cruise speed: 110 km/h 68 mph 
-^Ceiling: 4500 m 14750 ft 
-^Range: w/max.fuel 350 km 217 miles
-^Range: w/max.payload 275 km 171 miles 
-^ARMAMENT: 3 x 7.9mm machine-guns
+^乘员：２ 
+^动力装置：１ 台 Bz IV,１４７ 千瓦 
+^重量：起飞重量 １８０８ 公斤/３９８６ 磅 
+^空重：１３９８ 公斤（３０８２ 磅） 
+^尺寸：翼展 １４.１ 米（４６ 英尺 ３ 英寸） 
+^长度：８.８ 米（２８ 英尺 １０ 英寸） 
+^高度：３.３ 米（１０ 英尺 １０ 英寸） 
+^翼面积：４２.８ 平方米（４６０.６９ 平方英尺） 
+^最大速度：１４０ 公里/小时（８７ 英里/小时） 
+^巡航速度：１１０ 公里/小时（６８ 英里/小时） 
+^升限：４５００ 米（１４７５０ 英尺） 
+^航程：最大燃油 ３５０ 公里（２１７ 英里）
+^航程：最大载重 ２７５ 公里（１７１ 英里） 
+^武器：３ 挺 ７.９ 毫米机枪
 
 
 #PRTO_Zeppelin_Germany
-^This is Germany's version of the $LINK<Advanced Airship=PRTO_Zeppelin>. It cannot be upgraded.
+^这是德国版的 $LINK<先进飞艇=PRTO_Zeppelin>。无法升级。
 ^
-^{Bonuses:} $LINK<Scouting and bombing missions=GCON_Air_Missions>;
+^{加成：} $LINK<侦察与轰炸任务=GCON_Air_Missions>;
 ^
-^Click $LINK<here=GCON_Air_German> to learn more about the generational evolution of the Luftstreitkr盲fte in AoI. 
+^点击 $LINK<此处=GCON_Air_German> 了解帝国时代(AoI)中帝国飞行队的代际演进。 
 ^
-^{Total Hit Points @ Regular:} ４
+^{常规总生命值：} ４
 
 #DESC_PRTO_Zeppelin_Germany
-^The Zeppelin companies based in Friedrichshafen, Germany, numbered their aircraft LZ1/2/..., with LZ standing for
-"Luftschiff [airship] Zeppelin". Additionally, crafts used for civilian purposes usually got a name, while military
-airships, on the other hand, were given "tactical numbering". The German Army called its first Zeppelins Z
-I/II/.../XI/XII. During World War I they switched to using the LZ numbers, later adding 30 to obscure the total
-production.
+^总部位于德国腓特烈港的齐柏林公司将其飞机编号为 LZ１/２/……,其中 LZ 代表
+"Luftschiff [airship] Zeppelin"（齐柏林飞艇）。此外,用于民用目的的飞行器通常会获得一个名称,而军用
+飞艇则被赋予「战术编号」。德国陆军将其首批齐柏林飞艇命名为 Z
+I/II/.../XI/XII。第一次世界大战期间,他们改用 LZ 编号,后来加上 ３０ 以混淆总产量。
 
 
 
 
-; ________________________________________ GERMAN NAVAL AIR UNITS _____________________________________
+; ________________________________________ 德国海军航空兵部队 _____________________________________
 
 
 
-#PRTO_Junkers_D1
-^This is a German $LINK<naval fighter=GCON_NavAv>, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Heinkel HD-23 naval fighter=PRTO_HD_23>.
+
+#PRTO_Junkers_D１
+^这是一款德国 $LINK<海军战斗机=GCON_NavAv>,可$LINK<升级=GCON_Upgrade>为 $LINK<亨克尔 HD-２３ 海军战斗机=PRTO_HD_２３>。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_German> to learn more about the generational evolution of the Kaiserliche Marine Aviation units in AoI. (More...) 
+^点击 $LINK<此处=GCON_Naval_Aviation_German> 了解帝国时代(AoI)中帝国海军航空兵部队的代际演进。 （更多...） 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值：} ２ （更多...）
 
 #DESC_PRTO_Junkers_D１
-^The Junkers D.I (factory designation J-９) was a fighter aircraft produced in Germany late in World War I, significant
-for becoming the first all-metal fighter to enter service. The prototype, a private venture by Junkers, designated the
-J-７, first flew on １７ September １９１７.Demonstrated to the Idflieg early the following year, it proved impressive
-enough to result in an order for three additional aircraft for trials. However, the changes made by Junkers were
-significant enough for the firm to redesignate the next example the J-９, which was supplied to the Idflieg instead of
-the three J-７s ordered.
+^容克斯 D.I（厂方编号 J-９）是德国于一战后期生产的战斗机,其重要意义在于它成为首款投入
+服役的全金属战斗机。其原型机——容克斯自筹资金开发的 J-７——于 １９１７ 年 ９ 月 １７ 日首飞。
+次年初,该机向航空局(Idflieg)展示,因其出色表现而获得追加 ３ 架试验机的订单。然而容克斯所作
+的改动幅度之大,促使公司将下一架样机重新命名为 J-９,提供给航空局以替代原来订购的 ３
+架 J-７。
 ^
-^During tests, the J-９ was felt to lack the maneuverability necessary for a front-line fighter, but was judged fit for a naval fighter, and a batch of １２ was ordered. These were to have been supplied to a naval unit by September １９１８, but instead equipped the same unit redeployed to the Eastern Front after the Armistice.
+^在测试中,人们认为 J-９ 缺乏作为前线战斗机所需的机动性,但判定其适于作为海军战斗机使用,因此订购了一批 １２ 架。这些飞机原计划于 １９１８ 年 ９ 月交付给一支海军部队,但停战之后,该部队被重新部署至东线,机上装备也随之转去。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: One pilot
-^Length: ７.２５ m (２３ ft ９.４ in)
-^Wingspan: ９.００ m (２９ ft ６.３ in)
-^Height: ２.６０ m (８ ft ６ in)
-^Empty weight: ６５４ kg (１,４３８ lb)
-^Gross weight: ８３４ kg (１,８３４ lb)
-^Powerplant: １ 脳 BMW IIIa water cooled ６ cylinder inline, １３８ kW (１８５ hp)
-^Maximum speed: ２２５ km/h (１４０ mph)
-^Endurance: １.５[２] hours
-^Service ceiling: ６,０００ m (１９,７００ ft)
-^Rate of climb: ３.５ m/s (６８３ ft/min)
-^Armament: ２ 脳 fixed, forward-firing machine guns on the upper forward fuselage firing through the propeller.
+^乘员：一,飞行员
+^长度：７.２５ 米（２３ 英尺 ９.４ 英寸）
+^翼展：９.００ 米（２９ 英尺 ６.３ 英寸）
+^高度：２.６０ 米（８ 英尺 ６ 英寸）
+^空重：６５４ 公斤（１,４３８ 磅）
+^总重：８３４ 公斤（１,８３４ 磅）
+^动力装置：１ × BMW IIIa 水冷 ６ 缸直列发动机,１３８ 千瓦（１８５ 马力）
+^最大速度：２２５ 公里/小时（１４０ 英里/小时）
+^续航时间：１.５[２] 小时
+^升限：６,０００ 米（１９,７００ 英尺）
+^爬升率：３.５ 米/秒（６８３ 英尺/分钟）
+^武器：２ 挺前射固定机枪,装于上前机身,射击弹道穿过螺旋桨。
 
 
 
-#PRTO_HD_23
-^The Heinkel HD-23 is a German $LINK<naval fighter=GCON_NavAv>, and cannot be upgraded.
+
+#PRTO_HD_２３
+^亨克尔 HD-２３ 是一款德国 $LINK<海军战斗机=GCON_NavAv>,无法升级。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_German> to learn more about the generational evolution of the Kaiserliche Marine Aviation units in AoI. (More...) 
+^点击 $LINK<此处=GCON_Naval_Aviation_German> 了解帝国时代(AoI)中帝国海军航空兵部队的代际演进。 （更多...） 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值：} ２ （更多...）
 
 #DESC_PRTO_HD_２３
-^The Heinkel HD-２３ was a carrier-borne fighter biplane designed in Germany in the １９２０s for export to Japan. Two examples were delivered to Aichi as pattern aircraft in １９２７. Aichi added rudimentary flotation capability and built two further examples as the Type H Carrier Fighter, but full-scale production was not started.
+^亨克尔 HD-２３ 是 １９２０ 年代德国设计的舰载双翼战斗机,专为出口日本。１９２７ 年交付爱知飞机公司 ２ 架样机。爱知飞机为其加装了简易的漂浮装置,并以「十四试舰上战斗机」之名制造了 ２ 架,但未启动大规模量产。
 ^
-^{General characteristics}:
+{总体特性}:
 ^
-^Crew: One pilot
-^Length: ７.５５m (２４ ft ９ in).
-^Wingspan: １０.８０m (３５ ft ５ in).
-^Height: ３.７９m (１２ ft ５ in).
-^Wing area: ３６.０m (３８８ ft).
-^Empty weight: １,４７０ kg (３,２４０ lb).
-^Gross weight: ２,０７０ kg (４,５６０ lb).
-^Powerplant: １ 脳 BMW VI, ４５０ kW (６００ hp).
-^Maximum speed: ２５０ km/h (１６０ mph).
-^Service ceiling: ７,９００ m (２５,９００ ft).
+^乘员：一,飞行员
+^长度：７.５５ 米（２４ 英尺 ９ 英寸）
+^翼展：１０.８０ 米（３５ 英尺 ５ 英寸）
+^高度：３.７９ 米（１２ 英尺 ５ 英寸）
+^翼面积：３６.０ 平方米（３８８ 平方英尺）
+^空重：１,４７０ 公斤（３,２４０ 磅）
+^总重：２,０７０ 公斤（４,５６０ 磅）
+^动力装置：１ × BMW VI,４５０ 千瓦（６００ 马力）
+^最大速度：２５０ 公里/小时（１６０ 英里/小时）
+^升限：７,９００ 米（２５,９００ 英尺）
 
 
 
-#PRTO_W5
-^The Albatros W.5 $LINK<naval=GCON_NavAv> $LINK<torpedo-bomber=GCON_Torpedo_Bomber> was the first German torpedo bomber class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<AEG J.II torpedo bomber=PRTO_J2_T>.
+#PRTO_W５
+^信天翁 W.５ $LINK<海军=GCON_NavAv> $LINK<鱼雷轰炸机=GCON_Torpedo_Bomber> 是德国首款鱼雷轰炸机,可$LINK<升级=GCON_Upgrade>为 $LINK<AEG J.II 鱼雷轰炸机=PRTO_J２_T>。
 ^
-^{Bonuses:} $LINK<Torpedo attacks=GCON_Air_Missions> 
+^{加成：} $LINK<鱼雷攻击=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_German> to learn more about the generational evolution of the Kaiserliche Marine Aviation units in AoI. (More...) 
+^点击 $LINK<此处=GCON_Naval_Aviation_German> 了解帝国时代(AoI)中帝国海军航空兵部队的代际演进。 （更多...） 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值：} ２ （更多...）
 
 #DESC_PRTO_W５
-^This torpedo-bomber was a twin-engine biplane going back to １９１７, driven by a Benz Bz III engine. Four specimens were
-delivered in January １９１８ to the German Navy.
+^这款鱼雷轰炸机是一款双发双翼飞机,源于 １９１７ 年,采用 Benz Bz III 发动机。
+１９１８ 年 １ 月共有 ４ 架交付给德国海军。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: three
-^Length: １３.１０ m (４３ ft ０ in)
-^Wingspan: ２２.７ m (７４ ft ５ in)
-^Height: ４.２４ m (１３ ft １１ in)
-^Gross weight: ３,６６５ kg (８,０８０ lb)
-^Powerplant: ２ 脳 Benz Bz.II, ７５ kW (１００ hp) each
-^Maximum speed: １３５ km/h (８４ mph)
-^Range: ４９０ km (３００ miles)
-^Armament: Torpedo x １
+^乘员：三人
+^长度：１３.１０ 米（４３ 英尺 ０ 英寸）
+^翼展：２２.７ 米（７４ 英尺 ５ 英寸）
+^高度：４.２４ 米（１３ 英尺 １１ 英寸）
+^总重：３,６６５ 公斤（８,０８０ 磅）
+^动力装置：２ × Benz Bz.II,每台 ７５ 千瓦（１００ 马力）
+^最大速度：１３５ 公里/小时（８４ 英里/小时）
+^航程：４９０ 公里（３００ 英里）
+^武器：１ 枚鱼雷
 
 
 
-#PRTO_J2_T
-^The AEG J.II $LINK<naval=GCON_NavAv> $LINK<torpedo bomber=GCON_Torpedo_Bomber> is the successor to the $LINK<Albatros W.5 torpedo bomber=PRTO_W5>. It does not upgrade.
+#PRTO_J２_T
+^AEG J.II $LINK<海军=GCON_NavAv> $LINK<鱼雷轰炸机=GCON_Torpedo_Bomber> 是 $LINK<信天翁 W.５ 鱼雷轰炸机=PRTO_W５> 的后继机型。无法升级。
 ^
-^{Bonuses:} $LINK<Torpedo attacks=GCON_Air_Missions> 
+^{加成：} $LINK<鱼雷攻击=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_German> to learn more about the generational evolution of the Kaiserliche Marine Aviation units in AoI. (More...) 
+^点击 $LINK<此处=GCON_Naval_Aviation_German> 了解帝国时代(AoI)中帝国海军航空兵部队的代际演进。 （更多...） 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值：} ２ （更多...）
 
-#DESC_PRTO_J2_T
-^This German bomber is the naval version of the $LINK<AEG J.II ground-attack=PRTO_J2> fighter with increased bombardment strength.
+#DESC_PRTO_J２_T
+^这款德国轰炸机是 $LINK<AEG J.II 对地攻击=PRTO_J２> 战斗机的海军型号,增强了轰炸火力。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^CREW: 2 
-^ENGINE: 1 x Bz IV, 147kW 
-^WEIGHTS: Take-off weight 1808 kg/3986 lb 
-^Empty weight: 1398 kg 3082 lb 
-^DIMENSIONS: Wingspan 14.1 m 46 ft 3 in 
-^Length: 8.8 m 28 ft 10 in 
-^Height: 3.3 m 10 ft 10 in 
-^Wing area: 42.8 m2 460.69 sq ft 
-^Max. speed: 140 km/h 87 mph 
-^Cruise speed: 110 km/h 68 mph 
-^Ceiling: 4500 m 14750 ft 
-^Range: w/max.fuel 350 km 217 miles
-^Range: w/max.payload 275 km 171 miles 
-^ARMAMENT: 3 x 7.9mm machine-guns
-
-
-
-;   ____________________________________________ ITALIAN AIR UNITS _____________________________________________
+^乘员：２ 
+^动力装置：１ 台 Bz IV,１４７ 千瓦 
+^重量：起飞重量 １８０８ 公斤/３９８６ 磅 
+^空重：１３９８ 公斤（３０８２ 磅） 
+^尺寸：翼展 １４.１ 米（４６ 英尺 ３ 英寸） 
+^长度：８.８ 米（２８ 英尺 １０ 英寸） 
+^高度：３.３ 米（１０ 英尺 １０ 英寸） 
+^翼面积：４２.８ 平方米（４６０.６９ 平方英尺） 
+^最大速度：１４０ 公里/小时（８７ 英里/小时） 
+^巡航速度：１１０ 公里/小时（６８ 英里/小时） 
+^升限：４５００ 米（１４７５０ 英尺） 
+^航程：最大燃油 ３５０ 公里（２１７ 英里）
+^航程：最大载重 ２７５ 公里（１７１ 英里） 
+^武器：３ 挺 ７.９ 毫米机枪
 
 
 
-#PRTO_P2
-^The Piaggio P.2 fighter is Italy's first modern fighter, and it does not upgrade.
-^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
-^
-^Click $LINK<here=GCON_Air_Italian> to learn more about the generational evolution of the Regio Esercito in AoI. 
-^
-^{Total Hit Points @ Regular:} 5 (More...)
-
-#DESC_PRTO_P2
-^Genoese industrialist and politician Rinaldo Piaggio started aircraft manufacture at his Finale Ligure factory during World War I, building Caproni bombers, and F.B.A. and Macchi flying-boats under licence. The Piaggio P.2 was the first original design for the company by Giovanni Pegna. Constructed at the Sestri Ponente (Genoa) works in 1923, it was a cantilever low-wing monoplane single-seat fighter with a semi-mono-coque fuselage and fixed, divided landing gear. Twin radiators for the 224kW Hispano-Suiza engine were mounted on the fuselage sides just forward of the pilot's open cockpit, and armament comprised twin synchronised Vickers 7.62mm machine-guns.
-^
-^{General Characteristics}:
-^
-^ENGINE: 1 x Hispano-Suiza, 224kW  
-^Wingspan: 10.5 m 34 ft 5 in 
-^ARMAMENT: 2 x 7.62mm machine-guns
+;   ____________________________________________ 意大利航空兵部队 _____________________________________________
 
 
 
-#PRTO_Caproni1
-^The Caproni Ca.1 is Italy's first generation bomber aircraft, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Caproni Ca.3 bomber=PRTO_Caproni3>. It's role is to $LINK<bomb enemy targets=GCON_Air_Missions>.
+#PRTO_P２
+^比亚乔 P.２ 战斗机是意大利首款现代化战斗机,无法升级。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_Italian> to learn more about the generational evolution of the Regio Esercito in AoI. 
+^点击 $LINK<此处=GCON_Air_Italian> 了解帝国时代(AoI)中意大利皇家陆军的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More)
+^{常规总生命值：} ５ （更多...）
+
+#DESC_PRTO_P２
+^热那亚实业家、政治家里纳尔多·比亚乔于第一次世界大战期间在位于菲纳莱利古雷的工厂开始制造飞机,授权生产卡普罗尼轰炸机以及 F.B.A.和马基水上飞机。比亚乔 P.２ 是该公司由乔瓦尼·佩尼亚设计的首款原创机型。该机于 １９２３ 年在（热那亚）塞斯特里·波南泰工厂建造,是一款悬臂式下单翼单座战斗机,机身采用半硬壳结构,装有固定式分列起落架。两台散热器为 ２２４ 千瓦的伊斯帕诺-苏扎发动机散热,装于飞行员敞开式座舱前方两侧的机身上。武器为两挺协调式 ７.６２ 毫米维克斯机枪。
+^
+{总体特性}:
+^
+^动力装置：１ 台 Hispano-Suiza,２２４ 千瓦  
+^翼展：１０.５ 米（３４ 英尺 ５ 英寸） 
+^武器：２ 挺 ７.６２ 毫米机枪
+
+
+
+#PRTO_Caproni１
+^卡普罗尼 Ca.１ 是意大利第一代轰炸机,可$LINK<升级=GCON_Upgrade>为 $LINK<卡普罗尼 Ca.３ 轰炸机=PRTO_Caproni３>。其作用是$LINK<轰炸敌方目标=GCON_Air_Missions>。
+^
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
+^
+^点击 $LINK<此处=GCON_Air_Italian> 了解帝国时代(AoI)中意大利皇家陆军的代际演进。 
+^
+^{常规总生命值：} ４ （更多）
 
 #DESC_PRTO_Caproni１
-^The Caproni Ca.１ was an Italian heavy bomber of the World War I era. It was a three engine biplane of wooden construction, covered with fabric. It carried a crew of four.
+^卡普罗尼 Ca.１ 是第一次世界大战时期意大利的重型轰炸机。它是一款木质结构、外覆蒙皮的三发动机双翼飞机,可载 ４ 名机组成员。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: ４ 
-^Length: １１.０５ m (３６ ft ３ in) 
-^Wingspan: ２２.７４ m (７４ ft ７ in)
-^Height: ３.７０ m (１２ ft ２ in) 
-^Wing area: ９５.６ m虏 (１,０２９ ft虏) 
-^Empty weight: ３,３０２ kg (７,２６４ lb) 
-^Gross weight: ４,０００ kg (８,８００ lb) 
-^Powerplant: ３ 脳 Fiat A.１０, ７５ kW (１００ hp) each 
-^Maximum speed: １２０ km/h (７５ mph) 
-^Range: ５５０ km (３４４ miles) 
-^Service ceiling: ４,０００ m (１３,１２０ ft) 
-Armament: ２ 脳 ６.５ mm FIAT-Revelli machine guns 
-^Bombs mounted under the hull 
+^乘员：４ 
+^长度：１１.０５ 米（３６ 英尺 ３ 英寸） 
+^翼展：２２.７４ 米（７４ 英尺 ７ 英寸）
+^高度：３.７０ 米（１２ 英尺 ２ 英寸） 
+^翼面积：９５.６ 平方米（１,０２９ 平方英尺） 
+^空重：３,３０２ 公斤（７,２６４ 磅） 
+^总重：４,０００ 公斤（８,８００ 磅） 
+^动力装置：３ × Fiat A.１０,每台 ７５ 千瓦（１００ 马力） 
+^最大速度：１２０ 公里/小时（７５ 英里/小时） 
+^航程：５５０ 公里（３４４ 英里） 
+^升限：４,０００ 米（１３,１２０ 英尺） 
+武器：２ × ６.５ 毫米 FIAT-Revelli 机枪 
+^炸弹挂载于机身下方
 
 
-#PRTO_Caproni3
-^The Caproni Ca.3 is Italy's second generation bomber aircraft, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Caproni Ca.5 bomber=PRTO_Caproni5>.
+#PRTO_Caproni３
+^卡普罗尼 Ca.３ 是意大利第二代轰炸机,可$LINK<升级=GCON_Upgrade>为 $LINK<卡普罗尼 Ca.５ 轰炸机=PRTO_Caproni５>。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_Italian> to learn more about the generational evolution of the Regio Esercito in AoI. 
+^点击 $LINK<此处=GCON_Air_Italian> 了解帝国时代(AoI)中意大利皇家陆军的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More)
+^{常规总生命值：} ４ （更多）
 
 #DESC_PRTO_Caproni３
-^The Caproni Ca.３ was an Italian heavy bomber of the World War I and post-war era. It was the definitive version of
-the series of aircraft that began with the $LINK<Caproni Ca.１=PRTO_Caproni１> in １９１４. The Caproni Ca.３ was a three-engine biplane of a wooden construction, covered with fabric.  Crew: ４ in an open central nacelle (front gunner, two pilots and rear gunner-mechanic). The rear gunner manned upper machine guns, standing upon the central engine in a protective "cage", just before a propeller. Tricycle landing gear. It carried two machine guns and ８００ kg of bombs. By late in World War I, developments in aircraft technology made older bomber designs unable to penetrate targets defended by modern fighters. Caproni's response to this problem was to significantly upgrade the power on the existing Ca.３ design, with some versions of the Ca.５ eventually carrying engines with nearly five times the total power that the first $LINK<Caproni Ca.１=PRTO_Caproni１> had. The Caproni Ca.３ was used by the air forces of Italy, Great Britain, France, and the United States.
+^卡普罗尼 Ca.３ 是一战时期及战后年代意大利的重型轰炸机,是 １９１４ 年由 $LINK<卡普罗尼 Ca.１=PRTO_Caproni１> 开启的系列机型的定型版本。卡普罗尼 Ca.３ 是一款木质结构、外覆蒙皮的三发动机双翼飞机。乘员：４ 人,位于开放式中央短舱（前机枪手、两名飞行员、后机枪手/机械师）。后机枪手操控上部机枪,站立于中央发动机上方的防护「笼」内,紧靠螺旋桨前方。采用前三点式起落架。该机装有 ２ 挺机枪和 ８００ 公斤炸弹。到第一次世界大战后期,航空技术的进步使旧式轰炸机无法突破现代战斗机的防御。卡普罗尼对该问题的回应是大幅提升 Ca.３ 原有机型的动力,Ca.５ 的某些型号最终装备的发动机总功率是首款 $LINK<卡普罗尼 Ca.１=PRTO_Caproni１> 的近五倍。卡普罗尼 Ca.３ 曾装备意大利、英国、法国及美国空军。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: ４ (pilot, co-pilot, front gunner, and rear gunner/mechanic) 
-^Length: １１.０５ m (３６ ft ３ in) 
-^Wingspan: ２２.７４ m (７４ ft ７ in) 
-^Height: ３.７０ m (１２ ft ２ in) 
-^Wing area: ９５.６ m虏 (１,０２９ ft虏) 
-^Empty weight: ２,３００ kg (５,０６０ lb) 
-^Max takeoff weight: ３,８００ kg (８,３６０ lb) 
-^Powerplant: ３脳 Isotta-Fraschini V.４B, １１２ kW (１５０ hp) each 
-^Maximum speed: １３７ km/h (７２ kn, ８６ mph) 
-^Range: ５９９ km (４３０ nmi, ３７４ mi) 
-^Service ceiling: ４,８４４ m (２５,８９２ ft) 
-^Rate of climb: １２５ m/min (４１３ ft/min) 
-^Armament: ２ 脳 ６.５ mm or ７.７ mm FIAT-Revelli machine guns 
-^Bombs: ８００ kg (１,７６０ lb) of bombs
+^乘员：４（飞行员、副驾驶、前机枪手、后机枪手/机械师） 
+^长度：１１.０５ 米（３６ 英尺 ３ 英寸） 
+^翼展：２２.７４ 米（７４ 英尺 ７ 英寸） 
+^高度：３.７０ 米（１２ 英尺 ２ 英寸） 
+^翼面积：９５.６ 平方米（１,０２９ 平方英尺） 
+^空重：２,３００ 公斤（５,０６０ 磅） 
+^最大起飞重量：３,８００ 公斤（８,３６０ 磅） 
+^动力装置：３ × Isotta-Fraschini V.４B,每台 １１２ 千瓦（１５０ 马力） 
+^最大速度：１３７ 公里/小时（７２ 节,８６ 英里/小时） 
+^航程：５９９ 公里（４３０ 海里,３７４ 英里） 
+^升限：４,８４４ 米（２５,８９２ 英尺） 
+^爬升率：１２５ 米/分钟（４１３ 英尺/分钟） 
+^武器：２ × ６.５ 毫米或 ７.７ 毫米 FIAT-Revelli 机枪 
+^炸弹：８００ 公斤（１,７６０ 磅）炸弹
 
 
-#PRTO_Caproni5
-^The Caproni Ca.5 is Italy's final generation of pre-modern bomber aircraft, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Caproni Ca.46 bomber=PRTO_Caproni46>.
+
+#PRTO_Caproni５
+^卡普罗尼 Ca.５ 是意大利前现代轰炸机系列的最后一代,可$LINK<升级=GCON_Upgrade>为 $LINK<卡普罗尼 Ca.４６ 轰炸机=PRTO_Caproni４６>。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_Italian> to learn more about the generational evolution of the Regio Esercito in AoI. 
+^点击 $LINK<此处=GCON_Air_Italian> 了解帝国时代(AoI)中意大利皇家陆军的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
 #DESC_PRTO_Caproni５
-^The Caproni Ca.５ was an Italian heavy bomber of the World War I and post-war era. It was the final version of the series of aircraft that began with the $LINK<Caproni Ca.１=PRTO_Caproni１> in １９１４.
+^卡普罗尼 Ca.５ 是第一次世界大战及战后时代的一款意大利重型轰炸机。它是始于 １９１４ 年 $LINK<卡普罗尼 Ca.１=PRTO_Caproni１> 的一系列飞机的最终改型。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: ４ (pilot, co-pilot, front gunner, and rear gunner/mechanic) 
-^Length: １２.６０ m (４１ ft ４ in) 
-^Wingspan: ２３.４０ m (７６ ft ９ in)  
-^Wing area: １５０ m虏 (１,６１４ ft虏) 
-^Max takeoff weight: ４,６００ kg (１０,１２０ lb) 
-^Powerplant: ３脳 Fiat A.１２ ６ cylinder inline engines, １４９ kW (２００ hp) each 
-^Maximum speed: １６０ km/h (８７ kn, １００ mph) 
-^Armament: ２ 脳 ６.５ mm or ７.７ mm FIAT-Revelli machine guns 
-^Bombs: ５３３ kg (１,１７０ lb) of bombs 
+^乘员：４ 人（飞行员、副驾驶、前机枪手与后机枪手/机械师） 
+^长度：１２.６０ 米（４１ 英尺 ４ 英寸） 
+^翼展：２３.４０ 米（７６ 英尺 ９ 英寸）  
+^翼面积：１５０ 平方米（１,６１４ 平方英尺） 
+^最大起飞重量：４,６００ 公斤（１０,１２０ 磅） 
+^动力装置：３ 具菲亚特 A.１２ 六缸直列发动机,每具 １４９ 千瓦（２００ 马力） 
+^最大速度：１６０ 公里/小时（８７ 节,１００ 英里/小时） 
+^武器：２ 挺 ６.５ 毫米或 ７.７ 毫米 FIAT-Revelli 机枪 
+^炸弹：５３３ 公斤（１,１７０ 磅）炸弹 
 
 
 
-#PRTO_Caproni46
-^The Caproni Ca.46 is Italy's first modern bomber aircraft, and it may not be upgraded.
+#PRTO_Caproni４６
+^卡普罗尼 Ca.４６ 是意大利首款现代化轰炸机,无法升级。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_Italian> to learn more about the generational evolution of the Regio Esercito in AoI. 
+^点击 $LINK<此处=GCON_Air_Italian> 了解帝国时代(AoI)中意大利王国陆军（Regio Esercito）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
 #DESC_PRTO_Caproni４６
-^The Ca.４６, a variant of the Ca.５, was a three-engine biplane of a wooden construction, covered with fabric. The crew of four was placed in an open central nacelle (front gunner, two pilots and rear gunner-mechanic). The rear gunner manned upper machine guns, standing upon the central engine in a protective "cage", just before a propeller.
+^Ca.４６ 是 Ca.５ 的一种改型,是一款三引擎木质结构双翼飞机,外覆蒙皮。四名机组成员坐在一个开放式的中央短舱内（前机枪手、两名飞行员与后机枪手兼机械师）。后机枪手负责操作上部机枪,站在中央发动机上的一个保护性「笼」内,紧靠螺旋桨前方。
 ^
-^{General characteristics}:
+{总体特性}：
 ^
-^Crew: ４ (pilot, co-pilot, front gunner, and rear gunner/mechanic)
-^Length: １２.６０ m (４１ ft ４ in)
-^Wingspan: ２３.４０ m (７６ ft ９ in)
-^Wing area: １５０ m虏 (１,６１４ ft虏)
-^Max takeoff weight: ４,６００ kg (１０,１２０ lb)
-^Powerplant: Liberty engines, ２６９ kW (３６０ hp) each
-^Maximum speed: １６０ km/h (８７ kn, １００ mph)
-^Armament: Guns: ２ 脳 ６.５ mm or ７.７ mm FIAT-Revelli machine guns; Bombs: ５３３ kg (１,１７０ lb) of bombs
+^乘员：４ 人（飞行员、副驾驶、前机枪手与后机枪手/机械师）
+^长度：１２.６０ 米（４１ 英尺 ４ 英寸）
+^翼展：２３.４０ 米（７６ 英尺 ９ 英寸）
+^翼面积：１５０ 平方米（１,６１４ 平方英尺）
+^最大起飞重量：４,６００ 公斤（１０,１２０ 磅）
+^动力装置：自由发动机（Liberty engines）,每台 ２６９ 千瓦（３６０ 马力）
+^最大速度：１６０ 公里/小时（８７ 节,１００ 英里/小时）
+^武器：机枪：２ 挺 ６.５ 毫米或 ７.７ 毫米 FIAT-Revelli 机枪；炸弹：５３３ 公斤（１,１７０ 磅）炸弹
 
 
 
-; _____________________________________ JAPANESE NAVAL AIR UNITS _____________________________________
+;   ____________________________________________ 日本海军航空单位 _____________________________________________
 
 
 
 #PRTO_Sparrowhawk
-^The Gloster Sparrowhawk is a Japanese $LINK<naval fighter=GCON_NavAv>. It $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Mitsubishi 1MF=PRTO_1MF> fighter. 
+^格洛斯特麻雀鹰是日本一款 $LINK<海军战斗机=GCON_NavAv>。当你能建造 $LINK<三菱 １MF=PRTO_１MF> 战斗机时,它会从你的建造队列中 $LINK<消失=GCON_Obsolete>。 
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_Japanese> to learn more about the generational evolution of the IJN Air Service units in AoI.
+^点击 $LINK<此处=GCON_Naval_Aviation_Japanese> 了解帝国时代(AoI)中日本帝国海军航空队（IJN Air Service）单位的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值：} ２ （更多...）
 
 #DESC_PRTO_Sparrowhawk
-^The Gloster Sparrowhawk was a British single seat fighter aircraft of the early １９２０'s. A development by Gloster Aircraft Company of the earlier Nieuport Nighthawk fighter, ５０ aircraft were built by Gloster for the Imperial Japanese Navy, with a further ４０ being assembled in Japan, being operated from １９２１ to １９２８. Japanese shipbuilding company Mitsubishi Shipbuilding and Engineering Co Ltd set up a subsidiary company, the Mitsubishi Internal Combustion Engine Manufacturing Co Ltd (Mitsubishi Nainenki Seizo KK) in １９２０ to produce aircraft and automobiles at Nagoya. It quickly gained a contract from the Imperial Japanese Navy to produce three types of aircraft for operation from aircraft carriers, a fighter, a torpedo bomber and a reconnaissance aircraft. To produce these aircraft, it hired Herbert Smith, formerly of the Sopwith Aviation Company to assist the design of these aircraft, Smith bringing to Japan a team of seven other British engineers. The fighter designed by Smith and his team, designated the １MF by Mitsubishi, and known as the Type １０ Carrier Fighter by the Japanese Navy (referring to the year of design of １９２１, the tenth year of the Taishi period), first flew in October １９２１
+^格洛斯特麻雀鹰是 １９２０ 年代初期的一款英国单座战斗机。它是格洛斯特飞机公司在早期纽波特夜鹰（Nieuport Nighthawk）战斗机基础上研发的产物,共 ５０ 架由格洛斯特为日本帝国海军制造,另有 ４０ 架在日本组装,自 １９２１ 年至 １９２８ 年使用。日本造船公司三菱造船工程有限公司于 １９２０ 年成立了一家子公司——三菱内燃机制造有限公司（三菱内燃机制作 KK）,在名古屋生产飞机与汽车。公司很快获得了日本帝国海军的合同,为航母舰载机生产三种机型：战斗机、鱼雷轰炸机与侦察机。为了生产这些飞机,公司聘请了前索普维斯航空公司的赫伯特·史密斯（Herbert Smith）协助设计,史密斯带来了一支由另外七名英国工程师组成的团队。由史密斯与其团队设计的战斗机被三菱命名为 １MF,日本海军称为十式舰载战斗机（指 １９２１ 年——大正十年的设计年份）,于 １９２１ 年 １０ 月首飞。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: One
-^Length: １９ ft ８ in (５.９９ m) ; Wingspan: ２７ ft １１ in (８.５１ m); Height: １０ ft ６ in (３.２０ m)
-^Wing area: ２７０ ft虏 (２５.１ m虏)
-^Airfoil: RAF １５
-^Empty weight: １,８５０ lb (８３９ kg); Loaded weight: ２,１６５ lb (９８２ kg)
-^Powerplant: １脳 Bentley BR２ rotary engine, ２３０ hp (１７２ kW)
-^Maximum speed: １０９ knots (１２５ mph, ２０１ km/h) at sea level
-^Range: ２６１ nm (３００ mi, ４８３ km)
-^Service ceiling: １６,９００ ft.(５,１５０ m)
-^Wing loading: ８.０２ lb/ft虏 (３９.１ kg/m虏)
-^Power/mass: ０.１１ hp/lb (０.１８ kW/kg)
-^Climb to １５,０００ ft (４,６００ m): ２５.５ min
-^Endurance: ３ hours
-^Armament:   Two fixed forward firing .３０３ in Vickers guns
+^乘员：１ 人
+^长度：１９ 英尺 ８ 英寸（５.９９ 米）；翼展：２７ 英尺 １１ 英寸（８.５１ 米）；高度：１０ 英尺 ６ 英寸（３.２０ 米）
+^翼面积：２７０ 平方英尺（２５.１ 平方米）
+^翼型：RAF １５
+^空重：１,８５０ 磅（８３９ 公斤）；载重：２,１６５ 磅（９８２ 公斤）
+^动力装置：１ 具宾利 BR２ 转缸发动机,２３０ 马力（１７２ 千瓦）
+^最大速度：１０９ 节（１２５ 英里/小时,２０１ 公里/小时）,海平面
+^航程：２６１ 海里（３００ 英里,４８３ 公里）
+^升限：１６,９００ 英尺（５,１５０ 米）
+^翼载荷：８.０２ 磅/平方英尺（３９.１ 公斤/平方米）
+^功率/质量：０.１１ 马力/磅（０.１８ 千瓦/公斤）
+^爬升至 １５,０００ 英尺（４,６００ 米）：２５.５ 分钟
+^续航时间：３ 小时
+^武器：两挺前射固定 .３０３ 英寸维克斯机枪
 
 
 
-#PRTO_1MF
-^This is a Japanese biplane $LINK<naval fighter=GCON_NavAv> It $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Mitsubishi B1M=PRTO_B1M> bomber.
+#PRTO_１MF
+^这是一款日本双翼 $LINK<海军战斗机=GCON_NavAv>。当你能建造 $LINK<三菱 B１M=PRTO_B１M> 轰炸机时,它会从你的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_Japanese> to learn more about the generational evolution of the IJN Air Service units in AoI.
+^点击 $LINK<此处=GCON_Naval_Aviation_Japanese> 了解帝国时代(AoI)中日本帝国海军航空队（IJN Air Service）单位的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值：} ２ （更多...）
 
 #DESC_PRTO_１MF
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: One
-^Length: ６.９０ m (２２ ft ７陆 in)
-^Wingspan: ８.５０ m (２７ ft １０陆 in)
-^Height: ３.１０ m (１０ ft ２ in)
-^Wing area: m虏 (ft虏)
-^Empty weight: ９４０ kg (２,０７３ lb)
-^Loaded weight: １,２８０ kg (２,８２１ lb)
-^Powerplant: １脳 Mitsubishi Hi V-８ water cooled, ２２４kW (３００ hp)
-^Maximum speed: ２１３ km/h (１１５ knots, １３２ mph)
-^Service ceiling: ７,０００ m (２３,０００ ft)
-^Power/mass: ０.１８ kW/kg (０.１１ hp/lb)
-^Endurance: ２陆 hours
-^Climb to ３,０００ m(９,８００ ft): １０ min
-^Armament:   Two ７.７ mm machine guns
+^乘员：１ 人
+^长度：６.９０ 米（２２ 英尺 ７陆 英寸）
+^翼展：８.５０ 米（２７ 英尺 １０陆 英寸）
+^高度：３.１０ 米（１０ 英尺 ２ 英寸）
+^翼面积：平方米（平方英尺）
+^空重：９４０ 公斤（２,０７３ 磅）
+^载重：１,２８０ 公斤（２,８２１ 磅）
+^动力装置：１ 具三菱 Hi V-８ 水冷式发动机,２２４ 千瓦（３００ 马力）
+^最大速度：２１３ 公里/小时（１１５ 节,１３２ 英里/小时）
+^升限：７,０００ 米（２３,０００ 英尺）
+^功率/质量：０.１８ 千瓦/公斤（０.１１ 马力/磅）
+^续航时间：２陆 小时
+^爬升至 ３,０００ 米（９,８００ 英尺）：１０ 分钟
+^武器：两挺 ７.７ 毫米机枪
 
 
 
-#PRTO_B1M
-^This is a Japanese biplane $LINK<naval=GCON_NavAv> $LINK<torpedo bomber=GCON_Torpedo_Bomber>, and it cannot be upgraded.
+#PRTO_B１M
+^这是一款日本双翼 $LINK<海军=GCON_NavAv> $LINK<鱼雷轰炸机=GCON_Torpedo_Bomber>,无法升级。
 ^
-^{Bonuses:} $LINK<Torpedo attacks=GCON_Air_Missions> 
+^{加成：} $LINK<鱼雷攻击=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_Japanese> to learn more about the generational evolution of the IJN Air Service units in AoI.
+^点击 $LINK<此处=GCON_Naval_Aviation_Japanese> 了解帝国时代(AoI)中日本帝国海军航空队（IJN Air Service）单位的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值：} ２ （更多...）
 
 #DESC_PRTO_B１M
-^While working with the Mitsubishi company, the British aircraft designer Herbert Smith designed the ２MT１ two-seat
-biplane torpedo bomber which flew for the first time in January １９２３. It went into Japanese Navy service as the Type
-１３-１ carrier-borne attack aircraft or B１M１, and was followed by the ２MT２ and ２MT３ variants (also designated B１M１). The
-redesigned Type １３-２ was designated B１M２. The final version, the Type １３-３ or B１M３, had the company designation ３MT２
-and was a three-seater. Total production was ４４３. The B１M was powered by a ３３５kW Napier Lion or Hispano-Suiza engine
-according to version.
+^在与三菱公司合作期间,英国飞机设计师赫伯特·史密斯设计了 ２MT１ 双座
+双翼鱼雷轰炸机,该机于 １９２３ 年 １ 月首飞。它以十三式-１ 舰载攻击机或 B１M１ 的代号
+进入日本海军服役,此后又出现 ２MT２ 与 ２MT３ 改型（同样称为 B１M１）。
+重新设计的十三式-２ 被命名为 B１M２。最终型号为十三式-３ 或 B１M３,公司代号
+为 ３MT２,为三座型。总产量 ４４３ 架。B１M 根据型号不同,搭载 ３３５ 千瓦的纳皮尔狮式（Napier Lion）或伊斯帕诺-苏伊萨发动机。
+依照版本不同而异。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: Two
-^Length: ９.７７ m (３２ ft ０戮 in)
-^Wingspan: １４.７７ m (４８ ft ５陆 in)
-^Height: ３.５０ m (１１ ft ５戮 in)
-^Wing area: ５９.０ m虏 (６４５ ft虏)
-^Empty weight: １,４４２ kg (３,１７９ lb)
-^Max takeoff weight: ２,６９７ kg (５,９４６ lb)
-^Powerplant: １脳 Napier Lion １２ cylinder broad arrow engine, ３７３ kW (５００ hp)
-^Maximum speed: ２１０ km/h (１１３ knots, １３０ mph)
-^Service ceiling: ４,５００ m (１４,７６５ ft)
-^Wing loading: ４５.７ kg/m虏 (９.２２ lb/ft虏)
-^Power/mass: ０.１４ kW/kg (０.０８４ hp/lb)
-^Endurance: ２.６ hours
-^Armament:  Two fixed forward firing ７.７ mm machine guns and two pivoted ７.７ mm machine guns in rear cockpit   One １８
-inch torpedo or two ２４０ kg (５２９ lb) bombs
+^乘员：２ 人
+^长度：９.７７ 米（３２ 英尺 ０戮 英寸）
+^翼展：１４.７７ 米（４８ 英尺 ５陆 英寸）
+^高度：３.５０ 米（１１ 英尺 ５戮 英寸）
+^翼面积：５９.０ 平方米（６４５ 平方英尺）
+^空重：１,４４２ 公斤（３,１７９ 磅）
+^最大起飞重量：２,６９７ 公斤（５,９４６ 磅）
+^动力装置：１ 具纳皮尔狮式（Napier Lion）１２ 缸宽箭头形发动机,３７３ 千瓦（５００ 马力）
+^最大速度：２１０ 公里/小时（１１３ 节,１３０ 英里/小时）
+^升限：４,５００ 米（１４,７６５ 英尺）
+^翼载荷：４５.７ 公斤/平方米（９.２２ 磅/平方英尺）
+^功率/质量：０.１４ 千瓦/公斤（０.０８４ 马力/磅）
+^续航时间：２.６ 小时
+^武器：两挺前射固定的 ７.７ 毫米机枪与两挺装于后座舱的活动式 ７.７ 毫米机枪   一枚 １８ 英寸
+鱼雷或两枚 ２４０ 公斤（５２９ 磅）炸弹
 
 
 
-;   ____________________________________________ RUSSIAN AIR UNITS _____________________________________________
+;   ____________________________________________ 俄国空军单位 _____________________________________________
 
 
 
 #PRTO_Ilya
-^The Ilya Muromets is Russia's only bomber unit, and it cannot be upgraded.
+^伊利亚·穆罗梅茨是俄国唯一的轰炸机单位,无法升级。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
 #DESC_PRTO_Ilya
-^The Ilya Muromets was perhaps the most successful bomber of World War I and was developed and fielded by the
-Russians. It was named after the great Russian folk hero.
+^伊利亚·穆罗梅茨也许是第一次世界大战中最成功的轰炸机,由
+俄国人研发并投入使用。它以伟大的俄罗斯民间英雄命名。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: four to eight (up to twelve) 
-^Length: １７.５ m (５７ ft ５ in) 
-^Wingspan:
-^Top wing: ２９.８ m (９７ ft ９ in) 
-^Bottom wing: ２１ m (６８ ft １１ in) 
-^Height: ４ m (１３ ft １ in) 
-^Wing area: １２５ m虏 (１,３５０ ft虏) 
-^Empty weight: ３,１５０ kg (６,９３０ lb) 
-^Loaded weight: ４,６００ kg (１０,１４０ lb) 
-^Powerplant: ４脳 Sunbeam Crusader V８ engines, １４８ hp (１１０ kW)[２] each 
-^Fuel and oil: ６００ kg (１,３２０ lb) 
-^Maximum speed: １１０ km/h (６８ mph) 
-^Wing loading: ３６.８ kg/m虏 (７.５ lb/ft虏) 
-^Power/mass: ７.７ kg/hp (１６.９ lb/hp) 
-^Endurance: ５ hours with ３００ kg (６６０ lb) of bombs & armament, １０ hours with extra fuel. 
-^Armament: Various numbers and combinations of guns at different points during the war, including １２.７ mm, １５.３ mm, ２５ mm, ３７ mm, and ７６.２ mm guns, Maxim guns, Lewis guns, Madsen guns, Colt machine guns and Leonid Kurchevsky's experimental recoilless guns among them. 
-^Various loads of ５０ kg, １００ kg and ６５６ kg bombs or ６ x １２７ mm rockets (under the wings) depending on fuel, armament and crew carried. With three crew and two defensive machine-guns, a V type Ilya Muromets could carry ５００ kg (１,１００ lb) of bombs. 
+^乘员：４ 至 ８ 人（最多 １２ 人） 
+^长度：１７.５ 米（５７ 英尺 ５ 英寸） 
+^翼展：
+^上翼：２９.８ 米（９７ 英尺 ９ 英寸） 
+^下翼：２１ 米（６８ 英尺 １１ 英寸） 
+^高度：４ 米（１３ 英尺 １ 英寸） 
+^翼面积：１２５ 平方米（１,３５０ 平方英尺） 
+^空重：３,１５０ 公斤（６,９３０ 磅） 
+^载重：４,６００ 公斤（１０,１４０ 磅） 
+^动力装置：４ 具森贝姆十字军 V８ 发动机,每具 １４８ 马力（１１０ 千瓦）[２] 
+^燃油与机油：６００ 公斤（１,３２０ 磅） 
+^最大速度：１１０ 公里/小时（６８ 英里/小时） 
+^翼载荷：３６.８ 公斤/平方米（７.５ 磅/平方英尺） 
+^功率/质量：７.７ 公斤/马力（１６.９ 磅/马力） 
+^续航时间：携带 ３００ 公斤（６６０ 磅）炸弹与武器为 ５ 小时,携带额外燃油为 １０ 小时。 
+^武器：战争期间在不同部位装备各种数量与组合的武器,包括 １２.７ 毫米、１５.３ 毫米、２５ 毫米、３７ 毫米与 ７６.２ 毫米火炮,马克沁机枪、刘易斯机枪、麦德森机枪、柯尔特机枪,以及列昂尼德·库尔切夫斯基的实验性无后坐力炮等。 
+^根据燃油、武器与机组的不同,可载 ５０ 公斤、１００ 公斤与 ６５６ 公斤炸弹,或翼下挂载 ６ 枚 １２７ 毫米火箭弹。三名机组加两挺防御机枪的 V 型伊利亚·穆罗梅茨可携带 ５００ 公斤（１,１００ 磅）炸弹。 
 
 
 
-; _____________________________________________USA AIR UNITS_________________________________________
+;   ____________________________________________ 美国空军单位 _____________________________________________
 
 
 
 #PRTO_Curtiss_Jenny
-^The Curtiss Jn.2 "Jenny" is the USA's first generation fighter aircraft, and $LINK<upgrades=GCON_Upgrade> to the $LINK<French export model of the Nieuport 11 fighter=PRTO_Nie11>.
+^柯蒂斯 JN.２「珍妮」是美国的首款战斗机,$LINK<升级=GCON_Upgrade>为 $LINK<法国出口型纽波特 １１ 战斗机=PRTO_Nie１１>。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions>
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions>
 ^
-^Click $LINK<here=GCON_Air_American> to learn more about the generational evolution of the U.S. Army Air Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_American> 了解帝国时代(AoI)中美国陆军航空队（U.S. Army Air Corps）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
 #DESC_PRTO_Curtiss_Jenny
-^The Curtiss JN-４ biplane is possibly North America's most famous World War I airplane. It was widely used during
-World War I to train beginning pilots,  and was known in Canada as the "Canuck", and in the US as the "Jenny." The
-Curtiss Aeroplane and Motor Company developed the JN-４ from its １９１４ model J  that flew reconnaissance against Mexican
-revolutionaries under Pancho Villa. After Model J came the JN-２, JN-３ and JN-４. It was a twin-seat (student  in front
-of instructor) dual control biplane developed with the best features of the Curtiss "J" and "N" models. Its "Pulley"
-front engine and  maneuverability made it ideal for initial pilot training with a ９０ hp (６７ kW) Curtiss OX-５ inline
-engine giving a top speed of ７５ mph (１２１ km/h) and a service ceiling of ６５００ ft (１９８０ m).
+^柯蒂斯 JN-４ 双翼机也许是北美最著名的一次世界大战飞机。它在一战期间被广泛使用来培训初级飞行员,
+在加拿大被称为「Canuck」（加拿大佬）,在美国则被称为「Jenny」（珍妮）。
+柯蒂斯飞机与发动机公司在其 １９１４ 年 J 型的基础上研制了 JN-４,J 型曾飞赴墨西哥
+对潘乔·比利亚领导的革命军进行侦察。J 型之后又出现了 JN-２、JN-３ 与 JN-４。它是一款双座
+（学员在前、教员在后）双操纵面的双翼机,汇集了柯蒂斯「J」型与「N」型两机的优点。其前置
+「滑轮」发动机与良好的操控性使其成为初级飞行员训练的绝佳选择,所采用的 ９０ 马力（６７ 千瓦）
+柯蒂斯 OX-５ 直列发动机使其最高时速达到 ７５ 英里/小时（１２１ 公里/小时）,升限 ６,５００ 英尺（１,９８０ 米）。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: ２ 
-^Length: ２７ ft ４ in (８.３３ m) 
-^Wingspan: ４３ ft ７戮 in (１３.３ m) 
-^Height: ９ ft １０陆 in (３.０１ m) 
-^Wing area: ３５２ ft２ (３２.７ m２) 
-^Empty weight: １３９０ lb (６３０ kg) 
-^Max takeoff weight: １９２０ lb (８７１ kg) 
-^Powerplant: １脳 Curtiss OX-５ Inline piston, ９０ hp (６７ kW) 
-^Maximum speed: ７５ mph (６５ kn, １２１ km/h) 
-^Cruise speed: ６０ mph (５２ kn, ９７ km/h) 
-^Service ceiling: ６,５００ ft (２,０００ m) 
+^乘员：２ 人 
+^长度：２７ 英尺 ４ 英寸（８.３３ 米） 
+^翼展：４３ 英尺 ７戮 英寸（１３.３ 米） 
+^高度：９ 英尺 １０陆 英寸（３.０１ 米） 
+^翼面积：３５２ 平方英尺（３２.７ 平方米） 
+^空重：１,３９０ 磅（６３０ 公斤） 
+^最大起飞重量：１,９２０ 磅（８７１ 公斤） 
+^动力装置：１ 具柯蒂斯 OX-５ 直列活塞发动机,９０ 马力（６７ 千瓦） 
+^最大速度：７５ 英里/小时（６５ 节,１２１ 公里/小时） 
+^巡航速度：６０ 英里/小时（５２ 节,９７ 公里/小时） 
+^升限：６,５００ 英尺（２,０００ 米） 
 
 
-#PRTO_P1
-^The Curtiss P-1 fighter was the USA's first post-WWI fighter aircraft, and it doesn't upgrade.
+#PRTO_P１
+^柯蒂斯 P-１ 战斗机是美国首款一战后战斗机,无法升级。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成：} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_American> to learn more about the generational evolution of the U.S. Army Air Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_American> 了解帝国时代(AoI)中美国陆军航空队（U.S. Army Air Corps）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+^{常规总生命值：} ６ （更多...）
 
 #DESC_PRTO_P１
-^The prototype of the P-１, the XPW-８B, came about when the Air Service, which had selected the Boeing PW-９ over the PW-８ as its main production fighter, asked Curtiss to modify one of its three original XPW-８ prototypes with wings resembling those of the PW-９. Curtiss designated the modified aircraft its Model ３４A and returned it to the Air Service for evaluation, from which the service ordered it into production as the P-１. The first production P-１, serial number ２５-４１０, was delivered on August １７, １９２５, and was followed in successive years by the P-１B and P-１C variants with improved engines. The March ７, １９２５ order for the P-１ also requested five aircraft with the more powerful ５００ hp (３７３ kW) Curtiss V-１４００ engine installed. These were completed in January １９２６. The first (SN ２５-４２０) was then modified with a supercharger mounted on the right side of the fuselage nose, and whose turbine was driven by engine exhaust; the craft was designated XP-２. However, the Curtiss V-１４００ engine did not perform up to expectations, with or without the supercharger, and so after a year in service, three of the standard P-２ Hawks had their engines replaced with the Curtiss V-１１５０ and were consequently redesignated as P-１s. The fifth machine (２５-２４３) received a Curtiss V-１５７０ Conqueror engine and became the XP-６. ９３ production P-１s were brought into service in the P-１, P-１A, P-１B, and P-１C variants. ５２ other P-１s, variants P-１D, P-１E, and P-１F, were made by conversion of other Hawk variants, primarily At-４ and At-５ trainers.
+^P-１ 的原型机 XPW-８B 的来历是:航空勤务部队在选定波音 PW-９ 而非 PW-８ 作为其主要生产战斗机之后,要求柯蒂斯对其三架原始 XPW-８ 原型机中的一架进行改造,装上类似 PW-９ 的机翼。柯蒂斯将改装后的飞机命名为其 ３４A 型,并交还航空勤务部队进行评估,部队据此下令将其投入生产,定型为 P-１。首架量产 P-１（序列号 ２５-４１０）于 １９２５ 年 ８ 月 １７ 日交付,其后数年间相继推出换装改进发动机的 P-１B 与 P-１C 改型。１９２５ 年 ３ 月 ７ 日下达的 P-１ 订单还要求提供 ５ 架换装 ５００ 马力（３７３ 千瓦）柯蒂斯 V-１４００ 发动机的飞机。这些飞机于 １９２６ 年 １ 月完成。第一架（SN ２５-４２０）随后被加装一台增压器,装于机身机头的右侧,其涡轮由发动机排气驱动；该机被命名为 XP-２。然而,柯蒂斯 V-１４００ 发动机的实际表现并不如预期,无论是否加装增压器均如此,因此在服役一年后,三架标准 P-２ 鹰式战斗机的发动机被换装为柯蒂斯 V-１１５０,因而被重新定型为 P-１。第五架（２５-２４３）装上了一台柯蒂斯 V-１５７０ 征服者发动机,改称 XP-６。共有 ９３ 架量产 P-１ 投入服役,涵盖 P-１、P-１A、P-１B、P-１C 等型号。另有 ５２ 架 P-１（包括 P-１D、P-１E、P-１F 改型）由其他鹰式变型机改装而成,主要为 At-４ 与 At-５ 教练机。
 ^
-^{General characteristics}:
+{总体特性}：
 ^
-^Crew: one, pilot
-^Length: ２３.０ ft (７.０１ m)
-^Wingspan: ３１.５ ft (９.６ m)
-^Height: ８.７５ ft (２.６７ m)
-^Wing area: ２５２ ft虏 (２３.４１ m虏)
-^Airfoil: Clark Y
-^Empty weight: ２,１９５ lb (９９６ kg)
-^Max takeoff weight: ２,９３７ lb (１,３４９ kg)
-^Powerplant: １脳 Curtiss V-１１５０-３ liquid-cooled V１２ engine, ４３５ hp (３２４ kW)
-^Maximum speed: １５５ mph (２４９ km/h)
-^Cruise speed: １２３ mph (１９８ km/h)
-^Range: ３００ mi (４８３ km)
-^Service ceiling: ２０,８００ ft (６,３４０ m)
-^Rate of climb: １,４６０ ft/min (７.４２ m/s)
-^Armament: ２ 脳 .３０ in (７.６２ mm) fixed forward-firing Browning machine guns
+^乘员：１ 人,飞行员
+^长度：２３.０ 英尺（７.０１ 米）
+^翼展：３１.５ 英尺（９.６ 米）
+^高度：８.７５ 英尺（２.６７ 米）
+^翼面积：２５２ 平方英尺（２３.４１ 平方米）
+^翼型：Clark Y
+^空重：２,１９５ 磅（９９６ 公斤）
+^最大起飞重量：２,９３７ 磅（１,３４９ 公斤）
+^动力装置：１ 具柯蒂斯 V-１１５０-３ 水冷式 V１２ 发动机,４３５ 马力（３２４ 千瓦）
+^最大速度：１５５ 英里/小时（２４９ 公里/小时）
+^巡航速度：１２３ 英里/小时（１９８ 公里/小时）
+^航程：３００ 英里（４８３ 公里）
+^升限：２０,８００ 英尺（６,３４０ 米）
+^爬升率：１,４６０ 英尺/分钟（７.４２ 米/秒）
+^武器：２ 挺 .３０ 英寸（７.６２ 毫米）前射固定的勃朗宁机枪
 
 
 #PRTO_Breguet_US
-^The Breguet 14 is the United States's first generation bomber aircraft, and it $LINK<upgrades=GCON_Upgrade> to the British export model of the $LINK<Handley Page 0/400 Bomber=PRTO_O400>. 
+^布雷盖 １４ 是美国首款轰炸机,$LINK<升级=GCON_Upgrade>为英国出口型 $LINK<汉德利·佩奇 ０/４００ 轰炸机=PRTO_O４００>。 
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_American> to learn more about the generational evolution of the U.S. Army Air Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_American> 了解帝国时代(AoI)中美国陆军航空队（U.S. Army Air Corps）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
 #DESC_PRTO_Breguet_US
-^The Breguet 14 was a French biplane bomber and reconnaissance aircraft of World War I. It was built in very large numbers and  production continued for many years after the end of the war. Apart from its wide-spread usage, it was noteworthy for becoming the first aircraft in mass production to use large amounts of metal rather than wood in its structure. This allowed the airframe to be lighter than a wooden airframe of the same strength, in turn making the aircraft very fast and agile for its size  able to outrun many of the fighters of the day. Its strong construction was able to sustain much damage, it was easy to handle a and had good performance. Breguet 14 is considered as one of the best aircraft of the WWI.
+^布雷盖 １４ 是第一次世界大战中一款法国双翼轰炸机兼侦察机。其生产数量极大,且在战后仍持续生产多年。除了广泛使用之外,它还因成为首款在大规模生产中大量使用金属而非木材作为结构的飞机而著称。这使得机身比同等强度的木质机身更轻,反过来又使该机在其尺寸下速度极快且机动灵活——能够甩开当时的许多战斗机。其坚固的结构能够承受大量损伤,易于操控且性能良好。布雷盖 １４ 被认为是一战最佳飞机之一。
 ^
-^{General Characteristics}:
+{总体特性}：
 ^
-^Crew: Two, pilot and observer
-^First Flight: November 21, 1916
-^Manufacturers: Breguet
-^Length: 8.87 m 29 ft 1 in
-^Wingspan: 14.36 m 47 ft 1 in
-^Height: 3.30m 10 ft 10 in
-^Empty: 1,010 kg 2,227 lb
-^Maximum takeoff: 1,536 kg 3,386 lb
-^Engines: 1x Renault 12Fe
-^Power: 224 kW 300 hp Renault 12 Fcy water-cooled inline engine.
-^Maximum speed: 175 km/h 109 mph
-^Range: 900 km 560 miles
-^Service ceiling: 6,000 m 19,685 ft
-^Rate of climb: 292 m/min 960 ft/min
-^Guns:
-^*1x fixed .303 Vickers machine gun (7.7 mm)
-^*2x flexible .303 Lewis machine guns (7.7 mm) for observer
-^*Bombs 300 kg (661 lb)
+^乘员：２ 人,飞行员与观察员
+^首飞：１９１６ 年 １１ 月 ２１ 日
+^制造商：布雷盖（Breguet）
+^长度：８.８７ 米 ２９ 英尺 １ 英寸
+^翼展：１４.３６ 米 ４７ 英尺 １ 英寸
+^高度：３.３０ 米 １０ 英尺 １０ 英寸
+^空重：１,０１０ 公斤 ２,２２７ 磅
+^最大起飞重量：１,５３６ 公斤 ３,３８６ 磅
+^发动机：１ 具雷诺 １２Fe
+^功率：２２４ 千瓦 ３００ 马力 雷诺 １２ Fcy 水冷式直列发动机
+^最大速度：１７５ 公里/小时 １０９ 英里/小时
+^航程：９００ 公里 ５６０ 英里
+^升限：６,０００ 米 １９,６８５ 英尺
+^爬升率：２９２ 米/分钟 ９６０ 英尺/分钟
+^机枪：
+^*１ 挺固定式 .３０３ 维克斯机枪（７.７ 毫米）
+^*２ 挺活动式 .３０３ 刘易斯机枪（７.７ 毫米）,供观察员使用
+^*炸弹 ３００ 公斤（６６１ 磅）
 
 
-#PRTO_MB1
-^The Martin MB-1 is the USA's third generation bomber unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Martin NBS-1 bomber=PRTO_NBS1>.
+#PRTO_MB１
+^马丁 MB-１ 是美国的第三代轰炸机单位,$LINK<升级=GCON_Upgrade>为 $LINK<马丁 NBS-１ 轰炸机=PRTO_NBS１>。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_American> to learn more about the generational evolution of the U.S. Army Air Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_American> 了解帝国时代(AoI)中美国陆军航空队（U.S. Army Air Corps）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
 #DESC_PRTO_MB１
-^The Martin MB-１ was an American large biplane bomber designed and built by the Glenn L. Martin Company for the United States Army Air Service, and had the distinction of being the USA's first purpose-built bomber.
+^马丁 MB-１ 是美国陆军航空勤务部队订购、由格伦 L. 马丁公司设计制造的大型双翼轰炸机,享有美国首款专为轰炸而设计的飞机的殊荣。
 ^
-^{General characteristics}:
+{总体特性}：
 ^
-^Crew: ３ (pilot, bombardier, gunner) 
-^Length: ４４ ft １０ in (１３.６７ m) 
-^Wingspan: ７１ ft ５ in (２１.７７ m) 
-^Height: １４ ft ７ in (４.４５ m) 
-^Wing area: １,０７０ ft虏 (９９.４ m虏) 
-^Empty weight: ６,７０２ lb (３,０４０ kg) 
-^Gross weight: １０,２２５ lb (４,６３８ kg) 
-^Powerplant: ２ 脳 Liberty １２A liquid-cooled Vee, ４００ hp (２９８ kW) each each 
-^Maximum speed: １０５ mph (１６９ km/h) 
-^Cruise speed: ９２ mph (１４８ km/h) 
-^Range: ３９０ miles (６２８ km) 
-^Service ceiling: １０,３００ ft (３,１３９ m) 
-^Rate of climb: ６３０ ft/min (３.２ m/s) 
-^Armament: Five .３０-cal. machine guns 
-^１,０４０ lbs. of bombs 
+^乘员：３ 人（飞行员、轰炸员、机枪手） 
+^长度：４４ 英尺 １０ 英寸（１３.６７ 米） 
+^翼展：７１ 英尺 ５ 英寸（２１.７７ 米） 
+^高度：１４ 英尺 ７ 英寸（４.４５ 米） 
+^翼面积：１,０７０ 平方英尺（９９.４ 平方米） 
+^空重：６,７０２ 磅（３,０４０ 公斤） 
+^总重：１０,２２５ 磅（４,６３８ 公斤） 
+^动力装置：２ 具自由 １２A 水冷式 V 型发动机,每具 ４００ 马力（２９８ 千瓦） 
+^最大速度：１０５ 英里/小时（１６９ 公里/小时） 
+^巡航速度：９２ 英里/小时（１４８ 公里/小时） 
+^航程：３９０ 英里（６２８ 公里） 
+^升限：１０,３００ 英尺（３,１３９ 米） 
+^爬升率：６３０ 英尺/分钟（３.２ 米/秒） 
+^武器：五挺 .３０ 口径机枪 
+^１,０４０ 磅炸弹 
 
 
-#PRTO_NBS1
-^The Martin NBS-1 is the USA's fourth (and final) generation of bomber units, and it does not upgrade.
+#PRTO_NBS１
+^马丁 NBS-１ 是美国第四（也是最后）一代轰炸机单位,无法升级。
 ^
-^{Bonuses:} $LINK<Bomber=GCON_Air_Missions> 
+^{加成：} $LINK<轰炸机=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Air_American> to learn more about the generational evolution of the U.S. Army Air Corps in AoI. 
+^点击 $LINK<此处=GCON_Air_American> 了解帝国时代(AoI)中美国陆军航空队（U.S. Army Air Corps）的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值：} ４ （更多...）
 
 #DESC_PRTO_NBS１
-^The Martin NBS-１ was a military aircraft of the United States Army Air Service and its successor, the Air Corps. An improved version of the Martin MB-１, a scout-bomber built during the final months of World War I, the NBS-１ was ordered under the designation MB-２ and is often referred to as such. The designation NBS-１, standing for "Night Bomber-Short Range", was adopted by the Air Service after the first five of the Martin bombers were delivered. The NBS-１ became the standard front-line bomber of the Air Service in １９２０.
+^马丁 NBS-１ 是美国陆军航空勤务部队及其后继单位航空兵团的一款军用飞机。它是马丁 MB-１ 的改进型,而 MB-１ 则是于一战最后几个月建造的侦察轰炸机。NBS-１ 以 MB-２ 的代号订购,因此常被如此称呼。在首批五架马丁轰炸机交付后,航空勤务部队采用了 NBS-１ 这一代号,意为「夜间轰炸机——近程」。NBS-１ 于 １９２０ 年成为航空勤务部队的前线标准轰炸机。
 ^
-^{General characteristics}:
+{总体特性}:
 ^
-^Crew: ４ 
-^Length: ４２ ft ８ in (１３.０ m) 
-^Wingspan: ７４ ft ２ in (２２.７ m) 
-^Height: １４ ft ８ in (４.８ m) 
-^Wing area: １,１２１ ft虏 (１０４.２ m虏) 
-^Empty weight: ７,２３２ lb (３,２８０ kg) 
-^Loaded weight: １２,０２７ lb (５,４６０ kg) 
-^Powerplant: ２脳 Liberty １２-A liquid-cooled V１２ engine, ４２０ hp (３２５ kW) each 
-^Maximum speed: ９９ mph (８５ kn, １６０ km/h) 
-^Cruise speed: ９２ mph (８０ kn, １５０ km/h) 
-^Range: ４００ mi (３４５ nmi, ６５０ km) 
-^Service ceiling: ７,７００ ft (２,３５０ m) 
-^Rate of climb: ３９１ ft/min (２.０ m/s) 
-^Armament: ５脳 .３０ in (７.６２ mm) Lewis machine guns 
-^Bombs: １,８００ lb (８２０ kg) internal; ２,０００ lb (９０７ kg) external 
+^乘员:４
+^长度:４２ 英尺 ８ 英寸(１３.０ 米)
+^翼展:７４ 英尺 ２ 英寸(２２.７ 米)
+^高度:１４ 英尺 ８ 英寸(４.８ 米)
+^翼面积:１,１２１ 平方英尺(１０４.２ 平方米)
+^空重:７,２３２ 磅(３,２８０ 公斤)
+^载重:１２,０２７ 磅(５,４６０ 公斤)
+^动力装置:２台 Liberty １２-A 液冷 V１２ 发动机,每台 ４２０ 马力(３２５ 千瓦)
+^最大速度:９９ 英里/小时(８５ 节,１６０ 公里/小时)
+^巡航速度:９２ 英里/小时(８０ 节,１５０ 公里/小时)
+^航程:４００ 英里(３４５ 海里,６５０ 公里)
+^升限:７,７００ 英尺(２,３５０ 米)
+^爬升率:３９１ 英尺/分钟(２.０ 米/秒)
+^武器:５挺 ０.３０ 英寸(７.６２ 毫米)刘易斯机枪
+^炸弹:内置 １,８００ 磅(８２０ 公斤);外挂 ２,０００ 磅(９０７ 公斤)
 
 
 
-; ________________________________________________ USA NAVAL AIR UNITS ______________________________________
+; ________________________________________________ 美国海军航空兵部队 ______________________________________
 
 
 
-#PRTO_VE_7
-^The Vought VE-7 Bluebird is an USA $LINK<naval fighter=GCON_NavAv>, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Vought VE-9 fighter=PRTO_VE_7_Mod>.
+#PRTO_VE_７
+^沃特 VE-７ 蓝鸟是一款美国 $LINK<海军战斗机=GCON_NavAv>,可$LINK<升级=GCON_Upgrade>为 $LINK<沃特 VE-９ 战斗机=PRTO_VE_７_Mod>。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成:} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_American> to learn more about the generational evolution of U.S. Navy aircraft in AoI. (More...) 
+^点击 $LINK<此处=GCON_Naval_Aviation_American> 了解帝国时代(AoI)中美国海军飞机的代际演进。 (More...)
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:} ２ (More...)
 
 #DESC_PRTO_VE_７
-^The VE-７s were the Navy's frontline fighters for several years, with ３ still assigned to the Langley in １９２７; all were retired the following year. The Vought VE-７ Bluebird was an early biplane of the United States. First flying in １９１７, it was designed as a ２-seat trainer for the United States Army, then adopted by the United States Navy as its very first fighter aircraft. In １９２２, a VE-７ became the first plane to take off from an American aircraft carrier. The VE-７s equipped the Navy's first two fighter squadrons, VF-１and VF-２. A VE-７ flown by Lieutenant Virgil C. Griffin made history on １７ October １９２２ when it took off from the deck of the newly-commissioned Langley.
+^VE-７ 曾是美国海军多年来的前线战斗机,直到 １９２７ 年仍有 ３ 架部署于「兰利号」,翌年全部退役。沃特 VE-７ 蓝鸟是美国的一款早期双翼机。该机于 １９１７ 年首飞,最初是为美国陆军设计的双座教练机,后被美国海军采用为其首款战斗机。１９２２ 年,一架 VE-７ 成为首架从美国航母上起飞的飞机。VE-７ 装备了美国海军最初的两个战斗机中队 VF-１ 与 VF-２。１９２２ 年 １０ 月 １７ 日,由 Virgil C. Griffin 中尉驾驶的一架 VE-７ 自新服役的「兰利号」甲板上起飞,创造了历史。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: two
-^Length: ２４ ft ５.３７５ in (７.４５ m)
-^Wingspan: ３４ ft ４ in (１０.４７ m)
-^Height: ８ ft ７.５ in (２.６３ m)
-^Wing area: ２８４.５ ft２ (２６.４３ m２)
-^Empty weight: １,３９２ lb (６３１ kg)
-^Loaded weight: １,９３７ lb (８７９ kg)
-^Powerplant: １脳 Wright-Hispano E-３ two bladed ８ ft ８ in (２.６４ m) diameter propeller, １８０ hp (１３４ kW)
-^Maximum speed: １０６ mph (１７１ km/h)
-^Range: ２９０ mi (４６７ km)
-^Service ceiling: １５,０００ ft (４,６００ m)
-^Rate of climb: ７３８ ft/min (２２５ m/min)
-^Armament: (VE-７S) １ Vickers .３０ in (７.６２ mm) machine gun synchronize to fire through the propeller
+^乘员:两人
+^长度:２４ 英尺 ５.３７５ 英寸(７.４５ 米)
+^翼展:３４ 英尺 ４ 英寸(１０.４７ 米)
+^高度:８ 英尺 ７.５ 英寸(２.６３ 米)
+^翼面积:２８４.５ 平方英尺(２６.４３ 平方米)
+^空重:１,３９２ 磅(６３１ 公斤)
+^载重:１,９３７ 磅(８７９ 公斤)
+^动力装置:１台 Wright-Hispano E-３ 双叶螺旋桨,直径 ８ 英尺 ８ 英寸(２.６４ 米),１８０ 马力(１３４ 千瓦)
+^最大速度:１０６ 英里/小时(１７１ 公里/小时)
+^航程:２９０ 英里(４６７ 公里)
+^升限:１５,０００ 英尺(４,６００ 米)
+^爬升率:７３８ 英尺/分钟(２２５ 米/分钟)
+^武器:(VE-７S 型)１挺 维克斯 ０.３０ 英寸(７.６２ 毫米)机枪,协调射击穿过螺旋桨
 
 
 
-#PRTO_VE_7_Mod
-^The Vought VE-9 is an USA $LINK<naval fighter=GCON_NavAv>, and it cannot be upgraded.
+#PRTO_VE_７_Mod
+^沃特 VE-９ 是一款美国 $LINK<海军战斗机=GCON_NavAv>,无法升级。
 ^
-^{Bonuses:} $LINK<Scouting and dogfighting/strafing missions=GCON_Air_Missions> 
+^{加成:} $LINK<侦察与缠斗/扫射任务=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_American> to learn more about the generational evolution of U.S. Navy aircraft in AoI. (More...) 
+^点击 $LINK<此处=GCON_Naval_Aviation_American> 了解帝国时代(AoI)中美国海军飞机的代际演进。 (More...)
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:} ２ (More...)
 
 #DESC_PRTO_VE_７_Mod
-^The VE-９ is a variant of the $LINK<VE-７ Bluebird fighter=PRTO_VE_７>. It was first delivered to the Navy on ２４ June
-１９２２, and is an improved VE-７, with most of the improvements in the fuel system area. Four of the ２１ ordered by the
-U.S. Navy were unarmed observation float seaplanes for battleship catapult use.
+^VE-９ 是 $LINK<VE-７ 蓝鸟战斗机=PRTO_VE_７> 的改型。该机于 １９２２ 年 ６ 月 ２４ 日首次交付海军,
+是 VE-７ 的改进型,大部分改进集中于燃油系统。美国海军订购的 ２１ 架中
+有 ４ 架为战列舰弹射器使用的无武装观测水上飞机。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: two
-^Length: ２４ ft ５.３７５ in (７.４５ m)
-^Wingspan: ３４ ft ４ in (１０.４７ m)
-^Height: ８ ft ７.５ in (２.６３ m)
-^Wing area: ２８４.５ ft２ (２６.４３ m２)
-^Empty weight: １,３９２ lb (６３１ kg)
-^Loaded weight: １,９３７ lb (８７９ kg)
-^Powerplant: １脳 Wright-Hispano E-３ two bladed ８ ft ８ in (２.６４ m) diameter propeller, １８０ hp (１３４ kW)
-^Maximum speed: １０６ mph (１７１ km/h)
-^Range: ３６０ mi
-^Service ceiling: １５,０００ ft (４,６００ m)
-^Rate of climb: ７３８ ft/min (２２５ m/min)
-^Armament: (VE-７S) １ Vickers .３０ in (７.６２ mm) machine gun synchronize to fire through the propeller
+^乘员:两人
+^长度:２４ 英尺 ５.３７５ 英寸(７.４５ 米)
+^翼展:３４ 英尺 ４ 英寸(１０.４７ 米)
+^高度:８ 英尺 ７.５ 英寸(２.６３ 米)
+^翼面积:２８４.５ 平方英尺(２６.４３ 平方米)
+^空重:１,３９２ 磅(６３１ 公斤)
+^载重:１,９３７ 磅(８７９ 公斤)
+^动力装置:１台 Wright-Hispano E-３ 双叶螺旋桨,直径 ８ 英尺 ８ 英寸(２.６４ 米),１８０ 马力(１３４ 千瓦)
+^最大速度:１０６ 英里/小时(１７１ 公里/小时)
+^航程:３６０ 英里
+^升限:１５,０００ 英尺(４,６００ 米)
+^爬升率:７３８ 英尺/分钟(２２５ 米/分钟)
+^武器:(VE-７S 型)１挺 维克斯 ０.３０ 英寸(７.６２ 毫米)机枪,协调射击穿过螺旋桨
 
 
 
-#PRTO_DT_1
-^The Douglas DT-1 is an USA $LINK<naval=GCON_NavAv> $LINK<torpedo bomber=GCON_Torpedo_Bomber>, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Douglas DT-2 torpedo bomber=PRTO_DT_2>.
+#PRTO_DT_１
+^道格拉斯 DT-１ 是一款美国 $LINK<海军=GCON_NavAv> $LINK<鱼雷轰炸机=GCON_Torpedo_Bomber>,可$LINK<升级=GCON_Upgrade>为 $LINK<道格拉斯 DT-２ 鱼雷轰炸机=PRTO_DT_２>。
 ^
-^{Bonuses:} $LINK<Torpedo attacks=GCON_Air_Missions> 
+^{加成:} $LINK<鱼雷攻击=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_American> to learn more about the generational evolution of U.S. Navy aircraft in AoI. (More...) 
+^点击 $LINK<此处=GCON_Naval_Aviation_American> 了解帝国时代(AoI)中美国海军飞机的代际演进。 (More...)
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:} ２ (More...)
 
 #DESC_PRTO_DT_１
-^The Douglas DT bomber was the Douglas Aircraft Company's first military contract, forging a link between the company
-and the Navy. Navy Contract No. ５３３０５ of April １, １９２１, required only １８ pages to set out the specifications that
-resulted in the purchase of three DT (D for Douglas, T for torpedo) folding-wing aircraft. The DT used a welded-steel
-fuselage with aluminum covering the forward and center sections and fabric covering the rear section.
+^道格拉斯 DT 鱼雷轰炸机是道格拉斯飞机公司的首份军事合同,由此建立了公司与海军之间的联系。
+海军合同 No.５３３０５ 于 １９２１ 年 ４ 月 １ 日签订,仅用 １８ 页便列出了采购 ３ 架 DT(D 代表道格拉斯,
+T 代表鱼雷)折叠翼飞机的规格要求。DT 采用焊接钢制机身,前段和中段包覆铝蒙皮,后段包覆
+织物蒙皮。
 ^
-^Douglas built ４６DT-１and DT-２ torpedo bombers for the U.S. Navy, Norwegian Navy, and Peruvian Navy. Twenty DT-２ aircraft were builtunder license by Lowe-Willard-Fowler Engineering Company, six by the Naval Aircraft Factory, and １１ by Dayton Wright Company. Another seven were built for Norway under license by Marinens Flyveb氓tfabrik. Although still in service when the German invaded Norway, the Norwegian DTs did not see action in the Norwegian Campaign. The DT could be fitted either with pontoons or wheeled landing gear and could carry a １,８００-pound torpedo.
+^道格拉斯为美国海军、挪威海军和秘鲁海军生产了 ４６ 架 DT-１ 与 DT-２ 鱼雷轰炸机。另有 ２０ 架 DT-２ 由 Lowe-Willard-Fowler 工程公司按许可证生产,６ 架由海军飞机厂生产,１１ 架由代顿·赖特公司生产。另有 ７ 架由挪威的 Marinens Flyvebatfabrik 按许可证制造。虽然在德军入侵挪威时仍处现役,但挪威的 DT 未参加挪威战役。DT 可换装浮筒或轮式起落架,并可挂载 １,８００ 磅鱼雷。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: two, pilot and gunner
-^Length: ３７ ft ８ in (１１.５ m)
-^Wingspan: ５０ ft ０ in (１５.８ m)
-^Height: １５ ft １ in (４.６ m)
-^Wing area: ７０７ ft虏 (６５.７ m虏)
-^Empty weight: ４,５２８ lb (２,０５４ kg)
-^Loaded weight: ７,２９３ lb (３,３０８ kg)
-^Powerplant: １脳 Liberty, ４５０ hp (３３６ kW)
-^Maximum speed: １００ mph (１６０ km/h)
-^Range: ２２３ miles
-^Service ceiling: ７,４００ ft (２,３００ m)
-^Rate of climb: １４.５ min to ５,０００ ft (１４.５ min to １,５００ m)
-^Wing loading: １０.３ lb/ft虏 (５０.４ kg/m虏)
-^Power/mass: １６.２ lb/hp (９.９２ kg/kW)
-^Armament: １ 脳 .３０-calibre (７.６２ mm) Browning machine gun    １ 脳 １,６５３ lb aerial torpedo
+^乘员:两人(飞行员与射手)
+^长度:３７ 英尺 ８ 英寸(１１.５ 米)
+^翼展:５０ 英尺 ０ 英寸(１５.８ 米)
+^高度:１５ 英尺 １ 英寸(４.６ 米)
+^翼面积:７０７ 平方英尺(６５.７ 平方米)
+^空重:４,５２８ 磅(２,０５４ 公斤)
+^载重:７,２９３ 磅(３,３０８ 公斤)
+^动力装置:１台 Liberty 发动机,４５０ 马力(３３６ 千瓦)
+^最大速度:１００ 英里/小时(１６０ 公里/小时)
+^航程:２２３ 英里
+^升限:７,４００ 英尺(２,３００ 米)
+^爬升率:１４.５ 分钟至 ５,０００ 英尺(１４.５ 分钟至 １,５００ 米)
+^翼载荷:１０.３ 磅/平方英尺(５０.４ 公斤/平方米)
+^功率/质量:１６.２ 磅/马力(９.９２ 公斤/千瓦)
+^武器:１挺 ０.３０ 口径(７.６２ 毫米)布朗宁机枪    １枚 １,６５３ 磅空投鱼雷
 
 
 
-#PRTO_DT_2
-^The Douglas DT-2 is an USA $LINK<naval=GCON_NavAv> $LINK<torpedo bomber=GCON_Torpedo_Bomber>, and it cannot be upgraded.
+#PRTO_DT_２
+^道格拉斯 DT-２ 是一款美国 $LINK<海军=GCON_NavAv> $LINK<鱼雷轰炸机=GCON_Torpedo_Bomber>,无法升级。
 ^
-^{Bonuses:} $LINK<Torpedo attacks=GCON_Air_Missions> 
+^{加成:} $LINK<鱼雷攻击=GCON_Air_Missions> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_American> to learn more about the generational evolution of U.S. Navy aircraft in AoI. (More...) 
+^点击 $LINK<此处=GCON_Naval_Aviation_American> 了解帝国时代(AoI)中美国海军飞机的代际演进。 (More...)
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:} ２ (More...)
 
 #DESC_PRTO_DT_２
-^The Douglas DT bomber was the Douglas Aircraft Company's first military contract, forging a link between the company and the Navy. Navy Contract No. ５３３０５ of April １, １９２１, required only １８ pages to set out the specifications that resulted in the purchase of three DT (D for Douglas, T for torpedo) folding-wing aircraft. The DT used a welded-steel fuselage with aluminum covering the forward and center sections and fabric covering the rear section. Douglas built ４６ DT-１and DT-２ torpedo bombers for the U.S. Navy, Norwegian Navy, and Peruvian Navy.Twenty DT-２ aircraft were built under license by Lowe-Willard-Fowler Engineering Company, six by the Naval Aircraft Factory, and １１ by Dayton Wright Company. Another seven were built for Norway under license by Marinens Flyveb氓tfabrik. Although still in service when the German invaded Norway, the Norwegian DTs did not see action in the Norwegian Campaign. The DT could be fitted either with pontoons or wheeled landing gear and could carry a １,８００-pound torpedo.
+^道格拉斯 DT 鱼雷轰炸机是道格拉斯飞机公司的首份军事合同,由此建立了公司与海军之间的联系。１９２１ 年 ４ 月 １ 日签订的海军合同 No.５３３０５ 仅用 １８ 页便列出了采购 ３ 架 DT(D 代表道格拉斯,T 代表鱼雷)折叠翼飞机的规格要求。DT 采用焊接钢制机身,前段和中段包覆铝蒙皮,后段包覆织物蒙皮。道格拉斯为美国海军、挪威海军和秘鲁海军生产了 ４６ 架 DT-１ 与 DT-２ 鱼雷轰炸机。另有 ２０ 架 DT-２ 由 Lowe-Willard-Fowler 工程公司按许可证生产,６ 架由海军飞机厂生产,１１ 架由代顿·赖特公司生产。另有 ７ 架由挪威的 Marinens Flyvebatfabrik 按许可证制造。虽然在德军入侵挪威时仍处现役,但挪威的 DT 未参加挪威战役。DT 可换装浮筒或轮式起落架,并可挂载 １,８００ 磅鱼雷。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Crew: two, pilot and gunner
-^Length: ３７ ft ８ in (１１.５ m)
-^Wingspan: ５０ ft ０ in (１５.８ m)
-^Height: １５ ft １ in (４.６ m)
-^Wing area: ７０７ ft虏 (６５.７ m虏)
-^Empty weight: ４,５２８ lb (２,０５４ kg)
-^Loaded weight: ７,２９３ lb (３,３０８ kg)
-^Powerplant: １脳 Liberty, ４５０ hp (３３６ kW)
-^Maximum speed: １００ mph (１６０ km/h)
-^Range: ２７４ miles (４４１ km)
-^Service ceiling: ７,４００ ft (２,３００ m)
-^Rate of climb: １４.５ min to ５,０００ ft (１４.５ min to １,５００ m)
-^Wing loading: １０.３ lb/ft虏 (５０.４ kg/m虏)
-^Power/mass: １６.２ lb/hp (９.９２ kg/kW)
-^Armament: １ 脳 .３０-calibre (７.６２ mm) Browning machine gun    １ 脳 １,８３５ lb (８３４ kg) aerial torpedo
+^乘员:两人(飞行员与射手)
+^长度:３７ 英尺 ８ 英寸(１１.５ 米)
+^翼展:５０ 英尺 ０ 英寸(１５.８ 米)
+^高度:１５ 英尺 １ 英寸(４.６ 米)
+^翼面积:７０７ 平方英尺(６５.７ 平方米)
+^空重:４,５２８ 磅(２,０５４ 公斤)
+^载重:７,２９３ 磅(３,３０８ 公斤)
+^动力装置:１台 Liberty 发动机,４５０ 马力(３３６ 千瓦)
+^最大速度:１００ 英里/小时(１６０ 公里/小时)
+^航程:２７４ 英里(４４１ 公里)
+^升限:７,４００ 英尺(２,３００ 米)
+^爬升率:１４.５ 分钟至 ５,０００ 英尺(１４.５ 分钟至 １,５００ 米)
+^翼载荷:１０.３ 磅/平方英尺(５０.４ 公斤/平方米)
+^功率/质量:１６.２ 磅/马力(９.９２ 公斤/千瓦)
+^武器:１挺 ０.３０ 口径(７.６２ 毫米)布朗宁机枪    １枚 １,８３５ 磅(８３４ 公斤)空投鱼雷
 
 
 
-; _________________________________________________ GROUND UNITS _________________________________________
+; _________________________________________________ 地面单位 _________________________________________
 
 
 
-;   ______________________________________ GENERIC GROUND UNITS _____________________________________________
+;   ______________________________________ 通用地面单位 _____________________________________________
 
 
 #PRTO_Trench_Gd
-^These units are immobile, unbuildable, pre-placed units with excellent defensive strength.
+^这些单位是不可移动、不可建造的预设单位,具有出色的防御强度。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:} $LINK<控制区=GCON_ZOC>; $LINK<还击=GCON_Return_Fire> 加成 
 ^
-^{Total Hit Points @ Regular:} 6
+^{常规总生命值:} ６
 
 
 #PRTO_Border_Gd
-^The City/Border/Trench Guard units are unbuildable, pre-placed units with excellent defensive strength.
+^城市/边境/战壕警卫单位是一些不可建造的预设单位,具有出色的防御强度。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:} $LINK<控制区=GCON_ZOC>; $LINK<还击=GCON_Return_Fire> 加成 
 ^
-^{Total Hit Points @ Regular:} 6
+^{常规总生命值:} ６
 
 
 
 #PRTO_Colonial_Sentry
-^This is the first low-end and generic overseas infantry build for the $LINK<colonial powers=GCON_Colonial_Powers>. It's the basic draft unit, too; and they are intended to represent indigenous forces overseas. These units upgrade to the $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>.
+^这是 $LINK<殖民列强=GCON_Colonial_Powers> 的首款低端通用海外步兵建造单位。它同时也是基础征兵单位,意在代表海外的本土部队。该单位可升级为 $LINK<殖民来复枪旅=PRTO_Colonial_Rifle>。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft>
+^{加成:} $LINK<可征召=GCON_Draft>
 ^
-^{Total Hit Points @ Regular:} 3
+^{常规总生命值:} ３
 
 
 
 #PRTO_Colonial_Rifle
-^This is the second of the lower-ended and generic overseas infantry builds for the $LINK<colonial powers=GCON_Colonial_Powers>. It's the draft unit, too; and they are intended to represent indigenous forces overseas. This unit does not upgrade.
+^这是 $LINK<殖民列强=GCON_Colonial_Powers> 的第二款低端通用海外步兵建造单位。它同时也是征兵单位,意在代表海外的本土部队。该单位不可升级。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft> 
+^{加成:} $LINK<可征召=GCON_Draft> 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:} ４
 
 
 
 #PRTO_Expeditionary_Rifle
-^This is the second of the lower-ended and generic overseas infantry builds for the $LINK<non-colonial powers=GCON_Neutral_Powers>, and it doesn't upgrade.
+^这是 $LINK<非殖民列强=GCON_Neutral_Powers> 的第二款低端通用海外步兵建造单位,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:} ５
 
 
 
 #PRTO_Home_Gd
-^The Home Guard is a cheaply produced defensive infantry unit available to the major civilizations. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Home Guard WWI unit=PRTO_Home_Gd_WW1>. It is also the first generation draft unit.
+^国民警卫队是一款低成本生产的防御性步兵单位,可供主要文明使用。可$LINK<升级=GCON_Upgrade>为 $LINK<国民警卫队一战单位=PRTO_Home_Gd_WW１>。它也是第一代征兵单位。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft> 
+^{加成:} $LINK<可征召=GCON_Draft> 
 ^
-^{Total Hit Points @ Regular:} 3
+^{常规总生命值:} ３
 
 
 
-#PRTO_Home_Gd_WW1
-^The Home Guard is a cheaply produced defensive infantry unit available to the major civilizations, and it doesn't upgrade. It is the second generation draft unit for those civilizations.
+#PRTO_Home_Gd_WW１
+^国民警卫队是一款低成本生产的防御性步兵单位,可供主要文明使用,且无法升级。它是这些文明的第二代征兵单位。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft> 
+^{加成:} $LINK<可征召=GCON_Draft> 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:} ４
 
 
 
 #PRTO_Light_Cavalry
-^This cavalry unit is available to the $LINK<non-colonial powers=GCON_Neutral_Powers>, and it does not upgrade.
+^这款骑兵单位可供 $LINK<非殖民列强=GCON_Neutral_Powers> 使用,无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack> 
 ^
-^{Total Hit Points @ Regular:} 3
+^{常规总生命值:} ３
 
 
 
 #PRTO_Militia
-^This unit is a cheap defender unit available only to the $LINK<non-colonial=GCON_Neutral_Powers> civs. The Militia unit is also draftable, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Militia WW1 unit=PRTO_Militia_WW1>.
+^这款单位是一款低成本防御单位,仅供 $LINK<非殖民=GCON_Neutral_Powers> 文明使用。民兵单位亦可征召,且可$LINK<升级=GCON_Upgrade>为 $LINK<一战民兵单位=PRTO_Militia_WW１>。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft> 
+^{加成:} $LINK<可征召=GCON_Draft> 
 ^
-^{Total Hit Points @ Regular:} 2
+^{常规总生命值:} ２
 
 
-#PRTO_Militia_WW1
-^This unit is a cheap defender unit available only to the $LINK<non-colonial=GCON_Neutral_Powers> civs. It doesn't upgrade any further, and it is also the second generation draft unit.
+#PRTO_Militia_WW１
+^这款单位是一款低成本防御单位,仅供 $LINK<非殖民=GCON_Neutral_Powers> 文明使用。它无法进一步升级,同时也是第二代征兵单位。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft> 
+^{加成:} $LINK<可征召=GCON_Draft> 
 ^
-^{Total Hit Points @ Regular:} 3
+^{常规总生命值:} ３
 
 
 #PRTO_Naval_Infantry
-^The Naval Infantry Unit is produced by the $LINK<Naval Academy=BLDG_Naval_Academy> wonder every 20 turns. Know that this unit is your sole amphibious option (US, Great Britain, and Germany have flavor variants). Use them wisely if you're trying establish a beach head or attack a city from a transport. Elite Naval Infantry units can cause some damage in the right instances. If you wish to keep these rare birds around after initiating combat, they MUST be used in conjuction with $LINK<naval gunfire support=GCON_NGFS>. 
+^海军步兵单位由 $LINK<海军学院=BLDG_Naval_Academy> 奇观每 ２０ 回合生产一队。请注意,该单位是你唯一的海军陆战选项(美、英、德各具风格变体)。若你试图建立滩头堡或从运输舰攻击城市,请善加使用之。在适当情境下,精锐海军步兵单位可造成可观伤害。若想在投入战斗后保留这些稀有单位,则必须将其与 $LINK<舰炮火力支援=GCON_NGFS> 配合使用。 
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack>; $LINK<Amphibious=GCON_Amphibious_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>; $LINK<两栖作战=GCON_Amphibious_Attack> 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_Naval_Infantry
 ^Marines (from the English adjective marine, meaning of the sea, from Latin marinus ("maritime"), via French marin(e), of the sea) are military forces optimised for operations at sea. Historically the marine forces are a infantry forces part of a navy. However, in some countries the marine force is under independent command. Tasks undertaken by marines have included providing security in a warship whilst at sea, reflecting the pressed nature of the ships' company and the risk of mutiny. Other tasks would include boarding of vessels during combat or capture of prize ships and providing manpower for raiding ashore in support of the naval objectives. Marine elements would also contribute to the campaign ashore, in support of the military objective. The exact term marine does not exist in many other languages. Typically, foreign equivalents are called naval infantry (e.g., as in Spain, Germany, and Russia) or coastal infantry. In French-speaking countries, two terms exist which could be translated as marine: troupes de marine and fusiliers-marins; similar pseudo-translations exist elsewhere, e.g., Fuzileiros Navais in Portuguese. The word marine means Navy in many European languages such as Spanish, French, Italian, German, Dutch, Swedish and Norwegian.
