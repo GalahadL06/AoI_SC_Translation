@@ -3905,8 +3905,8 @@ Klyden 战略总览:大英帝国
 
 
 #GCON_Kly_British_Contd
-Klyden's Strategy Overview: British Empire Cont'd
-^Short of pumping a lot of British first line troops into Canada, if the US wants it, Canada is going to fall. While not the end of the world, it doesn鈥檛 help your cause. This also highlights an issue with the British. How much they can produce in the home islands for troops usually does not match up well with what the continental powers can come up with in terms of numbers. (Either that, or the British are taking a real chance with their naval builds). The colonial troops are going to pale trying to crack European mainland defenses in say France, Germany, etc. The British can really do well in Africa and also in Asia as their colonial troops are capable of defeating opponents. Where to launch your first campaigns is always a good question, but I usually like to try to consolidate either smaller positions (taking Siam allows overland travel with Singapore and Rangoon example), or otherwise try to secure lines of communication. Money should not be an issue and you can enhance that by getting extra roads built around your colonial cities while also working to build rail lines to connect your various colonial holdings together as much as possible making it easier for you to move your military forces to either launch invasions or defeat foolish attackers. If you select the British to play, it is recommended you pick a harder game setting. 
+Klyden 战略总览:大英帝国(续)
+^除非向加拿大大量输送英国一线部队,否则若美国执意要攻,加拿大必将沦陷。虽然这并非世界末日,但也于事无补。这同时也凸显出英国的一个问题——本土岛屿所能产出的部队数量,通常难以与欧陆列强的兵力相匹敌。(否则,英国人就是在拿自己的海军建造计划冒险。)殖民地的部队在试图突破欧陆(法国、德国等)的本土防御时,会显得力不从心。英国在非洲和亚洲则能大放异彩,因为他们的殖民部队足以击败对手。首发战役的进攻方向总是一个值得深思的问题,但我通常倾向于先巩固较小的据点(例如占领暹罗,可实现陆路通行至新加坡与仰光),或设法确保交通线的安全。资金不应成为问题,您可以通过在殖民地周边修建额外道路,并努力修建铁路来连接各个殖民地,以便更轻松地调动军队发动入侵或击退愚蠢的进攻者。若您选择英国进行游戏,建议您选择更高的游戏难度。
 
 #GCON_Kly_China
 Klyden 战略总览:中国
@@ -3925,10 +3925,10 @@ Klyden 战略总览:法国（续）
 
 
 #GCON_Kly_German
-Klyden's Strategy Overview: Germany
-^Another candidate for the number ２ spot, Germany has many advantages and many issues to start the game with. First, you enjoy top quality units across the board in Europe. Your colonial troops are also very good. Unfortunately it鈥檚 tough to build enough of what you need and also protect the homeland. This is another position that benefits from sending some home troops out to your colonies. While you have a fair number of colonies overseas, the issue for you is they are divided up into small blocks that make them difficult to defend. One of your goals will be to get overland communications established between colonies in Africa. Unfortunately that means you are going to probably have to go after the English to do it, which will be a tall order. If/when you do go to war with England, you want a short quick war to get your gains and then give you a chance to consolidate before the full force of the English economy is brought to bear against you. It also means a lot of prep work to protect what you have, especially in the Pacific. You can also follow the French strategy of sending part of your battleship fleet out to the colonies for some early protection and offensive support. When it comes to your neighbors on the continent, a case can be made to try to hammer the Netherlands or Belgium, but again, you have to be somewhat careful as they have quite a few overseas possessions and troops from those can give your own colonies issues. France is a tough neighbor that you probably want to deal with later. Scandinavia is a possible opponent, but it will be a tough nut to crack. Good benefits include additional industrial production centers to help build up the army and navy for later campaigns. Sooner or later, you will have to face the Russians.  
+Klyden 战略总览:德国
+^另一个二号种子候选,德国在开局时既有诸多优势,也有不少问题。首先,您能在欧洲享受一流的部队质量。您的殖民部队也非常出色。不幸的是,您很难同时建造足够所需的设施并保护本土。这是另一个受益于向殖民地派遣本土部队的局面。虽然您在海外拥有相当数量的殖民地,但问题在于它们被分割成若干小块,难以防守。您的目标之一是建立殖民地之间的陆地交通线。不幸的是,这就意味着您可能不得不先对英国动手,这将是一个艰巨的任务。一旦/若您真的对英国开战,您需要一场短促而迅捷的战争,以夺取战果并巩固阵地,然后在英国的全部经济实力对您施压之前休养生息。这也意味着您需要进行大量的准备工作来保护您已拥有的东西,尤其是在太平洋地区。您也可以效仿法国的策略,将部分战列舰舰队派往殖民地,以提供早期保护和进攻支援。当涉及到您在欧洲大陆上的邻国时,可以考虑攻击荷兰或比利时,但同样需要谨慎,因为他们拥有相当多的海外领土,来自这些地方的军队会给您自己的殖民地带来麻烦。法国是一个强大的邻国,您可能希望稍后再与其交锋。斯堪的纳维亚是一个可能的对手,但要攻克它将非常困难。好的收益包括获得额外的工业生产中心,有助于为后来的战役建立陆军和海军。早晚,您将不得不面对俄国人。
 ^
-^Click $LINK<here=GCON_Kly_German_Contd> to continue.
+^点击$LINK<此处=GCON_Kly_German_Contd>继续阅读。
 
 
 #GCON_Kly_German_Contd
