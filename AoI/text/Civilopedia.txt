@@ -386,7 +386,6 @@ GCON_Queen_Wilhelmina
 ^拥有此属性的单位具有防空评级,可能会击落攻击该单位所在格子的敌方飞机。
 ^
 ^注意,拥有此加成的单位'叠加'的累积效果上限为四(４)个单位。这意味着第四个单位之后不再有额外的防空评级。
-
 #GCON_Acknowledgements
 致谢
 ^任何有见识的文明玩家都知道,制作这样的硬核情景需要大量的工作。因此,
@@ -410,8 +409,6 @@ GCON_Queen_Wilhelmina
 {BadKharma}:伟大的文明玩家,一直支持帝国时代(AoI)。
 {MarineCorps}:多年来忍受我的胡闹并为我的文件提供托管。
 {Recon１５９１}:多年来为我带来无数欢笑,并提供充足的服务器空间。
-
-
 #GCON_Agreements
 外交协议
 ^
@@ -424,15 +421,11 @@ GCON_Queen_Wilhelmina
 ^
 {军事同盟}
 ^你同意联合攻击特定文明,与{通行权}相辅相成。研究$LINK<工业化ＩＩ=TECH_Industrialization_II>后可用。
-
-
 #GCON_Airfields
 机场
 ^机场的作用方式与城市中的$LINK<机场=BLDG_Airfield>对空军单位的作用相同。要建造机场,将工人移动到任何中立或拥有的地块,然后选择建造机场单位动作。建造机场会消耗该工人。机场可以作为重新部署任务的目的地。所有空中任务都可以从机场起飞,并且在机场重新部署的飞机数量没有限制。机场只能由建造它的玩家使用。但如果机场落入另一个文明的领土,则机场仅供其所在领土的玩家使用(除非他们尚未研究$LINK<双翼战斗机Ｉ=TECH_Biplane_Fighters_I>,此时机场会被摧毁)。机场只能在没有其他改良的地块上建造,道路和铁路除外。
 ^
 ^建造机场单位动作在研究$LINK<双翼战斗机Ｉ=TECH_Biplane_Fighters_I>科技后可用。
-
-
 #GCON_Air_American
 空军单位:美国
 ^下方列出所有美国空军单位。注意,所有[战斗机]单位可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。所有[轰炸机]单位彼此$LINK<淘汰=GCON_Obsolete>[按序列]。详情请查看各单位条目。
@@ -456,9 +449,6 @@ GCON_Queen_Wilhelmina
 *$LINK<马丁 NBS-１ 轰炸机=PRTO_NBS１>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_American>查看美国海军飞机。
-
-
-
 #GCON_Air_Austrian
 空军单位:奥匈帝国
 ^下方列出所有奥匈帝国空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
@@ -482,8 +472,6 @@ GCON_Queen_Wilhelmina
 *$LINK<齐柏林 施塔肯 R VI 出口轰炸机=PRTO_Staaken>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看奥匈帝国海军飞机。
-
-
 #GCON_Air_Balcan
 空军单位:巴尔干国家
 ^下方列出所有巴尔干空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
@@ -505,8 +493,6 @@ GCON_Queen_Wilhelmina
 *$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看巴尔干海军飞机。
-
-
 #GCON_Air_Belgium
 空军单位:比利时
 ^下方列出所有比利时空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
@@ -528,8 +514,6 @@ GCON_Queen_Wilhelmina
 *$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看比利时海军飞机。
-
-
 #GCON_Air_Boer
 空军单位:布尔共和国
 ^下方列出所有布尔空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
@@ -551,9 +535,6 @@ GCON_Queen_Wilhelmina
 *$LINK<戈塔 G.IV 出口轰炸机=PRTO_Gotha４_Austria>
 *$LINK<戈塔 G.V 出口轰炸机=PRTO_Gotha５>
 *$LINK<齐柏林 施塔肯 R VI 出口轰炸机=PRTO_Staaken>
-
-
-
 #GCON_Air_British
 空军单位:大不列颠
 ^下方列出所有英国空军单位。注意,所有[战斗机]单位可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。所有[轰炸机]单位彼此$LINK<淘汰=GCON_Obsolete>[按序列]。详情请查看各单位条目。
@@ -582,8 +563,6 @@ GCON_Queen_Wilhelmina
 *$LINK<索普维斯 蝾螈式 对地攻击战斗机=PRTO_Salamander>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_British>查看英国皇家海军航空兵飞机。
-
-
 #GCON_Air_French
 空军单位:法国
 ^下方列出所有法国空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
@@ -607,8 +586,6 @@ GCON_Queen_Wilhelmina
 *$LINK<法尔曼 F.１４０ 超级大力神轰炸机=PRTO_F１４０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看法国海军航空兵飞机。
-
-
 #GCON_Air_Generic
 空军单位:通用
 ^下方飞机为法国出口型号。一般而言,这些单位相比其他法国飞机型号少一点生命值。
@@ -630,8 +607,6 @@ GCON_Queen_Wilhelmina
 {双翼轰炸机:}
 *$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
 *$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
-
-
 #GCON_Air_German
 空军单位:德国
 ^下方列出所有德国空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
@@ -660,8 +635,6 @@ GCON_Queen_Wilhelmina
 *$LINK<AEG J.II 对地攻击战斗机=PRTO_J２>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_German>查看德国帝国海军飞机。
-
-
 #GCON_Air_Italian
 空军单位:意大利
 ^下方列出所有意大利空军单位。注意,所有[战斗机]单位可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。所有[轰炸机]单位彼此$LINK<淘汰=GCON_Obsolete>[按序列]。详情请查看各单位条目。
@@ -684,8 +657,6 @@ GCON_Queen_Wilhelmina
 *$LINK<卡普罗尼 Ca.４６ 轰炸机=PRTO_Caproni４６>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看意大利皇家海军飞机。
-
-
 #GCON_Air_Japanese
 空军单位:日本
 ^下方列出所有日本空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
@@ -707,8 +678,6 @@ GCON_Queen_Wilhelmina
 *$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Japanese>查看日本帝国海军航空队飞机。
-
-
 #GCON_Air_Lowlands
 空军单位:尼德兰
 ^下方列出所有荷兰空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
@@ -730,8 +699,6 @@ GCON_Queen_Wilhelmina
 *$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看荷兰海军飞机。
-
-
 #GCON_Air_Ottoman
 空军单位:奥斯曼帝国
 ^下方列出所有奥斯曼空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
@@ -755,9 +722,6 @@ GCON_Queen_Wilhelmina
 *$LINK<齐柏林 施塔肯 R VI 出口轰炸机=PRTO_Staaken>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看奥斯曼帝国海军飞机。
-
-
-
 #GCON_Air_Portugal
 空军单位:葡萄牙
 ^下方列出所有葡萄牙空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
@@ -779,9 +743,6 @@ GCON_Queen_Wilhelmina
 *$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看葡萄牙海军飞机。
-
-
-
 #GCON_Air_Russian
 空军单位:俄国
 ^下方列出所有俄国空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
@@ -803,8 +764,6 @@ GCON_Queen_Wilhelmina
 *$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看俄国帝国海军航空兵飞机。
-
-
 #GCON_Air_Scandinavia
 空军单位:斯堪的纳维亚
 ^下方列出所有斯堪的纳维亚空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
@@ -828,9 +787,6 @@ GCON_Queen_Wilhelmina
 *$LINK<齐柏林 施塔肯 R VI 出口轰炸机=PRTO_Staaken>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看斯堪的纳维亚海军飞机。
-
-
-
 #GCON_Air_Spain
 空军单位:西班牙
 ^以下列出西班牙全部空中单位。所有双翼机单位彼此可直接$LINK<升级=GCON_Upgrade>[按顺序]。详情请查阅各条目。
@@ -852,8 +808,6 @@ GCON_Queen_Wilhelmina
 *$LINK<法曼 F.６０ 歌利亚轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看西班牙舰队航空兵飞机。
-
-
 #GCON_Air_Missions
 空中任务
 ^
@@ -879,8 +833,6 @@ GCON_Queen_Wilhelmina
 ^
 {转场任务(Ctrl-R)}
 ^该单位转场至另一城市或航母,距离可达飞机作战半径的六倍。
-
-
 #GCON_Amphibious_Attack
 两栖攻击
 ^
@@ -891,8 +843,6 @@ GCON_Queen_Wilhelmina
 *$LINK<英国皇家海军陆战队轻步兵=PRTO_Royal_Marine>
 *$LINK<美国海军陆战队员=PRTO_US_Marine>
 *$LINK<美国一战海军陆战队员=PRTO_US_Marine_WW１>
-
-
 #GCON_Armored_Recon
 装甲侦察
 ^拥有此奖励的单位速度快(拥有三点移动力,可跟上骑兵及炮队),并具备一定的防御值。
@@ -900,8 +850,6 @@ GCON_Queen_Wilhelmina
 ^然而,它们最有价值的特性是能够多看见地图一格(按文明３术语,即雷达奖励),以及$LINK<控制区=GCON_ZOC>奖励——允许拥有此奖励的单位对紧邻八格范围实施控制(即对进入该区域的敌方单位进行防御性炮击)。
 ^
 ^此奖励仅授予装甲车单位,在某些情况下(二代以上),由于车辆的装甲防护,可额外获得一点生命值。
-
-
 #GCON_Army_Corps
 军团
 ^当$LINK<精锐=GCON_Experience>单位在战斗中获胜时,可生产$LINK<军团=PRTO_Corps>单位。具体而言,一次幸运的$LINK<精锐=GCON_Experience>单位胜利可孕育一位$LINK<伟人=GCON_Leaders>。将此伟人送回你的某座城市,即可将其转化为军团单位。
@@ -914,13 +862,9 @@ GCON_Queen_Wilhelmina
 ^
 {侦察}
 ^军团凭借其内置侦察兵可看见两格范围外的地块。军团施加$LINK<控制区=GCON_ZOC>,可在一回合内$LINK<多次攻击=GCON_Blitz_Attack>,并可$LINK<掠夺地块=GCON_Pillage>。
-
-
 #GCON_Army_Eligible
 适建军团单位
 ^拥有此奖励的单位是唯一可装入$LINK<军团=PRTO_Corps>的单位。点击$LINK<此处=GCON_Army_Corps>了解这些单位的详情。
-
-
 #GCON_Arty_American
 炮兵:美国
 ^以下列出美国全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -952,8 +896,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Austrian
 炮兵:奥匈帝国
 ^以下列出奥匈帝国全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -984,8 +926,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Balcan
 炮兵:巴尔干国家
 ^以下列出巴尔干国家全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -1013,8 +953,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Romania
 炮兵:罗马尼亚
 ^以下列出罗马尼亚全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -1041,8 +979,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产并需[工业]资源。
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Belgium
 炮兵:比利时
 ^以下列出比利时全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -1070,7 +1006,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
 #GCON_Arty_Boer
 炮兵:布尔共和国
 ^以下列出布尔全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -1100,8 +1035,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产并需[工业]资源。
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_British
 炮兵:大不列颠
 ^以下列出英国陆军全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -1134,8 +1067,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_French
 炮兵:法国
 ^以下列出法国全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -1166,8 +1097,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Generic
 炮兵:通用
 ^以下列出通用炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -1193,9 +1122,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产并需[工业]资源。
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
-
 #GCON_Arty_German
 炮兵:德国
 ^以下列出德国全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -1229,8 +1155,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Italian
 炮兵:意大利
 ^以下列出意大利全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -1255,8 +1179,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Japanese
 炮兵:日本
 ^以下列出日本全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -1284,8 +1206,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Lowlands
 炮兵:尼德兰
 ^以下列出荷兰全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -1313,8 +1233,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Ottoman
 炮兵:奥斯曼帝国
 ^以下列出土耳其全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
@@ -1344,8 +1262,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Portugal
 炮兵:葡萄牙
 ^以下为葡萄牙所有炮兵部队，每种类型（如山炮、野战炮等）按[顺序]直接$LINK<升级=GCON_Upgrade>，高射炮除外。详情请查阅各部队条目。
@@ -1373,8 +1289,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Romania
 炮兵:罗马尼亚
 ^以下为罗马尼亚所有炮兵部队，每种类型（如山炮、野战炮等）按[顺序]直接$LINK<升级=GCON_Upgrade>，高射炮除外。详情请查阅各部队条目。
@@ -1402,8 +1316,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Russian
 炮兵:俄国
 ^以下为俄国所有炮兵部队，每种类型（如山炮、野战炮等）按[顺序]直接$LINK<升级=GCON_Upgrade>，高射炮除外。详情请查阅各部队条目。
@@ -1429,8 +1341,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Scandinavia
 炮兵:斯堪的纳维亚
 ^以下为斯堪的纳维亚所有炮兵部队，每种类型（如山炮、野战炮等）按[顺序]直接$LINK<升级=GCON_Upgrade>，高射炮除外。详情请查阅各部队条目。
@@ -1460,8 +1370,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Arty_Spain
 炮兵:西班牙
 ^以下为西班牙所有炮兵部队，每种类型（如山炮、野战炮等）按[顺序]直接$LINK<升级=GCON_Upgrade>，高射炮除外。详情请查阅各部队条目。
@@ -1487,8 +1395,6 @@ GCON_Queen_Wilhelmina
 {化学武器:}自动生产
 *$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
 *$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
-
-
 #GCON_Assimilation
 同化
 ^
@@ -1498,15 +1404,11 @@ GCON_Queen_Wilhelmina
 ^
 ^此过程可能持续多回合，但能降低遭受$LINK<敌意宣传=GCON_Espionage>的风险，
 因此具有实用价值。
-
-
 #GCON_Auto-Production
 自动生产
 ^
 ^[自动生产]是指由特定奇观按固定间隔自动生成特定种类部队的机制。这些部队通常具有特殊属性或优势。自动生产
 确保若您想获得此类部队，则研究将沿特定方向发展。
-
-
 #GCON_Barricades
 高级堑壕工事
 ^
@@ -1518,8 +1420,6 @@ GCON_Queen_Wilhelmina
 ^* 遭受攻击时获得１００％防御加成。
 ^* 堑壕工事的$LINK<控制区=GCON_ZOC>仍对高级堑壕工事生效。
 ^* 任何部队在下一回合前均无法越过该堑壕工事。
-
-
 #GCON_BB_American
 战列舰:美国
 ^本剧本中的美国海军战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
@@ -1541,8 +1441,6 @@ GCON_Queen_Wilhelmina
 *$LINK<新墨西哥级=PRTO_New_Mexico>
 *$LINK<田纳西级=PRTO_Tennessee_BB>
 *$LINK<科罗拉多级=PRTO_Colorado>
-
-
 #GCON_BB_Austrian
 战列舰:奥匈帝国
 ^本剧本中的奥匈帝国海军（K.u.K. Kriegsmarine）战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
@@ -1559,8 +1457,6 @@ GCON_Queen_Wilhelmina
 {无畏舰:}
 *$LINK<特格特霍夫级=PRTO_Tegetthoff>
 *$LINK<代用君主级=PRTO_Ersatz_Monarch>
-
-
 #GCON_BB_British
 战列舰:大不列颠
 ^本剧本中的皇家海军战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
@@ -1581,8 +1477,6 @@ GCON_Queen_Wilhelmina
 *$LINK<伊丽莎白女王级=PRTO_QE>
 *$LINK<复仇级=PRTO_Revenge>
 *$LINK<N３ 级=PRTO_N３>
-
-
 #GCON_BB_French
 战列舰:法国
 ^本剧本中的法国海军（Marine Nationale）战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
@@ -1599,8 +1493,6 @@ GCON_Queen_Wilhelmina
 ^
 {超级无畏舰:}
 *$LINK<里昂级=PRTO_Lyon>
-
-
 #GCON_BB_German
 战列舰:德国
 ^本剧本中的德国海军（Kaiserliche Marine）战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
@@ -1621,8 +1513,6 @@ GCON_Queen_Wilhelmina
 *$LINK<巴伐利亚级=PRTO_Bayern>
 *$LINK<萨克森级=PRTO_Sachsen>
 *$LINK<L ２０ a 级=PRTO_L２０a>
-
-
 #GCON_BB_Italian
 战列舰:意大利
 ^本剧本中的意大利皇家海军（Regia Marina）战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
@@ -1643,8 +1533,6 @@ GCON_Queen_Wilhelmina
 {超级无畏舰:}
 *$LINK<安德烈亚·多里亚级=PRTO_Doria>
 *$LINK<弗朗切斯科·卡拉乔洛级=PRTO_Caracciolo>
-
-
 #GCON_BB_Japan
 战列舰:日本
 ^本剧本中的日本帝国海军战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
@@ -1665,8 +1553,6 @@ GCON_Queen_Wilhelmina
 *$LINK<扶桑级=PRTO_Ise>
 *$LINK<长门级=PRTO_Nagato>
 *$LINK<土佐级=PRTO_Tosa>
-
-
 #GCON_BB_Russian
 战列舰:俄国
 ^本剧本中的俄罗斯帝国海军战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
@@ -1683,27 +1569,19 @@ GCON_Queen_Wilhelmina
 {无畏舰:}
 *$LINK<甘古特级=PRTO_Gangut>
 *$LINK<玛丽亚皇后级=PRTO_Mariya>
-
-
 #GCON_Blitz_Attack
 闪电攻击
 ^
 ^具备闪电攻击能力的部队，每拥有１点移动力即可对敌方部队实施一次攻击。
-
-
 #GCON_Bombardment_in_Ports
 港口轰炸
 ^
 ^停泊于码头或抛锚的船只无法迅速机动。因此，驻泊于港口（即位于正遭轰炸的沿海城市地块）的海军部队，
 在面对轰炸攻击时尤其脆弱。
-
-
 #GCON_Capital_Importance
 首都的重要性
 ^需要规划的事项之一是，本土驻守的部队通常为正规军而非老兵。首都自游戏早期便能生产老兵部队，而其他城市通常无法获得此项能力。首都
 事务繁忙，鉴于地面部队的造价高昂，您应致力于在首都实现产能最大化。
-
-
 #GCON_Carrier
 航空母舰
 ^
@@ -1715,30 +1593,21 @@ GCON_Queen_Wilhelmina
 {德国:} $LINK<奥索尼亚级 CVL=PRTO_Ausonia>。
 {日本:} $LINK<凤翔号级 CVL=PRTO_Hosho>。
 {通用:} $LINK<水上飞机供应舰=PRTO_Seaplane_Tender>。
-
-
 #GCON_Collateral_Damage
 附带伤害
 ^
 ^拥有“附带伤害”能力的单位在攻击时,可能会破坏被攻击格
 内的改良设施,代表战斗（而非炮击）对改良设施、当地建筑
 或居民造成的损害。
-
-
 #GCON_Chem_Weapon
 化学武器
 ^拥有此加成的单位可通过炮击消灭敌方地面部队;它们在使用后即“消耗”殆尽,类似于原版文明３中的“巡航导弹”。
-
-
 #GCON_Coastal_Artillery
 海岸炮兵
 ^拥有此加成的单位为陆基部队,具备击沉敌方战舰的能力。
-
-
 #GCON_Colony
 殖民地
 ^[殖民地]在帝国时代(AoI)中是你$LINK<领土=GCON_Territory>之外$LINK<资源=GCON_ResourcesN>的重要来源。它们还可用于生产$LINK<原材料=PRTO_Raw_Materials>,这是任何高得分文明的生命线。除自然资源和原材料外,殖民地还允许许多阵营建造独有的海外单位。请注意,[大多数]殖民城市已预先布置在地图上（即非洲、中东、亚洲等）。不过,对于想投身“殖民事业”的文明而言,南美洲（以及中美洲南部和加勒比海部分岛屿）在每座城市下都拥有殖民主义资源。因此,若你想与$LINK<非殖民文明=GCON_Neutral_Powers>争夺令人垂涎的殖民主义资源,拉丁美洲便是首选（顺带一提:墨西哥拥有工业资源）。
-
 #GCON_Colonial_Powers
 殖民国
 ^
@@ -1748,8 +1617,6 @@ GCON_Queen_Wilhelmina
 ^
 {殖民国劣势}:
 ^殖民国拥有遍布各地的殖民地,必须依靠强大的海军加以防卫,且殖民地所处地区地理条件不利,难以防御。同时还必须承受更高程度的腐败。
-
-
 #GCON_Combat
 战斗
 ^
@@ -1770,8 +1637,6 @@ GCON_Queen_Wilhelmina
 ^拥有$LINK<海军基地=BLDG_Naval_Base>的城市可在一回合内完全治愈海上单位。
 ^拥有$LINK<机场=BLDG_Airfield>的城市可在一回合内完全治愈空中单位。
 ^拥有$LINK<红十字会成员资格=BLDG_Red_Cross>的文明可在敌方领土上恢复。
-
-
 #GCON_Commerce
 商业
 ^
@@ -1787,14 +1652,10 @@ GCON_Queen_Wilhelmina
 ^* 娱乐民众以产生$LINK<笑脸=GCON_Happy_Faces>。
 ^
 ^通过[内政顾问]界面上的税收滑块可设定税收收入在这三个类别中的分配。
-
-
 #GCON_Convoy_Escort
 护航
 ^
 ^此 designation 授予任何适合为珍贵的$LINK<蒸汽运输船=PRTO_Steam_Transport>或$LINK<运输船队=PRTO_Convoy>护航的军舰。这些单位通常拥有６～７点移动力。
-
-
 #GCON_Corruption
 腐败与浪费
 ^
@@ -1820,16 +1681,12 @@ GCON_Queen_Wilhelmina
 ^通过公路或铁路网络与首都相连也可降低腐败与浪费。
 ^
 ^$LINK<我们热爱国王日=GCON_We_Love_The_King_Day>也可降低浪费。
-
-
 #GCON_Craters
 弹坑
 ^
 ^在非城市格中,某些炮击攻击可能导致弹坑产生。当一次炮击攻击消灭了方格内最后一个单位或地形改良时,可能会形成弹坑。与污染类似,弹坑的存在会使该格的产出、商业与粮食各减少１。
 ^
 {清除弹坑}:弹坑可由$LINK<工人=GCON_Worker_Jobs>清理。
-
-
 #GCON_Cruisers_American
 巡洋舰:美国
 ^美国海军在帝国时代豪华版(AoI Deluxe)中操作着多种不同类型的巡洋舰:
@@ -1856,8 +1713,6 @@ GCON_Queen_Wilhelmina
 {战列巡洋舰:}
 ^
 ^*$LINK<列克星敦级=PRTO_Lexington>
-
-
 #GCON_Cruisers_Austrian
 巡洋舰:奥匈帝国
 ^奥匈帝国海军在帝国时代豪华版(AoI Deluxe)中操作着多种不同类型的巡洋舰:
@@ -1875,8 +1730,6 @@ GCON_Queen_Wilhelmina
 ^
 ^*$LINK<斯帕恩海军上将级=PRTO_Spaun>
 ^*$LINK<改进型斯帕恩海军上将级=PRTO_Novara>
-
-
 #GCON_Cruisers_British
 巡洋舰:大不列颠
 ^皇家海军在帝国时代豪华版(AoI Deluxe)中操作着多种不同类型的巡洋舰:
@@ -1906,8 +1759,6 @@ GCON_Queen_Wilhelmina
 ^*$LINK<狮级=PRTO_Lion>
 ^*$LINK<胡德级=PRTO_Hood>
 ^*$LINK<G３ 级=PRTO_G３>
-
-
 #GCON_Cruisers_French
 巡洋舰:法国
 ^法国海军在帝国时代豪华版(AoI Deluxe)中操作着多种不同类型的巡洋舰:
@@ -1926,8 +1777,6 @@ GCON_Queen_Wilhelmina
 {轻巡洋舰:}
 ^
 ^*$LINK<杜盖级=PRTO_Duguay>
-
-
 #GCON_Cruisers_German
 巡洋舰:德国
 ^德国海军在帝国时代豪华版(AoI Deluxe)中操作着多种不同类型的巡洋舰:
@@ -1958,8 +1807,6 @@ GCON_Queen_Wilhelmina
 ^*$LINK<德弗林格级=PRTO_Derfflinger>
 ^*$LINK<马肯森级=PRTO_Mackensen>
 ^*$LINK<埃扎特·约克级=PRTO_Ersatz_Yorck>
-
-
 #GCON_Cruisers_Italian
 巡洋舰:意大利
 ^意大利皇家海军在帝国时代豪华版(AoI Deluxe)中操作着多种不同类型的巡洋舰:
@@ -1978,8 +1825,6 @@ GCON_Queen_Wilhelmina
 {轻巡洋舰:}
 ^
 ^*$LINK<尼诺·比肖级=PRTO_Bixio>
-
-
 #GCON_Cruisers_Japanese
 巡洋舰:日本
 ^大日本帝国海军在帝国时代豪华版(AoI Deluxe)中操作着多种不同类型的巡洋舰:
@@ -2007,8 +1852,6 @@ GCON_Queen_Wilhelmina
 ^*$LINK<伊吹级=PRTO_Ibuki>
 ^*$LINK<金刚级=PRTO_Kongo>
 ^*$LINK<天城级=PRTO_Amagi>
-
-
 #GCON_Cruisers_Russian
 巡洋舰:俄国
 ^俄罗斯帝国海军在帝国时代豪华版(AoI Deluxe)中操作着多种不同类型的巡洋舰:
@@ -2031,8 +1874,6 @@ GCON_Queen_Wilhelmina
 {战列巡洋舰:}
 ^
 ^*$LINK<博罗季诺级=PRTO_Borodino_BC>
-
-
 #GCON_Culture
 文化
 ^
@@ -2051,8 +1892,6 @@ GCON_Queen_Wilhelmina
 （用于决定$LINK<抵抗=GCON_Resistance>）时、与对手进行外交,或
 当你和对手对同一地块均有合法主张时,它都会发挥作用。在所有情况下,
 如果你的文明在文化上优于对手,那便是优势——而且差距越大越好。
-
-
 #GCON_DD_and_SS_American
 驱逐舰/鱼雷艇/潜艇:美国
 ^以下鱼雷艇$LINK<升级=GCON_Upgrade>按每隔一代的序列直接升级为后续驱逐舰（克莱姆森级至改良克莱姆森级除外）。点击相应条目了解详情。
@@ -2080,8 +1919,6 @@ GCON_Queen_Wilhelmina
 ^*$LINK<L级=PRTO_L-usa>
 ^*$LINK<O级=PRTO_O>
 ^*$LINK<S级=PRTO_S_SS>
-
-
 #GCON_DD_and_SS_Austrian
 驱逐舰/鱼雷艇/潜艇:奥匈帝国
 ^以下驱逐舰$LINK<升级=GCON_Upgrade>按序列直接相互升级。点击相应条目了解详情。
@@ -2095,8 +1932,6 @@ GCON_Queen_Wilhelmina
 {潜艇:}通用型
 ^
 ^*$LINK<通用近海潜艇=PRTO_Coastal_SS>
-
-
 #GCON_DD_and_SS_British
 驱逐舰/鱼雷艇/潜艇:大不列颠
 ^以下鱼雷艇$LINK<升级=GCON_Upgrade>按每隔一代的序列直接升级为后续驱逐舰（S级至改良W级除外）。点击相应条目了解详情。
@@ -2123,8 +1958,6 @@ GCON_Queen_Wilhelmina
 ^*$LINK<H级=PRTO_H>
 ^*$LINK<L级=PRTO_L>
 ^*$LINK<改良L级=PRTO_Improved_L>
-
-
 #GCON_DD_and_SS_French
 驱逐舰/鱼雷艇/潜艇:法国
 ^以下鱼雷艇$LINK<升级=GCON_Upgrade>按每隔一代的序列直接升级为后续驱逐舰（布拉巴斯克级至沙卡尔级除外）。点击相应条目了解详情。
@@ -2150,8 +1983,6 @@ GCON_Queen_Wilhelmina
 ^*$LINK<安菲特里特级=PRTO_Amphitrite>
 ^*$LINK<阿米德级=PRTO_Armide>
 ^*$LINK<奥伯恩级=PRTO_OByrne>
-
-
 #GCON_DD_and_SS_German
 驱逐舰/鱼雷艇/潜艇:德国
 ^以下鱼雷艇$LINK<升级=GCON_Upgrade>按每隔一代的序列直接升级为后续驱逐舰（１９１８型至１９２２型除外）。点击相应条目了解详情。
@@ -2175,8 +2006,6 @@ GCON_Queen_Wilhelmina
 ^*$LINK<U５０级=PRTO_U５０>
 ^*$LINK<UB III型级=PRTO_UB１００>
 ^*$LINK<UB１２０级=PRTO_UB１２０>
-
-
 #GCON_DD_and_SS_Italian
 驱逐舰/鱼雷艇/潜艇:意大利
 ^以下鱼雷艇$LINK<升级=GCON_Upgrade>按每隔一代的序列直接升级为后续驱逐舰。
@@ -2201,8 +2030,6 @@ GCON_Queen_Wilhelmina
 ^*$LINK<水母级=PRTO_Medusa>
 ^*$LINK<F级=PRTO_F>
 ^*$LINK<普罗瓦诺级=PRTO_Provano>
-
-
 #GCON_DD_and_SS_Japanese
 驱逐舰/鱼雷艇/潜艇:日本
 ^以下驱逐舰$LINK<升级=GCON_Upgrade>按每隔一代的序列直接相互升级（峰风级至野风级除外）。点击相应条目了解详情。
@@ -2222,8 +2049,6 @@ GCON_Queen_Wilhelmina
 ^*$LINK<荷兰VII型级=PRTO_Holland>
 ^*$LINK<KD-１级=PRTO_KD１>
 ^*$LINK<KD-２级=PRTO_KD２>
-
-
 #GCON_DD_and_SS_Russian
 驱逐舰/鱼雷艇/潜艇:俄国
 ^以下鱼雷艇$LINK<升级=GCON_Upgrade>按每隔一代的序列直接升级为后续驱逐舰。点击相应条目了解详情。
@@ -2247,14 +2072,10 @@ GCON_Queen_Wilhelmina
 ^*$LINK<凯曼级=PRTO_Kaiman>
 ^*$LINK<海豹级=PRTO_Nerpa>
 ^*$LINK<AG级=PRTO_AG>
-
-
 #GCON_Discovery
 重大发现
 ^
 ^如果你以该加成建造一个伟大奇观,你将自动获得两（２）项免费科技进展。
-
-
 #GCON_Disorder
 内乱
 ^
@@ -2270,8 +2091,6 @@ GCON_Queen_Wilhelmina
 ^
 ^当城市中不快乐的市民多于快乐的市民时就会爆发内乱。唯一的补救办法是改善
 $LINK<心情=GCON_Moods>的城市居民状态。
-
-
 #GCON_Draft
 征兵
 ^每个城市每回合可征召部分人口,具体数量取决于当前实行的$LINK<政府=GCON_Governments>。要使用征召功能,请在城市显示界面点击征召按钮。你只能从人口在２０或以上的城市征召市民。
@@ -2296,8 +2115,6 @@ $LINK<心情=GCON_Moods>的城市居民状态。
 ^*$LINK<一战加拿本土著警卫队=PRTO_Canadian_Home_Gd_WW１>
 ^*$LINK<一战澳大利亚本土警卫队=PRTO_Aussie_Home_Gd_WW１>
 ^*$LINK<一战新西兰本土警卫队=PRTO_Kiwi_Home_Gd_WW１>
-
-
 #GCON_El-J_RM_Strategies
 El Justo 的原材料战略
 ^兑现这些$LINK<原材料=PRTO_Raw_Materials>起初看起来似乎相当艰巨。然而,实际上并不像看上去那么令人头疼。
@@ -2313,8 +2130,6 @@ El Justo 的原材料战略
 ^停靠港是指位于优越出发位置的城市。我的意思是,它是一个区域性的枢纽,位于能够接收来自其他城市的原材料单位的地理位置。换句话说,内陆城市可以将原材料送到这个枢纽城市,然后在那里装载到等待中的蒸汽运输船上,再航行回到你的某个胜利点数地点。在帝国时代(AoI)中没有预设的停靠港。请自行判断;不过我通常使用最短距离方法。
 ^
 ^点击$LINK<此处=GCON_El-J_RM_Strategies_２>继续。
-
-
 #GCON_El-J_RM_Strategies_２
 El Justo 的原材料战略(续２)
 ^一旦你能够扩张一些帝国疆域,你就要开始寻找更好、更高效的停靠港。例如,如果你扮演德国,你可能会寻找地中海或其他地区的港口,以更便利地运输你的原材料。在中非建立联系也是德国的另一个目标,因为这便于原材料从内陆运输（即东西向通行）。
@@ -2324,7 +2139,6 @@ El Justo 的原材料战略(续２)
 ^我几乎总是等到能用原材料单位完全装满我的商船队运输船后才出发。这取决于a.)我在该地区有多少城市和b.)我在该中队中有多少蒸汽运输船单位。船队越大,我等待的时间就越长。等待不是什么大问题。原材料单位迟早会被兑现,多等几个回合不会要命。
 ^
 ^点击$LINK<此处=GCON_El-J_RM_Strategies_３>继续。
-
 #GCON_El-J_RM_Strategies_３
 El Justo 的原材料战略(续３)
 ^你可能会注意到,AI喜欢派已经夺得原材料单位的部队去战斗。那么,消灭该部队,你就能获得原材料单位。别犹豫,兄弟!能拿就拿（无论AI给你什么——毕竟在帝国时代(AoI)中是残酷竞争的世界）。
@@ -2332,15 +2146,11 @@ El Justo 的原材料战略(续３)
 ^如果你拥有铁和煤的必要资源,建议铺设从内陆到停靠港的铁路网。一旦我在这些海外地区站稳脚跟,我会征召一批次等的殖民单位,把它们全部驻扎在铁路沿线。这保证了从所谓内陆的任何地方到枢纽或停靠港的移动力为０。看到AI堵塞我的公路/铁路网是最令人烦恼的事。
 ^
 ^虽然兑现原材料是[绝对关系到胜利]的关键,但阻止敌人获得也同样有价值。考虑组建一些巡洋舰和更快的驱逐舰,在海外担任商船袭击者的角色。你会惊讶地发现,你经常能够挑落那些几乎确定装有夺得原材料的敌方运输船。持续、警惕且贯穿整个游戏的反航运行动绝对会为你在胜利点数竞赛中提供更多缓冲。
-
-
 #GCON_Embassies
 大使馆
 ^每个文明在游戏开始时在每个对手的首都城市都有一个[大使馆]。这些大使馆使你能够针对第三方签署$LINK<通行权协议和军事联盟=GCON_Agreements>。大使馆还允许你开始建立情报网。
 ^
 ^外交任务的执行需要花费金币。点击$LINK<此处=GCON_Espionage>查看间谍选项的详细说明。
-
-
 #GCON_Espionage
 间谍
 ^
@@ -2366,7 +2176,6 @@ $LINK<间谍=TECH_Espionage>,此界面即可使用。
 ^
 ^运营成本选项允许你设置针对当前任务你愿意承担的风险等级。
 执行和取消任务的控件也位于此区域。 (More...)
-
 #DESC_GCON_Espionage
 ^
 ^以下是可以执行的间谍任务列表（注意,大多数任务在
@@ -2388,8 +2197,6 @@ $LINK<间谍=TECH_Espionage>,此界面即可使用。
 ^
 {破坏生产 -}使用间谍摧毁对手
 城市生产栏中的所有$LINK<盾=GCON_Shields>。
-
-
 #GCON_Espionage_Missions
 间谍行动
 ^
@@ -2419,7 +2226,6 @@ $LINK<间谍=TECH_Espionage>,此界面即可使用。
 {建立大使馆 -}试图与当前选定的文明建立大使馆。
 ^
 {安插间谍 -}此选项试图在当前选定的文明中安插一名间谍。（续...）
-
 #DESC_GCON_Espionage_Missions
 ^
 ^（续）
@@ -2438,8 +2244,6 @@ $LINK<间谍=TECH_Espionage>,此界面即可使用。
 {破坏生产 -}使用间谍摧毁对手
 城市生产栏中的所有$LINK<盾=GCON_Shields>。
 ^
-
-
 #GCON_Experience
 战斗经验
 ^
@@ -2463,1399 +2267,1397 @@ $LINK<间谍=TECH_Espionage>,此界面即可使用。
 {战场晋升}
 ^当你的一个单位在战斗中获胜时,它有机会获得战斗经验并晋升
 到下一级别。
-
-
 #GCON_Explode
-Building Explosions
+建筑爆炸
 ^
-^Buildings with this trait are susceptible to accidental explosions which cause death (loss of population points), destruction (loss of buildings within that city), and pollution (within the radius of that city).
+^具有此特性的建筑易发生意外爆炸,可能造成人员死亡（损失人口点）、建筑损毁（损失该城市内的建筑）以及污染（污染波及城市范围）。
 
 
 #GCON_Extras
-Extras Folders
+Extras 文件夹
 ^
-^Files inside of these folders are ones that we did not use for the final, polished version. However, many of these files are alternatives to what we finally decided on. Therefore, take a look through these folders because there are some goodies in there that may be useful for another civ mod or scenario. These Extras folders are located in the AoI directory, right next to the Art and Text folders.
+^这些文件夹内的文件是我们最终打磨版本中未采用的素材。不过,其中许多文件是我们最终所选内容的替代方案。请浏览这些文件夹,因为里面有些好东西可能对其他文明 mod 或情景剧本有用。这些 Extras 文件夹位于 帝国时代(AoI) 目录下,紧邻 Art 和 Text 文件夹。
 
 
 
 #GCON_FE_CR
-Fast Escort or Convoy Raider
+快速护航／袭击商船
 ^
-^These warships, with 8 or 9 movement points, are capable of performing two additional roles above and beyond their normal tasking:
+^这些军舰拥有８或９点移动力,除执行常规任务外,还能承担以下两种额外角色：
 ^
-^As a {Fast Escort}, they are capable of matching the speed of $LINK<Steam Transports=PRTO_Steam_Transport> and $LINK<Transport Convoys=PRTO_Convoy>, with additional movement points left over to combat enemy vessels.
+^作为{快速护航}使用时,它们能够匹配 $LINK<蒸汽运输船=PRTO_Steam_Transport> 与 $LINK<运输船队=PRTO_Convoy> 的速度,且仍有富余的移动力用于与敌方舰艇交战。
 ^
-^Another use for these warships is as a {Convoy Raider}, preying on $LINK<Steam Transports=PRTO_Steam_Transport> and $LINK<Transport Convoys=PRTO_Convoy>, whether they are escorted or not. {Convoy Raiders} typically hunt in packs, with some units taking out the escorts while others attack the transports.
+^这些军舰的另一用途是担任{袭击商船}者,猎杀 $LINK<蒸汽运输船=PRTO_Steam_Transport> 与 $LINK<运输船队=PRTO_Convoy>,无论其是否有护航。{袭击商船}者通常集群作战,部分单位负责消灭护航舰,其余单位则攻击运输船。
 
 
 #GCON_First
-Great First
+重大开局
 ^
-^You automatically receive two (2) free tech advances if you build a Great Wonder with this bonus.
+^若你建造具有此奖励的奇观,即可自动获得２项免费科技突破。
 
 
 #GCON_Food
-Food
+农业
 ^
-^[Every citizen must eat one food per turn or die.] Luckily, most citizens labor in
-the areas around their city, yielding some combination of food, $LINK<shields=GCON_Shields>,
-and $LINK<commerce=GCON_Commerce>, and feeding themselves in the process.
-^   In some cases, a citizen produces more food than he needs and the excess is put into
-his city's food storage box each turn. When it is full, the storage is emptied and the city grows, adding
-one citizen to its population.
-^   In other cases, a city does not grow enough food to sustain its population, so food
-is drawn out of the storage box to make up the shortfall. If a city cannot feed its
-population either from new production or stored food, one of its citizens {starves} and is killed off.
-^   Food production fundamentally depends upon the terrain within the city radius, because citizens
-laboring there produce food. When the [City Display] is open, you can see what the citizens are producing.
+^[每位市民每回合必须消耗１份粮食,否则便会饿死。]幸运的是,大多数市民在
+城市周边地区劳作,产出粮食、$LINK<工业=GCON_Shields>和
+$LINK<商业=GCON_Commerce> 的某种组合,劳作的同时也养活了自己。
+^   在某些情况下,市民产出的粮食超过自身所需,余粮每回合都会被存入
+城市的粮食储备箱。储备箱一旦存满便会被清空,城市随之增长,新增
+１名人口。
+^   在另一些情况下,城市的产粮不足以养活现有人口,便
+会从储备箱中取出粮食以弥补缺口。若城市既无法依靠新产粮食、也
+无法依靠储备粮食来养活人口,就会有一名市民{饿死}而被削减。
+^   粮食产出从根本上取决于城市范围内的地形,因为
+在此劳作的市民会生产粮食。打开[城市显示]后,即可查看市民的产出。
 ^
-^{A citizen working			Produces this much food}
-^Flood plains				3	5 if irrigated.
-^Grasslands					3	6 if irrigated.
-^Plains						2	5 if irrigated.
-^Hills						2	cannot be irrigated.
-^Forests					2	cannot be irrigated.
-^Coastal					1	cannot be irrigated.
-^Sea						1	cannot be irrigated.
-^Jungle						1	cannot be irrigated.
-^Tundra					1	cannot be irrigated.
-^Fresh Water Lake			2	cannot be irrigated.
+^{市民劳作的地块			产粮量}
+^泛滥平原				３	若灌溉则为５。
+^草原						３	若灌溉则为６。
+^平原						２	若灌溉则为５。
+^丘陵						２	无法灌溉。
+^森林					２	无法灌溉。
+^海岸						１	无法灌溉。
+^海洋						１	无法灌溉。
+^丛林						１	无法灌溉。
+^冻土					１	无法灌溉。
+^淡水湖					２	无法灌溉。
 ^
-^Note that some $LINK<natural resources=GCON_ResourcesN> provide bonus food as well.
+^请注意,部分 $LINK<自然资源=GCON_ResourcesN> 也会提供额外的粮食。
 
 
 #GCON_Fortresses
-Trench Works
+堑壕工事
 ^
-^Standard trench works (aka fortress) can be built by any worker unit and no tech is needed to do it. However, when a civilization has learned $LINK<Industrialization II=TECH_Industrialization_II>, its workers know how to construct advanced trenchworks (aka barricade). Military units inside these bastions have a few advantages.
+^任何工人单位都可建造标准堑壕工事（即要塞）,无需任何科技前提。但当某文明学会 $LINK<工业化 II=TECH_Industrialization_II> 后,其工人便懂得如何建造高级堑壕工事（即关隘）。驻守于这些堡垒内的军事单位享有一些优势。
 ^
-^* They get a 50% defensive bonus if attacked.
-^* They have a $LINK<zone of control=GCON_ZOC> and fire at passing enemy units without receiving return fire.
+^* 受到攻击时可获得 ５０% 的防御加成。
+^* 拥有 $LINK<控制范围=GCON_ZOC>,可在不遭到还击的情况下向经过的敌方单位开火。
 ^
-^{Upgrade} A worker can improve a fortress by building $LINK<Advanced Trench Works=GCON_Barricades>.
+^{升级}工人可以通过建造 $LINK<高级堑壕工事=GCON_Barricades> 来加固要塞。
 
 
 #GCON_Greetings_From_Vuldacon
-Greetings From Vuldacon
+Vuldacon 的问候
 ^
 ^
-^Welcome to {Age Of Imperialism v4 Deluxe}
+^欢迎游玩 {Age Of Imperialism v４ Deluxe}。
 ^
-^I want to express my Sincere Appreciation and Thanks to El Justo for creating this magnificent game.
+^我要向 El Justo 致以最诚挚的谢意,感谢他创作了这款伟大的游戏。
 ^
-^This Final version of AoI has required thousands of hours of work to complete and contains the combined essence of many years of knowledge, creativity and effort to develop. 
+^AoI 的最终版本凝聚了数千小时的心血,凝聚了多年积累的知识、创意与开发热情。
 ^
-^It has been an honor and indeed my pleasure to work with El Justo who is a Great guy and knowledgeable Historian with a creative mind. It has been rewarding to work as a member of the Team to collectively complete AoI v4.
+^能与 El Justo 共事是我的荣幸,也是我莫大的快乐——他为人极佳,是一位博学的历史学家,富于创意思维。作为团队的一员,与大家齐心协力完成 AoI v４,令我受益匪浅。
 ^
-^On behalf of El Justo and the Team, we hope you will enjoy AoI v4 as much as we enjoyed making it :)
+^我谨代表 El Justo 及整个团队,希望你能像我们享受开发过程一样,尽情享受 AoI v４ :)
 ^
-^{Good Luck and Remember to have some Fun in Life... :)}
+^{祝你好运,也记得享受生活中的乐趣……:)}
 ^
-^{Cheers,}
+^{干杯,}
 ^{Vuldacon}
 
 
 #GCON_Governments
-Governments
+政体
 ^
-^There are eleven forms of government controlling the various countries in the world. Each has advantages and disadvantages. The type of government you have is determined by the country you play. The type of government you have determines:
+^全球共存在１１种政体,分别统治不同的国家。每种政体各有利弊。你的政体由所选择的国家决定,而政体类型又会决定以下几点：
 ^
-^How efficient your $LINK<civil engineers=PRTO_Civil_Engineer> are (how quickly they get their jobs done).
-^How much $LINK<Corruption and Waste=GCON_Corruption> affects your civilization.
-^The number of citizens you can $LINK<draft=GCON_Draft> per turn.
-^The number of military units that can be used as $LINK<military police=GCON_Moods>.
-^The number of military units you can have before you must $LINK<support=GCON_Unit_Support> them from your
-$LINK<treasury=GCON_Treasury>.
+^你的 $LINK<土木工程师=PRTO_Civil_Engineer> 工作效率（完成任务的速度）。
+^你的文明受 $LINK<腐败与浪费=GCON_Corruption> 影响的程度。
+^你每回合可以 $LINK<征兵=GCON_Draft> 的市民数量。
+^可用作 $LINK<军警=GCON_Moods> 的军事单位数量。
+^在需要从 $LINK<国库=GCON_Treasury>
+$LINK<拨款维持=GCON_Unit_Support> 之前,你所能拥有的军事单位数量。
 ^
-^The possible government types are:
-^* $LINK<Anarchy=GOVT_Anarchy>
-^* $LINK<Meiji Oligarchy=GOVT_Meiji_Oligarchy>
-^* $LINK<Tsarist Monarchy=GOVT_Tsarist_Monarchy>
-^* $LINK<Oligarchic Republic=GOVT_Oligarchic_Republic>
-^* $LINK<French Third Republic=GOVT_French_Third_Republic>
-^* $LINK<Deutsches Reich=GOVT_Deutsches_Reich>
-^* $LINK<Federal Republic=GOVT_Federal_Republic>
-^* $LINK<Nominal Constitutional Monarchy=GOVT_Nominal_Const_Monarchy>
-^* $LINK<Absolute Monarchy=GOVT_Absolute_Monarchy>
-^* $LINK<Constitutional Monarchy=GOVT_Const_Monarchy>
-^* $LINK<Islamic Sultanate=GOVT_Islamic_Sultanate>
-^* $LINK<Dual Monarchy=GOVT_Dual_Monarchy>
-^* $LINK<Italian Constitutional Monarchy=GOVT_Const_Monarchy_Italy>
+^可选的政体类型包括：
+^* $LINK<无政府=GOVT_Anarchy>
+^* $LINK<明治寡头政治=GOVT_Meiji_Oligarchy>
+^* $LINK<沙皇专制=GOVT_Tsarist_Monarchy>
+^* $LINK<寡头共和=GOVT_Oligarchic_Republic>
+^* $LINK<法兰西第三共和国=GOVT_French_Third_Republic>
+^* $LINK<德意志帝国=GOVT_Deutsches_Reich>
+^* $LINK<联邦共和国=GOVT_Federal_Republic>
+^* $LINK<名义君主立宪=GOVT_Nominal_Const_Monarchy>
+^* $LINK<绝对君主制=GOVT_Absolute_Monarchy>
+^* $LINK<君主立宪制=GOVT_Const_Monarchy>
+^* $LINK<伊斯兰苏丹国=GOVT_Islamic_Sultanate>
+^* $LINK<二元君主国=GOVT_Dual_Monarchy>
+^* $LINK<意大利君主立宪=GOVT_Const_Monarchy_Italy>
 ^
-^You may not change your form of government during the game.
+^游戏过程中你无法更换政体。
 
 
 #GCON_Ground_Attack
-Ground-Attack Fighters
-^These fighters have the dual roles of air superiority and ground attack, and can deal a substantial amount of damage to any land target.
+对地攻击战斗机
+^这些战斗机兼具争夺制空权与对地攻击双重角色,能够对任何陆地目标造成相当可观的伤害。
 
 
 #GCON_Ground_Abyssinia
-Ground Units: Abyssinia
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:阿比西尼亚
+^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-^{Foot Units:}
-^$LINK<Abyssinian Rifleman=PRTO_Abyssinian_Rifleman> | $LINK<Abyssinian Infantry=PRTO_Abyssinian_Infantry>
+^{步兵单位:}
+^$LINK<阿比西尼亚步枪兵=PRTO_Abyssinian_Rifleman> | $LINK<阿比西尼亚步兵=PRTO_Abyssinian_Infantry>
 ^
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
+^$LINK<民兵=PRTO_Militia> | $LINK<一战民兵=PRTO_Militia_WW１>
 ^
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Abyssinia. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+^{两栖:此类型无法建造,在阿比西尼亚自动生产。}
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+^{海外:需要[工业]资源。}
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+^{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+^{装甲车:}
+^$LINK<奥斯汀 Mk３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+^{坦克:此类单位需要[殖民主义]资源。}
+^$LINK<FT-１７ 轻型坦克=PRTO_FT１７>
+^$LINK<雷诺 NC 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Ground_American
-Ground Units: United States
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:美国
+^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-^{Regular Army units:} These types are buildable only in areas with access to the [Industry] resource. 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<US Infantry=PRTO_US_Infantry> | $LINK<US Infantry WW1=PRTO_US_Infantry_WW1>
+^{正规军步兵:此类单位仅可在拥有[工业]资源的地区建造。}
+^$LINK<本土警卫队=PRTO_Home_Gd> | $LINK<一战本土警卫队=PRTO_Home_Gd_WW１>
+^$LINK<美国步兵=PRTO_US_Infantry> | $LINK<一战美国步兵=PRTO_US_Infantry_WW１>
 ^
-^$LINK<US Cavalry=PRTO_US_Cavalry>
+^$LINK<美国骑兵=PRTO_US_Cavalry>
 ^
-^$LINK<US Marine WW1=PRTO_US_Marine_WW1>
+^$LINK<一战美国海军陆战队=PRTO_US_Marine_WW１>
 ^
-^These types can't be built but are autoproduced in the U.S.: 
-^{Amphibious:}$LINK<US Marine=PRTO_US_Marine>
+^以下类型无法建造,在美国自动生产:
+^{两栖:}$LINK<美国海军陆战队=PRTO_US_Marine>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
-^*$LINK<US Volunteer Infantry=GCON_US_Vol_Infantry>
-^*$LINK<US Volunteer Cavalry=GCON_US_Vol_Cavalry>
+^{海外:需要[殖民主义]资源。}
+^*$LINK<美国志愿步兵=GCON_US_Vol_Infantry>
+^*$LINK<美国志愿骑兵=GCON_US_Vol_Cavalry>
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. They directly $LINK<upgrade=GCON_Upgrade> to one another [in sequence].
-^*$LINK<Gatling Gun Battery=PRTO_Gatling_Gun> 
-^*$LINK<Colt M1895 MG Btln=PRTO_Colt_M1895>
-^*$LINK<Browning M1917 MG Btln=PRTO_Browning_M1917>
-^*$LINK<Browning M1919 MG Btln=PRTO_Browning_M1919>
+^{机枪单位:此类单位仅可在拥有[工业]资源的地区建造,按[顺序]依次直接 $LINK<升级=GCON_Upgrade>。}
+^*$LINK<加特林机枪连=PRTO_Gatling_Gun>
+^*$LINK<柯尔特 M１８９５ 机枪营=PRTO_Colt_M１８９５>
+^*$LINK<勃朗宁 M１９１７ 机枪营=PRTO_Browning_M１９１７>
+^*$LINK<勃朗宁 M１９１９ 机枪营=PRTO_Browning_M１９１９>
 ^
-^{LMG:Autoproduced:} $LINK<Chauchat LMG Btln=PRTO_US_Chauchat> | $LINK<BAR LMG Btln=PRTO_BAR>
+^{自动生产的轻机枪:}$LINK<绍沙轻机枪营=PRTO_US_Chauchat> | $LINK<BAR 轻机枪营=PRTO_BAR>
 
 
 
 #GCON_Ground_Argentina
-Ground Units: Argentina
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:阿根廷
+^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-^{Foot Units:}
-^$LINK<Argentine Rifleman=PRTO_Argentinian_Rifleman> | $LINK<Argentine Infantry=PRTO_Argentinian_Infantry>
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^{步兵单位:}
+^$LINK<阿根廷步枪兵=PRTO_Argentinian_Rifleman> | $LINK<阿根廷步兵=PRTO_Argentinian_Infantry>
+^$LINK<民兵=PRTO_Militia> | $LINK<一战民兵=PRTO_Militia_WW１>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Argentina. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+^{两栖:此类型无法建造,在阿根廷自动生产。}
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+^{海外:需要[工业]资源。}
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+^{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+^{装甲车:}
+^$LINK<奥斯汀 Mk３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+^{坦克:此类单位需要[殖民主义]资源。}
+^$LINK<FT-１７ 轻型坦克=PRTO_FT１７>
+^$LINK<雷诺 NC 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Ground_Austrian
-Ground Units: Austria-Hungary
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:奥匈帝国
+^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-^{Regular Army foot units:} These types are buildable only in areas with access to the [Industry] resource.
+^{正规军步兵:此类单位仅可在拥有[工业]资源的地区建造。}
 ^ 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW１=PRTO_Home_Gd_WW１>
-^$LINK<Austrian Infantry=PRTO_Austrian_Infantry> | $LINK<Austrian Infantry WW１=PRTO_Austrian_Infantry_WW１>
-^$LINK<Hungarian Infantry=PRTO_Hungarian_Infantry> | $LINK<Hungarian Infantry WW１=PRTO_Hungarian_Infantry_WW１>
+^$LINK<本土警卫队=PRTO_Home_Gd> | $LINK<一战本土警卫队=PRTO_Home_Gd_WW１>
+^$LINK<奥匈步兵=PRTO_Austrian_Infantry> | $LINK<一战奥匈步兵=PRTO_Austrian_Infantry_WW１>
+^$LINK<匈牙利步兵=PRTO_Hungarian_Infantry> | $LINK<一战匈牙利步兵=PRTO_Hungarian_Infantry_WW１>
 ^
-^$LINK<Austrian Cavalry=PRTO_Austrian_Cavalry>
+^$LINK<奥匈骑兵=PRTO_Austrian_Cavalry>
 ^
-^{Mountain Infantry:} Autoproduced in Austria.
-^$LINK<Landessch眉tzen Infantry WW１=PRTO_Landesschutzen>
+^{山地步兵:在奥匈帝国自动生产。}
+^$LINK<一战地方射手步兵=PRTO_Landesschutzen>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Austria: 
+^{两栖:此类型无法建造,在奥匈帝国自动生产:}
 ^
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
+^{海外:需要[殖民主义]资源。}
 ^
-^$LINK<Austrian Overseas Infantry=PRTO_Austrian_Infantry>
+^$LINK<奥匈海外步兵=PRTO_Austrian_Infantry>
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. They directly $LINK<upgrade=GCON_Upgrade> to one another [in sequence] )except for the Chauchat).
+^{机枪单位:此类单位仅可在拥有[工业]资源的地区建造,按[顺序]依次直接 $LINK<升级=GCON_Upgrade> )不包括绍沙轻机枪)。
 ^
-^*$LINK<Maxim MG Btln=PRTO_Maxim_Austria> 
-^*$LINK<Schwarzloze MG Btln=PRTO_Schwarzloze>
+^*$LINK<马克沁机枪营=PRTO_Maxim_Austria>
+^*$LINK<施瓦茨洛泽机枪营=PRTO_Schwarzloze>
 
 
 
 #GCON_Ground_Balcan
-Ground Units: Balkan Nations
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:巴尔干国家
+^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-^{Regular Army foot units:} These types are buildable only in areas with access to the [Industry] resource.
+^{正规军步兵:此类单位仅可在拥有[工业]资源的地区建造。}
 ^ 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<Greek Infantry=PRTO_Greek_Infantry> | $LINK<Greek Infantry WW1=PRTO_Greek_Infantry_WW1>
-^$LINK<Serbian Infantry=PRTO_Serbian_Infantry> | $LINK<Serbian Infantry WW1=PRTO_Serbian_Infantry_WW1>
-^$LINK<Bulgarian Infantry=PRTO_Bulgarian_Infantry> | $LINK<Bulgarian Infantry WW1=PRTO_Bulgarian_Infantry_WW1>
+^$LINK<本土警卫队=PRTO_Home_Gd> | $LINK<一战本土警卫队=PRTO_Home_Gd_WW１>
+^$LINK<希腊步兵=PRTO_Greek_Infantry> | $LINK<一战希腊步兵=PRTO_Greek_Infantry_WW１>
+^$LINK<塞尔维亚步兵=PRTO_Serbian_Infantry> | $LINK<一战塞尔维亚步兵=PRTO_Serbian_Infantry_WW１>
+^$LINK<保加利亚步兵=PRTO_Bulgarian_Infantry> | $LINK<一战保加利亚步兵=PRTO_Bulgarian_Infantry_WW１>
 ^
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in the Balkans: 
+^{两栖:此类型无法建造,在巴尔干国家自动生产:}
 ^
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
+^{海外:需要[殖民主义]资源。}
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:}
+^{机枪单位:}
 ^
-^$LINK<Maxim Machine Gun Btln=PRTO_Maxim_Export>
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 
 #GCON_Ground_Belgium
-Ground Units: Belgium
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:比利时
+^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-^{Regular Army foot units:} These types are buildable only in areas with access to the [Industry] resource. 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<Belgian Infantry=PRTO_Belgian_Infantry> | $LINK<Belgian Infantry WW1=PRTO_Belgian_Infantry_WW1>
+^{正规军步兵:此类单位仅可在拥有[工业]资源的地区建造。}
+^$LINK<本土警卫队=PRTO_Home_Gd> | $LINK<一战本土警卫队=PRTO_Home_Gd_WW１>
+^$LINK<比利时步兵=PRTO_Belgian_Infantry> | $LINK<一战比利时步兵=PRTO_Belgian_Infantry_WW１>
 ^
-^$LINK<Belgian Cavalry=PRTO_Belgian_Cavalry>
+^$LINK<比利时骑兵=PRTO_Belgian_Cavalry>
 ^
-^This type can't be built but are autoproduced in Belgium: 
+^以下类型无法建造,在比利时自动生产:
 ^
-^{Amphibious:} $LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+^{两栖:}$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^This type can't be built but are autoproduced in the Belgian Congo: 
+^以下类型无法建造,在比属刚果自动生产:
 ^
-^$LINK<Force Publique Infantry circa 1895=PRTO_Force_Publique_1895>
-^$LINK<Force Publique Infantry=PRTO_Force_Publique>
+^$LINK<１８９５ 年公共部队步兵=PRTO_Force_Publique_１８９５>
+^$LINK<公共部队步兵=PRTO_Force_Publique>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
+^{海外:需要[殖民主义]资源。}
 ^
-^$LINK<Belgian Colonial Infantry=PRTO_Belgian_Congo_Infantry>
+^$LINK<比利时殖民地步兵=PRTO_Belgian_Congo_Infantry>
 ^
-^$LINK<Belgian Colonial Cavalry=PRTO_Belgian_Cavalry>
+^$LINK<比利时殖民地骑兵=PRTO_Belgian_Cavalry>
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. They directly $LINK<upgrade=GCON_Upgrade> to one another [in sequence].
-^*$LINK<Hotchkiss M1897 MG Btln=PRTO_Hotchkiss_M1897>
-^{Autoproduced:LMG:} $LINK<Madsen MG Btln=PRTO_Madsen> 
-^*$LINK<Hotchkiss M1914 MG Btln=PRTO_Hotchkiss_M1914>
+^{机枪单位:此类单位仅可在拥有[工业]资源的地区建造,按[顺序]依次直接 $LINK<升级=GCON_Upgrade>。}
+^*$LINK<哈奇开斯 M１８９７ 机枪营=PRTO_Hotchkiss_M１８９７>
+^{自动生产的轻机枪:}$LINK<麦德森机枪营=PRTO_Madsen>
+^*$LINK<哈奇开斯 M１９１４ 机枪营=PRTO_Hotchkiss_M１９１４>
 
 #PRTO_Lewis_Gun_Aussie
-^This model of the Lewis Machine Gun is available to the British Empire in $LINK<Australia=GOOD_Australia>. It does not upgrade.
+^这款路易斯机枪型号供大英帝国在 $LINK<澳大利亚=GOOD_Australia> 使用。它无法升级。
 ^
-^{Bonuses:} $LINK<attack multiple times during a turn=GCON_Blitz_Attack>; $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{奖励:}$LINK<一回合内多次攻击=GCON_Blitz_Attack>;$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire> 加成;$LINK<步兵支援=GCON_Infantry_Support> 加成
 ^
-^Click $LINK<here=GCON_Ground_British_Contd_2> to learn more about machine gun units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British_Contd_２> 了解大英帝国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Lewis_Gun_Aussie
-^The Lewis Gun was a pre-WWI era American design of machine gun most widely used by the British and Imperial armies  that continued to see service all the way through to WWII. It is visually distinctive because of the wide tubular  cooling shroud around the barrel, and the top mounted drum magazines. The Lewis gun or Lewis Automatic Machine Rifle was invented by US Army Colonel Isaac Newton Lewis in 1911 but was not instantly adopted by the Americans. This may have been due to a clash of personalities with the American selection officer. It could fire 550 .303 rounds per minute. The gun weighed 12 kg (28 lb), only about half as much as a typical machine gun of the era such as the Vickers machine gun, and was primarily chosen because it could be carried and used by a single soldier. It was also relatively cheap at about one sixth the cost of a Vickers, and was issued in droves to soldiers on the Western Front. In total only 62 parts made up the gun. (Six Lewis guns could be produced in the same time as a Vickers gun.)
+^路易斯机枪是一战前由美国设计的机枪,被英国及帝国军队广泛使用,一直服役到二战时期。其外观特征显著:枪管外包裹着宽大的管状散热套筒,并采用顶置的弹鼓供弹。路易斯机枪（又称路易斯自动机枪）由美国陆军上校艾萨克·牛顿·路易斯于 １９１１ 年发明,但并未立即被美军采用,这可能源于其与美军选型官员之间的个人冲突。该枪每分钟可发射 ５５０ 发 .３０３ 弹药。枪身重 １２ 公斤（２８ 磅）,约为同时代机枪（如维克斯机枪）的一半,主要因其可由单兵携带操作而受到青睐。其造价也相对低廉,大约只有维克斯机枪的六分之一,因此在西线战场被大量配发。整枪仅由 ６２ 个零件组成。（生产 ６ 挺路易斯机枪的时间相当于 １ 挺维克斯机枪。）
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Weight: 28 pounds (13 kg)
-^Length: 50.5 inches (1,280 mm)
-^Barrel length: 26.5 inches (670 mm)
-^Width: 4.5 inches (110 mm)
-^Cartridge: .303 British, .30-06 Springfield
-^Action: Gas operated
-^Rate of fire: 500–600 rounds/min
-^Muzzle velocity: 2440 ft/s
-^Effective range: 880 yards (800 m)
-^Maximum range: 3,500 yards (3,200 m)
-^Feed system: 47 or 97-round drum magazine
-^Sights: Blade and Tangent Leaf
+^重量:２８ 磅（１３ 公斤）
+^全长:５０.５ 英寸（１,２８０ 毫米）
+^枪管长度:２６.５ 英寸（６７０ 毫米）
+^宽度:４.５ 英寸（１１０ 毫米）
+^弹药:.３０３ 英制、.３０-０６ 春田
+^动作方式:导气式
+^射速:５００-６００ 发/分
+^初速:２,４４０ 英尺/秒
+^有效射程:８８０ 码（８００ 米）
+^最大射程:３,５００ 码（３,２００ 米）
+^供弹方式:４７ 或 ９７ 发弹鼓
+^瞄准具:刀形与切线式觇孔
 
 #GCON_Ground_Boer
-Ground Units: Boer Republics
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:布尔共和国
+^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-^{Foot Units:}
-^$LINK<Boer Rifleman=PRTO_Boer_Rifleman> | $LINK<Boer Infantry=PRTO_Boer_Infantry>
+^{步兵单位:}
+^$LINK<布尔步枪兵=PRTO_Boer_Rifleman> | $LINK<布尔步兵=PRTO_Boer_Infantry>
 ^
-^$LINK<Boer Commando=PRTO_Boer_Commando> 
+^$LINK<布尔突击队=PRTO_Boer_Commando>
 ^
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
+^$LINK<民兵=PRTO_Militia> | $LINK<一战民兵=PRTO_Militia_WW１>
 ^
-^$LINK<Boer Light Cavalry=PRTO_Boer_Cavalry>
+^$LINK<布尔轻骑兵=PRTO_Boer_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in the Boer Republics. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+^{两栖:此类型无法建造,在布尔共和国自动生产。}
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+^{海外:需要[工业]资源。}
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^*$LINK<Maxim Machine Gun=PRTO_Maxim_Export> 
-^*$LINK<Maschinengewehr 08=PRTO_MG_08_Boer>
-^*$LINK<Maschinengewehr 08/15=PRTO_MG_15_Boer>
-^*$LINK<Maschinengewehr 08/18=PRTO_MG_18_Boer>
+^{机枪单位:}
+^*$LINK<马克沁机枪=PRTO_Maxim_Export>
+^*$LINK<MG ０８ 机枪=PRTO_MG_０８_Boer>
+^*$LINK<MG ０８/１５ 机枪=PRTO_MG_１５_Boer>
+^*$LINK<MG ０８/１８ 机枪=PRTO_MG_１８_Boer>
 ^
-^{Armored Cars:} 
-^$LINK<Minerva Armoured Car=PRTO_Minerva>
+^{装甲车:}
+^$LINK<密涅瓦装甲车=PRTO_Minerva>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+^{坦克:此类单位需要[殖民主义]资源。}
+^$LINK<FT-１７ 轻型坦克=PRTO_FT１７>
+^$LINK<雷诺 NC 轻型坦克=PRTO_Renault_NC>
 
 
 
 #GCON_Ground_Brazil
-Ground Units: Brazil
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:巴西
+^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-^{Foot Units:}
-^$LINK<Brazilian Rifleman=PRTO_Brazilian_Rifleman> | $LINK<Brazilian Infantry=PRTO_Brazilian_Infantry>
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^{步兵单位:}
+^$LINK<巴西步枪兵=PRTO_Brazilian_Rifleman> | $LINK<巴西步兵=PRTO_Brazilian_Infantry>
+^$LINK<民兵=PRTO_Militia> | $LINK<一战民兵=PRTO_Militia_WW１>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Brazil. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+^{两栖:此类型无法建造,在巴西自动生产。}
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+^{海外:需要[工业]资源。}
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+^{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+^{装甲车:}
+^$LINK<奥斯汀 Mk３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+^{坦克:此类单位需要[殖民主义]资源。}
+^$LINK<FT-１７ 轻型坦克=PRTO_FT１７>
+^$LINK<雷诺 NC 轻型坦克=PRTO_Renault_NC>
 
 
 
 #GCON_Ground_British
-Ground Units: British Empire
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:大英帝国
+^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-^{Regular Army foot units:} These types are buildable only in areas with access to the [Industry] resource. 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<British Infantry=PRTO_Tommy> | $LINK<British Infantry WW1=PRTO_Tommy_WW1>
-^{Autoproduced:} $LINK<Royal Scottish Highlander Infantry WW1=PRTO_Highlander> | $LINK<Irish Infantry WW1=PRTO_Irish_Infantry_WW1>
+^{正规军步兵:此类单位仅可在拥有[工业]资源的地区建造。}
+^$LINK<本土警卫队=PRTO_Home_Gd> | $LINK<一战本土警卫队=PRTO_Home_Gd_WW１>
+^$LINK<英国步兵=PRTO_Tommy> | $LINK<一战英国步兵=PRTO_Tommy_WW１>
+^{自动生产:}$LINK<皇家苏格兰高地步兵(一战)=PRTO_Highlander> | $LINK<爱尔兰步兵(一战)=PRTO_Irish_Infantry_WW１>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in the United Kingdom: 
-^$LINK<Royal Marine Light Infantry=PRTO_Royal_Marine> 
+^{两栖:此类型无法建造,在联合王国自动生产:}
+^$LINK<皇家海军陆战队轻步兵=PRTO_Royal_Marine>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
-^$LINK<British Colonial Infantry=PRTO_British_Colonial_Infantry>
+^{海外:需要[殖民主义]资源。}
+^$LINK<英国殖民地步兵=PRTO_British_Colonial_Infantry>
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Commonwealth foot units:} The following units require the requisite country resource. Some can't be built.
-^$LINK<Canadian Home Guard=PRTO_Canadian_Home_Gd> | $LINK<Canadian Home Guard WW1=PRTO_Canadian_Home_Gd_WW1>
-^$LINK<Canadian Infantry=PRTO_Canadian_Infantry> | $LINK<Canadian Infantry WW1=PRTO_Canadian_Infantry_WW1>
-^$LINK<Australian Home Guard=PRTO_Aussie_Home_Gd> | $LINK<Australian Home Guard WW1=PRTO_Aussie_Home_Gd_WW1>
-^$LINK<Australian Infantry=PRTO_Australian_Infantry> | $LINK<Australian Infantry WW1=PRTO_Australian_Infantry_WW1>
-^$LINK<New Zealand Home Guard=PRTO_Kiwi_Home_Gd> | $LINK<New Zealand Home Guard WW1=PRTO_Kiwi_Home_Gd_WW1>
-^$LINK<New Zealand Infantry=PRTO_NZ_Infantry> | $LINK<New Zealand Infantry WW1=PRTO_NZ_Infantry_WW1>
+^{英联邦步兵:以下单位需要相应国家资源,部分类型无法建造。}
+^$LINK<加拿大本土警卫队=PRTO_Canadian_Home_Gd> | $LINK<一战加拿大本土警卫队=PRTO_Canadian_Home_Gd_WW１>
+^$LINK<加拿大步兵=PRTO_Canadian_Infantry> | $LINK<一战加拿大步兵=PRTO_Canadian_Infantry_WW１>
+^$LINK<澳大利亚本土警卫队=PRTO_Aussie_Home_Gd> | $LINK<一战澳大利亚本土警卫队=PRTO_Aussie_Home_Gd_WW１>
+^$LINK<澳大利亚步兵=PRTO_Australian_Infantry> | $LINK<一战澳大利亚步兵=PRTO_Australian_Infantry_WW１>
+^$LINK<新西兰本土警卫队=PRTO_Kiwi_Home_Gd> | $LINK<一战新西兰本土警卫队=PRTO_Kiwi_Home_Gd_WW１>
+^$LINK<新西兰步兵=PRTO_NZ_Infantry> | $LINK<一战新西兰步兵=PRTO_NZ_Infantry_WW１>
 ^
-^$LINK<British Indian Infantry=PRTO_British_Indian_Infantry> | $LINK<British Indian Infantry WW1=PRTO_Indian_Infantry_WW1>
-^$LINK<Gurkha Rifleman 1895=PRTO_Gurkha_1895> | $LINK<Gurkha Rifleman WW1=PRTO_Gurkha>
-^$LINK<South African Infantry WW1=PRTO_S_African_Infantry_WW1> | $LINK<Egyptian Expeditionary Force Infantry WW1=PRTO_EEF_Infantry>
-^$LINK<British Askari 1895=PRTO_British_Askari_1895> | $LINK<British Askari WW1=PRTO_British_Askari>
+^$LINK<英属印度步兵=PRTO_British_Indian_Infantry> | $LINK<一战英属印度步兵=PRTO_Indian_Infantry_WW１>
+^$LINK<１８９５ 年廓尔喀步枪兵=PRTO_Gurkha_１８９５> | $LINK<一战廓尔喀步枪兵=PRTO_Gurkha>
+^$LINK<一战南非步兵=PRTO_S_African_Infantry_WW１> | $LINK<一战埃及远征军步兵=PRTO_EEF_Infantry>
+^$LINK<１８９５ 年英国阿斯卡里=PRTO_British_Askari_１８９５> | $LINK<一战英国阿斯卡里=PRTO_British_Askari>
 ^
-^Click $LINK<here=GCON_Ground_British_Contd_2> to display Page Two, British machine guns and mounted troops.
+^点击 $LINK<此处=GCON_Ground_British_Contd_２> 查看第二页:大英帝国的机枪与骑乘部队。
 
 
-#GCON_Ground_British_Contd_2
-Ground Units: British Empire Cont'd
-^{British Army machine gun units:} These types are buildable only in areas with access to the [Industry] resource.  
+#GCON_Ground_British_Contd_２
+地面单位:英帝国(续)
+{英军机枪单位:}这些类型仅在拥有[工业]资源的地区才能建造。  
 ^
-^$LINK<Maxim Machine Gun=PRTO_Maxim_GB> | $LINK<Vickers Machine Gun=PRTO_Vickers>
+^$LINK<马克沁机枪=PRTO_Maxim_GB> | $LINK<维克斯机枪=PRTO_Vickers>
 ^
-^{LMG:Autoproduced:}
-^$LINK<British Lewis Machine Gun=PRTO_Lewis_Gun>
+{轻机枪:自动生产:}
+^$LINK<英军路易斯机枪=PRTO_Lewis_Gun>
 ^
-^{Commonwealth machine gun units:} The following units require the requisite country resource. Click on the individual entries for more information.
-^$LINK<Canadian Maxim Machine Gun=PRTO_Maxim_GB> | $LINK<Canadian Vickers Machine Gun=PRTO_Vickers>
+{英联邦机枪单位:}下列单位需要相应的国家资源。点击各条目查看更多信息。
+^$LINK<加拿大马克沁机枪=PRTO_Maxim_GB> | $LINK<加拿大维克斯机枪=PRTO_Vickers>
 ^
-^$LINK<ANZAC Maxim Machine Gun=PRTO_Maxim_GB> | $LINK<ANZAC Vickers Machine Gun=PRTO_Vickers>
+^$LINK<澳新军团马克沁机枪=PRTO_Maxim_GB> | $LINK<澳新军团维克斯机枪=PRTO_Vickers>
 ^
-^{LMG:Autoproduced:}
-^$LINK<Canadian Lewis Machine Gun=PRTO_Lewis_Gun>  
-^$LINK<Australian Lewis Machine Gun=PRTO_Lewis_Gun>
+{轻机枪:自动生产:}
+^$LINK<加拿大路易斯机枪=PRTO_Lewis_Gun>  
+^$LINK<澳大利亚路易斯机枪=PRTO_Lewis_Gun>
 ^
-^{British Army mounted units:} This type is buildable only in areas with access to the [Industry] resource.  
-^$LINK<British Cavalry=PRTO_British_Cavalry>
+{英军骑乘单位:}此类型仅在拥有[工业]资源的地区才能建造。  
+^$LINK<英军骑兵=PRTO_British_Cavalry>
 ^
-^{Commonwealth mounted units:} The following units require the requisite country resource. Click on the individual entries for more information.
-^$LINK<Canadian Mounted Infantry=PRTO_Canadian_Cavalry>
+{英联邦骑乘单位:}下列单位需要相应的国家资源。点击各条目查看更多信息。
+^$LINK<加拿大骑乘步兵=PRTO_Canadian_Cavalry>
 ^
-^$LINK<Australian Light Horse=PRTO_Australian_Cavalry>
+^$LINK<澳大利亚轻骑兵=PRTO_Australian_Cavalry>
 ^
-^$LINK<New Zealand Light Horse=PRTO_NZ_Cavalry>
+^$LINK<新西兰轻骑兵=PRTO_NZ_Cavalry>
 ^
-^Click $LINK<here=GCON_Ground_British> to display Page One, British foot units.
+^点击$LINK<此处=GCON_Ground_British>显示第一页,英军步兵单位。
 
 
 #GCON_Ground_C_America
-Ground Units: Central America
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:中美洲
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Foot Units:}
-^$LINK<Central American Rifleman=PRTO_C_American_Rifleman> | $LINK<Central American Infantry=PRTO_C_American_Infantry>
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+{步兵单位:}
+^$LINK<中美洲步枪兵=PRTO_C_American_Rifleman> | $LINK<中美洲步兵=PRTO_C_American_Infantry>
+^$LINK<民兵=PRTO_Militia> | $LINK<民兵一战型=PRTO_Militia_WW１>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Central America. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}此类型无法建造,但可在中美洲自动生产。 
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+{海外:}需要[工业]资源。
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+^$LINK<奥斯汀Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[殖民主义]资源。
+^$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^$LINK<雷诺ＮＣ轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Ground_Chile
-Ground Units: Chile
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:智利
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Foot Units:}
-^$LINK<Chilean Rifleman=PRTO_Chilean_Rifleman> | $LINK<Chilean Infantry=PRTO_Chilean_Infantry>
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+{步兵单位:}
+^$LINK<智利步枪兵=PRTO_Chilean_Rifleman> | $LINK<智利步兵=PRTO_Chilean_Infantry>
+^$LINK<民兵=PRTO_Militia> | $LINK<民兵一战型=PRTO_Militia_WW１>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Chile. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}此类型无法建造,但可在智利自动生产。 
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+{海外:}需要[工业]资源。
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+^$LINK<奥斯汀Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[殖民主义]资源。
+^$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^$LINK<雷诺ＮＣ轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Ground_China
-Ground Units: China
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:中国
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Foot Units:}
-^$LINK<Chinese Rifleman=PRTO_Chinese_Rifleman> | $LINK<Chinese Infantry=PRTO_Chinese_Infantry>
+{步兵单位:}
+^$LINK<中国步枪兵=PRTO_Chinese_Rifleman> | $LINK<中国步兵=PRTO_Chinese_Infantry>
 ^
-^$LINK<Boxer Rifleman=PRTO_Boxer_Rifleman>
+^$LINK<义和团步枪兵=PRTO_Boxer_Rifleman>
 ^
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
+^$LINK<民兵=PRTO_Militia> | $LINK<民兵一战型=PRTO_Militia_WW１>
 ^
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in China. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}此类型无法建造,但可在中国自动生产。 
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+{海外:}需要[工业]资源。
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+^$LINK<奥斯汀Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[殖民主义]资源。
+^$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^$LINK<雷诺ＮＣ轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Ground_Cuba
-Ground Units: Cuban Natives
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:古巴土著
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Foot Units:}
-^$LINK<Cuban Rifleman=PRTO_Cuban_Rifleman> | $LINK<Cuban Infantry=PRTO_Cuban_Infantry>
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+{步兵单位:}
+^$LINK<古巴步枪兵=PRTO_Cuban_Rifleman> | $LINK<古巴步兵=PRTO_Cuban_Infantry>
+^$LINK<民兵=PRTO_Militia> | $LINK<民兵一战型=PRTO_Militia_WW１>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Cuba. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}此类型无法建造,但可在古巴自动生产。 
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+{海外:}需要[工业]资源。
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 
 
 #GCON_Ground_Filipino
-Ground Units: Filipino Natives
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:菲律宾土著
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Foot Units:}
-^$LINK<Filipino Rifleman=PRTO_Filipino_Rifleman> | $LINK<Filipino Infantry=PRTO_Filipino_Infantry>
+{步兵单位:}
+^$LINK<菲律宾步枪兵=PRTO_Filipino_Rifleman> | $LINK<菲律宾步兵=PRTO_Filipino_Infantry>
 ^
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
+^$LINK<民兵=PRTO_Militia> | $LINK<民兵一战型=PRTO_Militia_WW１>
 ^
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in the Philippines. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}此类型无法建造,但可在菲律宾自动生产。 
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Mountain:} This type can't be built but is autoproduced in the Philippines. 
-^$LINK<Philippine Scout Infantry=PRTO_Filipino_Rifle>
+{山地:}此类型无法建造,但可在菲律宾自动生产。 
+^$LINK<菲律宾侦察兵=PRTO_Filipino_Rifle>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+{海外:}需要[工业]资源。
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 
 
 #GCON_Ground_French
-Ground Units: France
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:法国
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Regular Army foot units:} These types are buildable only in areas with access to the [Industry] resource. 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<French Infantry=PRTO_French_Infantry> | $LINK<French Infantry WW1=PRTO_French_Inf_WW1>
+{正规军步兵单位:}这些类型仅在拥有[工业]资源的地区才能建造。 
+^$LINK<国民警卫队=PRTO_Home_Gd> | $LINK<国民警卫队一战型=PRTO_Home_Gd_WW１>
+^$LINK<法国步兵=PRTO_French_Infantry> | $LINK<法国步兵一战型=PRTO_French_Inf_WW１>
 ^
-^$LINK<French Cavalry=PRTO_French_Cavalry>
+^$LINK<法国骑兵=PRTO_French_Cavalry>
 ^
-^These types can't be built but are autoproduced in France: 
+^这些类型无法建造,但可在法国自动生产: 
 ^
-^$LINK<Chasseur Alpin Infantry=PRTO_Chasseur_Alpin_1st_gen> | $LINK<Chasseur Alpin Infantry WW1=PRTO_Chasseur_Alpin>
+^$LINK<阿尔卑斯步兵=PRTO_Chasseur_Alpin_１st_gen> | $LINK<阿尔卑斯步兵一战型=PRTO_Chasseur_Alpin>
 ^
-^{Amphibious:} $LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
+{海外:}需要[殖民主义]资源。
 ^
-^$LINK<French Colonial Infantry=PRTO_French_Colonial_Infantry>
+^$LINK<法国殖民地步兵=PRTO_French_Colonial_Infantry>
 ^
-^$LINK<French Legionnaire=PRTO_Legionnaire>
+^$LINK<法国军团=PRTO_Legionnaire>
 ^
-^$LINK<French Colonial Cavalry=PRTO_French_Colonial_Cavalry>
+^$LINK<法国殖民地骑兵=PRTO_French_Colonial_Cavalry>
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Colonial foot units:} The following unit requires the requisite country resource and can't be built.
+{殖民地步兵单位:}下列单位需要相应的国家资源且无法建造。
 ^
-^$LINK<Senegalese Rifleman 1895=PRTO_Senegalese_Infantry_1895> | $LINK<Senegalese Rifleman WW1=PRTO_Senegalese_Infantry>
+^$LINK<塞内加尔步枪兵１８９５=PRTO_Senegalese_Infantry_１８９５> | $LINK<塞内加尔步枪兵一战型=PRTO_Senegalese_Infantry>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. They directly $LINK<upgrade=GCON_Upgrade> to one another [in sequence] (except for the Chauchat).
+{机枪单位:}这些类型仅在拥有[工业]资源的地区才能建造。它们依次相互$LINK<升级=GCON_Upgrade>(绍沙除外)。
 ^
-^*$LINK<Hotchkiss M1897 MG Btln=PRTO_Hotchkiss_M1897> 
-^*$LINK<Hotchkiss M1914 MG Btln=PRTO_Hotchkiss_M1914>
-^*$LINK<Chauchat LMG Btln=PRTO_French_Chauchat>
+^*$LINK<哈奇开斯Ｍ１８９７机枪营=PRTO_Hotchkiss_M１８９７> 
+^*$LINK<哈奇开斯Ｍ１９１４机枪营=PRTO_Hotchkiss_M１９１４>
+^*$LINK<绍沙轻机枪营=PRTO_French_Chauchat>
 
 
 #GCON_Ground_German
-Ground Units: Germany
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:德国
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Regular Army units:} These types are buildable only in areas with access to the [Industry] resource. 
+{正规军单位:}这些类型仅在拥有[工业]资源的地区才能建造。 
 ^
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<German Infantry=PRTO_German_Infantry> | $LINK<German Infantry WW1=PRTO_German_Infantry_WW1>
+^$LINK<国民警卫队=PRTO_Home_Gd> | $LINK<国民警卫队一战型=PRTO_Home_Gd_WW１>
+^$LINK<德国步兵=PRTO_German_Infantry> | $LINK<德国步兵一战型=PRTO_German_Infantry_WW１>
 ^
-^$LINK<German Cavalry=PRTO_Kavallerie>
+^$LINK<德国骑兵=PRTO_Kavallerie>
 ^
-^These types can't be built but are autoproduced in Germany: 
+^这些类型无法建造,但可在德国自动生产: 
 ^
-^*$LINK<Flammenwerfer Infantry=PRTO_Flammenwerfer> 
-^{Amphibious:} *$LINK<Kaiserliche Marine Light Infantry=PRTO_German_Naval_Infantry>
-^*$LINK<Sturmtruppen Infantry WW1=PRTO_Sturmtruppen>
+^*$LINK<喷火器步兵=PRTO_Flammenwerfer> 
+^{两栖:} *$LINK<皇家海军轻步兵=PRTO_German_Naval_Infantry>
+^*$LINK<暴风突击队步兵一战型=PRTO_Sturmtruppen>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
+{海外:}需要[殖民主义]资源。
 ^
-^*$LINK<Schutztruppe Infantry=PRTO_Schutztruppe_Infantry>
-^*$LINK<Schutztruppe Kavellerie=PRTO_Schutztruppe_Kavellerie>
+^*$LINK<德国殖民地步兵=PRTO_Schutztruppe_Infantry>
+^*$LINK<德国殖民地骑兵=PRTO_Schutztruppe_Kavellerie>
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Other colonial foot units:} The following units are autoproduced and they can't be built.
+{其他殖民地步兵单位:}下列单位为自动生产且无法建造。
 ^
-^$LINK<German Askari 1895=PRTO_Askari_1895> | $LINK<German Askari WW1=PRTO_Askari>  
-^$LINK<Afrikaner Infantry WW1=PRTO_Afrikaaner_Infantry_WW1>
+^$LINK<德国阿斯卡里１８９５=PRTO_Askari_１８９５> | $LINK<德国阿斯卡里一战型=PRTO_Askari>  
+^$LINK<南非步兵一战型=PRTO_Afrikaaner_Infantry_WW１>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. They directly $LINK<upgrade=GCON_Upgrade> to one another [in sequence].
+{机枪单位:}这些类型仅在拥有[工业]资源的地区才能建造。它们依次相互$LINK<升级=GCON_Upgrade>。
 ^
-^*$LINK<Maxim Machine Gun=PRTO_Maxim_Germany> 
-^*$LINK<Maschinengewehr 08=PRTO_Maschinengewehr_08>
-^*$LINK<Maschinengewehr 08/15=PRTO_Maschinengewehr_0815>
-^*$LINK<Maschinengewehr 08/18=PRTO_Maschinengewehr_0818>
+^*$LINK<马克沁机枪=PRTO_Maxim_Germany> 
+^*$LINK<ＭＧ０８机枪=PRTO_Maschinengewehr_０８>
+^*$LINK<ＭＧ０８／１５机枪=PRTO_Maschinengewehr_０８１５>
+^*$LINK<ＭＧ０８／１８机枪=PRTO_Maschinengewehr_０８１８>
 
 
 #GCON_Ground_Hispaniola
-Ground Units: Hispaniola
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:伊斯帕尼奥拉
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Foot Units:}
-^$LINK<Hispa帽iola Rifleman=PRTO_Hisp_Rifleman> | $LINK<Hispa帽iola Infantry=PRTO_Hisp_Infantry>
+{步兵单位:}
+^$LINK<伊斯帕尼奥拉步枪兵=PRTO_Hisp_Rifleman> | $LINK<伊斯帕尼奥拉步兵=PRTO_Hisp_Infantry>
 ^
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW１=PRTO_Militia_WW１>
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^$LINK<民兵=PRTO_Militia> | $LINK<民兵一战型=PRTO_Militia_WW１>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Hispaniola. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}此类型无法建造,但可在伊斯帕尼奥拉自动生产。 
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+{海外:}需要[工业]资源。
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk３=PRTO_Mk３>
+{装甲车:} 
+^$LINK<奥斯汀Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-１７ Light Tank=PRTO_FT１７>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[殖民主义]资源。
+^$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^$LINK<雷诺ＮＣ轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Ground_Italian
-Ground Units: Italy
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:意大利
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Regular Army foot units:} These types are buildable only in areas with access to the [Industry] resource.
+{正规军步兵单位:}这些类型仅在拥有[工业]资源的地区才能建造。
 ^ 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<Italian Infantry=PRTO_Italian_Infantry> | $LINK<Italian Infantry WW1=PRTO_Italian_Infantry_WW1>
+^$LINK<国民警卫队=PRTO_Home_Gd> | $LINK<国民警卫队一战型=PRTO_Home_Gd_WW１>
+^$LINK<意大利步兵=PRTO_Italian_Infantry> | $LINK<意大利步兵一战型=PRTO_Italian_Infantry_WW１>
 ^
-^$LINK<Italian Cavalry=PRTO_Italian_Cavalry>
+^$LINK<意大利骑兵=PRTO_Italian_Cavalry>
 ^
-^These types can't be built but are autoproduced in Italy: 
-^$LINK<Bersaglieri Infantry=PRTO_Bersaglieri> | $LINK<Bersaglieri Infantry WW1=PRTO_Bersaglieri_WW1>
+^这些类型无法建造,但可在意大利自动生产: 
+^$LINK<贝萨步兵=PRTO_Bersaglieri> | $LINK<贝萨步兵一战型=PRTO_Bersaglieri_WW１>
 ^
-^These types can't be built but are autoproduced in Italian Eritrea: 
-^$LINK<Italian Ascari 1895=PRTO_Italian_Askari_1895> | $LINK<Italian Ascari WW1=PRTO_Italian_Askari>
+^这些类型无法建造,但可在意大利厄立特里亚自动生产: 
+^$LINK<意大利阿斯卡里１８９５=PRTO_Italian_Askari_１８９５> | $LINK<意大利阿斯卡里一战型=PRTO_Italian_Askari>
 ^
-^{Amphibious:} $LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Colonialism] resource:
-^$LINK<Italian Colonial Infantry=PRTO_Italian_Colonial_Infantry>
+{海外:}需要[殖民主义]资源:
+^$LINK<意大利殖民地步兵=PRTO_Italian_Colonial_Infantry>
 ^
-^$LINK<Italian Colonial Cavalry=PRTO_Italian_Colonial_Cavalry>
+^$LINK<意大利殖民地骑兵=PRTO_Italian_Colonial_Cavalry>
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. They directly $LINK<upgrade=GCON_Upgrade> to one another [in sequence] )except for the Chauchat).
+{机枪单位:}这些类型仅在拥有[工业]资源的地区才能建造。它们依次相互$LINK<升级=GCON_Upgrade>(绍沙除外)。
 ^
-^*$LINK<Maxim MG Btln=PRTO_Maxim_Italy> 
-^*$LINK<Fiat-Rivelli M1914 MG Btln=PRTO_Fiat>
+^*$LINK<马克沁机枪营=PRTO_Maxim_Italy> 
+^*$LINK<菲亚特-里维利Ｍ１９１４机枪营=PRTO_Fiat>
 
 
 #GCON_Ground_Japanese
-Ground Units: Japan
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:日本
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^Note that the Japanese do not have a 'colonial' army and as such, they can build their regular infantry and cavalry in areas that {do not} have access to the [Industry] resource.
+^请注意,日本没有殖民军队,因此他们可以在{没有}[工业]资源的地区建造常规步兵和骑兵。
 ^
-^{Regular Army foot units:}
+{正规军步兵单位:}
 ^
-^$LINK<Japanese Infantry=PRTO_Japanese_Infantry> | $LINK<Japanese Infantry WW1=PRTO_Japanese_Infantry_WW1>
+^$LINK<日本步兵=PRTO_Japanese_Infantry> | $LINK<日本步兵一战型=PRTO_Japanese_Infantry_WW１>
 ^
-^$LINK<Japanese Cavalry=PRTO_Japanese_Cavalry>
+^$LINK<日本骑兵=PRTO_Japanese_Cavalry>
 ^
-^{Requires [Industry] resource:}
+{需要[工业]资源:}
 ^
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
+^$LINK<国民警卫队=PRTO_Home_Gd> | $LINK<国民警卫队一战型=PRTO_Home_Gd_WW１>
 ^
-^This type can't be built but is autoproduced in Japan: 
-^{Amphibious:} $LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+^此类型无法建造,但可在日本自动生产: 
+{两栖:}$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^This type can't be built but is autoproduced in Manchuria: 
-^$LINK<Kwantung Infantry=PRTO_Kwantung_Infantry>
+^此类型无法建造,但可在满洲自动生产: 
+^$LINK<关东步兵=PRTO_Kwantung_Infantry>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
+{海外:}需要[殖民主义]资源。
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. They directly $LINK<upgrade=GCON_Upgrade> to one another [in sequence].
+{机枪单位:}这些类型仅在拥有[工业]资源的地区才能建造。它们依次相互$LINK<升级=GCON_Upgrade>。
 ^
-^*$LINK<Maxim MG Btln=PRTO_Maxim_Japan> 
-^*$LINK<Type 3 MG Btln=PRTO_Type_3>
+^*$LINK<马克沁机枪营=PRTO_Maxim_Japan> 
+^*$LINK<三式机枪营=PRTO_Type_３>
 
 
 #GCON_Ground_La_Plata
-Ground Units: La Plata
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:拉普拉塔
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Foot Units:}
-^$LINK<Peruvian Rifleman=PRTO_Peruvian_Rifleman> | $LINK<Peruvian Infantry=PRTO_Peruvian_Infantry>
-^$LINK<Bolivian Rifleman=PRTO_Bolivian_Rifleman> | $LINK<Bolivian Infantry=PRTO_Bolivian_Infantry>
-^$LINK<Paraguayan Rifleman=PRTO_Paraguayan_Rifleman> | $LINK<Paraguayan Infantry=PRTO_Paraguayan_Infantry>
+{步兵单位:}
+^$LINK<秘鲁步枪兵=PRTO_Peruvian_Rifleman> | $LINK<秘鲁步兵=PRTO_Peruvian_Infantry>
+^$LINK<玻利维亚步枪兵=PRTO_Bolivian_Rifleman> | $LINK<玻利维亚步兵=PRTO_Bolivian_Infantry>
+^$LINK<巴拉圭步枪兵=PRTO_Paraguayan_Rifleman> | $LINK<巴拉圭步兵=PRTO_Paraguayan_Infantry>
 ^
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^$LINK<民兵=PRTO_Militia> | $LINK<民兵一战型=PRTO_Militia_WW１>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in La Plata. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}此类型无法建造,但可在拉普拉塔自动生产。 
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+{海外:}需要[工业]资源。
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+^$LINK<奥斯汀Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[殖民主义]资源。
+^$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^$LINK<雷诺ＮＣ轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Ground_Lowlands
-Ground Units: Netherlands
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:尼德兰
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Regular Army foot units:} These types are buildable only in areas with access to the [Industry] resource. 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<Dutch Infantry=PRTO_Dutch_Infantry> | $LINK<Dutch Infantry WW1=PRTO_Dutch_Infantry_WW1>
+{正规军步兵单位:}这些类型仅在拥有[工业]资源的地区才能建造。 
+^$LINK<国民警卫队=PRTO_Home_Gd> | $LINK<国民警卫队一战型=PRTO_Home_Gd_WW１>
+^$LINK<荷兰步兵=PRTO_Dutch_Infantry> | $LINK<荷兰步兵一战型=PRTO_Dutch_Infantry_WW１>
 ^
-^$LINK<Dutch Cavalry=PRTO_Dutch_Cavalry>
+^$LINK<荷兰骑兵=PRTO_Dutch_Cavalry>
 ^
-^These types can't be built but are autoproduced in Holland: 
+^这些类型无法建造,但可在荷兰自动生产: 
 ^
-^{Amphibious:} $LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^These types can't be built but are autoproduced in the Dutch East Indies: 
+^这些类型无法建造,但可在荷属东印度自动生产: 
 ^
-^$LINK<KNIL Infantry 1895=PRTO_KNIL_Infantry_1895>
+^$LINK<荷属东印度步兵１８９５=PRTO_KNIL_Infantry_１８９５>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
+{海外:}需要[殖民主义]资源。
 ^
-^$LINK<Dutch Colonial Infantry=PRTO_Dutch_Colonial_Infantry>
+^$LINK<荷兰殖民地步兵=PRTO_Dutch_Colonial_Infantry>
 ^
-^$LINK<Dutch Colonial Cavalry=PRTO_Dutch_Cavalry>
+^$LINK<荷兰殖民地骑兵=PRTO_Dutch_Cavalry>
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. They directly $LINK<upgrade=GCON_Upgrade> to one another [in sequence].
+{机枪单位:}这些类型仅在拥有[工业]资源的地区才能建造。它们依次相互$LINK<升级=GCON_Upgrade>。
 ^
-^*$LINK<Hotchkiss M1897 MG Btln=PRTO_Hotchkiss_M1897> 
-^*$LINK<Hotchkiss M1914 MG Btln=PRTO_Hotchkiss_M1914>
+^*$LINK<哈奇开斯Ｍ１８９７机枪营=PRTO_Hotchkiss_M１８９７> 
+^*$LINK<哈奇开斯Ｍ１９１４机枪营=PRTO_Hotchkiss_M１９１４>
 
 
 #GCON_Ground_Mexico
-Ground Units: Mexico
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:墨西哥
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Foot Units:}
-^$LINK<Mexican Rifleman=PRTO_Mexican_Rifleman> | $LINK<Mexican Infantry=PRTO_Mexican_Infantry>
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+{步兵单位:}
+^$LINK<墨西哥步枪兵=PRTO_Mexican_Rifleman> | $LINK<墨西哥步兵=PRTO_Mexican_Infantry>
+^$LINK<民兵=PRTO_Militia> | $LINK<民兵一战型=PRTO_Militia_WW１>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Mexico. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}此类型无法建造,但可在墨西哥自动生产。 
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+{海外:}需要[殖民主义]资源。
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:} These units require the [Industry] resource.
-^$LINK<Maxim MG Btln=PRTO_Maxim_Mexico>
-^$LINK<Hotchkiss M1914 MG Btln=PRTO_Hotchkiss_M1914>
+{机枪单位:}这些单位需要[工业]资源。
+^$LINK<马克沁机枪营=PRTO_Maxim_Mexico>
+^$LINK<哈奇开斯Ｍ１９１４机枪营=PRTO_Hotchkiss_M１９１４>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+^$LINK<奥斯汀Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[工业]资源。
+^$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^$LINK<雷诺ＮＣ轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Ground_New_Granada
-Ground Units: New Granada
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:新格拉纳达
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Foot Units:}
-^$LINK<Colombian Rifleman=PRTO_Colombian_Rifleman> | $LINK<Colombian Infantry=PRTO_Colombian_Infantry>
-^$LINK<Venezuelan Rifleman=PRTO_Venezuelan_Rifleman> | $LINK<Venezuelan Infantry=PRTO_Venezuelan_Infantry>
+{步兵单位:}
+^$LINK<哥伦比亚步枪兵=PRTO_Colombian_Rifleman> | $LINK<哥伦比亚步兵=PRTO_Colombian_Infantry>
+^$LINK<委内瑞拉步枪兵=PRTO_Venezuelan_Rifleman> | $LINK<委内瑞拉步兵=PRTO_Venezuelan_Infantry>
 ^
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
+^$LINK<民兵=PRTO_Militia> | $LINK<民兵一战型=PRTO_Militia_WW１>
 ^
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in New Granada. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}此类型无法建造,但可在新格拉纳达自动生产。 
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+{海外:}需要[工业]资源。
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+^$LINK<奥斯汀Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[殖民主义]资源。
+^$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^$LINK<雷诺ＮＣ轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Ground_Ottoman
-Ground Units: Ottoman Empire
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:奥斯曼帝国
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Regular Army foot units:}
+{正规军步兵单位:}
 ^
-^{Requires [Industry] resource:}
+{需要[工业]资源:}
 ^
-^$LINK<Ottoman Infantry=PRTO_Ottoman_Infantry> | $LINK<Ottoman Infantry WW1=PRTO_Ottoman_Infantry_WW1>
+^$LINK<奥斯曼步兵=PRTO_Ottoman_Infantry> | $LINK<奥斯曼步兵一战型=PRTO_Ottoman_Infantry_WW１>
 ^
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
+^$LINK<国民警卫队=PRTO_Home_Gd> | $LINK<国民警卫队一战型=PRTO_Home_Gd_WW１>
 ^
-^{Mounted units:} Requires [Industry] resource.
-^$LINK<Turkish Cavalry=PRTO_Turkish_Cavalry>  
+{骑乘单位:}需要[工业]资源。
+^$LINK<土耳其骑兵=PRTO_Turkish_Cavalry>  
 ^
-^{Mounted units:} Requires [Colonialism] resource.
-^$LINK<Camel Cavalry=PRTO_Arab_Raider>
+{骑乘单位:}需要[殖民主义]资源。
+^$LINK<骆驼骑兵=PRTO_Arab_Raider>
 ^
-^This type can't be built but is autoproduced in Turkey: 
+^此类型无法建造,但可在土耳其自动生产: 
 ^
-^{Amphibious:} $LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
-^$LINK<Ottoman Colonial Infantry=PRTO_Ottoman_Colonial_Infantry>
-^$LINK<Arab Militia=PRTO_Arab_Militia> | $LINK<Arab Militia WW1=PRTO_Arab_Militia_WW1>
+{海外:}需要[殖民主义]资源。
+^$LINK<奥斯曼殖民地步兵=PRTO_Ottoman_Colonial_Infantry>
+^$LINK<阿拉伯民兵=PRTO_Arab_Militia> | $LINK<阿拉伯民兵一战型=PRTO_Arab_Militia_WW１>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. These types $LINK<upgrade=GCON_Upgrade> directly to one another [in sequence].
+{机枪单位:}这些类型仅在拥有[工业]资源的地区才能建造。这些类型依次相互$LINK<升级=GCON_Upgrade>。
 ^
-^*$LINK<Maxim MG Btln=PRTO_Maxim_Turkish>
-^*$LINK<Maschinengewehr 08 Btln=PRTO_Maschinengewehr_08> 
-^*$LINK<Maschinengewehr 08/15 Btln=PRTO_Maschinengewehr_0815>
-^*$LINK<Maschinengewehr 08/18 Btln=PRTO_Maschinengewehr_0818>
+^*$LINK<马克沁机枪营=PRTO_Maxim_Turkish>
+^*$LINK<ＭＧ０８机枪营=PRTO_Maschinengewehr_０８> 
+^*$LINK<ＭＧ０８／１５机枪营=PRTO_Maschinengewehr_０８１５>
+^*$LINK<ＭＧ０８／１８机枪营=PRTO_Maschinengewehr_０８１８>
 
 
 #GCON_Ground_Persia
-Ground Units: Persia
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:波斯
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Foot Units:}
-^$LINK<Persian Rifleman=PRTO_Persian_Rifleman> | $LINK<Persian Infantry=PRTO_Persian_Infantry>
+{步兵单位:}
+^$LINK<波斯步枪兵=PRTO_Persian_Rifleman> | $LINK<波斯步兵=PRTO_Persian_Infantry>
 ^
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
+^$LINK<民兵=PRTO_Militia> | $LINK<民兵一战型=PRTO_Militia_WW１>
 ^
-^$LINK<Persian Cossack Cavalry=PRTO_Persian_Cavalry>
+^$LINK<波斯哥萨克骑兵=PRTO_Persian_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Persia. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}此类型无法建造,但可在波斯自动生产。 
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+{海外:}需要[工业]资源。
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+^$LINK<奥斯汀Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[殖民主义]资源。
+^$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^$LINK<雷诺ＮＣ轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Ground_Portugal
-Ground Units: Portugal
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:葡萄牙
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Regular Army foot units:} These types are buildable only in areas with access to the [Industry] resource.
+{正规军步兵单位:}这些类型仅在拥有[工业]资源的地区才能建造。
 ^ 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<Portuguese Infantry=PRTO_Portuguese_Infantry> | $LINK<Portuguese Infantry WW1=PRTO_Portuguese_Infantry_WW1>
+^$LINK<国民警卫队=PRTO_Home_Gd> | $LINK<国民警卫队一战型=PRTO_Home_Gd_WW１>
+^$LINK<葡萄牙步兵=PRTO_Portuguese_Infantry> | $LINK<葡萄牙步兵一战型=PRTO_Portuguese_Infantry_WW１>
 ^
-^$LINK<Portuguese Cavalry=PRTO_Portuguese_Cavalry>
+^$LINK<葡萄牙骑兵=PRTO_Portuguese_Cavalry>
 ^
-^This type can't be built but is autoproduced in Portugal: 
+^此类型无法建造,但可在葡萄牙自动生产: 
 ^
-^{Amphibious:} $LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖:}$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
+{海外:}需要[殖民主义]资源。
 ^
-^$LINK<Portuguese Colonial Infantry=PRTO_Portuguese_Colonial_Inf>
+^$LINK<葡萄牙殖民地步兵=PRTO_Portuguese_Colonial_Inf>
 ^
-^$LINK<Portuguese Colonial Cavalry=PRTO_Portuguese_Colonial_Cav>
+^$LINK<葡萄牙殖民地骑兵=PRTO_Portuguese_Colonial_Cav>
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. They directly $LINK<upgrade=GCON_Upgrade> to one another [in sequence].
+{机枪单位:}这些类型仅在拥有[工业]资源的地区才能建造。它们依次相互$LINK<升级=GCON_Upgrade>。
 ^
-^*$LINK<Hotchkiss M1897 MG Btln=PRTO_Hotchkiss_M1897> 
-^*$LINK<Hotchkiss M1914 MG Btln=PRTO_Hotchkiss_M1914>
+^*$LINK<哈奇开斯Ｍ１８９７机枪营=PRTO_Hotchkiss_M１８９７> 
+^*$LINK<哈奇开斯Ｍ１９１４机枪营=PRTO_Hotchkiss_M１９１４>
 
 
 #GCON_Ground_Romania
-Ground Units: Romania
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:罗马尼亚
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Regular Army foot units:} These types are buildable only in areas with access to the [Industry] resource.
+{正规军步兵单位:}这些类型仅在拥有[工业]资源的地区才能建造。
 ^ 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<Rumanian Infantry=PRTO_Rumanian_Infantry> | $LINK<Rumanian Infantry WW1=PRTO_Rumanian_Infantry_WW1>
+^$LINK<国民警卫队=PRTO_Home_Gd> | $LINK<国民警卫队一战型=PRTO_Home_Gd_WW１>
+^$LINK<罗马尼亚步兵=PRTO_Rumanian_Infantry> | $LINK<罗马尼亚步兵一战型=PRTO_Rumanian_Infantry_WW１>
 ^
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in the Romania: 
+{两栖:}此类型无法建造,但可在罗马尼亚自动生产: 
 ^
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
+{海外:}需要[殖民主义]资源。
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:}
+{机枪单位:}
 ^
-^$LINK<Maxim Machine Gun Btln=PRTO_Maxim_Export>
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 
 
 #GCON_Ground_Russian
-Ground Units: Russia
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:俄国
+^在逻辑适用的情况下,以下所有单位可直接相互$LINK<升级=GCON_Upgrade>。点击各条目查看详情。
 ^
-^{Regular Army foot units:}
+{正规军步兵单位:}
 ^
-^{Requires [Industry] resource:}
-^$LINK<Russian Infantry=PRTO_Russian_Infantry> | $LINK<Russian Infantry WW1=PRTO_Russian_Inf_WW1>
+{需要[工业]资源:}
+^$LINK<俄国步兵=PRTO_Russian_Infantry> | $LINK<俄国步兵一战型=PRTO_Russian_Inf_WW１>
 ^
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
+^$LINK<国民警卫队=PRTO_Home_Gd> | $LINK<国民警卫队一战型=PRTO_Home_Gd_WW１>
 ^
-^{Mounted units:}
+{骑乘单位:}
 ^
-^{Requires [Industry] resource:}
+{需要[工业]资源:}
 ^
-^$LINK<Russian Cossack Cavalry=PRTO_Russian_Cavalry> | $LINK<Russian Mounted Infantry=PRTO_Russian_Mtd_Infantry>
+^$LINK<俄国哥萨克骑兵=PRTO_Russian_Cavalry> | $LINK<俄国骑乘步兵=PRTO_Russian_Mtd_Infantry>
 ^
-^These types can't be built but are autoproduced in Russia: 
-^{Amphibious:} $LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+^这些类型无法建造,但可在俄国自动生产: 
+{两栖:}$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^$LINK<Russian Imperial Guard=PRTO_Imperial_Guard>
+^$LINK<俄国皇家近卫军=PRTO_Imperial_Guard>
 ^
-^$LINK<Russian Assault Troop Btln=PRTO_Russian_Assault>
+^$LINK<俄国突击营=PRTO_Russian_Assault>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
-^$LINK<Russian Colonial Infantry=PRTO_Russian_Colonial_Infantry>
+{海外:}需要[殖民主义]资源。
+^$LINK<俄国殖民地步兵=PRTO_Russian_Colonial_Infantry>
 ^
-^$LINK<Russian Colonial Cavalry=PRTO_Russian_Colonial_Cavalry>
+^$LINK<俄国殖民地骑兵=PRTO_Russian_Colonial_Cavalry>
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. The Maxim $LINK<upgrades=GCON_Upgrade> to the Sokolov.
+{机枪单位:}这些类型仅在拥有[工业]资源的地区才能建造。马克沁可$LINK<升级=GCON_Upgrade>为索科洛夫。
 ^
-^*$LINK<Maxim MG Btln=PRTO_Maxim_Russian>
-^*$LINK<Madsen Lt MG Btln=PRTO_Madsen> 
-^*$LINK<Sokolov PM1910 MG Btln=PRTO_Sokolov>
+^*$LINK<马克沁机枪营=PRTO_Maxim_Russian>
+^*$LINK<麦德森轻机枪营=PRTO_Madsen> 
+^*$LINK<索科洛夫Ｍ１９１０机枪营=PRTO_Sokolov>
 
 
 
 #GCON_Ground_Scandinavia
-Ground Units: Scandinavia
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:斯堪的纳维亚
+^只要逻辑上适用,下列所有单位之间都能直接$LINK<升级=GCON_Upgrade>。点击各条目可查看详情。
 ^
-^{Regular Army foot units:} These types are buildable only in areas with access to the [Industry] resource.
+{正规陆军步兵单位:}这些类型仅可在拥有[工业]资源的地区建造。
 ^ 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<Swedish Infantry=PRTO_Swedish_Infantry> | $LINK<Swedish Infantry WW1=PRTO_Swedish_Infantry_WW1>
-^$LINK<Norwegian Infantry=PRTO_Norwegian_Infantry> | $LINK<Norwegian Infantry WW1=PRTO_Norwegian_Infantry_WW1>
-^$LINK<Danish Infantry=PRTO_Danish_Infantry> | $LINK<Danish Infantry WW1=PRTO_Danish_Infantry_WW1>
-^$LINK<Icelandic Home Guard=PRTO_Icelandic_Infantry>
+^$LINK<国民警卫队=PRTO_Home_Gd> | $LINK<WW１ 国民警卫队=PRTO_Home_Gd_WW１>
+^$LINK<瑞典步兵=PRTO_Swedish_Infantry> | $LINK<WW１ 瑞典步兵=PRTO_Swedish_Infantry_WW１>
+^$LINK<挪威步兵=PRTO_Norwegian_Infantry> | $LINK<WW１ 挪威步兵=PRTO_Norwegian_Infantry_WW１>
+^$LINK<丹麦步兵=PRTO_Danish_Infantry> | $LINK<WW１ 丹麦步兵=PRTO_Danish_Infantry_WW１>
+^$LINK<冰岛国民警卫队=PRTO_Icelandic_Infantry>
 ^
-^$LINK<Scandinavian Cavalry=PRTO_Scandinavian_Cavalry>
+^$LINK<斯堪的纳维亚骑兵=PRTO_Scandinavian_Cavalry>
 ^
-^This type can't be built but is autoproduced in Sweden: 
+^此单位无法建造,但会在瑞典自动生产:
 ^
-^{Amphibious:} $LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖作战:} $LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
+{海外部队:}需要[殖民主义]资源。
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民哨兵=PRTO_Colonial_Sentry> | $LINK<殖民步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. They directly $LINK<upgrade=GCON_Upgrade> to one another [in sequence].
+{机枪单位:}这些类型仅可在拥有[工业]资源的地区建造。它们可按[顺序]直接$LINK<升级=GCON_Upgrade>。
 ^
-^*$LINK<Maxim MG Btln=PRTO_Maxim_Scand>
-^*$LINK<Madsen LMG Btln=PRTO_Madsen> 
-^*$LINK<Hotchkiss M1914 MG Btln=PRTO_Hotchkiss_M1914>
+^*$LINK<马克沁机枪营=PRTO_Maxim_Scand>
+^*$LINK<麦德森轻机枪营=PRTO_Madsen> 
+^*$LINK<霍奇克斯M１９１４机枪营=PRTO_Hotchkiss_M１９１４>
 
 
 
 #GCON_Ground_Spain
-Ground Units: Spain
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:西班牙
+^只要逻辑上适用,下列所有单位之间都能直接$LINK<升级=GCON_Upgrade>。点击各条目可查看详情。
 ^
-^{Regular Army foot units:} These types are buildable only in areas with access to the [Industry] resource.
+{正规陆军步兵单位:}这些类型仅可在拥有[工业]资源的地区建造。
 ^ 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<Spanish Infantry=PRTO_Spanish_Infantry> | $LINK<Spanish Infantry WW1=PRTO_Spanish_Infantry_WW1>
+^$LINK<国民警卫队=PRTO_Home_Gd> | $LINK<WW１ 国民警卫队=PRTO_Home_Gd_WW１>
+^$LINK<西班牙步兵=PRTO_Spanish_Infantry> | $LINK<WW１ 西班牙步兵=PRTO_Spanish_Infantry_WW１>
 ^
-^$LINK<Spanish Cavalry=PRTO_Spanish_Cavalry>
+^$LINK<西班牙骑兵=PRTO_Spanish_Cavalry>
 ^
-^This type can't be built but is autoproduced in Spain: 
+^此单位无法建造,但会在西班牙自动生产:
 ^
-^{Amphibious:} $LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖作战:} $LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
+{海外部队:}需要[殖民主义]资源。
 ^
-^$LINK<Spanish Colonial Infantry=PRTO_Spanish_Colonial_Infantry>
+^$LINK<西班牙殖民步兵=PRTO_Spanish_Colonial_Infantry>
 ^
-^$LINK<Spanish Colonial Cavalry=PRTO_Spanish_Colonial_Cavalry>
+^$LINK<西班牙殖民骑兵=PRTO_Spanish_Colonial_Cavalry>
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民哨兵=PRTO_Colonial_Sentry> | $LINK<殖民步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. They directly $LINK<upgrade=GCON_Upgrade> to one another [in sequence].
+{机枪单位:}这些类型仅可在拥有[工业]资源的地区建造。它们可按[顺序]直接$LINK<升级=GCON_Upgrade>。
 ^
-^*$LINK<Maxim MG Btln=PRTO_Maxim_Spain> 
-^*$LINK<Hotchkiss M1914 MG Btln=PRTO_Hotchkiss_M1914>
+^*$LINK<马克沁机枪营=PRTO_Maxim_Spain> 
+^*$LINK<霍奇克斯M１９１４机枪营=PRTO_Hotchkiss_M１９１４>
 
 
 
 #GCON_Ground_Portugal
-Ground Units: Portugal
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:葡萄牙
+^只要逻辑上适用,下列所有单位之间都能直接$LINK<升级=GCON_Upgrade>。点击各条目可查看详情。
 ^
-^{Regular Army foot units:} These types are buildable only in areas with access to the [Industry] resource.
+{正规陆军步兵单位:}这些类型仅可在拥有[工业]资源的地区建造。
 ^ 
-^$LINK<Home Guard=PRTO_Home_Gd> | $LINK<Home Guard WW1=PRTO_Home_Gd_WW1>
-^$LINK<Portuguese Infantry=PRTO_Portuguese_Infantry> | $LINK<Portuguese Infantry WW1=PRTO_Portuguese_Infantry_WW1>
+^$LINK<国民警卫队=PRTO_Home_Gd> | $LINK<WW１ 国民警卫队=PRTO_Home_Gd_WW１>
+^$LINK<葡萄牙步兵=PRTO_Portuguese_Infantry> | $LINK<WW１ 葡萄牙步兵=PRTO_Portuguese_Infantry_WW１>
 ^
-^$LINK<Portuguese Cavalry=PRTO_Portuguese_Cavalry>
+^$LINK<葡萄牙骑兵=PRTO_Portuguese_Cavalry>
 ^
-^This type can't be built but is autoproduced in Portugal: 
+^此单位无法建造,但会在葡萄牙自动生产:
 ^
-^{Amphibious:} $LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖作战:} $LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Colonialism] resource.
+{海外部队:}需要[殖民主义]资源。
 ^
-^$LINK<Portuguese Colonial Infantry=PRTO_Portuguese_Colonial_Inf>
+^$LINK<葡萄牙殖民步兵=PRTO_Portuguese_Colonial_Inf>
 ^
-^$LINK<Portuguese Colonial Cavalry=PRTO_Portuguese_Colonial_Cav>
+^$LINK<葡萄牙殖民骑兵=PRTO_Portuguese_Colonial_Cav>
 ^
-^$LINK<Colonial Sentry=PRTO_Colonial_Sentry> | $LINK<Colonial Rifle Brigade=PRTO_Colonial_Rifle>
+^$LINK<殖民哨兵=PRTO_Colonial_Sentry> | $LINK<殖民步枪旅=PRTO_Colonial_Rifle>
 ^
-^{Machine gun units:} These types are buildable only in areas with access to the [Industry] resource. They directly $LINK<upgrade=GCON_Upgrade> to one another [in sequence].
+{机枪单位:}这些类型仅可在拥有[工业]资源的地区建造。它们可按[顺序]直接$LINK<升级=GCON_Upgrade>。
 ^
-^*$LINK<Hotchkiss M1897 MG Btln=PRTO_Hotchkiss_M1897> 
-^*$LINK<Hotchkiss M1914 MG Btln=PRTO_Hotchkiss_M1914>
+^*$LINK<霍奇克斯M１８９７机枪营=PRTO_Hotchkiss_M１８９７> 
+^*$LINK<霍奇克斯M１９１４机枪营=PRTO_Hotchkiss_M１９１４>
 
 
 #GCON_Ground_Siam
-Ground Units: Siam
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:暹罗
+^只要逻辑上适用,下列所有单位之间都能直接$LINK<升级=GCON_Upgrade>。点击各条目可查看详情。
 ^
-^{Foot Units:}
-^$LINK<Siamese Infantry=PRTO_Siamese_Infantry> | $LINK<Siamese Infantry=PRTO_Siamese_Infantry>
+{步兵单位:}
+^$LINK<暹罗步兵=PRTO_Siamese_Infantry> | $LINK<暹罗步兵=PRTO_Siamese_Infantry>
 ^
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
+^$LINK<民兵=PRTO_Militia> | $LINK<WW１ 民兵=PRTO_Militia_WW１>
 ^
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Siam. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖作战:}此单位无法建造,但会在暹罗自动生产。
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+{海外部队:}需要[工业]资源。
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+^$LINK<奥斯汀Mk３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[殖民主义]资源。
+^$LINK<FT-１７轻型坦克=PRTO_FT１７>
+^$LINK<雷诺NC轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Ground_Tibet
-Ground Units: Tibet
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:西藏
+^只要逻辑上适用,下列所有单位之间都能直接$LINK<升级=GCON_Upgrade>。点击各条目可查看详情。
 ^
-^{Foot Units:}
-^$LINK<Tibetan Rifleman=PRTO_Tibetan_Rifleman> | $LINK<Tibetan Infantry=PRTO_Tibetan_Infantry>
+{步兵单位:}
+^$LINK<藏人步枪兵=PRTO_Tibetan_Rifleman> | $LINK<藏人步兵=PRTO_Tibetan_Infantry>
 ^
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
+^$LINK<民兵=PRTO_Militia> | $LINK<WW１ 民兵=PRTO_Militia_WW１>
 ^
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Tibet. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖作战:}此单位无法建造,但会在西藏自动生产。
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+{海外部队:}需要[工业]资源。
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+^$LINK<奥斯汀Mk３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[殖民主义]资源。
+^$LINK<FT-１７轻型坦克=PRTO_FT１７>
+^$LINK<雷诺NC轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Ground_Uruguay
-Ground Units: Uruguay
-^Where logically applicable, all of the following $LINK<upgrade=GCON_Upgrade> directly to one another. Click on the individual entries for more details.
+地面单位:乌拉圭
+^只要逻辑上适用,下列所有单位之间都能直接$LINK<升级=GCON_Upgrade>。点击各条目可查看详情。
 ^
-^{Foot Units:}
-^$LINK<Uruguayan Rifleman=PRTO_Uruguayan_Rifleman> | $LINK<Uruguayan Infantry=PRTO_Uruguayan_Infantry>
+{步兵单位:}
+^$LINK<乌拉圭步枪兵=PRTO_Uruguayan_Rifleman> | $LINK<乌拉圭步兵=PRTO_Uruguayan_Infantry>
 ^
-^$LINK<Militia=PRTO_Militia> | $LINK<Militia WW1=PRTO_Militia_WW1>
-^$LINK<Light Cavalry=PRTO_Light_Cavalry>
+^$LINK<民兵=PRTO_Militia> | $LINK<WW１ 民兵=PRTO_Militia_WW１>
+^$LINK<轻骑兵=PRTO_Light_Cavalry>
 ^
-^{Amphibious:} This type can't be built but is autoproduced in Uruguay. 
-^$LINK<Naval Light Infantry=PRTO_Naval_Infantry>
+{两栖作战:}此单位无法建造,但会在乌拉圭自动生产。
+^$LINK<海军轻步兵=PRTO_Naval_Infantry>
 ^
-^{Overseas:} Requires the [Industry] resource.
-^$LINK<generic Overseas Infantry=PRTO_Overseas_Rifle> | $LINK<generic Expeditionary Infantry=PRTO_Expeditionary_Rifle>
+{海外部队:}需要[工业]资源。
+^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-^{Machine gun units:}
-^$LINK<Maxim MG Btln=PRTO_Maxim_Export>
+{机枪单位:}
+^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-^{Armored Cars:} 
-^$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+^$LINK<奥斯汀Mk３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Colonialism] resource.
-^$LINK<FT-17 Light Tank=PRTO_FT17>
-^$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[殖民主义]资源。
+^$LINK<FT-１７轻型坦克=PRTO_FT１７>
+^$LINK<雷诺NC轻型坦克=PRTO_Renault_NC>
 
 
 
 #GCON_Happy_Faces
-Happy Faces
+笑脸
 ^
-^City improvements, wonders, entertainers, and luxuries produce either [content] or [happy faces] in the city where
-they exist.
+^城市改良、奇观、艺人和奢侈品会使所在
+城市产生[满意]或[开心]状态。
 ^
-^{These								Produce this}
-^* City improvements						content faces
-^* Wonders								content faces
-^* Law Enforcement Syst/Colonial Constabulary	content faces
-^* Luxuries								happy faces
-^* Entertainers							happy faces
-^* Entertainment							happy faces
+{这些								产出此项}
+^* 城市改良						满意表情
+^* 奇观								满意表情
+^* 治安系统/殖民地警察			满意表情
+^* 奢侈品								开心表情
+^* 艺人								开心表情
+^* 娱乐								开心表情
 ^
-^Each happy face affects the $LINK<mood=GCON_Moods> of one citizen.
-^* Each [content face] makes one unhappy citizen content.
-^* Each [happy face] makes one content citizen happy.
+^每个开心表情影响一位市民的$LINK<情绪=GCON_Moods>。
+^* 每个[满意表情]使一位不开心的市民变为满意。
+^* 每个[开心表情]使一位满意的市民变为开心。
 ^
-^If there aren't enough faces of the appropriate sort in a city, extra faces will have a limited "carry over" effect. For example, if a city has the capability to generate 5 happy faces, yet there are only 2 content faces in the city, then those 2 content faces will become happy and the remaining 3 happy faces will carry over to unhappy citizens at reduced efficiency.
+^如果城市中没有足够数量的相应表情,多余的表情将产生有限的溢出效果。例如,若某城市可生成 ５ 个开心表情,但仅有 ２ 个满意表情,那么这 ２ 个满意表情将变为开心,剩余的 ３ 个开心表情将以降低效率影响不开心的市民。
 ^
-^Certain political events, such as winning or losing battles and wars, can also influence the overall happiness in
-your civilization's cities.
+^某些政治事件(例如赢得或输掉战斗和战争)也会影响
+您文明各城市的整体幸福度。
 
 
 #GCON_Historical_Realities
-Historical Realities in AoI
-^Not all positions are created equally in this scenario. The design team makes no bones about that at all. It is a historical start and as such, some positions start in better shape than others. Some positions are easier to win with than others. Players can select positions and vary the difficulty setting to get just about endless variations. The British start with a huge advantage and players can compensate for this by selecting a higher difficulty level. Someone playing a position like Italy might want to set the difficulty level to an easier setting simply because Italy starts the scenario in a difficult position. The team has played and replayed the scenario endless numbers of times and has seen a lot of different outcomes, but in general, the AI British will typically be a really tough opponent and the Russian position generally surrenders a lot of ground to various invaders. 
+帝国时代(AoI)中的历史现实
+^本剧本中,并非所有开局位置生而平等。设计团队毫不避讳地承认这一点:这是一场历史开局,因此某些位置起步形势优于其他位置,某些位置比其他位置更易取胜。玩家可以挑选开局位置并调整难度等级,以获得近乎无穷的变化组合。英国开局拥有巨大优势,玩家可选择更高难度来弥补这一差距。选取意大利等位置的玩家可能希望调低难度,因为意大利在本剧本中起步处境艰难。设计团队已无数次游玩与重玩本剧本,见证了许多不同的结局,但总体而言,AI 英国通常是非常棘手的对手,而俄罗斯位置往往会在各路入侵者面前丧失大量领土。
 
 
 #GCON_Hurry_Production
-Hurry Production
+加速生产
 ^
-^City construction projects (improvements or units) can be hurried to completion if necessary. Use the "Hurry" button on the [City Display].
+^城市建设(改良或单位)项目必要时可被加速完工。在[城市显示]界面使用"加速"按钮。
 
 
 #GCON_Hotkeys_Units
-Hotkeys: Unit Commands
+快捷键:单位指令
 ^
-^{Settler / Worker Actions}
-^Build Road : R
-^*   Road to : Ctrl-R
-^Build Rail : Shift-R
-^*   Rail to : Ctrl-Shift-R
-^Build Road/Rail Net : Ctrl-N
-^Join city : B
-^Irrigate : I
-^*   Irrigate to city : Ctrl-I
-^Improve Nearest City : Shift-I
-^Improve Nearest City/Without Altering : Ctrl-Shift-I
-^Build Mine : M
-^Build Trench/Adv Trench : Ctrl-F
-^Plant Forest : N
-^Clear Pollution/Forest/Jungle : Shift-C
-^*   Clear all Forest : Shift-F
-^*   Clear all Damage : Shift-D
-^Automate Worker : A
-^Automate Worker (virgin terrain) : Shift-A
+{移民／工人指令}
+^修筑道路: R
+^*   道路至: Ctrl-R
+^铺设铁路: Shift-R
+^*   铁路至: Ctrl-Shift-R
+^构建道路／铁路网: Ctrl-N
+^加入城市: B
+^灌溉: I
+^*   灌溉至城市: Ctrl-I
+^改良最近城市: Shift-I
+^改良最近城市／不改变: Ctrl-Shift-I
+^建造矿山: M
+^建造战壕／高级战壕: Ctrl-F
+^种植森林: N
+^清除污染／森林／丛林: Shift-C
+^*   清除所有森林: Shift-F
+^*   清除所有损伤: Shift-D
+^自动工人: A
+^自动工人(原始地形): Shift-A
 ^
-^{Air Missions}
-^Bombing : B
-^Recon : R
-^Air Superiority : S
-^Re-Base : Shift-R
+{空军任务}
+^轰炸: B
+^侦察: R
+^制空: S
+^转换基地: Shift-R
 ^(More...)
 
 #DESC_GCON_Hotkeys_Units
-^{General Unit Commands}
-^Hold (don't move) : Spacebar
-^Wait (until end of turn) : W
-^Fortify/Garrison/Sleep : F
-^Go to : G
-^*	Stack Go to : X, J
-^*	Stack Go to With Same Units : Ctrl-X, Ctrl-J
-^Disband : D
-^Load/unload : L
-^Pillage : Shift-P
-^Bombard : B
-^Sentry : Y
-^*	Sentry (Until Enemy Contact) : Shift-Y
+{通用单位指令}
+^驻守(不动): 空格键
+^等待(至回合结束): W
+^驻防／驻守／休眠: F
+^前往: G
+^*	编队前往: X, J
+^*	编队前往同兵种: Ctrl-X, Ctrl-J
+^解散: D
+^装船／卸船: L
+^掠夺: Shift-P
+^轰击: B
+^警戒: Y
+^*	警戒(直至遇敌): Shift-Y
 ^
-^{Special Actions and Orders}
-^Upgrade Unit : U
-^*	Upgrade all Obsolete Units : Shift-U
-^Build Army : B
-^Hurry City Production : Ctrl-H
+{特殊行动与命令}
+^单位升级: U
+^*	升级所有过时单位: Shift-U
+^组建军团: B
+^城市加速生产: Ctrl-H
 
 
 #GCON_Hotkeys_Controls
-Hotkeys: Game Controls
+快捷键:游戏控制
 ^
-^{Main Controls}
-^End Turn : Shift-ENTER
-^Save Game : Ctrl-S
-^Load Game : Ctrl-L
-^Start New Game : Ctrl-Shift-Q
-^Retire : Ctrl-Q
-^Quit : ESC
-^Civilopedia : Ctrl-C
+{主要控制}
+^结束回合: Shift-ENTER
+^保存游戏: Ctrl-S
+^载入游戏: Ctrl-L
+^开始新游戏: Ctrl-Shift-Q
+^退出本局: Ctrl-Q
+^退出: ESC
+^文明百科: Ctrl-C
 ^
-^{Map Controls}
-^Center map on Active unit : C
-^Clear Map : Ctrl-Shift-M
-^Zoom in/out : Z
-^Map Grid on/off : Ctrl-G
-^Locate City : Shift-L
-^Center on Capital : H
+{地图控制}
+^以当前单位居中: C
+^清除地图: Ctrl-Shift-M
+^放大／缩小: Z
+^地图网格开关: Ctrl-G
+^定位城市: Shift-L
+^以首都居中: H
 ^
-^{Advisors and miscellaneous}
-^Domestic Advisor : F1
-^Trade Advisor : F2
-^Military Advisor : F3
-^Foreign Advisor : F4
-^Cultural Advisor : F5
-^Science Advisor : F6
-^Wonders of the World : F7
-^Victory Status Screen : F8
-^Palace : F9
-^Demographics : F11
-^Preferences : Ctrl-P
-^Audio Preferences : Shift-S
-^Change Mobilization : Shift-M
+{顾问及其他}
+^内政顾问: F１
+^贸易顾问: F２
+^军事顾问: F３
+^外交顾问: F４
+^文化顾问: F５
+^科技顾问: F６
+^世界奇观: F７
+^胜利状态画面: F８
+^宫殿: F９
+^人口统计: F１１
+^偏好设置: Ctrl-P
+^音频偏好: Shift-S
+^切换动员: Shift-M
 ^(More...)
 
 #DESC_GCON_Hotkeys_Controls
-^{Diplomacy and Espionage}
-^Plant Spy : Ctrl+Shift+E
-^Establish Embassy : Ctrl+E
-^Use Embassy or Spy : Shift+E
-^Diplomatic Contact : Shift+D
-^Espionage : E
+{外交与谍报}
+^安插间谍: Ctrl+Shift+E
+^建立大使馆: Ctrl+E
+^使用大使馆／间谍: Shift+E
+^外交接触: Shift+D
+^谍报: E
 ^
-^{City Window}
-^Hurry Production : H
-^Add to Production Queue : Shift+Click
-^Governor : G
+{城市窗口}
+^加速生产: H
+^加入生产队列: Shift+Click
+^总督: G
 
 
 #GCON_Ignore
-Ignore Land Movement Costs
-^Units with this bonus are set to "ignore" the movement point penalty associated with certain terrain types.
+无视陆地移动消耗
+^拥有此加成的单位被设置为无视特定地形所带来的移动点惩罚。
 
 
 #GCON_Imperial_Powers
-Imperial Powers
-^A basic outline of the scenario is that a player will generally pick an Imperial power to play. (Typical examples are US, UK, Germany, France, Italy, Spain, Netherlands, Belgium, Russia, Austria-Hungary, Portugal, and the Ottoman Empire, but can also include Japan). In most cases, Imperial powers will be concerned with security at sea in order to get their resources home from their colonies. Depending on whom you are, naval power is almost always important. A player generally has two lines of units available to them. Colonial units are generally weaker than their Imperial power counter parts and the colonies can’t build larger warships; those must be completed in the home yards. The better line of units is available to be built in the homeland and are generally a lot tougher compared to the colonial construction. Culture will play an important role along borders as positions “fight” with each other over where the border is actually at and there are a large number of improvements, small wonders, and wonders available that can tip the balance one way or the other. Planning ahead will help determine where your priorities are at along with what grand strategy you have elected to employ to get a victory. 
+帝国主义国家
+^剧本的基本框架是:玩家通常会选择一个帝国主义国家来扮演(典型例子包括美、英、德、法、意、西、荷、比、俄、奥匈、葡及奥斯曼,亦可能包括日本)。在大多数情况下,帝国主义国家关心海上安全,以便将殖民地的资源运回本土。无论您扮演谁,海权几乎都至关重要。玩家通常可使用两条单位生产线。殖民地单位总体上弱于其帝国主义国家的对应单位,殖民地也无法建造大型战舰;这些战舰必须在本土船厂完成。较精良的单位线只能在本土建造,通常较殖民地造物坚韧得多。文化将在边境沿线发挥重要作用,各方就边境实际位置互相"角力",并且有大量改良、小奇观和奇观可供左右势力平衡。提前规划有助于明确您的优先事项,以及您选择何种宏大战略以谋取胜利。
 
 
 #GCON_Infantry_Support
-Infantry Support Weapon
-^Units with this bonus have movement points compatible with those of infantry, specifically, two (2).
+步兵支援武器
+^拥有此加成的单位拥有与步兵兼容的移动点数,具体为两(２)点。
 
 
 #GCON_Invention
-Great Invention
+重大发明
 ^
-^You automatically receive two (2) free tech advances if you build a Great Wonder with this bonus.
+^若您建造拥有此加成的伟人奇观,将自动免费获得两(２)项科技突破。
 
 
 #GCON_Invisible_Units
-Invisible Units
-^[Submarines] are the only invisible units in AoI v4.0. They can operate invisibly to enemy units because they travel beneath the waves. They remain invisible until they attack a surface ship, after which they again disappear. As the human player, you should use these units wisely as they offer fantastic bombardment numbers and can sink even dreadnoughts in the right instance.
+隐形单位
+^[潜艇]是帝国时代(AoI) v４.０ 中唯一的隐形单位。它们在海面下航行,因此能对敌军保持隐形。它们保持隐形状态,直至对一艘水面舰艇发起攻击,攻击后便会再次消失。作为人类玩家,您应明智地使用这些单位,因为它们拥有惊人的轰炸数值,在合适的时机甚至能击沉无畏舰。
 
 
 #GCON_Keypad
-Number Keypad
+数字键盘
 ^
-^With your Num Lock "on," you can use the number keypad to move your units. Think of the numbers as the eight
-directions on a compass.
+^启用数字锁定键后,您可使用数字键盘移动单位。可将这些数字视为罗盘的八个
+方向。
 ^
-^1 = move Southwest
-^2 = move South
-^3 = move Southeast
-^4 = move West
-^6 = move East
-^7 = move Northwest
-^8 = move North
-^9 = move Northeast
+^１ = 向西南移动
+^２ = 向南移动
+^３ = 向东南移动
+^４ = 向西移动
+^６ = 向东移动
+^７ = 向西北移动
+^８ = 向北移动
+^９ = 向东北移动
 
 
 #GCON_King
-King Units
-^Units with this attribute are flagged as a "King" in the editor. They are all pre-placed and unbuildable but they $LINK<upgrade=GCON_Upgrade> directly to another "King" unit which is typically the 'completed' ship (the preplaced units are either 'hulls' or 'contracts to build'). 
+国王单位
+^在编辑器中,拥有此属性的单位标记为国王。它们皆为预设且不可建造,但可直接$LINK<升级=GCON_Upgrade>至另一国王单位(通常是已完工的舰艇;预设单位为舰体或建造合同)。
 ^
-^The reason for setting it like this is that it allows for a pre-placed unit to upgrade to a much improved and 'completed' unit. However, the improved and 'completed' unit is not buildable. In other words, the upgrade is a one-time-deal and no other 'hulls' or 'contracts' appear during the game.
+^如此设置的原因是:它允许预设单位升级为大幅强化并完工的单位。然而,该强化且完工的单位不可建造。换言之,此升级为一次性安排,游戏过程中不会再出现其他舰体或合同。
 ^
-^The cfc and SoC user vingrjoe was the first to discover this method several years ago and kindly shared and helped test its effectiveness in multiple settings (for TCW 50s). Also note that the "Regicide" option for the AoI biq file had to be disabled because if one of the "King" units was killed, it would destroy the entire civ (!) Be advised that each civ is allowed a maximum of one "King" unit (in order to maintain this unique upgrade path) per the game engine/hard coded details.
+^cfc 与 SoC 用户 vingrjoe 数年前最早发现此方法,并慷慨分享及协助测试其在多种设置(针对 TCW ５０s)下的效果。另请注意,AoI biq 文件中的斩首选项必须禁用,因为一旦国王单位被击杀,将导致整个文明毁灭(!)请注意:按照游戏引擎／硬编码规则,每个文明仅允许拥有一艘国王单位(以维持此唯一升级路径)。
 ^
-^Lastly, units that have this attribute are all capital ships (either battleships or carrier). The $LINK<British=GCON_Naval_Aviation_British> have one, the $LINK<Ottomans=GCON_Sea_Ottoman> another, the $LINK<Argentinians=GCON_Sea_Argentina> one, the $LINK<Chileans=GCON_Sea_Chile> one, and the $LINK<Balkans=GCON_Sea_Balcan> two. 
+^最后,具有此属性的单位皆为资本舰(战列舰或航母)。$LINK<英国人=GCON_Naval_Aviation_British>拥有一艘,$LINK<奥斯曼人=GCON_Sea_Ottoman>另一艘,$LINK<阿根廷人=GCON_Sea_Argentina>一艘,$LINK<智利人=GCON_Sea_Chile>一艘,$LINK<巴尔干人=GCON_Sea_Balcan>两艘。
 
 
 #GCON_Kly_Two_City_Civs
-Klyden's Strategy Overview: Two City Civs
-^This entry includes Central America, Siam, Uruguay, Tibet, and Abyssinia. These positions are for players who really enjoy a challenge as they have no real chance at victory in any conventional sense of the word. The same basic strategies apply to all of them in that they must first try to maximize the amount of usable territory they have by building improvements with cultural implications and then try to get a good military together to launch a war of opportunity. They generally don鈥檛 dare launch a war of aggression against a undistracted opponent since they are usually inferior in terms of military power. Their first campaign will likely feature lots of casualties in trying to take an extra pop center or two to start with, but getting those extra centers will help tremendously as it represents such a huge increase in their power. Take advantage of their cheaper units to help build back up quickly and wear down opponents more expensive units. You want short quick wars followed by suing for peace to start with. Later in the game, rent out your services to many nations that will gladly take you as an ally against whoever you are fighting and are willing to pay for them, although you will be of little actual help. You should select opponents that can鈥檛 really do anything to you (for instance, Tibet should have no issue declaring war on say Abyssinia) or get what you can for helping attacking a position you were prepared to attack anyway (say helping the British against the Chinese). You will want to pursue the Colonial Admin side of the tech tree in order to get to Military Tradition so you can build the Military Academy small wonder to produce a pile of vet units. 
+Klyden 战略总览:双城文明
+^本条目涵盖中美洲、暹罗、乌拉圭、西藏和阿比西尼亚。这些位置对喜欢挑战的玩家而言是绝佳之选,因为从常规意义上讲,他们几乎没有任何获胜机会。它们适用的基本策略相同:首先必须通过建造具有文化效益的改良设施,尽力最大化可用领土,然后组建一支精良军队,以发动一场可乘之机的战争。一般而言,它们不敢对未被牵制的对手发动侵略战争,因军事力量上往往处于劣势。首场战役可能会因试图夺取一两个额外的移民中心而伤亡惨重,但这些额外中心能带来巨大助力,因其代表着实力的飞跃。善用其更低廉的单位快速重建,并消耗对手更昂贵的单位。开局宜发动短暂而迅猛的战争,继而议和求和。游戏后期,可将己方服务租借给那些乐于接纳你为盟友的国家,共同对付你正在交战的对手,虽然你实际帮不了太多,但它们愿意为此付费。你应挑选那些实际上无法对你造成威胁的对手（例如,西藏对阿比西尼亚宣战毫无问题）,或者去帮助攻击你本就打算进攻的势力（例如,帮助大英帝国对抗中国），并从中谋取利益。你应推进科技树中的殖民行政分支,以获得军事传统,继而建造小型奇观军事学院,大量生产经验丰富的精锐部队。 
 
 
 
 #GCON_Kly_American
-Klyden's Strategy Overview: United States
-^The third candidate for the number 2 spot, the US starts with a good number of VP locations, but is poor on colonial resource production and won't get much help from colonial units. The US does have Alaska as a colony now, which can act as a source of extra workers for you.  When planning a war with the US, you will find it hard to take either Mexico or Canada early because while the US starts out with first class troops, their artillery absolutely sucks for a long time. This makes it hard to blast down interior defenders to a level where your troops can get the job done without running the risk of very heavy casualties. Another reason to avoid an early war with England is that while you have fairly good naval strength in the Atlantic, you suck in the Pacific and the Pacific population centers are lagging behind the Atlantic side in terms of development and shield production. For the aggressive US player that is looking to campaign early, I recommend you look in the Caribbean. A gambit you can do early (depending on difficulty setting) is to go down and take out the Cuban natives.  This is a very productive single city position which will help in terms of colonial production of troops and workers. You will likely have to sign a ROP with Spain, but this is not tough to get. After that, Hispanolia bekons and eventually you can look at removing Spanish colonies here as well. Going after them takes advantage of a US strength (naval power) and you don't have to worry about bad your artillery is early in the game. 
+Klyden 战略总览:美国
+^第三位二号位的有力候选者,美国开局拥有大量胜利点位置,但殖民地产出匮乏,且无法从殖民部队获得太多助力。如今美国已拥有阿拉斯加作为殖民地,可充当你的额外工人来源。在筹划对美作战时,你会发现早期难以攻取墨西哥或加拿大,虽然美军开局就拥有一流部队,但其炮兵在很长一段时间内都相当糟糕。这使得你难以将内陆防御者轰击到足够低的水平,让你的部队完成任务而无需承受惨重伤亡。避免与英格兰过早开战的另一个原因是,虽然你大西洋海军实力相当不俗,但太平洋方面就捉襟见肘了,且太平洋沿岸的移民中心在发展和产能方面都落后于大西洋一侧。对于寻求早期作战的激进美国玩家,我建议你去加勒比海方向一探究竟。早期可执行的一次冒险（取决于难度设置）是南下消灭古巴本地人。这是非常富庶的单城位置,有助于殖民地产出部队和工人。你可能需要与西班牙签订军事通行条约,但这并不难达成。之后,伊斯帕尼奥拉在向你招手,你最终也可以考虑清除该地区的西班牙殖民地。攻击他们可发挥美国的优势（海军实力）,且你无需担心早期炮兵不给力的问题。 
 ^
-^Click $LINK<here=GCON_Kly_American_Contd> to continue.
+^点击 $LINK<此处=GCON_Kly_American_Contd> 以继续。
 
 
 #GCON_Kly_American_Contd
-Klyden's Strategy Overview: United States Cont'd
-^The US should also pursue the “ship line” of tech and take advantage of Industrial 1 advances as soon as possible since the colonial line will have a minimal impact for them early in the game. At some point, the US will want to clean out Canada to gain the additional industrial base from that position and also remove it as a threat in terms of defense of the US. Once this is done (along with the conquest of Mexico) the US has some options in terms of VP’s and that is either they go for VP locations in South America or decide to take away colonial locations for various European powers and ship the loot home. Both have their advantages and it is up to the US player to decide which way they want to go to achieve victory, but in general, a player should utilize the powerful US naval assets to help get the job done. 
+Klyden 战略总览:美国（续）
+^美国还应推进"舰船线"科技,并尽快利用工业１的诸多进步,因为殖民线在游戏早期对其影响甚微。在某一时点,美国会希望扫清加拿大,以获得该位置的额外工业基地,同时消除其在国防方面对美国的威胁。一旦完成此事（连同征服墨西哥）,美国在胜利点方面就有了选择:要么进军南美的胜利点位置,要么夺取欧洲列强的殖民地,把战利品运回国内。两种方式各有优势,美国玩家可自行决定走哪条路以求胜利,但总体而言,玩家应利用美国强大的海军资产来达成目标。 
 
 #GCON_Kly_S_America
 Klyden's Strategy Overview: South America
@@ -3863,44 +3665,44 @@ Klyden's Strategy Overview: South America
 
 
 #GCON_Kly_Austrian
-Klyden's Strategy Overview: Austria-Hungary
-^Some may question how I can put a position with so few starting cities and in such a poor VP situation in this spot and the answer is simple: potential. Unit lines and big brother Germany make all the difference. A/H does not look like a very powerful position in which to start the game with, and they are not, but they have great potential. While they are not a large position in terms of cities or VP locations to start with, they have several important advantages over say several South American positions or even Scandinavia. The first is that while their infantry is not the same as say France or Germany, their naval units are very good as is their artillery. The second reason is they have “big brother” Germany to help them out against what is probably the biggest threat in Russia. The Germans can also be a headache from the standpoint that they may draw you into wars you don’t want. Usually the only other threat against you is the British and a strong naval presence at Trieste should deal with anything the British might show up with. Getting started on the road to victory might be a bit harder as your immediate neighbors are at least your size in terms of pop centers or larger. In addition, you can’t use one of your biggest assets (the KwK or your navy) to initially help as both Milan (Italy) and Belgrade (Balkans) are not on the coast. You do not have an edge in terms of ground quality, so you must rely on artillery to batter the defenders down should you choose to pick on Italy or the Balkans. While you do hold an advantage in troop quality against the Russians, they are often defended by machineguns or superior numbers to what you may have available if you decide to go after them. The best course of action against the Russians is to stand on the defensive if the Germans drag you into a war with them and let them exhaust themselves against your defenses and then launch a counter attack into the Ukraine and Crimea to gain some additional pop centers. If left to your own decisions, a campaign against either the Balkans or Italy can be profitable. Once you have made major inroads (or conquered) either position, then things get a bit easier as you have additional production/economic centers in which to build additional units to launch additional campaigns against the neighbor you did not initially attack (either Italy or the Balkans) and then the Ottomans or Russia in most cases. Most of your points are going to come from VP locations rather than gathering resources, although getting established in Africa (at the expense of the Ottomans) is totally possible. 
+Klyden 战略总览:奥匈帝国
+^有人可能质疑,为何我能把一个开局城市如此稀少、胜利点形势如此糟糕的位置放到此位,答案很简单:潜力。兵种线与"大哥"德国的支持让一切都不一样。奥匈帝国开局看起来并不强大,确实如此,但他们有巨大潜力。虽然他们在城市或胜利点位置方面规模不大,但相比南美一些位置甚至斯堪的纳维亚,他们有几个重要优势。首先,虽然其步兵比不上法国或德国,但其海军单位非常出色,炮兵也同样精良。第二个原因是他们有"大哥"德国,可在应对最大威胁——俄国时助一臂之力。从另一个角度看,德国人也可能令人头疼,因为他们可能把你拖入你不想打的战争。通常而言,你面临的唯一另一个威胁是英国,在的里雅斯特保持强大的海军存在应足以应对英国可能派来的一切。开始走向胜利之路可能稍显艰难,因为你的近邻在移民中心数量上至少与你相当,甚至更多。此外,你无法在初期使用你最大的资产之一（重机枪手或海军）,因为米兰（意大利）和贝尔格莱德（巴尔干）都不临海。在地面部队质量方面你没有优势,因此若你选择进攻意大利或巴尔干国家,必须依靠炮兵轰击防御者。虽然你对俄军在兵员质量上有优势,但他们通常有机枪防御或人数上超过你可用兵力的优势,若你决定攻击他们。对俄作战的最佳策略是:当德国人把你拖入对俄战争时,你采取守势,让他们在你的防御面前耗尽兵力,然后发动反攻进入乌克兰和克里米亚,获得一些额外的移民中心。若由你自主决断,对巴尔干或意大利的战役都可能获利。一旦你在任一方向取得重大进展（或征服之）,事情就会变得轻松一些,因为你拥有了额外的生产/经济中心,可在其中建造更多部队,以对未最先攻击的邻国（意大利或巴尔干）发起新战役,大多数情况下之后便是奥斯曼或俄国。你的大部分分数将来自胜利点位置,而非资源收集,虽然（以奥斯曼为代价）在非洲建立势力完全可行。 
 
 
 #GCON_Kly_Balcan
-Klyden's Strategy Overview: Balkan Nations
-^This is another small position that can be interesting to play, especially if you just want to click the turn button a lot. While it starts out a bit slow, you should take some early risks in what you are building and work on your city production and push for city improvements. It is possible to get up to speed and play with the "big boys" in the wonder department. You will want to push culture producing city improvements on your borders both to keep what you have and potentially get some more territory without a fight. Athinai should be your industrial center so you can eventually turn out lots of vet troops. The Balkans is one of the few positions that can take advantage of multiple lines of infantry. You can specialize in defensive type infantry, offensive type and middle of the road. Fortunately for you, the defensive infantry is cheaper than the others, so those will be your first builds most likely. Your artillery is going to be bad for awhile, but at least it is cheap for the most part. The good news for you is none of your neighbors have a clear superiority over your ground troops and you actually are better than the Ottomans. The navy is another matter in the quality department as you are pretty much inferior to your neighbors and to make matters worse, none of it really upgrades. The good thing is there is a fair amount of it, so you can pick away at opponents and should truly be concerned with opponent battleships/dreadnaughts. Later lines basically restrict you to cruiser/destroyer sized units, but you do have two preplaced battleships that become available with the Great War advancement. Your first target for conquest is going to be tough, but unlike the Scandinavians, you do have some better choices. Trying to sneak into Odessa when Russia is deep in a war with Germany and A/H might be possible. The Ottomans have 1 extra city when it comes to industrialized cities, which is not a lot, but you will have to deal with Constantinople to make it worth your while and it will be very heavily defended. Fortunately for you, the Balkans should enjoy a quality of troops over the Ottomans, especially on defense. The Italians are another potential target, but their navy is a lot tougher to deal with. 
+Klyden 战略总览:巴尔干国家
+^这是另一个值得一玩的小位置,尤其是如果你只想不停地按"下一回合"按钮。开局虽慢,但你应该早期在建造方向上冒一些风险,推进城市生产并大力建设城市改良设施。你完全有可能追赶上来,在奇观方面与"大玩家们"同台竞技。你应在边境大力推动文化产出型城市改良,既守住现有领土,也有机会不开战就获得更多领土。雅典应是你的工业中心,这样你最终可大量生产精锐部队。巴尔干是为数不多的可利用多条步兵线位置之一。你可以专精防御型步兵、进攻型步兵,以及中庸型步兵。幸运的是,防御型步兵比其他类型更便宜,因此很可能成为你的首选建造目标。你的炮兵在相当长一段时间内会很弱,但至少大多数情况下非常便宜。对你来说好消息是,你的邻国中没有任何一个在地面部队方面对你有明显优势,且你实际上强于奥斯曼人。海军则是质量上的另一回事,因为你几乎全面逊色于邻国,而且更糟的是,几乎没有可升级之处。好在数量相当可观,所以你可慢慢蚕食对手,并真正应警惕对手的战舰/无畏舰。后期的兵种线基本上把你限制在巡洋舰/驱逐舰级别,但你有两艘预置的战舰,随着大战科技的出现可投入使用。你的首个征服目标会很艰难,但与斯堪的纳维亚人不同,你确实有更好的选择。在俄国深陷对德、对奥匈战争时,或许可尝试潜入敖德萨。奥斯曼在工业化城市方面多出１座,不算多,但你必须拿下君士坦丁堡才值得,且它将受到重兵防御。幸运的是,巴尔干国家在防御上对奥斯曼享有质量优势。意大利是另一个潜在目标,但其海军更难以对付。 
 ^
-^Click $LINK<here=GCON_Kly_Balcan_Contd> to continue.
+^点击 $LINK<此处=GCON_Kly_Balcan_Contd> 以继续。
 
 
 #GCON_Kly_Balcan_Contd
-Klyden's Strategy Overview: Balkan Nations Cont'd
-^You match them in terms of industrialized cities, but they have better naval unit lines. The best time to try to strike is wait until they are involved in a war with France or Germany - A/H and then go for a southern city. You have match up advantages with your infantry line and if you can batter the defenses down enough, you should be able to snag a city or two. Your intermediate goal with any of these campaigns is to get enough of an economic advantage to build the military enough to finish off the Ottomans in Europe. Once you have at least 10 cities through this (and get them built back up), you should be able to produce enough units to be able to strike at whoever you want in Europe. Because you are not a true imperialist power, you will have to depend on capturing VP locations, so that means you should pretty much ignore colonial areas for the most part and concentrate your efforts on the continent getting various VP locations.
+Klyden 战略总览:巴尔干国家（续）
+^在工业化城市方面你与他们旗鼓相当,但他们的海军兵种线更佳。最佳进攻时机是等他们卷入对法国或德国-奥匈的战争,然后夺取一座南方城市。你的步兵线对位有优势,若你能把防御轰击得足够低,你应能抢下一两座城市。对这些战役的中间目标是获得足够经济优势,以建立足够军事力量,最终在欧洲消灭奥斯曼。一旦你通过此途径拥有至少１０座城市（并将其重建完毕）,你就应能生产足够单位,进而攻击欧洲任何你想要的对手。由于你并非真正的帝国主义强国,你必须依赖夺取胜利点位置,这意味着你基本上应忽略殖民地区,集中精力在大陆上夺取各种胜利点位置。
 
 
 #GCON_Kly_Belgium
-Klyden's Strategy Overview: Belgium
-^While not considered a “Great power”, Belgium does start with a good VP situation for the most part. Unfortunately they have extensive overseas possessions that are vulnerable to incursions from the other great powers and are stuck with a “1 city” European continental situation. Belgium borders both France and Germany and also have the threat of the English blasting their port city. Belgium has a five (5) city base in central Africa. Unfortunately, you suffer from the lack of a first rate navy and also do not have the ability to match most of the other European military powers in terms of quality. You can claim to come close in terms of colonial military ability from a ground and naval standpoint of view.  You must recognize the European military limitations, especially in the naval department and plan accordingly. You do not want a European military confrontation, but do not mind an overseas expansion program. Belgium does better economically/cash wise than you would think, so use that advantage for some quick builds. 
+Klyden 战略总览:比利时
+^比利时虽不视为"大国",但大体上开局胜利点形势不错。不幸的是,他们拥有广袤的海外领地,易遭其他大国入侵,且在欧陆上陷入"一城"困境。比利时与法国和德国接壤,还面临英国炮击其港口城市的威胁。比利时在中非拥有五（５）座城市的根据地。不幸的是,你苦于缺少一流海军,且在质量上也无法与大多数其他欧洲军事强国相比。你可以说,从地面和海军角度,你在殖民军力方面接近他们。你必须认清欧洲军力的局限,尤其在海军方面,并据此制定计划。你不想在欧洲发生军事冲突,但并不介意开展海外扩张计划。比利时的经济/财力表现比你想象的要好,所以利用此优势快速建造一些东西。 
 ^
-^Click $LINK<here=GCON_Kly_Belgium_Contd> to continue.
+^点击 $LINK<此处=GCON_Kly_Belgium_Contd> 以继续。
 
 #GCON_Kly_Belgium_Contd
-Klyden's Strategy Overview: Netherlands Cont'd
-^Belgium could hypothetically expand against France, Germany or the UK overseas but should do so with caution or the motherland may suffer extensively. Also keep in mind that shipping “European” troops overseas may not work as well as statistically, they do not hold a big advantage (the attack/defense; numbers are about the same, although the European advantage is generally in terms of hps). Certainly importing colonial troops could help the homeland as they have enough to do build wise in terms of improvements, especially wonders and improvements that have a lot of culture. Anti invasion measures (ground units in each land hex) are especially important and can be an effective road block in Europe. If you can ever swipe some population centers on the European mainland then so much the better. This will likely occur against Germany or France, especially if you can catch them involved in Russia. The timing has to be good however as you not only must catch them busy, but also have the German navy be mostly gone. Just keep in mind that you will generally be inferior from a military quality standpoint (especially in naval terms) to the major powers and plan accordingly. A good first campaign may well be in the Caribbean where you can ship units out from the Homeland and central Africa to help launch a war against Hispanolia or even better, against Central America.
+Klyden 战略总览:尼德兰（续）
+^比利时理论上可在海外对法国、德国或英国扩张,但应谨慎行事,否则本土可能遭受重创。还应记住,将"欧洲"部队运往海外可能效果不佳,因为从数据上看,他们并不占多大优势（攻防数值大致相当,只是欧洲部队一般而言在血量方面占优）。当然,引进殖民部队对本土大有裨益,因为他们有大量建设事项要做,特别是奇观和具有大量文化的改良设施。抗登陆措施（每个陆地块上的地面单位）尤为重要,可成为欧洲的有效路障。若你能从欧陆夺到一些移民中心,那就更好了。这很可能发生于对德国或法国的进攻,尤其是当你能逮到他们卷入对俄战争时。然而时机必须把握好,因为你不仅要逮到他们无暇他顾,还要让德国海军基本覆灭。请记住,总体而言你在军事质量上（尤其在海军方面）弱于列强,需据此规划。良好的首次战役可能在加勒比海,你可从本土和中非运出单位,协助对伊斯帕尼奥拉或更好的是中美洲发动战争。
 
 
 
 #GCON_Kly_Boer
-Klyden's Strategy Overview: Boer Republics
-^Ah, for those who like a real challenge. The Boer Republic is a small ３ city civ located in the south of Africa. While you start in a fairly secure position because of your city guard units, you do have to be careful not to get the British any more ticked off than they are to start with or you could find yourself over run by UK units. Early strategies include getting some breathing room by building some cultural improvements to take some key squares over from the neighboring colonial holdings. Eventually, you will want to build up a strike force of artillery, cav, commandos and infantry and look for a war of opportunity when your neighbors get tied up in a war. Don鈥檛 get locked into doing battle with the British, but rather look for the best opportunity among your neighbors and that includes the Germans and Portugal. You need more pop centers and you don鈥檛 really care who you get them from. Eventually if all goes well, you will be able to build up a good base of power and slowly expand to conquer most of Africa. You will always be in a position of inferior quality when it comes to troops and naval units, so plan accordingly. The good news for you is that your ground units, especially the cav, are relatively cheap. Also a bonus for the Boers is the fact that they have access to German machine guns and aircraft. If you want to make an early push right away, I recommend taking a crack at Portugal. Mention should be made of Hikaro Takayama's epic run with the Boer Republics with the v３.０ files. He ostensibly took over the world with them; check out his "Story" thread at cfc.
+Klyden 战略总览:布尔共和国
+^啊,为那些喜欢真正挑战的人而来。布尔共和国是位于非洲南部的小型３城文明。虽然你开局因城防部队而处于相当安全的地位,但仍需小心,切勿让英国人比开局时更加恼火,否则你可能会被英军淹没。早期策略包括通过建造一些文化改良设施从邻近殖民地手中夺取一些关键地块,以获得喘息空间。最终,你应建立一支由炮兵、骑兵、突击队和步兵组成的打击力量,并寻找邻国陷入战争时的可乘之机。不要把自己局限在与英国人的战斗中,而应在邻国中寻找最佳机会,这包括德国和葡萄牙。你需要更多移民中心,无论从谁那里获得都无所谓。最终,若一切顺利,你将能够建立良好的实力基础,逐步扩张以征服大部分非洲。在兵员和海军单位质量方面你将始终处于劣势,因此需据此规划。对你来说好消息是,你的地面单位,尤其是骑兵,相对便宜。对布尔人的另一个奖励是他们可获得德制机枪和飞机。若你想立即发起早期推进,我建议对葡萄牙一试。还应提及 Hikaro Takayama 在 v３.０ 版本下对布尔共和国的史诗级操作。他表面上用他们征服了世界;可在 cfc 查阅他的"故事"帖子。
 
 
 #GCON_Kly_British
-Klyden's Strategy Overview: British Empire
-^This would be the top dog to start out the scenario. It is said that the sun never sets on the British Empire and that is certainly true in this scenario as the British have a presence in nearly every corner of the globe. On top of this, they have among the best in terms of quality when it comes to naval units and ground units. This advantage also extends to their colonial troops from the standpoint that no one has better. The British also have ５ areas of major economic strength with the home islands, Canada, Australia, India and Africa. The next best probably have ３, so even if the British suffer major setbacks, they can still keep coming. Obviously any development that has colonialism as its focus is going to be of huge interest to the British. The easiest way for the British to win the game is simply play the logistics exercise of getting all those resources from overseas to the home islands and rack up the points. Now before you think playing the British is just that easy, they do have some issues they can鈥檛 really fix that well. The first is the limited industrial production centers in the home islands. With those you must build the capital fleet to keep the home islands safe (and project power) along with building British infantry to compete with the European mainland. The position the British probably have the most to fear from is the US. 
+Klyden 战略总览:大英帝国
+^这是开局面板上的头号强国。俗话说日不落帝国,在这个剧本中确为如此——英国人的存在几乎遍及全球每个角落。除此之外,他们在海军单位和地面单位质量方面也都属于一流。此优势还延伸至他们的殖民部队,因为没有任何人能比得上。英国还拥有五大主要经济区:本土、加拿大、澳大利亚、印度和非洲。次优者大概只有３个,所以即便英国遭受重大挫折,他们也能东山再起。显而易见,任何以殖民主义为重心的发展,都将是英国的极大兴趣所在。英国人最简单的取胜方式就是单纯地执行这场后勤演练:将所有海外资源运回本土,不断累积分数。在你认为玩英国就是如此简单之前,他们确实有一些难以很好解决的问题。首先是本土有限的工业生产中心。利用这些,你必须建造主力舰队以保本土安全（并投射力量）,同时建造英国步兵以在欧陆竞争。英国人最应忌惮的位置可能是美国。 
 ^
-^Click $LINK<here=GCON_Kly_British_Contd> to continue.
+^点击 $LINK<此处=GCON_Kly_British_Contd> 以继续。
 
 
 #GCON_Kly_British_Contd
@@ -3908,19 +3710,19 @@ Klyden's Strategy Overview: British Empire Cont'd
 ^Short of pumping a lot of British first line troops into Canada, if the US wants it, Canada is going to fall. While not the end of the world, it doesn鈥檛 help your cause. This also highlights an issue with the British. How much they can produce in the home islands for troops usually does not match up well with what the continental powers can come up with in terms of numbers. (Either that, or the British are taking a real chance with their naval builds). The colonial troops are going to pale trying to crack European mainland defenses in say France, Germany, etc. The British can really do well in Africa and also in Asia as their colonial troops are capable of defeating opponents. Where to launch your first campaigns is always a good question, but I usually like to try to consolidate either smaller positions (taking Siam allows overland travel with Singapore and Rangoon example), or otherwise try to secure lines of communication. Money should not be an issue and you can enhance that by getting extra roads built around your colonial cities while also working to build rail lines to connect your various colonial holdings together as much as possible making it easier for you to move your military forces to either launch invasions or defeat foolish attackers. If you select the British to play, it is recommended you pick a harder game setting. 
 
 #GCON_Kly_China
-Klyden's Strategy Overview: China
-^While not classified as an “imperial power” China is big enough to make some waves under the right conditions. Some of the things holding back China is the quality of their armed forces (they generally suck compared to first and second rank powers) along with the lack of communications (rail network) in their home country. China can be a slow starter to get going, but can be a rewarding position from the stand point of “how did I get this far with these guys?” The first thing a Chinese player must concern themselves with is securing the nation against further incursion of the imperial powers, especially England. While England might seem like a mark to kick out sooner than later, consider all those nearby cities in India and Australia they can send troops from along with the Royal navy showing up and shelling your coastal cities to pieces. The best course of action is to bide your time for a war against the English because you will need a pile of troops and artillery to reduce either British city. A better initial target would be Tsingtao or Macau because the Germans/Portuguese just don’t have a strong area presence if you decide to remove them from the area. Don’t be mistaken as it will take a lot to get rid of them, but once they are gone, then you have doubled your major port cities. After that, you have to sort of wait for the English to get into it with the French before making a move on the remaining port cities. For those really brave Chinese, amphibious operations against various powers in the Pacific (US, Russia, Netherlands, UK, Spain) can be effective in gaining you some additional overseas possession. The big goal of any of these targets is to try to get a industrial city. If you can get that, the available troops you can build there will be far superior to your normal troops and help fuel further conquests. 
+Klyden 战略总览:中国
+^中国虽未被归类为"帝国主义强国",但体量足以在合适的条件下掀起一些波澜。制约中国的因素包括其武装力量的质量（相比一、二流强国普遍较弱）,以及国内通信（铁路网络）的匮乏。中国开局较慢,但玩起来颇有成就感,正所谓"我是怎么带这帮人走到这一步的?"中国玩家首先必须关注的是保卫国家免受帝国主义列强——尤其是英国——的进一步入侵。虽然英国看似可以尽早踢出去,但要考虑到他们在印度和澳大利亚拥有众多邻近城市可调兵遣将,加之皇家海军还会现身,将你的沿海城市轰成碎片。对英作战的最佳策略是伺机而动,因为你需要大量部队和炮兵才能攻克任何一座英国城市。更佳的初始目标是青岛或澳门,因为德国人/葡萄牙人在该地区实力不强,如果你决定将其赶走。勿误判——要赶走他们需要付出巨大代价,但一旦他们消失,你的主要港口城市就翻了一番。之后,你必须等待英国人卷入对法战争,然后再对其余港口城市采取行动。对于真正勇敢的中国玩家,可在太平洋对各列强（美国、俄国、荷兰、英国、西班牙）发动两栖作战,有效获取一些海外领地。这些目标的大目标是尽可能获得一座工业城市。若能获得,你在那里能建造的部队将远超你的普通部队,并助力进一步征服。 
 
 #GCON_Kly_French
-Klyden's Strategy Overview: France
-^While number １ is pretty clear, number ２ is not so clear. In the past, I have listed France here and so will list it again. France is basically a poor mans British when it comes to overseas possessions, etc. While they do have the second most with good strong groupings in both Africa and Asia, they also have to deal with the continental aspect of invasion as well. On top of this, French naval units, especially capital ships, are late in arriving and do not compare favorably to several potential opponents in terms of quality. The smaller craft are ok and you can always do hit and run bombardments against enemy naval units to get the job done, but you have to be smart in the use of the navy and realize that it is an issue for you that you don鈥檛 have a lot of control over and you are going to be inferior in terms of quality compared to the UK, US, and Germany. French colonial troops match up well with anything anyone else has and the French have some of the best early game artillery both at home and overseas.  While it might be tempting to look at taking out Britain, especially in Africa, you put your holdings in SE Asia at risk. Your early goals should be to stay on friendly terms with Germany and England. You really can鈥檛 afford a war with either one of them or you risk losing territory someplace. 
+Klyden 战略总览:法国
+^虽然第一的位置相当明确,但第二并不那么明确。过去,我曾把法国放在这里,这次亦然。在海外领地等方面,法国基本上就是"穷人的英国"。虽然他们的数量上居第二,在非洲和亚洲都拥有强大的集群,但他们也必须应对大陆方面的入侵问题。除此之外,法国海军单位,尤其是主力舰,姗姗来迟,且在质量上与若干潜在对手相比并不占优。小型舰艇尚可,你也可对敌方海军单位进行打了就跑的炮击以完成任务,但你必须明智地使用海军,并认识到这是你难以控制的问题——在质量上,你将弱于英国、美国和德国。法国殖民部队与任何对手相比都旗鼓相当,法国在游戏早期同时拥有本土和海外最优秀的炮兵。虽然看着消灭英国（尤其在非洲）或许诱人,但你在东南亚的领地就会面临风险。早期目标应是与德国和英国保持友好关系。你实在承受不起与其中任何一方的战争,否则可能在某处丧失领土。 
 ^
-^Click $LINK<here=GCON_Kly_French_Contd> to continue.
+^点击 $LINK<此处=GCON_Kly_French_Contd> 以继续。
 
 
 #GCON_Kly_French_Contd
-Klyden's Strategy Overview: France Cont'd
-^A good early campaign would be to take out Siam in order to increase your power block in SE Asia. A bigger overall campaign would be trying to tackle Spain, but you must be prepared in all three theaters (mainland, Africa, and SE Asia). Getting Spain kicked off of the mainland will give you an increased industrial base in order to fuel further conquests on the mainland along with increasing your colonial holdings. Sending some French troops overseas is very helpful as they have a clear advantage over colonial troops. Just don鈥檛 send so many that mainland France falls while you are busy making hay in Africa. A smart French player will also notice there is no real difference between his colonial artillery and the artillery available a home, so while sending infantry overseas, they will import artillery from the colonies for use at home, so their home cities don鈥檛 have to worry about artillery construction and instead can concentrate on cranking out troops. Another early strategy is to send what battleships you have overseas since they can鈥檛 be upgraded. It takes awhile for them to get there and they are fairly inferior to German and British battleships in the home waters, but they certainly can make a difference overseas. 
+Klyden 战略总览:法国（续）
+^一次良好的早期战役是消灭暹罗,以增强你在东南亚的势力范围。更大规模的总体战役则是攻击西班牙,但你必须在三大战场（本土、非洲、东南亚）做好充分准备。将西班牙逐出大陆将提升你的工业基础,为大陆的进一步征服提供燃料,同时增加你的殖民地。派遣一些法国部队至海外非常有益,因为他们对殖民部队拥有明显优势。只是不要派得太多,以至于当你在非洲忙得不可开交时,大陆法国却沦陷。精明的法国玩家还会注意到,他的殖民炮兵与本土可获得的炮兵并无实质差异,因此在向海外派遣步兵的同时,他们会从殖民地进口炮兵用于本土,这样本土城市就无需操心炮兵建造,可集中精力大量生产部队。另一项早期策略是把你的战列舰派往海外,因为它们无法升级。需要一段时间才能抵达目的地,虽然它们在本土水域相当逊色于德国和英国的战列舰,但在海外绝对能派上大用场。 
 
 
 #GCON_Kly_German
@@ -3931,144 +3733,144 @@ Klyden's Strategy Overview: Germany
 
 
 #GCON_Kly_German_Contd
-Klyden's Strategy Overview: Germany Cont'd
-^They are better at attacking because of the Cossack factor than they are on defense. The trick is to weather the storm of Russian attacks, then go on the offensive and blast their city defenders down and finish it off with infantry. Be careful how much you get drawn into Russia. Russia is a vast territory, but a lot of it is undeveloped and will need a lot of workers to fix it up and get it going. The other issue about plunging into Russia is there is limited opportunities terms of VP locations there, so you are doing a lot of work and it isn’t helping a lot in terms of victory points. I would not look to go much beyond St. Petersburg-Moscow in your early campaigns once you get started. If you can get some colonial workers shipped in to help with your newly gained areas, it would be helpful. One final note and that is your ally Austria-Hungary may dictate what happens to you early as they will draw you into wars you don’t want and also potentially get in the way in a campaign in Russia. In the past, I have used drafted units to help build up a “wall” of units to keep Austria Hungary to the south and off my main lines of communications (especially when dealing with Russia).
+Klyden 战略总览:德国（续）
+^由于哥萨克因素,他们在攻击上比在防御上更强。诀窍是先顶住俄军攻势的风暴,然后转守为攻,把他们城市的防御者轰平,再用步兵收拾残局。小心不要让自己被过多卷入俄国。俄国幅员辽阔,但其大量土地未开发,需要大量工人来修复并使其运转。关于深入俄国的另一个问题是,那里的胜利点位置机会有限,所以你做了大量工作,却对胜利点帮助不大。一旦开战,我建议你不要在早期战役中推进到圣彼得堡-莫斯科以远。若能运来一些殖民工人帮助新获地区,将会大有裨益。最后一点是,你的盟友奥匈帝国可能左右你的早期走向,因为他们会把你拖入你不想打的战争,并可能妨碍你在俄国的战役。过去,我曾用征召单位来组建一道"墙",把奥匈帝国挡在南面,使其远离我的主要交通线（尤其在与俄国交战时）。
 
 #GCON_Kly_Hispaniola
-Klyden's Strategy Overview: Hispa尼iola
-^This ２ city position has its own entry since it is island based compared to its land based brethren. Like all ２ city positions, you have too much to do and not enough to do it with. The first thing is to try to get your economic house in order the best you can and take stock of your situation. You must try to take advantage of building improvements with lots of culture to get as much “territory” as you can from your neighbors. A quick look at your available military units is not encouraging, but you do have pretty cheap infantry units. Cav units feature a good attack value, but considering that you can build ２ １/２ infantry units compared to １ cav unit, you should initially build up the infantry. Looking around for a place to expand is tough because almost any opponent you look at will likely be a lot tougher and have more than you do, even under the best circumstances. One exception might be Central America and that is probably where you need to look to get your expansion going. 
+Klyden 战略总览:伊斯帕尼奥拉
+^这个２城位置有其独立条目,因为与陆基同类相比,它是基于海岛的。与所有２城位置一样,你任务太多而资源过少。首先是尽可能让自己的经济状况步入正轨,并对局势有清醒认识。你必须利用建造大量文化改良设施的优势,尽可能从邻国那里获取"领土"。快速审视一下你的可用军事单位,情况不容乐观,但你的步兵相当便宜。骑兵单位有不错的攻击值,但考虑到相比１个骑兵单位你能造２又１/２个步兵单位,你应首先大量建造步兵。四处寻找扩张之地相当艰难,因为几乎任何对手看过去都可能比你强大许多,拥有比你更多的资源,即便在最佳条件下。中美洲可能是一个例外,那里或许就是你开启扩张之路的地方。 
 
 
 
 #GCON_Kly_Italian
-Klyden's Strategy Overview: Italy
-^You are the smallest of the “major” European powers and unfortunately your economic and military power are a reflection of that. You do have a small overseas kingdom in eastern Africa and all you have to do is to take out one French city to get them in connection with each other. (Good luck with that initially). While it may appear that Italy is hopeless on the surface, they do have some potential. First, you must play cultural “warfare” with some of your neighbors, but especially the French and the A/H positions. It is important that you keep the square next to Trieste as “yours” from a defensive and cultural standpoint of view. While France, Germany and A/H loom as important military opponents, the nice thing for you is that you only have to worry about defending 1 city (Milan) against incursions from any of those opponents on the European continent. You don’t have to worry much about building a pile of ground troops to defend the rest of the Italian mainland. Unfortunately for you, your troops are inferior from a qualitative standpoint of view to any of those opponents although the A/H doesn’t have much of an advantage over you. The KwK is the only naval force in the area that is capable of giving your navy a hard time. So, given all the disadvantages the Italians have, what is a legit strategy they can pursue that might help them improve their position? The answer is not easy, but essentially they must be opportunistic and take advantage of other powers being “busy”. If the A/H and German positions become busy in a war with Russia, then get busy and see if you can some how take Trieste. Doing so gets rid of a base for the KwK and gives you un-question control of the central Med. If France is really busy with a war against the UK, see about trying to get your colonies in Africa connected with each other. Would it really hurt if you took over Corsica as well? Failing in any of these and for an Italian player launching a war of aggression, then a campaign into African against the Ottoman would perhaps be a move to look at. 
+Klyden 战略总览:意大利
+^你是欧洲列强中"主要"国家中最小的一个,不幸的是,你的经济和军事实力也反映了这一点。你在东非拥有一个小海外王国,你所需要做的只是消灭一座法国城市,就能让它们彼此相连。（祝你好运,尤其在初期）。虽然意大利表面上似乎毫无希望,但他们确实有潜力。首先,你必须与一些邻国打文化"战争",尤其是法国和奥匈帝国位置。重要的是你必须从防御和文化角度守住的里雅斯特旁边的那一格,将其视为"你的"。虽然法国、德国和奥匈都是重要的军事对手,但对你来说,好消息是你只需在欧陆上防守１座城市（米兰）,以应对这些对手的任何入侵。你不必费心建造大量地面部队来防守意大利大陆其余地区。不幸的是,从质量角度而言,你的部队弱于这些对手中的任何一个,虽然奥匈对你并没有多大优势。重机枪手是该地区唯一能给你的海军带来麻烦的海上力量。那么,鉴于意大利人的所有这些劣势,他们可以采取什么真正能改善其处境的合法策略?答案并不容易,但本质上他们必须伺机而动,趁他国"无暇他顾"时占便宜。若奥匈和德国位置正忙于对俄战争,那么你也动起来,看看能否设法夺取的里雅斯特。这样做可消除重机枪手的一个基地,并让你无可争议地控制地中海中部。若法国正忙于对英战争,那么试着让你在非洲的殖民地彼此相连。占领科西嘉又何妨?若这些都未能实现,对于发动侵略战争的意大利玩家,那么对非洲的战役（对奥斯曼）或许值得一试。 
 
 
 #GCON_Kly_Japanese
-Klyden's Strategy Overview: Japan
-^This is one of the strongest “regional powers” in the game. Ah, the ability just to worry about your own corner of the world is a refreshing feeling and you get that with playing Japan.  Japan really only has to worry about the US, UK and Russia as far as positions that can threaten it and really, Russia is the biggest threat in terms of being able to bring military power to bear. The other two positions must defeat you from a naval power standpoint of view and you should be able to establish local superiority with little trouble. The Japanese start off in a VP poor situation and have very little to show for in terms of VP generation. They must decide what type of campaign to launch against who and taking a strategic picture; there are lots of potential opponents. The most obvious is going against the Russians and getting some breathing room. While absolutely true, the question then becomes how far to push and when. Left to run its own course, the Russian Asiatic fleet will probably get wiped out by the UK as in most games, the UK likes to get into it with the Russians at some point and most coastal Russian areas get amphibed by the UK and the Russian fleet gets sunk. At the very least, the Japanese would not mind taking over such places as Vladivostok, Port Arthur and a few other pop centers in the Far East.  
+Klyden 战略总览:日本
+^这是游戏中"区域强国"中最强者之一。啊,只需操心自己世界一隅的能力实在令人耳目一新,玩日本就能拥有这种体验。日本真正需要担心的只有美国、英国和俄国,这些是可能威胁到它的位置;而说到能实际投入军事力量,俄国是最大的威胁。另两个位置必须从海军力量角度来击败你,而你应该能够轻松建立局部优势。日本开局胜利点形势欠佳,在胜利点产出方面少得可怜。他们必须决定对谁发动何种战役,从战略全局看,潜在对手众多。最明显的选择是进攻俄国人,获得一些喘息空间。虽千真万确,问题在于推进多远、何时推进。若听其自然,俄国亚洲舰队很可能被英国消灭,因为在大多数游戏中,英国喜欢在某一时点与俄国人开战,且俄国的多数沿海地区会被英国两栖登陆,俄国舰队被击沉。至少,日本人会乐意接管海参崴、旅顺港及远东其他一些移民中心。  
 ^
-^Click $LINK<here=GCON_Kly_Japanese_Contd> to continue.
+^点击 $LINK<此处=GCON_Kly_Japanese_Contd> 以继续。
 
 
 #GCON_Kly_Japanese_Contd
-Klyden's Strategy Overview: Japan Cont'd
-^This is the only area that Japan can really expand in to get additional “industrialized” production, but it is rather empty in terms of VP impact. Japan also has the option to look at getting into the colonial business if they choose and this is chiefly against Spanish holdings in the Philippines. You can probably take these areas with a minimum amount of risk in terms of retaliation from the Spanish military forces and there are a lot of locations to snag, even with a well coordinated campaign. Spain can’t match you in quality of naval vessels, but Manila especially is hard to crack. Also, take into consideration that you might inherit some of Spain’s headaches in terms of the Filipino insurgents. It should also be noted that Japan’s ground troops are slightly inferior to the top European troops and that while the early Japanese naval units compare favorably with anyone, their middle game capital naval units are pretty inferior while the end game naval units do compare favorably with any potential opponent. 
+Klyden 战略总览:日本（续）
+^这是日本真正能够扩张以获得额外『工业化』产出的唯一地区,但就胜利点数（VP）影响而言却相当贫瘠。日本也可以选择进入殖民事业,如果选择的话,主要针对西班牙在菲律宾的属地。你可以以较小的反击风险拿下这些区域,因为即便是一场精心协调的战役也有许多目标可抢。西班牙在舰船质量上无法与你匹敌,但马尼拉尤其难以攻克。此外,请考虑你可能会继承西班牙在菲律宾起义军方面的一些麻烦。还应注意,日本的地面部队略逊于顶级欧洲部队。虽然日本早期海军单位与任何对手相比都不落下风,但中期的主力舰相当逊色,而后期的海军单位则可与任何潜在对手相媲美。 
 
 
 #GCON_Kly_Lowlands
-Klyden's Strategy Overview: Netherlands
-^While not considered a “Great power”, the Netherlands do start with a good VP situation for the most part. Unfortunately they have extensive overseas possessions that are vulnerable to incursions from the other great powers and are stuck with a “1 city” European continental situation. The Netherlands borders both France and Germany and also have the threat of the English blasting their port city. Netherlands does have a limited base in the Caribbean and a sprawling Indonesian base. Unfortunately, you suffer from the lack of a first rate navy and also do not have the ability to match most of the other European military powers in terms of quality. You can claim to come close in terms of colonial military ability from a ground and naval standpoint of view.  You must recognize their European military limitations, especially in the naval department and plan accordingly. You do not want a European military confrontation, but do not mind an overseas expansion program. The Dutch do better economically/cash wise than you would think, so use that advantage for some quick builds. 
+Klyden 战略总览:尼德兰
+^虽然不被视为『大国』,但尼德兰在大多数情况下开局胜利点数（VP）形势良好。不幸的是,他们拥有广袤的海外领地,容易受到其他大国的侵扰,且困于『１城』的欧洲大陆局面。尼德兰与法国和德国接壤,还面临英国轰击其港口城市的威胁。尼德兰在加勒比拥有有限的基地,在印尼则有庞大的根据地。不幸的是,你缺乏一流海军,质量上也无法与大多数其他欧洲军事强国匹敌。你可以从地面和海军的角度声称在殖民地军事能力上接近这些强国。你必须认清其欧洲军事局限性,尤其在海军方面,并据此规划。你不希望发生欧洲军事冲突,但不介意海外扩张计划。荷兰在经济／现金方面比你想象的要好,所以请利用这一优势进行一些快速建造。 
 ^
-^Click $LINK<here=GCON_Kly_Lowlands_Contd> to continue.
+^点击 $LINK<此处=GCON_Kly_Lowlands_Contd> 继续。
 
 #GCON_Kly_Lowlands_Contd
-Klyden's Strategy Overview: Netherlands Cont'd
-^The Dutch could hypothetically expand against France, Germany or the UK overseas but should do so with caution or the motherland may suffer extensively. Also keep in mind that shipping “European” troops overseas may not work as well as statistically, they do not hold a big advantage (the attack/defense; numbers are about the same, although the European advantage is generally in terms of hps). Certainly importing colonial troops could help the homeland as they have enough to do build wise in terms of improvements, especially wonders and improvements that have a lot of culture. Anti invasion measures (ground units in each land hex) are especially important and effective for the Dutch in Indonesia. If you can ever swipe some population centers on the European mainland then so much the better. This will likely occur against Germany, especially if you can catch them involved in Russia. The timing has to be good however as you not only must catch them busy, but also have the German navy be mostly gone. Just keep in mind that you will generally be inferior from a military quality standpoint (especially in naval terms) to the major powers and plan accordingly. A good first campaign may well be in the Caribbean where you can ship units out from the Homeland to help launch a war against Hispanolia or even better, against Central America where you can also get help from your Indonesian colonies as well. This has a side benefit of shortening the trip to bring resources home by a lot. 
+Klyden 战略总览:尼德兰（续）
+^荷兰理论上可以向法国、德国或英国的海外属地扩张,但应谨慎行事,否则本土可能遭受重创。另请注意,将『欧洲』部队海运至海外可能不如统计上那么有效,因为他们并不占据太大优势（攻防数值大致相同,欧洲的优势主要在生命值上）。当然,输入殖民地部队有助于本土,因为本土在建设方面有大量工作要做,尤其是奇观和文化类设施。反入侵措施（每块陆地部署地面部队）对荷兰在印尼而言尤其重要和有效。如果你能从欧洲大陆夺下一些人口中心,那就更好了。这种情况很可能发生在对德作战时,尤其是当你发现德国卷入与俄国的战事时。然而时机必须把握好,因为你不仅需要让德国忙于作战,还需要让德国海军基本被消灭。请记住,从军事质量角度（尤其是海军）来看,你通常逊于各大国,应据此规划。一个不错的首次战役可以在加勒比地区展开,从本土运输部队以发动对伊斯帕尼奥拉岛的战争,或者更好的选择是对中美洲开战,这样你还可以得到印尼殖民地的支援。这还有个附带好处:能大幅缩短将资源运回本土的航程。 
 
 #GCON_Kly_Mexico
-Klyden's Strategy Overview: Mexico
-^What looks like a nice ８ city civ to play in reality has some issues. First, your coasts are split and you really can鈥檛 easily solve this issue. That doesn鈥檛 really matter to a point because your naval units are bottom of the barrel in terms of quality. Another issue you have is your country is split with two cities in Baja and then the other ６ together. This highlights an issue for Mexico and that is you really only stay alive if you are in the good graces of the US. If they decide to come after you, then you are really going to be up against the wall. You have a broad front to defend and will be at the complete mercy of one of the strongest naval powers in the game. Now, the good news is that your land units are no worse than what most other minor powers have in the area and they don鈥檛 have as much economic potential as you do, so you do have the opportunity to make some hay. One of the changes is the line of impassable mountains on your southern border so if you want to take out say Central America, you will have to launch an amphibious invasion to get the job done. After that, you will likely want to look at pushing further into South America to gain additional territory. Now as far as the US goes, it is not impossible to beat them, but just very unlikely. You will need massive amounts of artillery and ground troops to get the job done and also a lot of small craft to try to hold off the might of the US navy. Timing is everything and if you can get the US involved in a big Canadian invasion, you might be able to snag some southern cities to improve your position. Either way, it will be hard going with lots of casualties on your part. You will probably want to look at holding cav builds to a minor amount even though they are a good offensive unit, they have a big price tag compared to your infantry so it would appear lots of infantry would be the order of the day. To start out with, you likely want to work the colonial side of the tech tree up to Military Tradition so you can build the Military Academy small wonder. High culture improvements on your northern border especially in Hermosillo and Monterrey are a good call to try to keep as much territory (and buffer zone) as possible. Cancun is also a good site to build cultural items. Note that while you are considered a "industrial power", the only industrial resource you have is at your capital. Plan your builds accordingly. 
+Klyden 战略总览:墨西哥
+^看似一个不错的８城文明实际上存在一些问题。首先,你的海岸线是割裂的,你很难轻易解决这一问题。这倒也无所谓,因为你的海军单位在质量上是最差的。另一个问题是,你的国家被分割:下加利福尼亚有２座城市,另外６座集中在一起。这凸显了墨西哥的一个问题:你只能在美国的庇护下存活。如果美国决定对你动手,你将真正陷入绝境。你需要防守的正面很宽,将完全受制于游戏中最强海军强国之一。好消息是,你的陆军单位并不比该地区大多数其他小国差,而且他们没有你那样的经济潜力,所以你确实有机会大干一番。一个变化是南部边境有一道不可翻越的山脉,所以如果你想拿下中美洲,你将不得不发动两栖登陆作战。完成后,你可能会想进一步推进到南美以获取更多领土。就美国而言,击败他们并非不可能,但可能性极低。你需要大量炮兵和地面部队才能完成,还需要许多小型舰艇来抵挡美国海军的威力。时机是关键,如果能让美国卷入一场对加拿大的大规模入侵,你或许能趁机夺取南部城市以改善你的处境。无论如何,战斗会很艰难,你将付出惨重伤亡。你可能希望将骑兵建造量控制在小规模,尽管他们是不错的进攻单位,但与步兵相比价格高昂,所以看来大量步兵才是当务之急。开局时,你可能希望沿着科技树的殖民路线一路发展到军事传
 
 #GCON_Kly_Natives
-Klyden's Strategy Overview: Natives
-^Well, if there is any position that is tougher to win with than a ２ city position, it is a native １ city position. The Filipino natives probably have a bit more potential because the Spanish possessions in the area are a lot further from home and it will be harder for Spain to get direct support there. In addition, the Spanish have a tendency not to protect their island possessions that well and it is possible to time it to land troops and catch the Spanish with just a sentry unit guarding a city. You will want to avoid an immediate attack at either location to give the Spanish naval units in the area a chance to clear out and go elsewhere. The ideal situation is you want a short quick war against Spain to get yourself some pop centers to work with and build up some more. You have some of the cheapest ground units in the game, so although they are not very good, take advantage of the fact that you can build a lot of them. You won鈥檛 be a early science power either, so better to put the slider all the way down and take the maximum time for developments. Pursue the Colonial Admin side to get to the Military Tradition and its Military Academy small wonder to produce a pile of vet units as soon as you can. Note that the Filipino natives have more of a full unit line available to them compared to the Cuban natives. 
+Klyden 战略总览:土著
+^嗯,如果说有比２城局面更难取胜的位置,那就是土著的１城局面。菲律宾土著可能更有潜力,因为该地区的西班牙属地距离本土更远,西班牙更难直接提供支援。此外,西班牙对其岛屿属地的保护往往不到位,你可以把握时机登陆部队,在西班牙仅以一支哨兵部队守城的情况下抓住机会。你应避免在两地立即发起进攻,以便让该地区的西班牙海军单位有机会撤离到别处。理想情况是:你希望与西班牙打一场短暂而迅捷的战争,获取一些人口中心作为运作基础并进一步发展。你拥有游戏中一些最便宜的地面单位,所以尽管他们不算优秀,但请利用你可以大量建造他们的优势。你也不会是早期科技强国,所以最好将科研滑杆拉到最低,用最长的时间来发展。沿殖民行政路线发展,以便尽快到达军事传统及其小型奇观军事学院,从而批量产出资深单位。请注意,与古巴土著相比,菲律宾土著拥有更完整的单位体系。 
 
 #GCON_Kly_Ottoman
-Klyden's Strategy Overview: Ottoman Empire
-^While technically a “Imperial power” you start with some really severe disadvantages including the fact that your position is divided into two major portions and it is not possible to connect them with each other overland, You also have a weak unit line and limited naval potential in that you get some strong capital ships, but can’t replace them.  One of the changes with 4.0 is the European side of the Ottoman Empire can actually expand into the Balkans and be connected with the homeland. This opportunity should not be missed, especially if the Balkans becomes tied up in a war with say A/H. Should you score significant gains against the Balkans, this should put you in position of firm control of the Eastern Med. After that, you can look at gains against A/H (not likely) or the UK in Africa (might be tough). At some point you would love to expand against the UK in both Africa and also in Arabia. Getting control of these areas helps solidify your power base. You can also look to expand against the Russians with a campaign into the Caucasus. Just make sure you have plenty of artillery and then units to deal with the Cossack counter attacks. For launching a war of aggression, a campaign against Persia will help increase your non industrial holdings and also open the possibility of sneaky amphib invasions of Russian cities near the Caspian. A big advantage you have is that your infantry can be built anyplace. 
+Klyden 战略总览:奥斯曼帝国
+^虽然名义上是『帝国级强国』,但你开局面临相当严重的劣势:你的领土分为两大部分,且无法通过陆路相连;此外,你的单位体系较弱,海军潜力有限——虽然你能建造一些强大的主力舰,但无法补充。v４.０ 中的一项变更是奥斯曼帝国在欧洲一侧可以扩张进入巴尔干地区并与本土相连。这一机会不应错过,尤其是当巴尔干陷入与奥匈（A／H）的战争时。如果你对巴尔干取得重大战果,这将使你牢固控制东地中海。此后,你可以考虑对奥匈（可能性不大）或英国在非洲（可能艰难）的扩张。在某个时候,你可能会希望同时在非洲和阿拉伯地区对英国扩张。控制这些地区有助于巩固你的势力基础。你还可以考虑通过对高加索的战役来扩张对抗俄国人。务必确保你拥有充足的炮兵和部队以应对哥萨克反击。在发动侵略战争时,对波斯的战役将有助于增加你的非工业化领土,并打开对里海附近俄国城市进行偷袭式两栖登陆的可能性。你的一大优势是步兵可以在任何地点建造。 
 
 #GCON_Kly_Persia
-Klyden's Strategy Overview: Persia
-^The good news is you start out with a nice little ６ city position. The bad news is that you have the always hungry for more territory British on one of your borders. Really, this highlights the issue for the Persians and that is they don鈥檛 really have any direction to easily expand in the beginning. Some other issues to make life difficult for you include the fact that you don鈥檛 have the ability to build any naval units except transports and that your ground units are fairly expensive to build. If that was not enough, you have some early happiness issues as well, causing you to divert cash to fix the issue or lose production from having to use a lot of entertainers. Some of the issues are easier to fix than the others and one of the things you can do right away is to send  your worker to build a road on the square with the copper to get some luxury resources going to your cities. Your initial city improvements should look at increasing your culture and/or working on your happiness issues. At some point, you will be able to build up the military and after that comes the decision on which way to go. Obviously, trying to do something against a undistracted British player can lead to disaster as you will likely get swarmed under by troops, but a properly timed strike might get you some results if the British happen to be at war with the French. This will get you some depth and take away from the power of the British position in India. The Ottomans also have a better power base than you do, but using some good timing, you might get some place with them. A real surprise move that might pay long term benefits is to try an amphib invasion against the Russians across the Caspian Sea. This also requires good timing on your part, but can net you some pop centers, even if you won鈥檛 be able to have a direct connection with them. 
+Klyden 战略总览:波斯
+^好消息是,你开局是一个不错的６城局面。坏消息是,贪得无厌的英国人就在你的边境一侧。这实际上凸显了波斯人的困境:他们在初期真的没有容易扩张的方向。其他一些让日子难过的问题包括:你无法建造除运输船之外的任何海军单位,而且你的地面单位建造成本相当高昂。如果这还不够,你还有一些早期的快乐度问题,迫使你分散现金去解决,或者因为使用大量娱乐设施而损失产能。其中一些问题相对容易解决,你可以立即采取的措施之一就是派工人到有铜矿的地块建造道路,以便将奢侈品资源输送至你的城市。你最初的城市改进应着眼于提升文化或／以及解决快乐度问题。在某个时候,你能够建立起军队,之后就要决定前进方向。显然,在英国玩家未分心时对其采取行动可能导致灾难,因为你的部队很可能被淹没;但若英国恰好与法国开战,一次把握好时机的突袭可能会带来一些战果。这将为你增加纵深,并削弱英国在印度的势力。奥斯曼人的势力基础也比你强,但如果你把握好时机,也许能从他们那里获得一些地盘。一个可能带来长期回报的真正出其不意的行动是尝试跨越里海对俄国发动两栖登陆。这同样需要你把握好时机,但可以为你赢得一些人口中心,即使你无法与它们建立直接陆地连接。 
 
 
 #GCON_Kly_Portugal
-Klyden's Strategy Overview: Portugal
-^While not considered a “Great power”, Portugal does start with a good VP situation for the most part. You have extensive overseas possessions that are unfortunately vulnerable to incursions from the other great powers and you are stuck with a “2 city” European continental situation. Portugal has a strong African base along with several colonies close to home. You suffer from the lack of a first rate navy and also do not have the ability to match most of the other European military powers in terms of quality. Your colonial troops can claim to come close in terms of colonial military ability from a ground and naval standpoint of view.  You must recognize their European military limitations, especially in the naval department and plan accordingly. You really do not want a European military confrontation, but do not mind an overseas expansion program. If you do plan a European war, then it will likely be against Spain.  
+Klyden 战略总览:葡萄牙
+^虽然不被视为『大国』,但葡萄牙在大多数情况下开局胜利点数（VP）形势良好。你拥有广袤的海外领地,但遗憾的是它们容易受到其他大国的侵扰,而且你困于『２城』的欧洲大陆局面。葡萄牙在非洲拥有强大的根据地,并有多个邻近本土的殖民地。你缺乏一流海军,质量上也无法与大多数其他欧洲军事强国匹敌。你的殖民地部队可以从地面和海军的角度声称在殖民地军事能力上接近这些强国。你必须认清其欧洲军事局限性,尤其在海军方面,并据此规划。你真的不希望发生欧洲军事冲突,但不介意海外扩张计划。如果你确实计划一场欧洲战争,那么目标很可能就是西班牙。 
 ^
-^Click $LINK<here=GCON_Kly_Portugal_Contd> to continue.
+^点击 $LINK<此处=GCON_Kly_Portugal_Contd> 继续。
 
 #GCON_Kly_Portugal_Contd
-Klyden's Strategy Overview: Portugal Cont'd
-^Also keep in mind that shipping “European” troops overseas may not work as well for Portugal as statistically, your troops do not hold a big advantage (the attack/defense; numbers are about the same, although the European advantage is generally in terms of hps). Certainly importing colonial troops could help the homeland as they have enough to do build wise in terms of improvements, especially wonders and improvements that have a lot of culture. I don't know that I would invest a lot in some of the single overseas cities (Goa and Macau in particular) since prospects for expansion are slim there and the risk of getting wiped out in an invasion are high. Put your effort into the homeland and also Africa for the most part. Just keep in mind that you will generally be inferior from a military quality standpoint (especially in naval terms) to the major powers and plan accordingly.
+Klyden 战略总览:葡萄牙（续）
+^另请注意,对葡萄牙而言,将『欧洲』部队海运海外可能不如统计上那么有效,因为你的部队并不占据太大优势（攻防数值大致相同,欧洲的优势主要在生命值上）。当然,输入殖民地部队有助于本土,因为本土在建设方面有大量工作要做,尤其是奇观和文化类设施。我不太会对某些单一的海外城市（特别是果阿和澳门）大量投资,因为这些地方扩张前景渺茫,且遭入侵而被歼灭的风险很高。请将主要精力放在本土和非洲。请记住,从军事质量角度（尤其是海军）来看,你通常逊于各大国,应据此规划。
 
 
 
 #GCON_Kly_Russian
-Klyden's Strategy Overview: Russia
-^While a potentially powerful position, Imperial Russia also has a ton of issues. You face a lot of issues from an economic position and the fact that a lot of positions will look to exploit your weakness. There are a lot of negatives that come along with playing this position, but there are some strengths as well, although they may not be apparent at first. The first thing that must be addressed is your economy, which in a word, sucks, especially in terms of cash and also corruption. Fortunately, there are some anti-corruption improvements that are relatively cheap to build that will help out. You also have the advantage in that you produce more regular workers than any other position as well. What you do with those workers makes all the difference in the world. First thing to help with the cash is to build as many roads around your pop centers as possible. What I recommend is that you use only 1 worker to build roads. While it might take 3 turns, this is the most efficient use you can make of them long term. Consider it takes you 4 effective turns to build a road (1 to move into position and then 3 turns to build the road) compared to 3 turns with double workers (2 workers moving into position and then 2 turns to build the road) you are absolutely better off using 1 worker instead of doubling or tripling up with multiple workers. Granted there is a cash trade off from completing a road early, but you have so many of them to build. Build as many roads around your cities as quickly as possible to help your cash situation. You also need to get a team of workers started on completing the Trans-Siberian rail line as soon as you can so you can effectively ship military units to the Far East in event of a war with Japan. You also want to get as many resources hooked in to help your happiness and also to trade with other nations to get needed gold coming in.  
+Klyden 战略总览:俄国
+^帝国俄国虽然是一个潜在强大的位置,但也存在大量问题。你在经济方面面临许多问题,而且许多位置都会试图利用你的弱点。这一位置有许多不利之处,但也有一些优势,虽然起初可能并不明显。必须首先解决的是你的经济——一言以蔽之,很糟糕,尤其在现金和腐败方面。幸运的是,有一些反腐败类设施建造成本相对低廉,会有所帮助。你还有一个优势:你比其他任何位置都生产更多的常规工人。如何使用这些工人,效果天差地别。首先,为了改善现金,应在人口中心周围尽可能多地修建道路。我建议只使用１名工人来修建道路。虽然可能需要３回合,但从长远来看这是最有效率的。设想一下:１名工人修建一条道路需要４个有效回合（１回合进入位置,然后３回合修建道路）;而２名工人则需要３回合（２名工人进入位置,然后２回合修建道路）。使用１名工人绝对比双倍或三倍配置多名工人更好。当然,早期完成道路会有现金上的权衡,但你有太多道路要建。尽可能快地在城市周围修建道路,以改善现金状况。你还需要尽快组织一支工人队伍开始修建横跨西伯利亚的铁路线,以便在与日本的战争中有效地将军事单位运送到远东。你还希望尽可能多地接入资源,以改善快乐度并与其他国家进行贸易,获取所需的黄金收入。 
 ^
-^Click $LINK<here=GCON_Kly_Russian_Contd> to continue.
+^点击 $LINK<此处=GCON_Kly_Russian_Contd> 继续。
 
 
 #GCON_Kly_Russian_Contd
-Klyden's Strategy Overview: Russia Cont'd
-^In addition, you will want to improve your military position with your Far East cities as soon as possible (move some discretionary units to your Pacific port cities) as the UK AI likes to declare war on Russia and launch amphibious invasions in the eastern part of the Empire. Paying some minor early tribute to the UK will help keep them off your back. From a military standpoint, your infantry is just going to flat suck in terms of offense or defense compared to most of your neighbors. Cossacks are your best attackers and machine gun units are your best defenders, but both are very expensive to build. That does not mean you should neglect your infantry builds as they can be later upgraded. You also need to balance getting rail service to your western border cities with getting new roads built to get you maximum cash. Unfortunately, you also suck in the artillery department for awhile as well, so sit tight on artillery early in the game. One area you potentially might gain and advantage in is the naval department. While the navy can’t really be helpful against a strong push in the Black Sea, it will absolutely make a difference in the Baltic and also in the Pacific, so don’t neglect the cheap naval builds. Once you get your house in order (and it can take awhile before you feel you are secure enough to launch a campaign of aggression) then you can take a look at some spots to launch a good campaign. Such opportunities might not be real obvious (I doubt Russia wants a war with Germany/AH) but some out of the box thinking is certainly available and this includes such locations as Persia (amphib across the Caspian Sea) or in the Pacific (various opponents) or perhaps Scandinavia (hopefully strong naval support in the Baltic and North Sea). Overall, Russian is one of the toughest “major” powers to play. 
+Klyden 战略总览:俄国（续）
+^此外,你应尽快改善远东城市的军事态势（将一些机动部队调往太平洋港口城市）,因为英国 AI 喜欢向俄国宣战,并在帝国东部发动两栖入侵。早期向英国支付一些小额进贡有助于让他们不再骚扰你。从军事角度看,与大多数邻国相比,你的步兵在攻防两方面都会糟糕透顶。哥萨克是你最好的进攻单位,机枪单位是你最好的防御单位,但两者建造成本都非常高昂。这并不意味着你应该忽视步兵的建造,因为他们日后可以升级。你还需要在西部边境城市铺设铁路与修建新路以获取最大现金之间取得平衡。不幸的是,你在炮兵部门也会有一段疲软期,所以游戏初期在炮兵方面先按兵不动。你可能获得优势的一个领域是海军。虽然海军在黑海对抗强大攻势时帮不上什么忙,但在波罗的海和太平洋则绝对能发挥作用,所以不要忽视廉价的海军建造。一旦你的内务理顺（可能需要一段时间你才会觉得足够安全,能够发动侵略战役）,你就可以寻找发动良好战役的地点。这些机会可能并不明显（我怀疑俄国是否想与德国／奥匈开战）,但跳出常规思维确实可行,目标包括波斯（跨越里海的两栖登陆）、太平洋（各种对手）或斯堪的纳维亚（希望得到波罗的海和北海的强大海军支援）。总体而言,俄国是最难驾驭的『主要』强国之一。 
 
 #GCON_Kly_Romania
-Klyden's Strategy Overview: Romania
-^Wow, you're in for quite the challenge if this is the civ that you chose to play with. Romania is a single city civ with limited options and a host of potential enemies at all sides. You have no access to the sea with this faction. Probably the only positive for Romania is that she gets some pretty neat artillery pieces (some German pack guns, British field guns, and a French howitzer). Other than that, the unit inventory is bleak. Oh, and Good Luck :)
+Klyden 战略总览:罗马尼亚
+^哇,如果你选择这个文明来玩,你将面临相当大的挑战。罗马尼亚是一座单城文明,选择有限,四面八方都有大量潜在敌人。该派系无法出海。对罗马尼亚来说,唯一的亮点大概是她拥有一些相当不错的炮兵单位（一些德式背包炮、英式野战炮和法式榴弹炮）。除此之外,单位库存相当寒酸。哦,祝你好运:）
 
 
 #GCON_Kly_Scandinavia
-Klyden's Strategy Overview: Scandinavia
-^One of the top “non-imperial” powers to play, you are a regional power that can make some waves under the right conditions. First, you must realize your limitations and that is you are either hopelessly outclassed in terms of troop quality against all your neighbors except Russia and you are outclassed both economically and naval quality by everyone around you including Russia. You do have some neat coastal battleships in the v4.0 inventory to help on the naval front however. With such limitations, what can you do? Well, one of the things you can do is launch wars of opportunity although most of these will be against Russia. It is hard to match Russian or German naval strength in the Baltic, but it is possible, especially with the later marks of destroyers and torpedo boats. You should be prepared to protect your coastal cities against reprisal. The next step is to build an expeditionary force of artillery, cav, and infantry units. You won’t be able to beat any of your neighbors from a quality standpoint of view, but you should be able to achieve local superiority in terms of numbers, especially against the Russians. What you need to do is to bide your time and allow Russia to get into a war with someone (usually Germany/AH or UK), wait a few turns and then see about launching an invasion and grabbing what you can as fast as you can. The Germans are much harder to crack as you have to wait for them to become involved in a war with the Russians or France and their troops are a lot better than the Russians, so you will need a lot of arty against them. Hamburg is much harder to take in 4.0 since there is not an overland route from Denmark. Be aware that for you to produce your infantry in new cities, you must have a line of communications back to your homeland. 
+Klyden 战略总览:斯堪的纳维亚
+^作为顶级的『非帝国级』强国之一,你是一个地区性强国,在适当条件下可以掀起波澜。首先,你必须认清自己的局限:除了俄国之外,你在部队质量上对所有邻国都毫无胜算;在经济上和海军质量上,你被包括俄国在内的所有邻国压制。不过,v４.０ 单位库中你拥有一些不错的海岸战列舰,有助于海军前线。鉴于这些局限,你能做什么?嗯,你可以做的一件事是发动机会性战争,尽管其中大多数是针对俄国的。在波罗的海很难与俄国或德国的海军实力匹敌,但这并非不可能,特别是借助后期型号的驱逐舰和鱼雷艇。你应做好准备,保护沿海城市免遭报复。下一步是建立一支由炮兵、骑兵和步兵组成的远征部队。从质量角度看,你无法击败任何邻国,但你应能在数量上取得局部优势,尤其是针对俄国人。你需要做的是等待时机,让俄国卷入与某方（通常是德国／奥匈或英国）的战争,等待几个回合,然后伺机发动入侵,尽可能快地夺取尽可能多的地盘。德国人要难对付得多,因为你必须等他们卷入与俄国或法国的战争,而且他们的部队比俄国人强得多,所以你需要大量炮兵来对付他们。在 v４.０ 中,汉堡更加难以攻取,因为从丹麦没有陆路可达。请注意,要在新城市中生产步兵,你必须与本土保持通信线路畅通。 
 
 
 #GCON_Kly_Spain
-Klyden's Strategy Overview: Spain
-^The last of the imperial powers in Europe has a tremendous uphill struggle in front of them. They are handicapped in many ways in that they just don’t have the unit lines to compete with the first rank powers (or even the second ranks powers for that matter). They are going to suck in terms of military units that their European units are barely the same as colonial troops and they don’t really do very well from a naval line standpoint of view. In addition, they are the only imperial power that starts in trouble with not only one, but two “rebel” positions in that they have issues in Cuba and in the Philippines. The Spanish are probably the poster child for “cultural warfare” over any other position and they have a lot of different places to practice it against a lot of different opponents. Spain’s course of action is to probably try to keep the “big boys” happy to start with while building forces to deal with their built in issues in Cuba and the PI. The tough issue for them in both locations is that they probably can’t get the upper hand from a military standpoint of view in either location without significant help from the homeland. Cuba is obviously the easier area to deal with from a geographical standpoint due to how close they are to the homeland. Getting rid of the Cuban rebels there gives them a nice little block of 4 cities to produce from an economic standpoint of view and not having to worry about an overland assault is very helpful to the defense of Cuba. The PI situation is a bit tougher. While Manila is a great industrial center, it can’t hope to be the sole answer when it comes to defenses in area. The area needs help from the homeland to take care of the rebel mess. Once that is under control and anti-invasion defenses set, then something might be accomplished in the area, but realize that it will probably take place as a “war of opportunity” and that you have the double disadvantage of being at a naval disadvantage against most opponents in the area. What would be great for Spain in Europe is either take out Portugal’s two cities and/or launch a war of aggression against France that might be under heavy pressure from Germany. 
+Klyden 战略总览:西班牙
+^欧洲最后一个帝国级强国,面前是一场极其艰难的攀爬。他们在许多方面都受到掣肘:单位体系根本无法与第一梯队强国（甚至第二梯队强国）竞争。他们在军事单位方面会表现糟糕——欧洲单位仅勉强与殖民地部队持平,在海军体系方面也表现不佳。此外,他们是唯一一个开局就有麻烦的帝国级强国,而且不止一个,而是两个『叛军』位置——古巴和菲律宾。西班牙人也许是任何位置中『文化战』的典型代表,他们有许多不同的场所可以与众多不同对手进行这种战争。西班牙的行动方针可能首先是设法让『大佬们』满意,同时建立部队以应对古巴和菲律宾的固有问题。在这两个地区,他们面临的难题是:若没有本土的大量支援,他们很可能在军事上都无法取得上风。古巴显然是地理上更容易处理的地区,因为它离本土很近。清除那里的古巴叛军可以让他们获得一个４城的小区块,从经济角度看具有产出能力,而且不用担心陆路进攻,对古巴的防御非常有帮助。菲律宾的情况则更为棘手。虽然马尼拉是一个出色的工业中心,但它不可能成为该地区防务的唯一答案。该地区需要本土协助清理叛军问题。一旦局势得到控制并设好反入侵防御,才有可能在该地区有所作为,但请注意,这很可能以『机会性战争』的形式发生,而且你在海军方面对大多数对手都处于双重劣势,在该地区
 
 
 #GCON_Landmark_Terrain
-Landmark Terrain
+陆标地形
 ^
-^"Landmark Terrain", which essentially is a variation on a standard terrain type used in order to alter that terrain's shield (production), food or commerce value(s). If the game preference for [Show Food and Shields on Map] is ON, Landmark Terrain squares are shown on the game map by a small gold diamond outline. As usual, information about a square's terrain can always be determined by right-clicking on it. AoI v4.0 and later use some of these tiles in a few areas on the map.
+^『陆标地形』本质上是标准地形的一种变体,用于改变该地形的盾牌（产能）、食物或商业值。如果游戏偏好中[在地图上显示食物和盾牌]处于开启状态,陆标地形地块会在游戏地图上以一个金色小菱形轮廓显示。一如既往,关于地块地形的信息始终可以通过右键点击来确定。AoI v４.０ 及后续版本在地图的某些区域使用了这些地块。
 
 
 #GCON_Landship
-Landship Bonus
-^Units with bonus all have one similar characteristic: they have armored plates. Typically speaking, the greater the actual armor thickness of a unit with this bonus, the more overall hit points it has (this is certainly not the only qualifier - see below).
+陆地战舰加成
+^所有具有此加成的单位都有一个共同特点:他们配备装甲板。一般来说,具有此加成的单位实际装甲越厚,总体生命值就越多（这当然不是唯一决定因素——见下文）。
 ^
-^There are two levels of hit point bonuses: 6 HP @ regular (early tanks and light tanks) and a 7 HP @ regular (mostly 2nd generation+ and heavy tanks). View the individual tank entries for more details.
+^生命值加成分为两级:６ HP @ 普通（早期坦克和轻型坦克）以及７ HP @ 普通（主要是第二代及以后的重型坦克）。更多详情请参阅各坦克条目。
 ^
-^Note that armored thickness alone is not the [sole determinant] for the HP bonus level (i.e., either 6 total HPs @ regular or 7). For example, some tanks may have lighter armor but has, perhaps, better gun stability, trench-crossing abilities, overall reliability, crew comfort, survivability, combat experience, or the best one of all - a fear factor. All of these variables are calculated into the formulation of both the hit point allotments for these tank units but also for the attack, defense, and movement rates.
+^请注意,装甲厚度本身并非生命值加成等级的[唯一决定因素]（即,普通情况下总生命值是６或７）。例如,某些坦克装甲可能较薄,但可能在火炮稳定性、跨越壕沟能力、整体可靠性、乘员舒适性、生存能力、战斗经验方面更出色,或者具备所有因素中最好的一项——威慑力。所有这些变量都会纳入这些坦克单位的生命值分配以及攻击、防御和移动速率的计算中。
 
 #GCON_Locked_Alliances
-Locked Alliances
-^There is only one (1) locked alliance in AoI v4.0: Austria-Hungary with Germany.
+锁定联盟
+^AoI v４.０ 中只有一个（１）锁定联盟:奥匈帝国与德国。
 
 
 #GCON_Leaders
-Leaders
+领袖
 ^
-^In AoI 4, there are two kinds of great leaders: Military and Scientific. Whenever possible, we've used names for each civilization that are era-specific and native to that country.
+^在帝国时代（AoI） ４ 中,有两种类型的伟人:军事伟人与科学伟人。在可能的情况下,我们为每个文明使用了符合其所处时代且源自本土的名称。
 ^
-^A {Military leader} comes about as a result of a "lucky" $LINK<elite=GCON_Experience> ground unit victory. This unit
-can be converted into either an $LINK<Army Corps=PRTO_Corps> or used to $LINK<hurry=GCON_Hurry_Production> the construction of any city improvement or small/great wonder of the city he's in. Such use consumes the leader.
+{军事伟人}源于一支『幸运』的 $LINK<精英=GCON_Experience> 地面部队的胜利。该单位
+可以转化为 $LINK<军团=PRTO_Corps>,也可用于 $LINK<催促建造=GCON_Hurry_Production> 其所在城市的任意城市设施或小型／大型奇观的建造。这种使用会消耗该伟人。
 ^
-^A {Scientific leader} comes about as a result of $LINK<research=GCON_Research>. Each time a technology is researched
-for the [first] time by any civilization there is a chance that a Scientific leader will arise (this chance is
-increased slightly if the researching civilization has the "scientific" $LINK<strength=GCON_Strengths>. The resulting Scientific leader can be used to $LINK<hurry=GCON_Hurry_Production> the construction of any city improvement or small/great wonder of the city he's in. Such use consumes the leader.
+{科学伟人}源自 $LINK<研究=GCON_Research>。每当一项科技被任何文明[首次]研究成功时,
+就有一定几率出现一位科学伟人（如果研究该科技的文明拥有『科学』 $LINK<民族特性=GCON_Strengths>,这一几率会略微
+提高）。该科学伟人可用于 $LINK<催促建造=GCON_Hurry_Production> 其所在城市的任意城市设施或小型／大型奇观的建造。这种使用会消耗该伟人。
 
 
 #GCON_Maintenance
-Maintenance
+维护费
 ^
-^Some city improvements must be maintained after they are built. This [maintenance] cost is paid from your
-$LINK<treasury=GCON_Treasury> once every turn.
+^部分城市设施建成后必须进行维护。这笔[维护]费用每回合从你的
+$LINK<国库=GCON_Treasury> 中扣除。
 
 
 #GCON_Maps
-Maps
+地图
 ^
-^Because of the telegraph, the steam packet ship, and the newspaper, your knowledge of the state of the world is almost instantaneously updated. Therefore, there are no unexplored areas in this scenario. Instead, areas that have been explored, but are not currently "seen" by your people have a soft gray veil over them.
+^由于电报、蒸汽邮船和报纸的存在,你对世界状况的了解几乎可以瞬时更新。因此,本剧本中没有未探索的区域。相反,已被探索但目前未被你的国民『看到』的区域,会被一层柔和的灰色薄纱覆盖。
 ^
-^So at any time, each and every square of the map is either
-^* explored				in grayness
-^* seen				well lit
+^所以,任何时候,地图上的每一格要么是
+^* 已探索				灰蒙
+^* 已观测				明亮
 ^
 
 
