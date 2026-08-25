@@ -4074,1794 +4074,1794 @@ $LINK<国库=GCON_Treasury> 中扣除。
 
 
 #GCON_Mech_American
-Mechanized Units: United States
-^Below are all of the mechanized units for the U.S. The tanks $LINK<upgrade=GCON_Upgrade> to another in albeit in an irregular pattern. Check the individual entries for more details.
+机械化单位:美国
+^以下为美国的所有机械化单位。其坦克$LINK<升级=GCON_Upgrade>至另一型号,但方式并不规则。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Ford Model T Armoured Car=PRTO_Model_T>
+{装甲车:} 
+*$LINK<福特 Ｔ 型装甲车=PRTO_Model_T>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<Six Ton Model 1917 Light Tank=PRTO_6_Ton>
-^*$LINK<MkV Class Tank=PRTO_MkV>
-^*$LINK<MkVIII Class "Liberty" Tank=PRTO_MkVIII>
-^*$LINK<Renault NC Light Tank Export=PRTO_Renault_NC>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<６吨型１９１７轻型坦克=PRTO_６_Ton>
+*$LINK<ＭｋⅤ级坦克=PRTO_MkV>
+*$LINK<ＭｋⅧ级 自由号 坦克=PRTO_MkVIII>
+*$LINK<雷诺 ＮＣ 轻型坦克 出口型=PRTO_Renault_NC>
 
 
 #GCON_Mech_Austrian
-Mechanized Units: Austria-Hungary
-^Below are all of the mechanized units for Austria-Hungary. The tanks $LINK<upgrade=GCON_Upgrade> directly to one another [in sequence]. Check the individual entries for more details.
+机械化单位:奥匈帝国
+^以下为奥匈帝国的所有机械化单位。其坦克按[顺序]$LINK<升级=GCON_Upgrade>至下一型号。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Romfell Armored Car=PRTO_Romfell>
+{装甲车:} 
+*$LINK<罗姆费尔装甲车=PRTO_Romfell>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<LK I Class Light Tank=PRTO_LK_I>
-^*$LINK<LK II Class Light Tank=PRTO_LK_II>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<ＬＫ Ｉ 级轻型坦克=PRTO_LK_I>
+*$LINK<ＬＫ Ⅱ 级轻型坦克=PRTO_LK_II>
 
 
 #GCON_Mech_Balcan
-Mechanized Units: Balkan Nations
-^Below are all of the mechanized units for the Balkan Nations. The tanks $LINK<obsolete=GCON_Obsolete> one another. Check the individual entries for more details.
+机械化单位:巴尔干国家
+^以下为巴尔干各国的所有机械化单位。其坦克彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Austin Mk III=PRTO_Mk3>
+{装甲车:} 
+*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<FT-17 Light Tank=PRTO_FT17>
-^*$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_Belgium
-Mechanized Units: Belgium
-^Below are all of the mechanized units for the Belgium. The tanks $LINK<obsolete=GCON_Obsolete> one another. Check the individual entries for more details.
+机械化单位:比利时
+^以下为比利时的所有机械化单位。其坦克彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Minerva=PRTO_Minerva>
+{装甲车:} 
+*$LINK<密涅瓦装甲车=PRTO_Minerva>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<FT-17 Light Tank=PRTO_FT17>
-^*$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_British
-Mechanized Units: Great Britain
-^Below are all of the mechanized units for the British Army. Almost all of them $LINK<upgrade=GCON_Upgrade> directly to one another [in sequence] (except for the MkVIII-to-Vickers MkI). Check the individual entries for more details.
+机械化单位:大不列颠
+^以下为英国陆军的所有机械化单位。它们几乎全部按[顺序]$LINK<升级=GCON_Upgrade>至下一型号（ＭｋⅧ级到维克斯 Ｍｋ１ 除外）。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Austin Mk1 Armoured Car=PRTO_Austin_Mk2_Armoured_Car>
-^*$LINK<Austin Mk3 Armoured Car=PRTO_Mk3>
-^*$LINK<Rolls-Royce Armoured Car=PRTO_Rolls_Royce>
+{装甲车:} 
+*$LINK<奥斯汀 Ｍｋ１ 装甲车=PRTO_Austin_Mk２_Armoured_Car>
+*$LINK<奥斯汀 Ｍｋ３ 装甲车=PRTO_Mk３>
+*$LINK<劳斯莱斯装甲车=PRTO_Rolls_Royce>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<MkI Class Tank=PRTO_MkI>
-^*$LINK<MkIV Class Tank=PRTO_MkIV>
-^*$LINK<MkV Class Tank=PRTO_MkV>
-^*$LINK<MkVIII Class Tank=PRTO_MkVIII>
-^*$LINK<Vickers Mk.1 Class Medium Tank=PRTO_Vickers_Mk1>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<Ｍｋ Ｉ 级坦克=PRTO_MkI>
+*$LINK<Ｍｋ Ⅳ 级坦克=PRTO_MkIV>
+*$LINK<Ｍｋ Ⅴ 级坦克=PRTO_MkV>
+*$LINK<Ｍｋ Ⅷ 级坦克=PRTO_MkVIII>
+*$LINK<维克斯 Ｍｋ１ 中型坦克=PRTO_Vickers_Mk１>
 
 
 #GCON_Mech_French
-Mechanized Units: France
-^Below are all of the mechanized units for France. All $LINK<obsolete=GCON_Obsolete> one another [in sequence]. Check the individual entries for more details.
+机械化单位:法国
+^以下为法国的所有机械化单位。其全部按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<White Armoured Car=PRTO_Renault>
+{装甲车:} 
+*$LINK<怀特装甲车=PRTO_Renault>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<Schneider CA1 Class Tank=PRTO_CA1>
-^*$LINK<FT-17 Class Light Tank=PRTO_FT17>
-^*$LINK<Char 2C Class Heavy Tank=PRTO_Char2C>
-^*$LINK<Renault NC Class Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<施耐德 ＣＡ１ 级坦克=PRTO_CA１>
+*$LINK<ＦＴ－１７级轻型坦克=PRTO_FT１７>
+*$LINK<Ｃｈａｒ ２C 级重型坦克=PRTO_Char２C>
+*$LINK<雷诺 ＮＣ 级轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_German
-Mechanized Units: Germany
-^Below are all of the mechanized units for Germany. All $LINK<obsolete=GCON_Obsolete> one another [in sequence] except for the LK models which $LINK<upgrade=GCON_Upgrade> directly to one another (LK I-to-LK II). Check the individual entries for more details.
+机械化单位:德国
+^以下为德国的所有机械化单位。它们按[顺序]相互$LINK<淘汰=GCON_Obsolete>，但 ＬＫ 系列除外（ＬＫ Ｉ 至 ＬＫ Ⅱ 直接$LINK<升级=GCON_Upgrade>）。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Ehrhardt Strassenpanzerwagen=PRTO_Ehrhardt>
+{装甲车:} 
+*$LINK<埃尔哈特装甲车=PRTO_Ehrhardt>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<A7V Class Tank=PRTO_A7V>
-^*$LINK<LK I Class Light Tank=PRTO_LK_I>
-^*$LINK<K Wagon Super Heavy Tank=PRTO_K_Wagon>
-^*$LINK<LK II Class Light Tank=PRTO_LK_II>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<Ａ７Ｖ级坦克=PRTO_A７V>
+*$LINK<ＬＫ Ｉ 级轻型坦克=PRTO_LK_I>
+*$LINK<Ｋ 车厢 超重型坦克=PRTO_K_Wagon>
+*$LINK<ＬＫ Ⅱ 级轻型坦克=PRTO_LK_II>
 
 
 #GCON_Mech_Italian
-Mechanized Units: Italy
-^Below are all of the mechanized units for Italy. The tanks $LINK<upgrade=GCON_Upgrade> directly to one another. Check the individual entries for more details.
+机械化单位:意大利
+^以下为意大利的所有机械化单位。其坦克彼此直接$LINK<升级=GCON_Upgrade>。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Lancia-Ansaldo IZ=PRTO_Lancia>
+{装甲车:} 
+*$LINK<兰西亚－安萨尔多 ＩＺ=PRTO_Lancia>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<FT-17 Light Tank=PRTO_FT17>
-^*$LINK<Fiat 3000 Class Light Tank=PRTO_Fiat3000>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+*$LINK<菲亚特 ３０００级 轻型坦克=PRTO_Fiat３０００>
 
 
 #GCON_Mech_Japanese
-Mechanized Units: Japan
-^Below are all of the mechanized units for Japan. The tanks $LINK<obsolete=GCON_Obsolete> one another. Check the individual entries for more details.
+机械化单位:日本
+^以下为日本的所有机械化单位。其坦克彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<FT-17 Light Tank=PRTO_FT17>
-^*$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_Lowlands
-Mechanized Units: Netherlands
-^Below are all of the mechanized units for the Netherlands. The tanks $LINK<obsolete=GCON_Obsolete> one another. Check the individual entries for more details.
+机械化单位:尼德兰
+^以下为尼德兰的所有机械化单位。其坦克彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Minerva=PRTO_Minerva>
+{装甲车:} 
+*$LINK<密涅瓦装甲车=PRTO_Minerva>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<FT-17 Light Tank=PRTO_FT17>
-^*$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_Ottoman
-Mechanized Units: Ottoman Empire
-^Below are all of the mechanized units for the Ottoman Empire. The tanks $LINK<upgrade=GCON_Upgrade> directly to one another [in sequence]. Check the individual entries for more details.
+机械化单位:奥斯曼帝国
+^以下为奥斯曼帝国的所有机械化单位。其坦克按[顺序]彼此直接$LINK<升级=GCON_Upgrade>。详情请查阅各项。
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<LK I Class Light Tank=PRTO_LK_I>
-^*$LINK<LK II Class Light Tank=PRTO_LK_II>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<ＬＫ Ｉ 级轻型坦克=PRTO_LK_I>
+*$LINK<ＬＫ Ⅱ 级轻型坦克=PRTO_LK_II>
 
 
 #GCON_Mech_Portugal
-Mechanized Units: Portugal
-^Below are all of the mechanized units for Portugal. The tanks $LINK<upgrade=GCON_Upgrade> directly to one another. Check the individual entries for more details.
+机械化单位:葡萄牙
+^以下为葡萄牙的所有机械化单位。其坦克彼此直接$LINK<升级=GCON_Upgrade>。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<FT-17 Light Tank=PRTO_FT17>
-^*$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_Romania
-Mechanized Units: Romania
-^Below are all of the mechanized units for Romania. The tanks $LINK<obsolete=GCON_Obsolete> one another. Check the individual entries for more details.
+机械化单位:罗马尼亚
+^以下为罗马尼亚的所有机械化单位。其坦克彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Austin Mk III=PRTO_Mk3>
+{装甲车:} 
+*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<FT-17 Light Tank=PRTO_FT17>
-^*$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 
 #GCON_Mech_Russian
-Mechanized Units: Russia
-^Below are all of the mechanized units for Russia. Both the armored cars and the tanks $LINK<obsolete=GCON_Obsolete> one another. Check the individual entries for more details.
+机械化单位:俄国
+^以下为俄国的所有机械化单位。其装甲车和坦克均彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Russo-Balt Armoured Car=PRTO_Russo-Balt_Armoured_Car>
-^*$LINK<Austin Mk3 Armored Car=PRTO_Mk3>
-^*$LINK<Austin-Putilov Armored Car=PRTO_Austin-Putilov>
+{装甲车:} 
+*$LINK<俄巴尔特装甲车=PRTO_Russo-Balt_Armoured_Car>
+*$LINK<奥斯汀 Ｍｋ３ 装甲车=PRTO_Mk３>
+*$LINK<奥斯汀－普季洛夫装甲车=PRTO_Austin-Putilov>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<FT-17 Light Tank=PRTO_FT17>
-^*$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_Scandinavia
-Mechanized Units: Scandinavia
-^Below are all of the mechanized units for Scandinavia. The tanks $LINK<upgrade=GCON_Upgrade> directly to one another [in sequence]. Check the individual entries for more details.
+机械化单位:斯堪的纳维亚
+^以下为斯堪的纳维亚的所有机械化单位。其坦克按[顺序]彼此直接$LINK<升级=GCON_Upgrade>。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Austin Mk III=PRTO_Mk3>
+{装甲车:} 
+*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<LK I Class Light Tank=PRTO_LK_I>
-^*$LINK<LK II Class Light Tank=PRTO_LK_II>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<ＬＫ Ｉ 级轻型坦克=PRTO_LK_I>
+*$LINK<ＬＫ Ⅱ 级轻型坦克=PRTO_LK_II>
 
 
 #GCON_Mech_Spain
-Mechanized Units: Spain
-^Below are all of the mechanized units for Spain. The tanks $LINK<obsolete=GCON_Obsolete> one another. Check the individual entries for more details.
+机械化单位:西班牙
+^以下为西班牙的所有机械化单位。其坦克彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
-^{Armored Cars:} 
-^*$LINK<Austin Mk3=PRTO_Mk3>
+{装甲车:} 
+*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
 ^
-^{Tanks:} These units require the [Industry] resource.
-^*$LINK<FT-17 Light Tank=PRTO_FT17>
-^*$LINK<Renault NC Light Tank=PRTO_Renault_NC>
+{坦克:}这些单位需要[工业]资源。
+*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_MM
-Micro-Managing Your Cities
-^Once your cities begin to grow and you obtain the requisite technologies, you should utilize $LINK<City Specialists=GCON_Specialists> to boost your overall output as a civilization. 
+城市微管理
+^一旦城市开始发展且你获得了相应科技,就应该利用$LINK<城市专员=GCON_Specialists>来提升文明的整体产出。 
 ^
-^{Entertainers} can help ease unhappiness issues related to either an ongoing war or your lack of attention to building +happiness city improvements or wonders.
+{演员}可缓解因持续战争或缺乏[幸福]城市改良／奇观建设所带来的[不满]问题。
 ^
-^{Taxmen} can help you generate additional coin that you can use to support a large and robust military or to 'rush' certain city builds.
+{税务官}可为你创造额外金币,用于维持庞大强盛的军队,或用来「速建」特定城市建造项目。
 ^
-^{Scientists} can boost your science output. This can come in handy if you're dealing with unhappiness issues and you're forced to move the Luxury slider up.
+{科学家}可提升科研产出。当面临[不满]问题而被迫上调娱乐滑块时,这一点尤为有用。
 ^
-^[Constables} help reduce corruption and keep the knuckleheads in your cities from raising hell.
+{治安官}有助于减少腐败,防止城市中的刁民惹是生非。
 
 
 #GCON_Mobilization
-Mobilization
+动员
 ^
-^No tech is required in or to go into [Mobilization] mode. You can mobilize your economy by using the "Mobilization"
-button on the Domestic Advisor.
+^进入[动员]模式无需任何科技。通过点击内政顾问界面中的「动员」
+按钮,即可动员国民经济。
 ^
 ^
-^{Effects of Mobilization}
-^* During mobilization a city building a military unit produces one extra $LINK<shield=GCON_Shields> in every square
-that is already producing at least one.
-^A civilization that is mobilized:
-^* May only build military units and military city improvements.
-^* May not build peacetime improvements.
-^* May not return to Normalcy until a Peace Treaty is signed.
+{动员效果}
+* 动员期间,正在建造军事单位的城市,在每个至少已产出一个$LINK<工业值=GCON_Shields>的方格上
+中额外产出一个。
+^处于动员状态的文明:
+* 只能建造军事单位和军事类城市设施。
+* 不得建造平时设施。
+* 除非签署和平条约,否则无法回到平时状态。
 
 
 #GCON_Moods
-Citizen moods
+市民情绪
 ^
-^Each citizen is either [happy, content], or [unhappy].
+^每位市民都处于[开心]、[满足]或[不满]状态之一。
 ^
-^{What Makes 'em Sad?}
-^* $LINK<Overpopulation=GCON_Overpopulation>.
-^* $LINK<Forced labor=GCON_Hurry_Production>.
-^* $LINK<Draft=GCON_Draft>.
-^* $LINK<War weariness=GCON_War_Weariness>.
+{什么会让他们沮丧？}
+* $LINK<人口过剩=GCON_Overpopulation>。
+* $LINK<强迫劳役=GCON_Hurry_Production>。
+* $LINK<征兵=GCON_Draft>。
+* $LINK<战争疲劳=GCON_War_Weariness>。
 ^
-^{What Makes 'em Glad?}
-^To combat unhappiness in your cities you can build improvements or take actions that produce happy or content
-$LINK<faces=GCON_Happy_Faces>. Each happy face changes the mood of one citizen from content to happy; each content face
-alters a citizen from unhappy to content.
+{什么会让他们高兴？}
+^为了消除城市中的不满情绪,你可以建造设施或采取行动,产生[开心]或[满足]
+$LINK<表情=GCON_Happy_Faces>。每个开心表情将一位市民从满足变为开心；每个满足表情
+则将一位市民从不满变为满足。
 ^
-^* Build happiness-producing buildings (and there's a lot of them!)
-^* Bring assorted $LINK<luxuries=GCON_ResourcesL> into the city.
-^* Convert some citizens to $LINK<entertainers=GCON_Specialists>.
-^* Increase funding for entertainment using the Entertainment slider on the Domestic Advisor.
-^* Garrison military units in the city (Military Police).
+* 建造产生幸福感的建筑(数量不少!)
+* 将各类$LINK<奢侈品=GCON_ResourcesL>运入城市。
+* 将部分市民转换为$LINK<演员=GCON_Specialists>。
+* 使用内政顾问界面的娱乐滑块增加娱乐经费。
+* 在城市驻扎军事单位(军警)。
 ^
-^A city in which more people are unhappy than happy falls into $LINK<civil disorder=GCON_Disorder>. Content citizens
-and specialists are ignored.
+^若城市中不满的人数多于开心的人数,城市便陷入$LINK<内乱=GCON_Disorder>。满足的市民
+和专员则被忽略。
 
 
 #GCON_Nationality
-Nationality
+国籍
 ^
-^Each civilization produces citizens of its own [nationality], a characteristic that persists until
-$LINK<assimilated=GCON_Assimilation> into another nationality.
+^每个文明都会生成具有本国[国籍]的市民,这一属性将持续保留,直至
+$LINK<被同化=GCON_Assimilation>为另一种国籍。
 ^
-^{Foreign Nationals}
-^When a city is captured, this can create a city controlled by one nationality, but populated by another. These
-citizens are called [foreign nationals]. Foreign nationals retain their team colors so they can be easily identified.
+{外籍居民}
+^当城市被攻占时,可能出现城市由一方控制、但居民为另一方国籍的情况。这些
+市民称为[外籍居民]。外籍居民保留其队伍颜色,因此可以轻松识别。
 ^
-^Having a city with foreign nationals is not a problem unless you are at war with the nation that originally produced
-them. When at war, foreign nationals become unhappy more quickly than others and are more likely to be affected by
-hostile propaganda from their mother country.
+^城市拥有外籍居民通常并无大碍,除非你与外籍居民所属的母国交战。
+战时,外籍居民会比其他市民更快地变为不满,且更易受到
+来自其母国的敌意宣传影响。
 ^
-^Captured workers and settlers retain their original nationality as well, and, if ordered to join a city, become
-foreign nationals within that city.
+^被俘的工人和开拓者也保留其原有国籍,若被命令加入城市,便会成为该城市的
+外籍居民。
 
 
 #GCON_Naval_Aviation_American
-Naval Aviation: United States
-^{Carriers:}
+海军航空兵:美国
+{航空母舰:}
 ^
-^*$LINK<Langley Class=PRTO_Langley>
+*$LINK<兰利级=PRTO_Langley>
 ^
-^{Fighter/Scout Aircraft:} These naval biplanes $LINK<upgrade=GCON_Upgrade> directly to one another. Click on their entries for more details.
+{战斗机／侦察机:}这些海军双翼机之间可以直接$LINK<升级=GCON_Upgrade>。点击对应条目以查看详情。
 ^
-^*$LINK<Vought VE-7 Fighter=PRTO_VE_7>
-^*$LINK<Vought VE-9 Fighter=PRTO_VE_7_Mod>
+*$LINK<沃特 VE-７ 战斗机=PRTO_VE_７>
+*$LINK<沃特 VE-９ 战斗机=PRTO_VE_７_Mod>
 ^
-^{Torpedo Bombers:} These naval biplanes $LINK<upgrade=GCON_Upgrade> directly to one another. Click on their entries for more details.
+{鱼雷轰炸机:}这些海军双翼机之间可以直接$LINK<升级=GCON_Upgrade>。点击对应条目以查看详情。
 ^
-^*$LINK<Douglas DT-1 Bomber=PRTO_DT_1>
-^*$LINK<Douglas DT-2 Bomber=PRTO_DT_2>
+*$LINK<道格拉斯 DT-１ 轰炸机=PRTO_DT_１>
+*$LINK<道格拉斯 DT-２ 轰炸机=PRTO_DT_２>
 
 
 #GCON_Naval_Aviation_British
-Naval Aviation: Great Britain
-^{Carriers:} Only the two Argus units share an $LINK<upgrade=GCON_Upgrade> path. Click on their entries for more details.
+海军航空兵:大不列颠
+{航空母舰:}只有两艘阿格斯级单位共享同一条$LINK<升级=GCON_Upgrade>路线。点击对应条目以查看详情。
 ^
-^*$LINK<Argus Hull=PRTO_Argus_Hull> - this is a single pre-placed unit
+*$LINK<阿格斯号舰体=PRTO_Argus_Hull>,这是预设的唯一单位
 ^
-^*$LINK<Argus class=PRTO_Argus>
-^*$LINK<Hermes class=PRTO_Hermes>
+*$LINK<阿格斯级=PRTO_Argus>
+*$LINK<赫尔墨斯级=PRTO_Hermes>
 ^
-^{Fighter/Scout Aircraft:} These naval biplanes $LINK<obsolete=GCON_Obsolete> one another. Click on their entries for more details.
+{战斗机／侦察机:}这些海军双翼机之间会互相$LINK<取代=GCON_Obsolete>。点击对应条目以查看详情。
 ^
-^*$LINK<Sopwith Camel 2.F1 Fighter=PRTO_Sopwith_Camel_2F1>
-^*$LINK<Fairey Flycatcher Fighter=PRTO_Flycatcher>
+*$LINK<索普威斯骆驼 ２.F１ 战斗机=PRTO_Sopwith_Camel_２F１>
+*$LINK<费尔雷捕蝇者战斗机=PRTO_Flycatcher>
 ^
-^{Torpedo Bombers:} These naval biplanes $LINK<obsolete=GCON_Obsolete> one another. Click on their entries for more details.
+{鱼雷轰炸机:}这些海军双翼机之间会互相$LINK<取代=GCON_Obsolete>。点击对应条目以查看详情。
 ^
-^*$LINK<Sopwith T.1 Cuckoo Bomber=PRTO_Cuckoo>
-^*$LINK<Blackburn Dart Bomber=PRTO_Dart>
+*$LINK<索普威斯 T.１ 杜鹃轰炸机=PRTO_Cuckoo>
+*$LINK<布莱克本飞镖轰炸机=PRTO_Dart>
 
 
 #GCON_Naval_Aviation_Generic
-Naval Aviation: Generic
-^{Seaplane tender:}
+海军航空兵:通用
+{水上飞机母舰:}
 ^
-^*$LINK<Seaplane tender=PRTO_Seaplane_Tender>
+*$LINK<水上飞机母舰=PRTO_Seaplane_Tender>
 ^
-^{Fighter/Scout Aircraft:} These naval biplanes $LINK<upgrade=GCON_Upgrade> to one another. Click on their entries for more details.
+{战斗机／侦察机:}这些海军双翼机之间可以直接$LINK<升级=GCON_Upgrade>。点击对应条目以查看详情。
 ^
-^*$LINK<Seaplane=PRTO_Seaplane>
-^*$LINK<Seaplane Fighter=PRTO_Seaplane_Mod>
+*$LINK<水上飞机=PRTO_Seaplane>
+*$LINK<水上战斗机=PRTO_Seaplane_Mod>
 ^
-^{Torpedo Bombers:} These naval biplanes $LINK<upgrade=GCON_Upgrade> to one another. Click on their entries for more details.
+{鱼雷轰炸机:}这些海军双翼机之间可以直接$LINK<升级=GCON_Upgrade>。点击对应条目以查看详情。
 ^
-^*$LINK<Torpedo Bomber=PRTO_Torpedo_Bomber>
-^*$LINK<Improved Torpedo Bomber=PRTO_Torpedo_Bomber_Mod>
+*$LINK<鱼雷轰炸机=PRTO_Torpedo_Bomber>
+*$LINK<改进型鱼雷轰炸机=PRTO_Torpedo_Bomber_Mod>
 
 
 #GCON_Naval_Aviation_German
-Naval Aviation: Germany
-^{Carriers:}
+海军航空兵:德国
+{航空母舰:}
 ^
-^*$LINK<Ausonia Class=PRTO_Ausonia>
+*$LINK<奥索尼亚级=PRTO_Ausonia>
 ^
-^{Fighter/Scout Aircraft:} These naval biplanes $LINK<obsolete=GCON_Obsolete> one another. Click on their entries for more details.
+{战斗机／侦察机:}这些海军双翼机之间会互相$LINK<取代=GCON_Obsolete>。点击对应条目以查看详情。
 ^
-^*$LINK<Junkers D.I Fighter=PRTO_Junkers_D1>
-^*$LINK<Heinkel HD 23 Fighter=PRTO_HD_23>
+*$LINK<容克斯 D.I 战斗机=PRTO_Junkers_D１>
+*$LINK<亨克尔 HD ２３ 战斗机=PRTO_HD_２３>
 ^
-^{Torpedo Bombers:} These naval biplanes $LINK<obsolete=GCON_Obsolete> one another. Click on their entries for more details.
+{鱼雷轰炸机:}这些海军双翼机之间会互相$LINK<取代=GCON_Obsolete>。点击对应条目以查看详情。
 ^
-^*$LINK<Albatros W.5 Bomber=PRTO_W5>
-^*$LINK<AEG J.II T Bomber=PRTO_J2_T>
+*$LINK<信天翁 W.５ 轰炸机=PRTO_W５>
+*$LINK<AEG J.II T 轰炸机=PRTO_J２_T>
 
 
 #GCON_Naval_Aviation_Japanese
-Naval Aviation: Japan
-^{Carriers:}
+海军航空兵:日本
+{航空母舰:}
 ^
-^*$LINK<Hosho Class=PRTO_Hosho>
+*$LINK<凤翔级=PRTO_Hosho>
 ^
-^{Fighter/Scout Aircraft:} These naval biplanes $LINK<obsolete=GCON_Obsolete> one another. Click on their entries for more details.
+{战斗机／侦察机:}这些海军双翼机之间会互相$LINK<取代=GCON_Obsolete>。点击对应条目以查看详情。
 ^
-^*$LINK<Gloster Sparrowhawk Fighter=PRTO_Sparrowhawk>
-^*$LINK<Mitsubishi 1MF Fighter=PRTO_1MF>
+*$LINK<格洛斯特雀鹰战斗机=PRTO_Sparrowhawk>
+*$LINK<三菱 １MF 战斗机=PRTO_１MF>
 ^
-^{Torpedo Bombers:} These naval biplanes $LINK<obsolete=GCON_Obsolete> one another. Click on their entries for more details.
+{鱼雷轰炸机:}这些海军双翼机之间会互相$LINK<取代=GCON_Obsolete>。点击对应条目以查看详情。
 ^
-^*$LINK<Sopwith T.1 Cuckoo Bomber=PRTO_Cuckoo>
-^*$LINK<Mitsubishi B1M Bomber=PRTO_B1M>
+*$LINK<索普威斯 T.１ 杜鹃轰炸机=PRTO_Cuckoo>
+*$LINK<三菱 B１M 轰炸机=PRTO_B１M>
 
 
 
 #GCON_NavAv
-Naval Aviation Aircraft
+海军航空兵
 ^
-^These special units are designed to be operated from carrier vessels in an air superiority or attack role. They are capable of sinking enemy vessels.
+^这些特殊单位专为在制空或攻击任务中由航母舰载运用而设计,具备击沉敌方舰船的能力。
 ^
-^As reference, here's a list of all members of this class:
-^{Britain}: $LINK<Sopwith Camel 2.F1 Fighter=PRTO_Sopwith_Camel_2F1>, $LINK<Fairey Flycatcher Fighter=PRTO_Flycatcher>
-^{Germany}: $LINK<Junkers D.I Fighter=PRTO_Junkers_D1>, $LINK<Heinkel HD 23 Fighter=PRTO_HD_23>
-^{Japan}: $LINK<Gloster Sparrowhawk Fighter=PRTO_Sparrowhawk>, $LINK<Mitsubishi 1MF Fighter=PRTO_1MF>
-^{USA}: $LINK<Vought VE-7=PRTO_VE_7>, $LINK<Vought VE-9=PRTO_VE_7_Mod>
-^{Generic}: $LINK<Seaplane=PRTO_Seaplane>, $LINK<Seaplane Fighter=PRTO_Seaplane_Mod>
+^以下列出本类别的全部成员,供参考:
+{大不列颠}:$LINK<索普威斯骆驼 ２.F１ 战斗机=PRTO_Sopwith_Camel_２F１>、$LINK<费尔雷捕蝇者战斗机=PRTO_Flycatcher>
+{德国}:$LINK<容克斯 D.I 战斗机=PRTO_Junkers_D１>、$LINK<亨克尔 HD ２３ 战斗机=PRTO_HD_２３>
+{日本}:$LINK<格洛斯特雀鹰战斗机=PRTO_Sparrowhawk>、$LINK<三菱 １MF 战斗机=PRTO_１MF>
+{美国}:$LINK<沃特 VE-７=PRTO_VE_７>、$LINK<沃特 VE-９=PRTO_VE_７_Mod>
+{通用}:$LINK<水上飞机=PRTO_Seaplane>、$LINK<水上战斗机=PRTO_Seaplane_Mod>
 
 
 
 #GCON_Neutral_Powers
-Neutral Powers
+中立国
 ^
-^The civilizations in the game consist of Neutral Powers and $LINK<Colonial Powers=GCON_Colonial_Powers>.
+^游戏中的文明分为中立国与$LINK<殖民国=GCON_Colonial_Powers>。
 ^
-^The Neutral Powers are the $LINK<Balkan Countries=RACE_GREEKS>, $LINK<New Granada (Neo-Grenadians)=RACE_Venezuelans>, $LINK<the Empire of China=RACE_CHINESE>, $LINK<the Empire of Spain=RACE_SPANISH>, $LINK<Scandinavia=RACE_VIKINGS>, $LINK<Central America=RACE_CentralAmerican>, $LINK<Boer Republics=RACE_Abysinian>, $LINK<Brazil=RACE_Brazilian>, $LINK<Hispaniola=RACE_Hispaniola>, $LINK<Mexico=RACE_Mexicans>, $LINK<Chile=RACE_Chileans>, $LINK<La Plata (Platenses)=RACE_Peruvian>, $LINK<Argentina=RACE_Argentinan>, $LINK<Uruguay=RACE_Uruguayans>, $LINK<Persia=RACE_PERSIAN>.
+^中立国包括:$LINK<巴尔干国家=RACE_GREEKS>、$LINK<新格拉纳达（尼奥-格伦纳人）=RACE_Venezuelans>、$LINK<中华帝国=RACE_CHINESE>、$LINK<西班牙帝国=RACE_SPANISH>、$LINK<斯堪的纳维亚=RACE_VIKINGS>、$LINK<中美洲=RACE_CentralAmerican>、$LINK<布尔共和国=RACE_Abysinian>、$LINK<巴西=RACE_Brazilian>、$LINK<伊斯帕尼奥拉=RACE_Hispaniola>、$LINK<墨西哥=RACE_Mexicans>、$LINK<智利=RACE_Chileans>、$LINK<拉普拉塔（普拉滕人）=RACE_Peruvian>、$LINK<阿根廷=RACE_Argentinan>、$LINK<乌拉圭=RACE_Uruguayans>、$LINK<波斯=RACE_PERSIAN>。
 ^
-^{Advantages for Neutral Powers}:
-^Neutral powers have no requirement for a strong navy and only need to form their armies around defensive forces.
+{中立国的优势}:
+^中立国不需要强大的海军,只需围绕防御力量组建军队即可。
 ^
-^{Disadvantages for Neutral Powers}:
-^The Neutral Powers are unable to gain victory points by producing $LINK<raw materials=PRTO_Raw_Materials> which can
-be shipped  back to the home country. Neutral power military forces tend to be weaker than those of the Colonial Powers.
+{中立国的劣势}:
+^中立国无法通过生产$LINK<原材料=PRTO_Raw_Materials>获得胜利点,
+这些原材料可以运回本土。中立国的军事力量通常弱于殖民国。
 
 
 #GCON_NGFS
-Naval Gun Fire Support
+海军炮火支援
 ^
-^Units with this bonus are suited nicely for a role as an off-shore artillery platform. More specifically, and in game
-terms, this bonus is applicable to any surface ship that possesses a rate-of-fire of three (3) or greater.
+^拥有此奖励的单位非常适合担任离岸炮台的角色。具体到游戏内
+而言,该奖励适用于任何射速为三（３）或更高的水面舰艇。
 
 
 #GCON_Obsolete
-Obsolescence
-^{Obsolescence} in Age of Imperialism Deluxe refers to units that do not directly upgrade to another unit. 
+过时
+{过时}在帝国时代豪华版(AoI Deluxe)中,指那些无法直接升级到其他单位的单位。
 ^
-^Instead, units that fall into this category disappear from the build queue when a more powerful and updated version of its class becomes available through scientific research.
+^相反,此类单位会在同类的更强大、更先进版本通过科技研发解锁时,从建造队列中消失。
 ^
-^Note that the Civilopedia entries for these units often times display an upgrade unit; however, this is the unit that essentially makes the older unit obsolete.
+^请注意,这些单位的百科条目有时会显示一个升级单位;然而,那正是使旧单位过时的单位。
 
 
 #GCON_Outposts
-Outposts
+前哨站
 ^
-^Outposts eliminate fog of war.  To construct an Outpost, move a worker to any land tile in neutral or owned territory and select the Build Outpost unit action. Construction of the Outpost consumes the worker.  The range of vision for the Outpost is 2 tiles on flat terrain, 3 on hills and 4 on mountains. Outposts can only be used by the player who created them.  If an Outpost falls within the territory of any other civilization, it will be destroyed. Outposts can only be built in a tile that is empty, has a mine, irrigation, a road and/or a railroad. You cannot build an Outpost on a tile with an Airfield or a Colony.
+^前哨站可以消除战争迷雾。要建造前哨站,请将工人移动到中立或己方领土内的任意陆地地块,然后选择「建造前哨站」单位指令。建造前哨站会消耗该工人。前哨站的视野范围在平地上为２格,在丘陵上为３格,在山上为４格。前哨站仅供创建它的玩家使用。若前哨站位于其他任何文明的领土内,将被摧毁。前哨站只能建造在空地块、有矿场、灌溉、道路和/或铁路上;不能在已有机场或殖民地的地块上建造前哨站。
 
 
 #GCON_Overpopulation
-Overpopulation
+人口过剩
 ^
-^Depending upon the level of difficulty you choose to play, overpopulation affects your cities at different stages.
-In each city, a number of citizens are born content. Thereafter, the rest are born unhappy. The number born content are
-as follows.
+^根据你所选的难度等级,人口过剩会以不同程度影响你的城市。
+每座城市中,部分市民出生时即为满足状态;此后出生的其余市民均为不满。出生即为满足状态的市民
+数量如下:
 ^
 ^
-^{Difficulty			Content Citizens}
-^* Seaman ([easiest])			4
-^* Petty Officer				3
-^* Chief Petty Officer			2
-^* Ensign					2
-^* Lieutenant				1
-^* Captain					1
-^* Commodore				1
-^* Admiral ([hardest])			1
+{难度　　　　　　　　满足状态的市民}
+^* 水手（[easiest]）　　　　　　　　　　４
+^* 士官　　　　　　　　　　　　　　　３
+^* 高级士官　　　　　　　　　　　　　２
+^* 少尉　　　　　　　　　　　　　　　２
+^* 中尉　　　　　　　　　　　　　　　１
+^* 上尉　　　　　　　　　　　　　　　１
+^* 准将　　　　　　　　　　　　　　　１
+^* 海军上将（[hardest]）　　　　　　　　１
 ^
-^Overpopulation can also result in $LINK<starvation=GCON_Food>.
+^人口过剩也可能导致$LINK<饥荒=GCON_Food>。
 
 
 #GCON_Pack_Gun
-Pack Gun Bonus
-^Artillery units with this bonus have the ability to keep up with cavalry and armored car units (i.e., three movement points).
+驮载火炮加成
+^拥有此奖励的炮兵单位能够跟上骑兵和装甲车单位（即三个移动力点）。
 
 
 #GCON_Phony Wonders_０１
-Phony Wonders
+伪奇观（一）
 ^
-^{Angora: Angora Citadel}, +２０ defense
-^The foundations of the citadel were laid by the Galatians on a prominent lava outcrop, and the rest was completed by the Romans. The Byzantines and Seljuks further made restorations and additions.
- The area around and inside the citadel, being the oldest part of Ankara, contains many fine examples of traditional architecture.
+{安卡拉:安卡拉城堡},+２０防御力
+^城堡的基石由加拉太人奠基于一处显赫的熔岩露头之上,其余部分由罗马人完成。拜占庭人和塞尔柱人进一步进行了修缮与扩建。
+ 城堡内部及其周边地区作为安卡拉最古老的部分,保留了许多精美的传统建筑范例。
 ^
-^{Antalya: Yivli Minare Mosque}, +１ culture
-^The Yivli Minare Mosque (Ulu camii) is located in Antalya, Turkey. The mosque's fluted minaret, which is decorated with dark blue tiles, is a landmark and symbol of the city.
+{安塔利亚:耶夫利尖塔清真寺},+１文化值
+^耶夫利尖塔清真寺（乌鲁清真寺）位于土耳其安塔利亚。清真寺的凹槽尖塔以深蓝色瓷砖装饰,是这座城市的标志与象征。
 ^
-^{Ashgabat: Ashgabat Fortress}, +１ culture, doubles city defenses
-^In １８６９, Russian soldiers built a fortress on a  hill near the village, and this added security soon attracted merchants and craftsmen to the area. Tsarist Russia
- annexed the region in １８８４, and chose to develop the town as a regional center due to its proximity to the border of
- British-influenced Persia. It was regarded as a pleasant town with European style buildings, shops and hotels.
+{阿什哈巴德:阿什哈巴德要塞},+１文化值,城市防御力翻倍
+^１８６９年,俄军在该村附近的山丘上修建了一座要塞,由此带来的安全保障很快吸引了商人和工匠前来。沙皇俄国
+ 于１８８４年兼并该地区,并因其毗邻
+ 受英国影响的波斯边界,选择将其发展为区域中心。该镇被视为一座拥有欧式建筑、商店与酒店的宜人之城。
 ^
-^{Astrakhan: Astrakhan Kremlin}, +１ culture
-^Astrakhan's kremlin was built from １５８０s to １６２０s from bricks pillaged at the site of Sarai Berke. Its two impressive cathedrals were consecrated in １７００ and １７１０, respectively. Built by
- masters from Yaroslavl, they retain many traditional features of Russian church architecture, while their exterior decoration is definitely baroque.
+{阿斯特拉罕:阿斯特拉罕克里姆林宫},+１文化值
+^阿斯特拉罕克里姆林宫始建于１５８０年代,至１６２０年代完工,所用砖石拆自古都萨莱·别尔克遗址。其两座宏伟的大教堂分别于１７００年和１７１０年举行祝圣礼。这两座教堂由
+ 雅罗斯拉夫尔的工匠建造,既保留了俄罗斯教堂建筑的诸多传统特色,其外部装饰又明显带有巴洛克风格。
 ^
-^{Asunci贸n: Pante贸n Nacional de los H茅roes}, +１ culture, reduces WW
-^Pante贸n Nacional de los H茅roes is a smaller version of Les Invalides in Paris where many of the nation's heroes are entombed.
+{亚松森:国家英雄万神殿},+１文化值,降低厌战情绪
+^国家英雄万神殿是巴黎荣军院的缩小版,众多国家英雄均安葬于此。
 
 
-#GCON_Phony Wonders_03
-Phony Wonders
+#GCON_Phony Wonders_０３
+伪奇观（三）
 ^
-^{Athinai: Acropolis of Athens}, +2 culture, +50% science
-^The Acropolis of Athens is the best known acropolis (high city) in Greece.
- Although there are many other acropolises in Greece, the significance of the Acropolis of Athens is such that it is commonly known as The Acropolis without qualification.
+{雅典:雅典卫城},+２文化值,+５０%科研
+^雅典卫城是希腊最著名的卫城（高城）。
+ 尽管希腊还有众多其他卫城,但雅典卫城的意义如此深远,以至于不加限定时,「卫城」一词即专指雅典卫城。
 ^
-^{Atlanta: Coca-Cola Co.}, +1 culture, doubles happiness of $LINK<Theater=BLDG_Theater>
-^Columbus, Georgia druggist John Stith Pemberton invented a cocawine called Pemberton's French Wine Coca in 1884. He was inspired by the formidable success of French
- Angelo Mariani's cocawine, Vin Mariani. The following year, when Atlanta and Fulton County passed Prohibition legislation, Pemberton began to develop a non-alcoholic version of the French Wine Coca.
- He named it Coca-Cola, because it included the stimulant coca leaves from South America and was flavored using kola nuts, a source of caffeine.
+{亚特兰大:可口可乐公司},+１文化值,使$LINK<剧院=BLDG_Theater>的快乐度翻倍
+^１８８４年,佐治亚州哥伦布市的药剂师约翰·斯蒂斯·彭伯顿发明了一种名为「彭伯顿法国葡萄酒可乐」的可可酒。他的灵感来自法国
+ 安杰洛·马里亚尼的可可酒「马里亚尼葡萄酒」的巨大成功。次年,随着亚特兰大和富尔顿县通过禁酒法案,彭伯顿开始研发「法国葡萄酒可乐」的无酒精版本。
+ 他将其命名为可口可乐,因为其中使用了来自南美的古柯叶作为兴奋剂,并以可乐果调味,可乐果是咖啡因的来源。
 ^
-^{Baku: Baku Oil Fields}, +1 culture, +2 prod
-^The Baku oil fields produced more then 90% of the world's oil for over 100 years, from approximately 1830 to 1930. In the 20th century, the Baku oil fields still were the dominant oil producers in the world, producing
- over 60% of the world's oil.
+{巴库:巴库油田},+１文化值,+２产能
+^巴库油田自大约１８３０年至１９３０年的１００年间,产出了全球逾９０%的石油。进入２０世纪后,巴库油田仍是世界最主要的石油产区,产量占
+ 全球石油的６０%以上。
 ^
-^{Barcelona: Port of Barcelona}, +1 prod, +20 naval
-^The Port of Barcelona is an important military and commercial port located in north-eastern Spain.
+{巴塞罗那:巴塞罗那港},+１产能,+２０海军
+^巴塞罗那港是位于西班牙东北部的重要军事与商业港口。
 
 
-#GCON_Phony Wonders_04
-Phony Wonders
+#GCON_Phony Wonders_０４
+伪奇观（四）
 ^
-^{Belgrade: Temple of St. Sava - Belgrade}, +1 culture, +10 defense
-^The Orthodox Temple of Saint Sava in Belgrade, Serbia is the largest Orthodox Church Temple currently in use. The church is dedicated to Saint Sava, founder of the Serbian church.
- It is built on the location where his remains are thought to have been burned in 1595 by Turkish Sinan Pasha. From its location, it dominates Belgrade's cityscape, and is perhaps the most monumental building in the city.
- In 1895, the Society for the Construction of the Temple of Saint Sava on Vracar was founded in Belgrade. Its goal was to build a temple on the place of the burning,
- which started in May 10, 1935, 340 years after the burning of Saint Sava's remains.
+{贝尔格莱德:圣萨瓦教堂（贝尔格莱德）},+１文化值,+１０防御力
+^位于塞尔维亚贝尔格莱德的东正教圣萨瓦教堂是当前在用的最大东正教教堂。该教堂供奉塞尔维亚教会创始人圣萨瓦。
+ 教堂建在人们认为其遗骸于１５９５年被土耳其人锡南帕夏焚毁的旧址之上。它矗立于高处俯瞰贝尔格莱德的城市天际线,堪称这座城市中最宏伟的建筑。
+ １８９５年,「在弗拉查尔建造圣萨瓦教堂协会」于贝尔格莱德成立。其目标是于圣萨瓦遗骸焚毁之地修建教堂,
+ 工程于１９３５年５月１０日动工,距圣萨瓦遗骸焚毁恰逢３４０年。
 ^
-^{Berlin: Brandenburg Gate}, +1 culture, +1 prod, doubles city defenses
-^The Brandenburg Gate (German: Brandenburger Tor) is a triumphal arch and the symbol of Berlin, Germany. One block to its north lies the Reichstag. It constitutes
- the monumental termination of Unter den Linden, the renowned boulevard of linden trees which led directly to the royal
- residence. It was commissioned by Friedrich Wilhelm II as a sign of peace and built by Carl Gotthard Langhans from 1788 to 1791.
+{柏林:勃兰登堡门},+１文化值,+１产能,城市防御力翻倍
+^勃兰登堡门（德语:Brandenburger Tor）是一座凯旋门,亦是德国柏林的象征。其向北一街区即为国会大厦。它构成
+ 菩提树下大街（这条以椴树闻名的林荫大道）的宏伟尽头,林荫道直通昔日皇家
+ 宫殿。该门由弗里德里希·威廉二世下令修建,以示和平之意,由卡尔·戈特哈德·朗汉斯于１７８８年至１７９１年间主持建造。
 ^
-^{Bologna: Basilica of San Petronio}, +1 culture
-^The Basilica of San Petronio is the main church of Bologna, the old art city in Emilia Romagna region of Italy. It is sited in the Piazza Maggiore. It is the fifth greatest church in the
- world, stretching for 132 meters in length and 60 in width, while the vault reaches 45 meters.
+{博洛尼亚:圣彼得罗尼奥大殿},+１文化值
+^圣彼得罗尼奥大殿是博洛尼亚的主教堂,博洛尼亚是位于意大利艾米利亚-罗马涅大区的古老艺术之城。教堂坐落于马焦雷广场,是世界第五大教堂,
+ 长１３２米,宽６０米,拱顶高达４５米。
 ^
-^{Bordeaux: Bordeaux Wine Region}, +1 culture, +1 prod
-^Bordeaux wine, refers to all wine produced in the Bordeaux region of France. Bordeaux is the largest wine region in the world with over 284,320 acres under vine, 57 appellations,
- 9,000 wine-producing ch?teaux, and 13,000 wine growers.
+{波尔多:波尔多葡萄酒产区},+１文化值,+１产能
+^波尔多葡萄酒指法国波尔多地区出产的全部葡萄酒。波尔多是全球最大的葡萄酒产区,葡萄园面积超过２８４３２０英亩,拥有５７个法定产区、
+ ９０００家葡萄酒生产酒庄以及１３０００家葡萄种植者。
 
 
-#GCON_Phony Wonders_05
-Phony Wonders
+#GCON_Phony Wonders_０５
+伪奇观（五）
 ^
-^{Boston: Harvard University}, +2 culture, +50% science
-^Harvard University (incorporated by The President and Fellows of Harvard College) is a private university in Cambridge, Massachusetts. Founded on September 8, 1636 by a vote of the
- Great and General Court of the Massachusetts Bay Colony, Harvard is arguably the oldest institution of higher learning in the United States.
+{波士顿:哈佛大学},+２文化值,+５０%科研
+^哈佛大学（以「哈佛学院院长及院士」名义注册）是一所位于马萨诸塞州剑桥市的私立大学。哈佛由马萨诸塞湾殖民地的大议会
+ 于１６３６年９月８日投票创办,被普遍认为是美国最古老的高等学府。
 ^
-^{Breslau: Breslau Textile Plant}, +1 culture, +1 prod
-^Breslau became the sixth largest city of Imperial Germany and a major industrial centre, notably of linen and cotton manufacture, more than tripling in population between 1860 and 1910 to over half a million.
+{布雷斯劳:布雷斯劳纺织厂},+１文化值,+１产能
+^布雷斯劳一跃成为德意志帝国的第六大城市和重要工业中心,以亚麻和棉纺织业著称,人口在１８６０年至１９１０年间增长了两倍多,达到５０余万。
 ^
-^{Brest: Port de Brest}, +1 culture, +1 prod, +20 naval
-^The Canal de Nantes a Brest is a French canal which links the two cities of Nantes and Brest through inland Brittany. It was built during the 19th century and its total length is 364 km, with 325 locks along its path.
- The original idea of such a canal is dated from the 16th century but it's only when Brest was blockaded by the English fleet that Napoleon I of France decided to build this canal to assure a safe
- inland link between the two largest military ports of the French Atlantic front. Building started in 1811 and the inauguration by Napoleon III of France was celebrated in 1858.
+{布雷斯特:布雷斯特港},+１文化值,+１产能,+２０海军
+^南特-布雷斯特运河是法国的一条运河,经布列塔尼内陆连接南特与布雷斯特两座城市。它建于１９世纪,全长３６４公里,沿途设有３２５座船闸。
+ 修建此运河的最初构想可追溯至１６世纪,但直到布雷斯特遭英国舰队封锁时,法国拿破仑一世才决定修建此运河,以确保法国大西洋沿岸两大军港之间的安全
+ 内陆通道。工程始于１８１１年,１８５８年由法国拿破仑三世主持落成典礼。
 ^
-^{Bucharest:} +1 culture, +10 defense.
-^The Romanian Athenaeum is a concert hall in the center of Bucharest, Romania.
- Opened in 1888, the ornate, domed, circular building is the city's main concert hall. The Romanian Atheneum Society was founded in 1865 by Constantin Esarcu, V. A. Ureche, and Nicolae Cretulescu.
- A portion of the construction funds was raised by public subscription in a 28-year long effort, still remembered today. The building was designed by the French architect Albert Galleron.
- The overall style is neoclassical, with some more romantic touches.
+{布加勒斯特:},+１文化值,+１０防御力
+^罗马尼亚雅典娜神庙是坐落于罗马尼亚布加勒斯特市中心的一座音乐厅。
+ 该建筑于１８８８年落成,装饰华丽,呈圆形穹顶状,是该市最主要的音乐厅。罗马尼亚雅典娜学会于１８６５年由康斯坦丁·埃萨尔库、V. A. 乌雷凯和尼古拉·克雷图列斯库共同创立。
+ 部分建设资金通过长达２８年的公开募捐筹集而来,至今仍为人所铭记。该建筑由法国建筑师阿尔贝·加勒龙设计,
+ 整体风格为新古典主义,并带有一些更具浪漫气息的处理。
 
 
 #GCON_Phony Wonders_０６
-Phony Wonders
+伪奇观（六）
 ^
-^{Budapest: Buda Castle}, +１ culture, +１ prod
-^The Castle of Buda was built on the southern tip of Castle Hill, next to the old Castle District (Hun: V谩rnegyed), which is famous about its medieval,
- Baroque and １９th century houses and public buildings. Many of them were damaged during World War II and the revolution in １９５６ but have been restored since
- then, and the whole district became a UNESCO World Heritage Site in １９８７.
+{布达佩斯:布达城堡},+１文化值,+１产能
+^布达城堡坐落于城堡山的南端,毗邻老城堡区（匈牙利语:Várnegyed）。该区以其中世纪、
+ 巴洛克及１９世纪的房屋与公共建筑闻名。其中许多建筑在第二次世界大战及１９５６年革命中受损,但此后已陆续修复,
+ 整个地区于１９８７年被列入联合国教科文组织世界遗产名录。
 ^
-^{Cairns: Great Northern Tin Mines}, +１ culture, +１ prod, autopro鈥檚 $LINK<raw materials=PRTO_Raw_Materials> unit every ２６ turns
-^Originally a pioneering pastoralist, John Atherton was the first to find tin deposits in Northern Queensland. Local legend has it that Tinaroo Creek received its name from Atherton who shouted, "Tin! Hurroo!"
- when he first made his discovery. Atherton and his friends, William Jack and John Newell, discovered the famous lode, which became the Great Northern Tin Mine.
+{凯恩斯:大北方锡矿},+１文化值,+１产能,每２６回合自动生产一个$LINK<原材料=PRTO_Raw_Materials>单位
+^作为最早期的拓荒牧场主,约翰·阿瑟森是首位在北昆士兰发现锡矿的人。当地传说,Tinaroo Creek之名得自阿瑟森首次发现锡矿时的高呼:「Tin! Hurroo!」
+ 阿瑟森与友人威廉·杰克和约翰·纽尔一道发现了那条著名的矿脉,即后来的大北方锡矿。
 ^
-^{Calgary: Canadian Pacific Railway HQ}, +１ prod, reduces corruption (city) , doubles city defenses
-^The railway was originally built between eastern Canada and British Columbia between １８８１ and １８８５ (connecting with Ottawa Valley and Georgian Bay area lines built earlier),
- fulfilling a promise extended to British Columbia when it entered Confederation in １８７１. It was Canada's first transcontinental railway.
+{卡尔加里:加拿大太平洋铁路公司总部},+１产能,降低腐败（城市）,城市防御力翻倍
+^该铁路最初于１８８１年至１８８５年间在加拿大东部与不列颠哥伦比亚省之间修建（与此前修建的渥太华河谷及乔治亚湾地区线路相接）,
+ 兑现了１８７１年不列颠哥伦比亚省加入联邦时所作的承诺。它是加拿大第一条横贯大陆的铁路。
 ^
-^{Cartagena: Port of Cartagena}, +１ prod, +２０ naval
-^The Port of Cartagena is an important military and commercial installation in south-eastern Spain.
+{卡塔赫纳:卡塔赫纳港},+１产能,+２０海军
+^卡塔赫纳港是位于西班牙东南部的重要军事与商业设施。
 ^
-^{Chabarovsk: Port of Chabarovsk}, +１ prod
+{哈巴罗夫斯克:哈巴罗夫斯克港},+１产能
 
 
-#GCON_Phony Wonders_07
-Phony Wonders
+#GCON_Phony Wonders_０７
+伪奇观（七）
 ^
-^{Charleston: Charleston Harbor}, +1 culture, +1 prod. +20 naval
-^After Charles II of England was restored to the English throne, he granted the chartered Carolina territory to eight of his loyal friends, known as the Lords Proprietor, in 1663.
- It took seven years before the Lords could arrange for settlement, the first being that of Charles Town. The community was established by English settlers in 1670 across the Ashley River from the city's current
- location.
+{查尔斯顿:查尔斯顿港},+１文化值,+１产能,+２０海军
+^英格兰国王查理二世复辟后,于１６６３年将卡罗来纳特许领地授予他的八位忠臣,即「领主所有者」。
+ 领主们花了七年才安排妥当殖民事务,首个定居点是查尔斯顿。该社区于１６７０年由英国移民在阿什利河对岸建立,即今日城市的
+ 所在地。
 ^
-^{Chelyabinsk: Fortress Chelyaba}, +1 culture, doubles city defenses
-^Fortress Chelyaba, from which the city takes its name, was constructed on the site in 1736; the city was incorporated in 1781. Around 1900, it served as a center for the construction of the Trans-Siberian Railway.
+{车里雅宾斯克:车里雅宾斯克要塞},+１文化值,城市防御力翻倍
+^城市得名之源的车里雅宾斯克要塞于１７３６年在该址修建;该市于１７８１年注册设市。约１９００年前后,它成为横贯西伯利亚铁路建设的中心。
 ^
-^{Chicago: Northwestern Railway Co.}, +1 culture, +1 prod, reduces corruption (city)
-^The Chicago and North Western Railway was chartered on  June 7, 1859. It had purchased the assets of the bankrupt Chicago, St. Paul and Fond du Lac Railroad five days earlier.
- On February 15, 1865, it officially merged with the Galena and Chicago Union Railroad, which had been chartered on January 16, 1836. Since the Galena & Chicago Union started operating in December,
- 1848, and the Fond du Lac railroad started in March, 1855, the Galena and Chicago Union Railroad is considered to be the origin of the North Western railroad system.
+{芝加哥:西北铁路公司},+１文化值,+１产能,降低腐败（城市）
+^芝加哥与西北铁路公司于１８５９年６月７日获得特许状。特许状签发前五天,它刚收购了破产的芝加哥、圣保罗与丰迪拉克铁路的资产。
+ １８６５年２月１５日,它正式与加莱纳与芝加哥联合铁路合并,后者于１８３６年１月１６日获得特许状。由于加莱纳与芝加哥联合铁路于１２月开始运营
+（１８４８年）,丰迪拉克铁路则于１８５５年３月开通,加莱纳与芝加哥联合铁路被视为西北铁路系统的源头。
 ^
-^{Constantinople: Hagia Sophia}, +1 culture, +1 prod, doubles city defenses
-^Hagia Sophia (Church of Holy Wisdom), now known as the Ayasofya Museum, is a former Eastern Orthodox church converted to a mosque in 1453, converted into a
- museum in 1935, in the Turkish city of Istanbul. It is universally acknowledged as one of the greatest buildings of the world and sometimes considered the Eighth Wonder of the World.
+{君士坦丁堡:圣索菲亚大教堂},+１文化值,+１产能,城市防御力翻倍
+^圣索菲亚大教堂（神圣智慧教堂）如今称阿亚索菲亚博物馆,前身为东正教堂,于１４５３年改为清真寺,后又于１９３５年改为博物馆,
+ 坐落于土耳其伊斯坦布尔。它被公认为世界上最伟大的建筑之一,有时被视为「世界第八大奇迹」。
 
 
-#GCON_Phony Wonders_08
-Phony Wonders
+#GCON_Phony Wonders_０８
+伪奇观（八）
 ^
-^{Cork: St. Anne's Shandon Bells}, +1 culture, autoproduces $LINK<civil engineers=PRTO_Civil_Engineer> every 26 turns
-^The name Shandon comes from the Irish, Sean Dun, and means Old Fort. Shandon was one of 28 settlements in and around ancient Cork. A medieval Church dedicated to St. Mary existed on this site
- and is mentioned in the decretals of Pope Innocent 3rd in 1199 as "St. Mary on the Mountain" and this stood until the Williamite wars when the siege of Cork (1690) brought about its destruction.
- In 1693 this was replaced by a Church, also dedicated to St. Mary.
+{科克:圣安妮香侬钟琴},+１文化值,每２６回合自动生产$LINK<土木工程师=PRTO_Civil_Engineer>
+^「香侬」（Shandon）之名源自爱尔兰语 Sean Dun,意为「古堡」。香侬是古代科克城及其周边２８处定居点之一。该遗址上曾矗立一座供奉圣母的中世纪教堂,
+ 于１１９９年英诺森三世教令中被提及为「山上的圣母玛丽」,该建筑一直存留至威廉派战争时期,并在科克之围（１６９０年）中被毁。
+ １６９３年,原址上重建了一座同样供奉圣母的教堂。
 ^
-^{Dallas: Texas and Pacific Railroad Co.}, +1 prod
-^The Texas and Pacific Railway Company (known as the T&P) was created by federal charter in 1871 with the purpose of building a southern transcontinental railroad between Marshall, Texas and San Diego, California.
- The T&P had a significant foothold in Texas by the mid 1880s but construction difficulties delayed westward progress until American financier Jay Gould acquired an interest in the railroad in 1879.
+{达拉斯:德克萨斯与太平洋铁路公司},+１产能
+^德克萨斯与太平洋铁路公司（简称 T&P）于１８７１年依联邦特许状成立,宗旨是修建一条连接德克萨斯州马歇尔与加利福尼亚州圣地亚哥的南部横贯大陆铁路。
+ T&P 于１８８０年代中期在德克萨斯州站稳脚跟,但建设困难使西进进程一再推迟;直到美国金融家杰伊·古尔德于１８７９年购入该铁路的股权,局面才有所改观。
 
 
-#GCON_Phony Wonders_09
-Phony Wonders
+#GCON_Phony Wonders_０９
+伪奇观（九）
 ^
-^{Denver: Union Pacific Railroad Station}, +1 prod
-^The Union Pacific Railroad was incorporated on July 1, 1862 in the wake of the Pacific Railroad Act of 1862. The first rails were laid in Omaha, Nebraska. They were part of the railroads which came together
- at Promontory Summit, Utah in 1869 as the first transcontinental railroad in North America. Subsequently, the Union Pacific took over the Utah Central extending south from Ogden, Utah through Salt Lake City, and
-the Utah & Northern, extending from Ogden through Idaho into Montana, and it built or absorbed local lines, which gave it access to Denver and to Portland, Oregon, and the Pacific Northwest.
+{丹佛:联合太平洋铁路站},+１产能
+^联合太平洋铁路依据１８６２年《太平洋铁路法案》于１８６２年７月１日注册成立。第一条铁轨铺设于内布拉斯加州奥马哈。这些铁轨是汇聚于
+ １８６９年犹他州普罗蒙托里峰顶、完成北美第一条横贯大陆铁路的线路之一。随后,联合太平洋接管了从犹他州奥登向南延伸、途经盐湖城的犹他中央铁路,以及
+ 从奥登经爱达荷州延伸至蒙大拿州的犹他-北方铁路;它又自建或兼并了多条地方线路,从而使其铁路网延伸至丹佛、俄勒冈州波特兰以及太平洋西北地区。
 ^
-^{Detroit: Henry Ford's Workshop}, +1 culture, +1 prod
-^At age 40, Ford, with 11 other investors and $28,000 in capital, incorporated the Ford Motor Company in 1903. In a newly-designed car, Ford drove an exhibition in which the
- car covered the distance of a mile on the ice of Lake St. Clair in 39.4 seconds, which was a new land speed record.
+{底特律:亨利·福特工坊},+１文化值,+１产能
+^福特年届４０之际,与其他１１位投资者以２８０００美元资本于１９０３年注册成立福特汽车公司。在一辆全新设计的汽车中,福特进行了一场展示,
+ 该车在圣克莱尔湖冰面上以３９.４秒跑完一英里距离,创下当时陆地速度的新纪录。
 ^
-^{Dresden: Blaues Wunderbrucke}, +1 prod, +1 happy face
-^This is the commonly used name for the Loschwitz Bridge (Loschwitzer Brucke), a cantilever truss bridge over the Elbe river in the German city of Dresden.
+{德累斯顿:蓝色奇迹桥},+１产能,+１笑脸
+^这是位于德国德累斯顿市、横跨易北河的悬臂桁架桥洛斯维茨桥（Loschwitzer Brucke）的常用名称。
 ^
-^{Dusseldorf: Deutsche Oper am Rhein,} +1 culture, +1 prod
-^After the 1875 construction of what became the Dusseldorf Opernhaus, a strong connection between the two cities' opera houses existed from 1887 to 1920, and was not
- re-established until 1955 with the creation of the Deutsche Oper am Rhein.
+{杜塞尔多夫:莱茵河畔德意志歌剧院},+１文化值,+１产能
+^自１８７５年建成日后成为杜塞尔多夫歌剧院的建筑起,两座城市的歌剧院之间于１８８７年至１９２０年间保持着紧密联系;此联系一度中断,
+ 直到１９５５年「莱茵河畔德意志歌剧院」成立后才得以重建。
 
 
 #GCON_Phony Wonders_１０
-Phony Wonders
+伪奇观（十）
 ^
-^{Fort Severn: Hudson's Bay Company}, +１ culture, +１ prod
-^The Hudson's Bay Company (HBC) is the oldest commercial corporation in North America and is one of the oldest in the world. Its initials have often been satirically interpreted as "Here Before Christ".
- From its longtime headquarters at York Factory on Hudson Bay, it controlled the fur trade throughout much of British-controlled North America for several centuries.
+{塞文堡：哈德逊湾公司}，＋１文化，＋１生产力
+^哈德逊湾公司（HBC）是北美最古老的商业公司，也是世界上最古老的商业公司之一。其缩写常被戏称为「基督之前就已在此」。
+ 公司长期以哈德逊湾畔的约克工厂为总部，在长达数个世纪中控制着大半个英属北美的毛皮贸易。
 ^
-^{Glasgow: John Brown and Co. Shipyard}, +１ culture, +１ prod
-^John Brown and Company of Clydebank, West Dunbartonshire, Scotland, was a pre-eminent shipbuilder, responsible for building many notable ships. The company moved to the Barns o'
-Clyde (later re-named Clydebank) near the village of Dalmuir in １８７１. The location at the confluence of the River Clyde, with the tributary River Cart at Newshot Isle, allowed very large ships to be launched.
+{格拉斯哥：约翰布朗造船厂}，＋１文化，＋１生产力
+^苏格兰西邓巴顿郡克莱德班克的约翰布朗公司是一家首屈一指的造船企业，负责建造了许多著名舰只。公司于１８７１年迁至克莱德河畔的「克莱德之畔」
+（后更名为克莱德班克）村庄达尔穆尔附近。克莱德河与支流卡特河在新肖特岛汇合的地理位置使建造极大型船只成为可能。
 ^
-^{Gomel: Gomel Telegraph Station}, +１ culture
-^Gomel is a city in western Ukraine that serves as a key crossroads in Eastern Europe. The Russians erected a telegraph station in this city in the late １９th century.
+{戈梅利：戈梅利电报站}，＋１文化
+^戈梅利是乌克兰西部的一座城市，是东欧的重要十字路口。１９世纪末，俄罗斯人在此城建立了电报站。
 ^
-^{Guadalajara: Hospicio Caba帽as}, +１ culture
-^The Hospicio Caba帽as in Guadalajara, Jalisco, Mexico is one of the oldest and largest hospital complexes in Spanish America and a World Heritage Site. The complex was founded in １７９１ by the
- Bishop of Guadalajara in order to combine the functions of a workhouse, hospital, orphanage, and almshouse.
+{瓜达拉哈拉：卡瓦尼亚斯济贫院}，＋１文化
+^墨西哥哈利斯科州瓜达拉哈拉的卡瓦尼亚斯济贫院是西班牙美洲最古老、规模最大的医院建筑群之一，也是世界遗产。该建筑群于１７９１年由
+ 瓜达拉哈拉主教创立，旨在将工场、医院、孤儿院与救济院的职能合而为一。
 ^
-^{Guatemala City: Kaminaljuyu Ruins}, +１ culture, +５０% science
-^Within the confines of modern Guatemala City is the ancient Maya city of Kaminaljuyu. Kaminaljuyu dates back some ２,０００ years and is one of America's greatest
-archaelogical sites dating from this period. The center of Kaminaljuyu was located a short distance from the older part of Guatemala City.
+{危地马拉城：卡米纳尔胡尤遗址}，＋１文化，＋５０％科研
+^在现代危地马拉城的范围内坐落着古老的玛雅城市卡米纳尔胡尤。卡米纳尔胡尤可追溯至约２,０００年前，是该时期美洲最伟大的
+考古遗址之一。卡米纳尔胡尤的中心位于危地马拉城老城不远处。
 
 
-#GCON_Phony Wonders_11
-Phony Wonders
+#GCON_Phony Wonders_１１
+伪奇观（十一）
 ^
-^{Halifax: Halifax Harbour}, +1 prod, +1 culture, +20 naval, doubles city defenses
-^Halifax Harbour is a large natural harbour on the Atlantic coast of Nova Scotia, Canada. Located in the Halifax Regional Municipality, Halifax Harbour is
-considered to be the second largest ice free harbour in the world, and the largest natural harbour.
+{哈利法克斯：哈利法克斯港}，＋１生产力，＋１文化，＋２０海军，城市防御翻倍
+^哈利法克斯港是加拿大新斯科舍省大西洋沿岸的大型天然港。位于哈利法克斯地区市内，哈利法克斯港
+被认为是世界上第二大的不冻港，也是最大的天然港。
 ^
-^{Hamburg: Hamburg Harbour}, +1 culture, +1 prod, +20 naval
-^Hamburg Harbouror, or the Port of Hamburg, is a deep water port off the North Sea, on the River Elbe in Hamburg, Germany. Hamburg Harbour is named Germany's "Gateway to the
-World" and it is the largest sea-port in Germany and - in terms of numbers of containers handled in 2004 - the second-largest in Europe and the ninth-largest worldwide.
+{汉堡：汉堡港}，＋１文化，＋１生产力，＋２０海军
+^汉堡港，又称汉堡港务局，是位于德国汉堡易北河上、北海的深水港。汉堡港被称为德国的「通往世界的大门」，
+它是德国最大的海港——以２００４年集装箱处理量计，是欧洲第二大、世界第九大港。
 ^
-^{Hong Kong: Port of Hong Kong} - +1 culture, +2 prod, +15 naval
-^Hong Kong became a crown colony in 1843. The first urban settlement was named Victoria City. The Kowloon Peninsula south of Boundary Street and Stonecutter's Island was
- ceded to the British in 1860 under the Convention of Peking after the Second Opium War.
+{香港：香港港}——＋１文化，＋２生产力，＋１５海军
+^香港于１８４３年成为英国直辖殖民地。第一座城市聚落被命名为维多利亚城。九龙半岛南部（以边界街以南至昂船洲）
+ 于１８６０年依据《北京条约》割让予英国。
 ^
-^{Houston: Sam Houston Statue}, +1 culture
-^Samuel Houston (March 2, 1793 - July 26, 1863) was a 19th century American statesman, politician and soldier. The Virginia-born Houston was a key figure in the history of Texas, including
-periods as President of the Republic of Texas, Senator for Texas after it joined the Union, and finally as governor.
+{休斯敦：山姆·休斯敦雕像}，＋１文化
+^塞缪尔·休斯敦（１７９３年３月２日－１８６３年７月２６日）是１９世纪美国政治家、政治家与军人。这位生于弗吉尼亚的休斯敦是德克萨斯历史中的关键人物，
+曾担任德克萨斯共和国总统、德克萨斯并入联邦后的参议员，并最终出任州长。
 ^
-^{Konigsberg: Konigsberg Castle}, +1 culture, +1 prod, +20 defense
-^After conquest of the area by the Teutonic Knights in 1255, the fortress at Kneiphof in Konigsberg was renamed and a new Ordensburg castle was developed in 1257. The castle was greatly enlarged
- and refortified in several stages during the 16th to 18th centuries. The fortress, later designated a castle, was the residence of the Grandmasters of the Teutonic Order and later residence for Ducal Prussian rulers.
- At 83m long and 18m high, the Muscovite Hall received fame as it was for centuries the largest hall in Germany. Also the Blutgericht, a wine selling tavern, was situated within the castle.
+{柯尼斯堡：柯尼斯堡城堡}，＋１文化，＋１生产力，＋２０防御
+^１２５５年条顿骑士团征服该地区后，柯尼斯堡克奈普霍夫的城堡被重新命名，并于１２５７年发展为新的骑士团城堡。该城堡在１６至１８世纪间
+ 经多阶段大规模扩建与重设防。这座后来被定为城堡的堡垒曾是条顿骑士团大团长的驻地，后来也是普鲁士公爵统治者的居所。
+ 长８３米、高１８米的莫斯科厅名闻遐迩，曾是德国境内数个世纪中最大的厅堂。城堡内还有名为「血庭」的酒馆。
 
 
 #GCON_Phony Wonders_１５
-Phony Wonders
+伪奇观（十五）
 ^
-^{Lahore: Lahore Fort}, +２０ defense
-^The Lahore Fort, locally referred to as Shahi Qila is the citadel of the city of Lahore, in modern day Pakistan. It is located in the northwestern corner of Lahore, adjacent to the Walled City. Some
- of the famous sites within the fort are: Sheesh Mahal, Alamgiri Gate, Naulakha pavilion, and Moti Masjid.
+{拉合尔：拉合尔堡}，＋２０防御
+^拉合尔堡在本地被称为「夏希·奇拉」，是今日巴基斯坦拉合尔城的城堡。它位于拉合尔西北角，毗邻旧城区。堡内
+ 部分著名景点包括：镜宫、阿拉姆吉里门、瑙拉克哈亭与珍珠清真寺。
 ^
-^{Lemberg: Fortress of Lemberg}, doubles city defenses
-^With the Russians defeated in East Prussia, commander Conrad von H枚tzendorf decided to launch an offensive into Galicia before Russian numerical advantage became too great. Nikolai Ivanov,
- the Russian commander of the Southwest Front, was expecting an Austrian offensive near the fortress of Lemberg. He brought up two Russian armies from the south and two more armies would strike from the north.
+{伦贝格：伦贝格要塞}，城市防御翻倍
+^在东普鲁士的俄军被击败后，指挥官康拉德·冯·赫岑多夫决定在俄国兵力优势变得过大之前向加利西亚发起攻势。
+ 俄国西南方面军司令尼古拉·伊万诺夫正预期奥军将在伦贝格要塞附近发起进攻，他从南方调集两支俄军，另有两支将从北面出击。
 ^
-^{Lisbon: Castle of S茫o Jorge}, +１ culture, +１ prod
-^The Castle of S茫o Jorge (English: Castle of Saint George) is the main Castle of Lisbon, the capital city of Portugal, and is located in the highest hill of the historic centre of the city.
+{里斯本：圣若热城堡}，＋１文化，＋１生产力
+^圣若热城堡（英文：Castle of Saint George）是葡萄牙首都里斯本的主要城堡，位于城市历史中心的最高山丘之上。
 ^
-^{Liverpool: Pier Head}, +１ culture, +１ prod, +２０ naval
-^The Pier Head is the historic location of Liverpool's landing stages and a trio of landmarks known as the 'Three Graces': Royal Liver Building, Cunard Building and Port of Liverpool Building.
+{利物浦：皮尔角}，＋１文化，＋１生产力，＋２０海军
+^皮尔角是利物浦登岸阶梯的历史所在地，也是名为「三女神」的三大地标建筑——皇家利物大厦、丘纳德大厦与利物浦港务大厦——的所在地。
 ^
-^{London: Buckingham Palace}, +１ culture, +１ prod, +２０ defense, +２０ naval, +５０% tax, doubles city defenses
-^Buckingham Palace is the official London residence of the British monarch. The Palace is a setting for state occasions and royal entertaining, a base for all officially visiting Heads of State, and a major tourist attraction.
- It has been a rallying point for British people at times of national rejoicing, crisis or grief.
+{伦敦：白金汉宫}，＋１文化，＋１生产力，＋２０防御，＋２０海军，＋５０％税率，城市防御翻倍
+^白金汉宫是英国君主在伦敦的正式官邸。宫殿是国家典礼与皇室款待的场所，是所有正式来访国家元首的驻地，也是主要旅游景点。
+ 在英国人欢庆、危机或悲恸之时，它是人们的集会之地。
 
 
 #GCON_Phony Wonders_１６
-Phony Wonders
+伪奇观（十六）
 ^
-^{Los Angeles: Southern Pacific RR Station}, +１ prod
-^By １９００, the Southern Pacific Company had grown into a major railroad system that incorporated a lot of smaller companies, such as the Texas and New Orleans Railroad and Morgan's
- Louisiana and Texas Railroad, and that extended from New Orleans through Texas to El Paso, across New Mexico and through Tucson, to Los Angeles, throughout most of California including San Francisco and Sacramento.
+{洛杉矶：南太平洋铁路站}，＋１生产力
+^至１９００年，南太平洋公司已成长为一个大型铁路系统，合并了许多较小的公司，如德克萨斯与新奥尔良铁路、摩根的
+ 路易斯安那与德克萨斯铁路，业务范围从新奥尔良经德克萨斯至埃尔帕索，穿越新墨西哥，经图森至洛杉矶，覆盖加州大部分地区，包括旧金山与萨克拉门托。
 ^
-^{Lulea: Port of Lulea}, +１ culture
-^Lule氓 was an important harbour already in medieval times, in the １３-１５th centuries.The Royal charter was granted in １６２１ by King Gustavus Adolphus of Sweden. It was situated where Gammelstad (Old Town) is situated today.
+{吕勒奥：吕勒奥港}，＋１文化
+^吕勒奥在中世纪（１３至１５世纪）已是重要港口。１６２１年瑞典国王古斯塔夫二世·阿道夫授予皇家特许状。它当时位于今日旧城（Gammelstad）的位置。
 ^
-^{Lyon: Tour Metallique de Fourviere}, +１ culture, +１０ defense
-^The Tour metallique de Fourviere ("Metallic tower of Fourviere"), a landmark of Lyon, France, is a steel framework tower which bears a striking resemblance to the Eiffel Tower.
- With a height of ８５.９ metres and weight of ２１０ tons, the "metallic tower" was built between １８９２ and １８９４ by a member of the public known as Mr Gay. Its construction was assisted by the local council
- who wanted to build a secular monument to counterbalance the Catholic cathedral Basilica of Fourviere which is less than a hundred metres away.
+{里昂：富维耶金属塔}，＋１文化，＋１０防御
+^富维耶金属塔（Tour metallique de Fourviere，「富维耶之金属塔」）是法国里昂的标志性建筑，是一座钢框架塔，外形酷似埃菲尔铁塔。
+ 该塔高８５.９米、重２１０吨，于１８９２至１８９４年间由一位名为盖伊先生的市民建造。其建造得到当地议会的协助，
+议会希望建造一座世俗纪念碑，以与不到百米之外的天主教大教堂富维耶圣母院形成平衡。
 ^
-^{Madrid: Museo del Prado}, +１ culture
-^It features one of the world's finest collections of European art, from the １４th century through the early １９th century. Founded as a museum of paintings and sculpture, the Museum also has
- important collections of more than ５,０００ drawings, ２,０００ prints, １,０００ coins and medals, and almost ２,０００ decorative objects and works of art.
+{马德里：普拉多博物馆}，＋１文化
+^这里收藏着世界上最精美的欧洲艺术藏品之一，年代跨越１４世纪初至１９世纪初。博物馆初创时为绘画与雕塑博物馆，如今还拥有
+ ５,０００余幅素描、２,０００幅版画、１,０００枚钱币与勋章、近２,０００件装饰艺术品与工艺品的珍贵馆藏。
 ^
-^{Managua: Port of Managua}, +１ culture, +１ prod
-^Situated on the southwestern shore of Lake Managua, at １２掳９掳N８６掳１６掳W, the city was made the national capital in １８５５; previously the capital had alternated between the cities of
- Le贸n and Granada. Managua is overwhelmingly populated by Spanish-speaking Mestizos. There are also European communities of Catalonians, Germans and French.
+{马那瓜：马那瓜港}，＋１文化，＋１生产力
+^马那瓜位于马那瓜湖西南岸，坐标北纬１２度９分、西经８６度１６分，于１８５５年成为国家首都；此前首都曾于莱昂与格拉纳达两城之间交替。
+ 马那瓜绝大多数居民为讲西班牙语的梅斯蒂索人，还有来自加泰罗尼亚、德国与法国的欧洲社区。
 
 
 #GCON_Phony Wonders_１７
-Phony Wonders
+伪奇观（十七）
 ^
-^{Manila: Port of Manila}, +１ culture, +２ prod, shields on water
-^Manila Harbor was the scene of one of the most heralded naval engagements in US history. It was the first battle of the Spanish-American War.
- Admiral George Dewey engaged and crushed Admiral Patricio Montojo y Pasar贸n's  decrepit outdated, under-armored, and under-armed squadron on １ May １８９８.
+{马尼拉：马尼拉港}，＋１文化，＋２生产力，水域加盾
+^马尼拉港是美国历史上最著名的海战之一的发生地。这是美西战争的第一场战役。
+ １８９８年５月１日，杜威海军上将与帕特里西奥·蒙托霍·帕萨隆海军上将的老旧、装甲薄弱、装备不足的舰队交战并将其彻底击溃。
 ^
-^{Marseille: Port of Marseilles}, +１ culture, +１ prod, +２０ naval
-^The Port of Marseilles is an important commercial and military port in the south of France.
+{马赛：马赛港}，＋１文化，＋１生产力，＋２０海军
+^马赛港是法国南部重要的商业与军事港口。
 ^
-^{Milan: Duomo di Milano}, +１ culture
-^The Duomo di Milano is one of the most famous buildings in Europe. It is a particularly large and elaborate Gothic Cathedral (Duomo) on the main square in the center of the city of Milan, Italy.
-Milan's Duomo is the second largest Roman Catholic cathedral: only the cathedral of Seville is larger. 
+{米兰：米兰主教座堂}，＋１文化
+^米兰主教座堂是欧洲最著名的建筑之一。它是位于意大利米兰市中心的主教座堂广场上的特别宏大而精美的哥特式主教座堂。
+米兰主教座堂是第二大罗马天主教主教座堂，仅次于塞维利亚主教座堂。
 ^
-^{Minneapolis: Washburn-Crosby Milling Co.}, +１ culture, +１ prod
-^In １８７７, the mill entered a partnership with John Crosby to form the Washburn-Crosby Company. A year later, the "A" mill exploded, killing １７ workers and also demolishing several nearby buildings.
- The mill was rebuilt and continued to operate for several decades. In １９２８, Washburn-Crosby President James Ford Bell directed his company to merge with ２６ other mills and assume the name of
-General Mills which it is known as today.
+{明尼阿波利斯：沃什伯恩－克罗斯比面粉公司}，＋１文化，＋１生产力
+^１８７７年，面粉厂与约翰·克罗斯比合伙成立沃什伯恩－克罗斯比公司。次年，「Ａ」号厂发生爆炸，炸死１７名工人并炸毁了附近数座建筑。
+ 面粉厂重建后继续运营数十年。１９２８年，沃什伯恩－克罗斯比总裁詹姆斯·福特·贝尔指示其公司与另外２６家面粉厂合并，并采用
+通用磨坊公司这一沿用至今的名称。
 ^
-^{Monterrey: Palacio de Gobierno}, +１ culture
-^El Palacio de Gobierno (Government Palace), a pink marble Neoclassical construction where the office of the governor is located.
+{蒙特雷：政府宫}，＋１文化
+^政府宫（El Palacio de Gobierno）是一座粉红色大理石新古典主义建筑，是州长办公室所在地。
 
 
 #GCON_Phony Wonders_１８
-Phony Wonders
+伪奇观（十八）
 ^
-^{Montreal: Old Port of Montreal}, +１ prod, +１ culture, $LINK<veteran=GCON_Experience> sea units, doubles city defenses
-^Stretching for over two kilometres along the St-Lawrence River, the Old Port Of Montreal has been the social, economic and cultural soul of 
-Montreal ever since early French fur traders used it as a trading post in １６１１. It was here that the city and the port came to life more than ３５０ years ago.
+{蒙特利尔：蒙特利尔老港}，＋１生产力，＋１文化，$LINK<老兵=GCON_Experience>海上单位，城市防御翻倍
+^沿圣劳伦斯河延伸超过两公里，自１６１１年法国早期毛皮商人将其用作贸易站以来，蒙特利尔老港一直是
+蒙特利尔的社会、经济与文化灵魂所在。正是在这里，城市与港口在３５０多年前应运而生。
 ^
-^{Moscow: Moscow Kremlin}, +１ culture, +１ prod, doubles city defenses
-^The Moscow Kremlin is the best known Kremlin (Russian citadel, for the etymology see Vasmer online). It is a historical fortified complex overlooking the Red Square
-in Moscow, which includes Kremlin Palaces, Kremlin Cathedrals, and the enclosing Kremlin Wall with Kremlin towers.
+{莫斯科：莫斯科克里姆林宫}，＋１文化，＋１生产力，城市防御翻倍
+^莫斯科克里姆林宫是最著名的克里姆林宫（俄语意为城堡）。它是一处俯瞰莫斯科红场的历史防御建筑群，
+包括克里姆林宫宫殿、克里姆林宫教堂以及包围它们的克里姆林宫宫墙与塔楼。
 ^
-^{Mukden: Mukden Palace}, +１ culture, +１ prod, +１０ defense
-^Mukden Palace is the former imperial palace of early Qing Dynasty (１６１６ - １９１０) of China. It was built in １６２５ and the first three Qing emperors lived there from １６２５ to １６４４.
- It is located in the center of Mukden city, Manchuria (Shenyang, China).Early construction began in １６２５ by Nurhaci and by １６３１ additional structures were added by Hong Taiji.
- It was built to resemble the Forbidden city in Beijing along with a hint of Manchu and Tibetan styles. After the Qing Dynasty replaced the Ming Dynasty in １６４４ in Beijing, the
- Mukden palace lost it status as the official residence of the Emperor, and instead became a regional palace.
+{奉天：奉天皇宫}，＋１文化，＋１生产力，＋１０防御
+^奉天皇宫是中国清朝（１６１６－１９１０）早期的原皇宫。它于１６２５年建造，前三位清朝皇帝于１６２２５至１６４４年间居住于此。
+ 它位于满洲奉天城（中国沈阳）中心。早期建造始于１６２５年努尔哈赤时期，至１６３１年皇太极增建了更多建筑。
+ 它在建造时参照北京紫禁城风格，并融入满族与藏式元素。１６４４年清朝取代明朝入主北京后，
+ 奉天皇宫失去了皇帝正式居所的地位，降为地区性宫殿。
 ^
-^{Munchen: Waldwirtschaft Bierg盲rten}, +１ culture, +１ prod
-^Beer gardens in Germany developed in Bavaria in the １９th century, during which top-fermented beer was predominant. According to a decree by King Ludwig I, this had to be brewed during the cold months,
- since the fermentation had to take place at temperatures between four and eight degrees Celsius. In order to provide this beer during the summer, large breweries dug beer cellars in the banks of the river
- Isar, which allowed them to keep the beer cool.
+{慕尼黑：瓦尔德维尔特施卡啤酒花园}，＋１文化，＋１生产力
+^德国啤酒花园于１９世纪在巴伐利亚发展起来，当时以上发酵啤酒为主。根据路德维希一世国王的法令，这种啤酒必须在寒冷季节酿造，
+因为发酵需在４至８摄氏度之间进行。为能在夏季提供此类啤酒，大型酒厂在伊萨尔河岸挖掘啤酒窖，
+以保持啤酒冰凉。
 
 
 #GCON_Phony Wonders_２０
-Phony Wonders
+伪奇观（二十）
 ^
-^{Nantes: Port of Nantes}, +１ prod, +２０ naval
-^During the １８th century, prior to abolition of slavery, Nantes was the slave trade capital of France. This kind of trade led Nantes to become the first port in France and a wealthy city.
+{南特：南特港}，＋１生产力，＋２０海军
+^１８世纪奴隶制废除之前，南特是法国的奴隶贸易之都。这种贸易使南特成为法国第一大港与一座富裕的城市。
 ^
-^{Newcastle: Armstrong-Whitworh & Co.}, +１ culture, +１ prod, Increases shields in water
-^This manufacturing company was a major shipbuilder in the AoI era with the building of warships for the Royal Navy, Imperial Russian Navy, Imperial Japanese Navy, and the United States Navy between １８８５ and １９１８.
+{纽卡斯尔：阿姆斯特朗－惠特沃斯公司}，＋１文化，＋１生产力，水域增盾
+^在帝国时代（AoI）期间，这家制造公司是主要的造船商，建造了皇家海军、俄国帝国海军、日本帝国海军与美国海军的军舰，建造时间从１８８５年延续至１９１８年。
 ^
-^{New Orleans: Port of New Orleans}, +１ culture, +１ prod, +２０ naval
-^The Port of New Orleans is a port located in New Orleans, Louisiana. It is the ５th largest port in the United States based on volume of cargo handled, second-largest in the state after the Port of South Louisiana,
- and １２th largest in the U.S. based on value of cargo. It also has the longest wharf in the world, which is ２.１ miles (３.４聽km) long and can accommodate １５ vessels at one time.
+{新奥尔良：新奥尔良港}，＋１文化，＋１生产力，＋２０海军
+^新奥尔良港是位于路易斯安那州新奥尔良的港口。按货物吞吐量计，它是美国第５大港，仅次于南路易斯安那港在该州排第二，
+ 按货物价值计为美国第１２大。港口还拥有世界上最长的码头——长２.１英里（３.４公里），可同时停靠１５艘船只。
 ^
-^{New York City: Ellis Island}, +２ culture, +１ prod
-^Ellis Island, at the mouth of the Hudson River in New York Harbor, was at one time the main immigration port for immigrants entering the United States in the late １９th and early ２０th centuries.
- Ellis Island is within the boundaries of Jersey City, New Jersey, but is within both the states of New Jersey and New York. It is wholly in the possession of the Federal government as a part of Statue of Liberty National
-Monument, and is under the jurisdiction of the US National Park Service.
+{纽约市：埃利斯岛}，＋２文化，＋１生产力
+^埃利斯岛位于纽约港哈德逊河口，曾是１９世纪末与２０世纪初移民入境美国的主要入境口岸。
+ 埃利斯岛行政上属新泽西州泽西市，但同时位于新泽西州与纽约州境内。它完全归属联邦政府，作为自由女神像国家纪念区的一部分，
+由美国国家公园管理局管辖。
 ^
-^{Novgorod: Cathedral of St. Sophia}, +１ culture
-^The Cathedral of St.聽Sophia (the Holy Wisdom of God) in the Kremlin of the city of Velikiy Novgorod was constructed from １０４５ to １０５２ and is the oldest church building in Russia.
+{诺夫哥罗德：圣索菲亚主教座堂}，＋１文化
+^位于大诺夫哥罗德克里姆林宫内的圣索菲亚主教座堂（上帝圣智）建于１０４５至１０５２年间，是俄罗斯最古老的教堂建筑。
 
 
 #GCON_Phony Wonders_２１
-Phony Wonders
+伪奇观（二十一）
 ^
-^{Novonikolayevsk: Trans-Siberian Railway Station}, +１ prod
+{新尼古拉耶夫斯克：西伯利亚大铁路车站}，＋１生产力
 ^
-^{Odessa: Port of Odessa}, +１ culture, +１ prod, +２０ naval
-^At the beginning of the ２０th century ships had to drop anchor in the bay and their passengers and cargo were ferried by boat to the coast. On June １３th, １９０５ the Odessa authorities shot several workers from
- metalworking and machine-construction factories who had been on strike since the beginning of May. The next day, there was a mutiny of the battleship Potemkin. That night the ship entered the harbor bearing
- the Soviet red flag. On June １５th, １９０５ the strikers enthusiastically greeted the ship, jamming the port, to view the battleship and rally behind the mutinous soldiers. The port workers provided the ship  with more supplies.
- The mutinous workers of that port wanted assistance in the capture of the city. But the crew was hesitant, and only fired two shots from a gun aimed at the seat of the local Governmental Council, which missed their target.
+{敖德萨：敖德萨港}，＋１文化，＋１生产力，＋２０海军
+^２０世纪初，船只必须在海湾下锚，乘客与货物由驳船运至海岸。１９０５年６月１３日，敖德萨当局枪杀了
+ 自５月初开始罢工的几名金属加工与机械制造工厂工人。次日，战列舰波将金号发生兵变。当夜，该舰悬挂苏维埃红旗驶入港口。
+ １９０５年６月１５日，罢工工人热情欢迎该舰，将港口围得水泄不通，参观战列舰并声援起义士兵。港口工人为该舰提供了更多补给。
+ 该港的起义工人希望得到协助以夺取城市，但船员犹豫不决，仅向当地政府委员会所在地发射两发炮弹，未能命中目标。
 ^
-^{Olekminsk: Fortress of Olekminsk}, doubles city defenses
+{奥列克明斯克：奥列克明斯克要塞}，城市防御翻倍
 ^
-^{Oslo: Akershus Fortress}, +１ culture, doubles city defenses +２０ naval
-^Akershus Fortress (Akershus Festning) is the old castle built to protect Oslo, the capital of Norway. The first work on the fortress started around the late １２９０s, by King H氓kon V, replacing T酶nsberg as one
- of the two most important Norwegian castles of the period (the other being B氓hus).
+{奥斯陆：阿克什胡斯要塞}，＋１文化，城市防御翻倍，＋２０海军
+^阿克什胡斯要塞（Akershus Festning）是保护挪威首都奥斯陆的古老城堡。城堡的早期工程始于约１２９０年代末，由哈康五世国王主持，取代滕斯贝格成为
+ 当时挪威两座最重要的城堡之一（另一座为博胡斯）。
 ^
-^{Ottawa: Canadian Confederation}, +１ culture, +１ prod, reduces corruption (wonder), doubles city defenses
-^Canadian Confederation, or the Confederation of Canada, was the process by which the federal dominion of Canada was formed beginning １ July １８６７ among the provinces, colonies, and territories of British North America.
+{渥太华：加拿大联邦}，＋１文化，＋１生产力，减少腐败（奇观），城市防御翻倍
+^加拿大联邦，或加拿大联合，是指始于１８６７年７月１日由英属北美的若干省、殖民地与地区组成加拿大联邦自治领的过程。
 
 
-#GCON_Phony Wonders_22
-Phony Wonders
+#GCON_Phony Wonders_２２
+伪奇观（二十二）
 ^
-^{Palermo: Cathedral of Palermo}, +1 culture
-^The Cathedral of Palermo is an architectural complex in Palermo (Sicily, Italy). It is characterized by the presence of different styles, due to a long history of additions, alterations and restorations, the last of which occurred in the 18th century.
+{巴勒莫：巴勒莫主教座堂}，＋１文化
+^巴勒莫主教座堂是位于意大利西西里岛巴勒莫的建筑群。由于长期不断的增建、改建与修缮（最近一次发生在１８世纪），它呈现出不同风格的融合。
 ^
-^{Panama: Isthmus of Panama}, +1 culture, +2 prod, +50% tax
-^This strategic location in Central America was found to be the most advantageous spot to build the epic Panama Canal. Nicaragua was also considered but its volcanic activity
-(among other political wranglings) was found to be detrimental.
+{巴拿马：巴拿马地峡}，＋１文化，＋２生产力，＋５０％税率
+^中美洲的此战略位置被证实是建造史诗般的巴拿马运河的最优地点。尼加拉瓜也曾被考虑，但其火山活动
+（以及其他政治纠纷）被证明具有不利影响。
 ^
-^{Perth: Port of Perth}. +1 prod, generates a $LINK<raw materials=PRTO_Raw_Materials>' unit every 26 turns, +10 naval
-^The name Perth was chosen in 1829 by James Stirling, who would have been unable to understand the indigenous Nyungar or Noongar people's name for the area, Boorloo.
- Stirling, a Scot, implemented the wish of Sir George Murray, Secretary of State for War and the Colonies, that the Swan River Colony settlement be named after Perthshire, which was his birthplace as well as his
- parliamentary seat in the British House of Commons.
+{珀斯：珀斯港}，＋１生产力，每２６回合生成一个$LINK<原材料=PRTO_Raw_Materials>单位，＋１０海军
+^珀斯之名于１８２９年由詹姆斯·斯特林选定，他不可能了解当地原住民尼扬加尔或努恩加尔人对该地区的称呼布卢（Boorloo）。
+ 斯特林是苏格兰人，他实现了战争与殖民地国务大臣乔治·默里爵士的愿望：以珀斯郡命名天鹅河殖民地定居点，因为珀斯郡是默里爵士的出生地，
+ 也是他在英国下议院的选区。
 ^
-^{Philadelphia: The Liberty Bell}, +2 culture
-^The Liberty Bell, located in Philadelphia, Pennsylvania, is an American bell of great historic significance. The Liberty Bell is perhaps one of the most prominent symbols associated with early American history
- and the battle for American independence and freedom. Its most famous ringing, on July 8, 1776, summoned citizens for the reading of the Declaration of Independence by the Second Continental Congress. Previously, it
-had been rung to announce the opening of the First Continental Congress, in 1774, and the Battle of Lexington and Concord, in 1775.
+{费城：自由钟}，＋２文化
+^自由钟位于宾夕法尼亚州费城，是具有重大历史意义的美国钟。自由钟或许是与早期美国历史及为美国独立与自由而战联系最紧密的象征之一。
+ 它最著名的一次鸣响发生在１７７６年７月８日，召集公民前来听取第二届大陆会议宣读《独立宣言》。此前，
+它曾在１７７４年宣布第一届大陆会议开幕、在１７７５年通报列克星敦与康科德战役。
 
 
-#GCON_Phony Wonders_23
-Phony Wonders
+#GCON_Phony Wonders_２３
+伪奇观（二十三）
 ^
-^{Phoenix: Arizona Territorial Govt HQ}, +1 culture, reduces corruption (imp)
-^The Arizona Territory was an organized territory of the United States that existed between 1863 and 1912, as well as a territory of the Confederate States of America that existed from 1861 to 1862.
- The two territories were overlapping but not identical in boundary. As such, they played a significant role in the western campaign of the American Civil War.
+{菲尼克斯：亚利桑那领地政府总部}，＋１文化，减少腐败（帝国）
+^亚利桑那领地是美国于１８６３至１９１２年间存在的一个有组织的领地，也是美利坚联盟国于１８６１至１８６２年间存在的一个领地。
+ 两个领地有所重叠但边界不完全相同。因此，它们在美国内战的西线战事中扮演了重要角色。
 ^
-^{Port Arthur: Naval Base at Port Arthur}, +1 culture, +4 prod, $LINK<veteran=GCON_Experience> sea units, +20 naval
-^Surrounded by ocean on three sides, this strategic seaport was called Port Arthur during the Russian Occupation and Ryojun during the Japanese one.
-In 1897, Russia coerced a lease of the area from China and gained railroad right-of-way to join the Liaodong Peninsula
-to the Chinese Eastern Railway with a line running from Port Arthur and nearby Dalny (Dalian} to the Chinese city of
-Harbin, and systematically began to fortify the town and harbor at Port Arthur. Ten years later Port Arthur again
-played a central role in war in the Far East. It is fair to say that at its heart, the Russo-Japanese War (1904-1905)
-was an extended battle for the possession of Port Arthur and its harbor.
+{旅顺：旅顺海军基地}，＋１文化，＋４生产力，$LINK<老兵=GCON_Experience>海上单位，＋２０海军
+^这一战略海港三面环海，在俄国占领时期被称为旅顺，在日本占领时期被称为辽顺。
+１８９７年，俄国胁迫中国租借该地，并获得铁路通行权，将辽东半岛与
+中国东省铁路相连接，线路从旅顺及附近的大连（达里尼）通往中国城市哈尔滨，
+并开始有系统地加强旅顺城镇与港口的防御。十年后，旅顺再次在远东战争中扮演核心角色。
+可以说日俄战争（１９０４－１９０５）
+的核心是一场为争夺旅顺及其港口而进行的持久战。
 ^
-^{Porto: Port Wine Exchange}, +1 culture, +1 prod
-^Port wine (also known as Vinho do Porto, Porto, or Porto wine) is a sweet, fortified wine from the Douro Valley in the northern part of Portugal; it takes its name from the city of
-Oporto, the centre of port export and trading. Port has been produced in Portugal since the mid 15th Century.
+{波尔图：波特酒交易所}，＋１文化，＋１生产力
+^波特酒（又称 Vinho do Porto、Porto 或 Porto wine）是葡萄牙北部杜罗河谷出产的甜型强化葡萄酒，其名源自葡萄牙城市
+波尔图——波特酒出口与贸易的中心。波特酒自１５世纪中叶起便在葡萄牙酿造。
 ^
-^{Prague: Prague Castle}, +1 culture, +1 prod
-^The Prague Castle is the castle in Prague where the Czech kings, Holy Roman Emperors and presidents of the Czech Republic (and Czechoslovakia) have had their offices. The crown jewels of the Bohemian Kingdom
- are kept here. Prague Castle is one of the biggest castles in the world (according to Guinness Book of Records the biggest ancient castle) at about 570 meters in length and an average of about 130 meters wide.
+{布拉格：布拉格城堡}，＋１文化，＋１生产力
+^布拉格城堡是捷克国王、神圣罗马帝国皇帝以及捷克共和国（与捷克斯洛伐克）总统办公的城堡。波希米亚王国的皇冠珠宝
+ 保存在此。布拉格城堡是世界上最大的城堡之一（据《吉尼斯世界纪录》，它是最大的古代城堡），长约５７０米，平均宽约１３０米。
 
 
 #GCON_Phony Wonders_２４
-Phony Wonders
+伪奇观（二十四）
 ^
-^{Pristina: League of Prizren}, +１ culture, +１０ defense
-^The League of Prizren was created on June １０, １８７８ in a mosque in Prizren, Kosovo by ３００ Albanian nationalist leaders, mostly from Kosovo, Albania, Western part of former Yugoslav Republic of Macedonia,
- and Muslim leaders from Bosnia-Hercegovina and the Sandzak, in order to achieve an autonomous Albanian state. The League was the first major attempt to create a unified Albanian region since the Middle Ages when
-Albanian forces under Gjergj Kastrioti, Skanderbeg, had failed.
+{普里什蒂纳：普里兹伦同盟}，＋１文化，＋１０防御
+^普里兹伦同盟于１８７８年６月１０日在科索沃普里兹伦的一座清真寺中成立，由３００名阿尔巴尼亚民族主义领导人组成，主要来自科索沃、阿尔巴尼亚、前南斯拉夫马其顿共和国西部，
+ 以及波斯尼亚－黑塞哥维那与桑贾克的穆斯林领袖，旨在建立一个自治的阿尔巴尼亚国家。同盟是自中世纪阿尔巴尼亚
+在斯坎德培（乔治·卡斯特里奥蒂）领导下失败以来，统一阿尔巴尼亚地区的首次重大尝试。
 ^
-^{Pusan: Pusan Harbour}, +１ prod
-^From the beginning of the fifteenth century, the Korean government designated Busan as a trading port with the Japanese and allowed their settlement. The Japanese settlement,
- though relocated into Choryang later, continued to exist until Korea was exposed to modern diplomacy in １８７６. In １８７６, Busan became the first international port in Korea.
+{釜山：釜山港}，＋１生产力
+^自１５世纪初起，韩国政府指定釜山为与日本的通商口岸并允许日本人居留。日本人居留地
+ 后来虽迁至草梁，但一直存在至１８７６年韩国接触现代外交为止。１８７６年，釜山成为韩国第一个国际通商口岸。
 ^
-^{Quebec: Citadel of Queb茅c}, +１ culture, +２０ naval, reduces corruption (city), $LINK<veteran=GCON_Experience> sea units, doubles city defenses
-^The Citadelle - the French name is used both in English and French - is a military installation and official residence located atop Cap Diamant, adjoining the Plains of Abraham in Quebec City, Quebec, Canada.
- This citadel is part of the fortifications of Quebec City, the only city with extant city walls in North America.
+{魁北克：魁北克城堡}，＋１文化，＋２０海军，减少腐败（城市），$LINK<老兵=GCON_Experience>海上单位，城市防御翻倍
+^魁北克城堡（法语名 Citadelle 在英语与法语中通用）是一座军事设施与官方官邸，位于魁北克市钻石角顶端，毗邻亚伯拉罕平原。
+ 此城堡是魁北克城防御工事的一部分，魁北克城是北美唯一拥有现存城墙的城市。
 ^
-^{Rawalpindi: Rawalpindi Fortress}, +１ culture, +１ prod, doubles city defense
-^Following the British conquest of the Sikhs and their occupation of Rawalpindi in １８４９, the city became a permanent garrison of the British army in １８５１. In the １８８０s a railway line to Rawalpindi was laid,
- and train service was inaugurated on January １, １８８６. The need for having a railway link arose after Lord Dalhousie made Rawalpindi the headquarters of the Northern Command and 
-Rawalpindi became the largest British military garrison in British India.
+{拉瓦尔品第：拉瓦尔品第要塞}，＋１文化，＋１生产力，城市防御翻倍
+^英国人征服锡克人并于１８４９年占领拉瓦尔品第后，该城于１８５１年成为英军的永久驻防地。１８８０年代铺设了一条通往拉瓦尔品第的铁路，
+ 并于１８８６年１月１日开通列车服务。修建铁路的必要性出现于达尔豪斯侯爵将拉瓦尔品第定为北方司令部驻地之后，
+拉瓦尔品第此后成为英属印度最大的英军驻防地。
 
 
-#GCON_Phony Wonders_25
-Phony Wonders
+#GCON_Phony Wonders_２５
+伪奇观（二十五）
 ^
-^{Roma: Vatican City}, +2 culture, +1 prod, doubles city defenses
-^The name Vatican is ancient and predates Christianity, coming from the Latin Mons Vaticanus, Vatican Hill. It is part of the Mons Vaticanus, and of the adjacent former Vatican Fields where St. Peter's Basilica,
- the Apostolic Palace, the Sistine Chapel, and museums were built, along with various other buildings.
+{罗马：梵蒂冈城}，＋２文化，＋１生产力，城市防御翻倍
+^梵蒂冈之名古老，早于基督教，来自拉丁语 Mons Vaticanus（梵蒂冈山）。它属于梵蒂冈山的一部分，还包括相邻的原梵蒂冈田野，圣彼得大教堂、
+ 使徒宫、西斯廷礼拜堂与博物馆就建造于此，并附有各类其他建筑。
 ^
-^{Rostov: Rostov Kremlin}, +1 culture
-^The Rostove Kremlin is flanked by two great monasteries, both facing the Lake Nero. To the right from the Kremlin stands the Abraham monastery, founded in the 11th century and one of the oldest in Russia.
+{罗斯托夫：罗斯托夫克里姆林宫}，＋１文化
+^罗斯托夫克里姆林宫两侧是两座宏伟的修道院，皆面向涅罗湖。克里姆林宫右侧的为亚伯拉罕修道院，创立于１１世纪，是俄罗斯最古老的修道院之一。
 ^
-^{Salt Lake City: City-County Building}, +1 culture, reduces corruption (imp)
-^The Salt Lake City and County Building, usually called the "City-County Building", is the seat of government for Salt Lake City, Utah. The historic landmark 
-formerly housed offices for Salt Lake County government as well, hence the name.
+{盐湖城：市政县政大楼}，＋１文化，减少腐败（帝国）
+^盐湖城市政县政大楼（通常称为「市政县政大楼」）是犹他州盐湖城的政府所在地。这座历史性地标
+此前也曾用作盐湖县政府的办公场所，由此得名。
 ^
-^{San Diego: Port of San Diego}, +1 prod, +20 naval
-^With the end of the Mexican-American War and the gold rush of 1848, San Diego was designated the seat of the newly-established San Diego County and was incorporated as a city in 1850.
- In the years before World War I, the anti-capitalist labor union IWW had a major impact on labor struggles in San Diego. Significant U.S. Naval presence began in 1907 with the establishment of the Navy Coaling Station, 
- which gave further impetus to the development of the town.
+{圣迭戈：圣迭戈港}，＋１生产力，＋２０海军
+^随着美墨战争结束与１８４８年淘金热，圣迭戈被指定为新成立的圣迭戈县的所在地，并于１８５０年设市。
+ 第一次世界大战前夕，反资本主义的工会组织世界产业工人在圣迭戈的劳工斗争中产生了重大影响。美国的海军存在始于１９０７年海军加煤站设立，
+ 进一步推动了该镇的发展。
 ^
-^{San Francisco: Port of San Francisco}, +1 prod, +1 culture, +20 naval
-^The Port of San Francisco lies on the western edge of the San Francisco Bay at the Golden Gate. It has been called one of the three great natural harbors in the world, but it took two long centuries
- for navigators from Spain and England to find the anchorage originally called Yerba Buena. A port, as was said in its early days, in which all the fleets of the world could find anchorage.
+{旧金山：旧金山港}，＋１生产力，＋１文化，＋２０海军
+^旧金山港位于旧金山湾西缘的金门海峡处。它被称为世界三大天然良港之一，但西班牙与英国的航海家花了两个漫长的世纪
+ 才找到原本被称为耶尔巴布埃纳的锚地。正如其在早期所言，这是世界上所有船队皆可停泊的港口。
 
-#GCON_Phony Wonders_26
-Phony Wonders
+#GCON_Phony Wonders_２６
+伪奇观（二十六）
 ^
-^{Santander: Port of Santander}, +1 prod, +20 naval
-^The Port of Santander is an important military and commercial port located in northern Spain on the Atlantic.
+{桑坦德：桑坦德港}，＋１生产力，＋２０海军
+^桑坦德港是西班牙北部大西洋沿岸重要的军事与商业港口。
 ^
-^{Saratov: Saratov Railway Station}, +1 prod
-^The Legend of Saratov: Gelonus, a legendary Scythian city and the northernmost Greek colony, may be conjectured to have been situated in the locality of present-day Saratov. Gelonus is
-mentioned in Book 6 of the Histories of Herodotus, according to whom in 512 B.C. the city was burnt down by the Emperor Darius I of Persia.
+{萨拉托夫：萨拉托夫火车站}，＋１生产力
+^萨拉托夫传说：传说中斯基泰人的城市、最北端的希腊殖民地盖洛努斯，可能位于今日萨拉托夫附近。据希罗多德《历史》第６卷记载，
+公元前５１２年该城被波斯王大流士一世焚毁。
 ^
-^{Scapa: Royal Naval Base at Scapa}, +1 culture, +2 prod, +30 naval
-^Scapa Flow is a body of water in the Orkney Islands, Scotland. Surrounded by the islands of Mainland, Graemsay, Burray, South Ronaldsay and Hoy, it is best known
-as the site of the United Kingdom's chief naval base during the First and Second World Wars.
+{斯卡帕：斯卡帕皇家海军基地}，＋１文化，＋２生产力，＋３０海军
+^斯卡帕湾是苏格兰奥克尼群岛中的一片水域。它被梅恩兰岛、格雷姆赛岛、伯雷岛、南罗纳德赛岛与霍伊岛环绕，最为人所知的是
+它作为第一次与第二次世界大战期间英国主要海军基地的地位。
 ^
-^{Seattle: Yesler Sawmill}, +1 prod, +1 culture, $LINK<veteran=GCON_Experience> sea units
-^The first such boom, covering the early years of the city, was fueled by the lumber industry. It was during this period that the road now known as Yesler Way was nicknamed "Skid Road"
- after the timber skidding down the street to Henry Yesler's sawmill. The term later entered the wider American vocabulary as Skid Row.
+{西雅图：耶斯勒锯木厂}，＋１生产力，＋１文化，$LINK<老兵=GCON_Experience>海上单位
+^城市的第一个繁荣期出现在早期，由伐木业推动。就在这一时期，如今的耶斯勒路因木材顺街滑下至亨利·耶斯勒的锯木厂而得绰号「滑道」（Skid Road）。
+ 这一术语后来作为 Skid Row（贫民区）进入更广泛的美国词汇。
 ^
-^{Shanghai: Port of Shanghai}, +1 culture, +1 prod, +15 naval
-^Treaty ports were port cities in China, Japan and Korea opened to foreign trade by the Unequal Treaties, i.e. imposed by western naval powers and Japan on militarily helpless Asian states.
+{上海：上海港}，＋１文化，＋１生产力，＋１５海军
+^条约口岸是清末中国、日本与朝鲜依据不平等条约（即由西方海军强国与日本强加于军事上无力抵抗的亚洲国家）向外国贸易开放的口岸城市。
 
 
-#GCON_Phony Wonders_27
-Phony Wonders
+#GCON_Phony Wonders_２７
+伪奇观（二十七）
 ^
-^{Smolensk: Fortress of Smolensk}, +1 culture, doubles city defenses
-^In August 1812 two of the largest armies ever assembled clashed in Smolensk. During the hard-fought battle, described by Leo Tolstoy in War and Peace, Napoleon entered the city.
- Total losses were estimated at 30,000 men. Apart from other military monuments, downtown Smolensk features the Eagles monument, unveiled in 1912 to mark the centenary of Napoleon's Russian campaign.
+{斯摩棱斯克：斯摩棱斯克要塞}，＋１文化，城市防御翻倍
+^１８１２年８月，两支前所未有的大军在斯摩棱斯克交锋。在这场被列夫·托尔斯泰在《战争与和平》中描述的激战中，拿破仑进入该城。
+ 总伤亡估计达３０,０００人。除其他军事纪念物外，斯摩棱斯克市中心还有雄鹰纪念碑，于１９１２年为纪念拿破仑俄国战役百年而揭幕。
 ^
-^{St. Louis: Anheuser-Busch Co.}, +1 culture, doubles happiness of $LINK<Sports Stadium=BLDG_Stadium>
-^The world headquarters for Anheuser-Busch is in St. Louis, Missouri. The brewery there, the largest of the Anheuser-Busch breweries, was opened in 1852 and includes three buildings that are
- on the register of National Historic Landmarks. At the headquarters, near downtown Saint Louis, tours of the brewery are available to the public. The tour takes visitors through the complex,
- and those of the legal age can enjoy two free glasses of beer at the end of the tour.
+{圣路易斯：安海斯－布希公司}，＋１文化，使$LINK<体育场=BLDG_Stadium>快乐度翻倍
+^安海斯－布希公司的全球总部位于密苏里州圣路易斯。该啤酒厂是安海斯－布希旗下最大的啤酒厂，于１８５２年开业，其中三座建筑
+ 被列入国家历史地标名录。在总部附近的圣路易斯市中心，公众可参观啤酒厂。参观路线带领游客穿越整个厂区，
+达到法定年龄的游客可在参观结束时享用两杯免费啤酒。
 ^
-^{St. Petersburg: Winter Palace of St. Petersburg}, +1 culture, +1 prod, doubles city defenses, +20 naval
-^Located between the Palace Embankment and the Palace Square, the Winter Palace in St. Petersburg, Russia was built between 1754 and 1762 as the winter residence of the Russian tsars.
- Designed by Bartolomeo Rastrelli, the Baroque-style, green-and-white palace has 1,786 doors and 1,945 windows. Catherine the Great was its first royal occupant.
+{圣彼得堡：圣彼得堡冬宫}，＋１文化，＋１生产力，城市防御翻倍，＋２０海军
+^冬宫位于宫殿滨河路与宫殿广场之间，俄罗斯圣彼得堡的冬宫建于１７５４至１７６２年间，是俄国沙皇的冬宫官邸。
+ 由巴尔托洛梅奥·拉斯特雷利设计，这座巴洛克式的绿白相间宫殿共有１,７８６扇门、１,９４５扇窗。叶卡捷琳娜大帝是它的第一位皇室主人。
 ^
-^{Stettin: Kaiserliche Marine Base}, +1 culture, +6 prod, +30 naval, doubles city defenses
-^The Kaiserliche Marine or Imperial Navy was the German Navy created by the formation of the German Empire. It existed between 1871 and 1919, growing out of the Prussian Navy
- and Norddeutsche Bundesmarine. Kaiser Wilhelm II greatly expanded the Navy, causing a naval arms race between Germany and the British Empire. Though undefeated, the navy was largely destroyed at Scapa Flow
- in 1919 by its own officers after the loss of the land war on the Western Front of World War I.
+{什切青：皇家海军基地}，＋１文化，＋６生产力，＋３０海军，城市防御翻倍
+^皇家海军（Kaiserliche Marine）是随德意志帝国成立而创建的德国海军。它存在于１８７１至１９１９年间，由普鲁士海军
+ 与北德意志邦联海军发展而来。德皇威廉二世大规模扩张海军，引发了德国与英帝国之间的海军军备竞赛。尽管未被击败，海军在第一次世界大战西线陆战失利后，
+ 于１９１９年被其自身军官在斯卡帕湾自行凿沉而基本覆灭。
 
 
 #GCON_Phony Wonders_２８
-Phony Wonders
+伪奇观（二十八）
 ^
-^{Strassburg: Cathedral of Our Lady}, +１ culture, +１ prod
-^The Cath茅drale Notre-Dame (German: Stra脽burger M眉nster, English: Our Lady's Cathedral) is a Roman-Catholic cathedral in Strasbourg, France. It is an example of gothic
-architecture. Erwin von Steinbach is credited for major contributions from １２７７ to his death in １３１８.
+{斯特拉斯堡：圣母主教座堂}，＋１文化，＋１生产力
+^圣母主教座堂（德语原文 Strassburger Muenster，英语：Our Lady's Cathedral）是位于法国斯特拉斯堡的罗马天主教主教座堂。它是哥特式
+建筑的典范。据记载，埃尔温·冯·施泰因巴赫从１２７７年直至１３１８年去世期间作出了重大贡献。
 ^
-^{Stuart: Alice Springs Telegraph Station}, +１ prod, generates a $LINK<raw materials=PRTO_Raw_Materials> unit every ２６ turns
-^Originally named Stuart, the town was established almost as a frontier settlement for north-south travel by camel trains through the desert of the outback. A telegraph station was placed near a
- permanent waterhole called Alice Springs (see photograph) after the wife of Sir Charles Todd, Postmaster General of South Australia, after whom the Todd River (which is usually dry) was named.
+{斯图尔特：爱丽丝泉电报站}，＋１生产力，每２６回合生成一个$LINK<原材料=PRTO_Raw_Materials>单位
+^原名斯图尔特的小镇建立之初几乎是为了让骆驼队穿越内陆沙漠南北通行而设的前哨定居点。在一处常年有水的泉眼旁设置了电报站，泉眼名为爱丽丝泉（见照片），
+取名自南澳大利亚邮政总局局长查尔斯·托德爵士的妻子，以其命名的托德河（通常干涸）也同样得名。
 ^
-^{Surgut: Surgut Rail Terminal}, +１ culture
-^Surgut is one of the oldest Siberian cities. It was founded in １５９４ byorder of Tsar Feodor I. The name of the city, according to one tradition, originates from the Khanty words "sur" (fish) and "gut" (hole, pit).
+{苏尔古特：苏尔古特铁路终点站}，＋１文化
+^苏尔古特是西伯利亚最古老的城市之一。它于１５９４年由沙皇费奥多尔一世下令建立。据一种传统说法，该城之名源自汉特语词「苏尔」（鱼）与「古特」（洞、坑）。
 ^
-^{Sydney: Port Jackson}, +１ culture, +１ prod, $LINK<veteran=GCON_Experience> sea units, +２０ naval, generates a $LINK<raw materials=PRTO_Raw_Materials> unit every ２６ turns
-^Port Jackson, containing Sydney Harbour, is the natural harbour of Sydney, Australia. It is known for its beauty, and in particular, as the location of the Sydney Opera House and Sydney Harbour Bridge.
+{悉尼：杰克逊港}，＋１文化，＋１生产力，$LINK<老兵=GCON_Experience>海上单位，＋２０海军，每２６回合生成一个$LINK<原材料=PRTO_Raw_Materials>单位
+^杰克逊港（含悉尼港）是澳大利亚悉尼的天然港。它以风景秀丽著称，特别是作为悉尼歌剧院与悉尼海港大桥的所在地。
 
 
-#GCON_Phony Wonders_29
-Phony Wonders
+#GCON_Phony Wonders_２９
+伪奇观（二十九）
 ^
-^{Tampa: Ybor City Tobacco Factories}, +1 culture
-^The district is named for cigar factory owner Vincente M. Ybor, as it was built to house his factories and their workers. His factory was moved to the location of present-day Ybor City 
-in 1886, when it moved there from Key West.
+{坦帕：伊博城烟草工厂}，＋１文化
+^该区以雪茄工厂主文森特·M·伊博的名字命名，因为它是为其工厂与工人所建。
+ 他的工厂于１８８６年从基韦斯特迁至今日的伊博城所在地。
 ^
-^{Taranto: Port of Taranto}, +1 prod, +20 naval
-^The Port of Taranto is an important military and commercial installation in southern Italy.
+{塔兰托：塔兰托港}，＋１生产力，＋２０海军
+^塔兰托港是意大利南部重要的军事与商业设施。
 ^
-^{Tbilisi: Narikala Fortress}, doubles city defense
-^Narikala is an ancient fortress overlooking Tbilisi, and the Kura river. The fortress consists of two walled sections on a steep hill between the sulphur baths and the botanical gardens of Tbilisi. On the lower court
- there is a recently restored St Nicholas. The fortress was established in the 4th century. It was considerably expanded in the 7th century and later, by king David the Builder (1089-1125). The Mongols
- renamed it "Narin Qala" (i.e., "Little Fortress"). Most of extant fortifications date from the 16th and 17th centuries. In 1827, parts of the fortress were damaged by an earthquake and demolished.
+{第比利斯：纳里卡拉要塞}，城市防御翻倍
+^纳里卡拉是一座古老的堡垒，俯瞰第比利斯与库拉河。堡垒由陡峭山丘上两段有围墙的区域组成，介于第比利斯的硫磺浴场与植物园之间。在下层庭院中
+ 有一座近期修复的圣尼古拉教堂。堡垒建于４世纪。７世纪以及后来由建造者大卫（１０８９－１１２５）大幅扩建。蒙古人
+ 将其改名为「Narin Qala」（即「小堡垒」）。现存防御工事大多建于１６与１７世纪。１８２７年，堡垒的部分建筑因地震受损并被拆除。
 
 
-#GCON_Phony Wonders_30
-Phony Wonders
+#GCON_Phony Wonders_３０
+伪奇观（三十）
 ^
-^{Thessaloniki: White Tower of Thessaloniki}, +1 culture
-^The present tower dates from the reign of the Ottoman Sultan Suleiman the Magnificent (1520-66). There was an older tower on the same site, probably built by French knights during
- the period of the Latin Empire in Constantinople.
+{塞萨洛尼基：塞萨洛尼基白塔}，＋１文化
+^现存塔楼建于奥斯曼苏丹苏莱曼大帝在位期间（１５２０－１５６６）。同一地点曾有一座更早的塔楼，可能由君士坦丁堡拉丁帝国时期的法国骑士所建，
+ 即拉丁帝国统治君士坦丁堡时期。
 ^
-^{Thunder Bay: Thunder Bay-Winnipeg Railway}, +1 culture, doubles city defenses
-^The railway was originally built between eastern Canada and British Columbia between 1881 and 1885 (connecting with Ottawa Valley and Georgian Bay area lines built earlier),
- fulfilling a promise extended to British Columbia when it entered Confederation in 1871.
+{桑德贝：桑德贝－温尼伯铁路}，＋１文化，城市防御翻倍
+^该铁路最初建于１８８１至１８８５年间，连接加拿大东部与不列颠哥伦比亚省（与较早建成的渥太华河谷与乔治亚湾地区线路相连），
+兑现了于１８７１年不列颠哥伦比亚省加入联邦时向其作出的承诺。
 ^
-^{Toronto: McMaster Hall}, +1 culture, +1 prod, reduces corruption (city), doubles city defenses
-^Also known as the Royal Conservatory of Music (RCM) is a music school in Toronto, Ontario, Canada that is noted throughout the country.
- It was founded by Edward Fisher, in 1886 as the Toronto Conservatory of Music. In 1947, King George VI awarded the conservatory its Royal charter.
+{多伦多：麦克马斯特音乐厅}，＋１文化，＋１生产力，减少腐败（城市），城市防御翻倍
+^又称皇家音乐学院（RCM），是一所位于加拿大安大略省多伦多的音乐学院，在加拿大享有盛誉。
+ 它由爱德华·费舍尔于１８８６年创立，原名多伦多音乐学院。１９４７年，乔治六世国王授予该学院皇家特许状。
 ^
-^{Trabzon: The Sumela Monastery}, +1 culture
-^The Sumela Monastery stands at the foot of a steep cliff facing the Altandere valley in the region of Macka in Trabzon. Following the fall of the empire to the Ottoman Sultan Mehmed II in 1461, it was granted
- protection by order of the Sultan and given rights and privileges which were renewed by following Sultans. Monks and travellers continued to journey there throughout the years and the monastery was extremely
- popular up until the 19th century.
+{特拉布宗：苏梅拉修道院}，＋１文化
+^苏梅拉修道院矗立于特拉布宗马卡地区阿尔坦代雷山谷中一面陡峭悬崖的脚下。随帝国于１４６１年陷落于奥斯曼苏丹穆罕默德二世之后，修道院
+ 获得苏丹法令的保护，并被赋予权利与特权，后续苏丹均予延续。数个世纪以来，修士与旅人继续前往修道院，修道院
+ 在１９世纪之前一直极受欢迎。
 ^
-^{Triest: Port of Triest}, +1 culture, +3 prod
-^Trieste had grown into an important port and trade hub. It was constituted a free port by Emperor Charles VI and remained a free port from 1719 until July 1, 1891. The reign of his successor, Maria Theresa of Austria,
- marked for Trieste in particular the beginning of a flourishing era.
+{的里雅斯特：的里雅斯特港}，＋１文化，＋３生产力
+^的里雅斯特已发展为重要的港口与贸易枢纽。它于１７１９年被皇帝查理六世辟为自由港，直至１８９１年７月１日。其继任者、奥地利的玛丽亚·特蕾莎女皇统治时期，
+ 对的里雅斯特而言标志着繁荣时代的开端。
 
 
 #GCON_Phony Wonders_３１
-Phony Wonders
+伪奇观（三十一）
 ^
-^{Trondheim: Nidaros Cathedral}, +１ culture
-^Nidaros Cathedral (Nidarosdomen), considered the most significant church of Norway, is located in Trondheim. It was the cathedral of the Norwegian archdiocese, established in １１５２.
- Since the Reformation, it has been the cathedral of the Lutheran bishops of Trondheim or Nidaros. The architectural style of the cathedral is romanesque and gothic.
+{特隆赫姆：尼达罗斯主教座堂}，＋１文化
+^尼达罗斯主教座堂（Nidarosdomen）被视为挪威最重要的教堂，位于特隆赫姆。它是设立于１１５２年的挪威大主教区的主教座堂。
+ 自宗教改革以来，它一直是特隆赫姆（或尼达罗斯）路德会主教的主教座堂。主教座堂的建筑风格为罗马式与哥特式。
 ^
-^{Troppau: Austrian Silesia}, +１ culture, +１０ defense
-^Modern-day Czech Silesia is mainly that small part of Silesia that remained within Austria at the end of the First Silesian War (see War of the Austrian Succession)  in １７４２, when the rest of Silesia was ceded to Prussia.
- It was organised as the Duchy of Upper and Lower Silesia with its capital at Opava (in German Troppau). In １９００, the Duchy occupied an area of ５１４０聽km虏 and had a population of ６７０,０００.
+{特罗保：奥地利西里西亚}，＋１文化，＋１０防御
+^今日的捷克西里西亚基本上是第一次西里西亚战争（参见奥地利王位继承战争）结束后于１７４２年仍归属奥地利的那一小部分西里西亚，当时其余西里西亚被割让给普鲁士。
+ 它被组织为上下西里西亚公国，首都为奥帕瓦（德语：Troppau）。１９００年，该公国占地５,１４０平方公里，人口６７万。
 ^
-^{Tsingtao: Kaiserliche Marine Base}, +１ culture, +２０ defense, +２０ naval, $LINK<veteran=GCON_Experience> sea units, doubles city defenses
-^The Germans were ceded the port of Tsingtao by the Qing Dynasty in １８９７. The Jerries soon turned it into a strategically important port, basing their Pacific Squadron there, allowing the fleet to conduct operations throughout the Far East.
+{青岛：皇家海军基地}，＋１文化，＋２０防御，＋２０海军，$LINK<老兵=GCON_Experience>海上单位，城市防御翻倍
+^德国人于１８９７年从清朝获得青岛港。德国人很快将其打造为具有重要战略意义的港口，作为太平洋舰队的驻地，使舰队能够在整个远东地区开展行动。
 ^
-^{Tula: Tolstoy's Workshop}, +１ culture
-^Leo Tolstoy was one of the giants of １９th century Russian literature. His most famous works include the novels War and Peace and Anna Karenina, and many shorter works, including the novellas The Death of Ivan Ilyich and Hadji Murad.
+{图拉：托尔斯泰工作室}，＋１文化
+^列夫·托尔斯泰是１９世纪俄罗斯文学的巨匠之一。他最著名的作品包括小说《战争与和平》与《安娜·卡列尼娜》，以及许多短篇作品，包括中篇《伊凡·伊里奇之死》与《哈吉·穆拉特》。
 
 
 #GCON_Phony Wonders_３２
-Phony Wonders
+伪奇观（三十二）
 ^
-^{Vancouver: Canadian Pacific Railway}, +１ culture, +１ prod, reduces corruption (city), $LINK<veteran=GCON_Experience> sea units, doubles city defenses
-^The railway was originally built between eastern Canada and British Columbia between １８８１ and １８８５ (connecting with Ottawa Valley and Georgian Bay area lines built earlier), fulfilling a promise extended to British
-Columbia when it entered Confederation in １８７１. It was Canada's first transcontinental railway.
+{温哥华：加拿大太平洋铁路}，＋１文化，＋１生产力，减少腐败（城市），$LINK<老兵=GCON_Experience>海上单位，城市防御翻倍
+^该铁路最初建于１８８１至１８８５年间，连接加拿大东部与不列颠哥伦比亚省（与较早建成的渥太华河谷与乔治亚湾地区线路相连），兑现了于１８７１年不列颠
+哥伦比亚省加入联邦时作出的承诺。它是加拿大第一条横贯大陆的铁路。
 ^
-^{Villa Hermosa: Catedral del Se帽or de Tabasco}, +１ culture
-^Founded officially on ２４ June １５９６ by Spaniards on the banks of Grijalva River under the name of Villa Hermosa; in １８２６ the village was raised to the rank of city under the name of San Juan Bautista.
+{比亚埃尔莫萨：塔巴斯科主教堂}，＋１文化
+^该城于１５９６年６月２４日由西班牙人在格里哈尔瓦河畔正式建立，原名比亚埃尔莫萨；１８２６年该村被提升为城市，更名为圣胡安包蒂斯塔。
 ^
-^{Vladivostok: Port of Vladivostok}, +１ culture, +１ prod
-^The Trans-Siberian Railway runs from Moscow to Vladivostok via southern Siberia and was built between １８９１ and １９１６. It is often associated with the main Russian train that connects these two cities.
- At ９,２８８ kilometres (５,７７２ miles), spanning ８ time zones and taking about ７ days to complete its journey, it is the third longest single continuous service in the world, At the beginning of construction in １８９１
- total number of workers on railway was ９６００. In １８９５ - １８９６ it went up to ８４０００ - ８９０００ workers. Trans-Siberian gave a great boost to Siberian agriculture, allowing large export to the Central Russia and
- European countries. The line remains the most important traffic connection within Russia, and around ３０% of Russian exports travel on the line.
+{符拉迪沃斯托克：符拉迪沃斯托克港}，＋１文化，＋１生产力
+^西伯利亚大铁路从莫斯科经南西伯利亚通往符拉迪沃斯托克，建造于１８９１至１９１６年间。它常与连接两市的俄罗斯主要列车相关联。
+ 全长９,２８８公里（５,７７２英里），跨越８个时区，单程约需７天，是世界第三长的连续运行线路。１８９１年开工时
+ 铁路工人总数为９,６００人。１８９５至１８９６年间增至８４,０００至８９,０００人。西伯利亚大铁路极大地推动了西伯利亚农业，使大量农产品得以出口至俄罗斯中部
+ 与欧洲国家。该线路至今仍是俄罗斯最重要的交通连接，约３０％的俄罗斯出口货物通过此线运输。
 ^
-^{Washington: The White House}, doubles city defense
-^The building was originally referred to as the Presidential Mansion. Dolley Madison called it the "President's Castle." However, by １８１１ the first evidence of the public calling it the "White House" emerged,
- because of its white-painted stone exterior. The name Executive Mansion was often used in official context until President Theodore Roosevelt established the formal name by having "The White House" engraved on
- his stationery in １９０１.
+{华盛顿：白宫}，城市防御翻倍
+^这座建筑最初被称为「总统官邸」。多利·麦迪逊称之为「总统城堡」。然而到１８１１年，公众首次出现称其为「白宫」的证据，
+因为其白色石材外观。官方语境中常使用「Executive Mansion」之称，直至西奥多·罗斯福总统于１９０１年将「The White House」
+ 刻于其信笺之上，正式确立了此名。
 
 
 #GCON_Phony Wonders_３３
-Phony Wonders
+伪奇观（三十三）
 ^
-^{Wien: Hofburg Imperial Palace}, +１ culture, +１ prod, doubles city defenses
-^Hofburg Imperial Palace is a palace in Vienna, Austria, which has housed some of the most powerful people in Austrian history, including the Habsburg dynasty, rulers of the empire, and currently serves
- as the official residence of the President of Austria. It was also known as the winter-residence, while Sch枚nbrunn Palace was the preferred summer-residence.
+{维也纳：霍夫堡皇宫}，＋１文化，＋１生产力，城市防御翻倍
+^霍夫堡皇宫是位于奥地利维也纳的一座宫殿，历史上曾居住过奥地利一些最有权势的人物，包括哈布斯堡王朝、帝国统治者，目前是
+ 奥地利总统的正式官邸。它也被称为冬宫，而美泉宫则是更受青睐的夏宫。
 ^
-^{Winnipeg: Winnipeg Exchange District}, +１ prod, doubles city defenses
-^Winnipeg's Exchange District is located just north of the famous Portage and Main intersection. Its name comes from the Winnipeg Grain Exchange, the hub of Canada's grain industry, as well as other industry exchanges
- -- finance, wholesale trade, manufacturing -- that transformed Winnipeg into the "Chicago of the North" from １８８１ to １９１８.
+{温尼伯：温尼伯交易所区}，＋１生产力，城市防御翻倍
+^温尼伯交易所区位于著名的波提奇与缅街十字路口以北约一公里处。其名源自温尼伯谷物交易所——加拿大谷物工业的中心，以及其他行业交易所
+ ——金融、批发贸易、制造业——这些使温尼伯从１８８１至１９１８年间转变为「北方的芝加哥」。
 ^
-^{Yakutsk: Yakutsk Gold Mines}
-^Yakutsk was founded in １６３２ as a Cossack fort but did not grow into a city until the discovery of large reserves of gold and other minerals in the １８８０s and １８９０s. These reserves were developed
-extensively during the industrialization under Stalin and the rapid growth of forced labour camps in Siberia also encouraged Yakutsk's development.
+{雅库茨克：雅库茨克金矿}
+^雅库茨克于１６３２年作为一座哥萨克堡垒建立，但直至１８８０至１８９０年代发现大量金矿与其他矿产储量后才发展为城市。这些储量在
+斯大林工业化期间得到大规模开发，西伯利亚强迫劳改营的快速扩张也促进了雅库茨克的发展。
 ^
-^{Yaroslavl: Volkov Theater}, +１ culture
-^The building of Yaroslavl theater is located in the center of city. It is considered that since １７５０ the theater became public, its activity moved into the building on the shore of the Volga. 
- In １７５６ Volkov headed the first Russian theatrical company. In １８１８ the city authorities turned to talented Yaroslavl architect P.Ya.Pan'kov with the petition about the construction of the
- new building of theater and the new theater was subsequently opened in １８１９.
+{雅罗斯拉夫尔：沃尔科夫剧院}，＋１文化
+^雅罗斯拉夫尔剧院建筑位于市中心。据认为剧院自１７５０年起成为公共剧院，其活动迁至伏尔加河畔的建筑内。
+ １７５６年沃尔科夫主持了俄罗斯第一家戏剧公司。１８１８年市政当局委托才华横溢的雅罗斯拉夫尔建筑师 P.Ya.Pan'kov 建造新剧院建筑，
+新剧院于１８１９年落成开放。
 
 
 #GCON_Pillage
-Pillage Ability
-^Any unit with this flag is capable of destroying all improvements to a tile, rendering it back it's natural state. The action consumes a turn.
+掠夺能力
+^任何拥有此标记的单位均可破坏地块上的所有设施，使其恢复为自然状态。该操作需消耗一回合。
 
 
 #GCON_Pollution
-Pollution
+污染
 ^
-^Pollution is a problem usually associated with the Industrial Age. It is caused primarily by large city populations.
+^污染通常是与工业时代相伴而生的问题，主要由大规模的城市人口所导致。
 ^
-^{Global Warming}
-^There is no global warming in this scenario and your scientists will likely advise you that it's really a myth
- propagated by the Left. 
+{全球变暖}
+^本剧本中并不存在全球变暖现象，你的科学家很可能会告诉你这不过是
+ 左派炮制的谎言。 
 ^
-^Polluted areas can be cleaned up by $LINK<workers=GCON_Worker_Jobs>, and pollution from cities can be lessened by
-building $LINK<Sewer Works=BLDG_Sewer> and $LINK<Hospitals=BLDG_Hospital>.
+^污染区域可通过 $LINK<工人=GCON_Worker_Jobs> 进行清理，而城市的污染程度也可通过
+建造 $LINK<下水工程=BLDG_Sewer> 与 $LINK<医院=BLDG_Hospital> 加以减轻。
 
 
 #GCON_Principles_Of_Infantry
-Principles of Infantry
+步兵原则
 ^
-^Infantry can perform several types of roles.
+^步兵可承担多种类型的作战任务。
 ^
-^The most important role of the infantry has been as the primary force of an army. It is the infantry which ultimately decides whether ground was held or taken, and it is the presence of infantry that assures control of territory. While the  tactics of employment in battle have changed, the basic missions of the infantry have not.
+^步兵最重要的角色是充当军队的主力。是步兵最终决定土地是被守住还是被夺取，也正是步兵的存在保证了领土的控制。尽管战场上的运用战术发生了变化，但步兵的基本使命并未改变。
 ^
-^{Attack operations} are the most basic role of the infantry, and along with defense, form the two primary stances of the infantry on the battlefield. Traditionally, in an open battle, or meeting engagement, two armies would maneuver to contact, at which point they would form up their infantry and other units opposite each other. Then one or both would advance and attempt to defeat the enemy force. The goal of an attack remains the same: to advance into an enemy-held objective and dislodge the enemy, thereby establishing control of the objective. Attacks are often feared by the infantry conducting them due to the high number of casualties suffered while advancing under enemy fire. Successful attacks rely on sufficient force, preparative reconnaissance and bombardment, and retention of unit cohesion throughout the attack.
+{进攻作战} 是步兵最基本的角色，与防御作战共同构成了步兵在战场上的两种主要姿态。传统上，在开阔战场的遭遇战中，两军会机动至接触点，然后步兵及其他部队在彼此对面列阵。接着一方或双方推进，尝试击败敌军。进攻的目标始终如一：推进至敌方控制的目标，驱逐敌人，从而确立对该目标的控制。由于在敌方火力下推进时伤亡惨重，进攻作战常令执行者心生畏惧。成功的进攻依赖于充足的兵力、充分的侦察与炮火准备，以及在进攻全过程中保持部队的凝聚力。
 ^
-^{Defense operations} are the natural counter to attacks, in which the mission is to hold an objective and defeat enemy forces attempting to dislodge the defender. Defensive posture offers many advantages to the infantry, including the ability to use terrain and constructed fortifications to advantage and the reduced exposure to enemy fire compared with advancing forces. Effective defense relies on minimizing losses to enemy fire, breaking the enemy's cohesion before their advance is completed, and preventing enemy penetration of defensive positions. (More...)
+{防御作战} 是对进攻的自然反制，其使命是坚守目标，击败试图驱逐防守方的敌军。防御态势为步兵提供了诸多优势，包括能够利用地形与已构筑的工事，以及相比推进中的部队减少暴露于敌方火力的程度。有效的防御依赖于将敌方火力造成的损失降至最低、在敌军推进完成前瓦解其队形，以及阻止敌方突破防御阵地。（更多...）
 
 #DESC_GCON_Principles_Of_Infantry
 ^
-^{Patrol} is the most common infantry mission. Full scale attacks and defensive efforts are occasional, but patrols are constant. Patrols consist of small groups of infantry moving about in areas of possible enemy activity to discern enemy deployments and ambush enemy patrols. Patrols are used not only on the front-lines, but in rear areas where enemy infiltration or insurgencies are possible.
+{巡逻} 是最常见的步兵任务。全面进攻与防御作战只是偶尔为之，而巡逻则是常态。巡逻由小股步兵组成，在可能存在敌方活动的区域中移动，以判明敌方部署并伏击敌方巡逻队。巡逻不仅用于前线，也用于后方可能出现敌方渗透或叛乱活动的地区。
 ^
-^{Pursuit} is a role that the infantry often assumes. The objective of pursuit operations is the destruction of enemy forces which are not capable of effectively engaging friendly units before they can build their strength to the point where they are effective. Infantry traditionally have been the main force to overrun these units in the past, and in modern combat are used to pursue enemy forces in constricted terrain (urban areas in particular), where faster forces, such as armored vehicles are incapable of going or would be exposed to ambush.
+{追击} 是步兵经常承担的角色。追击作战的目标是在尚不具备有效交战能力的敌方部队壮大之前予以歼灭。历史上，步兵一直是过去歼灭此类部队的主力，而在现代战斗中，则用于在受限地形（尤其是城市地区）追击敌方部队——在那些地方，更快的部队如装甲车辆无法进入，或将暴露于伏击之下。
 ^
-^{Escort} consists of protecting other units from ambush, particularly from other infantry. This is one of the most important roles for the modern infantry, in particular when operating along side armored vehicles. In this capacity, infantry essentially conducts patrol on the move, scouring terrain which may hide enemy infantry waiting to ambush friendly vehicles, and identifying enemy strong points for attack by the heavier units.
+{护送} 指的是保护其他部队免遭伏击，特别是来自其他步兵的伏击。这是现代步兵最重要的角色之一，特别是在与装甲车辆协同作战时。在此角色下，步兵实质上是在行进中执行巡逻，清扫可能隐藏着等待伏击友方车辆之敌步的地形，并识别供重型部队攻击的敌方据点。
 
 
 #GCON_Prod_Notes
-Production Notes for v4.0
-^The 4th version of AoI represents more than just a face lift from version 3.0. While one of the big changes is all the unit, user interface, splash upgrades, soundtrack, and building images (among piles of other graphical tweaks), there is also a massive overhaul of the civlopedia and quite a few additions to the game in terms of wonders, improvements, advances, etc. In addition, an entire new era has been added. At its strategic core, much has been unchanged in terms of how the naval combat works or the general military lines along with shipping resources from the colonial holdings to the capital that veterans of 3.0 are familiar with. These were the subject of the upgrades from 2.0 to 3.0 and worked very well, so there was no real need to mess with something that has been working very well. 
+ｖ４.０ 生产笔记
+^帝国时代(AoI) 的第 ４ 版相较于 ３.０ 版而言，绝不仅仅是一次表面升级。重要变化包括所有单位、用户界面、过场画面、原声音乐以及建筑图像的全面升级（以及其他大量图形调整），同时百科全书也进行了大规模重写，并新增了大量奇观、设施、进步等内容。此外还新增了整个时代。在战略核心层面，海战机制、总体军事路线以及将殖民地的资源运往首都的玩法，对 ３.０ 版的老玩家而言保持不变。这些内容是 ２.０ 至 ３.０ 的升级重点，且效果良好，因此没有必要对一个运行良好的系统大动干戈。 
 
 
 #GCON_Radius
-City Radius
+城市范围
 ^
-^Every city has a [city radius], an area around the city in which its citizens work. The radius is shown on the City
-Display and potential radii are shown whenever a settler is active.
+^每座城市都拥有一个[城市范围]，即市民劳作所及的城区。该范围显示在城市
+视图中，每当移民活动时也会显示潜在的范围。
 ^
-^{A square is part of a city's radius if it is}
-^* within the city's $LINK<cultural borders=GCON_Territory>, and
-^* within two squares of the city.
+{一个地块属于城市范围,若该地块}
+^* 位于城市的 $LINK<文化边界=GCON_Territory> 之内,且
+^* 位于城市两格之内。
 ^
-^Citizens of the city work the squares in the city radius, extracting $LINK<Food=GCON_Food>,
-$LINK<Shields=GCON_Shields>, and $LINK<Commerce=GCON_Commerce> -- the three basic currencies.
+^城市的市民在城市范围内劳作地块，采集 $LINK<粮食=GCON_Food>、
+$LINK<生产力=GCON_Shields> 与 $LINK<商业=GCON_Commerce>——三大基础货币。
 
 
 #GCON_Research
-Scientific Research
+科技研究
 ^
-^Your civilization is constantly striving to learn about the world, science, invention, and creativity. Its ability to
-succeed at these pursuits depends in large measure upon your allocation of revenue to science. You set the allocation
-on the [Domestic Advisor] by sliding the science slider left or right to decrease or increase (respectively) the amount
-of your tax revenue that you divert into research. By doing this, you determine the percentage of each city's income
-that will be poured into research.
+^你的文明不断追求对世界、科学、发明与创造力的了解。其能否
+在这些领域取得成功，很大程度上取决于你对科学的收入分配。你可在
+[内政顾问] 中左右滑动科学滑块以调整分配（分别为减少或增加）将
+多少税收投入研究。通过此操作，你即可决定各城市收入中
+投入研究的具体比例。
 ^
-^At the start of each turn, the science output of each city is added to the research project currently in progress,
-eventually resulting in the discovery of a new civilization advancement.
+^每回合开始时，各城市的科研产出将累加至当前进行中的研究项目，
+最终促成一项新的文明进步。
 ^
-^To increase the science production in only one city, you can convert a citizen or two to a
-$LINK<scientist=GCON_Specialists>.
+^若要仅提升某一城市的科研产出，可将一两名市民转型为
+$LINK<科学家=GCON_Specialists>。
 
 
 #GCON_Resistance
-Resistance
+抵抗
 ^
-^[Resistance] represents the unwillingness of the citizens of a strong culture to be subjugated by another, less
-valuable culture. When a city is captured, a comparison of the  $LINK<civilization cultural values=GCON_Culture> of the
-two civilizations determines if any of the $LINK<foreign nationals=GCON_Nationality> will resist.
+^[抵抗] 代表了具有强势文化的市民不愿被另一个价值较低的文化所征服。
+当一座城市被攻占时,通过比较两方 $LINK<文明文化值=GCON_Culture>，
+即可判定是否会有 $LINK<外籍居民=GCON_Nationality> 发起抵抗。
 ^
-^Resisters are unwilling to work under the new regime.
+^抵抗者不愿在新政权下劳作。
 ^
-^{Stopping Resistance}
-^Resisters can be quelled by ending the war or garrisoning strong military units in the city -- the more the better.
+{平息抵抗}
+^抵抗可通过结束战争或在该城市驻守强大的军事单位来平息——驻军越多，效果越好。
 
 
 #GCON_ResourcesN
-Natural Resources
+自然资源
 ^
-^There are 45 [natural resources] represented by various icons scattered around the world. These fall into three
-categories, [Bonus, Luxury,] and [Strategic].
+^全球共有 ４５ 种以各类图标标示的[自然资源]，分为三类：
+[加成、奢侈]与[战略]。
 ^
-^[$LINK<Bonus Resources=GCON_ResourcesB>] give city production bonuses in worked squares within a city radius. Bonus
-resources cannot be traded to other cities or civilizations. Bonus resources are always visible in
-$LINK<explored=GCON_Maps> areas of the map. However, $LINK<bonus terrain=GOOD_Bonus_Terrain> is not visible.
+^[$LINK<加成资源=GCON_ResourcesB>] 为城市范围内被劳作的地块提供产出加成。
+加成资源无法与其他城市或文明交易。加成资源在地图的
+$LINK<已探索=GCON_Maps> 区域始终可见。然而，$LINK<加成地形=GOOD_Bonus_Terrain> 不可见。
 ^
-^[$LINK<Luxury Resources=GCON_ResourcesL>] also give city production bonuses in squares worked by citizens. But they
-may also be traded along trade routes, and make content people happy in cities that receive them. Luxury resources are
-always visible on the map in explored areas.
+^[$LINK<奢侈资源=GCON_ResourcesL>] 同样为市民劳作的地块提供产出加成。但它们
+还可通过贸易路线交易，并使接收城市的安定市民变得快乐。奢侈资源
+在地图的已探索区域始终可见。
 ^
-^[$LINK<Strategic Resources=GCON_ResourcesS>], like both the others, give bonuses to city production, but, like
-luxuries they can also be traded. Strategic resources are required for a city to build various military units and city
-improvements. Strategic resources  appear on the map when a Civilization Advance exposes their usefulness.
+^[$LINK<战略资源=GCON_ResourcesS>] 与前两者一样可为城市产出提供加成，但与
+奢侈资源一样也可交易。城市建造各类军事单位与城市设施需要消耗战略资源。
+战略资源须在文明进步揭示其用途后方会在地图上出现。
 
 
 #GCON_ResourcesB
-Bonus Resources
+加成资源
 ^
-^[Bonus resources] are one of the types of $LINK<natural resources=GCON_ResourcesN>. These cannot be traded like
-$LINK<luxury=GCON_ResourcesL> or $LINK<strategic resources=GCON_ResourcesS>, but do provide bonuses to worked squares
-within a $LINK<city radius=GCON_Radius>.
+^[加成资源] 是 $LINK<自然资源=GCON_ResourcesN> 的类型之一。它们无法像
+$LINK<奢侈=GCON_ResourcesL> 或 $LINK<战略资源=GCON_ResourcesS> 那样交易，但可为 $LINK<城市范围=GCON_Radius>
+内被劳作的地块提供加成。
 
 
 #GCON_ResourcesL
-Luxury Resources
+奢侈资源
 ^
-^[Luxury resources] are one of the types of $LINK<natural resources=GCON_ResourcesN>. When available to a city from
-foreign or domestic $LINK<trade routes=GCON_Trade>, luxury resources produce [$LINK<happy faces=GCON_Happy_Faces>],
-making content citizens happy. The number of happy faces produced by luxuries depends upon the presence or lack of a
-$LINK<business district=BLDG_Marketplace>.
+^[奢侈资源] 是 $LINK<自然资源=GCON_ResourcesN> 的类型之一。当城市通过
+外或内 $LINK<贸易路线=GCON_Trade> 获取时，奢侈资源会产生 [$LINK<快乐标记=GCON_Happy_Faces>]，
+使安定市民变得快乐。奢侈资源所产生的快乐标记数量取决于
+$LINK<商业区=BLDG_Marketplace> 是否存在。
 ^
-^When a city "has" a luxury resource, it appears in the city's {Luxuries box}.
+^当城市“拥有”某奢侈资源时，它将显示在该城市的{奢侈品清单}中。
 
 
 #GCON_ResourcesS
-Strategic Resources
+战略资源
 ^
-^[Strategic Resources] are one of the types of $LINK<natural resources=GCON_ResourcesN>. When available to a city from
-foreign or domestic $LINK<trade=GCON_Trade>, strategic resources enable the construction of some units and city
-improvements.
+^[战略资源] 是 $LINK<自然资源=GCON_ResourcesN> 的类型之一。当城市通过
+外或内 $LINK<贸易=GCON_Trade> 获取时，战略资源可使部分单位与城市
+设施的建造成为可能。
 ^
-^When a city "has" a strategic resource, it appears in the city's {Strategic Resource box}.
+^当城市“拥有”某战略资源时，它将显示在该城市的{战略资源清单}中。
 
 
 #GCON_Return_Fire
-Return Fire Bonus
-^Units with this bonus have a 'defensive bombardment' rating and automatically engage any enemy unit that is attacking them with 'return fire'. The ratings vary depending upon the firepower of the unit/s in question (amount of guns, caliber, shell type, etc).
+反击奖励
+^拥有此奖励的单位具备“防御轰击”评级，并以“反击”方式自动攻击任何正在攻击其的敌方单位。该评级根据相关单位的火力（枪炮数量、口径、炮弹类型等）而有所不同。
 
 
 #GCON_Science_Route
-Science Route
-^One of the important decisions right off the bat is to determine which development you start with. Positions that have a lot of colonies will be sorely tempted to start with the Colonial Admin I in order to be able to build worker units to make improvements. Following this line, you will come across a couple of wonders that can be built that if you are the first one to build them, you can get a couple of free advances out of them. Following the ships route to start will lead to several scientific advances and also advanced industrialization that will give you the opportunity to build several wonders that give you the free advances. My suggestion is after deciding which way to go, you stick with that route until getting a shot at the wonders with free advances. It would be bad to start one line and then go the other way and lose out on both routes as other positions beat you to building wonders. If you do want to try both at the same time to get the colonial workers, I would not go beyond that before switching back if you want to make sure you have a shot at the wonders. 
+科技路线
+^开局时最重要的决策之一便是确定优先发展方向。拥有大量殖民地的国家极易受到诱惑而优先研发殖民行政Ｉ，以便能够建造工人单位进行设施改良。沿此路线发展，将遇到若干可建造的奇观；如果你率先建成，便可从中获得数项免费进步。选择优先发展舰船路线，则将引领你获得多项科技进步以及先进的工业化能力，从而获得建造多个提供免费进步的奇观的机会。我的建议是：在决定方向之后，应坚持沿该路线发展，直至尝试建造可提供免费进步的奇观。中途改弦易辙是糟糕的选择——一旦错过关键奇观，其他国家就会抢先建成。同时尝试两条路线以获取殖民工人也未尝不可，但若想确保有建造奇观的机会，则不应在获得殖民工人后过分深入另一条路线。 
 
 
 #GCON_Sea_Argentina
-Sea Units: Argentina
-^{Coastal Gunships:}
-^*$LINK<generic Coastal Defense Gunboat=PRTO_Huascar>
-^*$LINK<generic Coastal Battleship=PRTO_Coastal_BB>
+阿根廷海军部队
+{海岸炮舰:}
+^*$LINK<通用海岸防御炮舰=PRTO_Huascar>
+^*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
-^{Dreadnoughts:} The [Contract] is a $LINK<King Unit=GCON_King>
-^*$LINK<US BB Contract=PRTO_Rivadavia_Immobile>
-^*$LINK<Rivadavia class=PRTO_Rivadavia>
+{无畏舰:} [建造合同] 是一种 $LINK<国王单位=GCON_King>
+^*$LINK<美国战列舰合同=PRTO_Rivadavia_Immobile>
+^*$LINK<里瓦达维亚级=PRTO_Rivadavia>
 ^
-^{Torpedo Boats:} 
-^*$LINK<Torpedo Boat=PRTO_TB_Argentina>
+{鱼雷艇:} 
+^*$LINK<鱼雷艇=PRTO_TB_Argentina>
 ^
-^{Destroyers:} These last three $LINK<upgrade=GCON_Upgrade> directly [in sequence].
-^*$LINK<Catamarca class=PRTO_Catamarca>
-^*$LINK<San Luis class=PRTO_San_Luis>
-^*$LINK<Mendoza class=PRTO_Mendoza>
+{驱逐舰:} 以下三级单位按[顺序]$LINK<升级=GCON_Upgrade>。
+^*$LINK<卡塔马卡级=PRTO_Catamarca>
+^*$LINK<圣路易斯级=PRTO_San_Luis>
+^*$LINK<门多萨级=PRTO_Mendoza>
 ^
-^{Protected Cruisers:}
-^*$LINK<generic Protected Cruiser=PRTO_Protected_Cruiser>
+{防护巡洋舰:}
+^*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
-^{Armoured Cruisers:} The Garibaldi $LINK<disappears=GCON_Obsolete> from the build queue when the generic armoured cruiser is available. 
-^*$LINK<Garibaldi class export=PRTO_Garibaldi_Export>
-^*$LINK<generic Armoured Cruiser=PRTO_Armoured_Cruiser>
+{装甲巡洋舰:} 当通用装甲巡洋舰可用时，加里波第将从建造队列中 $LINK<消失=GCON_Obsolete>。 
+^*$LINK<加里波第级外销型=PRTO_Garibaldi_Export>
+^*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
-^{Light Cruisers:}
-^*$LINK<generic Light Cruiser=PRTO_CL>
+{轻巡洋舰:}
+^*$LINK<通用轻巡洋舰=PRTO_CL>
 ^
-^{Submarines:}
-^*$LINK<generic Coastal SS=PRTO_Coastal_SS>
+{潜艇:}
+^*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Sea_Balcan
-Sea Units: Balkans
-^{Coastal Gunships:}
-^*$LINK<generic Coastal Defense Gunboat=PRTO_Huascar>
-^*$LINK<generic Coastal Battleship=PRTO_Coastal_BB>
+巴尔干海军部队
+{海岸炮舰:}
+^*$LINK<通用海岸防御炮舰=PRTO_Huascar>
+^*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
-^{Pre-Dreadnoughts:}
-^*$LINK<American BB Contract=PRTO_Mississippi_Immobile>
-^*$LINK<Mississippi class=PRTO_Mississippi>
+{前无畏舰:}
+^*$LINK<美国战列舰合同=PRTO_Mississippi_Immobile>
+^*$LINK<密西西比级=PRTO_Mississippi>
 ^
-^{Torpedo Boats:} 
-^*$LINK<Torpedo Boat=PRTO_TB_Greece>
+{鱼雷艇:} 
+^*$LINK<鱼雷艇=PRTO_TB_Greece>
 ^
-^{Destroyers:} These last three $LINK<upgrade=GCON_Upgrade> directly [in sequence].
-^*$LINK<Niki class=PRTO_Niki>
-^*$LINK<Aetos class=PRTO_Aetos>
-^*$LINK<Type 1906 class=PRTO_V_Greek>
+{驱逐舰:} 以下三级单位按[顺序]$LINK<升级=GCON_Upgrade>。
+^*$LINK<尼基级=PRTO_Niki>
+^*$LINK<阿托斯级=PRTO_Aetos>
+^*$LINK<１９０６型级=PRTO_V_Greek>
 ^
-^{Protected Cruisers:}
-^*$LINK<generic Protected Cruiser=PRTO_Protected_Cruiser>
+{防护巡洋舰:}
+^*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
-^{Armoured Cruisers:} 
-^*$LINK<Pisa/Averof class=PRTO_Pisa>
+{装甲巡洋舰:} 
+^*$LINK<比萨／阿韦罗夫级=PRTO_Pisa>
 ^
-^{Light Cruisers:}
-^*$LINK<generic Light Cruiser=PRTO_CL>
+{轻巡洋舰:}
+^*$LINK<通用轻巡洋舰=PRTO_CL>
 ^
-^{Submarines:}
-^*$LINK<generic Coastal SS=PRTO_Coastal_SS>
+{潜艇:}
+^*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Sea_Belgium
-Sea Units: Belgium
-^{Coastal Gunships:}
-^*$LINK<generic Coastal Defense Gunboat=PRTO_Huascar>
-^*$LINK<generic Coastal Battleship=PRTO_Coastal_BB>
+比利时海军部队
+{海岸炮舰:}
+^*$LINK<通用海岸防御炮舰=PRTO_Huascar>
+^*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
-^{Torpedo Boats:} These units $LINK<upgrade=GCON_Upgrade> in sequence.
-^*$LINK<British-designed pre-1890 TB=PRTO_TB_GB> (pre-placed & unbuildable)
-^*$LINK<Quail Class TB=PRTO_Earnest>
+{鱼雷艇:} 这些单位按顺序 $LINK<升级=GCON_Upgrade>。
+^*$LINK<英国设计的 １８９０ 年前鱼雷艇=PRTO_TB_GB>（预设且不可建造）
+^*$LINK<鹌鹑级鱼雷艇=PRTO_Earnest>
 ^
-^{Destroyers:} The $LINK<Quail=PRTO_Earnest> $LINK<upgrades=GCON_Upgrade> to the $LINK<Acheron=PRTO_Acheron>.
-^*$LINK<Acheron Class DD=PRTO_Acheron>
+{驱逐舰:} $LINK<鹌鹑号=PRTO_Earnest> $LINK<升级=GCON_Upgrade> 为 $LINK<阿克隆号=PRTO_Acheron>。
+^*$LINK<阿克隆级驱逐舰=PRTO_Acheron>
 ^
-^{Protected Cruisers:}
-^*$LINK<British-designed pre-1890 PC=PRTO_Cruiser_GB> (pre-placed & unbuildable)
+{防护巡洋舰:}
+^*$LINK<英国设计的 １８９０ 年前防护巡洋舰=PRTO_Cruiser_GB>（预设且不可建造）
 ^
-^{Armoured Cruisers:} The $LINK<British-designed pre-1890 PC=PRTO_Cruiser_GB> $LINK<upgrades=GCON_Upgrade> to the $LINK<Diadem=PRTO_Pelorus>.
-^*$LINK<Diadem Class CA=PRTO_Pelorus>
+{装甲巡洋舰:} $LINK<英国设计的 １８９０ 年前防护巡洋舰=PRTO_Cruiser_GB> $LINK<升级=GCON_Upgrade> 为 $LINK<王冠号=PRTO_Pelorus>。
+^*$LINK<王冠级装甲巡洋舰=PRTO_Pelorus>
 ^
-^{Light Cruisers:}
-^*$LINK<generic Light Cruiser=PRTO_CL>
+{轻巡洋舰:}
+^*$LINK<通用轻巡洋舰=PRTO_CL>
 ^
-^{Submarines:}
-^*$LINK<generic Coastal SS=PRTO_Coastal_SS>
+{潜艇:}
+^*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Sea_Brazil
-Sea Units: Brazil
-^{Coastal Gunships:}
-^*$LINK<Coastal Defense Gunboat=PRTO_Gunboat_Brazil>
-^*$LINK<Marshal Deodoro Class Coastal Battleship=PRTO_Deodoro>
-^*$LINK<S茫o Paulo Class Coastal Battleship=PRTO_Sao_Paulo>
+巴西海军部队
+{海岸炮舰:}
+^*$LINK<海岸防御炮舰=PRTO_Gunboat_Brazil>
+^*$LINK<马夏尔·德奥多罗级海岸战列舰=PRTO_Deodoro>
+^*$LINK<圣保罗级海岸战列舰=PRTO_Sao_Paulo>
 ^
-^{Torpedo Boats:} This upgrades to the destroyer class below.
-^*$LINK<Torpedo Boat=PRTO_TB_Brazil>
+{鱼雷艇:} 本单位可升级为下方驱逐舰级别。
+^*$LINK<鱼雷艇=PRTO_TB_Brazil>
 ^
-^{Destroyers:}
-^*$LINK<Para class=PRTO_Para>
+{驱逐舰:}
+^*$LINK<帕拉级=PRTO_Para>
 ^
-^{Protected Cruisers:}
-^*$LINK<generic Protected Cruiser=PRTO_Protected_Cruiser>
+{防护巡洋舰:}
+^*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
-^{Armoured Cruisers:} 
-^*$LINK<generic Armoured Cruiser=PRTO_Armoured_Cruiser>
+{装甲巡洋舰:} 
+^*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
-^{Light Cruisers:}
-^*$LINK<Bahia class=PRTO_Bahia>
+{轻巡洋舰:}
+^*$LINK<巴伊亚级=PRTO_Bahia>
 ^
-^{Submarines:}
-^*$LINK<generic Coastal SS=PRTO_Coastal_SS>
+{潜艇:}
+^*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Sea_Chile
-Sea Units: Chile
-^{Coastal Gunships:}
-^*$LINK<generic Coastal Defense Gunboat=PRTO_Huascar>
-^*$LINK<generic Coastal Battleship=PRTO_Coastal_BB>
+智利海军部队
+{海岸炮舰:}
+^*$LINK<通用海岸防御炮舰=PRTO_Huascar>
+^*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
-^{Dreadnoughts:} The [Contract] is a $LINK<King Unit=GCON_King>
-^*$LINK<British BB Contract=PRTO_Latorre_Immobile>
-^*$LINK<Almirante Latorre class=PRTO_Latorre>
+{无畏舰:} [建造合同] 是一种 $LINK<国王单位=GCON_King>
+^*$LINK<英国战列舰合同=PRTO_Latorre_Immobile>
+^*$LINK<拉托雷海军上将级=PRTO_Latorre>
 ^
-^{Torpedo Boats:}
-^*$LINK<Torpedo Boat=PRTO_TB_Chile>
+{鱼雷艇:}
+^*$LINK<鱼雷艇=PRTO_TB_Chile>
 ^
-^{Destroyers:} These last two $LINK<upgrade=GCON_Upgrade> directly [in sequence].
-^*$LINK<Almirante Lynch class=PRTO_Lynch>
-^*$LINK<Almirante Williams class=PRTO_Williams>
+{驱逐舰:} 以下两级单位按[顺序]$LINK<升级=GCON_Upgrade>。
+^*$LINK<林奇海军上将级=PRTO_Lynch>
+^*$LINK<威廉姆斯海军上将级=PRTO_Williams>
 ^
-^{Protected Cruisers:}
-^*$LINK<generic Protected Cruiser=PRTO_Protected_Cruiser>
+{防护巡洋舰:}
+^*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
-^{Armoured Cruisers:} 
-^*$LINK<generic Armoured Cruiser=PRTO_Armoured_Cruiser>
+{装甲巡洋舰:} 
+^*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
-^{Light Cruisers:}
-^*$LINK<generic Light Cruiser=PRTO_CL>
+{轻巡洋舰:}
+^*$LINK<通用轻巡洋舰=PRTO_CL>
 ^
-^{Submarines:}
-^*$LINK<generic Coastal SS=PRTO_Coastal_SS>
+{潜艇:}
+^*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Sea_Generic
-Sea Units: Generic
-^{Coastal Gunships:}
-^*$LINK<generic Coastal Defense Gunboat=PRTO_Huascar>
-^*$LINK<generic Coastal Battleship=PRTO_Coastal_BB>
+通用海军部队
+{海岸炮舰:}
+^*$LINK<通用海岸防御炮舰=PRTO_Huascar>
+^*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
-^{Torpedo Boats:} This $LINK<upgrades=GCON_Upgrade> to the Early DD.
-^*$LINK<Torpedo Boat=PRTO_TB_Chile>
+{鱼雷艇:} 本单位可 $LINK<升级=GCON_Upgrade> 为早期驱逐舰。
+^*$LINK<鱼雷艇=PRTO_TB_Chile>
 ^
-^{Destroyers:}
-^*$LINK<generic Early Destroyer=PRTO_Early_Destroyer>
+{驱逐舰:}
+^*$LINK<通用早期驱逐舰=PRTO_Early_Destroyer>
 ^
-^{Steam Frigates:}
-^*$LINK<generic Steam Frigate=PRTO_Steam_Frigate>
+{蒸汽护卫舰:}
+^*$LINK<通用蒸汽护卫舰=PRTO_Steam_Frigate>
 ^
-^{Protected Cruisers:}
-^*$LINK<generic Protected Cruiser=PRTO_Protected_Cruiser>
+{防护巡洋舰:}
+^*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
-^{Armoured Cruisers:} 
-^*$LINK<generic Armoured Cruiser=PRTO_Armoured_Cruiser>
+{装甲巡洋舰:} 
+^*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
-^{Light Cruisers:}
-^*$LINK<generic Light Cruiser=PRTO_CL>
+{轻巡洋舰:}
+^*$LINK<通用轻巡洋舰=PRTO_CL>
 ^
-^{Submarines:}
-^*$LINK<generic Coastal SS=PRTO_Coastal_SS>
+{潜艇:}
+^*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Sea_Lowlands
-Sea Units: Netherlands
-^{Coastal Gunships:} They $LINK<upgrade=GCON_Upgrade> directly [in sequence].
-^*$LINK<pre-1895 Gunship=PRTO_Gunboat_Dutch>
-^*$LINK<generic Coastal Defense Gunboat=PRTO_Huascar>
-^*$LINK<generic Coastal Battleship=PRTO_Coastal_BB>
+海军单位:尼德兰
+{Coastal Gunships:} 它们$LINK<升级=GCON_Upgrade>直接[按序列]。
+*$LINK<１８９５年前武装炮舰=PRTO_Gunboat_Dutch>
+*$LINK<通用海岸防御炮舰=PRTO_Huascar>
+*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
-^{Torpedo Boats:} 
-^*$LINK<generic Torpedo Boat=PRTO_TB>
+{Torpedo Boats:} 
+*$LINK<通用鱼雷艇=PRTO_TB>
 ^
-^{Destroyers:} These last three $LINK<upgrade=GCON_Upgrade> directly [in sequence].
-^*$LINK<generic Destroyer=PRTO_Early_Destroyer>
-^*$LINK<Roofdier Class=PRTO_Fret>
-^*$LINK<Improved Roofdier Class=PRTO_Lynx>
-^*$LINK<Roofdier Class bis=PRTO_Panter>
+{Destroyers:} 这后三个$LINK<升级=GCON_Upgrade>直接[按序列]。
+*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
+*$LINK<Roofdier 级=PRTO_Fret>
+*$LINK<改良 Roofdier 级=PRTO_Lynx>
+*$LINK<Roofdier 级 二代=PRTO_Panter>
 ^
-^{Protected Cruisers:}
-^*$LINK<Holland class=PRTO_Holland_PC>
+{Protected Cruisers:}
+*$LINK<Holland 级=PRTO_Holland_PC>
 ^
-^{Armoured Cruisers:} 
-^*$LINK<generic Armoured Cruiser=PRTO_Armoured_Cruiser>
+{Armoured Cruisers:} 
+*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
-^{Light Cruisers:}
-^*$LINK<generic Light Cruiser=PRTO_CL>
-^*$LINK<Sumatra class=PRTO_Sumatra>
+{Light Cruisers:}
+*$LINK<通用轻巡洋舰=PRTO_CL>
+*$LINK<Sumatra 级=PRTO_Sumatra>
 ^
-^{Submarines:}
-^*$LINK<generic Coastal SS=PRTO_Coastal_SS>
-^*$LINK<KV class=PRTO_KV>
+{Submarines:}
+*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
+*$LINK<KV 级=PRTO_KV>
 
 
 #GCON_Sea_Ottoman
-Sea Units: Ottoman Empire
-^{Ironclad Gunships:}
-^*$LINK<Messudieh class gunship=PRTO_Messudieh>
-^*$LINK<Osmaniye class gunship=PRTO_Osmaniye>
+海军单位:奥斯曼帝国
+{Ironclad Gunships:}
+*$LINK<Messudieh 级 装甲炮舰=PRTO_Messudieh>
+*$LINK<Osmaniye 级 装甲炮舰=PRTO_Osmaniye>
 ^
-^{Coastal Gunships:}
-^*$LINK<generic Coastal Gunship=PRTO_Huascar>
-^*$LINK<generic Coastal Battleship=PRTO_Coastal_BB>
+{Coastal Gunships:}
+*$LINK<通用海岸炮舰=PRTO_Huascar>
+*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
-^{Torpedo Boats:}
-^*$LINK<pre-1895 Torpedo Boat=PRTO_TB_Ottoman>
-^*$LINK<generic Torpedo Boat=PRTO_TB>
+{Torpedo Boats:}
+*$LINK<１８９５年前鱼雷艇=PRTO_TB_Ottoman>
+*$LINK<通用鱼雷艇=PRTO_TB>
 ^
-^{Destroyers:} The German types $LINK<upgrade=GCON_Upgrade> directly [in sequence].
-^*$LINK<generic Destroyer=PRTO_Early_Destroyer>
-^*$LINK<Type 1918=PRTO_Type_1918>
-^*$LINK<Type 1922=PRTO_Type_1922>
+{Destroyers:} 德制型号$LINK<升级=GCON_Upgrade>直接[按序列]。
+*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
+*$LINK<Type １９１８=PRTO_Type_１９１８>
+*$LINK<Type １９２２=PRTO_Type_１９２２>
 ^
-^{Protected Cruisers:}
-^*$LINK<pre-1895 Protected Cruiser=PRTO_Cruiser_Ottoman>
-^*$LINK<generic Protected Cruiser=PRTO_Protected_Cruiser>
+{Protected Cruisers:}
+*$LINK<１８９５年前防护巡洋舰=PRTO_Cruiser_Ottoman>
+*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
-^{Armoured Cruisers:} 
-^*$LINK<generic Armoured Cruiser=PRTO_Armoured_Cruiser>
+{Armoured Cruisers:} 
+*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
-^{Light Cruisers:} 
-^*$LINK<generic Light Cruiser=PRTO_CL>
+{Light Cruisers:} 
+*$LINK<通用轻巡洋舰=PRTO_CL>
 ^
-^{Battlecruisers:} 
-^*$LINK<Yavuz Selim class=PRTO_Yavuz>
+{Battlecruisers:} 
+*$LINK<Yavuz Selim 级=PRTO_Yavuz>
 ^
-^{Battleships:} The Contract unit $LINK<upgrades=GCON_Upgrade> to the Reshadiye. Click on the entries for more details.
-^*$LINK<British BB Contract=PRTO_Reshadiye_Immobile>
-^*$LINK<Reshadiye class=PRTO_Reshadiye>
+{Battleships:} 合同单位$LINK<升级=GCON_Upgrade>为 Reshadiye 级。点击条目查看详情。
+*$LINK<英国战列舰合同=PRTO_Reshadiye_Immobile>
+*$LINK<Reshadiye 级=PRTO_Reshadiye>
 ^
-^{Submarines:}
-^*$LINK<generic Coastal SS=PRTO_Coastal_SS>
+{Submarines:}
+*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Sea_Portugal
-Sea Units: Portugal
-^{Coastal Gunships:}
-^*$LINK<pre-1895 Coastal Gunship=PRTO_Gunboat_Portugal>
-^*$LINK<generic Coastal Defense Gunboat=PRTO_Huascar>
-^*$LINK<generic Coastal Battleship=PRTO_Coastal_BB>
+海军单位:葡萄牙
+{Coastal Gunships:}
+*$LINK<１８９５年前海岸装甲炮舰=PRTO_Gunboat_Portugal>
+*$LINK<通用海岸防御炮舰=PRTO_Huascar>
+*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
-^{Torpedo Boats:} The [pre-1895] model $LINK<upgrades=GCON_Upgrade> to the generic destroyer unit below.
-^*$LINK<pre-1895 Torpedo Boat=PRTO_TB_Portugal>
-^*$LINK<generic Torpedo Boat=PRTO_TB>
+{Torpedo Boats:} [１８９５年前]型号$LINK<升级=GCON_Upgrade>为下方通用驱逐舰。
+*$LINK<１８９５年前鱼雷艇=PRTO_TB_Portugal>
+*$LINK<通用鱼雷艇=PRTO_TB>
 ^
-^{Destroyers:}
-^*$LINK<generic Destroyer=PRTO_Early_Destroyer>
+{Destroyers:}
+*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
 ^
-^{Protected Cruisers:}
-^*$LINK<generic Protected Cruiser=PRTO_Protected_Cruiser>
+{Protected Cruisers:}
+*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
-^{Armoured Cruisers:} 
-^*$LINK<generic Armoured Cruiser=PRTO_Armoured_Cruiser>
+{Armoured Cruisers:} 
+*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
-^{Light Cruisers:} 
-^*$LINK<generic Light Cruiser=PRTO_CL>
+{Light Cruisers:} 
+*$LINK<通用轻巡洋舰=PRTO_CL>
 ^
-^{Submarines:}
-^*$LINK<generic Coastal SS=PRTO_Coastal_SS>
+{Submarines:}
+*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Sea_Scandinavia
-Sea Units: Scandinavia
-^{Coastal Battleships:} Each class $LINK<obsoletes=GCON_Obsolete> one another [in sequence].
-^*$LINK<Svea class=PRTO_Svea>
-^*$LINK<Tordenskjold class=PRTO_Tordenskjold>
-^*$LINK<Oden class=PRTO_Oden>
-^*$LINK<Eidsvold class=PRTO_Eidsvold>
-^*$LINK<Dristigheten class=PRTO_Dristigheten>
-^*$LINK<脛ran class=PRTO_Aran>
-^*$LINK<Bj酶rgvin class=PRTO_Bjorgvin>
-^*$LINK<Sverige class=PRTO_Sverige>
+海军单位:斯堪的纳维亚
+{Coastal Battleships:} 各级$LINK<淘汰=GCON_Obsolete>彼此[按序列]。
+*$LINK<Svea 级=PRTO_Svea>
+*$LINK<Tordenskjold 级=PRTO_Tordenskjold>
+*$LINK<Oden 级=PRTO_Oden>
+*$LINK<Eidsvold 级=PRTO_Eidsvold>
+*$LINK<Dristigheten 级=PRTO_Dristigheten>
+*$LINK<Aeran 级=PRTO_Aran>
+*$LINK<Bjoergvin 级=PRTO_Bjorgvin>
+*$LINK<Sverige 级=PRTO_Sverige>
 ^
-^{Torpedo Boats:} 
-^*$LINK<generic Torpedo Boat=PRTO_TB>
+{Torpedo Boats:} 
+*$LINK<通用鱼雷艇=PRTO_TB>
 ^
-^{Destroyers:}
-^*$LINK<generic Destroyer=PRTO_Early_Destroyer>
+{Destroyers:}
+*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
 ^
-^{Protected Cruisers:}
-^*$LINK<generic Protected Cruiser=PRTO_Protected_Cruiser>
+{Protected Cruisers:}
+*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
-^{Armoured Cruisers:} 
-^*$LINK<generic Armoured Cruiser=PRTO_Armoured_Cruiser>
+{Armoured Cruisers:} 
+*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
-^{Light Cruisers:}
-^*$LINK<generic Light Cruiser=PRTO_CL>
+{Light Cruisers:}
+*$LINK<通用轻巡洋舰=PRTO_CL>
 ^
-^{Submarines:}
-^*$LINK<generic Coastal SS=PRTO_Coastal_SS>
+{Submarines:}
+*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Sea_Spain
-Sea Units: Spain
-^{Coastal Gunships:} The Barbette $LINK<upgrades=GCON_Upgrade> to the Coastal BB.
-^*$LINK<pre-１８９５ Barbette Gunship=PRTO_Spanish_Barbette>
-^*$LINK<generic Coastal Defense Gunboat=PRTO_Huascar>
-^*$LINK<generic Coastal Battleship=PRTO_Coastal_BB>
+海军单位:西班牙
+{Coastal Gunships:} Barbette$LINK<升级=GCON_Upgrade>为海岸战列舰。
+*$LINK<１８９５年前 Barbette 装甲炮舰=PRTO_Spanish_Barbette>
+*$LINK<通用海岸防御炮舰=PRTO_Huascar>
+*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
-^{Battleships:} 
-^*$LINK<Espa帽a class=PRTO_Espana>
+{Battleships:} 
+*$LINK<Espana 级=PRTO_Espana>
 ^
-^{Torpedo Boats:} 
-^*$LINK<generic Torpedo Boat=PRTO_TB>
+{Torpedo Boats:} 
+*$LINK<通用鱼雷艇=PRTO_TB>
 ^
-^{Destroyers:}
-^*$LINK<generic Destroyer=PRTO_Early_Destroyer>
+{Destroyers:}
+*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
 ^
-^{Protected Cruisers:}
-^*$LINK<pre-１８９５ model Protected Cruiser=PRTO_Cruiser_Spain>
-^*$LINK<generic Protected Cruiser=PRTO_Protected_Cruiser>
+{Protected Cruisers:}
+*$LINK<１８９５年前型号防护巡洋舰=PRTO_Cruiser_Spain>
+*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
-^{Armoured Cruisers:} The latter two $LINK<upgrade=GCON_Upgrade> [in sequence].
-^*$LINK<Garibaldi class=PRTO_Garibaldi_Export>
-^*$LINK<Princesa de Asturias class=PRTO_Asturias>
-^*$LINK<generic Armoured Cruiser=PRTO_Armoured_Cruiser>
+{Armoured Cruisers:} 后两个$LINK<升级=GCON_Upgrade>[按序列]。
+*$LINK<Garibaldi 级 出口型=PRTO_Garibaldi_Export>
+*$LINK<Princesa de Asturias 级=PRTO_Asturias>
+*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
-^{Light Cruisers:} The Victoria Eugenia $LINK<upgrade=GCON_Upgrade> to the Blas de Lezo.
-^*$LINK<generic Light Cruiser=PRTO_CL>
-^*$LINK<Reina Victoria Eugenia class=PRTO_Eugenia>
-^*$LINK<Blas de Lezo class=PRTO_Lezo>
+{Light Cruisers:} Victoria Eugenia$LINK<升级=GCON_Upgrade>为 Blas de Lezo。
+*$LINK<通用轻巡洋舰=PRTO_CL>
+*$LINK<Reina Victoria Eugenia 级=PRTO_Eugenia>
+*$LINK<Blas de Lezo 级=PRTO_Lezo>
 ^
-^{Submarines:}
-^*$LINK<generic Coastal SS=PRTO_Coastal_SS>
+{Submarines:}
+*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Shields
-Production and Shields
+工业
 ^
-^[Shields] represent [common] raw materials in the countryside [and] the labor required to make useful materials from
-them. In essence they are a measure of [production].
-^   The shields a city produces are used to complete its current project, which may be to build a military unit, city
-improvement, or wonder. When the production box is full of shields, the project is finished, the box is emptied, and a
-new project must be started.
-^   Some cities lose shields to $LINK<waste=GCON_Corruption>.
-^   Shield production depends upon the terrain within the city's radius, because citizens laboring there produce
-shields. When the [City Display] is open, you can see what the citizens are producing.
+^[Shields]代表乡间的[普通]原材料[及]将其加工为有用材料所需的劳动力。
+本质上它们是[生产]的衡量单位。
+^   城市生产的盾用于完成当前项目,项目可能是建造军事单位、城市
+改良设施或奇观。当生产框集满盾时,项目完成,生产框清空,并
+开始新的项目。
+^   部分城市的盾会因$LINK<浪费=GCON_Corruption>而损失。
+^   盾产出取决于城市范围内的地形,因为劳作的市民在此
+生产盾。打开[城市画面]可查看市民正在生产什么。
 
 
 #GCON_Siege_Weapon
-Siege Weapons
-^Artillery units with this bonus have the ability to kill off (i.e., lethal land bombardment) enemy units that are targeted through bombardment.
+攻城武器
+^拥有此加成的炮兵单位具备通过轰击（即可致死的陆地炮击）消灭被瞄准的敌方单位的能力。
 
 
 #GCON_Sink
-Sinks In Ocean Tiles
-^Units with this malus have a chance of sinking [only if] they end their turn on an Ocean tile. 
+海洋地块沉没
+^拥有此减益的单位[仅在]其回合结束于海洋地块时才有沉没的可能。 
 ^
-^These units can certainly traverse Ocean tiles and [not] sink; however, [ending their turn] on these tiles is risky business due to the non-seaworthiness of these vessels. Therefore, use caution and consider boats and ships with this tag as "coastal" vessels.
+^这些单位当然可以横穿海洋地块而[不会]沉没;然而,由于这些船只的适航性不佳,在这些地块上[结束其回合]风险很大。因此,请谨慎行事,并将带有此标记的舰艇视作近海船只。
 
 
 #GCON_Soundtrack_１
-Soundtrack Part I
-^Designed by {El Justo}
-^Compiled by {Al Costa, aka Red Door}
-^Refined by {Vuldacon}
+配乐:第一部分
+^由{El Justo}设计
+^由{Al Costa,aka Red Door}整理
+^由{Vuldacon}润色
 ^
-^{１.) The Blue Danube}: The Blue Danube is the common English title of An der sch枚nen blauen Donau op. ３１４
-^(On the Beautiful Blue Danube), a waltz by Johann Strauss II, composed in １８６６. Originally performed １３
-^February １８６７ at a concert of the Wiener M盲nnergesangsverein (Vienna Men's Choral Association), it has been
-^one of the most consistently popular pieces of music in the classical repertoire.
+{１.)蓝色多瑙河}:蓝色多瑙河的英文通用名为 An der schoenen blauen Donau op. ３１４
+^（在美丽的蓝色多瑙河上）,由约翰·施特劳斯二世创作的华尔兹,作于１８６６年。最初于１８６７年２月１３
+^日在维也纳男子合唱协会的音乐会上首演,从此成为古典曲目中
+^最为经久不衰的作品之一。
 ^
-^{２.) A Hot Time In The Old Town Tonight}: "A Hot Time in the Old Town" is an American ragtime song, composed
-^in １８９６ by Theodore August Metz with lyrics by Joe Hayden. Metz was the band leader of the McIntyre and Heath Minstrels.
-^The song was a favorite of the American military at the turn of the ２０th century, particularly during the
-^Spanish-American War and the Boxer Rebellion.
+{２.)老城今夜热闹非凡}:老城今夜热闹非凡是一首美国拉格泰姆歌曲,由
+^西奥多·奥古斯特·梅茨于１８９６年作曲,乔·海登作词。梅茨是麦金太尔与希斯黑人剧团的
+^乐队指挥。这首歌在２０世纪初的美国军队中颇受欢迎,尤其是在
+^美西战争和义和团运动期间。
 ^
-^{３.) The Ride of the Valkyries}: The Ride of the Valkyries (German: Walk眉renritt), is the popular term for the beginning
-^of Act III of Die Walk眉re by Richard Wagner. The main theme of the ride, the leitmotif labelled Walk眉renritt was first
-^written down by the composer on ２３ July １８５１. The preliminary draft for the Ride was composed in １８５４ as part of the
-^composition of the entire opera which was fully orchestrated by the end of the first quarter of １８５６.
+{３.)女武神骑行}:女武神骑行（德语:Walkuerenritt）是理查德·瓦格纳
+^所作歌剧《女武神》第三幕开场的通俗称谓。该骑行曲的主旋律,即
+^被称作 Walkuerenritt 的主导动机,由作曲家于１８５１年７月２３日首次记下。
+^骑行曲的初步草稿作于１８５４年,作为整部歌剧
+^创作的一部分,并于１８５６年第一季度末完成配器。
 ^
-^{４.) Please Say You Will}: This was Scott Joplin's first published work; copyrighted February ２０, １８９５, it is not a
-^rag but surprisingly is written in waltz time, or perhaps not so surprisingly, because unlike most or all contemporary
-^black musicians and songwriters, Joplin was classically trained.
+{４.)请说你愿意}:这是斯科特·乔普林的首部发表作品;１８９５年２月２０日获得版权,并非
+^一首拉格泰姆,却出人意料地采用了华尔兹节奏,或许也不奇怪,因为与当时大多数或所有
+^黑人音乐家及词曲作者不同,乔普林受过古典训练。
 
-
-#GCON_Soundtrack_2
-Soundtrack Part II
-^{5.) Prelude in C sharp minor}: Prelude in C sharp minor, Op. 3, no. 2, is one of Sergei Rachmaninoff's
-^most famous compositions. It is a part of a set of five pieces entitled Morceaux de Fantaisie. Its first performance was by
-^the composer on 8/20 October 1892, at a festival called the Moscow Electrical Exhibition, which Rachmaninoff considered his
-^debut as a pianist.
+#GCON_Soundtrack_２
+配乐:第二部分
+{５.)升 C 小调前奏曲}:升 C 小调前奏曲,作品 ３ 之 ２,是谢尔盖·拉赫玛尼诺夫
+^最著名的作品之一。这是名为《幻想小品集》的五首作品之一。其首次演出是
+^由作曲家本人于１８９２年１０月８/２０日在莫斯科电力展览会上演出,拉赫玛尼诺夫将其视为
+^其作为钢琴家的首秀。
 ^
-^{6.) Maple Leaf Rag}: The "Maple Leaf Rag" (copyright registered September 18, 1899) is an early ragtime composition for
-^piano by Scott Joplin. It was one of Joplin's early works, and is one of the most famous of all ragtime pieces, becoming
-^the first instrumental piece to sell over one million copies of sheet music.
+{６.)枫叶拉格}:枫叶拉格（１８９９年９月１８日登记版权）是斯科特·乔普林所作的早期拉格泰姆
+^钢琴曲。这是乔普林的早期作品之一,也是最著名的拉格泰姆作品之一,成为
+^首张售出超过一百万份乐谱的器乐曲。
 ^
-^{7.) La Mer}: La mer, trois esquisses symphoniques pour orchestre (French for The sea, three symphonic sketches for
-^orchestra), or simply La Mer (i.e. The Sea), is an orchestral composition by the French impressionist composer
-^Claude Debussy. It was started in 1903 in France and completed in 1905 on the English Channel coast in Eastbourne. The
-^premiere was given by the Lamoureux Orchestra under the direction of Camille Chevillard on 15 October 1905 in Paris.
+{７.)大海}:大海,三首交响素描（法语:为乐队而作的三首交响素描）
+^又称 La Mer（即大海）,是法国印象派作曲家克劳德·德彪西创作的
+^管弦乐作品。作品于１９０３年在法国开始创作,１９０５年在英吉利海峡东岸的伊斯特本完成。
+^首演于１９０５年１０月１５日在巴黎由拉穆勒乐团在卡米尔·谢维拉尔指挥下举行。
 ^
-^{8.) Boogie Woogie Blues}: Written by the American jazz and ragtime pianist Jimmy Blythe sometime in the 1920's.
+{８.)布吉伍基蓝调}:由美国爵士与拉格泰姆钢琴家吉米·布莱斯于１９２０年代某时所作。
 ^
-^{9.) Symphony No. 2 in C Minor}: The Symphony No. 2 in C minor by Gustav Mahler, known as the Resurrection, was written
-^between 1888 and 1894, and first performed in 1895. Apart from the Eighth Symphony, this symphony was Mahler's most popular
-^and successful work during his lifetime. It is his first major work that would eventually mark his lifelong view of the
-^beauty of afterlife and resurrection.
+{９.)C 小调第二号交响曲}:由古斯塔夫·马勒创作的 C 小调第二号交响曲,又名《复活》,作于
+^１８８８至１８９４年间,并于１８９５年首演。除了第八交响曲外,这部交响曲是马勒生前
+^最受欢迎且最成功的作品。这是他首部主要作品,最终标志着他对
+^来世与复活之美的一贯看法。
 
 
 #GCON_Soundtrack_３
-Soundtrack Part III
-^{１０.) Stars and Stripes Forever}: "Stars and Stripes Forever" is a patriotic American march that was first published in
-^１８９７ and it is widely considered to be the magnum opus of composer John Philip Sousa. By act of Congress, it is the
-^National March of the United States of America.
+配乐:第三部分
+{１０.)星条旗永不落}:星条旗永不落是一首美国爱国进行曲,首次出版于
+^１８９７年,并被广泛认为是作曲家约翰·菲利普·苏萨的不朽杰作。经国会立法,它为
+^美利坚合众国的国家进行曲。
 ^
-^{１１.) Claire de Lune}: Claire de Lune is the third movement in The Suite bergamasque. It  is one of the most famous piano
-^suites by Claude Debussy. It was likely named after Paul Verlaine's poem "Clair de lune", which possibly alludes to a
-^bergamask. It is also commonly believed that the Suite Bergamasque is derived from F锚tes Gallantes, a poem by Paul
-^Verlaine. Debussy wrote the suite in １８８８ at age ２６, but it was not published until １９０３.
+{１１.)月光}:月光是《贝加摩组曲》的第三乐章,这是克劳德·德彪西最著名的钢琴
+^组曲之一。其名可能源自保罗·魏尔伦的诗作《月光》,该诗可能暗指
+^贝加摩舞。该组曲据信源自保罗·魏尔伦的诗《游乐画》。
+^德彪西于１８８８年２６岁时创作此组曲,但直至１９０３年才出版。
 ^
-^{１２.) Rhapsody in Blue}: Rhapsody in Blue is a musical composition by George Gershwin for solo piano and jazz band written
-^in １９２４, which combines elements of classical music with jazz-influenced effects. The composition was orchestrated by
-^Ferde Grof茅 three times, in １９２４, in １９２６, and finally in １９４６.
+{１２.)蓝色狂想曲}:蓝色狂想曲是乔治·格什温于１９２４年为独奏钢琴与爵士乐队所作的
+^音乐作品,融合了古典音乐元素与爵士风格的影响。该作品由
+^费尔德·格罗菲于１９２４年、１９２６年及最终１９４６年共三次配器。
 ^
-^{１３.) Arabesque No. １}: Written in １８８８ by the famous French pianist Claude Debussy.
+{１３.)第一号阿拉伯风格曲}:由著名法国钢琴家克劳德·德彪西于１８８８年所作。
 ^
-^{１４.) Boogie Woogie Piano}: Unknown artist and performer - it seems to be a type of piano roll in the ragtime mold.
+{１４.)布吉伍基钢琴}:未知艺术家与演奏者 - 似乎是拉格泰姆风格的一种钢琴卷。
 
 
 #GCON_Sources
-Sources for Scenario Development
-^We used a variety of different sources when developing AoI. 
+情景开发资料
+^我们在开发帝国时代(AoI)时使用了多种不同的资料。 
 ^
-^{Books:} Perhaps the source most responsible for this scenario is a book by Warren Zimmermann named [First Great Triumph: How Five Americans Made Their Country a World Power]. I began developing version 1.0 of AoI after reading this book in 2004. It is an outstanding work that chronicles the rise of Teddy Roosevelt, Elihu Root, Alfred Mahan, Henry Cabot Lodge, and John Hay. It also delves into the nuts and bolts of American foreign policy of the era and especially the early years of the [American Century]. There were other factors drawn from this book too like industrialization statistics. 
+{书籍:} 对本情景而言,最重要的资料或许是 Warren Zimmermann 所著的《第一次伟大的胜利:五位美国人如何使他们的国家成为世界强国》。我于２００４年阅读此书后,开始开发帝国时代(AoI)的 １．０ 版本。这是一部杰出的著作,记录了西奥多·罗斯福、伊莱休·鲁特、阿尔弗雷德·马汉、亨利·卡伯特·洛奇以及约翰·海伊的崛起。它还深入探讨了当时美国外交政策的细节,尤其是[美国世纪]的早期阶段。本书还涉及了其他一些因素,如工业化统计数据。 
 ^
-^Another great source was Niall Ferguson's [The Pity of War: Explaining World War One]. It picked apart contemporary notions of a militaristic Germany at the dawn of the war. Ferguson also provided superb statistics such as weaponry production rates, steel and iron production, pre-war propaganda and sensationalism, and much, much more. More of an economist's history than military history but outstanding nonetheless. 
+^另一个重要资料是 Niall Ferguson 的《战争的悲剧:解释第一次世界大战》。它剖析了战前德国军国主义的流行观念。Ferguson 还提供了出色的统计数据,如武器生产率、钢铁产量、战前宣传与煽情等,内容丰富。这更像是经济学家视角的历史而非军事史,但同样杰出。 
 ^
-^The colonial administration aspect of the scenario was drawn primarily from American colonial experiences in the Philippines, Cuba, and to a lesser extent, Puerto Rico. Primary source stuff here: None other than Elihu Root's annual reports as Secretary of War. He was instrumental in launching a neophyte American colonial empire as he was the principle architect. Some British, French, German, Portuguese, Dutch, and Belgian instances were considered too. However, it was the American experience that laid the general foundation for the infrastructure of the colonial sectors in AoI (v3.0 and 4.0). 
+^情景中的殖民管理部分主要取材于美国在菲律宾、古巴及较小程度上的波多黎各的殖民经历。此处的原始资料:正是伊莱休·鲁特作为战争部长提交的年度报告。他在建立美国新兴殖民帝国方面功不可没,因为他是主要设计者。同时也参考了一些英国、法国、德国、葡萄牙、尼德兰和比利时的案例。然而,为帝国时代(AoI)（ｖ３．０ 与 ４．０）殖民板块基础设施奠定总体基础的,正是美国的经历。 
 ^
-^Click $LINK<here=GCON_Sources_Contd> to read more about the sources we used to build this beast of a scenario.
+^点击$LINK<此处=GCON_Sources_Contd>阅读关于构建这一庞然大物所使用资料的更多内容。
 
 
 #GCON_Sources_Contd
-Sources for Scenario Development Cont'd
-^I also leaned heavily on primary source accounts of the Spanish-American War and especially the subsequent Philippine-American War. Brian M. Linn wrote several books on American counter-insurgency efforts in the 7,000+ Philippine archipelago and he provided some great information about American Army weapons, tactics, and hearts & minds efforts. James Parker's [The Old Army] chronicled his own rise through the cavalry ranks over a long career including Cuba, the Philippines, the Old West well before that and up to WW1.
+情景开发资料(续)
+^我还大量参考了美西战争特别是随后菲律宾-美国战争的一手资料。Brian M. Linn 撰写了多部关于在 ７，０００ 多个菲律宾群岛进行美国反叛乱行动的书籍,他提供了关于美军武器、战术及赢得民心行动的宝贵信息。James Parker 的《老军队》记述了他在漫长的骑兵生涯中的成长,涵盖古巴、菲律宾、再之前的美国西部以及第一次世界大战。
 ^
-^{Map:} University of Texas has a real nice collection of maps although I used a variety of sites over the years. Klyden and savas_cafe had provided some additional city aligning during v3.0.
+{地图:} 德克萨斯大学收藏了相当不错的地图集,虽然这些年来我也使用过多个网站。Klyden 与 savas_cafe 在 v３．０ 期间协助进行了部分额外的城市对齐。
 ^
-^{Resources:} cia.gov - an awesome site that has great info, especially with natural resources and agricultural stuff.
+{资料:} cia.gov - 一个很棒的网站,提供丰富信息,尤其在自然资源和农业方面。
 ^
-^{Units:} Wikipedia for most stuff; I used a variety of some pretty cool WW1 sites also. Klyden often pulled out his [Jane's] and [Conway's] for the sea units, especially to fact-check. www.battleships-cruisers.co.uk was used often for generational issues and some fact checking. Adler17 helped with some pretty good German language sources as did Civinator/Blue Lion.
+{单位:} 大多数资料来自维基百科;我也使用了多个相当不错的 WW１ 网站。Klyden 经常查阅他的《简氏》和《康威氏》海军年鉴,特别是用于事实核查。www.battleships-cruisers.co.uk 常被用于查阅代际问题与部分事实核查。Adler１７ 提供了一些相当不错的德语资料,Civinator/Blue Lion 也有贡献。
 ^
-^{Techs and Buildings:} Again, wikipedia for most stuff with some other sites mixed in.
+{科技与建筑:} 同样,大部分来自维基百科,并夹杂其他网站。
 ^
-^{Sounds:} All of the selections that were made are 'era-specific'; this was determined mostly from pouring over stats not of records sold but of sheet music sold in the years specific to the scenario (this includes the soundtrack stuff and the diplo music.  
+{音效:} 所有选择均为时代特定;这主要是通过查阅具体年份的乐谱销量统计而非唱片销量来确定(这包括配乐及外交音乐)。  
 ^
-^Sounds for the units were more culture specific than anything else and many of them (victory and fidget sounds mainly) are from contemporary sources.
+^单位音效比任何其他东西都更具文化特性,其中许多(主要是胜利与把玩音效)来自当时的资料。
 
 #GCON_Specialists
-Specialists
+专业人员
 ^
-^It is sometimes necessary to fine-tune a city's production. To do so, you'll want specialists.
-Specialists do not work in the city radius so they don't contribute to city production of food or commerce.
-Instead, they produce extra happy faces, enhance scientific research, tax revenue, or shield production, or
-help control corruption. These are the instruments you'll use to "micro-manage" (MM) your cities.
+^有时需要精细调整城市的产出。为此,你需要专业人员。
+专业人员不在城市范围内劳作,因此不贡献于城市的食物或商业产出。
+他们能产生额外的笑脸、提升科技研究、增加税收或盾产出,或
+协助控制腐败。这些是你用来对城市进行微观管理(MM)的工具。
 ^
-^{Entertainers}
-^An entertainer produces one $LINK<happy face=GCON_Happy_Faces>.
+{演艺人员}
+^一名演艺人员产生一个$LINK<笑脸=GCON_Happy_Faces>。
 ^
-^{Scientists}
-^A scientist produces extra $LINK<scientific research=GCON_Research>.
+{科学家}
+^一名科学家可产生额外的$LINK<科技研究=GCON_Research>。
 ^
-^{Tax Collector}
-^A tax collector produces extra $LINK<tax revenue=GCON_Commerce>.
+{税务官}
+^一名税务官可产生额外的$LINK<税收=GCON_Commerce>。
 ^
-^{Constable}
-^Once $LINK<Colonial Administration IV=TECH_Colonial_Admin_IV> has been researched, a constable can be used to help keep a lid on $LINK<corruption=GCON_Corruption> in a city.
+{治安官}
+^研究$LINK<殖民行政 IV=TECH_Colonial_Admin_IV>后,治安官可用于协助控制城市中的$LINK<腐败=GCON_Corruption>。
 ^
-^{Civil Engineer}
-^Once $LINK<Industrialization I=TECH_Industrialization_I> has been researched, a Civil Engineer can be used to produce additional $LINK<shields=GCON_Shields> which can be applied toward the production of city Improvements and wonders.
+{土木工程师}
+^研究$LINK<工业化 I=TECH_Industrialization_I>后,土木工程师可用于生产额外的$LINK<盾=GCON_Shields>,可用于建造城市改良设施与奇观。
 ^
-^To create one of these specialists, on the [City Display], click any square currently being worked;
-the production icons disappear and an Entertainer appears among the population. If you wanted an entertainer,
-you're done. If you wanted a different specialist, click on the entertainer to cycle through all the
-specialists.
+^要创建这些专业人员之一,请在[城市画面]中点击任何当前正在被工作的地块;
+生产图标将消失,人口中会出现一名演艺人员。如果你要的就是演艺人员,
+那就好了。如果你要其他专业人员,请点击演艺人员以循环切换所有
+专业人员类型。
 
 
 #GCON_Strat_Overview
-Klyden's Strategy Overview
-^For general notes and for those of you that haven鈥檛 played AoI that much, here is a strategic overview. There are a couple of ways to win the scenario. The first is to accumulate enough victory points to score a VP win. VPs come from two sources; locations (usually capitals and major strategic centers) and returning resources to a VP location to get both cash and points. You can also score a domination victory, but with the requirement of ６６% of the population and ６６% of the area, this is a tall order to accomplish. Finally, you can get other nations to vote you as the winner with the League of Nations late in the game.  
+Klyden 战略总览
+^为了一般说明,也为了那些玩帝国时代(AoI)还不算多的玩家,这里提供一个战略总览。本情景有数种获胜方式。第一种是积累足够的胜利点以获得 VP 胜利。胜利点有两个来源;位置(通常是首都及主要战略中心)以及将资源运回胜利点位置以同时获得现金与点数。你也可以获得征服胜利,但需要 ６６% 的人口与 ６６% 的疆域面积,这难度很大。最后,你还可以让其他国家在游戏后期的国际联盟中投票选你为获胜者。  
 
 
 #GCON_Stratovolcano
-Stratovolcano
+层状火山
 ^
-^Stratovolcanoes are the biggest and baddest of volcanoes, and １５ of them have been included in the game to liven things up a little bit. The game is set with short time spans between eruptions, so keep your units away from them so you don't get burned! Here's the list:
+^层状火山是最大、最凶猛的火山区,游戏中已包含 １５ 座以增加趣味。游戏设定的喷发间隔很短,因此请让你的部队远离它们,免遭灼伤!以下是清单:
 ^
-^Avachinsky-Koryaksky, Kamchatka, Russia
-^Hoodoo Mountain, Britsh Columbia, Canada
-^Novarupta, Alaska, USA
-^Mount Unzen, Japan
-^Colima, Jalisco and Colima, Mexico
-^Mauna Loa, Hawaii, USA
-^Santamaria/Santiaguito, Guatemala
-^Mayon Volcano, Bicol Province, Philippines
-^Ulawun, New Britain, Papua New Guinea
-^Krakatoa, Indonesia
-^Galeras, Nari帽o, Colombia
-^Mount Nyiragongo, Belgian Congo
-^Mount Rainier, Washington State, USA
-^Cerro Azul, Chile
-^Mount Marapi, Java, Indonesia
+^阿瓦钦斯基-科里亚克斯基火山,堪察加,俄罗斯
+^胡杜山,不列颠哥伦比亚省,加拿大
+^诺瓦鲁普塔,阿拉斯加,美国
+^云仙岳,日本
+^科利马火山,哈利斯科州与科利马州,墨西哥
+^冒纳罗亚火山,夏威夷,美国
+^圣玛丽亚/圣地亚吉托火山,危地马拉
+^马荣火山,比科尔省,菲律宾
+^乌拉文火山,新不列颠,巴布亚新几内亚
+^喀拉喀托火山,印度尼西亚
+^加莱拉斯火山,纳里尼奥省,哥伦比亚
+^尼拉贡戈火山,比属刚果
+^雷尼尔山,华盛顿州,美国
+^塞罗阿苏尔火山,智利
+^马拉皮火山,爪哇,印度尼西亚
 
 
 
 #GCON_Strengths
-Civilization Strengths
+文明特色
 ^
-^There are eight areas in which civilizations have natural [strengths.] Each strength gives a civilization one free
-Advance and one rules advantage as outlined below:
-^
-^
-^{Agricultural}
-^Agricultural city improvements are easier to build, and the center city square
-and irrigated deserts produce one more food.
+^文明有八个方面的天然[特色]。每项特色为文明提供一项免费的
+科技与一项规则优势,概述如下:
 ^
 ^
-^{Commercial}
-^The center city squares of all cities and metros produce extra $LINK<commerce=GCON_Commerce>, and less
-$LINK<corruption=GCON_Corruption> is experienced.
+{农业}
+^农业城市改良设施更易建造,城市中心地块与灌溉过的
+沙漠多产一个食物。
 ^
 ^
-^{Expansionist}
-^Its effects have no impact in AoI.
+{商业}
+^所有城市和大都市的城市中心地块产出额外$LINK<商业=GCON_Commerce>,且
+经历的$LINK<腐败=GCON_Corruption>更少。
 ^
 ^
-^{Industrious}
-^Workers complete $LINK<tasks=GCON_Worker_Jobs> faster and the center city square of all cities produces
-extra $LINK<shields=GCON_Shields> in cities and metros.
+{扩张}
+^其效果在帝国时代(AoI)中无影响。
 ^
 ^
-^{Militaristic}
-^It is easier to build military improvements ($LINK<all of the different military academies=MENU_Small_Wonders>, for example), and combat $LINK<experience=GCON_Experience>
-is gained more quickly.
+{勤劳}
+^工人更快地完成$LINK<任务=GCON_Worker_Jobs>,所有城市的城市中心地块产出
+额外$LINK<盾=GCON_Shields>。
 ^
-^(Continued on the next page...)
+^
+{军事}
+^更易建造军事改良设施(例如各类$LINK<军事学院=MENU_Small_Wonders>),且战斗$LINK<经验=GCON_Experience>
+获取更快。
+^
+^(下页继续...)
 
 #DESC_GCON_Strengths
 ^
-^{Religious}
-^Religious civilizations do not experience prolonged periods of $LINK<anarchy=GOVT_Anarchy> during $LINK<rioting=GCON_Moods>. Religious city improvements ($LINK<Missionaries=BLDG_Missionary> for instance) are easier to build.
+{宗教}
+^宗教文明在$LINK<暴动=GCON_Moods>期间不会经历长期的$LINK<无政府=GOVT_Anarchy>。宗教城市改良设施(如$LINK<传教士=BLDG_Missionary>)更易建造。
 ^
 ^
-^{Scientific}
-^Scientific city improvements (like $LINK<research labs=BLDG_Research_Lab> and $LINK<universities=BLDG_University>) are easier to build and the civilization
-receives a free $LINK<Civilization Advance=MENU_Technologies> at the start of every era.
+{科技}
+^科技城市改良设施(如$LINK<研究室=BLDG_Research_Lab>与$LINK<大学=BLDG_University>)更易建造,且文明
+在每个时代开始时获得一项免费的$LINK<文明科技=MENU_Technologies>。
 ^
 ^
-^{Seafaring}
-^Not applicable for AoI.
+{航海}
+^不适用于帝国时代(AoI)。
 
 
 #GCON_Tactics
-Tactics
-^While Civ３ is not typically a "tactical" game (it's a turn-based [strategic] game), AoI offers some pretty neat opportunities to micro-manage your military units. Every single unit in the game offers some type of unique ability - or a [raison d'锚tre]. Ground units are simple enough - your infantry have the hit points and the defense while the cav units have the attack (blitz) and movement (but are lacking in hit points and defense). Machine guns offer the best defense stats but are short on hit points. Naval infantry are autoproduced (except the US Marine WWI) and are the only units in the game with the amphibious attack ability. Artillery is your meal ticket. You will absolutely need to use it to pound down your enemies. There are five types: field guns(inf support), mountain guns (cav support), howitzers (heavy), and siege (lethal land) and chem weapons (lethal land). Big naval guns (naval gunfire support, aka NGFS) are a huge bonus, too. But battleships aren't the only ship afloat worth building. Many of the early and mid game battleships are slow. So this means that cruisers and eventually destroyers can play a nice escort role for you (most cruisers, at the least, share the same mvmt rate as the TRs). Destroyers typically have a high rate of fire (torpedo tubes) but low bombardment ratings. Non-capital ships are also great in an anti-shipping/commerce raider role (frees the big guns up for NGFS) and they upgrade (capital ships do not upgrade). Lest we not forget the submarines. Note that many of them are restricted to coastal water tiles. Refer to the individual entries for more details. German submarines are superior to all others. Armored units come along later in the tech tree and they offer some unique abilities. Armored cars have some extra movement rates (sort of like a motorized cav) but are deficient on attack and defense. Tanks, or [land ships] as they were first referred to, have great attack and a nice hit point stats. Six main classes of aircraft: recon airships, bomber airships, biplane fighters/recon, bombers, naval fighter/recon, torpedo bombers. The Germans and British can build a fifth type, trench fighters (strafing). Be sure to employ the 'flush and sorty' tactic (send in waves of fighters to 'flush out' enemy aircraft on air superiority missions and then send in the heavies when the coast is clear).
+战术
+^虽然文明３通常不是一款战术游戏(它是一款回合制[战略]游戏),但帝国时代(AoI)提供了一些相当不错的微观管理军事单位的机会。游戏中的每一个单位都拥有某种独特能力 - 或一种[存在的理由]。地面单位相对简单 - 你的步兵拥有生命值与防御力,而骑兵单位则拥有攻击力(闪电)与机动性(但生命值与防御力不足)。机枪拥有最佳的防御数值,但生命值较短。海军步兵是自动生产的(美国海军陆战队 WWI 除外),也是游戏中唯一具备两栖攻击能力的单位。炮兵是你的制胜法宝。你绝对需要用它来轰击敌人。共有五种类型:野战炮(步兵支援)、山地炮(骑兵支援)、榴弹炮(重型)、攻城炮(致死陆地)与化学武器(致死陆地)。大型海军炮(海军炮火支援,即 NGFS)也是巨大的加成。但战列舰并非唯一值得建造的水面舰艇。许多早期和中期的战列舰航速缓慢。这意味着巡洋舰及最终的驱逐舰可以为你提供良好的护航作用(至少大多数巡洋舰与运输船拥有相同的移动力)。驱逐舰通常拥有高射速(鱼雷发射管)但炮击评级较低。非主力舰在反航运/商船袭扰方面也非常出色(解放主力舰执行 NGFS)且可升级(主力舰不可升级)。别忘了潜艇。请注意,其中许多被限制于近海水域。详情请查阅各单位条目。德国潜艇优于所有其他国家。装甲单位在科技树后期出现,它们提供一些独特能力。装甲车拥有额外的机动力(类似摩托化骑兵)但攻击与防御不足。坦克,或最初被称为[陆地战舰]的单位,拥有强大的攻击力与良好的生命值。飞机共有六个主要类别:侦察飞艇、轰炸飞艇、双翼战斗机/侦察机、轰炸机、海军战斗机/侦察机、鱼雷轰炸机。德国与英国可建造第五种类型:战壕战斗机(扫射)。务必采用驱赶与突袭战术(派出战斗机编队驱赶敌方空中优势任务中的飞机,然后在天空清理干净后派出重型机出击)。
 
 
 #GCON_Terrain_Combat
-Defender Combat Bonus
+防御方战斗加成
 ^
 ^
-^{Terrain Bonuses}
-^Grasslands : 10%
-^Plains : 10%
-^Desert : 10%
-^Floodplains : 10%
-^Tundra : 10%
-^Ocean : 10%
-^Sea : 10%
-^Coast : 10%
-^Fresh Water Lake : 10%
-^Volcano : 80%
-^River : 25%*
-^Forest : 25%
-^Jungles : 25%
-^Hills : 50%
-^Mountains : 100%
+{地形加成}
+^草原 : １０%
+^平原 : １０%
+^沙漠 : １０%
+^泛滥平原 : １０%
+^苔原 : １０%
+^海洋 : １０%
+^远海 : １０%
+^海岸 : １０%
+^淡水湖 : １０%
+^火山 : ８０%
+^河流 : ２５%*
+^森林 : ２５%
+^丛林 : ２５%
+^丘陵 : ５０%
+^山地 : １００%
 ^
-^{Structural Bonuses}
-^Fortified Units : +25%
-^Trench Works : +50%
-^Adv. Trench Works : +25%
-^City Defense : +50%
-^Civil Defense : +50%
-^City : +40%
-^Metro : +80%
+{建筑加成}
+^设防单位 : +２５%
+^堑壕工事 : +５０%
+^高级堑壕工事 : +２５%
+^城市防御 : +５０%
+^民防 : +５０%
+^城市 : +４０%
+^大都市 : +８０%
 ^
-^* This bonus applies to the defender if attacked from the other side of a river.
+^* 此加成适用于从河流对岸进攻时的防御方。
 ^
-^Cities with resisters do not give defensive bonuses.
+^有抵抗者的城市不提供防御加成。
 
 
 #GCON_Territory
