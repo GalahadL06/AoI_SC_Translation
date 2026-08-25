@@ -13327,647 +13327,646 @@ $LINK<雷沙迪耶=PRTO_Reshadiye>级无畏战列舰。
 
 
 #PRTO_Borodino
-^The Borodino is Russia's third generation pre-dreadnought, and it does not upgrade. This class $LINK<disappears=GCON_Obsolete> from your build queue when you can construct the $LINK<Imperator Pavel I-class Dreadnoughts=PRTO_Pavel>.
+^波罗底诺号是俄国第三代前无畏舰,且无法升级。当您可以建造$LINK<沙皇保罗一世级无畏舰=PRTO_Pavel>时,该型号将$LINK<从建造队列中消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+^{加成:}无
 ^
-^Click $LINK<here=GCON_BB_Russian> to learn more about the generational evolution of the Imperial Russian Navy battleships in AoI.
-^ 
-^{Total Hit Points @ Regular:} 4 (More...)
+^点击$LINK<此处=GCON_BB_Russian>了解更多关于帝国时代(AoI)中帝国海军战列舰代际演进的信息。
+^
+^{常规总生命值:}４（更多...）
 
 #DESC_PRTO_Borodino
-^Some naval architects regard these as one of the worst battleships ever built. Based on the Battleship Tsesarevich by the French Yard La  Seyne, the ships suffered from instability having a high centre of gravity (made worse by overloading). The centre line bulkhead led to a  danger of capsizing and a narrow armour belt became submerged due to overloading.
+^一些海军建筑师视其为史上最差战列舰之一。由法国土伦船厂的战列舰『塞萨列维奇』号设计衍生而来,这些舰艇因重心过高（因超载而加重）而存在稳定性问题。中线舱壁带来倾覆危险,狭窄的装甲带也因超载而被淹没。
 ^
-^{General Characteristics}:
+^{一般特征}:
 ^
-^Displacement: 13,516 tons
-^Length: 397 ft (121m) 
-^Beam: 76 ft (23.2m) 
-^Draft: 26 ft (7.9m)
-^Armament: 4 x 12 in (305 mm) guns (2x2), 12 x 6 in (152 mm) guns (6x2), 20 x 75 mm (20x1) 20 x 47 mm (20x1) 4 x 15 in
-(381 mm) torpedo tubes
-^Armor: Krupp type - Belt - 7.6 in (193 mm), Turrets 10 in (254 mm) max, deck 2 in (51 mm), 1 in (25 mm) anti-torpedo
-bulkhead
-^Machinery: 2 shafts , vertical triple expansion engines, 12 Bellville Boilers, 15,800 hp (12 MW)
-^Speed: 18 knots (33 km/h)
-^Endurance: 2590 miles (4000 km)
-^Complement: 772
+^排水量:１３,５１６吨
+^全长:３９７英尺（１２１米）
+^船宽:７６英尺（２３.２米）
+^吃水:２６英尺（７.９米）
+^武器:４门１２英寸（３０５毫米）火炮（２座双联）,１２门６英寸（１５２毫米）火炮（６座双联）,２０门７５毫米（２０座单联）,２０门４７毫米（２０座单联）,４具１５英寸
+（３８１毫米）鱼雷发射管
+^装甲:克虏伯型 - 舷侧 - ７.６英寸（１９３毫米）,炮塔最大１０英寸（２５４毫米）,甲板２英寸（５１毫米）,防鱼雷舱壁１英寸（２５毫米）
+^动力:２轴,立式三胀式蒸汽机,１２台贝尔维尔锅炉,１５,８００马力（１２兆瓦）
+^航速:１８节（３３公里/小时）
+^续航:２５９０英里（４０００公里）
+^乘员:７７２人
 ^
-^Borodino Class Ships: Borodino, Imperator Alexander III, Orel, Knyaz, Suvorov, Slava
+^波罗底诺级舰艇:波罗底诺号、沙皇亚历山大三世号、鹰号、基辅公爵号、苏沃洛夫号、光荣号
 
 
 #PRTO_Pavel
-^The Imperator Pavel I-class is Russia's first generation of dreadnought battleships, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from the build queue once the $LINK<Gangut-class Dreadnought=PRTO_Gangut> is available.
+^沙皇保罗一世级是俄国第一代无畏战列舰,且无法升级。一旦$LINK<甘古特级无畏舰=PRTO_Gangut>可用,它便从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+^{加成:}无
 ^
-^Click $LINK<here=GCON_BB_Russian> to learn more about the generational evolution of the Imperial Russian Navy battleships in AoI.
-^ 
-^{Total Hit Points @ Regular:} 6 (More...)
+^点击$LINK<此处=GCON_BB_Russian>了解更多关于帝国时代(AoI)中帝国海军战列舰代际演进的信息。
+^
+^{常规总生命值:}６（更多...）
 
 #DESC_PRTO_Pavel
-^The building of these ships was delayed due to design changes made because of the war with Japan, and construction was already well advanced when the changes were made. Another 6 of the class were originally planned, but the appearance of the dreadnought made them  obsolete, and the extra ships were never built.
+^由于日俄战争引发的设计变更,这些舰艇的建造被推迟,而变更作出时建造已接近完成。该级原本计划再建造６艘,但无畏舰的出现使其过时,额外的舰艇从未建成。
 ^
-^{General Characteristics}:
+^{一般特征}:
 ^
-^Builders: Baltic Shipyard, St. Petersburg
-^Laid down: 15th April 1904 
-^Launched 25th August 1907
-^Complement: 956
-^Displacement: 17,400 tons std, 18,600 tons max
-^Length: 454 feet (138m) 
-^Beam: 80 feet (24,4m) 
-^Draught: 26 feet 9 inches (8,15m)
-^Armament: Main guns 4 x 12" (305mm) (2 x 2) Secondary guns 14 x 7.9" (200mm) (4 x 2, 6 x 1) Torpedo tubes 3 x 17.9"
-(45cm)
-^Other Weapons: 12 x 4.7"; 4 x 47mm
-^Armour Belt: 4" - 8.5" (10-21,5cm), C.T.: 5.9" - 7.9" (15-20cm),Turrets: 10" (25cm),Deck: 1.5" - 3.1" (4-8cm)
-^Power output: 17,600ihp
-^Speed: 18kts
-^Range: 2,100NM (3900km) at 12kts
-^Fuel: 3100 tons coal
+^建造方:圣彼得堡波罗的海造船厂
+^开工:１９０４年４月１５日
+^下水:１９０７年８月２５日
+^乘员:９５６人
+^排水量:１７,４００吨标准,１８,６００吨满载
+^全长:４５４英尺（１３８米）
+^船宽:８０英尺（２４.４米）
+^吃水:２６英尺９英寸（８.１５米）
+^武器:主炮 ４门１２英寸（３０５毫米）（２座双联）,副炮 １４门７.９英寸（２００毫米）（４座双联,６座单联）,鱼雷发射管 ３具１７.９英寸
+（４５厘米）
+^其他武器:１２门４.７英寸;４门４７毫米
+^装甲带:４英寸-８.５英寸（１０-２１.５厘米）,指挥塔:５.９英寸-７.９英寸（１５-２０厘米）,炮塔:１０英寸（２５厘米）,甲板:１.５英寸-３.１英寸（４-８厘米）
+^功率输出:１７,６００指示马力
+^航速:１８节
+^航程:２,１００海里（３９００公里）/１２节
+^燃料:３１００吨煤
 ^
-^Imperator Pavel Class Ships: Imperator Pavel, Andrei Pervozvanny
+^沙皇保罗级舰艇:沙皇保罗号、安德烈·佩尔沃兹万内号
 
 
 #PRTO_Gangut
-^The Gangut is Russia's second generation dreadnought battleship design. It can not be upgrade and it $LINK<disappears=GCON_Obsolete> from the build queue once the $LINK<Imperatritsa Mariya-class Dreadnought=PRTO_Mariya> is available.
+^甘古特号是俄国第二代无畏战列舰设计,且无法升级。一旦$LINK<玛利亚皇后级无畏舰=PRTO_Mariya>可用,它便$LINK<从建造队列中消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:}$LINK<舰炮火力支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_BB_Russian> to learn more about the generational evolution of the Imperial Russian Navy battleships in AoI.
-^ 
-^{Total Hit Points @ Regular:} 9 (More...)
+^点击$LINK<此处=GCON_BB_Russian>了解更多关于帝国时代(AoI)中帝国海军战列舰代际演进的信息。
+^
+^{常规总生命值:}９（更多...）
 
 #DESC_PRTO_Gangut
-^These ships were a cross between battleship and battlecruiser, known as "Baltic Dreadnoughts." Because of lack of experience, the Russians invited several foreign yards for design advice.
+^这些舰艇是战列舰与战列巡洋舰的混合体,被称为『波罗的海无畏舰』。由于缺乏经验,俄国人邀请数家外国船厂为其提供设计建议。
 ^
-^{General Characteristics}:
+^{一般特征}:
 ^
-^Built by: Admiralty Yard, St. Petersburg
-^Laid down: 16 June 1909 
-^Launched: 7 Oct 1911 
-^Completed: December 1914.
-^Displacement: 23,360 tons normal; 25,850 tons full load
-^Length: 594.5 ft (181,2m) 
-^Beam: 87ft (26m) 
-^Draft: 30 ft (9,1m)
-^Machinery: Steam turbines, 25 boilers, 4 shafts, 42,000 hp, 23 knots
-^Complement: 1,126
-^Armament: 4 x triple 12 in (305mm)/52, 16 x 4.7 in(120mm)/50, 4 x 47 mm, 4 x 18 inch (46cm) torpedo tubes (sub)
-^Armor: 3.9-8.9 inch belt, 1.5-3 (4-7,5 cm) inch decks, 7.9 inch (20cm) barbettes, 12 inch (30,5cm) turrets, 9.8 inch
-(25cm) conning tower
+^建造方:圣彼得堡海军部船厂
+^开工:１９０９年６月１６日
+^下水:１９１１年１０月７日
+^完工:１９１４年１２月
+^排水量:２３,３６０吨正常,２５,８５０吨满载
+^全长:５９４.５英尺（１８１.２米）
+^船宽:８７英尺（２６米）
+^吃水:３０英尺（９.１米）
+^动力:蒸汽轮机,２５台锅炉,４轴,４２,０００马力,２３节
+^乘员:１１２６人
+^武器:４座三联１２英寸（３０５毫米）/５２,１６门４.７英寸（１２０毫米）/５０,４门４７毫米,４具１８英寸（４６厘米）鱼雷发射管（潜水式）
+^装甲:３.９-８.９英寸舷带,１.５-３（４-７.５厘米）英寸甲板,７.９英寸（２０厘米）炮座,１２英寸（３０.５厘米）炮塔,９.８英寸
+（２５厘米）指挥塔
 ^
-^Gangut Class Ships: Gangut, Petropavlovsk, Poltava, Sevastapol
+^甘古特级舰艇:甘古特号、彼得罗巴甫洛夫斯克号、波尔塔瓦号、塞瓦斯托波尔号
 
 
 #PRTO_Mariya
-^The Imperatritsa Mariya-class is Russia's third and final generation dreadnought battleship. It cannot be upgraded.
+^玛利亚皇后级是俄国第三代也是最后一代无畏战列舰。无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS> 
+^{加成:}$LINK<舰炮火力支援=GCON_NGFS>
 ^
-^Click $LINK<here=GCON_BB_Russian> to learn more about the generational evolution of the Imperial Russian Navy battleships in AoI.
-^ 
-^{Total Hit Points @ Regular:} 9 (More...)
+^点击$LINK<此处=GCON_BB_Russian>了解更多关于帝国时代(AoI)中帝国海军战列舰代际演进的信息。
+^
+^{常规总生命值:}９（更多...）
 
 #DESC_PRTO_Mariya
-^Russia has always maintained a separate fleet in the Black Sea. The Imperial Navy鈥檚 first "Dreadnought" battleship design was the four ship Petropavlovsk design for the Baltic Fleet. A slightly smaller design was used for the Black Sea dreadnoughts of the Imperatritsa Maria class, which followed two years later.
+^俄罗斯在黑海始终维持着一支独立舰队。帝国海军的首型『无畏』战列舰是为波罗的海舰队设计的四艘彼得罗巴甫洛夫斯克级。两年后,稍小一些的设计被用于黑海无畏舰玛利亚皇后级。
 ^
-^{General Characteristics}:
+^{一般特征}:
 ^
-^Laid down: October ３０, １９１１ 
-^Launched: November １, １９１３ 
-^Completed: July ６, １９１５
-^Displacement: ２２,６００ tons standard, ２４,０００ tons full load
-^Length: １６７.８m (５５０ft ６in) 
-^Beam: ２７.３m (８９ft ７in) 
-^Draft: ８.４m (２７ft ７in)
-^Machinery: ４ shaft steam turbines, ２０ yarrow type coal fired boilers, ２６５００ hp
-^Speed: ２１ knots (３９ km/h)
-^Armament: １２ １２ inch (３０５ mm) guns (４x３), ２０ ５.１ inch (１３０mm) guns, (２０x１), ８x７５mm guns, ４ x １８ inch torpedo tubes
-^Complement: １,２２０
-^Armament: ４ triple １２.５２, ２０ ５.１/５５, ８ ７５ mm, ４ ４７ mm, ４ MG, ４ １８ inch TT (sub)
-^Armor: ５-１１ inch belt, ３ inch (７,５cm) decks, １０ inch (２５cm) barbettes, １２ inch (３０cm) turrets, １２ inch CT
+^开工:１９１１年１０月３０日
+^下水:１９１３年１１月１日
+^完工:１９１５年７月６日
+^排水量:２２,６００吨标准,２４,０００吨满载
+^全长:１６７.８米（５５０英尺６英寸）
+^船宽:２７.３米（８９英尺７英寸）
+^吃水:８.４米（２７英尺７英寸）
+^动力:４轴蒸汽轮机,２０台亚罗式燃煤锅炉,２６５００马力
+^航速:２１节（３９公里/小时）
+^武器:１２门１２英寸（３０５毫米）火炮（４座三联）,２０门５.１英寸（１３０毫米）火炮（２０座单联）,８门７５毫米火炮,４具１８英寸鱼雷发射管
+^乘员:１２２０人
+^武器:４座三联１２.５２英寸,２０门５.１/５５,８门７５毫米,４门４７毫米,４挺机枪,４具１８英寸鱼雷发射管（潜水式）
+^装甲:５-１１英寸舷带,３英寸（７.５厘米）甲板,１０英寸（２５厘米）炮座,１２英寸（３０厘米）炮塔,１２英寸指挥塔
 ^
-^Imperatritsa Mariya Class Ships: Imperatritsa Mariya, Imperator Aleksander III, Ekaterina II, Imperator Nikolai I
+^玛利亚皇后级舰艇:玛利亚皇后号、沙皇亚历山大三世号、叶卡捷琳娜二世号、沙皇尼古拉一世号
 
 
 #PRTO_Borodino_BC
-^The Borodino-class is Russia's only battlecruiser class. They cannot be upgraded.
+^波罗底诺级是俄国唯一的战列巡洋舰级。无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{加成:}$LINK<舰炮火力支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空=GCON_AAA>
 ^
-^Click $LINK<here=GCON_Cruisers_Russian> to learn more about the generational evolution of Imperial Russian Navy cruisers in AoI. 
+^点击$LINK<此处=GCON_Cruisers_Russian>了解更多关于帝国时代(AoI)中帝国海军巡洋舰代际演进的信息。
 ^
-^{Total Hit Points @ Regular:} 11 (More...)
+^{常规总生命值:}１１（更多...）
 
 #DESC_PRTO_Borodino_BC
-^The four Borodino class (also referred to as Izmail class and not to be confused with the Borodino class pre-dreadnaught battleships of １９０５) battlecruisers of the Imperial Russian Navy were all laid down in December １９１３ at St. Petersburg, and were intended to serve in the Baltic Fleet. The ships were enlarged from the Gangut class battleships with twelve １４-inch guns in four triple turrets. A raised forecastle was used to improve sea-keeping and １３cm guns formed the secondary armament. The Russians tried to expedite the completion of these ships by ordering machinery from abroad, but new turbines had to be ordered after the outbreak of World War I.The ships were launched in １９１５-１９１６, but the outbreak of the Russian Revolution in １９１７ put a stop to their construction, which never resumed. The incomplete hulls were later sold for scrap by the Soviet Union.
+^波罗底诺级四艘（亦称伊兹梅尔级,不要与１９０５年的波罗底诺级前无畏战列舰混淆）战列巡洋舰均由圣彼得堡于１９１３年１２月铺设龙骨,计划服役于波罗的海舰队。这些舰艇由甘古特级战列舰放大而来,装有四座三联装十四英寸火炮共十二门。采用升高式船首以改善适航性,副炮为１３厘米火炮。俄国人试图通过从国外订购机械来加速这些舰艇的完工,但一战爆发后不得不重新订购新涡轮机。这些舰艇于１９１５-１９１６年间下水,但１９１７年俄国革命的爆发中断了建造,且再未复工。未完工的舰体后来被苏联出售作为废铁。
 ^
-^{General Characteristics}:
+^{一般特征}:
 ^
-^Displacement: ３２,５００ tons standard, ３８,０００ tons full load
-^Length: ２２２ m (７２８ ft ４ in) 
-^Beam: ５０.５ m (１６５ ft ８ in) 
-^Draught: １０.２ m (３３ ft ６ in)
-^Propulsion: ４ shaft Parsons-type turbines, ２５ mixed fired Yarrow-type boilers, ６８,０００ hp
-^Speed: ２６.５ knots (４９.１ km/h)
-^Complement: １,２５０
-^Armament: １２ 脳 １４ in (３６０ mm) guns (４脳３), ２４ 脳 １３０ mm (５.１ in) guns in casemates, ８ 脳 ７５ mm (３.０ in) guns, ４ 脳 ６３ mm (２.５ in) AA guns, ６ 脳 ２１ in (５３０ mm) torpedo tubes
-^Armour: Belt: ２３８ mm (９.４ in) Turrets: ２３８ mm (９.４ in) Decks: ６３ mm (２.５ in)
+^排水量:３２,５００吨标准,３８,０００吨满载
+^全长:２２２米（７２８英尺４英寸）
+^船宽:５０.５米（１６５英尺８英寸）
+^吃水:１０.２米（３３英尺６英寸）
+^动力:４轴帕森斯式涡轮机,２５台混合燃烧亚罗式锅炉,６８,０００马力
+^航速:２６.５节（４９.１公里/小时）
+^乘员:１２５０人
+^武器:１２门１４英寸（３６０毫米）火炮（４座三联）,２４门１３０毫米（５.１英寸）副炮（炮廓式）,８门７５毫米（３.０英寸）火炮,４门６３毫米（２.５英寸）防空炮,６具２１英寸（５３０毫米）鱼雷发射管
+^装甲:舷带:２３８毫米（９.４英寸）,炮塔:２３８毫米（９.４英寸）,甲板:６３毫米（２.５英寸）
 
 
 #PRTO_Pallada
-^The Pallada-class is Russia's first generation protected cruiser, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Bogatyr-class Protected
-Cruiser=PRTO_Bogatyr>.
+^帕拉达级是俄国第一代防护巡洋舰,且可$LINK<升级=GCON_Upgrade>为$LINK<博加特里级防护
+巡洋舰=PRTO_Bogatyr>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:}$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Cruisers_Russian> to learn more about the generational evolution of Imperial Russian Navy cruisers in AoI. 
+^点击$LINK<此处=GCON_Cruisers_Russian>了解更多关于帝国时代(AoI)中帝国海军巡洋舰代际演进的信息。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:}２（更多...）
 
 #DESC_PRTO_Pallada
-^{General Characteristics}:
+^{一般特征}:
 ^
-^Builders: Putilov Shipyard, St. Petersburg
-^Laid down: December 1895 
-^Launched: August 1899
-^Complement: 570
-^Length: 416' (126,8m) 
-^Beam: 55' 1" (16,8m) 
-^Draught 20' 9" (6,32m)
-^Armament : Main guns 14 x 5.9"(150mm)/45 (14 x 1), Secondary guns 2 x 3" (76mm)/30 (2 x 1), Torpedo tubes 3 x 14.9"
-(38cm)
-^Armour Deck: 1.5" - 2.5" (4-6,5 cm), C.T.: 2.5"
-^Engines 24 x Belleville boilers, 3 x vertical triple expansion, Shafts 3
-^Power output 11600ihp
-^Speed 20kts (37 km/h)
-^Range 2200NM (4050km) at 9kts
-^Fuel 1430 tons coal
+^建造方:圣彼得堡普提洛夫船厂
+^开工:１８９５年１２月
+^下水:１８９９年８月
+^乘员:５７０人
+^全长:４１６英尺（１２６.８米）
+^船宽:５５英尺１英寸（１６.８米）
+^吃水:２０英尺９英寸（６.３２米）
+^武器:主炮 １４门５.９英寸（１５０毫米）/４５（１４座单联）,副炮 ２门３英寸（７６毫米）/３０（２座单联）,鱼雷发射管 ３具１４.９英寸
+（３８厘米）
+^装甲甲板:１.５英寸-２.５英寸（４-６.５厘米）,指挥塔:２.５英寸
+^动力:２４台贝尔维尔锅炉,３台立式三胀式,３轴
+^功率输出:１１６００指示马力
+^航速:２０节（３７公里/小时）
+^航程:２２００海里（４０５０公里）/９节
+^燃料:１４３０吨煤
 ^
-^Pallada Class Ships: Pallada, Aurora, Diana
+^帕拉达级舰艇:帕拉达号、曙光号、戴安娜号
 
 
 #PRTO_Bogatyr
-^The Bogatyr is Russia's second generation protected cruiser, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Vladimir Monomakh=PRTO_General_Admiral>.
+^博加特里号是俄国第二代防护巡洋舰,可$LINK<升级=GCON_Upgrade>为$LINK<弗拉基米尔·莫诺马赫号=PRTO_General_Admiral>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:}$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Cruisers_Russian> to learn more about the generational evolution of Imperial Russian Navy cruisers in AoI. 
+^点击$LINK<此处=GCON_Cruisers_Russian>了解更多关于帝国时代(AoI)中帝国海军巡洋舰代际演进的信息。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:}３（更多...）
 
 #DESC_PRTO_Bogatyr
-^{General Characteristics}:
+^{一般特征}:
 ^
-^Laid Down: 9th December 1899 
-^Launched: 17th January 1901 
-^Commissioned: August 1902
-^Complement: 593
-^Displacement: 6550 tons std
-^Length x Width: 442' 6" (135m) x 51' 8" (15,75m) 
-^Draught: 22' 3" (6,8m)
-^Armament: Main guns 16 x 5.1" (130mm)/55 (16 x 1), Secondary guns 2 x 75mm (2,95 in), Torpedo tubes 6 x 17.9" (46cm) beam
-^Armour Deck: 3" (7,5cm), C.T.: 5.9" (15cm), Casemates: 3"
-^Engines: 16 x Normand Sigaudy boilers, 2 x vertical triple expansion
-^Power Output: 19,500ihp
-^Speed: 21kts (39 km/h)
-^Range: 2100NM (3900km) at 12kts
-^Fuel: 1020 tons coal
+^开工:１８９９年１２月９日
+^下水:１９０１年１月１７日
+^服役:１９０２年８月
+^乘员:５９３人
+^排水量:６５５０吨标准
+^长×宽:４４２英尺６英寸（１３５米）×５１英尺８英寸（１５.７５米）
+^吃水:２２英尺３英寸（６.８米）
+^武器:主炮 １６门５.１英寸（１３０毫米）/５５（１６座单联）,副炮 ２门７５毫米（２.９５英寸）,鱼雷发射管 ６具１７.９英寸（４６厘米）舷侧
+^装甲甲板:３英寸（７.５厘米）,指挥塔:５.９英寸（１５厘米）,炮廓:３英寸
+^动力:１６台诺曼-西高达锅炉,２台立式三胀式
+^功率输出:１９,５００指示马力
+^航速:２１节（３９公里/小时）
+^航程:２１００海里（３９００公里）/１２节
+^燃料:１０２０吨煤
 ^
-^Bogatyr Class Ships: Bogatyr, Oleg, Kagul, Pamiat, Merkuria
+^博加特里级舰艇:博加特里号、奥列格号、卡古尔号、帕米亚特号、梅尔库里亚号
 
 
 #PRTO_General_Admiral
-^The Vladimir Monomakh-class is Russia's first generation cruiser. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Bayan-class=PRTO_Bayan> cruiser.
+^弗拉基米尔·莫诺马赫级是俄国第一代巡洋舰。可$LINK<升级=GCON_Upgrade>为$LINK<巴扬级=PRTO_Bayan>巡洋舰。
 ^
-^{Bonuses:} None 
+^{加成:}无
 ^
-^Click $LINK<here=GCON_Cruisers_Russian> to learn more about the generational evolution of Imperial Russian Navy cruisers in AoI. 
+^点击$LINK<此处=GCON_Cruisers_Russian>了解更多关于帝国时代(AoI)中帝国海军巡洋舰代际演进的信息。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:}３（更多...）
 
 #DESC_PRTO_General_Admiral
-^Vladimir Monomakh, was an armoured cruiser in service with the Imperial Russian Navy. The vessel was named after Grand Prince Vladimir II Monomakh.
+^弗拉基米尔·莫诺马赫号是帝国海军服役的一艘装甲巡洋舰。该舰以大公弗拉基米尔二世·莫诺马赫命名。
 ^
-^{General Characteristics}:
-^Displacement: 5,593 long tons (5,683 t) 
-^Length: 90.3 m (296 ft 3 in) 
-^Beam: 15.85 m (52 ft 0 in) 
-^Draught: 8 m (26 ft 3 in) 
-^Propulsion: 2 shaft reciprocating vertical triple expansion (VTE) engines, 6 boilers, 7,000 shp (5,200 kW), 1100 tons coal 
-^Speed: 15.2 knots (17.5 mph; 28.2 km/h) 
-^Complement: [As built :] 566
-^[Refitted :] 490 
-^Armament: [As built :]
-^4 × 203 mm (8 in) guns
-^12 × 152 mm (6 in) guns
-^4 × 86 mm (3.4 in) guns
-^4 × 3-pounder guns
-^8 × 1-pounder guns
-^3 × 381 mm (15 in) torpedo tubes (above waterline)
-^[Refitted (1898) :]
-^5 × 152 mm (6 in) guns
-^8 × 120 mm (4.7 in) guns
-^8 × 3-pounder guns
-^8 × 1-pounder guns
-^3 × 381 mm (15 in) torpedo tubes 
-^Armour: Compound armour
-^Belt: 9-4.75 in (230-120 mm)
-^Deck: 3 in (76 mm)
-^Battery: 3-4 in (76-100 mm)
+^{一般特征}:
+^排水量:５,５９３长吨（５,６８３吨）
+^全长:９０.３米（２９６英尺３英寸）
+^船宽:１５.８５米（５２英尺０英寸）
+^吃水:８米（２６英尺３英寸）
+^动力:２轴往复式立式三胀式蒸汽机,６台锅炉,７,０００轴马力（５,２００千瓦）,１１００吨煤
+^航速:１５.２节（１７.５英里/小时;２８.２公里/小时）
+^乘员:[建成时:]５６６
+^[改装后:]４９０
+^武器:[建成时:]
+^４门２０３毫米（８英寸）火炮
+^１２门１５２毫米（６英寸）火炮
+^４门８６毫米（３.４英寸）火炮
+^４门３磅炮
+^８门１磅炮
+^３具３８１毫米（１５英寸）鱼雷发射管（水线上方）
+^[改装（１８９８年）:]
+^５门１５２毫米（６英寸）火炮
+^８门１２０毫米（４.７英寸）火炮
+^８门３磅炮
+^８门１磅炮
+^３具３８１毫米（１５英寸）鱼雷发射管
+^装甲:复合装甲
+^舷带:９-４.７５英寸（２３０-１２０毫米）
+^甲板:３英寸（７６毫米）
+^炮廓:３-４英寸（７６-１００毫米）
 
 
 #PRTO_Bayan
-^The Bayan-class is Russia's second (and last) generation cruiser, and it cannot be upgraded.
+^巴扬级是俄国第二代（也是最后一代）巡洋舰,无法升级。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort>
+^{加成:}$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Cruisers_Russian> to learn more about the generational evolution of Imperial Russian Navy cruisers in AoI. 
+^点击$LINK<此处=GCON_Cruisers_Russian>了解更多关于帝国时代(AoI)中帝国海军巡洋舰代际演进的信息。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:}３（更多...）
 
 #DESC_PRTO_Bayan
-^The Bayan displaced the tonnage of a battleship and although faster than a contemporary battleship, was not especially fast.
+^巴扬号拥有战列舰的排水量,虽然比同期战列舰更快,但并不特别快。
 ^
-^{General Characteristics}:
+^{一般特征}:
 ^
-^Laid Down: February １８９９ 
-^Launched: June １９００ 
-^Completed: April １９０３
-^Length: ４４９ft ７in (１３７.０３m) overall 
-^Beam: ５７ft ６in (１７.５２m) 
-^Draft: ２１ft ３in (６.４８m)
-^Displacement: ７,７７５ tons
-^Complement: ５６８
-^Armament: Two ８" (２０３mm)/４５ cal (２x１) turret mounted; eight ６" (１５２mm)/４５ cal (８x１) casemate mounted; sixteen １１ pdr;
-eight ３ pdr;  two １５ inch (３８cm) submerged torpedo tubes; (Other ３ sisterships had twenty １１ pdr, four ６ pdr in lieu of
-３ pdr and two １８ inch (４６cm) TT
-^Armor: Belt- ７-２ 陆 inch; Turrets- ６- ５ 录 inch (１４-１５ cm); Conning Tower- ５ 陆 inch (１４cm)
-^Machinery: ２６ Belleville Boilers, ２ shaft VTE, １６,５００ ihp; ２１ knots
-^Range: ２,１００nm (３９００km) at １２kn
+^开工:１８９９年２月
+^下水:１９００年６月
+^完工:１９０３年４月
+^全长:４４９英尺７英寸（１３７.０３米）总长
+^船宽:５７英尺６英寸（１７.５２米）
+^吃水:２１英尺３英寸（６.４８米）
+^排水量:７,７７５吨
+^乘员:５６８人
+^武器:两门８英寸（２０３毫米）/４５倍径（２座单联）炮塔式;八门６英寸（１５２毫米）/４５倍径（８座单联）炮廓式;十六门１１磅炮;
+八门３磅炮;两具１５英寸（３８厘米）水下鱼雷发射管;（其他３艘同级舰装二十门１１磅炮,四门６磅炮代替
+３磅炮和两具１８英寸（４６厘米）鱼雷发射管）
+^装甲:舷带- ７-２.５ 英寸;炮塔- ６-５.６２５ 英寸（１４-１５厘米）;指挥塔- ５.５ 英寸（１４厘米）
+^动力:２６台贝尔维尔锅炉,２轴立式三胀式,１６,５００指示马力;２１节
+^航程:２,１００海里（３９００公里）/１２节
 ^
-^Bayan Class Ships: Admiral Makarov, Bayan, Pallada
+^巴扬级舰艇:马卡洛夫海军上将号、巴扬号、帕拉达号
 
 
 #PRTO_Boyarin
-^The Boyarin-class is Russia's first generation light cruiser design, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Svetlana-class=PRTO_Svetlana> light cruiser.
+^博亚林级是俄国第一代轻巡洋舰设计,可$LINK<升级=GCON_Upgrade>为$LINK<斯韦特兰娜级=PRTO_Svetlana>轻巡洋舰。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+^{加成:}$LINK<快速护航／商船队袭击=GCON_FE_CR>
 ^
-^Click $LINK<here=GCON_Cruisers_Russian> to learn more about the generational evolution of Imperial Russian Navy cruisers in AoI. 
+^点击$LINK<此处=GCON_Cruisers_Russian>了解更多关于帝国时代(AoI)中帝国海军巡洋舰代际演进的信息。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:}３（更多...）
 
 #DESC_PRTO_Boyarin
-^The Boyarin (Russian: "Nobleman") was a light cruiser built for the Imperial Russian Navy. It was built by Burmeister & Wain in Copenhagen, Denmark. It served in the Russian Pacific Fleet and was sunk by a Russian mine near the entrance to Port Arthur, Manchuria.
+^博亚林号（俄语意为『贵族』）是帝国海军建造的一艘轻巡洋舰。由丹麦哥本哈根的伯迈斯特与瓦因船厂建造。服役于俄国太平洋舰队,在靠近中国满洲里旅顺港入口处被俄方水雷击沉。
 ^
-^{General Characteristics}:
+^{一般特征}:
 ^
-^Type: Light cruiser
-^Displacement: ３,２００ long tons (３,２５１ t)
-^Length: １０５.２ m (３４５ ft)
-^Beam: １２.５ m (４１ ft)
-^Draught: ４.８８ m (１６ ft)
-^Propulsion: ２ shaft reciprocating vertical triple-expansion (VTE) steam engines,
-^１６ Belleville coal-fired boilers, １１,５００ hp (８,６００ kW)
-^Speed: ２２ knots (２５ mph; ４１ km/h)
-^Complement: ２６６
-^Armament: ６ 脳 １２０ mm (５ in) guns, ８ 脳 ４７ mm (２ in) guns, ４ 脳 ３７ mm (１ in) guns, ５ 脳 ３８１ mm (１５ in) torpedo tubes
-^Armour: Belt: ５０ mm (２.０ in), Conning tower: ７６ mm (３ in)
+^类型:轻巡洋舰
+^排水量:３,２００长吨（３,２５１吨）
+^全长:１０５.２米（３４５英尺）
+^船宽:１２.５米（４１英尺）
+^吃水:４.８８米（１６英尺）
+^动力:２轴往复式立式三胀式蒸汽机,
+^１６台贝尔维尔燃煤锅炉,１１,５００马力（８,６００千瓦）
+^航速:２２节（２５英里/小时;４１公里/小时）
+^乘员:２６６人
+^武器:６门１２０毫米（５英寸）火炮,８门４７毫米（２英寸）火炮,４门３７毫米（１英寸）火炮,５具３８１毫米（１５英寸）鱼雷发射管
+^装甲:舷带:５０毫米（２.０英寸）,指挥塔:７６毫米（３英寸）
 
 
 #PRTO_Svetlana
-^The Svetlana-class is Russia's second generation light cruiser, and does not upgrade.
+^斯韦特兰娜级是俄国的第二代轻巡洋舰,且无法升级。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{奖励:} $LINK<快速护航/袭击商船=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_Cruisers_Russian> to learn more about the generational evolution of Imperial Russian Navy cruisers in AoI. 
-^{Total Hit Points @ Regular:} 4 (More...)
+^点击$LINK<此处=GCON_Cruisers_Russian>了解帝国时代(AoI)中俄罗斯帝国海军巡洋舰的世代演进。 
+{标准生命值:} ４ (More...)
 
 #DESC_PRTO_Svetlana
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid down: 10/18/1913
-^Length: 449ft 7in (158.4m) overall 
-^Beam: 57ft 6in (15.35m) 
-^Draft: 21ft 3in (5.7m)
-^Displacement: 6,800 tons
-^Complement: 878
-^Armament: 15 5.1 inch (130mm) guns; 4 4 inch (102mm) AA guns; 4 machine guns: 2 17.7 inch (45cm) torpedo tubes
-^Armor: Belt- 3 in (75mm); Gun shields 3 in (75mm); Conning Tower- 4.75 in (120mm)
-^Machinery: 16 Yarrow Boilers, 4 shaft turbine; 50,000 shp;
-^Speed: 29.5 knots (54.6 km/h)
+^开工:１０/１８/１９１３
+^全长:４４９英尺７英寸(１５８.４米)总长 
+^舰宽:５７英尺６英寸(１５.３５米) 
+^吃水:２１英尺３英寸(５.７米)
+^排水量:６,８００吨
+^乘员:８７８
+^武器:１５门５.１英寸(１３０毫米)炮;４门４英寸(１０２毫米)高射炮;４挺机枪;２具１７.７英寸(４５厘米)鱼雷发射管
+^装甲:舷侧-３英寸(７５毫米);炮盾-３英寸(７５毫米);指挥塔-４.７５英寸(１２０毫米)
+^动力:１６座雅罗锅炉,４轴汽轮机;５０,０００轴马力;
+^航速:２９.５节(５４.６公里/小时)
 ^
-^Svetlana Class Ships: Admiral Butakov, Admiral Spiridov, Admiral Grieg
+^斯韦特兰娜级舰艇:布塔科夫海军上将、斯皮里多夫海军上将、格里格海军上将
 
 
 
 #PRTO_Shestakov
-^The Shestakov-class is Russia's first generation destroyer, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Ilin-class
-Destroyer=PRTO_Ilin>.
+^舍斯塔科夫级是俄国的第一代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<伊林级
+驱逐舰=PRTO_Ilin>。
 ^
-^{Bonuses:} $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+{奖励:} $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Russian> to learn more about Russian torpedo boats and destroyer units in AoI. 
+^点击$LINK<此处=GCON_DD_and_SS_Russian>了解帝国时代(AoI)中俄罗斯帝国海军鱼雷艇与驱逐舰的世代演进。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{标准生命值:} ３ (More...)
 
 #DESC_PRTO_Shestakov
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid Down: 1905
-^Length: 244ft (74.4m) 
-^Beam: 27ft (8.28m) 
-^Draft: 9ft (2.74m)
-^Displacement: 640 tons
-^Machinery: 4 boilers, 2 shaft turbine; 6,500 shp;
-^Speed: 25 knots
-^Complement: 91
-^Armament: 1 4.75in (120mm), 5 2.95in (75mm) guns; 3 torpedo tubes
+^开工:１９０５
+^全长:２４４英尺(７４.４米) 
+^舰宽:２７英尺(８.２８米) 
+^吃水:９英尺(２.７４米)
+^排水量:６４０吨
+^动力:４座锅炉,２轴汽轮机;６,５００轴马力;
+^航速:２５节
+^乘员:９１
+^武器:１门４.７５英寸(１２０毫米)炮,５门２.９５英寸(７５毫米)炮;３具鱼雷发射管
 ^
-^Shestakov Class Ships: Leitenant Shestakov, Kapt Leitenant Baranov, Leitenant Zatzarenni, Kapitan Saken
+^舍斯塔科夫级舰艇:舍斯塔科夫中尉,巴拉诺夫海军上尉,扎察尔尼中尉,萨肯舰长
 
 
 #PRTO_Bespokoiny
-^The Bespokoiny-class is Russia's second generation destroyer. It does not upgrade because it is the primary anti-air defence ship for the Black Sea Fleet.
+^贝斯波科尼级是俄国的第二代驱逐舰。由于它担任黑海舰队主要的防空舰,因此无法升级。
 ^
-^{Bonuses:} $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{奖励:} $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<防空防御加成=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Russian> to learn more about Russian torpedo boats and destroyer units in AoI. 
+^点击$LINK<此处=GCON_DD_and_SS_Russian>了解帝国时代(AoI)中俄罗斯帝国海军鱼雷艇与驱逐舰的世代演进。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{标准生命值:} ３ (More...)
 
 #DESC_PRTO_Bespokoiny
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: １,１００ long tons (１,１００ t) standard, １,３２０ long tons (１,３４０ t) full load 
-^Length: ９８ m (３２１ ft ６ in) 
-^Beam: ９.３ m (３０ ft ６ in) 
-^Draught: ３.２ m (１０ ft ６ in) 
-^Propulsion: ２ shaft Brown Boverei turbinesm, ５ boilers, ２５,５００ hp 
-^Speed: ３４ knots (３９ mph; ６３ km/h) 
-^Complement: １２５ 
-^Armament: ３ 脳 ４ in (１００ mm) guns, ２ 脳 ４７ mm AA guns, ４ 脳 machine guns, １０ 脳 １８-inch (４５７ mm) torpedo tubes, (５脳２), ８０ mines
+^排水量:１,１００长吨(１,１００吨)标准,１,３２０长吨(１,３４０吨)满载 
+^全长:９８米(３２１英尺６英寸) 
+^舰宽:９.３米(３０英尺６英寸) 
+^吃水:３.２米(１０英尺６英寸) 
+^动力:２轴布朗·博韦里汽轮机,５座锅炉,２５,５００马力 
+^航速:３４节(３９英里/小时;６３公里/小时) 
+^乘员:１２５ 
+^武器:３×４英寸(１００毫米)炮,２×４７毫米高射炮,４×机枪,１０×１８英寸(４５７毫米)鱼雷发射管(５×２),８０枚水雷
 
 
 
 #PRTO_Ilin
-^The Ilin-class is Russia's third generation destroyer, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Kerch-class
-Destroyer=PRTO_Kerch>.
+^伊林级是俄国的第三代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<刻赤级
+驱逐舰=PRTO_Kerch>。
 ^
-^{Bonuses:} $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励:} $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Russian> to learn more about Russian torpedo boats and destroyer units in AoI. 
+^点击$LINK<此处=GCON_DD_and_SS_Russian>了解帝国时代(AoI)中俄罗斯帝国海军鱼雷艇与驱逐舰的世代演进。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{标准生命值:} ３ (More...)
 
 #DESC_PRTO_Ilin
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: １,２６０ tons (standard), １,４４０ tons (full load)
-^Length: ９８ m
-^Beam: ９.３ m
-^Draught: ３ m
-^Propulsion: ２ shaft AEG turbines, ４ Vulkan type boilers ３０,５００ hp
-^Speed: ３２ knots
-^Complement: １５０
-^Armament: 	４ 脳 ４-inch (１０２ mm) guns, １ x ４０ mm AA gun, ２ x machine guns, ９ 脳 １８-inch (４５７ mm) torpedo tubes (３ x ３), ５０ mines
+^排水量:１,２６０吨(标准),１,４４０吨(满载)
+^全长:９８米
+^舰宽:９.３米
+^吃水:３米
+^动力:２轴AEG汽轮机,４座Vulkan式锅炉,３０,５００马力
+^航速:３２节
+^乘员:１５０
+^武器:４×４英寸(１０２毫米)炮,１×４０毫米高射炮,２×机枪,９×１８英寸(４５７毫米)鱼雷发射管(３×３),５０枚水雷
 ^
-^Ilin Class Ships - Kapital Belli, Kapitan Izylmetev, Kapitan Kern, Kapitan I Ranga Miklucha-Maklai, Leitenant Ilin,
-Orfei, Azard, Desna, Grom, Letun, Pobeditel, Samson, Zabijaka, Gavriil, Konstantin, Vladimir
+^伊林级舰艇:贝利舰长,伊济尔梅捷夫舰长,克恩舰长,米克卢哈·马克莱一级舰长,伊林中尉,
+奥尔费,阿扎尔德,杰斯纳,格罗姆,列图恩,波别季捷利,萨姆松,扎比雅卡,加夫里尔,康斯坦丁,弗拉基米尔
 
 
 #PRTO_Izijaslav
-^The Izijaslav-class is Russia's fourth generation destroyer, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Kerch-class
-Destroyer=PRTO_Kerch>.
+^伊兹亚斯拉夫级是俄国的第四代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<刻赤级
+驱逐舰=PRTO_Kerch>。
 ^
-^{Bonuses:} $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励:} $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Russian> to learn more about Russian torpedo boats and destroyer units in AoI. 
+^点击$LINK<此处=GCON_DD_and_SS_Russian>了解帝国时代(AoI)中俄罗斯帝国海军鱼雷艇与驱逐舰的世代演进。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{标准生命值:} ３ (More...)
 
 #DESC_PRTO_Izijaslav
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: １,３５０ long tons (１,３７０ t) standard, １,４４０ long tons (１,４６０ t) full load 
-^Length: ９９.１ m (３２５ ft ２ in) 
-^Beam: ９.４ m (３０ ft １０ in) 
-^Draught: ３.０ m (９ ft １０ in) 
-^Propulsion: ２ shaft Brown Boverei turbines, ５ boilers, ２５,５００ hp 
-^Speed: ３３ knots (３８ mph; ６１ km/h) 
-^Complement: １５０ 
-^Armament: ５ 脳 ４ in (１００ mm) guns, ２ 脳 machine guns, ９ 脳 １８-inch (４５７ mm) torpedo tubes, (３脳３), ８０ mines
+^排水量:１,３５０长吨(１,３７０吨)标准,１,４４０长吨(１,４６０吨)满载 
+^全长:９９.１米(３２５英尺２英寸) 
+^舰宽:９.４米(３０英尺１０英寸) 
+^吃水:３.０米(９英尺１０英寸) 
+^动力:２轴布朗·博韦里汽轮机,５座锅炉,２５,５００马力 
+^航速:３３节(３８英里/小时;６１公里/小时) 
+^乘员:１５０ 
+^武器:５×４英寸(１００毫米)炮,２×机枪,９×１８英寸(４５７毫米)鱼雷发射管(３×３),８０枚水雷
 
 
 
 #PRTO_Kerch
-^The Kerch-class is Russia's fifth and final generation destroyer, and cannot be upgraded.
+^刻赤级是俄国第五代也是最后一代驱逐舰,无法再升级。
 ^
-^{Bonuses:} $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励:} $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Russian> to learn more about Russian torpedo boats and destroyer units in AoI. 
+^点击$LINK<此处=GCON_DD_and_SS_Russian>了解帝国时代(AoI)中俄罗斯帝国海军鱼雷艇与驱逐舰的世代演进。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{标准生命值:} ３ (More...)
 
 #DESC_PRTO_Kerch
-^The original plan called called four eight in the class but only four were completed before the Bolshevik Revolution of October 1917. The large destroyers of the Baltic Fleet had round funnels, while those of the Black Sea Fleet had oval funnels.
+^原计划建造八艘同级舰,但在１９１７年１０月布尔什维克革命前仅完工了四艘。波罗的海舰队的大型驱逐舰使用圆形烟囱,而黑海舰队的驱逐舰则采用椭圆形烟囱。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid down: May 31, 1916
-^Length: 334ft 6in (102m) 
-^Beam: 31ft 4in (9,55m) 
-^Draft: 10ft 6in (3,20m)
-^Displacement: 1326 tons normal; 1745 tons loaded
-^Armament: Four 4-inch (102mm) guns, One 40mm Gun; Twelve 18-inch (457mm) Torpedo Tubes 4x3; 80 mines
-^Machinery: Two Shafts; Parsons Turbines: Five Thornycroft Boilers 29,000 shp
-^Maximum Speed: 33 knots designed; 27 knots actual
-^Complement: 172
+^开工:１９１６年５月３１日
+^全长:３３４英尺６英寸(１０２米) 
+^舰宽:３１英尺４英寸(９.５５米) 
+^吃水:１０英尺６英寸(３.２０米)
+^排水量:１,３２６吨标准;１,７４５吨满载
+^武器:四门４英寸(１０２毫米)炮,一门４０毫米炮;十二具１８英寸(４５７毫米)鱼雷发射管(４×３);８０枚水雷
+^动力:双轴;帕森斯汽轮机:五座桑尼克罗夫特锅炉,２９,０００轴马力
+^最高航速:设计３３节;实际２７节
+^乘员:１７２
 ^
-^Kerch Class Ships: Fidonisi, Gadzhibei, Kaliakriya, Kerch
+^刻赤级舰艇:菲多尼西,加吉别伊,卡利亚克里亚,刻赤
 
 
 
 #PRTO_Puilki
-^The Puilki-class is Russia's first generation torpedo boat, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Shestakov-class
-Destroyer=PRTO_Shestakov>.
+^普伊尔基级是俄国的第一代鱼雷艇,可$LINK<升级=GCON_Upgrade>为$LINK<舍斯塔科夫级
+驱逐舰=PRTO_Shestakov>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC> 
+{奖励:} $LINK<控制范围=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Russian> to learn more about Russian torpedo boats and destroyer units in AoI. 
+^点击$LINK<此处=GCON_DD_and_SS_Russian>了解帝国时代(AoI)中俄罗斯帝国海军鱼雷艇与驱逐舰的世代演进。 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{标准生命值:} ２ (More...)
 
 #DESC_PRTO_Puilki
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid down: 1895
-^Length: 180ft (55m) 
-^Beam: 18.5ft (5.6m)
-^Displacement: 300 tons
-^Armament: 1 12 pounder; 2 torpedo tubes
-^Machinery: Two Shafts VTE
-^Maximum Speed: 27
-^Complement: 65
+^开工:１８９５
+^全长:１８０英尺(５５米) 
+^舰宽:１８.５英尺(５.６米)
+^排水量:３００吨
+^武器:１门１２磅炮;２具鱼雷发射管
+^动力:双轴立式三胀蒸汽机
+^最高航速:２７节
+^乘员:６５
 ^
-^Puilki Class Ships - Kretchet (later Puilki), Korshun (later Poslushni), Yastreb (later Prochni), Nyrok (later
-Porazhayushchi),  Berkut (later Pronzitelni), Kondor (later Ryeshitelni), Gagara (later Prozorlivi), Voron (later
-Ryezvi), Filin (later Reivi),  Sova (later Ryani), Albatross (later Podvizhni), Drozd (later Razyashchi), Dyatel (later
-Rastoropni), Lebed (later Strogi),  Pelikan (later Smyetlivi), Pavlin (later Sviryepi), Fazan (later Stremitelni),
-Bekas (later Serditi), Gorlitza (later Smyeli),  Perepel (later Skori), Shtchegol (Statni), Baklan (later Silni), Kulik
-(later Steregushchi), Gratch (later Storozhevoi),  Skvoretz (later Strashni), Strij (later Stroini)
+^普伊尔基级舰艇:克雷切特号(后普伊尔基号),科尔顺号(后波斯卢什尼号),雅斯特列布号(后普罗奇尼号),尼罗克号(后
+波罗扎胡什奇号),别尔库特号(后普龙济捷利尼号),孔多尔号(后列舍捷利尼号),加加拉号(后普罗佐尔利维号),沃龙号(后
+列兹维号),菲利恩号(后列伊维号),索瓦号(后里亚尼号),信天翁号(后波德维日尼号),德罗兹德号(后拉兹亚什奇号),佳捷利号(后
+拉斯托罗普尼号),列别季号(后斯特罗吉号),鹈鹕号(后斯梅特利维号),巴甫林号(后斯维里皮号),法赞号(后斯特列米捷利尼号),
+别卡斯号(后谢尔季季号),戈尔利察号(后斯梅利号),佩列佩利号(后斯科里号),谢奇戈利号(斯塔特尼号),巴克兰号(后锡利尼号),库利克号
+(后斯捷列古什奇号),格拉奇号(后斯托罗热沃伊号),斯克沃列茨号(后斯特拉什尼号),斯特里伊号(后斯特罗伊尼号)
 
 
 #PRTO_Boiki
-^The Boiki-class is Russia's second generation torpedo boat, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Bespokoiny-class
-Destroyer=PRTO_Bespokoiny>.
+^博伊基级是俄国的第二代鱼雷艇,可$LINK<升级=GCON_Upgrade>为$LINK<贝斯波科尼级
+驱逐舰=PRTO_Bespokoiny>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC> 
+{奖励:} $LINK<控制范围=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Russian> to learn more about Russian torpedo boats and destroyer units in AoI. 
+^点击$LINK<此处=GCON_DD_and_SS_Russian>了解帝国时代(AoI)中俄罗斯帝国海军鱼雷艇与驱逐舰的世代演进。 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{标准生命值:} ２ (More...)
 
 #DESC_PRTO_Boiki
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid down: 1900
-^Length: 334ft 6in (102m) 
-^Beam: 31ft 4in (9,55m) 
-^Draft: 10ft 6in (3,20m)
-^Displacement: 480 tons max
-^Armament: One 2.95-inch (75mm) gun, 5 3-pounder (47mm) Hotchkiss Guns; 3 15-inch (38cm) Torpedo Tubes;
-^Machinery: 4 Yarrow type boilers; 2 shaft vertical triple expansion
-^Maximum Speed: 26 knots designed; 27 knots actual
-^Complement: 76
+^开工:１９００
+^全长:３３４英尺６英寸(１０２米) 
+^舰宽:３１英尺４英寸(９.５５米) 
+^吃水:１０英尺６英寸(３.２０米)
+^排水量:４８０吨最大
+^武器:一门２.９５英寸(７５毫米)炮,５门３磅(４７毫米)霍奇基斯炮;３具１５英寸(３８厘米)鱼雷发射管;
+^动力:４座雅罗式锅炉;２轴立式三胀蒸汽机
+^最高航速:设计２６节;实际２７节
+^乘员:７６
 ^
-^Boiki Class Ships: Akuvla (later Boiki), Bychok (later Buini), Makrel (later Burni), Nalim (later Bravi),  Okun
-(later Blestyashtchi), Plotva (later Buistri), Peskar (later Bodri), Keta (later Byedovi), Paltus (later Bezuprechni),
-Sig (later Vidni), Karp (later Zavidni), Beluga (later Zaveytni), Zadorni, Zorki, Zvonki, Zhivoi, Zhivuchi, Zhutki,
-Zharki,  Gromki, Grozni, Gromyaschi
+^博伊基级舰艇:阿库夫拉号(后博伊基号),贝乔克号(后布伊尼号),马克列尔号(后布尔尼号),纳利姆号(后布拉维号),奥库恩号
+(后布列斯佳什奇号),普洛特瓦号(后布伊斯特里号),别斯卡尔号(后博德里号),克塔号(后别多维号),帕尔图斯号(后别祖普列奇尼号),
+西格号(后维德尼号),卡尔普号(后扎维德尼号),别卢加号(后扎韦特尼号),扎多尔尼号,佐尔基号,兹冯基号,日沃伊号,日武奇号,日特基号,
+日阿尔基号,格罗姆基号,格罗兹尼号,格罗米亚希号
 
 
 #PRTO_Kasatka
-^The Kasatka-class is Russia's first generation submarine. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Nerpa-Class
-Submarine=PRTO_Nerpa>. 
+^海豚级是俄国的第一代潜艇,可$LINK<升级=GCON_Upgrade>为$LINK<涅尔帕级
+潜艇=PRTO_Nerpa>。 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{注意!} 本单位将在海洋地块$LINK<沉没=GCON_Sink>!
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units> 
+{奖励:} $LINK<隐形=GCON_Invisible_Units> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Russian> to learn more about Russian submarine units in AoI. 
+^点击$LINK<此处=GCON_DD_and_SS_Russian>了解帝国时代(AoI)中俄罗斯帝国海军潜艇的世代演进。 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{标准生命值:} ２ (More...)
 
 #DESC_PRTO_Kasatka
-^The Kasatka was an early class of small coastal steam driven submarines.
+^海豚级是早期的小型沿海蒸汽动力潜艇。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid down: 1904
-^Length: 109.9 feet (33.5m) 
-^Beam: 11.5 feet (3.5m) 
-^Draft: 11.2 feet (3.4m)
-^Displacement: 140 tons surface; 177 tons submerged.
-^Machinery: 1 shaft petrol or diesel: 200 BHP. 1 electric motor 100 ehp.
-^Speed: 8.5 knots surface  and 5.5 Kts submerged.
-^Armament: Four external 18 inch torpedoes in drop collars.
-^Crew: 24
+^开工:１９０４
+^全长:１０９.９英尺(３３.５米) 
+^舰宽:１１.５英尺(３.５米) 
+^吃水:１１.２英尺(３.４米)
+^排水量:１４０吨水上;１７７吨水下
+^动力:单轴汽油机或柴油机:２００制动马力。单台电动机１００电马力。
+^航速:水上８.５节,水下５.５节
+^武器:四枚外挂１８英寸鱼雷,使用投放式发射筒
+^乘员:２４
 ^
-^Kasatka Class Ships: Feldmarshal Graf Sheremetev, Kasatka, Makrel, Okum, Nalem, Skat
+^海豚级舰艇:舍列梅捷夫元帅伯爵号,喀沙特卡号,马克列尔号,奥库姆号,纳列姆号,斯卡特号
 
 
 #PRTO_Kaiman
-^The Kaiman is Russia's second generation submarine, and $LINK<upgrades=GCON_Upgrade> to the $LINK<AG Class Submarine=PRTO_AG>. 
+^凯曼级是俄国的第二代潜艇,可$LINK<升级=GCON_Upgrade>为$LINK<AG级潜艇=PRTO_AG>。 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{注意!} 本单位将在海洋地块$LINK<沉没=GCON_Sink>!
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units> 
+{奖励:} $LINK<隐形=GCON_Invisible_Units> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Russian> to learn more about Russian submarine units in AoI. 
+^点击$LINK<此处=GCON_DD_and_SS_Russian>了解帝国时代(AoI)中俄罗斯帝国海军潜艇的世代演进。 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{标准生命值:} ２ (More...)
 
 #DESC_PRTO_Kaiman
-^The Kaiman class were small coastal submarines, based on the designs of Simon Lake, who also provided the design for the G-1 American Submarine. They were commissioned in 1911 in the Baltic Fleet.
+^凯曼级是小型沿海潜艇,由西蒙·莱克设计,他同时也为美国G-１潜艇提供了设计方案。该级于１９１１年在波罗的海舰队服役。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid down: November 1907
-^Builders: Crichton shipbuilding Yard in St Petersburg
-^Displacement: 409 tons and 482 tons full load
-^Crew: 34
-^Speed: 10.5 knots  and 7 Kts. submerged
-^Armament: Four 18 inch torpedo Tubes
+^开工:１９０７年１１月
+^建造方:圣彼得堡克里顿造船厂
+^排水量:４０９吨,满载４８２吨
+^乘员:３４
+^航速:水上１０.５节,水下７节
+^武器:四具１８英寸鱼雷发射管
 ^
-^Kaiman Class Ships - Kaiman, Alligator, Drakon, Krokodil
+^凯曼级舰艇:凯曼号,阿利加托尔号,德拉孔号,克罗科迪尔号
 
 
 
 #PRTO_Nerpa
-^The Nerpa-class is Russia's third generation submarine, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<AG-class=PRTO_AG> submarine. 
+^海豹级是俄国第三代潜艇,可$LINK<升级=GCON_Upgrade>为$LINK<AG级=PRTO_AG>潜艇。
 ^
-^{BEWARE!} This unit can $LINK<sink=GCON_Sink> in Ocean tiles!
+{警告!}本单位可能在深海地块$LINK<沉没=GCON_Sink>!
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>
+{加成:}$LINK<隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>
 ^
-^Click $LINK<here=GCON_DD_and_SS_Russian> to learn more about Russian submarine units in AoI. 
+^点击$LINK<此处=GCON_DD_and_SS_Russian>了解帝国时代(AoI)中俄国潜艇单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值:}２(More...)
 
 #DESC_PRTO_Nerpa
-^This was one of the largest class of submarines built for the Imperial Russian Navy.
+^这是帝俄海军所建造的最大级别潜艇之一。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Builders: Baltic Shipyard, Nikolaiev, Russia
-^Laid down: 1911 
-^Launched:  October 19, 1913 
-^Commissioned: February 26, 1915
-^Complement: 47
-^Maximum depth: 108ft (33m)
-^Displacement: 645 tons surfaced; 758 tons submerged
-^Length: 219ft 8in (67m); Beam: 14ft 7in (4,5m); Draft: 12ft 8in (3,9m)
-^Armament:  2 bow and 2 stern 17.9in (46cm) torpedo tubes; 8 drop collars; Guns 1 x 57mm (2,25in), 1 x 47mm (1,85in)
-^Machinery: 2 x diesel engines; 2 x electric motors; 1000bhp diesel, 800hp electric motors; Shafts 2
-^Speed: 10.8kts (surfaced), 8.0kts (submerged)
-^Range: 2,400 NM (4.500km) surfaced; 160NM (300km) submerged
+^建造方:俄国尼古拉耶夫波罗的海船厂
+^开工:１９１１
+^下水:１９１３年１０月１９日
+^服役:１９１５年２月２６日
+^乘员:４７
+^最大潜深:１０８英尺（３３米）
+^排水量:水上６４５吨;水下７５８吨
+^全长:２１９英尺８英寸（６７米）;宽:１４英尺７英寸（４.５米）;吃水:１２英尺８英寸（３.９米）
+^武器:２具艇首和２具艇尾１７.９英寸（４６厘米）鱼雷发射管;８具投放式鱼雷;炮 １×５７毫米（２.２５英寸）炮,１×４７毫米（１.８５英寸）炮
+^机械:２台柴油机;２台电动机;１０００马力柴油机,８００马力电动机;轴 ２
+^速度:水上１０.８节,水下８.０节
+^航程:水上２,４００海里（４,５００公里）;水下１６０海里（３００公里）
 ^
-^Nerpa Class Ships: Morzh, Nerpa, Tyulen
+^海豹级舰艇:莫尔日号、涅尔帕号、秋列尼号
 
 
 #PRTO_AG
-^The AG-class is Russia's fourth and final generation submarine class, and they cannot be upgraded. 
+^AG级是俄国第四代也是最后一代潜艇,无法升级。
 ^
-^{BEWARE!} This unit can $LINK<sink=GCON_Sink> in Ocean tiles!
+{警告!}本单位可能在深海地块$LINK<沉没=GCON_Sink>!
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+{加成:}$LINK<隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>
 ^
-^Click $LINK<here=GCON_DD_and_SS_Russian> to learn more about Russian submarine units in AoI. 
+^点击$LINK<此处=GCON_DD_and_SS_Russian>了解帝国时代(AoI)中俄国潜艇单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值:}２(More...)
 
 #DESC_PRTO_AG
-^The AG class were built to the same design by Holland as boats supplied to Britain, the United States and Italy. They were built in the United States and then delivered to the Baltic and Black Sea navy yards in sections to be assembled. This was the last class of submarine to enter service with the Imperial Russian Navy.
+^AG级由霍兰公司按相同设计建造,该设计也用于供应给英国、美国和意大利的潜艇。该级潜艇在美国建造,后运至波罗的海与黑海海军船厂分部件组装。这是帝俄海军最后服役的一级潜艇。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Completed: 1916
-^Displacement: 355 tons (surfaced), 433 tons (submerged)
-^Length: 151 ft (46m) 
-^Beam: 16 ft (4.9m) 
-^Draft: 12 ft 6in (3.8m)
-^Machinery: 2 x NLSE diesel engines, 2 x electric motors, 2 shafts, 2 x 60 cell batteries, 920hp (surfaced) 640hp submerged
-^Speed: 13 knots (surfaced), 11 knots (submerged)
-^Range: 1,600 miles (3000km) at 10 knots (surfaced), 100 miles (185km) at 2 knots (submerged) 
-^Max depth: 180ft (55m)
-^Complement: 30
-^Armament:  1 x 47 mm (1,85in) Gun, 4 x 18 -inch (46cm) Torpedo Tubes (Bow), 8 torpedoes
+^建成:１９１６
+^排水量:水上３５５吨,水下４３３吨
+^全长:１５１英尺（４６米）
+^宽:１６英尺（４.９米）
+^吃水:１２英尺６英寸（３.８米）
+^机械:２台NLSE柴油机,２台电动机,２轴,２组６０单元电池;水上９２０马力,水下６４０马力
+^速度:水上１３节,水下１１节
+^航程:１０节时１６００英里（３,０００公里）（水上）,２节时１００英里（１８５公里）（水下）
+^最大潜深:１８０英尺（５５米）
+^乘员:３０
+^武器:１×４７毫米（１.８５英寸）炮,４×１８英寸（４６厘米）鱼雷发射管（艇首）,８枚鱼雷
 ^
-^AG Class Ships: 11 boats with pennant numbers in the range AG11 through AG28
+^AG级舰艇:编号从AG１１至AG２８共１１艘
 
 
 
@@ -13975,246 +13974,246 @@ Submarine=PRTO_Nerpa>.
 
 
 #PRTO_Svea
-^This is a first generation coastal battleship for Scandinavia. It $LINK<disappears=GCON_Obsolete> from the build queue when the $LINK<Tordenskjold-class=PRTO_Tordenskjold> becomes available.
+^这是斯堪的纳维亚的第一代海岸战列舰。当$LINK<托登肖尔级=PRTO_Tordenskjold>可建造后,它将$LINK<消失=GCON_Obsolete>于建造队列。
 ^
-^{Bonuses:} none 
+{加成:}无
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告!}本单位在深海地块会$LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_Sea_Scandinavia> to learn more about Scandinavian seas units in AoI. 
+^点击$LINK<此处=GCON_Sea_Scandinavia>了解帝国时代(AoI)中斯堪的纳维亚海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值:}３(More...)
 
 #DESC_PRTO_Svea
-^{General Characteristics}:
+{基本参数}:
 ^
-^Displacement: 3393 tons 
-^Length: 258 1/2 feet 
-^Beam: 47.9 feet 
-^Draught: 18 feet
-^Machinery 6 cylindrical boilers, 2 screws. 4650 IHP
-^Speed: 15 knots
-^Armor: 11 3/4" belt, 7 1/2" turrets, 2 " deck, 10 1/2" tower
-^Armament: 1 8.3 inch, 7 6 inch, 9 6 pder, 1 15" torpedo tube
-^Complement: 265 
+^排水量:３３９３吨
+^全长:２５８ １/２英尺
+^宽:４７.９英尺
+^吃水:１８英尺
+^机械:６座圆柱形锅炉,２轴,４６５０指示马力
+^速度:１５节
+^装甲:１１ ３/４英寸侧装甲带,７ １/２英寸炮塔,２英寸甲板,１０ １/２英寸司令塔
+^武器:１门８.３英寸炮,７门６英寸炮,９门６磅炮,１具１５英寸鱼雷发射管
+^乘员:２６５
 
 
 
 #PRTO_Tordenskjold
-^This is a second generation coastal battleship for Scandinavia. It $LINK<disappears=GCON_Obsolete> from the build queue when the $LINK<Oden-class=PRTO_Oden> becomes available.
+^这是斯堪的纳维亚的第二代海岸战列舰。当$LINK<奥登级=PRTO_Oden>可建造后,它将$LINK<消失=GCON_Obsolete>于建造队列。
 ^
-^{Bonuses:} none 
+{加成:}无
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告!}本单位在深海地块会$LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_Sea_Scandinavia> to learn more about Scandinavian seas units in AoI. 
+^点击$LINK<此处=GCON_Sea_Scandinavia>了解帝国时代(AoI)中斯堪的纳维亚海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值:}３(More...)
 
 #DESC_PRTO_Tordenskjold
-^The Tordenskjold class of coastal defence ships was ordered by Norway as part as the general rearmament in the time leading up to the events in １９０５ - when Norway broke out of the union with Sweden - the two ships in the class (Tordenskjold and Harald Haarfagre) remained the backbone (alongside the slightly newer Eidsvold class) of the Royal Norwegian Navy until they were considered 'unfit for war' in the mid １９３０'s.
+^托登肖尔级海岸防御舰由挪威订购,作为１９０５年事件前整体重整军备计划的一部分(当时挪威脱离瑞典联盟)。该级两艘舰(托登肖尔号与哈拉尔·哈夫格雷号)与略新型的埃兹沃尔级一同,撑起了挪威皇家海军的脊梁,直至２０世纪３０年代中期被认为不适于作战。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Displacement: ３,８５２ long tons (３,９１４ t) 
-^Length: ９２.６６ m (３０４ ft ０ in) 
-^Beam: １４.７８ m (４８ ft ６ in) 
-^Draught: ５.３８ m (１７ ft ８ in) 
-^Propulsion: Coal-fired reciprocating steam engines, ４,５００ hp (３,３５６ kW) 
-^Speed: １６.９ knots (１９.４ mph; ３１.３ km/h) 
-^Complement: ２４５ 
-^Armament:
-^２ 脳 ２１ cm (８.３ in)/４５ guns
-^６ 脳 １２ cm (４.７ in)/４５ guns
-^６ 脳 ７.６ cm (３ in)/４０ guns
-^６ 脳 １-pounder QF guns
-^２ 脳 ４５ cm (１８ in) submerged torpedo tubes
-^Armour: Harvey armor
-^Belt : ７ in (１７８ mm)
-^Turrets : ８ in (２０３ mm)
+^排水量:３,８５２长吨（３,９１４吨）
+^全长:９２.６６米（３０４英尺０英寸）
+^宽:１４.７８米（４８英尺６英寸）
+^吃水:５.３８米（１７英尺８英寸）
+^动力:燃煤往复式蒸汽机,４,５００马力（３,３５６千瓦）
+^速度:１６.９节（１９.４英里/小时;３１.３公里/小时）
+^乘员:２４５
+^武器:
+^２门２１厘米（８.３英寸）/４５口径炮
+^６门１２厘米（４.７英寸）/４５口径炮
+^６门７.６厘米（３英寸）/４０口径炮
+^６门１磅QF速射炮
+^２具４５厘米（１８英寸）水下鱼雷发射管
+^装甲:哈维式装甲
+^侧装甲带:７英寸（１７８毫米）
+^炮塔:８英寸（２０３毫米）
 
 #PRTO_Oden
-^This is a third generation coastal battleship for Scandinavia. It $LINK<disappears=GCON_Obsolete> from the build queue when the $LINK<Eidsvold-class=PRTO_Eidsvold> becomes available.
+^这是斯堪的纳维亚的第三代海岸战列舰。当$LINK<埃兹沃尔级=PRTO_Eidsvold>可建造后,它将$LINK<消失=GCON_Obsolete>于建造队列。
 ^
-^{Bonuses:} none 
+{加成:}无
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告!}本单位在深海地块会$LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_Sea_Scandinavia> to learn more about Scandinavian seas units in AoI. 
+^点击$LINK<此处=GCON_Sea_Scandinavia>了解帝国时代(AoI)中斯堪的纳维亚海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值:}３(More...)
 
 #DESC_PRTO_Oden
-^{General Characteristics}:
+{基本参数}:
 ^
-^Displacement: 3715 tons 
-^Length: 278 1/4 feet 
-^Beam: 48 1/2 feet 
-^Draught: 18 1/3 feet
-^Machinery 6 cylindrical boilers, 2 screws. 5000 IHP
-^Speed: 16 knots
-^Range: 2530 miles at 10 knots
-^Armor: 10" belt, 10" turrets, 2 " deck, 9 3/4" tower
-^Armament: 2 10 inch, 6 4.7 inch, 8 3 pder
-^Complement: 243 
+^排水量:３７１５吨
+^全长:２７８ １/４英尺
+^宽:４８ １/２英尺
+^吃水:１８ １/３英尺
+^机械:６座圆柱形锅炉,２轴,５０００指示马力
+^速度:１６节
+^航程:１０节时２５３０英里
+^装甲:１０英寸侧装甲带,１０英寸炮塔,２英寸甲板,９ ３/４英寸司令塔
+^武器:２门１０英寸炮,６门４.７英寸炮,８门３磅炮
+^乘员:２４３
 
 
 
 #PRTO_Eidsvold
-^This is a fourth generation coastal battleship for Scandinavia. It $LINK<disappears=GCON_Obsolete> from the build queue when the $LINK<Dristigheten-class=PRTO_Dristigheten> becomes available.
+^这是斯堪的纳维亚的第四代海岸战列舰。当$LINK<德里斯蒂格滕级=PRTO_Dristigheten>可建造后,它将$LINK<消失=GCON_Obsolete>于建造队列。
 ^
-^{Bonuses:} none 
+{加成:}无
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告!}本单位在深海地块会$LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_Sea_Scandinavia> to learn more about Scandinavian seas units in AoI. 
+^点击$LINK<此处=GCON_Sea_Scandinavia>了解帝国时代(AoI)中斯堪的纳维亚海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值:}４(More...)
 
 #DESC_PRTO_Eidsvold
-^The Eidsvold class was a class of coastal battleships (also referred to as coastal defence ship), two of which where built for the Royal Norwegian Navy in １８９９ by Armstrong Whitworth. The class consisted of two ships, the HNoMS Eidsvold and HNoMS Norge. Locally they were referred to as panserskip (lit.: armoured ship). Built as part of the general rearmament in the time leading up to the events in １９０５, the two ships of the Eidsvold class remained, along with the slightly older Tordenskjold class, the backbone of the Norwegian Navy until the German invasion of Norway in １９４０. Norge and Eidsvold were the largest vessels in the Norwegian Navy, displacing ４,２３３ tons and crewed by ２７０ men. It was intended to augment the Norwegian Panserskip fleet with the two ships of the Bj脙赂rgvin class, ordered in １９１２, but both were confiscated by the British Navy at the outbreak of WWI.
+^埃兹沃尔级是一级海岸战列舰(亦称海岸防御舰),其中两艘于１８９９年由阿姆斯特朗-惠特沃斯公司为挪威皇家海军建造。该级由两舰组成,即埃兹沃尔号和挪威号。当地俗称panserskip(字面意思为装甲舰)。作为１９０５年事件前整体重整军备的一部分,埃兹沃尔级两舰与稍旧的托登肖尔级共同撑起挪威海军的脊梁,直至１９４０年德国入侵挪威。挪威号和埃兹沃尔号是挪威海军最大的舰艇,排水量４,２３３吨,编制人员２７０名。原本计划以１９１２年订购的两艘比约尔格温级舰扩充挪威海岸装甲舰舰队,但一战爆发时两舰均被英国海军强行征用。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Displacement: ４,２３３ tons 
-^Length: ９４.６０ m 
-^Beam: １５.７０ m 
-^Draft: ５.４０ m 
-^Speed: １７.２ knots (３１.８ km/h) 
-^Complement: ２７０ 
-^Power: ４,５００ shp (３,３５５.６ KW) Drive: Reciprocating steam engines Fuel: Coal 
-^Armament: ２ x ２１ cm (８.２６ inch) guns
-^６ x １５ cm (５.９０ inch) guns
-^８ x ７.６ cm (３ inch) guns
-^４ x BR ４.７cm/５０cal (３pdr)
-^２ x ４５ cm (１８ inch) submerged torpedo tubes
-^Armour Belt:６ inches (１７.７８ cm)
-^Turrets:９ inch (２０.３２ cm)
+^排水量:４,２３３吨
+^全长:９４.６０米
+^宽:１５.７０米
+^吃水:５.４０米
+^速度:１７.２节（３１.８公里/小时）
+^乘员:２７０
+^功率:４,５００轴马力（３,３５５.６千瓦）传动:往复式蒸汽机燃料:煤
+^武器:２×２１厘米（８.２６英寸）炮
+^６×１５厘米（５.９０英寸）炮
+^８×７.６厘米（３英寸）炮
+^４×BR ４.７厘米/５０口径炮（３磅）
+^２×４５厘米（１８英寸）水下鱼雷发射管
+^装甲:侧装甲带６英寸（１７.７８厘米）
+^炮塔:９英寸（２０.３２厘米）
 
 #PRTO_Dristigheten
-^This is a fifth generation coastal battleship for Scandinavia. It $LINK<disappears=GCON_Obsolete> from the build queue when the $LINK<脛ran-class=PRTO_Aran> becomes available.
+^这是斯堪的纳维亚的第五代海岸战列舰。当$LINK<埃兰级=PRTO_Aran>可建造后,它将$LINK<消失=GCON_Obsolete>于建造队列。
 ^
-^{Bonuses:} none 
+{加成:}无
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告!}本单位在深海地块会$LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_Sea_Scandinavia> to learn more about Scandinavian seas units in AoI. 
+^点击$LINK<此处=GCON_Sea_Scandinavia>了解帝国时代(AoI)中斯堪的纳维亚海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规生命值:}４(More...)
 
 #DESC_PRTO_Dristigheten
-^{General Characteristics}:
+{基本参数}:
 ^
-^Complete 1900
-^Displacement: 3620 tons 
-^Length: 285 feet 
-^Beam: 48 1/2 feet 
-^Draught: 17 feet
-^Machinery 8 boilers, 2 screws. 5000 IHP
-^Speed: 16 knots
-^Range: 2040 miles at 10 knots
-^Armor: 8" belt, 8" turrets, 2 " deck, 8" tower
-^Armament: 2 8.3 inch, 6 6 inch, 10 6 pdr, 2 18 inch torpedo tubes. 
-^Complement: 262 
+^建成 １９００
+^排水量:３６２０吨
+^全长:２８５英尺
+^宽:４８ １/２英尺
+^吃水:１７英尺
+^机械:８座锅炉,２轴,５０００指示马力
+^速度:１６节
+^航程:１０节时２０４０英里
+^装甲:８英寸侧装甲带,８英寸炮塔,２英寸甲板,８英寸司令塔
+^武器:２门８.３英寸炮,６门６英寸炮,１０门６磅炮,２具１８英寸鱼雷发射管。
+^乘员:２６２
 
 
 
 
 #PRTO_Aran
-^This is a sixth generation coastal battleship for Scandinavia. It $LINK<disappears=GCON_Obsolete> from the build queue when the $LINK<Bj酶rgvin-class=PRTO_Bjorgvin> becomes available.
+^这是斯堪的纳维亚的第六代海岸战列舰。当$LINK<比约尔格温级=PRTO_Bjorgvin>可建造后,它将$LINK<消失=GCON_Obsolete>于建造队列。
 ^
-^{Bonuses:} none 
+{加成:}无
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告!}本单位在深海地块会$LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_Sea_Scandinavia> to learn more about Scandinavian seas units in AoI. 
+^点击$LINK<此处=GCON_Sea_Scandinavia>了解帝国时代(AoI)中斯堪的纳维亚海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规生命值:}４(More...)
 
 #DESC_PRTO_Aran
-^HMS 脛ran (Swedish language: "Honour") was a Swedish first class coastal defence ship (Pansarskepp). She was used briefly during World War II in the Baltic sea first in the 脜lands eskader later in the Karlskrona eskader. This type of ship is commonly known as a coastal defence battleship. Having entered service on ７ September １９０２, she was stricken on １３ June １９４７. The hulk sank while under tow in １９６８.
+^埃兰号(瑞典语含义:荣誉)是瑞典一级海岸防御舰(装甲舰)。该舰在二战期间短暂服役于波罗的海,起初在奥兰支队,后转入卡尔斯克鲁纳支队。此类舰通常被称为海岸防御战列舰。该舰于１９０２年９月７日服役,１９４７年６月１３日退役。其空壳于１９６８年拖曳途中沉没。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Displacement: ３,６５０ tons 
-^Length: ８７.５ m 
-^Beam: １５ m 
-^Draft: ５.３ m 
-^Propulsion: Steam triple-expansion, ２ screws, ７,４００ shp 
-^Speed: １７ knots 
-^Crew: ３０１ 
-^Armament: ２ x ２１０ mm (８.２ in) m/９８
-^６ x １５２ mm (６ in) m/９８
-^１０ x ５７ mm m/８９B (plus two ３７ mm guns on smaller craft)
-^４ x ９０ cm searchlights m/００
-^２ x ４５０ mm torpedo tubes 
-^Armor: Side belt １７５ mm (７ in), turrets １２５-１９０ mm /５-７.５ in), deck ２５ mm (１ in), Conning tower ２００ mm (８ in)
+^排水量:３,６５０吨
+^全长:８７.５米
+^宽:１５米
+^吃水:５.３米
+^动力:三胀式蒸汽机,２轴,７,４００轴马力
+^速度:１７节
+^乘员:３０１
+^武器:２×２１０毫米（８.２英寸）m/９８炮
+^６×１５２毫米（６英寸）m/９８炮
+^１０×５７毫米 m/８９B 炮（小型舰另配２门３７毫米炮）
+^４×９０厘米 m/００探照灯
+^２×４５０毫米鱼雷发射管
+^装甲:侧装甲带１７５毫米（７英寸）,炮塔１２５－１９０毫米（５－７.５英寸）,甲板２５毫米（１英寸）,司令塔２００毫米（８英寸）
 
 
 #PRTO_Bjorgvin
-^This is a seventh generation coastal battleship for Scandinavia. It $LINK<disappears=GCON_Obsolete> from the build queue when the $LINK<Sverige-class=PRTO_Sverige> becomes available.
+^这是斯堪的纳维亚的第七代海岸战列舰。当$LINK<瑞典级=PRTO_Sverige>可建造后,它将$LINK<消失=GCON_Obsolete>于建造队列。
 ^
-^{Bonuses:} none 
+{加成:}无
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告!}本单位在深海地块会$LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_Sea_Scandinavia> to learn more about Scandinavian seas units in AoI. 
+^点击$LINK<此处=GCON_Sea_Scandinavia>了解帝国时代(AoI)中斯堪的纳维亚海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值:}５(More...)
 
 #DESC_PRTO_Bjorgvin
-^The Bj酶rgvin class coastal battleships were ordered by Norway in １９１２ to supplement the older Eidsvold and Tordenskjold-class coastal defence ships. The two ships laid down were compulsorily purchased by the Royal Navy when World War I broke out, and classified as monitors. The British government paid Norway 拢３７０,０００ as compensation for each ship.
+^比约尔格温级海岸战列舰由挪威于１９１２年订购,用以补充较早的埃兹沃尔级与托登肖尔级海岸防御舰。两艘在建舰在一战爆发时被英国海军强行征用,被列为浅水重炮舰（监视舰）。英国政府向挪威每舰赔付３７０,０００英镑作为补偿。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Displacement: ４,９００ long tons (４,９７９ t) 
-^Length: ９４ m (３０８ ft ５ in) 
-^Beam: １６.８ m (５５ ft １ in) 
-^Draught: ５.４ m (１７ ft ９ in) 
-^Propulsion: Coal-fired reciprocating steam engines, ４,０００ shp (２,９８３ kW) 
-^Speed: １５ knots (１７ mph; ２８ km/h) 
-^Complement: ３０５ 
-^Armament: ２ 脳 ２４ cm (９.４ in) guns
-^４ 脳 １５ cm (５.９ in) guns
-^６ 脳 １０ cm (３.９ in) guns
-^２ 脳 submerged torpedo tubes 
-^Armour: Belt: ７ in (１８０ mm)
-^Bulkheads: ４ in (１００ mm)
-^Barbettes: ８ in (２００ mm)
-^Turrets: ８ in (２００ mm)
-^Decks: ２.５ in (６４ mm)
-^Conning tower: ８ in (２００ mm)
+^排水量:４,９００长吨（４,９７９吨）
+^全长:９４米（３０８英尺５英寸）
+^宽:１６.８米（５５英尺１英寸）
+^吃水:５.４米（１７英尺９英寸）
+^动力:燃煤往复式蒸汽机,４,０００轴马力（２,９８３千瓦）
+^速度:１５节（１７英里/小时;２８公里/小时）
+^乘员:３０５
+^武器:２门２４厘米（９.４英寸）炮
+^４门１５厘米（５.９英寸）炮
+^６门１０厘米（３.９英寸）炮
+^２具水下鱼雷发射管
+^装甲:侧装甲带:７英寸（１８０毫米）
+^隔舱壁:４英寸（１００毫米）
+^旋转炮塔基座:８英寸（２００毫米）
+^炮塔:８英寸（２００毫米）
+^甲板:２.５英寸（６４毫米）
+^司令塔:８英寸（２００毫米）
 
 
 #PRTO_Sverige
-^This is an eight and final generation coastal battleship for Scandinavia.
+^这是斯堪的纳维亚的第八代也是最后一代海岸战列舰。
 ^
-^{Bonuses:} $LINK<naval gunfire support=GCON_NGFS> 
+{加成:}$LINK<海军炮火支援=GCON_NGFS>
 ^
-^Click $LINK<here=GCON_Sea_Scandinavia> to learn more about Scandinavian seas units in AoI. 
+^点击$LINK<此处=GCON_Sea_Scandinavia>了解帝国时代(AoI)中斯堪的纳维亚海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值:}５(More...)
 
 #DESC_PRTO_Sverige
-^The Sverige class coastal defence ships (sometimes incorrectly[citation needed] referred to as coastal battleships) were the largest ships to serve in the Swedish Navy until that point. Their design was completely new and was influenced by the ships of the time. Their armament consisted of four ２８.３ cm Bofors guns in two turrets and eight １５.２ cm guns in one double and six single turrets. During the Second World War they were the backbone of the Swedish Navy.
+^瑞典级海岸防御舰（有时[来源请求]被错误地称为海岸战列舰）是彼时瑞典海军中服役的最大舰艇。其设计全新,受到当时主流舰艇的影响。其武器装备为两座炮塔共４门２８.３厘米博福斯炮,以及一座双联和六座单联共８门１５.２厘米炮。二战期间,它们是瑞典海军的脊梁。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Displacement: ６８５２ t standard; ７６８８ t full load 
-^Length: １１９.７ m waterline １２０ m overall 
-^Beam: １８.６３ m 
-^Draft: ６.２５ m 
-^Propulsion: １２ Yarrow boilers; ２ Kockums-Curtis ungeared turbines; ４ three-blade propellers ２０,０００ hp
-^Speed: ２２.５ knots 
-^Range: ２７２０ nautical miles at １４ knots (５,０００ km at ２６ km/h) 
-^Crew: ４２７ 
-^Armament: ４ 脳 Bofors ２８３ mm gun M/１９１２ (２脳２)
-^８ 脳 １５２ mm/５０cal. Bofors QF M/１９１２ (１脳２, ６脳１)
-^４ 脳 ７５ mm/５３cal. Bofors QF M/１９１２ (４脳１)
-^２ 脳 ７５ mm/５３cal. Bofors AA M/１９１５ (２脳１)
-^２ 脳 ５７ mm/２１,３cal. Bofors M/１９１６ (２脳１)
-^２ 脳 ６,５ mm/９２,３cal. MG M/１９１４ (２脳１)
-^２ 脳 ４５ cm Torpedo tubes M/１９１４ (２脳１)
+^排水量:６８５２吨 标准;７６８８吨 满载
+^全长:１１９.７米（水线）全长 １２０米
+^宽:１８.６３米
+^吃水:６.２５米
+^动力:１２座亚罗锅炉;２台科库姆斯-柯蒂斯无减速齿轮蒸汽轮机;４具三叶螺旋桨,２０,０００马力
+^速度:２２.５节
+^航程:１４节时２７２０海里（５,０００公里,２６公里/小时）
+^乘员:４２７
+^武器:４门博福斯２８３毫米 M/１９１２ 炮（２×２）
+^８门１５２毫米/５０口径博福斯 QF M/１９１２ 炮（１×２,６×１）
+^４门７５毫米/５３口径博福斯 QF M/１９１２ 炮（４×１）
+^２门７５毫米/５３口径博福斯 AA M/１９１５ 高射炮（２×１）
+^２门５７毫米/２１.３口径博福斯 M/１９１６ 炮（２×１）
+^２门６.５毫米/９２.３口径 MG M/１９１４ 机枪（２×１）
+^２具４５厘米 M/１９１４ 鱼雷发射管（２×１）
 
 
 
@@ -14223,519 +14222,519 @@ Submarine=PRTO_Nerpa>.
 
 
 #PRTO_Cruiser_Spain
-^This is a first-generation protected cruiser design with moderate attack and defense capabilities. It $LINK<upgrades=GCON_Upgrade> to the $LINK<generic Protected Cruiser=PRTO_Protected_Cruiser>.
+^这是一款第一代防护巡洋舰设计型号,具备中等的攻击和防御能力。可$LINK<升级=GCON_Upgrade>为 $LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:} $LINK<商船队护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Sea_Spain> to learn more about units of the Armada Espa帽ola in AoI. 
+^点击 $LINK<此处=GCON_Sea_Spain> 了解帝国时代(AoI)中西班牙无敌舰队的舰艇情况。 
 ^
-^{Total Hit Points @ Regular:} ２
+^{常规总生命值:} ２
 
 
 #PRTO_Spanish_Barbette
-^This is a pre-placed and unbuildable gunship for Spain. It does not upgrade. 
+^这是西班牙的预设单位,不可建造的炮舰。无法升级。 
 ^
-^{Bonuses:} none 
+^{加成:} 无 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+^{注意!} 该单位在海洋地块会 $LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_Sea_Spain> to learn more about units of the Armada Espa帽ola in AoI. 
+^点击 $LINK<此处=GCON_Sea_Spain> 了解帝国时代(AoI)中西班牙无敌舰队的舰艇情况。 
 ^
-^{Total Hit Points @ Regular:} ２ (More...)
+^{常规总生命值:} ２ （更多...）
 
 #DESC_PRTO_Spanish_Barbette
-^A barbette is a protective circular armour feature around a cannon or heavy artillery gun. The name comes from the French phrase en barbette referring to the practice of firing a field gun over a parapet (defensive wall) rather than through an opening (embrasure). The former gives better angles of fire but less protection. Before the complete introduction of the fully enclosed armoured gun turrets, a barbette was a fixed armoured enclosure protecting the gun. The barbette could take the form of a ring of armour around the gun mount over which the guns (possibly fitted with a gun shield) fired. In warships from the age of the dreadnought forward, the barbette is the non-rotating drum beneath the rotating gun turret (properly known as the "gunhouse") and above the armoured deck on a warship. It forms the protection for the upper ends of the hoists that lift shells and their propelling charges (e.g. cordite) from the magazines below.
+^旋转炮座（barbette）是环绕一门火炮或重型野战炮的圆形防护装甲构造。其名称源自法语短语en barbette,意指越过胸墙（防御墙）而非通过墙上的射孔（embrasure）射击野战炮的做法。前者可获得更好的射角但防护较差。在完全封闭式装甲炮塔出现之前,旋转炮座是保护火炮的固定装甲围护结构。旋转炮座可采用环绕炮座的装甲环形式,火炮（可能装有防盾）即越过该环射击。在无畏舰时代以后的军舰上,旋转炮座是位于旋转炮塔（正式名称为炮室）下方、装甲甲板上方军舰上的非旋转鼓状结构。它为从下方弹药库提升炮弹和发射药（如无烟火药）的提升装置上端提供防护。
 
 
 
 #PRTO_Asturias
-^The Asturia-class is a first generation Spanish armoured cruiser design. It $LINK<upgrades=GCON_Upgrade> to the $LINK<generic Armoured Cruiser=PRTO_Armoured_Cruiser>.  
+^阿斯图里亚斯级是西班牙第一代装甲巡洋舰设计型号。可$LINK<升级=GCON_Upgrade>为 $LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>。  
 ^
-^{Bonuses:} none 
+^{加成:} 无 
 ^
-^Click $LINK<here=GCON_Sea_Spain> to learn more about units of the Armada Espa帽ola in AoI. 
+^点击 $LINK<此处=GCON_Sea_Spain> 了解帝国时代(AoI)中西班牙无敌舰队的舰艇情况。 
 ^
-^{Total Hit Points @ Regular:} ３ (More...)
+^{常规总生命值:} ３ （更多...）
 
 #DESC_PRTO_Asturias
-^The Spanish Navy had been almost swept from the seas during the Spanish-American War of １８９８ and the Espa帽a class BBs, designed as the smallest dreadnought battleships ever, were part of a hopeful rebuilding program.
+^西班牙海军在１８９８年的美西战争中几乎被一扫而光,而作为史上最小型无畏战列舰设计的西班牙级战列舰,正是这一充满希望的重建计划的一部分。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Displacement: ７４２７ tons
-^Length: ３４７.７５ feet 
-^Beam: ６０.７５ feet 
-^Draught: ２３ feet
-^Machinery: ２ sets horizontal triple expansion. ６ boilers, １０,５００ IHP
-^Speed: １８ knots. 
-^Crew: ５４６
-^Armor: １２" belt amidships, ６ " forward, ８" aft. ２.７５" deck. ８" Tower. 
-^Guns: ２ ９.４ inch, ８ ５.５ inch, ８ ６ pounder
+^排水量:７４２７吨
+^全长:３４７.７５英尺 
+^船宽:６０.７５英尺 
+^吃水:２３英尺
+^动力:２组卧式三胀式蒸汽机,６台锅炉,１０,５００指示马力
+^速度:１８节。 
+^编制:５４６
+^装甲:中部１２英寸舷侧带,首部６英寸,尾部８英寸,甲板２.７５英寸,炮塔８英寸。 
+^主炮:２门９.４英寸炮,８门５.５英寸炮,８门６磅炮
 
 
 
 #PRTO_Eugenia
-^The Reina Victoria Eugenia-class is a second generation Spanish light cruiser design. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Blas de Lezo class light cruiser=PRTO_Lezo>.  
+^维多利亚·欧亨尼亚女王级是第二代西班牙轻巡洋舰设计型号。可$LINK<升级=GCON_Upgrade>为 $LINK<Blas de Lezo 级轻巡洋舰=PRTO_Lezo>。  
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR>
+^{加成:} $LINK<快速护航/袭击商船=GCON_FE_CR>
 ^
-^Click $LINK<here=GCON_Sea_Spain> to learn more about units of the Armada Espa帽ola in AoI. 
+^点击 $LINK<此处=GCON_Sea_Spain> 了解帝国时代(AoI)中西班牙无敌舰队的舰艇情况。 
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+^{常规总生命值:} ４ （更多...）
 
 #DESC_PRTO_Eugenia
-^Navarra was a cruser built of the Spanish Navy from １９２３ to １９５６. Construction on Reina Victoria Eugenia—the ship's original name—began in １９１５ by Sociedad Espa尼ola de Construcción Naval in Ferrol. The design showed considerable British design influence resembling contemporary British Town class cruisers. The boilers were re-arranged into three rooms to give three funnels. The ship was renamed Republica in １９３１ and assumed the name Navarra in １９３６.
+^纳瓦拉号是西班牙海军于１９２３年至１９５６年间建造的一艘巡洋舰。该舰最初名为维多利亚·欧亨尼亚女王号,于１９１５年由费罗尔的西班牙国营造船厂开始建造。该设计深受英国设计的影响,类似于同时代的英国镇级巡洋舰。锅炉被重新布置为三个舱室,因而设有三个烟囱。该舰于１９３１年更名为共和国号,并于１９３６年改名为纳瓦拉号。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Displacement: ５,５０２ long tons (５,５９０ t) standard, ６,３４８ long tons (６,４５０ t) full load 
-^Length: ４６２ ft (１４１ m) 
-^Beam: ５０ ft (１５ m) 
-^Draught: １５ ft ９ in (４.８ m) 
-^Propulsion: ２ shafts, Parsons Type geared turbines, １２ Yarrow Type boilers, ２５,５００ hp
-^Speed: ２５.５ knots (４７.２ km/h) 
-^Range: ４,５００ nmi (８,３００ km) at １５ kn (２８ km/h) 
-^Complement: ４０４ 
-^Armament: · ９ × ６-inch (１５２ mm) guns in single mountings, ４ x ４７mm guns, ４ × ２１-inch (５３３ mm) torpedo tubes (２x２) above water 
-^Armour: ３ - ２ inch belt, ３ inch deck, ６ inch conning tower
+^排水量:５,５０２长吨（５,５９０吨）标准,６,３４８长吨（６,４５０吨）满载 
+^全长:４６２英尺（１４１米） 
+^船宽:５０英尺（１５米） 
+^吃水:１５英尺９英寸（４.８米） 
+^动力:２轴,帕森斯式齿轮减速蒸汽轮机,１２台雅罗型锅炉,２５,５００马力
+^速度:２５.５节（４７.２公里/小时） 
+^航程:４,５００海里（８,３００公里）@１５节（２８公里/小时） 
+^编制:４０４ 
+^武器:· ９ × ６英寸（１５２毫米）单装炮,４ × ４７毫米炮,４ × ２１英寸（５３３毫米）水线上鱼雷发射管（２×２） 
+^装甲:３ - ２英寸舷侧带,３英寸甲板,６英寸司令塔
 
 
 
 #PRTO_Lezo
-^The Blas de Lezo-class is a third generation Spanish light cruiser design. It does not upgrade.  
+^Blas de Lezo 级是第三代西班牙轻巡洋舰设计型号。无法升级。  
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR>
+^{加成:} $LINK<快速护航/袭击商船=GCON_FE_CR>
 ^
-^Click $LINK<here=GCON_Sea_Spain> to learn more about units of the Armada Espa帽ola in AoI. 
+^点击 $LINK<此处=GCON_Sea_Spain> 了解帝国时代(AoI)中西班牙无敌舰队的舰艇情况。 
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+^{常规总生命值:} ４ （更多...）
 
 #DESC_PRTO_Lezo
-^The Blas de Lezo class were a group of two cruisers built for the Spanish Navy in the １９２０'s. The ships were ordered in １９１５ but construction proceeded slowly due to mateials shortages during World War I. The ships were built by Sociedad Espa帽ola de Construcci贸n Naval in Ferrol and showed considerable British design influence resembling contemporary British C class cruisers.
+^Blas de Lezo 级是西班牙海军于１９２０年代建造的两艘巡洋舰。该级舰于１９１５年订购,但由于第一次世界大战期间物资短缺,建造进展缓慢。该舰由费罗尔的西班牙国营造船厂建造,设计深受英国影响,类似于同时代的英国C级巡洋舰。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Displacement: ４,７８０ long tons (４,８６０ t) standard, ３,８５６ long tons (３,９１８ t) full load 
-^Length: ４６２ ft (１４１ m) 
-^Beam: ４６ ft (１４ m) 
-^Draught: １４ ft ４ in (４.４ m) 
-^Propulsion: ４ shafts, Parsons Type geared turbines, １２ Yarrow Type boilers, ４５,０００ hp 
-^Speed: ２９ knots (５４ km/h) 
-^Range: ５,０００ nmi (９,３００ km) at １３ kn (２４ km/h) 
-^Complement: ３２０ 
-^Armament: ６ 脳 ６-inch (１５２ mm) guns in single mountings, ４ x ４７mm guns, １２ 脳 ２１-inch (５３３ mm) torpedoes in triple tubes above water 
-^Armour: ３ - ２ inch belt, １ inch deck, ６ inch conning tower
+^排水量:４,７８０长吨（４,８６０吨）标准,３,８５６长吨（３,９１８吨）满载 
+^全长:４６２英尺（１４１米） 
+^船宽:４６英尺（１４米） 
+^吃水:１４英尺４英寸（４.４米） 
+^动力:４轴,帕森斯式齿轮减速蒸汽轮机,１２台雅罗型锅炉,４５,０００马力 
+^速度:２９节（５４公里/小时） 
+^航程:５,０００海里（９,３００公里）@１３节（２４公里/小时） 
+^编制:３２０ 
+^武器:６ × ６英寸（１５２毫米）单装炮,４ × ４７毫米炮,１２ × ２１英寸（５３３毫米）水线上三联装鱼雷 
+^装甲:３ - ２英寸舷侧带,１英寸甲板,６英寸司令塔
 
 
 
 
 #PRTO_Espana
-^The Espana-class is Spain's only ocean-going battleship design. It cannot be upgraded.
+^西班牙级是西班牙唯一的远洋战列舰设计型号。无法升级。
 ^
-^{Bonuses:} $LINK<naval gunfire support=GCON_NGFS>
+^{加成:} $LINK<海军炮火支援=GCON_NGFS>
 ^
-^Click $LINK<here=GCON_Sea_Spain> to learn more about units of the Armada Espa帽ola in AoI. 
+^点击 $LINK<此处=GCON_Sea_Spain> 了解帝国时代(AoI)中西班牙无敌舰队的舰艇情况。 
 ^
-^{Total Hit Points @ Regular:} ６ (More...)
+^{常规总生命值:} ６ （更多...）
 
 #DESC_PRTO_Espana
-^The Spanish Navy had been almost swept from the seas during the Spanish-American War of １８９８ and the Espa帽a class BBs, designed as the smallest dreadnought battleships ever, were part of a hopeful rebuilding program.
+^西班牙海军在１８９８年的美西战争中几乎被一扫而光,而作为史上最小型无畏战列舰设计的西班牙级战列舰,正是这一充满希望的重建计划的一部分。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Displacement: １５,４５０ tons
-^Length: ４５９ feet 
-^Beam: ７９ feet
-^Speed: １９.５ knots
-^Belt Armor: ８ inches Main Guns: ８ x １２"
+^排水量:１５,４５０吨
+^全长:４５９英尺 
+^船宽:７９英尺
+^速度:１９.５节
+^舷侧装甲:８英寸  主炮:８ × １２"
 
 
-; _________________________________________ USA NAVAL UNITS __________________________________
+; _________________________________________ 美国海军舰艇 __________________________________
 
 
 
 #PRTO_Maine
-^The [USS Maine] is a pre-placed and unbuildable battleship for the United States. It does not upgrade.
+^[USS 缅因号]是美国的预设单位,不可建造的战列舰。无法升级。
 ^
-^{Bonuses:} None
+^{加成:} 无
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_American> 了解帝国时代(AoI)中美国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:} ３ （更多...）
 
 #DESC_PRTO_Maine
-^USS Maine (ACR-１), a １９th-century ship of the United States Navy, exploded and sank on １５ February １８９８ in an event that precipitated the Spanish-American War and also popularized the phrase Remember the Maine, to Hell with Spain! In subsequent years, the cause of the sinking of the Maine became the subject of much speculation. The cause of the explosion that sank the ship remains an unsolved mystery although it is resaonably assumed that a chordite explosion was the cause of the detonation and not a Spanish torpedo. The Maine, the first US Navy ship to be named for the state of Maine, was a ６,６８２-ton second-class pre-dreadnought battleship originally designated as Armored Cruiser #１. The Maine, and her sister ship, the $LINK<Texas=PRTO_Texas> were unusual in that their armament was mounted en echelon, projected off to either side (Maine's forward turret was off to starboard and her aft turret to port; the arrangement was reversed on Texas). This severely limited their ability to fire on a broadside. Maine was the stronger of the two ships, but inferior in every way to the later Indiana-class coastal battleships and subsequent ships.
+^USS 缅因号（ACR-１）是１９世纪美国海军的一艘舰船,于１８９８年２月１５日爆炸沉没,这一事件直接引发了美西战争,并使牢记缅因号,西班牙去死吧!这一口号广为流传。在随后多年中,缅因号沉没的原因成为众多猜测的对象。虽然爆炸导致该舰沉没的原因至今仍是未解之谜,但人们有理由相信此次爆炸是由无烟火药引发的,而非西班牙鱼雷所致。缅因号是美国海军首艘以缅因州命名的舰船,是一艘６,６８２吨的二等前无畏战列舰,最初被命名为装甲巡洋舰一号。缅因号与其姊妹舰 $LINK<德克萨斯号=PRTO_Texas> 的与众不同之处在于其武器采用阶梯式安装,分别向两侧伸展（缅因号的前炮塔偏右舷,后炮塔偏左舷;德克萨斯号则正好相反）。这种布局严重限制了它们向舷侧齐射的能力。缅因号比姊妹舰略强,但在各方面都不如后来的印第安纳级海防战列舰及之后的舰艇。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Ordered: ３ Aug １８８６ 
-^Laid down: １７ Oct １８８８ 
-^Launched: １８ Nov １８８９ 
-^Commissioned: １７ Sep １８９５
-^Displacement: ６,６８２ tons 
-^Length: ３１９ ft (９７ m) 
-^Beam: ５７ ft (１７.４ m) 
-^Draft: ２２ ft (６.７ m)
-^Speed: １７ knots (３１ km/h)
-^Complement: ３７４ officers and men
-^Armament: ４ 脳 １０ in (２５０ mm); ６ 脳 ６ in (１５０ mm); ７ 脳 ６ pounders (５７ mm); ８ 脳 １ pounders (３７ mm); ４ 脳 １４ in (３５０ mm) surface torpedo tubes
+^订购:１８８６年８月３日 
+^开工:１８８８年１０月１７日 
+^下水:１８８９年１１月１８日 
+^服役:１８９５年９月１７日
+^排水量:６,６８２吨 
+^全长:３１９英尺（９７米） 
+^船宽:５７英尺（１７.４米） 
+^吃水:２２英尺（６.７米）
+^速度:１７节（３１公里/小时）
+^编制:３７４名军官与士兵
+^武器:４ × １０英寸（２５０毫米）;６ × ６英寸（１５０毫米）;７ × ６磅（５７毫米）;８ × １磅（３７毫米）;４ × １４英寸（３５０毫米）水面鱼雷发射管
 
 
 #PRTO_Texas
-^The [USS Texas] is a pre-placed and unbuildable battleship for the United States. It does not upgrade.
+^[USS 德克萨斯号]是美国的预设单位,不可建造的战列舰。无法升级。
 ^
-^{Bonuses:} None
+^{加成:} 无
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI.
+^点击 $LINK<此处=GCON_BB_American> 了解帝国时代(AoI)中美国海军战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:} ３ （更多...）
 
 #DESC_PRTO_Texas
-^The USS Texas was the first United States Naval battleship. It was named in honor of the ２８th state of Texas. During the period between her commissioning and the Spanish American War in １８９８, she obtained a reputation as being a jinxed or unlucky ship and earned the nickname "Old Hoodoo". During the Spanish-American War, she took part in the bombardment of Guantanamo Bay and in the battle of Santiago de Cuba, which saw the annihilation of Admiral Cervera's Spanish Caribbean Squadron (also known as the Flota de Ultramar), sealing the fate of Santiago de Cuba and leading to the Treaty of Paris, which gave the United States control of Cuba, the Philippines, Puerto Rico, and Guam.
+^USS 德克萨斯号是美国海军的首艘战列舰。它以第２８个州德克萨斯州命名。在该舰服役至１８９８年美西战争爆发这段时期,她被视为一艘倒霉或厄运的舰船,并获得了老巫婆的绰号。在美西战争期间,她参加了对关塔那摩湾的炮击以及圣地亚哥古巴战役,该战役中塞维拉海军上将的西班牙加勒比海分舰队（也称为海外舰队）被彻底消灭,圣地亚哥古巴的命运由此而定,并最终导致《巴黎条约》的签订,根据该条约美国获得了古巴、菲律宾、波多黎各和关岛的控制权。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Ordered: ３ August １８８６ 
-^Laid down: １ June １８８９ 
-^Launched: ２８ June １８９２ 
-^Commissioned: １５ August １８９５ 
-^Decommissioned: １ February １９１１ 
-^Fate: Sunk as gunnery target
-^Displacement: ６,３１６ tons (６,４１７ t) 
-^Length: ３０８.８ ft (９４.１ m) 
-^Beam: ６４.１ ft (１９.５ m) 
-^Draft: ２２.５ ft (６.９ m) mean, ２４.５ ft (７.５ m) max
-^Speed: １７.８ knots (３３ km/h)
-^Complement: ３８９ officers and men
-^Armament: ２ 脳 １２ inch (３０５ mm) guns; ６ 脳 ６ inch (１５２ mm); １２ 脳 ６ pounders (２.７ kg); ６ 脳 １ pounders; ４ then ２ (fore and aft tubes removed １８９７) 脳 １４ inch (３５６ mm) torpedo tubes
+^订购:１８８６年８月３日 
+^开工:１８８９年６月１日 
+^下水:１８９２年６月２８日 
+^服役:１８９５年８月１５日 
+^退役:１９１１年２月１日 
+^结局:被作为炮术训练靶击沉
+^排水量:６,３１６吨（６,４１７吨） 
+^全长:３０８.８英尺（９４.１米） 
+^船宽:６４.１英尺（１９.５米） 
+^吃水:２２.５英尺（６.９米） 平均,２４.５英尺（７.５米） 最大
+^速度:１７.８节（３３公里/小时）
+^编制:３８９名军官与士兵
+^武器:２ × １２英寸（３０５毫米）炮;６ × ６英寸（１５２毫米）;１２ × ６磅（２.７千克）;６ × １磅;首尾鱼雷发射管最初为４根（１８９７年移除前后各１根） × １４英寸（３５６毫米）
 
 
 #PRTO_Olympia
-^The USS Olympia is a pre-placed and unbuildable Protected Cruiser for the United States, and cannot be upgraded.
+^USS 奥林匹亚号是美国的预设单位,不可建造的防护巡洋舰,无法升级。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:} $LINK<商船队护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_American> to learn more about the generational evolution of U.S. Navy cruisers in AoI.
+^点击 $LINK<此处=GCON_Cruisers_American> 了解帝国时代(AoI)中美国海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:} ３ （更多...）
 
 #DESC_PRTO_Olympia
-^USS Olympia (C-６/CA-１５/CL-１５/IX-４０) was a protected cruiser in the United States Navy during the Spanish-American War, and she was most notable for being the flagship of Commodore George Dewey at the Battle of Manila Bay. The cruiser continued in service throughout World War I and was decommissioned in １９２２.
+^USS 奥林匹亚号（C-６/CA-１５/CL-１５/IX-４０）是美国海军于美西战争时期的一艘防护巡洋舰,其最为人称道的是曾作为乔治·杜威准将的旗舰参加马尼拉湾海战。该巡洋舰在整个一战期间持续服役,并于１９２２年退役。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Displacement: ５,５８６ tons 
-^Length: ３４４ ft １ in (１０４.９ m) 
-^Beam: ５３ ft ０.６２５ in (１６.１７０３ m) 
-^Draft: ２１ ft ６ in (６.６ m)
-^Propulsion: vertical triple-expansion steam engine; ２ 脳 screw propellors
-^Speed: ２０ kn (２３ mph; ３７ km/h)
-^Range: １３,０００ nmi (１５,０００ mi; ２４,０００ km)
-^Complement: ３３ officers and ３９５ enlisted men
-^Armament: ４ 脳 ８ in (２００ mm)/３５ cal Mark ４ guns (２x２), １０ 脳 ５ in (１３０ mm)/４０ cal guns (later replaced with ５ in (１３０ mm)/５１ cal guns) (１０x１), １４ 脳 ６-pounders (５７ mm (２.２ in)) (１４x１), ６ 脳 １-pounders (３７ mm (１.５ in)) (６x１), ４ 脳 Gatling guns (４x１), ６ 脳 １８ in (４６０ mm) above-surface torpedo tubes, firing Whitehead Mark １ torpedoes
-^Armor: Deck: ４.７５ in (１２１ mm) on slopes; ２ in (５１ mm) flat
+^排水量:５,５８６吨 
+^全长:３４４英尺１英寸（１０４.９米） 
+^船宽:５３英尺０.６２５英寸（１６.１７０３米） 
+^吃水:２１英尺６英寸（６.６米）
+^动力:立式三胀式蒸汽机;２ × 螺旋桨
+^速度:２０节（２３英里/小时;３７公里/小时）
+^航程:１３,０００海里（１５,０００英里;２４,０００公里）
+^编制:３３名军官和３９５名士兵
+^武器:４ × ８英寸（２００毫米）/３５倍径 Mk ４ 炮（２×２）,１０ × ５英寸（１３０毫米）/４０倍径炮（后换装为５英寸（１３０毫米）/５１倍径炮）（１０×１）,１４ × ６磅（５７毫米（２.２英寸））（１４×１）,６ × １磅（３７毫米（１.５英寸））（６×１）,４ × 格林炮（４×１）,６ × １８英寸（４６０毫米）水上鱼雷发射管,发射白头 Mk １ 鱼雷
+^装甲:甲板:斜面４.７５英寸（１２１毫米）;平面２英寸（５１毫米）
 
 
 #PRTO_Brooklyn
-^The USS Brooklyn is a pre-placed and unbuildable armored cruiser for the United States, and cannot be upgraded.
+^USS 布鲁克林号是美国的预设单位,不可建造的装甲巡洋舰,无法升级。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:} $LINK<商船队护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_American> to learn more about the generational evolution of U.S. Navy cruisers in AoI.
+^点击 $LINK<此处=GCON_Cruisers_American> 了解帝国时代(AoI)中美国海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:} ３ （更多...）
 
 #DESC_PRTO_Brooklyn
-^The second USS Brooklyn (CA-３) (originally ACR-３) was a United States Navy armored cruiser. During the Spanish-American War, the Flying Squadron (of which she was a part) arrived at Cienfuegos, Cuba on ２１ May and established the blockade of that port. On ２６ May, the Squadron arrived at Santiago de Cuba, where the Spanish Fleet was being held behind the protection of the forts. Brooklyn was a key vessel in the Battle of Santiago de Cuba on ３ July, in which the Spanish Fleet was destroyed. Although she was struck ２０ times by whole shot, Brooklyn suffered only one man wounded (Fireman J. Bevins) and one man killed (Chief Yeoman George H. Ellis).
+^第二艘 USS 布鲁克林号（CA-３）（最初为 ACR-３）是美国海军的一艘装甲巡洋舰。在美西战争期间,飞行中队（她所属的一支部队）于５月２１日到达古巴西恩富戈斯,并对该港建立了封锁。５月２６日,中队抵达圣地亚哥古巴,西班牙舰队当时正被要塞的保护所阻。布鲁克林号是７月３日圣地亚哥古巴海战中的关键舰船,此役西班牙舰队被摧毁。尽管她被整发炮弹击中２０次,但布鲁克林号仅有一名水兵受伤（轮机兵 J. 贝文斯）和一名水兵阵亡（首席文书兵乔治·H·埃利斯）。
 ^
-^{General characteristics}:
+{总体特性}:
 ^
-^Displacement: ９,２１５ tons 
-^Length: ４０２.６ ft (１２２.７ m)
-^Beam: ６４.７ ft (１９.７ m) 
-^Draft: ２８ ft (８.５ m)
-^Speed: ２０ kn (２３ mph; ３７ km/h)
-^Complement: ５６１ officers and men
-^Armament: ８ 脳 ８ in (２００ mm)/３５ cal guns, １２ 脳 ５ in (１３０ mm)/４０ cal guns, ５ 脳 １８ in (４６０ mm) torpedo tubes
-^Armor: Belt: ３ in (７６ mm); Turrets: ５.５ in (１４０ mm); Deck: ３ to ６ in (７６ to １５０ mm); Conning Tower: ７.５ in (１９０ mm; Barbettes: ８ in (２００ mm)
+^排水量:９,２１５吨 
+^全长:４０２.６英尺（１２２.７米）
+^船宽:６４.７英尺（１９.７米） 
+^吃水:２８英尺（８.５米）
+^速度:２０节（２３英里/小时;３７公里/小时）
+^编制:５６１名军官与士兵
+^武器:８ × ８英寸（２００毫米）/３５倍径炮,１２ × ５英寸（１３０毫米）/４０倍径炮,５ × １８英寸（４６０毫米）鱼雷发射管
+^装甲:舷侧带:３英寸（７６毫米）;炮塔:５.５英寸（１４０毫米）;甲板:３至６英寸（７６至１５０毫米）;司令塔:７.５英寸（１９０毫米）;旋转炮座:８英寸（２００毫米）
 
 
 #PRTO_NY
-^The USS New York is a pre-placed and unbuildable armored cruiser for the United States, and cannot be upgraded.
+^USS 纽约号是美国的预设单位,不可建造的装甲巡洋舰,无法升级。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:} $LINK<商船队护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_American> to learn more about the generational evolution of U.S. Navy cruisers in AoI.
+^点击 $LINK<此处=GCON_Cruisers_American> 了解帝国时代(AoI)中美国海军巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:} ３ （更多...）
 
 #DESC_PRTO_NY
-^USS New York (ACR-２) was a United States Navy armored cruiser. The fourth Navy ship to be named in honor of the state of New York, she was later renamed Saratoga and then Rochester (CA-２). After the declaration of the Spanish-American War in April, New York steamed to Cuba and bombarded the defenses at Matanzas before joining other American ships at San Juan in May, seeking the Spanish squadron. Not finding it, they bombarded El Morro Castle at San Juan (１２ May) before withdrawing. New York then became flagship of Admiral William T. Sampson's squadron, as the American commander planned the campaign against Santiago; the Battle of Santiago de Cuba on ３ July resulted in complete destruction of the Spanish fleet.
+^纽约号 USS New York (ACR-２) 是美国海军的一艘装甲巡洋舰。作为以纽约州命名的第四艘海军舰艇,后更名为萨拉托加号,再更名为罗切斯特号 (CA-２)。美西战争于４月宣战后,纽约号驶往古巴,炮击马坦萨斯防御工事,随后于５月在圣胡安与其他美军舰艇会合,搜寻西班牙舰队。未能寻获后,于５月１２日炮击圣胡安的莫罗堡,随后撤离。此后纽约号成为桑普森海军中将舰队的旗舰,这位美军指挥官策划了针对圣地亚哥的战事;７月３日的圣地亚哥海战彻底摧毁了西班牙舰队。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Displacement: ８,１５０ tons 
-^Length: ３８４ ft (１１７ m) 
-^Beam: ６４.９ ft (１９.８ m) 
-^Draft: ２３.３ ft (７.１ m)
-^Speed: ２１ kn (２４ mph; ３９ km/h)
-^Armament: (As New York/Saratoga): ６ 脳 ８ in (２００ mm)/３５ cal guns (２x２, ２x１), １２ 脳 ４ in (１００ mm)/４０ cal guns, ８ 脳 ６-pounders (５７ mm (２.２ in)), ４ 脳 １-pounders (３７ mm (１.５ in)), ３ 脳 １４ in (３６０ mm) torpedo tubes
-^(As Rochester): ４ 脳 ８ in (２００ mm)/４５ cal guns (２x２), ８ 脳 ５ in (１３０ mm)/５０ cal guns (８x１), ８ 脳 ３ in (７６ mm)/２３ cal AA guns (８x１)
-^Armor: Belt: ４ in (１００ mm); Deck: ６ in (１５０ mm) (amidships); Barbettes: ４ to ６ in (１００ to １５０ mm); Turrets: ６.５ in (１７０ mm); ５ in (１３０ mm) (hoists); Conning Tower: ７ in (１８０ mm)
+^排水量:８,１５０吨 
+^全长:３８４英尺（１１７米） 
+^船宽:６４.９英尺（１９.８米） 
+^吃水:２３.３英尺（７.１米）
+^速度:２１节（２４英里/小时;３９公里/小时）
+^武器（作为纽约号/萨拉托加号）:６门８英寸（２００毫米）/３５倍径舰炮（２×２,２×１）;１２门４英寸（１００毫米）/４０倍径舰炮;８门６磅炮（５７毫米（２.２英寸））;４门１磅炮（３７毫米（１.５英寸））;３具１４英寸（３６０毫米）鱼雷发射管
+^（作为罗切斯特号）:４门８英寸（２００毫米）/４５倍径舰炮（２×２）;８门５英寸（１３０毫米）/５０倍径舰炮（８×１）;８门３英寸（７６毫米）/２３倍径防空炮（８×１）
+^装甲:舷带:４英寸（１００毫米）;甲板:６英寸（１５０毫米）（舯部）;炮座:４至６英寸（１００至１５０毫米）;炮塔:６.５英寸（１７０毫米）;５英寸（１３０毫米）（弹井）;指挥塔:７英寸（１８０毫米）
 
 
 #PRTO_Indiana
-^The Indiana-class is the USA's first generation pre-dreadnought battleship class. It $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Kearsage-class Battleships=PRTO_Kearsage>.
+^印第安纳级是美国第一代前无畏战列舰。当你能够建造 $LINK<奇尔沙治级战列舰=PRTO_Kearsage> 时,该型号会从你的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None
+^{加成:} 无
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_American> 了解帝国时代(AoI)中美国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:} ４（更多...）
 
 #DESC_PRTO_Indiana
-^The first USS Indiana (BB-１) was the first modern battleship of the United States Navy, and was named in honor of the １９th state.
+^美国海军首艘印第安纳号 USS Indiana (BB-１) 是美国海军的第一艘现代化战列舰,以第十九个州命名。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Laid down: ７ May １８９１ 
-^Launched: ２８ February １８９３ 
-^Commissioned: ２０ November １８９５
-^Displacement: １０,２８８ tons
-^Length: ３５０ feet,１１ inches (１０６.７m); Beam: ６９ feet, ４ inches (２１.１m); Draft: ２４ feet (７.３m)
-^Propulsion and power: ２ 脳 vertical, inverted, triple expansion engines with two screws; ９,０００ IHP
-^Speed: １５ knots (２８km/h)
-^Complement: ４７３ officers and enlisted
-^Armament: ４ 脳 １３-inch (３３cm) guns, ８ 脳 ８-inch (２０.３cm) guns, ４ 脳 ６-inch (１５.２cm) guns, ２０ 脳 ６-pounders, ６ 脳 １-pounders
+^开工:１８９１年５月７日 
+^下水:１８９３年２月２８日 
+^服役:１８９５年１１月２０日
+^排水量:１０,２８８吨
+^全长:３５０英尺１１英寸（１０６.７米）;船宽:６９英尺４英寸（２１.１米）;吃水:２４英尺（７.３米）
+^动力:２台立式倒置三重膨胀式发动机,双桨;９,０００指示马力
+^速度:１５节（２８公里/小时）
+^编制:４７３名军官与士兵
+^武器:４门１３英寸（３３厘米）舰炮,８门８英寸（２０.３厘米）舰炮,４门６英寸（１５.２厘米）舰炮,２０门６磅炮,６门１磅炮
 
 
 #PRTO_Kearsage
-^The Kearsage-class is the USA's second generation pre-dreadnought battleship class. It cannot be upgraded and it $LINK<disappears=GCON_Obsolete> from your build queue once you're able to build the $LINK<Virginia-class battleships=PRTO_Virginia>.
+^奇尔沙治级是美国第二代前无畏战列舰,无法升级。一旦你能建造 $LINK<弗吉尼亚级战列舰=PRTO_Virginia>,该型号会从你的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None
+^{加成:} 无
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_American> 了解帝国时代(AoI)中美国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4(More...)
+^{常规总生命值:} ４（更多...）
 
 #DESC_PRTO_Kearsage
-^The Kearsage-class and its sister ship [USS Kentucky] were the first United States Navy battleships of the 20th century. The first ship, the [USS Kearsarge], was commissioned in 1900 and was the only United States battleship not named for a state. Kearsage was named for a famous U.S. ship of the American Civil War Navy. This class was also the first in the U.S. Navy to carry the unusual double-decker turret layout both forward and aft. The arrangement suffered from firing interference between the primary 13-inchers and the secondary 8-inch guns, and wasn't used often afterwards. This class is also distinguishable as being the last to sport the so-called "cheesebox" turret shapes. These turrets were descendants of the first-generation Monitor design by John Ericsson during the American Civil War. These "cheesebox" turrets mounted their guns far in the back of the turret, requiring a large vulnerable opening to accommodate gun elevation and severely limiting the maximum elevation of the weapons.
+^奇尔沙治级与其姊妹舰 [USS Kentucky] 是２０世纪美国海军首批战列舰。其首舰 [USS Kearsarge] 于１９００年服役,是美国唯一一艘不以州名命名的战列舰。奇尔沙治号以美国内战海军中的一艘著名舰艇命名。本级还是美国海军中首批在舰艏舰艉均采用罕见的双层炮塔布局的战列舰。这种布局存在主炮１３英寸与副炮８英寸之间的射击干扰问题,此后鲜有采用。本级也是最后一级使用所谓奶酪盒炮塔形状的战列舰。这些炮塔源自美国内战期间约翰·埃里克森设计的第一代Monitor铁甲舰。这些奶酪盒炮塔将舰炮深深地置于炮塔后部,需要留出大而易受攻击的开口以满足火炮扬起的需要,严重限制了武器的最大仰角。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Displacement: 11,540 tons
-^Length: 375 feet, 3 inches (114.4m) 
-^Beam: 72 feet,3 inches (22m) 
-^Draft: 23 feet, 5 inches (7.15m)
-^Complement: 553
-^Main guns: 4 x 13-inch (33cm); Secondary guns: 4 x 8-inch (20.3cm); 14 x 6-inch (15.2cm);  20 x 6-pounder; 8 x 1-pounder guns; 4 x 3.0-cal machineguns
-^Speed: 16 knots (30km/h)
+^排水量:１１,５４０吨
+^全长:３７５英尺３英寸（１１４.４米） 
+^船宽:７２英尺３英寸（２２米） 
+^吃水:２３英尺５英寸（７.１５米）
+^编制:５５３
+^主炮:４门１３英寸（３３厘米）;副炮:４门８英寸（２０.３厘米）;１４门６英寸（１５.２厘米）;２０门６磅炮;８门１磅炮;４挺３.０口径机枪
+^速度:１６节（３０公里/小时）
 ^
-^Kearsage Class Ships: USS Kearsarge (BB-5), USS Kentucky (BB-6)
+^奇尔沙治级舰艇:USS Kearsarge (BB-５),USS Kentucky (BB-６)
 
 
 #PRTO_Virginia
-^The Virginia-class is the USA's third generation pre-dreadnought battleship. It cannot be upgraded and it $LINK<disappears=GCON_Obsolete> from your build queue once you're able to build the $LINK<South Carolina-class=PRTO_SC> battleship.
+^弗吉尼亚级是美国第三代前无畏战列舰,无法升级。一旦你能建造 $LINK<南卡罗来纳级=PRTO_SC> 战列舰,该型号会从你的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None
+^{加成:} 无
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_American> 了解帝国时代(AoI)中美国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+^{常规总生命值:} ６（更多...）
 
 #DESC_PRTO_Virginia
-^The sixth USS Virginia (BB-13) was the lead ship of her class of five, which were commissioned between 1906-07, and was named in honor of the tenth state. The Virginia-class battleship was designed to be the first truly seagoing US battleship, and these ships participated in the round-the-world cruise of the Great White Fleet. For the second and last time, the US Navy experimented with mounting the 8-inch (20.3cm) intermediate battery atop the 12-inch (30.5cm) primary guns (half of the intermediate battery this time, the other half were in conventional turrets).
+^第六艘弗吉尼亚号 USS Virginia (BB-１３) 是本级五艘战舰的首舰,均于１９０６至１９０７年间服役,以第十个州命名。弗吉尼亚级战列舰被设计为美国首艘真正能远洋作战的战列舰,该级舰参加了大白舰队的环球巡航。美国海军第二次也是最后一次尝试将８英寸（２０.３厘米）中级火炮置于１２英寸（３０.５厘米）主炮之上（此次中级火炮的一半置于其上,另一半置于传统炮塔内）。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Laid down: 21 May 1902 
-^Launched: 6 April 1904 
-^Commissioned: 7 May 1906
-^Displacement: 14,980
-^Length: 441.3 ft (134.5 m); Beam: 76.3 ft (23.4 m); Draft: 23.8 ft (7.3 m)
-^Speed: 19 knots (35 km/h)
-^Complement: 916 officers and men
-^Armament: 4 x 12-inch (30.5cm); 8 x 8-inch (20.3); 12 x 6-inch (15.3cm); 24 1-pounders; 4 x 21-inch (53.3cm) torpedo tubes
+^开工:１９０２年５月２１日 
+^下水:１９０４年４月６日 
+^服役:１９０６年５月７日
+^排水量:１４,９８０
+^全长:４４１.３英尺（１３４.５米）;船宽:７６.３英尺（２３.４米）;吃水:２３.８英尺（７.３米）
+^速度:１９节（３５公里/小时）
+^编制:９１６名军官与士兵
+^武器:４门１２英寸（３０.５厘米）;８门８英寸（２０.３厘米）;１２门６英寸（１５.３厘米）;２４门１磅炮;４具２１英寸（５３.３厘米）鱼雷发射管
 ^
-^Virginia Class Ships: USS Virginia (BB-13), USS Nebraska (BB-14), USS Georgia (BB-15), USS New Jersey (BB-16), USS
-Rhode Island (BB-17)
+^弗吉尼亚级舰艇:USS Virginia (BB-１３),USS Nebraska (BB-１４),USS Georgia (BB-１５),USS New Jersey (BB-１６),USS
+Rhode Island (BB-１７)
 
 
 #PRTO_SC
-^The South Carolina-class is the USA's first generation dreadnought battleship. It cannot be upgraded, and it $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Florida-class Dreadnoughts=PRTO_Florida>.
+^南卡罗来纳级是美国第一代无畏战列舰,无法升级。当你能够建造 $LINK<佛罗里达级无畏舰=PRTO_Florida> 时,该型号会从你的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>
+^{加成:} $LINK<舰炮火力支援=GCON_NGFS>
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_American> 了解帝国时代(AoI)中美国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+^{常规总生命值:} ６（更多...）
 
 #DESC_PRTO_SC
-^This class of two battleships represented an evolution of the preceding Virgina-class, rather than a revolutionary "clean sheet" design the way the Dreadnought-class was. Despite being laid down before the Dreadnought, they were not completed until after that ship was commissioned. As a result, they had obsolete VTE (vertical triple expansion) engine machinery instead of the newer and faster steam turbines that the Dreadnought employed. The class was intended to be a modest modification, with single 12-inch (30.5cm) guns replacing the dual 8-inch on the superstructure corners, but the recoil problem proved to be too much of a problem and the guns were worked into superimposed (or "superfiring" turrets instead, and all subsequent battleships would use this feature.
+^该级两艘战列舰代表了对前级弗吉尼亚级的演进,而非像无畏舰级那样的全新革命性设计。尽管开工先于无畏号,但它们直到该舰服役后才完工。因此,它们采用了过时的立式三重膨胀式发动机机械,而非无畏号所采用的更新更快的蒸汽轮机。该级原本只是一项适度改装,将上层建筑四角的双联装８英寸舰炮替换为单装１２英寸（３０.５厘米）舰炮,但后坐力问题过于严重,最终这些舰炮被改造为叠加式（或称超级射界）炮塔,此后所有后续战列舰均采用这一设计。
 ^
-^{General characteristics:}
+{总体特性}:
 ^
-^Laid down: 18 December 1906 
-^Launched: 1 July 1908 
-^Commissioned: 1 March 1910
-^Displacement: 16,000 tons
-^Length: 452.8 feet (138m) 
-^Beam: 80.2 feet (24,5m) waterline 
-^Draft: 24.5 feet (7.5m)
-^Speed: 18.86 knots trial
-^Complement: 751 officers and men
-^Armament: eight 12-inch (30.5cm); 22 three-inch (76mm) guns; two three-pounders; two 21-inch torpedo tubes
+^开工:１９０６年１２月１８日 
+^下水:１９０８年７月１日 
+^服役:１９１０年３月１日
+^排水量:１６,０００吨
+^全长:４５２.８英尺（１３８米） 
+^船宽:８０.２英尺（２４.５米）水线处 
+^吃水:２４.５英尺（７.５米）
+^速度:试航１８.８６节
+^编制:７５１名军官与士兵
+^武器:８门１２英寸（３０.５厘米）;２２门３英寸（７６毫米）舰炮;２门３磅炮;２具２１英寸鱼雷发射管
 ^
-^South Carolina Class Ships: USS South Carolina (BB-26), USS Michigan (BB-27)
+^南卡罗来纳级舰艇:USS South Carolina (BB-２６),USS Michigan (BB-２７)
 
 
 #PRTO_Florida
-^The Florida-class is the USA's second generation dreadnought battleship, and it cannot be upgraded. It it $LINK<disappears=GCON_Obsolete> from your queue once you can build the $LINK<New York-class Dreadnoughts=PRTO_New_York>.
+^佛罗里达级是美国第二代无畏战列舰,无法升级。一旦你能建造 $LINK<纽约级无畏舰=PRTO_New_York>,该型号会从你的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>
+^{加成:} $LINK<舰炮火力支援=GCON_NGFS>; $LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_American> 了解帝国时代(AoI)中美国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 10 (More...)
+^{常规总生命值:} １０（更多...）
 
 #DESC_PRTO_Florida
-^The Florida-class battleships of the United States Navy were its first battleships to have steam turbine propulsion. They were, in general, similar to the preceding Delaware-class design, but were slightly larger. The USS Florida was named in honor of the twenty-seventh state. 
+^美国海军的佛罗里达级战列舰是美国首批采用蒸汽轮机推进的战列舰。它们总体上类似于前级特拉华级设计,但略大一些。USS Florida 号以第二十七个州命名。 
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Laid down: 8 March 1909 
-^Launched: 12 May 1910 
-^Commissioned: 15 September 1911
-^Displacement: 21,825 tons
-^Length: 521.5 ft (159m) 
-^Beam: 88.3 ft (26.9m) 
-^Draft: 28.3 ft (8.6m)
-^Speed: 21 knots (39 km/h)
-^Complement: 1.001 officers and men
-^Armament: 10 x 12-inch (30.5cm); 16 x 5-inch (12.7cm); 2 x 21-inch (53.3cm) torpedo tubes
+^开工:１９０９年３月８日 
+^下水:１９１０年５月１２日 
+^服役:１９１１年９月１５日
+^排水量:２１,８２５吨
+^全长:５２１.５英尺（１５９米） 
+^船宽:８８.３英尺（２６.９米） 
+^吃水:２８.３英尺（８.６米）
+^速度:２１节（３９公里/小时）
+^编制:１,００１名军官与士兵
+^武器:１０门１２英寸（３０.５厘米）;１６门５英寸（１２.７厘米）;２具２１英寸（５３.３厘米）鱼雷发射管
 ^
-^Florida Class ships: USS Florida (BB-30), USS Utah (BB-31)
+^佛罗里达级舰艇:USS Florida (BB-３０),USS Utah (BB-３１)
 
 
 #PRTO_New_York
-^The New York-class is the USA's third and final generation dreadnought battleship, and it cannot be upgraded. It it $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Nevada-class Super Dreadnoughts=PRTO_Nevada>.
+^纽约级是美国第三代也是最后一代无畏战列舰,无法升级。一旦你能建造 $LINK<内华达级超级无畏舰=PRTO_Nevada>,该型号会从你的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>
+^{加成:} $LINK<舰炮火力支援=GCON_NGFS>; $LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_American> 了解帝国时代(AoI)中美国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 11 (More...)
+^{常规总生命值:} １１（更多...）
 
 #DESC_PRTO_New_York
-^These two powerful battleships were improved versions of the Wyoming-class ships, the main difference being that the New York-class had five twin-turret 14-inch (35.6cm) guns rather than six twin-turrets 12-inch (30.5cm) guns. The midships turret and magazines were difficult to properly cool as the machinery arrangement in the design had high-pressure steam lines running around the area. The New York class was the last full class to use Vertical Triple Expansion (VTE) engine equipment. The fifth USS New York (BB-34) was named in honor of the eleventh state.
+^这两艘强大的战列舰是怀俄明级的改进型,主要区别在于纽约级装备五座双联装１４英寸（３５.６厘米）舰炮,而非六座双联装１２英寸（３０.５厘米）舰炮。由于设计中的机械布置使高压蒸汽管线绕经该区域,舯部炮塔与弹药库难以得到妥善冷却。纽约级是最后一级全面采用立式三重膨胀（VTE）发动机的战列舰。第五艘纽约号 USS New York (BB-３４) 以第十一个州命名。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Laid down: 11 September 1911 
-^Launched: 30 October 1912 
-^Commissioned: 15 April 1914
-^Displacement: 27,000 tons.
-^Length: 573 ft (175m) 
-^Beam: 95.2 ft (29m) 
-^Draft: 28.5 ft (8.7m)
-^Propulsion: 2 shafts; vertical, triple-expansion; 14 boilers; 28,100hp
-^Speed: 21 knots (39km/h)
-^Complement: 1,042 officers and men
-^Armor: Maximum thickness 14 inches (35.5 cm)(Turret Face plating)
-^Armament: 10 x 14-inch (35.6cm); 21 x 5-inch (12.7cm); 4 x 21-inch (53.3cm) torpedo tubes
+^开工:１９１１年９月１１日 
+^下水:１９１２年１０月３０日 
+^服役:１９１４年４月１５日
+^排水量:２７,０００吨。
+^全长:５７３英尺（１７５米） 
+^船宽:９５.２英尺（２９米） 
+^吃水:２８.５英尺（８.７米）
+^动力:２轴;立式三重膨胀式;１４台锅炉;２８,１００马力
+^速度:２１节（３９公里/小时）
+^编制:１,０４２名军官与士兵
+^装甲:最大厚度１４英寸（３５.５厘米）（炮塔正面装甲板）
+^武器:１０门１４英寸（３５.６厘米）;２１门５英寸（１２.７厘米）;４具２１英寸（５３.３厘米）鱼雷发射管
 ^
-^New York Class Ships:  USS New York (BB-34), USS Texas (BB-35)
+^纽约级舰艇:USS New York (BB-３４),USS Texas (BB-３５)
 
 
 #PRTO_Nevada
-^The Nevada-class is the USA's first generation Super Dreadnought battleship class, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Pennsylvania-class Super Dreadnoughts=PRTO_Pennsylvania>.
+^内华达级是美国第一代超级无畏战列舰,无法升级。一旦你能建造 $LINK<宾夕法尼亚级超级无畏舰=PRTO_Pennsylvania>,该型号会从你的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+^{加成:} $LINK<舰炮火力支援=GCON_NGFS>; $LINK<护航=GCON_Convoy_Escort>; $LINK<防空防御=GCON_AAA>
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_American> 了解帝国时代(AoI)中美国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 11 (More...)
+^{常规总生命值:} １１（更多...）
 
 #DESC_PRTO_Nevada
-^The Nevada class battleships carried the United States Navy's first triple gun turrets, a feature that would be seen in  all but one of its future battleship designs. Even more significantly, they introduced the so-called "all or nothing" armor scheme, in which protection of vital areas was optimized against heavy caliber guns, leaving other parts of the ship essentially unprotected.These ships also marked the end (in the USN) of the midships turret, which had traditionally proven to be problematic because of the necessity of having the midships magazine surrounded by extremely hot boilers and pressurized steam lines. Instead, Turrets I and IV had an additional weapon added, becoming triples instead of doubles and allowing the same amount  of firepower with one fewer turret. These were also the Navy's first ships to have oil as their primary fuel and the last to  have only two propellers. The second United States Navy Nevada (BB-36) was named in honor of the thirty-sixth state.
+^内华达级战列舰装备了美国海军首批三联装舰炮,这一特征在日后除一艘外的所有战列舰设计中都被沿用。更重要的是,它们引入了所谓的全有或全无装甲方案,在该方案中,关键区域的防护针对重型口径舰炮进行了优化,其他部位则基本无防护。这些舰艇还标志着（美国海军中）舯部炮塔时代的终结,由于舯部弹药库必须被极热的锅炉与高压蒸汽管线所包围,舯部炮塔历来问题重重。因此,一号与四号炮塔各增加了一门舰炮,从双联装变为三联装,以更少的炮塔实现相同的火力。这些舰艇还是美国海军首批以燃油为主要燃料、最后只有两部螺旋桨的战舰。第二艘内华达号 USS Nevada (BB-３６) 以第三十六个州命名。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Laid down: 4 November 1912 
-^Launched: 11 July 1914 
-^Commissioned: 11 March 1916
-^Displacement: 27,500 t
-^Length: 583 ft (178 m) 
-^Beam: 85.3 ft (26 m) 
-^Draft: 28.5 ft (8.7 m)
-^Speed: 20.5 knots (38km/h)
-^Complement: 864 officers and men
-^Armament: 10 x 14-inch (356mm) guns, 21 x 5-inch (127mm) guns, 4 x 21-inch (53,3cm) torpedo tubes
+^开工:１９１２年１１月４日 
+^下水:１９１４年７月１１日 
+^服役:１９１６年３月１１日
+^排水量:２７,５００吨
+^全长:５８３英尺（１７８米） 
+^船宽:８５.３英尺（２６米） 
+^吃水:２８.５英尺（８.７米）
+^速度:２０.５节（３８公里/小时）
+^编制:８６４名军官与士兵
+^武器:１０门１４英寸（３５６毫米）舰炮;２１门５英寸（１２７毫米）舰炮;４具２１英寸（５３.３厘米）鱼雷发射管
 ^
-^Nevada Class Ships: USS Nevada (BB-36), USS Oklahoma (BB-37)
+^内华达级舰艇:USS Nevada (BB-３６),USS Oklahoma (BB-３７)
 
 
 #PRTO_Pennsylvania
-^The Pennsylvania-class is the USA's second generation Super Dreadnought battleship class, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<New Mexico-class Super Dreadnoughts=PRTO_New_Mexico>.
+^宾夕法尼亚级是美国第二代超级无畏战列舰,无法升级。当你能够建造 $LINK<新墨西哥级超级无畏舰=PRTO_New_Mexico> 时,该型号会从你的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+^{加成:} $LINK<舰炮火力支援=GCON_NGFS>; $LINK<护航=GCON_Convoy_Escort>; $LINK<防空防御=GCON_AAA>
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_American> 了解帝国时代(AoI)中美国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 12 (More...)
+^{常规总生命值:} １２（更多...）
 
 #DESC_PRTO_Pennsylvania
-^The Pennsylvania-class battleships of the United States Navy were an enlargement of the Nevada-class, having two additional 14-inch (35.6cm) .45 caliber main guns, greater length and displacement, four propellers and slightly higher speed. They also had a relatively large secondary battery of 5-inch (12.4cm) .51 caliber guns, which was soon reduced when many of the guns locations proved prone to wetness. The USS Pennsylvania was named in honor of the second state.
+^美国海军的宾夕法尼亚级战列舰是内华达级的放大版,新增加两门１４英寸（３５.６厘米）.４５倍径主炮,舰体更长、排水量更大,装备四部螺旋桨,速度也略有提高。它们还装备了数量可观的５英寸（１２.４厘米）.５１倍径副炮,但由于许多炮位易于进水,这一规模很快缩减。USS Pennsylvania 号以第二个州命名。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Laid down: 27 October 1913 
-^Launched: 16 March 1915 
-^Commissioned: 12 June 1916  
-^Displacement: 31,400 tons
-^Length: 608 ft (185.3m) 
-^Beam: 97.1 ft (29.6m) 
-^Draft: 28.9 ft (8.8m)
-^Speed: 21 knots
-^Complement: 915 officers and men
-^Armament (as built): 12 x 14-inch (35.6cm) guns (4x3); 14 x 5-inch (12.7cm) /51 guns (14x1); 4 x 3-inch (76mm) AA
-(4x1); 4 x 3-pounder saluting (4x1);  2 x 21-inch (53.3 cm) torpedo tubes (underwater)
+^开工:１９１３年１０月２７日 
+^下水:１９１５年３月１６日 
+^服役:１９１６年６月１２日  
+^排水量:３１,４００吨
+^全长:６０８英尺（１８５.３米） 
+^船宽:９７.１英尺（２９.６米） 
+^吃水:２８.９英尺（８.８米）
+^速度:２１节
+^编制:９１５名军官与士兵
+^武器（建成时）:１２门１４英寸（３５.６厘米）舰炮（４×３）;１４门５英寸（１２.７厘米）/５１倍径舰炮（１４×１）;４门３英寸（７６毫米）防空
+炮（４×１）;４门３磅礼炮（４×１）;２具２１英寸（５３.３厘米）鱼雷发射管（水下）
 ^
-^Pennsylvania Class Ships: USS Pennsylvania (BB-38), USS Arizona (BB-39)
+^宾夕法尼亚级舰艇:USS Pennsylvania (BB-３８),USS Arizona (BB-３９)
 
 
 #PRTO_New_Mexico
-^The New Mexico-class is the USA's first generation modern (oil-fired) battleship, and it cannot be upgraded. Instead, it $LINK<disappears=GCON_Obsolete> from your build queue once you can construct the $LINK<Tennessee-class battleships=PRTO_Tennessee_BB>.
+^新墨西哥级是美国第一代现代化（燃油）战列舰,无法升级。一旦你能建造 $LINK<田纳西级战列舰=PRTO_Tennessee_BB>,该型号会从你的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+^{加成:} $LINK<舰炮火力支援=GCON_NGFS>; $LINK<护航=GCON_Convoy_Escort>; $LINK<防空防御=GCON_AAA>
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_American> 了解帝国时代(AoI)中美国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 13 (More...)
+^{常规总生命值:} １３（更多...）
 
 #DESC_PRTO_New_Mexico
-^The New Mexico-class battleships of the United States Navy, all three of whose construction began in 1915, were improvements on the design introduced three years earlier with the Nevada class. The twelve-gun main battery of the preceding Pennsylvania class was retained, but with longer 14-inch (35.6cm) .50 caliber guns in improved triple turrets. Hull design was also upgraded, with a "clipper" bow for better seakeeping (and which also gave the ships a sleeker, more elegant look than their Nevada and Pennsylvania class half-sisters), and one ship was fitted with a new propulsion system, in which steam turbines turned electrical generators and the ship's propellers were driven by electric motors. Though eight secondary battery guns were located in very wet bow and stern positions and were soon removed, the rest of the ship's five-inch (12.7cm) guns were mounted in the superstructure, a great improvement over the earlier arrangements. USS New Mexico was named in honor of the forty-seventh state.
+^美国海军的新墨西哥级战列舰,均为１９１５年开工建造,是在内华达级基础上改进而来,内华达级是三年前推出的设计。前级宾夕法尼亚级的十二门主炮被保留,但换装更长身管的１４英寸（３５.６厘米）.５０倍径舰炮,并采用经过改进的三联装炮塔。舰体设计也有所升级,采用飞剪型船首以提升航海性能（这也使该舰比内华达级和宾夕法尼亚级同型舰更为流畅优雅）,其中一艘还配备了新型推进系统:蒸汽轮机驱动发电机,再由电动机驱动螺旋桨。尽管有八门副炮布置在极易进水的舰艏舰艉位置,随后被拆除,但其余５英寸（１２.７厘米）舰炮均安装于上层建筑,较此前的布置大有改进。USS New Mexico 号以第四十七个州命名。
 ^
-^Displacement: 32,000 tons
-^Length: 624 ft (190m) 
-^Beam: 97 ft 6 in (19.7m) 
-^Draft: 30 ft (9m)
-^Propulsion: Turbo-electric, 4 screws, 27,500  horsepower
-^Speed: 21 knots
-^Complement: 1080
-^Armor: 8-14in (203-356mm) belt; 9-18in (229-457mm) turrets; 16in (406mm) tower
-^Armament: 12 x 14-in/50 (35.6Cm) Mark II in four triple turrets; 14 x 5-in/51 (12.7cm); 2 21in (53cm) torpedo tubes
+^排水量:３２,０００吨
+^全长:６２４英尺（１９０米） 
+^船宽:９７英尺６英寸（１９.７米） 
+^吃水:３０英尺（９米）
+^动力:涡轮电力推进,４桨,２７,５００马力
+^速度:２１节
+^编制:１０８０
+^装甲:８至１４英寸（２０３至３５６毫米）舷带;９至１８英寸（２２９至４５７毫米）炮塔;１６英寸（４０６毫米）指挥塔
+^武器:１２门１４英寸/５０倍径（３５.６厘米）Mark II 型舰炮,装于四座三联装炮塔;１４门５英寸/５１倍径（１２.７厘米）舰炮;２具２１英寸（５３厘米）鱼雷发射管
 
 
 
 #PRTO_Tennessee_BB
-^The Tennessee-class is The USA's second generation modern (oil-fired) battleship design, and it cannot be upgraded.
+^田纳西级是美国第二代现代化（燃油）战列舰设计,无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+^{加成:} $LINK<舰炮火力支援=GCON_NGFS>; $LINK<护航=GCON_Convoy_Escort>; $LINK<防空防御=GCON_AAA>
 ^
-^Click $LINK<here=GCON_BB_American> to learn more about the generational evolution of U.S. Navy battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_American> 了解帝国时代(AoI)中美国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 13 (More...)
+^{常规总生命值:} １３（更多...）
 
 #DESC_PRTO_Tennessee_BB
 ^Tennessee and her sister ship California, already incorporating many of the innovations of the New Mexico-class, were the first American battleships built to a "post-Jutland" hull design.As a result of extensive experimentation and testing, her underwater hull protection was much greater than that of previous battleships; and both her main and secondary batteries had fire-control systems. The Tennessee-class, and the three ships of the Colorado-class which followed, were identified by two heavy cage masts supporting large fire-control tops. This feature was to distinguish the "Big Five" from the rest of the battleship force until World War II.
