@@ -11142,6 +11142,8 @@ mines
 ^
 ^U-２０ 级舰艇:U-１９ 至 U-２２ 号；以及后续四个 U-２０ 改进级中的 U-２３ 至 U-４１ 号、U-４３ 至 U-５０ 号。
 
+
+
 #PRTO_U５０
 ^U-５０ 级是德国第三代潜艇,$LINK<升级=GCON_Upgrade>至$LINK<ＵＢ ＩＩＩ 级 Ｕ 型潜艇=PRTO_UB１００>。
 ^
@@ -11150,6 +11152,8 @@ mines
 ^点击$LINK<此处=GCON_DD_and_SS_German>可了解帝国时代(AoI)中德意志帝国海军鱼雷艇、驱逐舰和潜艇的代际演进。
 ^
 {常规总生命值:}２ (More...)
+
+
 #DESC_PRTO_U５０
 ^U-５０ 级潜艇（实为 U-５１ 级）延续了德国潜艇设计的稳步改进。多搭载两枚鱼雷,使总数达 ８ 枚,并装有两门 ３.４６ 英寸（８８ 毫米）甲板炮。此外,舰体增大可携带更多柴油燃料,航程也随之增加。三个后续改进级通过更大马力的柴油机提升功率,并将鱼雷搭载量增至 １２ 枚。
 ^
@@ -11170,6 +11174,8 @@ mines
 ^
 ^U-５０ 级舰艇:U-５１ 至 U-５６ 号；以及三个后续改进级中的另外 ２１ 艘舰艇,舷号非连续,为 U-５７ 至 U-１０４ 号。
 
+
+
 #PRTO_UB１００
 ^ＵＢ ＩＩＩ 型是德国第四代潜艇,$LINK<升级=GCON_Upgrade>至$LINK<ＵＢ-１２０ 级 Ｕ 型潜艇=PRTO_UB１２０>。它们是少数能追上全速航行运输船队的潜艇之一。
 ^
@@ -11178,6 +11184,7 @@ mines
 ^点击$LINK<此处=GCON_DD_and_SS_German>可了解帝国时代(AoI)中德意志帝国海军鱼雷艇、驱逐舰和潜艇的代际演进。
 ^
 {常规总生命值:}２ (More...)
+
 #DESC_PRTO_UB１００
 ^UB-１００ 号是极为成功的 UB III 型 U 型潜艇的首舰。这些潜艇（亦称 ４４ 工程艇）作为鱼雷攻击艇建造。相比早期型号,它们作出了多项改进,舰体更长、更宽、武器更强。至 １９１５ 年中期,德国海军面临的主要难题之一是维持对英伦三岛的封锁。此外,还需要舰艇前往地中海巡逻。大型 U 型潜艇供应短缺且新艇建造耗时较长,而小得多的 UB-I 和 UB-II 级又无法胜任此任务:续航力不足、武器薄弱、艇员太少,难以在这种严酷环境中执行长期巡逻。因此,德国启动了一项研制计划,要求设计一型排水量 ６００ 吨、结构简单且最重要的是能快速设计建造的 U 型潜艇。其成果便是 UB-III 级,该级将鱼雷发射管增至 ５ 具,并具备更深的下潜能力。
 ^
@@ -11199,6 +11206,7 @@ mines
 ^
 ^UB-III 级舰艇:UB-４８ 至 UB-１５４ 号,共 ９５ 艘,舷号非连续。
 
+
 #PRTO_UB１２０
 ^UB-１２０ 级是德国最后的潜艇级别,不可升级。它们是少数能达到运输船队航行速度的潜艇之一。
 ^
@@ -11207,6 +11215,7 @@ mines
 ^点击$LINK<此处=GCON_DD_and_SS_German>可了解帝国时代(AoI)中德意志帝国海军鱼雷艇、驱逐舰和潜艇的代际演进。
 ^
 {常规总生命值:}２ (More...)
+
 #DESC_PRTO_UB１２０
 ^UB-１２０ 号是极为成功的 UB III 型 U 型潜艇的首舰。这些潜艇（亦称 ４４ 工程艇）作为鱼雷攻击艇建造。相比早期型号,它们作出了多项改进,舰体更长、更宽、武器更强。至 １９１８ 年中期,德国海军面临的主要难题之一是维持对英伦三岛的封锁。此外,还需要舰艇前往地中海巡逻。大型 U 型潜艇供应短缺且新艇建造耗时较长,而小得多的 UB-I 和 UB-II 级又无法胜任此任务:续航力不足、武器薄弱、艇员太少,难以执行长期巡逻。因此,德国启动了一项设计要求,要求研制一型排水量约 ６００ 吨、结构简单且最重要的是能快速设计建造的 U 型潜艇。其成果便是 UB-III 级,该级将鱼雷发射管增至 ５ 具,并具备更深的下潜能力。
 ^
@@ -11227,6 +11236,7 @@ mines
 ^
 ^UB_III 级舰艇:UB-４８ 至 UB-１５４ 号,共 ９５ 艘,舷号非连续。
 
+
 #PRTO_Ausonia
 ^奥索尼亚级是德国唯一的航母设计,可搭载 ３ 架$LINK<海军航空兵=GCON_NavAv>。
 ^
@@ -11235,12 +11245,14 @@ mines
 ^点击$LINK<此处=GCON_Naval_Aviation_German>可了解帝国时代(AoI)中德意志帝国海军航空兵的代际演进。(More...)
 ^
 {常规总生命值:}３ (More...)
+
 #DESC_PRTO_Ausonia
 ^第一次世界大战期间,德国海军首次尝试水上飞机母舰--这是迈向真正航空母舰设计的第一步。这类舰艇能搭载数架水上飞机,用于舰队侦察。在首个成功的原型--改装自小型巡洋舰斯图加特号（搭载 ３ 架水上飞机）之后,德国曾计划将老式装甲巡洋舰罗恩号作同样改装（搭载 ４ 架水上飞机）。该项目于 １９１８ 年 １０ 月中止,转而启动一个更为激进的设计。该舰排水量 １２,５８５ 吨,采用 ２ 轴 ２ 涡轮 布洛姆与福斯 齿轮减速涡轮机动力,在公海可达 ２１ 节。载机量:１３－１９ 架水上飞机及 １０ 架轮式飞机。德国随后计划将在汉堡布洛姆与福斯 船厂建造中的意大利客船奥索尼亚号改装为「飞机运输舰」(Flugzeugdampfer),这是一种水上飞机母舰与航母的混合设计。该舰计划搭载最多 １９ 架水上飞机和 １０ 架陆基飞机。与同时代的其他航母设计相同,它设有两层飞行甲板--尾部为大型降落甲板,舰首为较短的起飞甲板,飞机可直接从机库起飞。与当时英国现役航母不同的是,奥索尼亚号计划在飞行甲板上设置岛式上层建筑--这一特征后来被所有航母采用。该项目虽于 １９１８ 年 １０ 月启动,但由于 １９１８ 年停战而未能完工,未完工的舰体于 １９２２ 年在船厂拆毁。
 
 
 
 ; _________________________________________ 意大利海军舰艇 _________________________________________
+
 
 #PRTO_Gunboat_Italy
 ^这是意大利的预设单位,无法升级。
@@ -11253,6 +11265,7 @@ mines
 ^
 {常规总生命值:}３ (More...)
 
+
 #PRTO_Re_Umberto
 ^翁贝托级是意大利第一代前无畏舰战列舰。该舰为预设单位,无法建造。当$LINK<圣博纳级战列舰=PRTO_St_Bon>可用时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
@@ -11261,6 +11274,7 @@ mines
 ^点击$LINK<此处=GCON_BB_Italian>可了解帝国时代(AoI)中皇家意大利海军战列舰的代际演进。
 ^
 {常规总生命值:}４ (More...)
+
 #DESC_PRTO_Re_Umberto
 {一般性能:}
 ^
@@ -11280,6 +11294,9 @@ mines
 ^
 ^翁贝托级舰艇:意 翁贝托号、意 撒丁岛号、意 西西里号
 
+
+
+
 #PRTO_St_Bon
 ^圣博纳上将级是意大利第二代前无畏舰战列舰。当$LINK<玛格丽塔王后级战列舰=PRTO_Margherita>可用时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
@@ -11288,6 +11305,7 @@ mines
 ^点击$LINK<此处=GCON_BB_Italian>可了解帝国时代(AoI)中皇家意大利海军战列舰的代际演进。
 ^
 {常规总生命值:}４ (More...)
+
 #DESC_PRTO_St_Bon
 {一般性能:}
 ^
@@ -11308,6 +11326,9 @@ mines
 ^
 ^舰艇:意 圣博纳上将号、意 埃马努埃莱·菲利贝尔托号
 
+
+
+
 #PRTO_Margherita
 ^玛格丽塔王后级是意大利第三代前无畏舰战列舰。当$LINK<埃琳娜王后级战列舰=PRTO_Elena>可用时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
@@ -11316,6 +11337,7 @@ mines
 ^点击$LINK<此处=GCON_BB_Italian>可了解帝国时代(AoI)中皇家意大利海军战列舰的代际演进。
 ^
 {常规总生命值:}４ (More...)
+
 #DESC_PRTO_Margherita
 ^玛格丽塔王后级是海军工程师贝内代托·布林将军的最后一项重大工程,集火力与良好防护于一体,然而由于建造周期过长,完工时已显落后。
 ^
@@ -11338,6 +11360,8 @@ mines
 ^
 ^玛格丽塔级舰艇:意 贝内代托·布林号、意 玛格丽塔王后号
 
+
+
 #PRTO_Elena
 ^埃琳娜王后级是意大利第一代无畏舰战列舰。该舰不可升级,但当$LINK<但丁·阿利吉耶里级无畏舰=PRTO_Dante_Alighieri>可用时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
@@ -11346,6 +11370,7 @@ mines
 ^点击$LINK<此处=GCON_BB_Italian>可了解帝国时代(AoI)中皇家意大利海军战列舰的代际演进。
 ^
 {常规总生命值:}５ (More...)
+
 #DESC_PRTO_Elena
 {一般性能:}
 ^
@@ -11361,6 +11386,8 @@ mines
 ^
 ^埃琳娜王后级舰艇:意 埃琳娜王后号、意 维托里奥·埃马努埃莱号、意 那不勒斯号、意 罗马号
 
+
+
 #PRTO_Dante_Alighieri
 ^但丁·阿利吉耶里级是意大利第二代无畏舰设计,可能无法升级。当$LINK<卡沃尔级战列舰=PRTO_Cavour>可用时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
@@ -11369,6 +11396,7 @@ mines
 ^点击$LINK<此处=GCON_BB_Italian>可了解帝国时代(AoI)中皇家意大利海军战列舰的代际演进。
 ^
 {常规总生命值:}８ (More...)
+
 #DESC_PRTO_Dante_Alighieri
 ^但丁·阿利吉耶里号于 １９０９ 年 ７ 月 ６ 日铺设,１９１０ 年 ８ 月 ２０ 日下水,１９１３ 年 １ 月 １５ 日服役,搭载主炮 １２ 门 １２ 英寸舰炮,每座炮塔装 ３ 门--舰首中轴线 １ 座、舰尾中轴线 １ 座、舷中 ２ 座（可向两舷射击）。但丁·阿利吉耶里号是该战列舰级中唯一的一艘,也是意大利首艘无畏舰。该舰由维托里奥·库尼贝尔蒂设计,他是最早倡导全大口径火炮战列舰的先驱者之一。
 ^
@@ -11384,6 +11412,7 @@ mines
 ^乘员:９８１ 人
 ^武器:１２ 门 ３０５ 毫米（１２ 英寸）舰炮（４ × ３）；２０ 门 １２０ 毫米舰炮（４ × ２ 炮塔及 １２ × １ 炮廓）；１３ 门 ７６ 毫米舰炮；３ 具 ４５０ 毫米鱼雷发射管
 ^装甲:克虏伯渗碳钢装甲--舷侧:２５４ 毫米；甲板:３８ 毫米；司令塔:３０５ 毫米；炮塔:２５４ 毫米；副炮炮廓:９８ 毫米
+
 
 #PRTO_Cavour
 ^卡沃尔级是意大利第三代无畏战列舰,且一旦
@@ -11528,6 +11557,7 @@ $LINK<安德烈亚·多里亚级超级无畏舰=PRTO_Doria>可用,它就会$LINK<退役=GCON_Obsolet
 使得仅数年舰龄的战列舰在下一次建造批次中即被新式巡洋舰超越。美国大白舰队即以此种方式
 在出航仅数年后即告过时。在此期间,舰队中同时拥有最新一代旧式舰艇与最新设计的情况颇为常见,
 后者通常远大于前者。
+
 
 
 #PRTO_Garibaldi
@@ -11935,1365 +11965,1365 @@ $LINK<皮洛级=PRTO_Pilo>驱逐舰。
 
 
 #PRTO_Provano
-^The Provano-class is Italy's final submarine design, and cannot be upgraded.
+^普罗万诺级是意大利的最后一型潜艇设计,无法升级。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+{加成:} $LINK<隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Italian> to learn more about the generational evolution of Regia Marina torpedo boats, destroyers, and submarines in AoI.
+^点击 $LINK<此处=GCON_DD_and_SS_Italian> 了解帝国时代(AoI)中意大利皇家海军鱼雷艇、驱逐舰和潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{总生命值@常规:} ２ (More...)
 
 #DESC_PRTO_Provano
-^{General Characteristics}:
+{一般特性}:
 ^
-^Laid down: 1918
-^Displacement: 762 tons surface; 924 tons submerged
-^Length: 219ft 10in (67m) 
-^Beam: 19ft 4in (5.9m) 
-^Draft: 12ft 6in (3.8m)
-^Machinery: 2 Fiat Diesel 2600 BHP; 2 electric motors; 1400 ehp
-^Max. Speed: 16 knots surface; 9.8 knots submerged.
-^Complement: 40
-^Armament: 2 3in/40 (76mm) AA; 6 17.7 inch (45cm) Torpedo tubes.
+^铺设: １９１８
+^排水量: ７６２吨 水面; ９２４吨 水下
+^全长: ２１９尺１０寸 （６７米） 
+^船宽: １９尺４寸 （５．９米） 
+^吃水: １２尺６寸 （３．８米）
+^动力: ２ 菲亚特柴油机 ２６００轴马力; ２ 电动机; １４００ 电动马力
+^最大航速: １６节 水面; ９．８节 水下。
+^乘员: ４０
+^武器: ２ ３寸/４０ （７６毫米） 高射炮; ６ １７．７寸 （４５厘米） 鱼雷发射管。
 
 
 
-; _____________________________________________ JAPANESE NAVAL UNITS _________________________________
+; _____________________________________________ 日本海军舰艇 _________________________________
 
 
 #PRTO_Gunboat_Jap
-^This is a pre-placed unit for Japan and it cannot be upgraded. 
+^这是日本的预设单位,无法升级。 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告!} 该单位将会在海洋地块中 $LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_BB_Japan> to learn more about the generational evolution of IJN battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_Japan> 了解帝国时代(AoI)中日本帝国海军战列舰的代际演进。 
 ^
-^{Bonuses:} None  
+{加成:} 无  
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{总生命值@常规:} ２ (More...)
 
 #DESC_PRTO_Gunboat_Jap
-^In the later 19th century and early 20th century, "gunboat" was the common name for smaller armed vessels, often
-called "patrol gunboats". In the US Navy, these boats had the hull classification symbol "PG"; they usually displaced
-under 2,000 tons, were about 200 ft long, and had a draft of 10-15 feet (sometimes much less), and mounted several guns
-of caliber up to 5-6 inches. An important characteristic of these was the ability to operate in rivers, enabling them
-to reach inland targets in a way not otherwise possible before the development of aircraft. In this period, gunboats
-were used by the naval powers for police actions in colonies or weaker countries, for example in China. It is this
-category of gunboat that inspired the term "gunboat diplomacy". With the addition of torpedoes they became torpedo
-gunboats.
+^在１９世纪末和２０世纪初,炮舰是较小武装舰艇的通称,通常
+称为巡逻炮舰。在美国海军中,这些舰艇的船体分类代号为PG;通常排水量
+不到２,０００吨,船长约２００尺,吃水１０-１５尺(有时更浅),装备数门
+口径达５-６寸的火炮。这些舰艇的一个重要特点是能够在江河中作战,使它们
+能够抵达内陆目标,而在飞机出现之前这是不可能做到的。在此期间,列强
+海军用炮舰对殖民地或弱国进行警察行动,例如在中国。正是这一炮舰
+类别启发了炮舰外交一词。加上鱼雷后,它们成为鱼雷
+炮舰。
 
 
 #PRTO_Fuji
-^The Fuji-class is Japan's first pre-Dreadnought battleship, and it may not upgrade. It $LINK<disappears=GCON_Obsolete> from your build queue once $LINK<Kashima-class battleships=PRTO_Kashima> are available.
+^富士级是日本的首批前无畏舰战列舰,无法升级。当 $LINK<鹿岛级战列舰=PRTO_Kashima> 可建造时,它将 $LINK<消失=GCON_Obsolete> 于您的建造队列。
 ^
-^{Bonuses:} None
+{加成:} 无
 ^
-^Click $LINK<here=GCON_BB_Japan> to learn more about the generational evolution of IJN battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_Japan> 了解帝国时代(AoI)中日本帝国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值@常规:} ５ (More...)
 
 #DESC_PRTO_Fuji
-^In 1885 China acquired two German battleships, sparking an Asian arms race. In response, the Japanese purchased the two Fujis, which were based on the British Royal Sovereign-class. As with much of Japan's early modern military equipment acquisitions, Fuji was built and purchased in Europe. IJNS Fuji was named after Japan's most sacred mountain.
+^１８８５年中国购入两艘德国战列舰,引发亚洲军备竞赛。作为回应,日本订购了两艘富士级战列舰,其设计参考英国君权级战列舰。与日本早期现代化军事装备采购一致,富士号在欧洲建造并采购。IJNS富士号以日本最神圣的山岳命名。
 ^
-^{General Characteristics}:
+{一般特性}:
 ^
-^Built: Thames Iron Works, England 
-^Laid Down: 1894 Jan 01
-^Displacement: 12,426 tons (12,230 tons)
-^Overall length: 125.5m (412 ft) 
-^Beam: 22.4m (73 ft)
-^Complement: 637
-^Armament: 4x12-inch (30.5cm) (2x2); 14 x 6-inch (15.2cm); 20 x 12-pdr; 4 x 3-pdr; 5 x 18-inch (46cm) torpedo tubes
-^Machinery: Triple expansion steam engines, 14,500ihp with 2 shafts producing 18 knots
-^Armour: 18 inches (46cm) belt, 2.5 inches (6.5cm) deck, Casemates up to 6 inches (15cm), Conning tower up to 14
-inches (35.5cm)
+^建造: 英国泰晤士河铁工厂 
+^铺设: １８９４年１月１日
+^排水量: １２,４２６吨 (１２,２３０吨)
+^全长: １２５．５米 (４１２尺) 
+^船宽: ２２．４米 (７３尺)
+^乘员: ６３７
+^武器: ４门１２寸 (３０．５厘米) (２×２); １４ ６寸 (１５．２厘米); ２０ １２磅; ４ ３磅; ５ １８寸 (４６厘米) 鱼雷发射管
+^动力: 三胀式蒸汽机, １４,５００指示马力 双轴输出１８节
+^装甲: １８寸 (４６厘米) 舷侧, ２．５寸 (６．５厘米) 甲板, 副炮炮廓厚６寸 (１５厘米), 司令塔厚１４
+寸 (３５．５厘米)
 ^
-^Fuji Class Ships: IJNS Fuji, IJNS Yashima
+^富士级舰艇: IJNS富士号, IJNS八岛号
 
 
 #PRTO_Shikishima
-^The Shikishima-class is Japan's second generation pre-Dreadnought battleship, and cannot upgrade. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build $LINK<Kashima-class Battleships=PRTO_Kashima>.
+^敷岛级是日本第二代前无畏舰战列舰,无法升级。当可建造 $LINK<鹿岛级战列舰=PRTO_Kashima> 时,它从您的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成:} 无 
 ^
-^Click $LINK<here=GCON_BB_Japan> to learn more about the generational evolution of IJN battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_Japan> 了解帝国时代(AoI)中日本帝国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+{总生命值@常规:} ６ (More...)
 
 #DESC_PRTO_Shikishima
-^As with all of Japan's infant naval purchases, Shikishima was built and purchased in England. The Shikishimas were based on the British Majestic class. Protection was increased with a double bottom and 261 watertight compartments.
+^与日本早期海军采购一致,敷岛号在英国建造并采购。敷岛级以英国威严级为蓝本。防护通过双层船底和２６１个水密隔舱得到加强。
 ^
-^{General Characteristics}:
+{一般特性}:
 ^
-^Built: UK Thames Iron Works 
-^Laid Down on 1897 Jan 01.
-^Displacement 14,850t normal, 15,453t full load
-^Length 126.5m wl, 133.5m oa  
-^Beam 23m  
-^Draught 8.29m
-^Machinery: 2-shaft recipro, 14,500ihp
-^Fuel coal: 1722 tons
-^Speed 18 knots
-^Armour belt: 100-230mm, upper belt 150mm, deck 63-100mm, barbette 200-360mm, casemate 50-150mm, CT 75-360mm
-^Armament 4 x 30cm(2x2); 14 x 15.2cm (1x14); 20 x 12-pdr QF (1x20); 6 x 3-pdr( 1x6); 6 x 2.5-pdr (1x6); 5 x 45cm
-torpedo tubes
-^Complement 836
+^建造: 英国泰晤士河铁工厂 
+^铺设: １８９７年１月１日。
+^排水量 １４,８５０吨 正常, １５,４５３吨 满载
+^全长 １２６．５米 水线, １３３．５米 全长  
+^船宽 ２３米  
+^吃水 ８．２９米
+^动力: ２轴往复式, １４,５００指示马力
+^燃料煤: １７２２吨
+^航速 １８节
+^装甲舷侧: １００-２３０毫米, 上部舷侧１５０毫米, 甲板６３-１００毫米, 炮座２００-３６０毫米, 副炮炮廓５０-１５０毫米, 司令塔７５-３６０毫米
+^武器 ４门３０厘米(２×２); １４ １５．２厘米 (１×１４); ２０ １２磅速射 (１×２０); ６ ３磅( １×６); ６ ２．５磅 (１×６); ５ ４５厘米
+鱼雷发射管
+^乘员 ８３６
 ^
-^Shikishima Class Ships: IJNS Shikishima, IJNS Hatsuse
+^敷岛级舰艇: IJNS敷岛号, IJNS初濑号
 
 
 #PRTO_Kashima
-^The Kashima-class is Japan's third generation pre-Dreadnought battleship, and they cannot be upgraded. However, it $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Satsuma-class=PRTO_Satsuma> dreadnoughts are buildable.
+^鹿岛级是日本第三代前无畏舰战列舰,无法升级。但当可建造 $LINK<萨摩级=PRTO_Satsuma> 无畏舰时,它从您的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成:} 无 
 ^
-^Click $LINK<here=GCON_BB_Japan> to learn more about the generational evolution of IJN battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_Japan> 了解帝国时代(AoI)中日本帝国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+{总生命值@常规:} ６ (More...)
 
 #DESC_PRTO_Kashima
-^The Kashima class were once again designed and built in the United Kingdom. They were bigger and incorporated minor improvements over previous designs. The Kashimas were well armed and protected, following the trend of  heavier secondary armament.
+^鹿岛级再次由英国设计并建造。舰体更大,较前型有小幅改进。鹿岛级武装精良且防护良好,顺应了增加副炮口径的趋势。
 ^
-^{General Characteristics}:
+{一般特性}:
 ^
-^Built: Armstrong Shipyards, England
-^Laid Down: Jan 1904 
-^Launched: Mar 1905  
-^Commissioned: Jan 1906 
-^Displacement: 16,400t normal, 17,200t full load
-^Length 128m pp, 129.6m oa 
-^Beam: 23.8m 
-^Draught: 8m
-^Machinery 2-shaft VTE recipro, 20 boilers, 15,800ihp (Katori 16,600ihp); Fuel coal 2007 tons
-^Speed 18.5 knots
-^Armour: belt 230mm; fore belt 100mm; aft belt 60mm; upper belt 150mm; barbette 125-300mm; 25cm gun barbette 160mm;
-turret 230mm; 25cm gun turret 200mm; CT 230mm; deck 50mm
-^Armament: 4 x 30cm/45cal (2x2); 4 x 25cm/45cal;  12 x 15cm/45cal; 14 x 8cm/40cal; 2 x 8cm/28cal; 5 x 45cm torpedo
-tubes (below waterline)
-^Complement 864
+^建造: 英国阿姆斯特朗造船厂
+^铺设: １９０４年１月 
+^下水: １９０５年３月  
+^服役: １９０６年１月 
+^排水量: １６,４００吨 正常, １７,２００吨 满载
+^全长 １２８米 垂柱间, １２９．６米 全长 
+^船宽: ２３．８米 
+^吃水: ８米
+^动力 ２轴 VTE往复式, ２０座锅炉, １５,８００指示马力 (香取号１６,６００指示马力); 燃煤 ２００７吨
+^航速 １８．５节
+^装甲: 舷侧 ２３０毫米; 前舷侧 １００毫米; 后舷侧 ６０毫米; 上部舷侧 １５０毫米; 炮座 １２５-３００毫米; ２５厘米炮炮座 １６０毫米;
+炮塔 ２３０毫米; ２５厘米炮炮塔 ２００毫米; 司令塔 ２３０毫米; 甲板 ５０毫米
+^武器: ４门３０厘米/４５倍径 (２×２); ４ ２５厘米/４５倍径;  １２ １５厘米/４５倍径; １４ ８厘米/４０倍径; ２ ８厘米/２８倍径; ５ ４５厘米鱼雷
+发射管 (水下)
+^乘员 ８６４
 ^
-^Kashima Class Ships: IJNS Kashima, IJNS Katori
+^鹿岛级舰艇: IJNS鹿岛号, IJNS香取号
 
 
 #PRTO_Satsuma
-^The Satsuma-class is Japan's first generation dreadnought battleship class, and may not be upgraded. Once you can build $LINK<Setsu-class battleships=PRTO_Setsu>, it $LINK<disappears=GCON_Obsolete> from your build queue.
+^萨摩级是日本第一代无畏舰战列舰,无法升级。一旦可建造 $LINK<摄津级战列舰=PRTO_Setsu>,它将 $LINK<消失=GCON_Obsolete> 于您的建造队列。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS> 
+{加成:} $LINK<舰炮火力支援=GCON_NGFS> 
 ^
-^Click $LINK<here=GCON_BB_Japan> to learn more about the generational evolution of IJN battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_Japan> 了解帝国时代(AoI)中日本帝国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 8 (More...)
+{总生命值@常规:} ８ (More...)
 
 #DESC_PRTO_Satsuma
-^The Satsuma was a battleship of the Imperial Japanese Navy. She was the first ship in the world to be designed and laid down as an all-big-gun battleship, although gun shortages caused HMS Dreadnought to be the first one to be completed. She was also the largest battleship in the world at the time of her launch. She was manufactured in the Kure (Hiroshima) arsenal in Japan. Her name comes from the old province of Satsuma.The Satsumas were planned with 12 x 12-inch (30.5cm guns, but there were not enough available, and 12 x 10-inch (25.4cm) guns supplanted eight of the 12-inchers.
+^萨摩号是日本帝国海军的一艘战列舰。她是世界上第一艘被设计并铺设龙骨的全大口径火炮战列舰,尽管因火炮短缺而使HMS无畏号率先完工。她也是当时世界上最大的战列舰。她由日本吴(广岛)兵工厂建造。舰名源自古老的萨摩藩。萨摩级原计划装备１２门１２寸(３０．５厘米)火炮,但数量不足,以１２门１０寸(２５．４厘米)火炮替换了其中８门１２寸炮。
 ^
-^{General Characteristics}:
+{一般特性}:
 ^
-^Laid down: 15 May 1905 
-^Launched: 15 Nov 1906 
-^Completed: 25 March 1910
-^Length: 146.91m (482ft) 
-^Beam: 25.5m (83ft) 
-^Draft: 8.534m
-^Displacement: 19,350 tons
-^Main Engines: 19,500 Horsepower; 2 shafts
-^Max Speed: 18.25 knots
-^Bunkerage: 2,300  tons
-^Complement:  937
-^Machinery Type:  20 Reciprocating Boilers
-^Armament: 4 x 12-inch; 10 x 10-inch;  16 smaller guns and 5 torpedo tubes
+^铺设: １９０５年５月１５日 
+^下水: １９０６年１１月１５日 
+^完工: １９１０年３月２５日
+^全长: １４６．９１米 （４８２尺） 
+^船宽: ２５．５米 （８３尺） 
+^吃水: ８．５３４米
+^排水量: １９,３５０吨
+^主引擎: １９,５００马力; 双轴
+^最大航速: １８．２５节
+^储煤量: ２,３００吨
+^乘员: ９３７
+^动力类型: ２０台往复式锅炉
+^武器: ４门１２寸; １０门１０寸;  １６门小口径火炮及５具鱼雷发射管
 
 
 #PRTO_Setsu
-^The Setsu-class is Japan's first generation super-dreadnought battleship, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can be build $LINK<Fuso-class Super Dreadnoughts=PRTO_Ise>.
+^摄津级是日本第一代超级无畏舰战列舰,无法升级。当可建造 $LINK<扶桑级超级无畏舰=PRTO_Ise> 时,它从您的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:} $LINK<舰炮火力支援=GCON_NGFS>; $LINK<防空防御=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_BB_Japan> to learn more about the generational evolution of IJN battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_Japan> 了解帝国时代(AoI)中日本帝国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 8 (More...)
+{总生命值@常规:} ８ (More...)
 
 #DESC_PRTO_Setsu
-^The first Japanese dreadnoughts designed and built in Japan used many parts imported from Britain. Two different calibres of 12-inch gun were used, making fire control difficult.
+^在日本设计并建造的首批日本无畏舰大量使用英国进口的部件。采用两种不同口径的１２寸火炮,使射击指挥困难。
 ^
-^{General characteristics:}
+{一般特性:}
 ^
-^Built: Kure Naval Dockyard, Japan
-^Laid down: 1909 
-^Launched: 1 Jan 1911 
-^Completed: 30 Mar 1912
-^Displacement 21,443t normal
-^Length: 160.6m (527ft) overall 
-^Width: 25.7m (84.4 ft) 
-^Draught: 8.5m (28ft)
-^Machinery: 2-shaft turbine, 16 boilers, 25,000shp
-^Fuel: coal 2300t, oil 400t
-^Speed 20kt (37km/h)
-^Armour: belt 305-102mm (12-4 in); turret 280mm (11in); CT 254mm (10in); deck 30mm (1.2in)
-^Armament: 4 x 30.5cm (12-inch) /50cal (2x2); 8 x 30.5cm (12-inch)/45cal (2x4); 10 x 15.2cm (6-inch)/45cal; 8 x12cm
-(4.7-inch)/40cal; 12 x 8cm (3.15-inch)/40cal; 4 x 8cm (3.15-inch)/28cal;  5 x 45cm (17.7-inch) torpedo tubes
-^Complement 986
+^建造: 日本吴海军船厂
+^铺设: １９０９年 
+^下水: １９１１年１月１日 
+^完工: １９１２年３月３０日
+^排水量 ２１,４４３吨 正常
+^全长: １６０．６米 （５２７尺） 总长 
+^船宽: ２５．７米 （８４．４尺） 
+^吃水: ８．５米 （２８尺）
+^动力: 双轴汽轮机, １６座锅炉, ２５,０００轴马力
+^燃料: 煤 ２３００吨, 油 ４００吨
+^航速 ２０节 （３７千米/时）
+^装甲: 舷侧 ３０５-１０２毫米 （１２-４寸）; 炮塔 ２８０毫米 （１１寸）; 司令塔 ２５４毫米 （１０寸）; 甲板 ３０毫米 （１．２寸）
+^武器: ４门３０．５厘米 （１２寸） /５０倍径 （２×２）; ８ ３０．５厘米 （１２寸）/４５倍径 （２×４）; １０ １５．２厘米 （６寸）/４５倍径; ８ １２厘米
+（４．７寸）/４０倍径; １２ ８厘米 （３．１５寸）/４０倍径; ４ ８厘米 （３．１５寸）/２８倍径;  ５ ４５厘米 （１７．７寸） 鱼雷发射管
+^乘员 ９８６
 ^
-^Setsu Class Ships: IJNS Setsu, IJNS Kawachi
+^摄津级舰艇: IJNS摄津号, IJNS河内号
 
 
 #PRTO_Ise
-^The Fuso-class is Japan's final super Dreadnought battleship, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue when the $LINK<Nagato-class battleships=PRTO_Nagato> become available.
+^扶桑级是日本的最后一级超级无畏舰战列舰,无法升级。当 $LINK<长门级战列舰=PRTO_Nagato> 可建造时,它从您的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:} $LINK<舰炮火力支援=GCON_NGFS>; $LINK<护航=GCON_Convoy_Escort>; $LINK<防空防御=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_BB_Japan> to learn more about the generational evolution of IJN battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_Japan> 了解帝国时代(AoI)中日本帝国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 12 (More...)
+{总生命值@常规:} １２ (More...)
 
 #DESC_PRTO_Ise
-^The Fuso's １４-inch (３５.６cm) main gun turrets were placed in an unorthodox ２-１-１-２ style (two turrets, superstructure, １ turret, smokestack, １ turret, superstructure, and then ２ turrets. (her sister ship Yamashiro had her third turret reversed when compared to Fuso). This placement was not entirely successful as the armored section was needlessly lengthened and the middle guns had trouble targeting.
+^扶桑号的１４寸（３５．６厘米）主炮炮塔采用非传统的２-１-１-２布置（两座炮塔、上层建筑、一座炮塔、烟囱、一座炮塔、上层建筑、再两座炮塔。其同级舰山城号的第三炮塔较扶桑反向布置）。该布置并不完全成功,因为装甲区段被不必要地拉长,而中部炮塔瞄准困难。
 ^
-^{General Dimensions}:
+{总体尺寸}:
 ^
-^Builder: Kaigun Josho, Kure shipyards
-^Laid down: １１ Mar １９１２ 
-^Launched ２８ Mar １９１４ 
-^Completed: １８ Nov １９１５
-^Displacement: ３９,１５４ tons
-^Length: ２１３m (６９８ ft) 
-^Beam ３０.６１m (１００ ft ５ inches) 
-^Draught: ９.６８m (３１ ft ９ in)
-^Propulsion: Brown-Curtis turbines, ２４ boilers, ４０,０００shp, ２ shafts
-^Speed: ２５ knots (４６ km/h)
-^Range: ８,０００nm at １４ knots
-^Complement: １,４００
-^Armament: １２ 脳 １４-inch (３５.６cm); １６ 脳 ６-inch (１５.２cm); ８ 脳 ５-inch (１２.７cm) DP; up to ９５ 脳 ２５mm AA, up to １０ 脳 １３mm AA
+^建造方: 海军工厂, 吴船厂
+^铺设: １９１２年３月１１日 
+^下水 １９１４年３月２８日 
+^完工: １９１５年１１月１８日
+^排水量: ３９,１５４吨
+^全长: ２１３米 （６９８尺） 
+^船宽 ３０．６１米 （１００尺５寸） 
+^吃水: ９．６８米 （３１尺９寸）
+^动力: 布朗-柯蒂斯汽轮机, ２４座锅炉, ４０,０００轴马力, 双轴
+^航速: ２５节 （４６千米/时）
+^航程: ８,０００海里(１４节时)
+^乘员: １,４００
+^武器: １２门 １４寸 （３５．６厘米）; １６门 ６寸 （１５．２厘米）; ８门 ５寸 （１２．７厘米） 高平两用; 多达９５门 ２５毫米 高射, 多达１０门 １３毫米 高射
 
 
 #PRTO_Nagato
-^The Nagato-class is Japan's first generation of heavy battleships, and they cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Tosa-class Battleship=PRTO_Tosa> can be built.
+^长门级是日本第一代重型战列舰,无法升级。当可建造 $LINK<土佐级战列舰=PRTO_Tosa> 时,它将从您的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:} $LINK<舰炮火力支援=GCON_NGFS>; $LINK<护航=GCON_Convoy_Escort>; $LINK<防空防御=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_BB_Japan> to learn more about the generational evolution of IJN battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_Japan> 了解帝国时代(AoI)中日本帝国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 12 (More...)
+{总生命值@常规:} １２ (More...)
 
 #DESC_PRTO_Nagato
-^{General Characteristics}:
+{一般特性}:
 ^
-^Displacement: 33,800 tons
-^Length: 708 ft (215.8m) 
-^Beam: 95 ft (29m) 
-^Draught: 29.9 ft (9m)
-^Propulsion: 4-shaft turbines, 21 boilers, 80,000 hp
-^Speed: 26.75kt
-^Armament: 8 x 16-in (40.6cm)/45cal;  20 x 5.5-in (14cm)/50cal;  4 x 3-in (76mm) AA;  8 x 21-in (53cm) torpedo tubes
-^Armour: 12-in (30.5cm) belt; 3.5 in (89mm) deck;  14 in (36cm) turrets, 12 in (30.5cm) CT
-^Crew: 1333
+^排水量: ３３,８００吨
+^全长: ７０８尺 （２１５．８米） 
+^船宽: ９５尺 （２９米） 
+^吃水: ２９．９尺 （９米）
+^动力: ４轴汽轮机, ２１座锅炉, ８０,０００马力
+^航速: ２６．７５节
+^武器: ８门１６寸 (４０．６厘米)/４５倍径;  ２０门５．５寸 (１４厘米)/５０倍径;  ４门３寸 (７６毫米) 高射;  ８具２１寸 (５３厘米) 鱼雷发射管
+^装甲: １２寸 (３０．５厘米) 舷侧; ３．５寸 (８９毫米) 甲板;  １４寸 (３６厘米) 炮塔, １２寸 (３０．５厘米) 司令塔
+^船员: １３３３
 
 
 #PRTO_Tosa
-^The Tosa-class is Japan's second generation of heavy battleships, and it cannot be upgraded.
+^土佐级是日本第二代重型战列舰,无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:} $LINK<舰炮火力支援=GCON_NGFS>; $LINK<护航=GCON_Convoy_Escort>; $LINK<防空防御=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_BB_Japan> to learn more about the generational evolution of IJN battleships in AoI. 
+^点击 $LINK<此处=GCON_BB_Japan> 了解帝国时代(AoI)中日本帝国海军战列舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 13 (More...)
+{总生命值@常规:} １３ (More...)
 
 #DESC_PRTO_Tosa
-^The Tosa-class of battleship was a Japanese dreadnought class planned as part of the "Eight-Eight" fleet. The ships were a larger version of the preceding Nagato-class, and mounted an additional dual 16-in (40.6cm) gun turret. The ships were also larger, in both length and beam, and drew an additional 10 inches (25.4cm) at full load. The design for the class also served as a basis for the contemporary Amagi-class battlecruisers.
+^土佐级战列舰是日本规划中八八舰队计划中设计的一级无畏舰。舰体较前型长门级更大,并额外增加一座双联装１６寸 (４０．６厘米) 炮塔。舰艇在全长和船宽上也更大,满载吃水增加１０寸 (２５．４厘米) 。本级设计也作为同时代的天城级战巡的设计基础。
 ^
-^{General Characteristics}:
+{一般特性}:
 ^
-^Displacement: 39,900t standard/44,200t full load
-^Length: 760 ft (230m) 
-^Beam: 100 ft (30m) 
-^Draught: 31 ft (9.4m)
-^Propulsion: 4-shaft turbines, 12 Kampon boilers, 91,00 hp
-^Speed: 26.5kt
-^Armament: 10 x 16-in (40.6cm)/45cal;  20 x 5.5-in (14cm)/50cal;  4 x 3-in (76mm) AA;  8 x 24-in (61cm) torpedo tubes
-^Armour: 11-in (28cm) belt; 4-in (101mm) deck;  9-12-in (22.8-30.5cm) barbettes, 14-in (35.5cm) CT
+^排水量: ３９,９００吨 标准/４４,２００吨 满载
+^全长: ７６０尺 （２３０米） 
+^船宽: １００尺 （３０米） 
+^吃水: ３１尺 （９．４米）
+^动力: ４轴汽轮机, １２座舰本式锅炉, ９１,００马力
+^航速: ２６．５节
+^武器: １０门１６寸 (４０．６厘米)/４５倍径;  ２０门５．５寸 (１４厘米)/５０倍径;  ４门３寸 (７６毫米) 高射;  ８具２４寸 (６１厘米) 鱼雷发射管
+^装甲: １１寸 (２８厘米) 舷侧; ４寸 (１０１毫米) 甲板;  ９-１２寸 (２２．８-３０．５厘米) 炮座, １４寸 (３５．５厘米) 司令塔
 
 
 #PRTO_Ibuki
-^The Ibuki-class is Japan's first generation Battlecruiser class, and cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue when you can build $LINK<Kongo-class Battlecruisers=PRTO_Kongo>.
+^伊吹级是日本第一代战列巡洋舰,无法升级。当可建造 $LINK<金刚级战列巡洋舰=PRTO_Kongo> 时,它会从您的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:} $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_Japanese> to learn more about the generational evolution of IJN cruisers in AoI. 
+^点击 $LINK<此处=GCON_Cruisers_Japanese> 了解帝国时代(AoI)中日本帝国海军巡洋舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值@常规:} ５ (More...)
 
 #DESC_PRTO_Ibuki
-^{General Characteristics}:
+{一般特性}:
 ^
-^Built By:  Kure Dockyard
-^First Laid Down: 1905 Aug 01
-^Standard Displacement: 14600 tons
-^Length Overall: 147.83m (485 ft) 
-^Beam: 23.01m (75ft 6in) 
-^Draft: 8.1m (26ft 8 in)
-^Main Engines: Steam Turbine generating 27000 hp, 2 shafts
-^Max Speed: 22 knots (40.7 km/h)
-^Bunkerage: 2250 tons
-^Complement:  845
-^Armour:  7 Inches Belt; 2 Inches Deck; 7 Incjes Turret; 8 Incjes Conning Tower
-^Armament: Gun 2 X 12-inch BR (30.5cm) 45cal Elswick M 1904; 4 X 8-inch BR (20.3cm) 45cal Elswick 1904; 14 X 4.7-inch
-BR (12cm) 45cal Armstrong Single mounts
+^建造: 吴海军船厂
+^铺设: １９０５年８月１日
+^标准排水量: １４６００吨
+^全长: １４７．８３米（４８５尺） 
+^船宽: ２３．０１米（７５尺６寸） 
+^吃水: ８．１米（２６尺８寸）
+^主引擎: 蒸汽轮机２７０００马力,双轴
+^最大航速: ２２节（４０．７千米/时）
+^储煤量: ２２５０吨
+^乘员: ８４５
+^装甲: 舷侧７寸;甲板２寸;炮塔７寸;司令塔８寸
+^武器: ２门１２寸BR（３０．５厘米）４５倍径Elswick M １９０４炮;４门８寸BR（２０．３厘米）４５倍径Elswick １９０４炮;１４门４．７寸
+BR（１２厘米）４５倍径阿姆斯特朗单装炮
 ^
-^Ibuki Class Ships: IJNS Ibuki, IJNS Hirama
+^伊吹级舰艇: IJNS伊吹号,IJNS平间号
 
 
 #PRTO_Kongo
-^The Kongo-class is Japan's second generation Battlecruiser, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Amagi-class Battlecruiser=PRTO_Amagi>.
+^金刚级是日本第二代战列巡洋舰,无法升级。当可建造 $LINK<天城级战列巡洋舰=PRTO_Amagi> 时,它会从您的建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:} $LINK<舰炮火力支援=GCON_NGFS>;$LINK<快速护航／袭击商船=GCON_FE_CR>;$LINK<防空防御=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_Cruisers_Japanese> to learn more about the generational evolution of IJN cruisers in AoI. 
+^点击 $LINK<此处=GCON_Cruisers_Japanese> 了解帝国时代(AoI)中日本帝国海军巡洋舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 10 (More...)
+{总生命值@常规:} １０ (More...)
 
 #DESC_PRTO_Kongo
-^Kongo was the last major Japanese warship to be built abroad, being built by Vickers-Armstrong in England. Kongo was the creation of Vickers's chief designer, Sir George Thurston. Freed from the Royal Navy's tight design specifications, he came up with what was immediately recognized to be a fine and superbly-balanced warship.Thurston's design was so influential that the Royal Navy stopped work on their HMS Tiger, the second of the Lion class battlecruisers, and had her built on a design very similar to that of Kongo. Kongo was the first battleship in the world to carry １４-inch main armament. IJNS Kongo was the Imperial Japanese Navy's first super-dreadnought class battle cruiser. It was named for a sacred mountain in the Senshu region of Osaka Prefecture.
+^金刚号是最后一艘在海外建造的日本主力舰,由英国的维克斯-阿姆斯特朗船厂建造。金刚号是维克斯首席设计师乔治·瑟斯顿爵士的杰作。不受英国皇家海军严格设计规范的束缚,他设计出一款立即被公认为优秀且性能均衡的战舰。瑟斯顿的设计影响深远,以致皇家海军停止了第二代狮级战列巡洋舰虎号的建造,转而以与金刚号极为相似的设计进行建造。金刚号是世界第一艘搭载１４英寸主炮的战列舰。IJNS金刚号是日本帝国海军第一艘超级无畏舰级战列巡洋舰,得名于大阪府泉州(Senshu)地区的一座神山。
 ^
-^{General Characteristics}:
+{一般特性}:
 ^
-^Laid down: January １７, １９１１ 
-^Launched: May １８, １９１２ 
-^Completed: August １６, １９１３
-^Displacement: ３６,６００ tons
-^Length: ７２８ feet ４ inches (２２２m) 
-^Beam: １０１ feet ８ inches (３１m) 
-^Draught: ３１ feet ９ inches (９.７m)
-^Speed: ３０ knots (５５.５ km/h)
-^Range: １０,０００ nm at １８ kts
-^Complement: １,３６０
-^Armament: ８x  １４-inch (３５.６cm) guns, １６ x ６-inch (１５.２cm) guns, ８ x ５-inch (１２.７cm) DP; up to １１８ 脳 ２５ mm AA
+^铺设: １９１１年１月１７日 
+^下水: １９１２年５月１８日 
+^完工: １９１３年８月１６日
+^排水量: ３６,６００吨
+^全长: ７２８尺４寸（２２２米） 
+^船宽: １０１尺８寸（３１米） 
+^吃水: ３１尺９寸（９．７米）
+^航速: ３０节（５５．５千米/时）
+^航程: １０,０００海里@１８节
+^乘员: １,３６０
+^武器: ８门１４寸（３５．６厘米）炮;１６门６寸（１５．２厘米）炮;８门５寸（１２．７厘米）高平两用炮;最多１１８ × ２５毫米防空炮
 ^
-^Kongo Class Ships:  IJNS Kongo, IJNS Hiei, INJS Kirishima, IJNS Haruna
+^金刚级舰艇: IJNS金刚号,IJNS比睿号,IJNS雾岛号,IJNS榛名号
 
 
 #PRTO_Amagi
-^The Amagi-class is Japan's final battlecruiser class, and cannot be upgraded.
+^天城级是日本最后一型战列巡洋舰,无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:} $LINK<舰炮火力支援=GCON_NGFS>;$LINK<快速护航／袭击商船=GCON_FE_CR>;$LINK<防空防御=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_Cruisers_Japanese> to learn more about the generational evolution of IJN cruisers in AoI. 
+^点击 $LINK<此处=GCON_Cruisers_Japanese> 了解帝国时代(AoI)中日本帝国海军巡洋舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 12 (More...)
+{总生命值@常规:} １２ (More...)
 
 #DESC_PRTO_Amagi
-^The Amagi-class was a class of battlecruisers planned for the Imperial Japanese Navy (IJN) as part of the so-called "Eight-Eight" fleet. The class was to have been composed of four ships: Amagi, Akagi, Atago, and Takao. The Amagi design was essentially an enlarged version of the Kaga-class battleship, but with a thinner armored belt and deck and a modified secondary battery arrangement.
+^天城级是日本帝国海军(IJN)作为所谓八八舰队计划的一部分而计划建造的战列巡洋舰。该级原计划由四艘舰组成:天城号、赤城号、爱宕号、高雄号。天城号的设计本质上是加贺级战列舰的放大版,但采用了更薄的装甲带与甲板,以及改进的副炮布置。
 ^
-^{General Characteristics}:
+{一般特性}:
 ^
-^Displacement: 41,217 tons; 47,000 tons full load
-^Length: 826 ft 1 in (251.8 m) 
-^Beam: 101 ft (30.8 m) 
-^Draft: 31 ft (9.5 m)
-^Propulsion: 4-shaft Gihon turbines, 19 Kampon boilers, 131,200 shp
-^Speed: 30 knots Range: 8,000 nmi @ 14 knots
-^Complement: 1,481
-^Armament: 10 x 16-in (40.6cm) L/45; 16 x 5.5-in (140cm) L/50; 6 x 4.7-in (120cm) L/45 AA; 8 x 24-in (61cm) torpedo
-tubes
-^Armor: Main belt: 10-in (25.4cm); Barbettes: 9 to 11-in (22.9-28cm); Conning tower: 3 to 14-in (35.6-76cm);  Torpedo
-bulkhead: 2.875-in (73mm);  Deck: 3.875-in (98 mm)
+^排水量: ４１,２１７吨;满载４７,０００吨
+^全长: ８２６尺１寸（２５１．８米） 
+^船宽: １０１尺（３０．８米） 
+^吃水: ３１尺（９．５米）
+^动力: ４轴技本汽轮机,１９座舰本锅炉,１３１,２００轴马力
+^航速: ３０节 航程: ８,０００海里@１４节
+^乘员: １,４８１
+^武器: １０门１６寸（４０．６厘米）L/４５;１６门５．５寸（１４０厘米）L/５０;６门４．７寸（１２０厘米）L/４５防空炮;８门２４寸（６１厘米）鱼雷
+发射管
+^装甲: 主带:１０寸（２５．４厘米）;炮座:９至１１寸（２２．９－２８厘米）;司令塔:３至１４寸（３５．６－７６厘米）;鱼雷
+隔壁:２．８７５寸（７３毫米）;甲板:３．８７５寸（９８毫米）
 
 
 #PRTO_Cruiser_Jap
-^This is a first-generation protected cruiser design with moderate attack and defense capabilities. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Suma-class=PRTO_Suma> cruiser.
+^这是第一代防护巡洋舰设计,具备中等的攻击与防御能力。它$LINK<升级=GCON_Upgrade>为$LINK<须磨级=PRTO_Suma>巡洋舰。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:} $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_Japanese> to learn more about the generational evolution of IJN cruisers in AoI. 
+^点击 $LINK<此处=GCON_Cruisers_Japanese> 了解帝国时代(AoI)中日本帝国海军巡洋舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 2
+{总生命值@常规:} ２
 
 
 #PRTO_Matsushima
-^The Matsushima-class is Japan's first generation protected cruiser design. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Tsushima class Armoured Cruiser=PRTO_Tsushima>.
+^松岛级是日本第一代防护巡洋舰设计。它$LINK<升级=GCON_Upgrade>为$LINK<对马级装甲巡洋舰=PRTO_Tsushima>。
 ^
-^{Bonuses:} None
+{加成:} 无
 ^
-^Click $LINK<here=GCON_Cruisers_Japanese> to learn more about the generational evolution of IJN cruisers in AoI. 
+^点击 $LINK<此处=GCON_Cruisers_Japanese> 了解帝国时代(AoI)中日本帝国海军巡洋舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{总生命值@常规:} ２ (More...)
 
 #DESC_PRTO_Matsushima
-^Matsushima was named for an old Japanese province.
+^松岛号得名于日本古代的一个旧国名。
 ^
-^{General Characteristics}:
+{一般特性}:
 ^
-^Built By: Forges Et Chantiers De La Gironde, Yokosuka Dockyard
-^Laid Down: Jan 07 1888
-^Standard Displacement: 4,217 tons
-^Length Overall: 91.8m (301ft 2in) 
-^Beam: 15.6m (51ft 2 in) 
-^Draft: 6.05m (19ft 10in)
-^Main Engines: Reciprocating, 8 boilers generating 5,400hp, 2 shafts
-^Speed: 16.5  knots (30.5 km/h)
-^Bunkerage: 680 tons
-^Complement:  360
-^Armor: 1.97 inches Deck; 3.94 inches Turret
-^Armament: 1 X FR 12.6-inch (32cm) 38cal Canet Single;  1 x 12.6-inch (32cm) 38cal Canet; 11 X 4.7-inch BR (12cm)
-.40cal QF Mks I II III IV VI; 1 x 4.7-inch .40cal QF Mks I II III IV VI; 6 X 3-inch BR (76mm) 40cal; 1 x 12-pdr 12cwt
-QF; 1 x 3-inch .40cal; 1 x 12-pdr 12cwt QF PI PI*; 2 X 47mm BR (1.85-inch) /50cal 3pdr Hotchkiss Mk I And II; 1 x 47mm
-50cal; 1 x 3- pdr Hotchkiss Mk I And II
+^建造: 吉伦特福吉与船厂,横须贺船厂
+^铺设: １８８８年１月７日
+^标准排水量: ４,２１７吨
+^全长: ９１．８米（３０１尺２寸） 
+^船宽: １５．６米（５１尺２寸） 
+^吃水: ６．０５米（１９尺１０寸）
+^主引擎: 往复式,８座锅炉,５,４００马力,双轴
+^航速: １６．５节（３０．５千米/时）
+^储煤量: ６８０吨
+^乘员: ３６０
+^装甲: 甲板１．９７寸;炮塔３．９４寸
+^武器: １门１２．６寸FR（３２厘米）３８倍径卡尼特单装炮;１门１２．６寸（３２厘米）３８倍径卡尼特炮;１１门４．７寸BR（１２厘米）
+．４０倍径QF Mks I II III IV VI;１门４．７寸．４０倍径QF Mks I II III IV VI;６门３寸BR（７６毫米）４０倍径;１门１２磅１２英担
+QF;１门３寸．４０倍径;１门１２磅１２英担QF PI PI*;２门４７毫米BR（１．８５寸）/５０倍径３磅霍奇基斯Mk I与II;１门４７毫米
+５０倍径;１门３磅霍奇基斯Mk I与II
 
 
 #PRTO_Suma
-^The Suma-class is Japan's second generation protected cruiser, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Tsushima-class Armoured Cruiser=PRTO_Tsushima>.
+^须磨级是日本第二代防护巡洋舰,它$LINK<升级=GCON_Upgrade>为$LINK<对马级装甲巡洋舰=PRTO_Tsushima>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:} $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_Japanese> to learn more about the generational evolution of IJN cruisers in AoI. 
+^点击 $LINK<此处=GCON_Cruisers_Japanese> 了解帝国时代(AoI)中日本帝国海军巡洋舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{总生命值@常规:} ２ (More...)
 
 #DESC_PRTO_Suma
-^The Suma-class was one of the first ships built entirely in Japan using Japanese materials and designs. The Suma-class was found to be very wet and lacking in stability.
+^须磨级是最早完全使用日本材料与设计在日本建造的舰艇之一。须磨级被发现相当湿且缺乏稳定性。
 ^
-^{General Characteristics}:
+{一般特性}:
 ^
-^Built by: Yokosuka Naval Dockyard
-^Laid down: 1892 
-^Launched: August 1895 
-^Commissioned: December 2, 1896
-^Displacement 2657 tons
-^Length: 93.5m (306ft 9in) 
-^Beam: 12.24m (40ft 2in) 
-^Draft: 4.63m (15ft 2in)
-^Machinery: 2-shaft recipro, 8 boilers
-^Speed: 20 knots (37km/h)
-^Armor: deck 50mm (2in) (slope), 25mm (1in)(flat), gunshield 115mm (4.5in)
-^Armament 2 x 15.2cm-6in QF gun (1x2), 6 x 12cm (4.7-in) QF gun, 10 x 57mm (2.2-in) QF gun, 4 x 47mm (1.85-in) QF gun,
-4-Maxim MGs, 2 x 38cm (15-in) torpedo tubes
-^Complement: 310
+^建造: 横须贺海军船厂
+^铺设: １８９２年 
+^下水: １８９５年８月 
+^服役: １８９６年１２月２日
+^排水量 ２６５７吨
+^全长: ９３．５米（３０６尺９寸） 
+^船宽: １２．２４米（４０尺２寸） 
+^吃水: ４．６３米（１５尺２寸）
+^动力: 双轴往复式,８座锅炉
+^航速: ２０节（３７千米/时）
+^装甲: 甲板５０毫米（２寸）（斜面）,２５毫米（１寸）（平面）,炮盾１１５毫米（４．５寸）
+^武器 ２门１５．２厘米（６寸）QF炮（１×２）,６门１２厘米（４．７寸）QF炮,１０门５７毫米（２．２寸）QF炮,４门４７毫米（１．８５寸）QF炮,
+４挺马克沁机枪,２门３８厘米（１５寸）鱼雷发射管
+^乘员: ３１０
 ^
-^Suma Class Ships:  IJNS Suma, IJNS Akashi
+^须磨级舰艇: IJNS须磨号,IJNS明石号
 
 
 #PRTO_Tsushima
-^The Tsushima-class is Japan's only Armoured Cruiser design, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Chikuma-class light
-cruiser=PRTO_Chikuma>.
+^对马级是日本唯一的装甲巡洋舰设计,它$LINK<升级=GCON_Upgrade>为$LINK<筑摩级轻型
+巡洋舰=PRTO_Chikuma>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:} $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_Japanese> to learn more about the generational evolution of IJN cruisers in AoI. 
+^点击 $LINK<此处=GCON_Cruisers_Japanese> 了解帝国时代(AoI)中日本帝国海军巡洋舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{总生命值@常规:} ２ (More...)
 
 #DESC_PRTO_Tsushima
-^There was little difference between these ships and the earlier Japanese designed Suma-class. They were somewhat larger and the increased displacement helped the designers to overcome certain of the faults experienced with the Suma-class. As before freeboard was high, but the 6-inch guns, which replaced the 4.7-inch of the Suma, in broadside sponson, were sited slightly lower down on the hull. No fighting tops were fitted to the masts. The combination of a much heavier armament sited lower down resulted in a more seaworthy and powerful vessel, which outclassed many other contemporary protected cruisers. This was the second cruiser class built to a completely Japanese design.
+^这些舰艇与早期日本设计的须磨级之间几乎没有什么差别。它们体积稍大,排水量的增加帮助设计者克服了须磨级所遇到的一些缺陷。干舷依旧很高,但取代须磨级４．７寸炮的６寸炮以舷侧耳台方式布置,位置略低于船体。桅杆上没有安装战斗桅顶。武器更重、位置更低,造就了一艘更为适航且强大的舰艇,超越了同时代许多其他防护巡洋舰。这是第二种完全按日本设计建造的巡洋舰级。
 ^
-^{General Characteristics}:
+{一般特性}:
 ^
-^Built by: Kure Naval Dockyard
-^Laid down: October 1, 1910 
-^Launched: December 15, 1902 
-^Completed: February 14, 1904
-^Displacement: 3366 tons normal
-^Length: 102.0m (334ft 8in); Beam: 13.44m (44ft 1in); Draft: 4.92m (16ft 2in)
-^Machinery: 2-shaft reciprocating, 9500ihp
-^Fuel: Coal, 600 tons
-^Speed: 20 knots
-^Armor: deck 67mm (2.64in), CT 100mm (4in)
-^Armament 6 x 15.2cm (6-in) QF gun (1x6); 10 x 12-pdr (76mm) QF; 4 x 2.5pdr (42mm) QF
-^Complement: 320
+^建造: 吴海军船厂
+^铺设: １９１０年１０月１日 
+^下水: １９０２年１２月１５日 
+^完工: １９０４年２月１４日
+^排水量: ３３６６吨（正常）
+^全长: １０２．０米（３３４尺８寸）;船宽: １３．４４米（４４尺１寸）;吃水: ４．９２米（１６尺２寸）
+^动力: 双轴往复式,９５００指示马力
+^燃料: 煤,６００吨
+^航速: ２０节
+^装甲: 甲板６７毫米（２．６４寸）,司令塔１００毫米（４寸）
+^武器 ６门１５．２厘米（６寸）QF炮（１×６）;１０门１２磅（７６毫米）QF;４门２．５磅（４２毫米）QF
+^乘员: ３２０
 ^
-^Tsushima Class Ships: IJNS Tsushima, IJNS Niitaka
+^对马级舰艇: IJNS对马号,IJNS新高号
 
 
 #PRTO_Yodo
-^The Yodo-class is Japan's first generation light cruiser, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Chikuma class light
-cruiser=PRTO_Chikuma>.
+^淀级是日本第一代轻巡洋舰,它$LINK<升级=GCON_Upgrade>为$LINK<筑摩级轻型
+巡洋舰=PRTO_Chikuma>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:} $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_Japanese> to learn more about the generational evolution of IJN cruisers in AoI. 
+^点击 $LINK<此处=GCON_Cruisers_Japanese> 了解帝国时代(AoI)中日本帝国海军巡洋舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值@常规:} ３ (More...)
 
 #DESC_PRTO_Yodo
-^{General Characteristics}:
+{一般特性}:
 ^
-^Laid down: October 2, 1906 
-^Launched: November 19, 1907 
-^Completed: April 8, 1908
-^Displacement: 1,250t normal (Mogami 1350t)
-^Length: 93.1m (305ft 5in) overall 
-^Beam 9.5m (31ft 2in) 
-^Draft: 3.0m (9ft 10in)
-^Machinery: 2-shaft recipro, 4 boilers, 6500ihp (Mogami 3-shaft turbine, 6 boilers, 8000shp)
-^Fuel: coal 339t, oil 76t (Mogami coal 68t, oil 352t)
-^Speed: 22kt (Mogami 23kt) (40.5-43.5 km/h)
-^Armour: deck 62mm (2.45in), CT 50mm (2in)
-^Armament: 2 x 12cm (4.7-in) /50cal;  4 x 8cm (3.15-in) /40cal; 1 MG, 2 x 45cm (17.7-in) torpedo tubes
-^Complement: 166 (Mogami 134)
+^铺设: １９０６年１０月２日 
+^下水: １９０７年１１月１９日 
+^完工: １９０８年４月８日
+^排水量: １,２５０吨（正常）（最上号 １３５０吨）
+^全长: ９３．１米（３０５尺５寸）总长 
+^船宽 ９．５米（３１尺２寸） 
+^吃水: ３．０米（９尺１０寸）
+^动力: 双轴往复式,４座锅炉,６５００指示马力（最上号 三轴汽轮机,６座锅炉,８０００轴马力）
+^燃料: 煤３３９吨,油７６吨（最上号 煤６８吨,油３５２吨）
+^航速: ２２节（最上号 ２３节）（４０．５－４３．５千米/时）
+^装甲: 甲板６２毫米（２．４５寸）,司令塔５０毫米（２寸）
+^武器: ２门１２厘米（４．７寸）/５０倍径;４门８厘米（３．１５寸）/４０倍径;１挺机枪,２门４５厘米（１７．７寸）鱼雷发射管
+^乘员: １６６（最上号 １３４）
 ^
-^Yodo Class Ships - IJNS Mogami, IJNS Yodo
+^淀级舰艇 - IJNS最上号,IJNS淀号
 
 
 #PRTO_Chikuma
-^The Chikuma is Japan's second generation light cruiser, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Kuma-class light cruiser=PRTO_Kuma>.
+^筑摩号是日本第二代轻巡洋舰,它$LINK<升级=GCON_Upgrade>为$LINK<球磨级轻巡洋舰=PRTO_Kuma>。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{加成:} $LINK<快速护航／袭击商船=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_Cruisers_Japanese> to learn more about the generational evolution of IJN cruisers in AoI. 
+^点击 $LINK<此处=GCON_Cruisers_Japanese> 了解帝国时代(AoI)中日本帝国海军巡洋舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值@常规:} ３ (More...)
 
 #DESC_PRTO_Chikuma
-^These six-inch gunned cruisers were built under the 1907 Programme. The general design was based largely on the plans of the Tone-class but with some modifications. They were the first IJN high-speed turbine-driven cruisers. Their single-calibre main  battery was unusual at this time, although it was adopted in 1909 in British Weymouth class.
+^这些搭载六寸炮的巡洋舰是按１９０７年计划建造的。整体设计主要基于利根级的方案,但有所修改。它们是日本帝国海军第一批高速汽轮机驱动巡洋舰。当时单一口径主炮的设计并不常见,尽管英国惠茅斯级于１９０９年也采用了此种设计。
 ^
-^{General Characteristics}:
+{一般特性}:
 ^
-^Laid down: April 1, 1909 
-^Launched: April 1, 1912
-^Completed: May 17, 1912
-^Displacement: 5,000 tons normal, 5,040 tons full load
-^Length: 144.8m (475ft 1in) overall 
-^Beam: 14.2m (46ft 7in) 
-^Draft: 5.m (16ft 9in)
-^Machinery: 2-shaft turbine, 16 boilers, 22,500shp
-^Fuel: Coal 1128t, oil 300t
-^Speed: 26kt (48km/h)
-^Range: 10,000 miles (18.500km) at 10 knots
-^Armor: belt 50-88mm (2-3.5 in); deck 37-57mm (1.5-2.3 in); CT 100mm (4in)
-^Armament: 8 x 15.2cm (6-in)/45cal;  4 x 8cm (3.15in) /50cal; 2 MGs, 3 x 53cm (21in) torpedo tubes
-^Complement: 414
+^铺设: １９０９年４月１日 
+^下水: １９１２年４月１日
+^完工: １９１２年５月１７日
+^排水量: ５,０００吨（正常）,５,０４０吨（满载）
+^全长: １４４．８米（４７５尺１寸）总长 
+^船宽: １４．２米（４６尺７寸） 
+^吃水: ５米（１６尺９寸）
+^动力: 双轴汽轮机,１６座锅炉,２２,５００轴马力
+^燃料: 煤１１２８吨,油３００吨
+^航速: ２６节（４８千米/时）
+^航程: １０,０００英里（１８,５００千米）@１０节
+^装甲: 舷侧５０－８８毫米（２－３．５寸）;甲板３７－５７毫米（１．５－２．３寸）;司令塔１００毫米（４寸）
+^武器: ８门１５．２厘米（６寸）/４５倍径;４门８厘米（３．１５寸）/５０倍径;２挺机枪,３门５３厘米（２１寸）鱼雷发射管
+^乘员: ４１４
 ^
-^Chikuma Class Ships: IJNS Chikuma, IJNS Yahagi, IJNS Hirado
+^筑摩级舰艇: IJNS筑摩号,IJNS矢矧号,IJNS平户号
 
 
 #PRTO_Kuma
-^The Kuma class is Japan's third generation light cruiser class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Nagara-class=PRTO_Nagara> light cruiser.
+^球磨级是日本第三代轻巡洋舰,它$LINK<升级=GCON_Upgrade>为$LINK<长良级=PRTO_Nagara>轻巡洋舰。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{加成:} $LINK<快速护航／袭击商船=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_Cruisers_Japanese> to learn more about the generational evolution of IJN cruisers in AoI. 
+^点击 $LINK<此处=GCON_Cruisers_Japanese> 了解帝国时代(AoI)中日本帝国海军巡洋舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值@常规:} ４ (More...)
 
 #DESC_PRTO_Kuma
-^The Kuma-class hull design proved so versatile that it became the standard upon which all future light cruisers in the Japanese navy would be based. The silhouette of the Kuma-class was discernible by its three smoke stacks, with the stacks flaring out in a trumpet shape.
+^球磨级的舰体设计极为通用,成为日本海军未来所有轻巡洋舰的基础标准。球磨级的轮廓可由其三座烟囱辨识,烟囱呈喇叭状向外张开。
 ^
-^{General Characteristics}:
+{一般特性}:
 ^
-^Displacement: 5,500 tons
-^Propulsion: 4 axial decelration turbines; 10 oil and 2 coal boilers providing 90,000hp
-^Speed: 36 knots
-^Range: 9,000 nm at 10 knots (19 km/h)
+^排水量: ５,５００吨
+^动力: ４轴减速汽轮机;１０座燃油锅炉与２座燃煤锅炉,提供９０,０００马力
+^航速: ３６节
+^航程: ９,０００海里@１０节（１９千米/时）
 
 
 #PRTO_Nagara
-^The Nagara-class is Japan's fourth generation light cruiser class, and it cannot be upgraded.
+^长良级是日本第四代轻巡洋舰,无法升级。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:} $LINK<快速护航／袭击商船=GCON_FE_CR>;$LINK<防空防御=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_Cruisers_Japanese> to learn more about the generational evolution of IJN cruisers in AoI. 
+^点击 $LINK<此处=GCON_Cruisers_Japanese> 了解帝国时代(AoI)中日本帝国海军巡洋舰的代际演进。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值@常规:} ４ (More...)
 
 #DESC_PRTO_Nagara
-^The Nagara-class was the second class of light cruisers in the Imperial Japanese Navy based a standardized ５,５００ ton displacement. In terms of dimensions and performance, it almost identical to the previous Kuma-class cruisers; however, it was the first class of cruisers to be equipped with the new ６１０ mm Type ６２ Long Lance Torpedoes.
+^长良级是日本帝国海军的第二批轻巡洋舰,以标准化５,５００吨排水量为设计基础。在尺寸与性能方面,该级舰与前一级球磨型巡洋舰几乎完全相同;然而,该级是首批配备新型６１０毫米６２式长矛鱼雷的巡洋舰。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: ５,５００ long tons (５,５８８ t) normal, ５,８３２ long tons (５,９２６ t) full load
-^Length: １６２.１m (５３１ ft １０ in) o/a; １５８.６m (５２０ ft ４ in) w/l  
-^Beam: １４.２m (４６ ft ７ in)
-^Draft: ４.８m (１５ ft ９ in)
-^Propulsion: ４-shaft geared turbine,１２ boilers, ９０,０００ shp (６７,０００ kW)
-^Speed: ３６ knots (４１ mph; ６７ km/h)
-^Range: ９,０００ nmi (１７,０００ km) at １０ kn (１２ mph; １９ km/h)
-^Complement: ４５０
-^Armament: ７ 脳 １４cm (５.５-in)/５０;  ２ 脳 ８０ mm (３.１-in)/４０ cal AA;  ８ 脳 ５３cm (２１-in) torpedo tubes; ４８ naval mines
-^Armor: Belt: ６２mm (２.４-in); Deck: ３０ mm (１.２-in)
+^排水量:５,５００长吨(５,５８８吨)标准,５,８３２长吨(５,９２６吨)满载
+^全长:１６２.１米(５３１英尺１０英寸)总长;１５８.６米(５２０英尺４英寸)水线长  
+^舰宽:１４.２米(４６英尺７英寸)
+^吃水:４.８米(１５英尺９英寸)
+^动力:４轴齿轮传动蒸汽轮机,１２座锅炉,９０,０００轴马力(６７,０００千瓦)
+^航速:３６节(４１英里／时;６７公里／时)
+^续航:９,０００海里(１７,０００公里)／１０节(１２英里／时;１９公里／时)
+^乘员:４５０人
+^武器:７×１４厘米(５.５英寸)／５０倍径;  ２×８０毫米(３.１英寸)／４０倍径高射炮;  ８×５３厘米(２１英寸)鱼雷发射管; ４８枚水雷
+^装甲:舷侧:６２毫米(２.４英寸); 甲板:３０毫米(１.２英寸)
 
 
 #PRTO_Ikazuchi
-^The Ikazuchi-class is Japan's first generation destroyer, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Asakaze-class
-Destroyer=PRTO_Asakaze>.
+^雷级是日本第一代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<朝风级
+驱逐舰=PRTO_Asakaze>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC> 
+{奖励:} $LINK<控制范围=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Japanese> to learn more about the generational evolution of IJN destroyers and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Japanese>了解帝国时代(AoI)中日本帝国海军驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{标准生命值:} ２ (More...)
 
 #DESC_PRTO_Ikazuchi
-^In 1894, the Imperial Japanese Navy instituted a new plan for expansion and modernization based on lessons learned in the First Sino-Japanese War. The Ten Year Naval Expansion Program included 23 new destroyers. The Japanese shipbuilding industry, as it was at the time, could not produce ships on this scale, so orders were placed with several British shipyards for a majority of the destroyers. The order for the first of these, the Ikazuchi class, was placed with the Yarrow yard. The design was based on the Argentine destroyer Corrientes. These six ships were completed between 1899 and 1900.
+^１８９４年,日本帝国海军根据甲午中日战争中的经验教训,制定了新的扩张与现代化计划。十年海军扩充计划包括２３艘新驱逐舰。当时的日本造船业尚无法自行按此规模建造舰艇,因此大部分驱逐舰的订单被发给了若干英国造船厂。其中首批订单,即雷级,发给了亚罗船厂(Yarrow)。该设计以阿根廷的科连特斯级驱逐舰为原型。这六艘舰于１８９９至１９００年间陆续建成。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid Down: September 1897 
-^Launch: November 15, 1899 
-^Completed: February 23, 1899
-^Displacement: 305 tons normal, 410 tons full load
-^Length: 220.8ft (67.3m) overall 
-^Beam: 20.5 ft (6.25m) 
-^Draft: 5.3 ft (1.6m).
-^Machinery: 2-shaft recipro, 4 boilers, 6000ihp
-^Speed: 31 knots (57 km/h)
-^Armament: 2 x 80mm (3.15-in) /40cal;  4 x 57mm (2.25in); 2 x 45cm (17.7-in) torpedo tubes
-^Complement: 55
+^开工:１８９７年９月 
+^下水:１８９９年１１月１５日 
+^建成:１８９９年２月２３日
+^排水量:３０５吨标准,４１０吨满载
+^全长:２２０.８英尺(６７.３米)总长 
+^舰宽:２０.５英尺(６.２５米) 
+^吃水:５.３英尺(１.６米)
+^动力:２轴往复式,４座锅炉,６,０００指示马力
+^航速:３１节(５７公里／时)
+^武器:２×８０毫米(３.１５英寸)／４０倍径;  ４×５７毫米(２.２５英寸); ２×４５厘米(１７.７英寸)鱼雷发射管
+^乘员:５５人
 ^
-^Ikazuchi-class ships: IJNS Ikazuchi, IJNS Inadzuma, IJNS Akebono, IJNS Sazanami, IJNS Oboro and IJNS Niji
+^雷级舰艇:雷(ＩＪＮＳ Ｉｋａｚｕｃｈｉ)、电(ＩＪＮＳ Ｉｎａｄｚｕｍａ)、曙(ＩＪＮＳ Ａｋｅｂｏｎｏ)、涟(ＩＪＮＳ Ｓａｚａｎａｍｉ)、朧(ＩＪＮＳ Ｏｂｏｒｏ)、虹(ＩＪＮＳ Ｎｉｊｉ)
 
 
 #PRTO_Harusame
-^The Harusame-class Japan's is the second generation destroyer, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Kaba-class
-Destroyer=PRTO_Kaba>.
+^五月雨级是日本第二代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<樺级
+驱逐舰=PRTO_Kaba>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Zone of control=GCON_ZOC> 
+{奖励:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<控制范围=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Japanese> to learn more about the generational evolution of IJN destroyers and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Japanese>了解帝国时代(AoI)中日本帝国海军驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{标准生命值:} ２ (More...)
 
 #DESC_PRTO_Harusame
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: 375 tons normal, 435 tons full load.
-^Length: 71.4m (234ft 3in) overall 
-^Beam: 6.57m (21ft 7in) 
-^Draft: 1.83m (6ft)
-^Machinery: 2-shaft recipro, 4 boilers, 6000ihp
-^Fuel: Coal, 100 tons
-^Speed: 29 knots (54 km/h)
-^Range: 1,200 miles (2,200km) at 12 knots
-^Armament: 2 x 8cm (3.15in) /40cal;  4 x 57mm (2.25in); 2 x 45cm (17.7in) torpedo tubes 
-^Complement: 55
+^排水量:３７５吨标准,４３５吨满载
+^全长:７１.４米(２３４英尺３英寸)总长 
+^舰宽:６.５７米(２１英尺７英寸) 
+^吃水:１.８３米(６英尺)
+^动力:２轴往复式,４座锅炉,６,０００指示马力
+^燃料:煤炭,１００吨
+^航速:２９节(５４公里／时)
+^续航:１,２００英里(２,２００公里)／１２节
+^武器:２×８厘米(３.１５英寸)／４０倍径;  ４×５７毫米(２.２５英寸); ２×４５厘米(１７.７英寸)鱼雷发射管 
+^乘员:５５人
 ^
-^Harusame Class Ships: IJNS Harusame, IJNS Hayatori, IJNS Murasame, IJNS Asagiri, IJNS Ariake, IJNS Arare, IJNS Fubuki
+^五月雨级舰艇:五月雨(ＩＪＮＳ Ｈａｒｕｓａｍｅ)、早鸟(ＩＪＮＳ Ｈａｙａｔｏｒｉ)、村雨(ＩＪＮＳ Ｍｕｒａｓａｍｅ)、朝雾(ＩＪＮＳ Ａｓａｇｉｒｉ)、有明(ＩＪＮＳ Ａｒｉａｋｅ)、霰(ＩＪＮＳ Ａｒａｒｅ)、吹雪(ＩＪＮＳ Ｆｕｂｕｋｉ)
 
 
 #PRTO_Asakaze
-^The Asakaze-class is Japan's third generation destroyer, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Momo-class destroyer=PRTO_Momo>.
+^朝风级是日本第三代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<桃级驱逐舰=PRTO_Momo>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+{奖励:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Japanese> to learn more about the generational evolution of IJN destroyers and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Japanese>了解帝国时代(AoI)中日本帝国海军驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{标准生命值:} ３ (More...)
 
 #DESC_PRTO_Asakaze
-^The Asakaze was an interim destroyer design. It was named for the morning wind.
+^朝风级是过渡时期的驱逐舰设计,以晨风之意命名。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Built: Kobe shipyards
-^Laid down: December 30, 1904 
-^Launched: October 28, 1905 
-^Completed: April 1, 1906
-^Displacement: 381t normal, 450t full load
-^Length: 69.2m (227ft) pp, 72.0m (236ft 3in) oa 
-^Beam: 6.6m (21ft 8in) 
-^Draft: 1.8m (6ft)
-^Machinery: 2-shaft recipro, 4 boilers, 6000ihp
-^Fuel coal: 150t, oil 20t
-^Speed: 29 knots (54 km/h)
-^Range: 1200 nautical miles (2200km) at 15 knots
-^Armament: 2 x 8cm (3.15-in) /40cal; 4 x 8cm (3.15-in) /28cal; 2 x 45cm (17.7in) torpedo tubes
-^Complement: 70
+^建造:神户造船所
+^开工:１９０４年１２月３０日 
+^下水:１９０５年１０月２８日 
+^建成:１９０６年４月１日
+^排水量:３８１吨标准,４５０吨满载
+^全长:６９.２米(２２７英尺)两柱间长,７２.０米(２３６英尺３英寸)总长 
+^舰宽:６.６米(２１英尺８英寸) 
+^吃水:１.８米(６英尺)
+^动力:２轴往复式,４座锅炉,６,０００指示马力
+^燃料:煤炭:１５０吨,燃油:２０吨
+^航速:２９节(５４公里／时)
+^续航:１,２００海里(２,２００公里)／１５节
+^武器:２×８厘米(３.１５英寸)／４０倍径; ４×８厘米(３.１５英寸)／２８倍径; ２×４５厘米(１７.７英寸)鱼雷发射管
+^乘员:７０人
 ^
-^Asakaze Class Ships: Asakaze, Kamikaze, Hatsushimo, Yayoi, Kisaragi, Shiratsuyu, Shirayuki, Matsukaze, Harukaze,
-Shigure, Asatsuyu, Hayate, Oite, Yunagi, Yugure, Yudachi, Mikazuki, Nowaki Ushio, Nenohi, Hibiki, Shirotae, Hatsuharu,
-Wakaba, Hatsuyuki, Uzuki, Minazuki, Nagatsuki, Kikuzuki, Uranami, Isonami, Ayanami
+^朝风级舰艇:朝风、神风、初霜、弥生、如月、白露、白雪、松风、春风、
+时雨、朝露、疾风、追风、夕凪、夕暮、夕立、三日月、野风、潮、子日、日响、初旗、旗风、八重樱、初雪、卯月、水无月、
+长月、菊月、浦波、矶波、绫波
 
 
 #PRTO_Kaba
-^The Kaba-class is Japan's fourth generation destroyer, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Enoki-class=PRTO_Enoki> destroyer.
+^樺级是日本第四代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<榎级=PRTO_Enoki>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Japanese> to learn more about the generational evolution of IJN destroyers and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Japanese>了解帝国时代(AoI)中日本帝国海军驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{标准生命值:} ４ (More...)
 
 #DESC_PRTO_Kaba
-^{General Characteristics}:
+{总体性能}:
 ^
-^Built: Yokosuka Naval Yard
-^Laid Down: December 1, 1914 
-^Launch: February 6, 1915 
-^Completed: March 5, 1915
-^Displacement: 665 tons normal, 850 tons full load
-^Length: 83.6m (274ft 3in) overall 
-^Beam: 7.3m (24ft) 
-^Draft: 2.3m (7ft 7in)
-^Machinery: 3-shaft recipro, 4 boilers, 9500ihp
-^Fuel: Coal 100t, Oil 137t
-^Speed: 30 knots (55.5 km/h)
-^Range: 1,600 miles (3,000km) at 15 knots
-^Armament: 1 x 12cm (4.7-in) /40cal;  4 x 8cm (3.15-in)/40cal;  4 x 45cm (17.7-in) torpedo tubes (2x2)
-^Complement: 92
+^建造:横须贺海军工厂
+^开工:１９１４年１２月１日 
+^下水:１９１５年２月６日 
+^建成:１９１５年３月５日
+^排水量:６６５吨标准,８５０吨满载
+^全长:８３.６米(２７４英尺３英寸)总长 
+^舰宽:７.３米(２４英尺) 
+^吃水:２.３米(７英尺７英寸)
+^动力:３轴往复式,４座锅炉,９,５００指示马力
+^燃料:煤炭１００吨,燃油１３７吨
+^航速:３０节(５５.５公里／时)
+^续航:１,６００英里(３,０００公里)／１５节
+^武器:１×１２厘米(４.７英寸)／４０倍径;  ４×８厘米(３.１５英寸)／４０倍径;  ４×４５厘米(１７.７英寸)鱼雷发射管(２×２)
+^乘员:９２人
 ^
-^Kaba Class Ships: IJNS Kaba, IJNS Matsu, IJNS Kashiwa, IJNS Katsura, IJNS Kaede, IJNS Kiri, IJNS Kusunoki, IJNS Ume,
-IJNS Sakaki, IJNS Sugi
+^樺级舰艇:樺(ＩＪＮＳ Ｋａｂａ)、松(ＩＪＮＳ Ｍａｔｓｕ)、柏(ＩＪＮＳ Ｋａｓｈｉｗａ)、桂(ＩＪＮＳ Ｋａｔｓｕｒａ)、枫(ＩＪＮＳ Ｋａｅｄｅ)、桐(ＩＪＮＳ Ｋｉｒｉ)、楠(ＩＪＮＳ Ｋｕｓｕｎｏｋｉ)、梅(ＩＪＮＳ Ｕｍｅ)、
+榊(ＩＪＮＳ Ｓａｋａｋｉ)、杉(ＩＪＮＳ Ｓｕｇｉ)
 
 
 #PRTO_Momo
-^The Momo is Japan's fifth generation destroyer, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Minekaze-class=PRTO_Minekaze> destroyer.
+^桃级是日本第五代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<峰风级=PRTO_Minekaze>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Japanese> to learn more about the generational evolution of IJN destroyers and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Japanese>了解帝国时代(AoI)中日本帝国海军驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{标准生命值:} ４ (More...)
 
 #DESC_PRTO_Momo
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid down: February 28, 1916 
-^Completed: October 12, 1916 
-^Commissioned: December 23, 1916
-^Displacement: 835t normal, 1080t full load
-^Length: 85.8m (281ft 6in) overhall 
-^Beam: 7.7m (25ft 3in) 
-^Draft: 2.3m (7ft 7in)
-^Machinery 2-shaft geared turbine, 4 boilers, 16,000shp
-^Fuel: oil 212t, coal 92t
-^Speed: 31.5 knots (58km/h)
-^Range: 2400 nautical miles (4.500km) at 15 knots
-^Armament: 3 x 12cm (4.75-in) /45cal; 2 x 7.7mm (0.30-in) MGs; 6 x 45cm (17.7in) torpedo tubes (3x2)
-^Complement: 110
+^开工:１９１６年２月２８日 
+^建成:１９１６年１０月１２日 
+^服役:１９１６年１２月２３日
+^排水量:８３５吨标准,１,０８０吨满载
+^全长:８５.８米(２８１英尺６英寸)总长 
+^舰宽:７.７米(２５英尺３英寸) 
+^吃水:２.３米(７英尺７英寸)
+^动力:２轴齿轮传动蒸汽轮机,４座锅炉,１６,０００轴马力
+^燃料:燃油２１２吨,煤炭９２吨
+^航速:３１.５节(５８公里／时)
+^续航:２,４００海里(４,５００公里)／１５节
+^武器:３×１２厘米(４.７５英寸)／４５倍径; ２×７.７毫米(０.３０英寸)机枪; ６×４５厘米(１７.７英寸)鱼雷发射管(３×２)
+^乘员:１１０人
 ^
-^Momo Class Ships: IJNS Momo, IJNS Kashi, IJNS Hinoki, IJNS Yanagi
+^桃级舰艇:桃(ＩＪＮＳ Ｍｏｍｏ)、樫(ＩＪＮＳ Ｋａｓｈｉ)、桧(ＩＪＮＳ Ｈｉｎｏｋｉ)、杨柳(ＩＪＮＳ Ｙａｎａｇｉ)
 
 
 #PRTO_Enoki
-^The Enoki-class is a sixth generation Japanese destroyer design, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Nokaze-class=PRTO_Nokaze> destroyer.
+^榎级是日本第六代驱逐舰设计,可$LINK<升级=GCON_Upgrade>为$LINK<野风级=PRTO_Nokaze>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{奖励:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<快速护航/袭击商船=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Japanese> to learn more about the generational evolution of IJN destroyers and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Japanese>了解帝国时代(AoI)中日本帝国海军驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{标准生命值:} ４ (More...)
 
 #DESC_PRTO_Enoki
-^The Enoki class destroyers were a class of six destroyers of the Imperial Japanese Navy. As with the previous Momo-class, all were named after trees. As Enoki and Nara were both commissioned on the same day, the class is also referred to as the Nara-class.
+^榎级驱逐舰是日本帝国海军由六艘驱逐舰组成的一级。与前一级桃级相同,本级舰均以树木命名。由于榎与奈良同日服役,该级亦被称为奈良级。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: ８５０ long tons (８６０ t) normal, １,１００ long tons (１,１００ t) full load
-^Length: ８３.８m (２７５ ft) pp, ８５.８m (２８１ ft) overall 
-^Beam: ７.７m (２５ ft) 
-^Draught: ２.３m (７.５ ft)
-^Propulsion: ２-shaft steam turbine, ４ boilers １６,７００ ihp (１２,５００ kW)
-^Speed: ３１.５ knots (５８.３ km/h)
-^Range: ２,４００ nm @ １５ knots
-^Complement: １１０
-^Armament: ３ 脳 QF ４.７-inch Gun Mk I - IV; ２ 脳 ６.５mm machine guns; ６脳 ５３cm torpedoes
+^排水量:８５０长吨(８６０吨)标准,１,１００长吨(１,１００吨)满载
+^全长:８３.８米(２７５英尺)两柱间长,８５.８米(２８１英尺)总长 
+^舰宽:７.７米(２５英尺) 
+^吃水:２.３米(７.５英尺)
+^动力:２轴蒸汽轮机,４座锅炉,１６,７００指示马力(１２,５００千瓦)
+^航速:３１.５节(５８.３公里／时)
+^续航:２,４００海里／１５节
+^乘员:１１０人
+^武器:３×速射４.７英寸Ｍｋ Ｉ-ＩＶ型炮; ２×６.５毫米机枪; ６×５３厘米鱼雷
 
 
 #PRTO_Minekaze
-^The Minekaze-class is Japanese seventh generation destroyer class, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Nokaze-class=PRTO_Nokaze> destroyer.
+^峰风级是日本第七代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<野风级=PRTO_Nokaze>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{奖励:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<快速护航/袭击商船=GCON_FE_CR>; $LINK<防空防御加成=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Japanese> to learn more about the generational evolution of IJN destroyers and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Japanese>了解帝国时代(AoI)中日本帝国海军驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{标准生命值:} ４ (More...)
 
 #DESC_PRTO_Minekaze
-^The Minekaze class destroyers was a class of fifteen １st-class destroyers of the Imperial Japanese Navy. Obsolete by the beginning of the Pacific War, the Minekazes were relegated to mostly secondary roles, serving throughout the war as patrol vessels, high speed transports, target control vessels, and as kaiten (suicide torpedo) carriers. Most ultimately were lost to U.S. and British submarines.
+^峰风级驱逐舰是日本帝国海军由十五艘一等驱逐舰组成的舰级。至太平洋战争爆发时已显过时,峰风级被降级担任次要任务,在整个战争期间担任巡逻舰、高速运输舰、靶控舰,以及回天自杀式鱼雷载具。其中多数最终被美国及英国潜艇击沉。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: １,３４５ long tons (１,３６７ t) normal, １,６５０ long tons (１,６８０ t) full load
-^Length: ９７.５m (３２０ ft) pp, １０２.６m (３３７ ft) o/a 
-^Beam: ９m (３０ ft) 
-^Draught: ２.９m (９.５ ft)
-^Propulsion: ２-shaft Mitsubishi-Parsons geared steam turbine, ４ heavy oil-fired boilers ３８,５００ ihp (２８,７００ kW)
-^Speed: ３９ knots (７２ km/h)
-^Range: ３６００ nm @ １４ knots (６,７００ km at ２６ km/h)
-^Complement: １４８
-^Armament: ４ 脳 Type ３ １２cm ４５ caliber;  ２ 脳７.７mm MG;  ６脳 ５３cm torpedoes; ２０ x mines
+^排水量:１,３４５长吨(１,３６７吨)标准,１,６５０长吨(１,６８０吨)满载
+^全长:９７.５米(３２０英尺)两柱间长,１０２.６米(３３７英尺)总长 
+^舰宽:９米(３０英尺) 
+^吃水:２.９米(９.５英尺)
+^动力:２轴三菱-帕森斯齿轮传动蒸汽轮机,４座重油锅炉,３８,５００指示马力(２８,７００千瓦)
+^航速:３９节(７２公里／时)
+^续航:３,６００海里／１４节(６,７００公里／２６公里／时)
+^乘员:１４８人
+^武器:４×３式１２厘米４５倍径;  ２×７.７毫米机枪;  ６×５３厘米鱼雷; ２０枚水雷
 
 
 #PRTO_Nokaze
-^The Nokaze-class is Japan's final destroyer design, and it does not upgrade.
+^野风级是日本最后一代驱逐舰设计,无法再升级。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{奖励:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制范围=GCON_ZOC>; $LINK<快速护航/袭击商船=GCON_FE_CR>; $LINK<防空防御加成=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Japanese> to learn more about the generational evolution of IJN destroyers and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Japanese>了解帝国时代(AoI)中日本帝国海军驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{标准生命值:} ４ (More...)
 
 #DESC_PRTO_Nokaze
-^The final three vessels in the Minekaze series incorporated a number of improvements gained through operational experience, and form a separate sub-class. The primary difference was in the arrangement of the aft armament. With the Minekaze-class, the aft guns were pedestal-mounted along the centerline, with two double torpedo launchers in between. This severely limited the arc of fire of the No.３ gun.The improved design had a better gunnery fire control system and improved ammunition magazine arrangements. Gun and torpedo positions were changed: the No. ３ gun formerly mounted aft of the second funnel was moved further aft to the "X" position. Torpedo mounts No.２ and No.３ were moved closer together and the searchlight platform formerly between them was moved forward to just aft of the second funnel.
+^峰风系列的末三艘舰艇吸收了多次实战中积累的经验进行了多项改进,从而构成了一个独立的子级。其主要差异在于舰尾武器的布置。在峰风级中,舰尾火炮以基座安装于中轴线上,中间夹有两座双联鱼雷发射管。这严重限制了３号炮的射界。改进后的设计拥有更佳的火炮射击指挥系统以及改良的弹药库布局。火炮与鱼雷位置有所变更:原本安装在第二烟囱后方的３号炮被进一步后移至「Ｘ」位。２号与３号鱼雷发射管被相互靠近,原置于两者之间的探照灯平台则前移至第二烟囱正后方。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: １,３４５ long tons (１,３６７ t) normal, １,６５０ long tons (１,６８０ t) full load
-^Length: ９７.５m (３２０ ft) pp, １０２.６m (３３７ ft) o/a 
-^Beam: ９m (３０ ft) 
-^Draught: ２.９m (９.５ ft)
-^Propulsion: ２-shaft Mitsubishi-Parsons geared steam turbine, ４ heavy oil-fired boilers ３８,５００ ihp (２８,７００ kW)
-^Speed: ３９ knots (７２ km/h)
-^Range: ３６００ nm @ １４ knots (６,７００ km at ２６ km/h)
-^Complement: １４８
-^Armament:  ４ 脳 Type ３ １２cm ４５ caliber; ２ 脳７.７mm MG; ６ 脳 ５３cm torpedoes; ２０ x mines
+^排水量:１,３４５长吨(１,３６７吨)标准,１,６５０长吨(１,６８０吨)满载
+^全长:９７.５米(３２０英尺)两柱间长,１０２.６米(３３７英尺)总长 
+^舰宽:９米(３０英尺) 
+^吃水:２.９米(９.５英尺)
+^动力:２轴三菱-帕森斯齿轮传动蒸汽轮机,４座重油锅炉,３８,５００指示马力(２８,７００千瓦)
+^航速:３９节(７２公里／时)
+^续航:３,６００海里／１４节(６,７００公里／２６公里／时)
+^乘员:１４８人
+^武器:４×３式１２厘米４５倍径; ２×７.７毫米机枪; ６×５３厘米鱼雷; ２０枚水雷
 
 
 #PRTO_Holland
-^The Holland Type VII-class submarine is Japan's first submarine class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<KD-1-class
-submarine=PRTO_KD1>.
+^霍兰七号型潜艇是日本的第一代潜艇,可$LINK<升级=GCON_Upgrade>为$LINK<ＫＤ-１级
+潜艇=PRTO_KD１>。
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{注意!}本单位将在海洋地块$LINK<沉没=GCON_Sink>!
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units> 
+{奖励:} $LINK<隐形=GCON_Invisible_Units> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Japanese> to learn more about the generational evolution of IJN destroyers and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Japanese>了解帝国时代(AoI)中日本帝国海军驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{标准生命值:} ２ (More...)
 
 #DESC_PRTO_Holland
-^The Imperial Japanese Navy acquired its first submarines in 1905 from the relatively new American company, Electric Boat, although the United States Government was officially neutral during Japan's war with Russia during that time. The ships that Electric Boat sold to Japan were Holland designs, known as Holland Type VIIs and modeled after the American Plunger-class submarines. They were shipped by freighter from Seattle, Washington in "knocked-down" kit form to Japan, and then reassembled by Arthur Leopold Busch at the Yokosuka Naval Arsenal, which was then Japan's largest naval shipyard, to become Hulls No. 1 through 5. These five submarines were originally built at Fore River Ship and Engine Company in Quincy, Massachusetts under Busch's direction for the Electric Boat Company back in August-October 1904.
+^日本帝国海军于１９０５年从当时尚属新兴的美国电船公司购入了首批潜艇,尽管在那段日俄战争期间,美国政府名义上保持中立。电船公司售予日本的舰艇为霍兰设计,即霍兰七号型,以美国 plunger 级潜艇为蓝本。这些舰艇以散件组装套件的形式从华盛顿州西雅图由货船运至日本,随后由阿瑟·利奥波德·布希在横须贺海军兵工厂(彼时日本最大的海军造船厂)重新装配,成为１号至５号艇。这五艘潜艇最初由布希指导下的电船公司于１９０４年８月至１０月间,在马萨诸塞州昆西的福尔河造船与发动机公司建造。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Type: Submarine
-^Displacement: 107 tons
-^Length: 63 ft 10 in 
-^Beam: 11 ft 11 in 
-^Draft: 10 ft 7 in
-^Speed: 8 knots (surfaced), 7 knots (submerged)
-^Test depth: 19 m
-^Armament: One 18-inch torpedo tube
+^类型:潜艇
+^排水量:１０７吨
+^全长:６３英尺１０英寸 
+^舰宽:１１英尺１１英寸 
+^吃水:１０英尺７英寸
+^航速:８节(水上),７节(水下)
+^测试深度:１９米
+^武器:１具１８英寸鱼雷发射管
 
 
-#PRTO_KD1
-^The KD-1-class is Japan's first real submarine design, and the class $LINK<upgrades=GCON_Upgrade> to the $LINK<KD-2-class submarine=PRTO_KD2>.
+#PRTO_KD１
+^ＫＤ-１级是日本第一型真正自主设计的潜艇,该级可$LINK<升级=GCON_Upgrade>为$LINK<ＫＤ-２级潜艇=PRTO_KD２>。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+{奖励:} $LINK<隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Japanese> to learn more about the generational evolution of IJN destroyers and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Japanese>了解帝国时代(AoI)中日本帝国海军驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{标准生命值:} ２ (More...)
 
-#DESC_PRTO_KD1
-^{General Characteristics}:
+#DESC_PRTO_KD１
+{总体特性}:
 ^
-^Laid down: 6 April 1921
-^Displacement: 1,500 tons (surfaced); 2430 tons (submerged)
-^Length: 300 feet (91.4m) 
-^Beam: 28.9 feet (8.8m) 
-^Draft: 15 feet (4.6m)
-^Machinery: 4 diesels 5200 bhp, 2 x electric motors 2000 ehp
-^Speed: 20 knots (surfaced); 10 knots (submerged)
-^Range: 20,000nm (37,000km) at 10 knots (19km/h) surface
-^Test depth: 150ft (45.7m)
-^Armament: 8 21 inch (53cm) torpedo tubes; 1 4.7/45 inch (12cm) gun; 1 3/40 inch (7.6cm) gun
-^Complement: 70
+^开工:１９２１年４月６日
+^排水量:１,５００吨（水面）;２,４３０吨（水下）
+^全长:３００英尺（９１.４米）
+^船宽:２８.９英尺（８.８米）
+^吃水:１５英尺（４.６米）
+^动力:４台柴油机,５,２００制动马力;２台电动机,２,０００有效马力
+^速度:２０节（水面）;１０节（水下）
+^航程:２０,０００海里（３７,０００公里）@１０节（１９公里/小时）水面
+^测试深度:１５０英尺（４５.７米）
+^武器:８具２１英寸（５３厘米）鱼雷发射管;１门４.７/４５英寸（１２厘米）炮;１门３/４０英寸（７.６厘米）炮
+^编制:７０
 
 
-#PRTO_KD2
-^The KD-2-class is Japan's last submarine class, and it cannot be upgraded.
+#PRTO_KD２
+^KD-２ 级是日本最后的潜艇型号,无法升级。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+^{加成:} $LINK<隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>
 ^
-^Click $LINK<here=GCON_DD_and_SS_Japanese> to learn more about the generational evolution of IJN destroyers and submarines in AoI.
+^点击 $LINK<此处=GCON_DD_and_SS_Japanese> 了解帝国时代(AoI)中日本帝国海军驱逐舰与潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:} ２ （更多...）
 
-#DESC_PRTO_KD2
-^{General Characteristics}:
+#DESC_PRTO_KD２
+{总体特性}:
 ^
-^Laid down: April 1922
-^Displacement: 1,500 tons (surfaced); 2500 tons (submerged)
-^Length: 330.8 feet (100.8m) 
-^Beam: 25 feet (7.6m) 
-^Draft: 16 feet (5.1m)
-^Machinery: 2 diesels 6800 bhp, 2 x electric motors 1800 ehp
-^Speed: 20 knots (surfaced); 7.7 knots (submerged)
-^Range: 10,000nm (19,000 km) at 10 knots (19km/h) surface
-^Test Depth: 150ft (45.7m)
-^Armament: 8 21 inch (53cm) torpedo tubes; 1 4.7in (12cm) 45 cal gun; 1 3in (7.6cm) 23.5 cal gun
-^Complement: 58
+^开工:１９２２年４月
+^排水量:１,５００吨（水面）;２,５００吨（水下）
+^全长:３３０.８英尺（１００.８米）
+^船宽:２５英尺（７.６米）
+^吃水:１６英尺（５.１米）
+^动力:２台柴油机,６,８００制动马力;２台电动机,１,８００有效马力
+^速度:２０节（水面）;７.７节（水下）
+^航程:１０,０００海里（１９,０００公里）@１０节（１９公里/小时）水面
+^测试深度:１５０英尺（４５.７米）
+^武器:８具２１英寸（５３厘米）鱼雷发射管;１门４.７英寸（１２厘米）４５倍径炮;１门３英寸（７.６厘米）２３.５倍径炮
+^编制:５８
 
 
 #PRTO_Hosho
-^The Hosho-class is Japan's only carrier class, and does not upgrade. It can carry four $LINK<naval aircraft=GCON_NavAv>, and it's the only carrier in the scenario that can keep up with convoys.
+^凤翔级是日本唯一的航母型号,且无法升级。可搭载四架 $LINK<海军飞机=GCON_NavAv>,也是本剧本中唯一能跟随商船队航行的航母。
 ^
-^{Bonuses:} $LINK<Carrier=GCON_Carrier>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{加成:} $LINK<航母=GCON_Carrier>; $LINK<防空防御=GCON_AAA>
 ^
-^Click $LINK<here=GCON_Naval_Aviation_Japanese> to learn more about the generational evolution of the IJN Air Service units in AoI.
+^点击 $LINK<此处=GCON_Naval_Aviation_Japanese> 了解帝国时代(AoI)中日本帝国海军航空部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:} ４ （更多...）
 
 #DESC_PRTO_Hosho
-^The first aircraft carrier of the Imperial Japanese Navy, the IJN Hosho CVL had been planned as a transport, in budget, however, it was laid down as an aircraft carrier. Based on the cruiser style hull, a flight deck and one-layer hanger had been equipped. An island was placed on starboard and the fore-part of flight deck had been declined to accelerate liftoff. Three funnels stood starboard after island and they can be laid horizontally during flight operation. 
+^作为日本帝国海军的第一艘航空母舰,凤翔号 CVL 原计划按预算作为运输舰建造,但最终以航母身份铺设龙骨。基于巡洋舰式船体,加装了飞行甲板和单层机库。舰岛设于右舷,飞行甲板前端向下倾斜以加速飞机起飞。三座烟囱位于舰岛右舷后方,飞行作业时可水平放倒。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Launched: 13 November 1921 
-^Decommissioned: 1 January 1947.
-^Displacement: 7,470 tons standard; 10,000 tons full
-^Machinery: 2-shaft geared turbine, 12 boilers
-^Fuel Capacity: 2695 tons of oil, 940 tons of coal
-^Speed: 25 knots
-^Aircraft Capacity: 26
-^Armament: 4 x 14cm/50cal guns (1x4); 2 x 8cm/40cal AA gun (1x2); 2 MGs
-^Crew: 550
+^下水:１９２１年１１月１３日
+^退役:１９４７年１月１日
+^排水量:７,４７０吨 标准;１０,０００吨 满载
+^动力:２轴齿轮传动涡轮机,１２台锅炉
+^燃料容量:２,６９５吨燃油,９４０吨煤
+^速度:２５节
+^载机量:２６
+^武器:４门１４厘米/５０倍径炮（１×４）;２门８厘米/４０倍径防空炮（１×２）;２挺机枪
+^编制:５５０
 
 
 
-;   ______________________________________ LOWLAND COUNTRIES NAVAL UNITS _____________________________________________
+;   __________________________________________ 低地国家海军部队 _____________________________________________
 
 
 #PRTO_TB_Lowlands
-^This is a [pre-1895] model Dutch torpedo boat. It's pre-placed and they $LINK<upgrade=GCON_Upgrade> to the $LINK<Roofdier-class destroyer=PRTO_Fret>.
+^这是荷兰[１８９５年前]型号的鱼雷艇。预设单位,可$LINK<升级=GCON_Upgrade>为 $LINK<罗弗迪尔级驱逐舰=PRTO_Fret>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>
+^{加成:} $LINK<控制区=GCON_ZOC>
 ^
-^Click $LINK<here=GCON_Sea_Lowlands> to learn more about sea units for the Dutch position in AoI.  
+^点击 $LINK<此处=GCON_Sea_Lowlands> 了解帝国时代(AoI)中荷兰海上部队的情况。
 ^
-^{Total Hit Points @ Regular:} 2
+^{常规总生命值:} ２
 
 
 #PRTO_Gunboat_Dutch
-^This is a pre-placed unit for the Dutch. It $LINK<upgrades=GCON_Upgrade> to the $LINK<generic Coastal Battleship=PRTO_Coastal_BB>.
+^这是荷兰的预设单位。可$LINK<升级=GCON_Upgrade>为 $LINK<通用型海岸战列舰=PRTO_Coastal_BB>。
 ^
-^{Bonuses:} None  
+^{加成:} 无
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+^{注意!} 该单位在海洋地块会 $LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_Sea_Lowlands> to learn more about sea units for the Dutch position in AoI. 
+^点击 $LINK<此处=GCON_Sea_Lowlands> 了解帝国时代(AoI)中荷兰海上部队的情况。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:} ４ （更多...）
 
 #DESC_PRTO_Gunboat_Dutch
-^In the later 19th century and early 20th century, "gunboat" was the common name for smaller armed vessels, often
-called "patrol gunboats". In the US Navy, these boats had the hull classification symbol "PG"; they usually displaced
-under 2,000 tons, were about 200 ft long, and had a draft of 10-15 feet (sometimes much less), and mounted several guns
-of caliber up to 5-6 inches. An important characteristic of these was the ability to operate in rivers, enabling them
-to reach inland targets in a way not otherwise possible before the development of aircraft. In this period, gunboats
-were used by the naval powers for police actions in colonies or weaker countries, for example in China. It is this
-category of gunboat that inspired the term "gunboat diplomacy". With the addition of torpedoes they became torpedo
-gunboats.
+^在１９世纪末至２０世纪初,炮舰是较小武装舰艇的通称,常被
+称为巡逻炮舰。在美国海军中,这些舰艇的船体分类符号为PG;它们通常排水量
+不足２,０００吨,长约２００英尺,吃水１０至１５英尺（有时更浅）,并配备数门
+口径不超过５至６英寸的舰炮。其重要特性是能在内河航行,从而能够
+抵达内陆目标——这在飞机出现之前是其他方式难以做到的。在此期间,炮舰
+被海上列强用于殖民地或弱国的警察行动,例如在中国。正是这种
+炮舰类别催生了炮舰外交一词。加上鱼雷后则变为鱼雷
+炮舰。
 
 
 #PRTO_Holland_PC
-^The Holland-class is a Protected Cruiser design for the Lowland Countries. It does not upgrade and it $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Sumatra-class light cruiser=PRTO_Sumatra>.
+^荷兰级是低地国家的防护巡洋舰设计型号。无法升级,当你能够建造 $LINK<苏门答腊级轻巡洋舰=PRTO_Sumatra>时,将从建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+^{加成:} 无
 ^
-^Click $LINK<here=GCON_Sea_Lowlands> to learn more about sea units for the Dutch position in AoI. 
+^点击 $LINK<此处=GCON_Sea_Lowlands> 了解帝国时代(AoI)中荷兰海上部队的情况。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:} ３ （更多...）
 
 #DESC_Holland_PC
-^Two (2) total ships of this class were built by the Dutch Navy between 1898-99.
+^荷兰海军于１８９８至１８９９年间共建造了两（２）艘该级舰艇。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Laid down: 1 January 1895
-^Displacement: 3,900 tons
-^Length: 94m
-^Beam: 14.8m 
-^Draft: 5.41m
-^Machinery: 10,000 hp, 2 shafts, reciprocating, 12 boilers
-^Speed: 20 knots (surfaced); 7.7 knots (submerged)
-^Range: 4,500 miles at 9.7 knots
-^Armament: 2 x GR 5.9 inch 40cal Krupp Single, 6 x 4.7 inch, 4 x 3 inch, 1 x 1 ponder, 2 x 18 inch TT
-^Complement: 371
+^开工:１８９５年１月１日
+^排水量:３,９００吨
+^全长:９４米
+^船宽:１４.８米
+^吃水:５.４１米
+^动力:１０,０００马力,２轴,往复式蒸汽机,１２台锅炉
+^速度:２０节（水面）;７.７节（水下）
+^航程:４,５００英里 @９.７节
+^武器:２门克虏伯５.９英寸 ４０倍径单装炮,６门４.７英寸炮,４门３英寸炮,１门１磅炮,２具１８英寸鱼雷发射管
+^编制:３７１
 
 
 #PRTO_Sumatra
-^The Sumatra-class is the Lowland Countries' light cruiser design, and cannot be upgraded.
+^苏门答腊级是低地国家的轻巡洋舰设计型号,无法升级。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{加成:} $LINK<快速护航/商船队袭击=GCON_FE_CR>; $LINK<防空防御=GCON_AAA>
 ^
-^Click $LINK<here=GCON_Sea_Lowlands> to learn more about sea units for the Dutch position in AoI. 
+^点击 $LINK<此处=GCON_Sea_Lowlands> 了解帝国时代(AoI)中荷兰海上部队的情况。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:} ４ （更多...）
 
 #DESC_PRTO_Sumatra
-^{General Characteristics}:
+{总体特性}:
 ^
-^Built: 1910
-^Displacement: 8078 tons
-^Length Overall: 231 ft (155.3m) 
-^Beam: 21.7 ft (16m) 
-^Draft: 9.1 feet (6.22m)
-^Machinery: 8 boilers, 3 shaft steam turbines. 73,000 SHP
-^Max Speed: 31 knots
-^Armament: 10 x 6 inch (15cm) guns
-^Complement:  526
+^建造:１９１０年
+^排水量:８,０７８吨
+^全长:２３１英尺（１５５.３米）
+^船宽:２１.７英尺（１６米）
+^吃水:９.１英尺（６.２２米）
+^动力:８台锅炉,３轴蒸汽轮机,７３,０００轴马力
+^最大速度:３１节
+^武器:１０门６英寸（１５厘米）炮
+^编制:５２６
 
 
 #PRTO_Fret
-^The Roofdier-class is the Lowland Countries' first generation destroyer design, and it $LINK<upgrades=GCON_Upgrade> to the
-$LINK<Improved Roofdier-class=PRTO_Lynx> destroyer.
+^罗弗迪尔级是低地国家的第一代驱逐舰设计型号,可$LINK<升级=GCON_Upgrade>为
+$LINK<改进型罗弗迪尔级=PRTO_Lynx>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:} $LINK<探测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制区=GCON_ZOC>; $LINK<商船队护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Sea_Lowlands> to learn more about sea units for the Dutch position in AoI. 
+^点击 $LINK<此处=GCON_Sea_Lowlands> 了解帝国时代(AoI)中荷兰海上部队的情况。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:} ３ （更多...）
 
 #DESC_PRTO_Fret
-^Four (4) total ships of this class were built by the Dutch Navy between 1910-11. According to [Conway's], each displaced 510 tons. No other historical specs are available.
+^荷兰海军于１９１０至１９１１年间共建造了四（４）艘该级舰艇。据[康韦尔],每艘排水量５１０吨。无其他历史规格可考。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Displacement: 510 tons normal
-^Length: 70.5 m
-^Beam: 6.6m
-^Draught: 2.8 m
-^Installed power: 8,500 hp
-^Propulsion: 2 shaft steam turbines, 4 Yarrow type boilers
-^Speed: 30  knots
-^Range: 2360 nm at 8 knots, 670 nm at 20 knots
-^Complement: 83
-^Armament: 4 x 75 mm guns, 4 x machineguns and 2 x 457 mm torpedo tubes
+^排水量:５１０吨 正常
+^全长:７０.５米
+^船宽:６.６米
+^吃水:２.８米
+^装机功率:８,５００马力
+^推进:２轴蒸汽轮机,４台雅罗型锅炉
+^速度:３０节
+^航程:２,３６０海里 @８节;６７０海里 @２０节
+^编制:８３
+^武器:４门７５毫米炮,４挺机枪及２具４５７毫米鱼雷发射管
 
 
 #PRTO_Lynx
-^The Improved Roofdier-class is a second generation Lowland Countries destroyer design, and it $LINK<upgrades=GCON_Upgrade> to the
-$LINK<Roofdier-bis-class=PRTO_Panter> destroyer.
+^改进型罗弗迪尔级是低地国家的第二代驱逐舰设计型号,可$LINK<升级=GCON_Upgrade>为
+$LINK<罗弗迪尔-二式级=PRTO_Panter>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:} $LINK<探测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制区=GCON_ZOC>; $LINK<商船队护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Sea_Lowlands> to learn more about sea units for the Dutch position in AoI. 
+^点击 $LINK<此处=GCON_Sea_Lowlands> 了解帝国时代(AoI)中荷兰海上部队的情况。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:} ３ （更多...）
 
 #DESC_PRTO_Lynx
-^{General Characteristics}:
+{总体特性}:
 ^
-^Displacement: 510 tons normal
-^Length: 70.5 m
-^Beam: 6.6m
-^Draught: 2.8 m
-^Installed power: 8,500 hp
-^Propulsion: 2 shaft steam turbines, 4 Yarrow type boilers
-^Speed: 30  knots
-^Range: 2360 nm at 8 knots, 670 nm at 20 knots
-^Complement: 83
-^Armament: 4 x 75 mm guns, 4 x machineguns and 2 x 457 mm torpedo tubes
+^排水量:５１０吨 正常
+^全长:７０.５米
+^船宽:６.６米
+^吃水:２.８米
+^装机功率:８,５００马力
+^推进:２轴蒸汽轮机,４台雅罗型锅炉
+^速度:３０节
+^航程:２,３６０海里 @８节;６７０海里 @２０节
+^编制:８３
+^武器:４门７５毫米炮,４挺机枪及２具４５７毫米鱼雷发射管
 
 
 #PRTO_Panter
-^The Roofdier-bis-class is the Lowland Countries' final destroyer design, and cannot be upgraded.
+^罗弗迪尔-二式级是低地国家的最后一款驱逐舰设计,无法升级。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{加成:} $LINK<探测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制区=GCON_ZOC>; $LINK<商船队护航=GCON_Convoy_Escort>; $LINK<防空防御=GCON_AAA>
 ^
-^Click $LINK<here=GCON_Sea_Lowlands> to learn more about sea units for the Dutch position in AoI. 
+^点击 $LINK<此处=GCON_Sea_Lowlands> 了解帝国时代(AoI)中荷兰海上部队的情况。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:} ４ （更多...）
 
 #DESC_PRTO_Panter
-^Two (2) total ships of this class were built by the Dutch Navy in 1913. 
+^荷兰海军于１９１３年共建造了两（２）艘该级舰艇。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Displacement: 510 tons normal
-^Length: 70.5 m
-^Beam: 6.6m
-^Draught: 2.8 m
-^Installed power: 8,500 hp
-^Propulsion: 2 shaft steam turbines, 4 Yarrow type boilers
-^Speed: 30  knots
-^Range: 2360 nm at 8 knots, 670 nm at 20 knots
-^Complement: 83
-^Armament: 4 x 75 mm guns, 4 x machineguns and 2 x 457 mm torpedo tubes
+^排水量:５１０吨 正常
+^全长:７０.５米
+^船宽:６.６米
+^吃水:２.８米
+^装机功率:８,５００马力
+^推进:２轴蒸汽轮机,４台雅罗型锅炉
+^速度:３０节
+^航程:２,３６０海里 @８节;６７０海里 @２０节
+^编制:８３
+^武器:４门７５毫米炮,４挺机枪及２具４５７毫米鱼雷发射管
 
 
 #PRTO_KV
-^The KV-class submarine is the Lowland Countries' only ocean-going submarine design, and it cannot be upgraded.
+^KV 级潜艇是低地国家唯一一款远洋潜艇设计,无法升级。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+^{加成:} $LINK<隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>
 ^
-^Click $LINK<here=GCON_Sea_Lowlands> to learn more about sea units for the Dutch position in AoI. 
+^点击 $LINK<此处=GCON_Sea_Lowlands> 了解帝国时代(AoI)中荷兰海上部队的情况。
 ^
-^{Total Hit Points @ Regular:} 2
+^{常规总生命值:} ２
 
 #DESC_PRTO_KV
-^{General Characteristics}:
+{总体特性}:
 ^
-^Laid down: 4 Apr 1916
-^Launched: 20 Nov 1919
-^Commissioned: 15 Sep 1920
-^Decommissioned: Aug 1937
-^Design: William Denny & Brothers, Dumbarton, U.K.; Hay-Denny type, saddle tank design
-^Shipyard: Maatschappij Fijenoord, Rotterdam, the Netherlands
-^Length: 57.31 m 
-^Displacement: Stnd/Surf/Subm -- 507 tons/ 569 tons/ 649 tons
-^Engines: Two 6-cylinder Sulzer diesel engines, 2-stroke, 2 x 600 apk
-^Main motor: 2 motors/generators, 2 x 200 apk
-^Batteries: 120 cells, 4,350 Ah during 3 hours
-^Propellers: 2
-^Speed: surf/subm -- 13.5 kts / 8 kts
-^Range: surf/subm 	3500 nm at 11 kts / 25 nm at 8 kts
-^Diving depth: 40 m
-^Complement:31
-^Torpedo tubes: 2 x 17.7" bow, 2 x 17.7" stern, 2 x 17.7" (1x2) external-traversing in front of conning tower
-^Armament: 12 torpedoes type III 45
-^Guns: 1 x 7.5 cm, 1 x 12.7 mm mg (possibly Browning, but the Navy did not buy these until the late 1920's)
+^开工:１９１６年４月４日
+^下水:１９１９年１１月２０日
+^服役:１９２０年９月１５日
+^退役:１９３７年８月
+^设计:威廉·丹尼兄弟公司,英国邓巴顿;Hay-Denny 型,鞍式水舱设计
+^建造厂:Fijenoord 机器制造公司,荷兰鹿特丹
+^全长:５７.３１米
+^排水量:标准/水面/水下 -- ５０７吨/５６９吨/６４９吨
+^发动机:２台６缸苏尔寿柴油机,２冲程,２×６００轴马力
+^主电机:２台电动机/发电机,２×２００轴马力
+^电池:１２０节电池,３小时内可输出４,３５０安时
+^螺旋桨:２
+^速度:水面/水下 -- １３.５节 / ８节
+^航程:水面/水下	３,５００海里 @１１节 / ２５海里 @８节
+^潜深:４０米
+^编制:３１
+^鱼雷发射管:２具１７.７英寸 艏部,２具１７.７英寸 艉部,２具１７.７英寸（１×２）外部旋转式位于指挥塔前
+^武器:１２枚 Ⅲ 型 ４５ 鱼雷
+^火炮:１门７.５厘米炮,１挺１２.７毫米机枪（可能是勃朗宁,但海军直到１９２０年代末才购入）
 
 
 
-; _____________________________________________ OTTOMAN EMPIRE NAVAL UNITS _____________________________________
+; _____________________________________________ 奥斯曼帝国海军部队 _____________________________________
 
 
 
 #PRTO_Cruiser_Ottoman
-^This is a [pre-1895] model protected cruiser for the Ottomans. It is preplaced and it $LINK<upgrades=GCON_Upgrade> to the $LINK<generic Protected Cruiser=PRTO_Protected_Cruiser>.
+^这是一艘[１８９５年前]型号的奥斯曼帝国防护巡洋舰。它为预部署单位,$LINK<升级=GCON_Upgrade>为$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励:}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Sea_Ottoman> to learn more about Turkish sea units in AoI. 
+^点击$LINK<此处=GCON_Sea_Ottoman>了解帝国时代(AoI)中土耳其海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 2
+{普通生命值:２}
 
 
 #PRTO_TB_Ottoman
-^This is a [pre-1895] model Turkish torpedo boat. It's pre-placed and they $LINK<upgrade=GCON_Upgrade> to the $LINK<generic Torpedo Boat=PRTO_TB>.
+^这是一艘[１８９５年前]型号的土耳其鱼雷艇。它为预部署单位,$LINK<升级=GCON_Upgrade>为$LINK<通用鱼雷艇=PRTO_TB>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>
+{奖励:}$LINK<控制区=GCON_ZOC>
 ^
-^Click $LINK<here=GCON_Sea_Ottoman> to learn more about Turkish sea units in AoI. 
+^点击$LINK<此处=GCON_Sea_Ottoman>了解帝国时代(AoI)中土耳其海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 2
+{普通生命值:２}
 
 
 
 #PRTO_Osmaniye
-^the Osmaniye-class is an Ottoman Empire pre-dreadnought battleship. It is pre-placed and cannot be built or upgraded.
+^奥斯曼尼耶级是奥斯曼帝国的一艘前无畏战列舰。它为预部署单位,无法建造或升级。
 ^
-^{Bonuses:} None 
+{奖励:}无 
 ^
-^Click $LINK<here=GCON_Sea_Ottoman> to learn more about Turkish sea units in AoI. 
+^点击$LINK<此处=GCON_Sea_Ottoman>了解帝国时代(AoI)中土耳其海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{普通生命值:３(More...)}
 
 #DESC_PRTO_Osmaniye
-^{General Characteristics}:
+{总体特征}:
 ^
-^Complete: 1865
-^Displacement: 6400 tons
-^Armor: Belt 4.5 inches. 
-^Propulsion: 1 shaft 3735 IHP. 12 knots
-^Length: 293 feet 
-^Beam: 55 feet 6 inches
-^Crew: 340
-^Armament (after reconstruction in 1892):
-^Guns: 2 x 8.3", 8 x 5.9", 6 x 4.1"m 2 x 14 inch torpedo tubes. 
+^完工:１８６５年
+^排水量:６４００吨
+^装甲:舷侧４.５英寸。
+^动力:１轴３７３５指示马力。１２节
+^长度:２９３英尺 
+^宽度:５５英尺６英寸
+^乘员:３４０
+^武器（１８９２年改装后）:
+^火炮:２门８.３英寸、８门５.９英寸、６门４.１英寸、２门１４英寸鱼雷发射管。
 
 
 
 
 
 #PRTO_Messudieh
-^The Messudieh-class is an Ottoman Empire pre-dreadnought battleship that was constructed in England. It is pre-placed and cannot be built or upgraded.
+^梅苏迪耶级是奥斯曼帝国在英国建造的一艘前无畏战列舰。它为预部署单位,无法建造或升级。
 ^
-^{Bonuses:} None 
+{奖励:}无 
 ^
-^Click $LINK<here=GCON_Sea_Ottoman> to learn more about Turkish sea units in AoI. 
+^点击$LINK<此处=GCON_Sea_Ottoman>了解帝国时代(AoI)中土耳其海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{普通生命值:３(More...)}
 
 #DESC_PRTO_Messudieh
-^{General Characteristics}:
+{总体特征}:
 ^
-^Laid down: 1874
-^Displacement: 10,000 tons
-^Length: 331ft (100.9m) 
-^Beam: 59ft (18m) 
-^Draft: 27ft (8.2m)
-^Machinery: Reciprocating engines, 18 boilers, 2 shafts, 11,000 hp
-^Speed: 16 knots
-^Complement: 600
-^Armament: 2 9.2in (232mm)/40, 12 6in (152mm)/45, 14 12 pounder, 10 6 pounder
-^Armor: 12 inch (30.5cm) belt, 12 inch (30,5cm) turrets, 1.5in (37mm) deck
+^铺设龙骨:１８７４年
+^排水量:１００００吨
+^长度:３３１英尺(１００.９米) 
+^宽度:５９英尺(１８米) 
+^吃水:２７英尺(８.２米)
+^动力:往复式蒸汽机,１８台锅炉,２轴,１１０００马力
+^航速:１６节
+^乘员:６００
+^武器:２门９.２英寸(２３２毫米)/４０倍径,１２门６英寸(１５２毫米)/４５倍径,１４门１２磅,１０门６磅
+^装甲:１２英寸(３０.５厘米)舷带,１２英寸(３０.５厘米)炮塔,１.５英寸(３７毫米)甲板
 
 
 #PRTO_Reshadiye_Immobile
-^This is a pre-placed and immobile $LINK<"King"=GCON_King> unit for the Ottoman Empire, and it $LINK<upgrades=GCON_Upgrade> to the
-$LINK<Reshadiye=PRTO_Reshadiye>-class dreadnaught.
+^这是奥斯曼帝国的一艘预部署且不可移动的$LINK<国王=GCON_King>单位,它$LINK<升级=GCON_Upgrade>为
+$LINK<雷沙迪耶=PRTO_Reshadiye>级无畏战列舰。
 ^
-^{Bonuses:} None 
+{奖励:}无 
 ^
-^Click $LINK<here=GCON_Sea_Ottoman> to learn more about Turkish sea units in AoI. 
+^点击$LINK<此处=GCON_Sea_Ottoman>了解帝国时代(AoI)中土耳其海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 1
+{普通生命值:１}
 
 
 #PRTO_Reshadiye
-^The Reshadiye is an Ottoman Empire dreadnought battleship design, and it does not upgrade.
+^雷沙迪耶号是奥斯曼帝国的一艘无畏战列舰设计,且无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励:}$LINK<海军火力支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Sea_Ottoman> to learn more about Turkish sea units in AoI. 
+^点击$LINK<此处=GCON_Sea_Ottoman>了解帝国时代(AoI)中土耳其海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 9 (More...)
+{普通生命值:９(More...)}
 
 #DESC_PRTO_Reshadiye
-^This ship was under construction in England when WW1 started. The British confiscated the ship for their own fleet and it served under the name of HMS Erin.
+^该舰在一战爆发时正在英国建造。英国海军将其没收编入己方舰队,以英国皇家海军爱尔兰号之名服役。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Laid down: 1911
-^Displacement: 27,500 tons
-^Length: 559ft 6in (170.5m)
-^Beam: 91ft (28m) 
-^Draft: 28ft (8.5m)
-^Machinery: Steam turbines, 15 boilers, 4 shafts, 26,500 hp
-^Speed: 21 knots
-^Complement: 1070
-^Armament: 10 13.5in (345mm), 16 6in (152mm), 6 6 pounder, 4 21in (53cm) torpedo tubes
-^Armor: 12 inch (30.5cm) belt, 10 inch (20.3cm) turrets, 6in (152mm) upper belt.
+^铺设龙骨:１９１１年
+^排水量:２７５００吨
+^长度:５５９英尺６英寸(１７０.５米)
+^宽度:９１英尺(２８米) 
+^吃水:２８英尺(８.５米)
+^动力:蒸汽轮机,１５台锅炉,４轴,２６５００马力
+^航速:２１节
+^乘员:１０７０
+^武器:１０门１３.５英寸(３４５毫米),１６门６英寸(１５２毫米),６门６磅,４门２１英寸(５３厘米)鱼雷发射管
+^装甲:１２英寸(３０.５厘米)舷带,１０英寸(２０.３厘米)炮塔,６英寸(１５２毫米)上层舷带。
 
 
 
 #PRTO_Yavuz
-^The Yavuz Selim-class is the only Turkish battlecruiser, and it cannot be upgraded.
+^亚武兹·塞利姆级是土耳其唯一的一艘战列巡洋舰,且无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{奖励:}$LINK<海军火力支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Sea_Ottoman> to learn more about Turkish sea units in AoI. 
+^点击$LINK<此处=GCON_Sea_Ottoman>了解帝国时代(AoI)中土耳其海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 7 (More...)
+{普通生命值:７(More...)}
 
 #DESC_PRTO_Yavuz
-^Originally laid down as the German SMS Goeben, it was the second Moltke-class battlecruiser of the Kaiserliche Marine (German Navy), launched in 1911, and named after the Franco-Prussian War general August von Goeben. Her sister ship was the [Moltke]. Following the outbreak of World War I in August 1914, Goeben was transferred to the Ottoman Empire, renamed TCG Yavuz Sultan Selim, or frequently Yavuz for short, (after Sultan Selim I), and made the flagship of the Ottoman Navy. In 1936 she was officially renamed TCG Yavuz and remained the flagship of the Turkish Navy until 1950. The ship, the last of the Imperial German Navy, was scrapped in 1973, after the German government declined an invitation to buy it back and maintain it as a memorial.
+^最初作为德国海军SMS戈本号铺设龙骨,它是德意志帝国海军（德国海军）的第二艘毛奇级战列巡洋舰,１９１１年下水,以普法战争将领奥古斯特·冯·戈本将军命名。其姊妹舰为[Moltke]。１９１４年８月一战爆发后,戈本号被转让给奥斯曼帝国,更名为TCG亚武兹·苏丹·塞利姆号（常简称为亚武兹,以塞利姆一世苏丹命名）,并成为奥斯曼海军的旗舰。１９３６年该舰正式更名为TCG亚武兹号,直至１９５０年一直是土耳其海军的旗舰。该舰——作为德意志帝国海军的最后一艘军舰——于１９７３年拆毁,此前德国政府婉拒了回购并将其作为纪念舰保留的邀请。
 ^
-^Goeben/Yavuz is considered the longest-serving Dreadnought-type warship, spending nearly 50 years in active service until her decommissioning in 1960 (by comparison USS New Jersey, the longest-serving Iowa-class battleship, spent 21 years in active service between 1943 and 1991).
+^戈本号／亚武兹号被认为是在役时间最长的无畏型战舰,服役近５０年直至１９６０年退役（相比之下,美国海军新泽西号——在役时间最长的衣阿华级战列舰——于１９４３年至１９９１年间服役２１年）。
 ^
-^{General Characteristics}:
-^Builders Blohm & Voss, Hamburg, Germany
-^Laid down: 7 December 1908 
-^Launched: 4 July 1910 
-^Commissioned: 13 September 1911
-^Complement: 1,053
-^Displacement: 22,800 tons std; 25,200 tons max
-^Length: 611feet, 9 inches (186.5m) 
-^Beam: 96 feet, 8 inches (29.5m) 
-^Draft: 29 feet, 5 inches (9m)
-^Armament: Main guns: 10 x 11-inch (28cm)/50 (2 x 5) 
-^Secondary guns: 12 x 5.9-inch (15cm)/45 (12 x 1) 
-^Torpedo tubes: 4 x 19.7-inch (50cm) 
-^Other Weapons 12 x 3.46-inch (88mm)/45
-^Armor: Turrets: 9.8 inches (25cm); Belt: 10.6 inches (27cm); Deck: 2 inches (5cm); C.T.: 13.7 inches (35cm)
-^Engines 24 x Marine boilers; 4 x Parsons steam turbines; Power output 52,000shp; Shafts: 4
-^Speed: 25kts (46.3 km/h); Range: 4,120NM at 14kts (7,600km at 26km/h)
+{总体特征}:
+^建造方:布洛姆与福斯,德国汉堡
+^铺设龙骨:１９０８年１２月７日 
+^下水:１９１０年７月４日 
+^服役:１９１１年９月１３日
+^乘员:１０５３
+^排水量:２２８００吨标准;２５２００吨满载
+^长度:６１１英尺９英寸(１８６.５米) 
+^宽度:９６英尺８英寸(２９.５米) 
+^吃水:２９英尺５英寸(９米)
+^武器:主炮:１０门１１英寸(２８厘米)/５０倍径(２×５) 
+^副炮:１２门５.９英寸(１５厘米)/４５倍径(１２×１) 
+^鱼雷发射管:４门１９.７英寸(５０厘米) 
+^其他武器:１２门３.４６英寸(８８毫米)/４５倍径
+^装甲:炮塔:９.８英寸(２５厘米);舷带:１０.６英寸(２７厘米);甲板:２英寸(５厘米);指挥塔:１３.７英寸(３５厘米)
+^动力:２４台船用锅炉;４台帕森斯蒸汽轮机;功率输出５２０００轴马力;轴数:４
+^航速:２５节(４６.３公里／小时);航程:４１２０海里／１４节(７６００公里／２６公里／小时)
 
 
 
 
-;   ______________________________________ PORTUGUESE NAVAL UNITS _____________________________________________
+;   ______________________________________ 葡萄牙海军单位 _____________________________________________
 
 
 #PRTO_Gunboat_Portugal
-^The Coastal Defence gunboat is available to non-colonial civilizations. It's pre-placed and they $LINK<upgrade=GCON_Upgrade> to the $LINK<Coastal Defense Gunship=PRTO_Huascar>.
+^海岸防御炮艇可供非殖民国家使用。它为预部署单位,$LINK<升级=GCON_Upgrade>为$LINK<海岸防御炮舰=PRTO_Huascar>。
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{注意!}该单位将在海洋地块中$LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_Sea_Portugal> to learn more about Portuguese sea units in AoI.
+^点击$LINK<此处=GCON_Sea_Portugal>了解帝国时代(AoI)中葡萄牙海上单位的更多信息。
 ^ 
-^{Bonuses:} None  
+{奖励:}无  
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{普通生命值:２(More...)}
 
 #DESC_PRTO_Gunboat_Portugal
-^In the later 19th century and early 20th century, "gunboat" was the common name for smaller armed vessels, often
-called "patrol gunboats". In the US Navy, these boats had the hull classification symbol "PG"; they usually displaced
-under 2,000 tons, were about 200 ft long, and had a draft of 10-15 feet (sometimes much less), and mounted several guns
-of caliber up to 5-6 inches. An important characteristic of these was the ability to operate in rivers, enabling them
-to reach inland targets in a way not otherwise possible before the development of aircraft. In this period, gunboats
-were used by the naval powers for police actions in colonies or weaker countries, for example in China. It is this
-category of gunboat that inspired the term "gunboat diplomacy". With the addition of torpedoes they became torpedo
-gunboats.
+^１９世纪末和２０世纪初,炮艇是较小武装舰艇的通称,常被称为巡逻炮艇。在美国海军中,
+这些舰艇的船体分类符号为PG;其排水量通常在２０００吨以下,长约２００英尺,吃水
+１０至１５英尺（有时更浅）,配备数门口径达５至６英寸的火炮。这些舰艇的一个重要
+特点是能够在河流中作业,使它们能够以飞机出现之前不可能的方式到达内陆目标。
+在此期间,炮艇被海上列强用于殖民地或较弱国家的警察行动,例如在中国。
+正是这类炮艇催生了炮艇外交一词。随着鱼雷的加入,它们演变为鱼雷炮艇。
+随着鱼雷的加入,它们演变为鱼雷炮艇。
+
 
 
 #PRTO_TB_Portugal
-^This is a [pre-1895] model Portuguese torpedo boat. It's pre-placed and they $LINK<upgrade=GCON_Upgrade> to the $LINK<generic Destroyer=PRTO_Early_Destroyer>.
+^这是一艘[１８９５年前]型号的葡萄牙鱼雷艇。它为预部署单位,$LINK<升级=GCON_Upgrade>为$LINK<通用驱逐舰=PRTO_Early_Destroyer>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>
+{奖励:}$LINK<控制区=GCON_ZOC>
 ^
-^Click $LINK<here=GCON_Sea_Ottoman> to learn more about the Turkish seas units in AoI. 
+^点击$LINK<此处=GCON_Sea_Ottoman>了解帝国时代(AoI)中土耳其海上单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 2
+{普通生命值:２}
 
 
-;   ______________________________________ RUSSIAN NAVAL UNITS _____________________________________________
+;   ______________________________________ 俄罗斯海军单位 _____________________________________________
 
 
 #PRTO_Gunboat_Russia
-^The Coastal Defence gunboat is available to non-colonial civilizations and cannot be upgraded. 
+^海岸防御炮艇可供非殖民国家使用,且无法升级。 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{注意!}该单位将在海洋地块中$LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_BB_Russian> to learn more about the generational evolution of the Imperial Russian Navy battleships in AoI.
+^点击$LINK<此处=GCON_BB_Russian>了解帝国时代(AoI)中帝国俄罗斯海军战列舰代际演变的更多信息。
 ^ 
-^{Bonuses:} None  
+{奖励:}无  
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{普通生命值:２(More...)}
 
 #DESC_PRTO_Gunboat_Russia
-^In the later 19th century and early 20th century, "gunboat" was the common name for smaller armed vessels, often
-called "patrol gunboats". In the US Navy, these boats had the hull classification symbol "PG"; they usually displaced
-under 2,000 tons, were about 200 ft long, and had a draft of 10-15 feet (sometimes much less), and mounted several guns
-of caliber up to 5-6 inches. An important characteristic of these was the ability to operate in rivers, enabling them
-to reach inland targets in a way not otherwise possible before the development of aircraft. In this period, gunboats
-were used by the naval powers for police actions in colonies or weaker countries, for example in China. It is this
-category of gunboat that inspired the term "gunboat diplomacy". With the addition of torpedoes they became torpedo
-gunboats.
+^１９世纪末和２０世纪初,炮艇是较小武装舰艇的通称,常被称为巡逻炮艇。在美国海军中,
+这些舰艇的船体分类符号为PG;其排水量通常在２０００吨以下,长约２００英尺,吃水
+１０至１５英尺（有时更浅）,配备数门口径达５至６英寸的火炮。这些舰艇的一个重要
+特点是能够在河流中作业,使它们能够以飞机出现之前不可能的方式到达内陆目标。
+在此期间,炮艇被海上列强用于殖民地或较弱国家的警察行动,例如在中国。
+正是这类炮艇催生了炮艇外交一词。随着鱼雷的加入,它们演变为鱼雷炮艇。
+随着鱼雷的加入,它们演变为鱼雷炮艇。
+
 
 
 
 #PRTO_Petropavlosk
-^The Petropavlosk-class is Russia's first generation battleship, and it $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Perseviet-class pre-dreadnaught battleship=PRTO_Perseviet> is available.
+^彼得巴甫洛夫斯克级是俄罗斯的第一代战列舰,当$LINK<佩列斯韦特级前无畏战列舰=PRTO_Perseviet>可用后,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{奖励:}无 
 ^
-^Click $LINK<here=GCON_BB_Russian> to learn more about the generational evolution of the Imperial Russian Navy battleships in AoI.
+^点击$LINK<此处=GCON_BB_Russian>了解帝国时代(AoI)中帝国俄罗斯海军战列舰代际演变的更多信息。
 ^ 
-^{Total Hit Points @ Regular:} 3 (More...)
+{普通生命值:３(More...)}
 
 #DESC_PRTO_Petropavlosk
-^{General Characteristics}:
+{总体特征}:
 ^
-^Laid down: 1893
-^Displacement: 11,536 tons
-^Machinery: 14 cylindrical; 2 shaft triple expansion engines; 10,600 ihp
-^Speed: 16.8 knots
-^Length: 369ft (112.5m) 
-^Beam: 69ft 11in (21.3m) 
-^Draught: 28ft 3in (8.6m)
-^Complement: 662
-^Armament: 4 x 12in (30cm); 12 x 6in (15cm); 10 x 1.9in (47mm); 28 X 1.5in (37mm); 6 torpedo tubes
+^铺设龙骨:１８９３年
+^排水量:１１５３６吨
+^动力:１４台圆筒锅炉;２轴三胀式蒸汽机;１０６００指示马力
+^航速:１６.８节
+^长度:３６９英尺(１１２.５米) 
+^宽度:６９英尺１１英寸(２１.３米) 
+^吃水:２８英尺３英寸(８.６米)
+^乘员:６６２
+^武器:４门１２英寸(３０厘米);１２门６英寸(１５厘米);１０门１.９英寸(４７毫米);２８门１.５英寸(３７毫米);６具鱼雷发射管
 
 
 #PRTO_Perseviet
-^The Perseviet-class is Russia's second generation pre-dreadnought battleship, and it $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Borodino-class pre-dreadnaught battleship=PRTO_Borodino> is available.
+^佩列斯韦特级是俄罗斯的第二代前无畏战列舰,当$LINK<博罗季诺级前无畏战列舰=PRTO_Borodino>可用后,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{奖励:}无 
 ^
-^Click $LINK<here=GCON_BB_Russian> to learn more about the generational evolution of the Imperial Russian Navy battleships in AoI.
+^点击$LINK<此处=GCON_BB_Russian>了解帝国时代(AoI)中帝国俄罗斯海军战列舰代际演变的更多信息。
 ^ 
-^{Total Hit Points @ Regular:} 4 (More...)
+{普通生命值:４(More...)}
 
 #DESC_PRTO_Perseviet
-^Perseviet and her sisters were designed for the growing Pacific fleet as cruiser-battleships, carrying lighter guns but possessing greater range and speed than was offered by the Petropavlovsk class. As with their armoured cruiser cousins, the Peresviets' announced specifications created great consternation in Britain, where new battleships were frantically designed to cope with them. Once again, however, Russian shipbuilding disappointed. The class fell short of expectation in speed, protection, and firepower. Their 45-calibre 10-inch guns were a new model that showed great promise due to their light weight and rapid fire; in service, however, they proved too light to take the stress of a full powder charge, and the charge had to be reduced.
+^佩列斯韦特号及其姊妹舰是为日益壮大的太平洋舰队设计的巡洋战列舰,搭载较轻的火炮,但拥有比彼得巴甫洛夫斯克级更大的航程和速度。与其装甲巡洋舰表亲一样,佩列斯韦特级公布的技术规格在英国引起极大恐慌,英国方面狂热地设计新式战列舰来应对。然而,俄罗斯造船业再次令人失望。该级舰在速度、防护和火力方面均未达到预期。其４５倍径１０英寸火炮是一种新式型号,由于重量轻、射速快而展现出巨大潜力;然而在服役中,它们被证明过于轻薄而无法承受全装药的应力,装药量不得不减少。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Laid down: 1895 11 09 
-^Launched in: 1898 05 
-^Completed in: 1901 01 01
-^Displacement: 12,674,00 tons
-^Machinery: Bellville watertube boilers (coal), 3 screws, 14500hp
-^Speed: 18 knots
-^Length: 133.33m (437ft 5in) overall 
-^Beam: 21.8m (71ft 6in)
-^Complement: 773
-^Armament: Main gun: 4x 254 mm (10in)/L=45 (3), Secondary gun: 11 x 152.4 mm (6in)/L=45, 20 QF gun 75 mm(3in)/L=50, 20
-QF gun 47 /L=43 8 x QF gun 37 /L=23, 5 x torpedo tubes
+^铺设龙骨:１８９５年１１月９日 
+^下水:１８９８年５月 
+^完工:１９０１年１月１日
+^排水量:１２６７４.００吨
+^动力:贝尔维尔水管锅炉（燃煤）,３桨,１４５００马力
+^航速:１８节
+^长度:１３３.３３米(４３７英尺５英寸)全长 
+^宽度:２１.８米(７１英尺６英寸)
+^乘员:７７３
+^武器:主炮:４门２５４毫米(１０英寸)/４５倍径(３),副炮:１１门１５２.４毫米(６英寸)/４５倍径,２０门７５毫米(３英寸)/５０倍径速射炮,２０
+门４７毫米/４３倍径速射炮,８门３７毫米/２３倍径速射炮,５具鱼雷发射管
 ^
-^Perseviet Class Ships: Perseviet, Oslibia, Pobieda
+^佩列斯韦特级舰艇:佩列斯韦特号、奥斯利亚比亚号、波别达号
 
 
 #PRTO_Borodino
