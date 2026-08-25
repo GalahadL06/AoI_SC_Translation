@@ -10579,1389 +10579,1359 @@ $LINK<安菲特律特级=PRTO_Amphitrite>潜艇。
 
 
 #PRTO_Ersatz_Yorck
-^The Ersatz York-class is German's final battlecruiser class, and it cannot be upgraded.
+^埃萨茨·约克级是德国最后一级战列巡洋舰,无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成：}$LINK<海军炮火支援=GCON_NGFS>; $LINK<护航=GCON_Convoy_Escort>; $LINK<防空=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 12 (More...)
+{常规生命值：}１２（更多...）
 
 #DESC_PRTO_Ersatz_Yorck
-^The Ersatz York-class was a group of three battlecruisers ordered for the Imperial German Navy in １９１６. They were a slightly enlarged version of the Mackensen-class battlecruisers, armed with １５-inch guns. The boilers would have been trunked into a single massive funnel. The three ships were originally ordered as part of the Mackensen-class but the design was changed when details of the British Admiral class battlecruisers became known to German intelligence.
+^埃萨茨·约克级是１９１６年为德意志帝国海军订购的三艘战列巡洋舰,它们是马肯森级战列巡洋舰的略微放大版本,装备１５英寸主炮。锅炉将被并入一个巨大的烟囱中。这三艘舰最初是作为马肯森级的一部分订购,但当德国情报机构获悉英国阿德米勒尔级战列巡洋舰的细节后,设计发生了变更。
 ^
-^{General characteristics}:
+{总体特征}：
 ^
-^Displacement: ３３,０００ tons (standard), ３８,０００ tons (full load)
-^Length: ２２７m (７４７ft) 
-^Beam: ３０.４m, (９９.５ft) 
-^Draught: ８.７m (２８.５ft)
-^Propulsion: ４ shaft Parsons type geared steam turbines, ３２ boilers, ９０,０００ hp 
-^Speed: ２７.５ knots
-^Range: ８,０００ nm at １４ knots
-^Complement: １,２２７
-^Armament: ８ 脳 ３８cm (１５-inch) SKL/４５; １２ 脳 １５cm (５.９-inch);  ８ 脳 ８８mm;  ６ 脳 ６００mm torpedo tubes
-^Armour: Main belt: １００-３００mm (４-１２in); Turrets: １１０-３２０mm (４.３-１２.８in); １５０mm secondary battery
+^排水量：３３,０００吨（标准），３８,０００吨（满载）
+^全长：２２７米（７４７英尺） 
+^舰宽：３０.４米（９９.５英尺） 
+^吃水：８.７米（２８.５英尺）
+^动力：４轴帕森斯式齿轮蒸汽轮机，３２台锅炉，９０,０００马力 
+^航速：２７.５节
+^续航：８,０００海里/１４节
+^舰员：１,２２７人
+^武器：８门３８厘米（１５英寸）SKL/４５炮；１２门１５厘米（５.９英寸）炮；８门８８毫米炮；６具６００毫米鱼雷发射管
+^装甲：主装甲带：１００-３００毫米（４-１２英寸）；炮塔：１１０-３２０毫米（４.３-１２.８英寸）；副炮装甲：１５０毫米
 
 
 #PRTO_Cruiser_Germany
-^This is a first-generation protected cruiser design with moderate attack and defense capabilities. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Victoria Luise-class=PRTO_Victoria_Luise> cruiser.
+^这是第一代防护巡洋舰设计,具备中等的攻击和防御能力。可$LINK<升级=GCON_Upgrade>为$LINK<维多利亚·路易丝级=PRTO_Victoria_Luise>巡洋舰。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^{Total Hit Points @ Regular:} 2
+{常规生命值：}２
 
 
 #PRTO_Irene_II
-^This is Germany's first Protected Cruiser class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Prinz Heinrich-class=PRTO_Prinz_Heinrich> cruiser.
+^这是德国首级防护巡洋舰,可$LINK<升级=GCON_Upgrade>为$LINK<海因里希亲王级=PRTO_Prinz_Heinrich>巡洋舰。
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值：}４（更多...）
 
 #DESC_PRTO_Irene_II
-^{General Characteristics}:
+{总体特征}：
 ^
-^Built: AG Weser, Bremen, Germany
-^Built: 1886
-^Length: 308.4 feet (94m) 
-^Beam: 45.9 feet (14m) 
-^Draft: 22.6 feet (6.9m)
-^Displacement: 4,400 tons
-^Propulsion: 2 shaft Vertical Triple expansion engines, 8,000 ihp
-^Speed: 18 knots
-^Armor: 3.2 inch decks (80mm)
-^Armament: 4 x 6-inch (15cm) QF; 8 x 4.1-inch (10.5cm); 3 x 14-inch (35cm) torpedo tubes
-^Complement: 365
+^建造厂：AG威塞尔,不莱梅,德国
+^建造：１８８６年
+^全长：３０８.４英尺（９４米） 
+^舰宽：４５.９英尺（１４米） 
+^吃水：２２.６英尺（６.９米）
+^排水量：４,４００ tons
+^动力：２轴立式三胀蒸汽机，３,２００指示马力
+^航速：１８节
+^装甲：３.２英寸甲板（８０毫米）
+^武器：４门６英寸（１５厘米）QF炮；８门４.１英寸（１０.５厘米）炮；３具１４英寸（３５厘米）鱼雷发射管
+^舰员：３６５人
 
-^SMS Irene Class; SMS Irene, SMS Prinzess Wilhelm
+^伊雷娜级舰艇：SMS 伊雷娜号，SMS 普林塞斯·威廉号
 
 
 #PRTO_Victoria_Luise
-^The Victoria Luise-class is Germany's second generation Protected Cruiser class, and it $LINK<upgrades=GCON_Upgrade> to the
-$LINK<Scharnhorst-class Cruiser=PRTO_Scharnhorst>.
+^维多利亚·路易丝级是德国第二代防护巡洋舰,可$LINK<升级=GCON_Upgrade>为
+$LINK<沙恩霍斯特级巡洋舰=PRTO_Scharnhorst>。
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值：}２（更多...）
 
 #DESC_PRTO_Victoria_Luise
-^The class originally had three funnels, but after having their boilers replaced between 1905-1911, they were subsequently fitted with two. They were also originally fitted with a tower foremast, but these were replaced by pole masts as the ships were top heavy and also contributed, along with the large sides, to the ships sea keeping suffering in a heavy wind. This class also introduced the clipper bow and blocky looking sides that typified later German large cruisers. These ships were primarily built for overseas cruiser duties. 
+^本级舰最初拥有三座烟囱,但在１９０５-１９１１年间更换锅炉后,改为了两座。它们最初也装有塔式前桅,但由于舰只重心过高,且宽大舰体在强风中导致适航性下降,塔式前桅被杆式桅杆取代。本级还引入了飞剪型舰首和方正的舷侧造型,这是德国大型巡洋舰的典型特征。这些舰主要为海外巡航任务而建造。 
 ^
-^{General Characteristics}:
+{总体特征}：
 ^
-^Built: AG Weser, Bremen, Germany
-^Laid down: April 1896 
-^Completed: February 1899
-^Length: 363 feet 2 inches (110.7m) overall 
-^Beam: 57 feet 2 inches (17.4m) 
-^Draft: 22 feet 9 inches (6.9m)
-^Displacement: 5,660 tons, 6,491 tons full load
-^Propulsion: 3 shaft Triple expansion engines, 10,000 ihp, 19.5 knots (36 km/h)
-^Speed: 19.2 knots
-^Armor: 4-inches decks (10cm)
-^Armament: 2 x 8.2-inch (20.8cm)40cal (2 x 1); 8 x 5.9-inch (15cm) 40 cal (8 x 1); 10 x 3.45-inch (88mm) 30 cal (10 x
-1); 3 x 17.7-inch (45cm) torpedo tubes
-^Complement: 477
+^建造厂：AG威塞尔,不莱梅,德国
+^开工：１８９６年４月 
+^竣工：１８９９年２月
+^全长：３６３英尺２英寸（１１０.７米）总长 
+^舰宽：５７英尺２英寸（１７.４米） 
+^吃水：２２英尺９英寸（６.９米）
+^排水量：５,６６０吨，满载６,４９１吨
+^动力：３轴三胀蒸汽机，１０,０００指示马力，１９.５节（３６千米/小时）
+^航速：１９.２节
+^装甲：４英寸甲板（１０厘米）
+^武器：２门８.２英寸（２０.８厘米）４０倍径（２×１）；８门５.９英寸（１５厘米）４０倍径（８×１）；１０门３.４５英寸（８８毫米）３０倍径（１０×
+１）；３具１７.７英寸（４５厘米）鱼雷发射管
+^舰员：４７７人
 ^
-^SMS Victoria Luise Class Ships: SMS Victoria Luise, SMS Hertha, SMS Freya, SMS Vineta, SMS Hansa
+^维多利亚·路易丝级舰艇：SMS 维多利亚·路易丝号，SMS 海尔塔号，SMS 弗蕾亚号，SMS 维内塔号，SMS 汉萨号
 
 
 #PRTO_Prinz_Heinrich
-^The Prinz Heinrich-class is Germany's first generation armored cruiser class, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Scharnhorst-class
-Cruiser=PRTO_Scharnhorst>.
+^海因里希亲王级是德国第一代装甲巡洋舰,可$LINK<升级=GCON_Upgrade>为$LINK<沙恩霍斯特级
+巡洋舰=PRTO_Scharnhorst>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值：}３（更多...）
 
 #DESC_PRTO_Prinz_Heinrich
-^The Prinz Heinrich-class was a smaller and cheaper design with reduced armour and armament, but with a slightly higher speed than previous German cruisers. It was distinguishable from the F眉rst Bismarck by the single, rather than twin main gun turrets, and lighter forward superstructure as well as the concentration of the secondary guns amidships, a feature repeated in future German Armoured Cruiser designs. This was the first of a planned １４ armoured cruisers under the Second German Naval Law.
+^海因里希亲王级是一种更小更廉价的设计,装甲和武器有所减少,但速度略高于之前的德国巡洋舰。它与俾斯麦侯爵级的区别在于采用单装而非双联装主炮塔,前部上层建筑更轻,且副炮集中于舷侧中部,这一特征在未来的德国装甲巡洋舰设计中反复出现。这是根据第二部德国海军法计划建造的１４艘装甲巡洋舰中的第一艘。
 ^
-^{General Characteristics}:
+{总体特征}：
 ^
-^Built: Kiel Navy Dockyard
-^Laid down: December １８９８ 
-^Completed: March １９０２
-^Length: ４１５ feet, ４ inches (１２６.６m) overall 
-^Beam: ６４ feet, ４ inches (１９.６m) 
-^Draft: ２６ feet, ６ inches (８.１m)
-^Displacement: ８,８５７, ９,８０６ tons full load
-^Propulsion: ３ shaft triple expansion engines, １５,０００ ihp, ２０ knots (３７km/h)
-^Trials: １５,６９４ shp = １９.９ knots (３６.８ km/h)
-^Armour: ４ inches (１０cm) belt, ６ inches (１５cm) turret faces, ２ inches (５cm) decks
-^Armament: ２ x ９.４-inch (２４cm) .４０cal (２ x １), １０ x ５.９-inch (１５cm) ４０ cal (１０ x １); １０ x ３.４５-inch (８８mm) (１０ x １), ４
-x １７.７-inch (４５cm) torpedo tubes
-^Complement: ５６７
+^建造厂：基尔海军船厂
+^开工：１８９８年１２月 
+^竣工：１９０２年３月
+^全长：４１５英尺４英寸（１２６.６米）总长 
+^舰宽：６４英尺４英寸（１９.６米） 
+^吃水：２６英尺６英寸（８.１米）
+^排水量：８,８５７吨，满载９,８０６吨
+^动力：３轴三胀蒸汽机，１５,０００指示马力，２０节（３７km/h）
+^试验：１５,６９４轴马力＝１９.９节（３６.８千米/小时）
+^装甲：４英寸（１０厘米）装甲带，６英寸（１５厘米）炮塔正面，２英寸（５厘米）甲板
+^武器：２门９.４英寸（２４厘米）．４０倍径（２×１），１０门５.９英寸（１５厘米）４０倍径（１０×１）；１０门３.４５英寸（８８毫米）（１０×１），４
+具１７.７英寸（４５厘米）鱼雷发射管
+^舰员：５６７人
 
 
 #PRTO_Roon
-^The Roon-class is Germany's second generation armored cruiser class, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Scharnhorst-class
-Cruiser=PRTO_Scharnhorst>.
+^罗恩级是德国第二代装甲巡洋舰,可$LINK<升级=GCON_Upgrade>为$LINK<沙恩霍斯特级
+巡洋舰=PRTO_Scharnhorst>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值：}３（更多...）
 
 #DESC_PRTO_Roon
-^The design of Roon can be traced back to the first German armored cruiser, F眉rst Bismarck, built between １８９６-１９００, and the preceding Victoria Louise class of protected cruisers that came before it. The German armored cruisers shared many of the same layout characteristics as the contemporary German pre-dreadnought battleships. The armored cruisers were designed for overseas service, specifically to serve as station ships in the German colonies in Africa, Asia, and the Pacific. Roon and her sister Yorck were improved versions of the preceding Prinz Adalbert class. Roon and Yorck were slightly larger and faster than the Prinz Adalbert class. The ships also had a slightly different armor layout; the Roon class ships had thinner armor on the turret faces, and slightly thinner armored decks. Roon was laid down as Ersatz Kaiser, as a replacement for the old armored frigate Kaiser, which had been renamed Uranus and used as a harbor ship. Roon and her sistership Yorck were the official design for １９０１.
+^罗恩级的设计可追溯至１８９６-１９００年间建造的德国首艘装甲巡洋舰俾斯麦侯爵号,以及其前级维多利亚·路易丝级防护巡洋舰。德国装甲巡洋舰与同时代的德国前无畏级战列舰具有许多相同的布局特征。这些装甲巡洋舰专为海外服役而设计,特别是作为德国在非洲、亚洲和太平洋殖民地的驻泊舰。罗恩号与其姊妹舰约克号是改进自前级阿达尔贝特亲王级的版本。罗恩号和约克号比阿达尔贝特亲王级略大、略快。这些舰的装甲布局也略有不同:罗恩级舰的炮塔正面装甲更薄,装甲甲板也略薄。罗恩号原名代替凯撒号,作为老式装甲护卫舰凯撒号的替代舰而建造,该舰已更名为乌拉努斯号并被用作港口船。罗恩号和其姊妹舰约克号为１９０１年的官方设计。
 ^
-^{General Characteristics}:
+{总体特征}：
 ^
-^Displacement: ９,５３３ t normal; １０,２６６ t full load 
-^Length: ４１９ ft (１２８ m) 
-^Beam: ６６.３３ ft (２０.２２ m) 
-^Draught: ２５.５ ft (７.８ m) 
-^Propulsion: １９,０００ hp, three shafts １９,０００ horsepower (１４,０００,０００ W) 
-^Speed: ２１ knots (３９ km/h) 
-^Armament: Four ８.２ in (２１ cm) (２ 脳 ２), ten ５.９ in (１５ cm) (１０ 脳 １), fourteen ３.４５ in (８.８ cm) (１４ 脳 １), four １７.７ in (４５ cm) torpedo tubes 
-^Armour: ６ in (１５ cm) in belt, ７ in (１８ cm) in turret faces, １.５ in (３.８ cm) - ２.５ in (６.４ cm) in deck
+^排水量：９,５３３吨正常；１０,２６６吨满载 
+^全长：４１９英尺（１２８米） 
+^舰宽：６６.３３英尺（２０.２２米） 
+^吃水：２５.５英尺（７.８米） 
+^动力：１９,０００马力，三轴１９,０００马力（１４,０００,０００瓦） 
+^航速：２１节（３９千米/小时） 
+^武器：四门８.２英寸（２１厘米）（２×２），十门５.９英寸（１５厘米）（１０×１），十四门３.４５英寸（８.８厘米）（１４×１），四具１７.７英寸（４５厘米）鱼雷发射管 
+^装甲：６英寸（１５厘米）装甲带，７英寸（十八厘米）炮塔正面，１.５英寸（３.８厘米）-２.５英寸（６.４厘米）甲板
 
 
 
 #PRTO_Scharnhorst
-^The Scharnhorst-class is Germany's third and final generation cruiser unit, and it cannot be upgraded.
+^沙恩霍斯特级是德国第三代也是最后一代巡洋舰单位,无法升级。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值：}４（更多...）
 
 #DESC_PRTO_Scharnhorst
-^The Scharnhost-class was the last of the 'conventional' German armoured cruisers. Increased in size from the Roon-class, the extra space was mainly used to increase the main armament, although the placement of the extra 8.2-inch (21cm) guns in single wing turrets above the casemates for the secondary guns limited their firing arcs. 
+^沙恩霍斯特级是德国最后的传统装甲巡洋舰。相比罗恩级尺寸增大,新增空间主要用于增加主炮,但额外增加的８.２英寸（２１厘米）主炮安装在副炮舱室上方的单装翼炮塔中,限制了其射击射界。 
 ^
-^{General Characteristics}:
+{总体特征}：
 ^
-^Built: Blohm and Voss, Hamburg
-^Laid down: January 1905 
-^Completed: October 1907
-^Length: 474 feet, 9 inches (144.7m) overall 
-^Beam: 71 feet (21.6m) 
-^Draft: 27 feet, 6 inches (8.4m)
-^Displacement: 11,616 tons; 12,985 tons full load
-^Propulsion: 3 shaft triple expansion engines, 26,000 ihp, 22.5 knots
-^Trials: 28,783 ihp = 23.5 knots (43.5 km/h)
-^Armour: 6-3 inch belt, 7 inch (18cm) barbettes, 7 inch turret faces, 1.5-2.5 inch (3.8-6.4cm) decks
-^Armament: 8 x 8.2-inch (21cm) 40cal (2 x 2, 4 x 1); 6 x 5.9-inch (15cm) 40 cal (6 x 1); 18 x 3.45-inch (88mm) 35 cal
-(18 x 1); 4 x 17.7-inch (45cm) torpedo tubes
-^Complement: 764
+^建造厂：布洛姆与福斯,汉堡
+^开工：１９０５年１月 
+^竣工：１９０７年１０月
+^全长：４７４英尺９英寸（１４.７米）总长 
+^舰宽：７１英尺（２１.６米） 
+^吃水：２７英尺６英寸（８.４米）
+^排水量：１１,６１６吨；满载１２,９８５吨
+^动力：３轴三胀蒸汽机，２６,０００指示马力，２２.５节
+^试验：２８,７８３指示马力＝２３.５节（４３.５千米/小时）
+^装甲：６-３英寸装甲带，７英寸（１８厘米）炮座，７英寸炮塔正面，１.５-２.５英寸（３.８-６.４厘米）甲板
+^武器：８门８.２英寸（２１厘米）４０倍径（２×２，４×１）；６门５.９英寸（１５厘米）４０倍径（６×１）；１８门３.４５英寸（８８毫米）３５倍径
+（１８×１）；４具１７.７英寸（４５厘米）鱼雷发射管
+^舰员：７６４人
 ^
-^Scharnhorst Class Ships: SMS Scharnhorst, SMS Gneisenau
+^沙恩霍斯特级舰艇：SMS 沙恩霍斯特号，SMS 格奈森瑙号
 
 
 #PRTO_Emden
-^The Dresden-class is Germany's first generation light cruiser in AoI. The class consisted of the ships Dresden and the famous Emden. The ships had a displacement of ４,２６８ tons, an armament of １０ 脳 １０.５ cm (４.１ in) SK L/４０ guns; ２ 脳 ５０ cm (１９.７ in) torpedo tubes, and a speed of ２３.５ knots (４３,５ km/h).
+^德累斯顿级是帝国时代(AoI)中德国的第一代轻型巡洋舰。本级包括德累斯顿号和著名的埃姆登号。该级舰排水量４,２６８吨,装备１０门×１０.５厘米（４.１英寸）SK L/４０炮；２具×５０厘米（１９.７英寸）鱼雷发射管,航速２３.５节（４３.５千米/小时）。
 ^
-^These light cruisers can be $LINK<upgraded=GCON_Upgrade> to the $LINK<Magdeburg-class Light Cruiser=PRTO_Magdeburg>.
+^这些轻型巡洋舰可$LINK<升级=GCON_Upgrade>为$LINK<马格德堡级轻型巡洋舰=PRTO_Magdeburg>。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{加成：}$LINK<快速护航/袭击商船=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规生命值：}４（更多...）
 
 #DESC_PRTO_Emden
-^The Dresden class was a pair of light cruisers built for the Imperial German Navy in the early part of the 20th century. The class comprised SMS Dresden, the lead ship, and SMS Emden. Both ships served extensively on foreign stations; Emden was assigned to the East Asia Squadron from her commissioning, and Dresden was sent to Caribbean waters in 1913. Dresden was due to return to Germany for periodic maintenance shortly before the outbreak of World War I in August 1914, but this became impossible with the onset of hostilities. She therefore operated as a commerce raider, before linking up with Vizeadmiral Maximilian von Spee's East Asia Squadron. Dresden thereafter participated in the Battle of Coronel in November 1914 and the Battle of the Falkland Islands the following December. She was the only German vessel to escape destruction at the latter engagement, and she remained at large for several more months. Dresden finally put into the Chilean island of Mas a Tierra in March 1915 owing to worn-out engines. A pair of British cruisers violated Chilean neutrality and attacked Dresden while she lay at anchor; the Germans scuttled their ship to prevent her capture.
+^德累斯顿级是２０世纪初为德意志帝国海军建造的一对轻型巡洋舰。本级包括首舰德累斯顿号和埃姆登号。两舰均在海外战区广泛服役；埃姆登号自服役以来便被编入东亚分舰队,而德累斯顿号于１９１３年被派往加勒比海海域。德累斯顿号本应在１９１４年８月一战爆发前不久返回德国进行定期维护,但由于战事爆发而无法成行。因此她作为商船袭击舰活动,后与海军中将马克西米利安·冯·施佩的东亚分舰队会合。此后德累斯顿号参加了１９１４年１１月的科罗内尔海战和同年１２月的福克兰群岛海战。她是后者中唯一逃脱被毁命运的德国舰艇,并在接下来的几个月里继续四处活动。由于引擎磨损严重,德累斯顿号最终于１９１５年３月驶入智利的马斯地拉岛。两艘英国巡洋舰违反智利中立,在德累斯顿号停泊时攻击了她；德国人为防止该舰被俘而凿自沉没。
 ^
-^Emden, meanwhile, had been detached from the East Asia Squadron to pursue an independent commerce raiding campaign in the Indian Ocean. Over a raiding career spanning three months and 30,000 nautical miles (56,000 km), she sank or captured sixteen British steamers and the Russian steamer Ryazan, which was converted into the auxiliary cruiser Cormoran. Another four British ships were captured and released, and one British and one Greek ship were used as colliers. In September 1914, Emden raided Penang and caught the Russian protected cruiser Zhemchug and the French destroyer Mousquet and quickly destroyed both ships. Shortly thereafter, Emden was caught by the Australian cruiser HMAS Sydney off the Cocos Islands and forced to beach after a ferocious engagement. Following the destruction of Emden, Kaiser Wilhelm II awarded the Iron Cross to the ship and announced that a new Emden would be built to honor the original cruiser. It was also spectacular, how parts of the crew of Emden made their way back around the globe from Cocos Islands to Germany. It is no wonder, that until now six (!) films have been made about Emden's wartime exploits and many Germans consider this ship the "bravest German ship ever been under steam."
+^与此同时,埃姆登号已从东亚分舰队分离,在印度洋进行独立的商船袭击战。在长达三个月、３万海里（５６,０００千米）的袭击生涯中,她击沉或俘获了１６艘英国轮船和俄国轮船梁赞号,后者被改装为辅助巡洋舰科莫兰号。另有四艘英国船只被俘获后释放,一艘英国和一艘希腊船只被用作运煤船。１９１４年９月,埃姆登号袭击了槟城,突袭了俄国防护巡洋舰珍珠号和法国驱逐舰穆斯凯特号,迅速摧毁了这两艘舰。此后不久,埃姆登号在科科斯群岛附近被澳大利亚巡洋舰HMAS悉尼号追上,在激烈交战后被迫搁浅。埃姆登号被毁后,德皇威廉二世向该舰授予铁十字勋章,并宣布将建造一艘新的埃姆登号以纪念这艘原始巡洋舰。同样令人瞩目的是,埃姆登号的船员从科科斯群岛绕地球一周回到德国。难怪迄今为止,已有六（！）部关于埃姆登号战时壮举的电影,许多德国人认为这艘船是有史以来最勇敢的德国舰艇。
 
 
 
 #PRTO_Magdeburg
-^The Magdeburg-class is Germany's second generation light cruiser, and $LINK<upgrades=GCON_Upgrade> to the $LINK<K枚nigsberg-class Light Cruiser=PRTO_Koenigsberg>.
+^马格德堡级是德国第二代轻型巡洋舰,可$LINK<升级=GCON_Upgrade>为$LINK<柯尼斯堡级轻型巡洋舰=PRTO_Koenigsberg>。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{加成：}$LINK<快速护航/袭击商船=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规生命值：}４（更多...）
 
 #DESC_PRTO_Magdeburg
-^The Magdeburg-class was larger, faster, four funnelled, and better protected than previous German light cruiser designs. They introduced a new hull form and replaced the bow ram with a "clipper" bow shape. The underwater hull profile was completely redesigned to give a new level of hydrodynamic efficiency. Additionally, they were the first German light cruisers with belt armour. They were also longitudinally framed for the first time in a German cruiser.
+^马格德堡级比之前的德国轻型巡洋舰设计更大、更快、拥有四座烟囱且防护更佳。它们引入了新的船型,并用飞剪式舰首取代了之前的撞击舰首。水下船体轮廓被完全重新设计,以获得新的流体动力学效率。此外,它们是德国首批拥有装甲带的轻型巡洋舰。它们还是德国巡洋舰中首次采用纵骨架式结构。
 ^
-^{General Characteristics}:
+{总体特征}：
 ^
-^Built: Weser, Bremen
-^Laid down: April 1910 
-^Completed: August 1912
-^Length: 455 feet, 1 inches (138.7m) overall 
-^Beam: 44 feet, 3 inches (13,5 m)
-^Draft:14 feet, 5 inches (4.4m)
-^Displacement: 4,570 tons; 4,915 tons full load
-^Propulsion: 3 shaft Bergmann turbines, 29,904 shp = 27,6 knots
-^Top Speed: 29,904 shp = 27.6 knots (51km/h)
-^Armor: 0.5-2.5 inches (15-65mm) belt, 1-2.5 inches (25-65mm) decks
-^Armament: 12 x 4.1-inch (10.5cm) SKL/ 45cal (8 x 1);2 x 19.7-inch (50cm) torpedo tubes; 120 mines
-^Complement: 354
+^建造厂：威塞尔,不莱梅
+^开工：１９１０年４月 
+^竣工：１９１２年８月
+^全长：４５５英尺１英寸（１３８.７米）总长 
+^舰宽：４４英尺３英寸（１３.５米）
+^吃水：１４英尺５英寸（１４.４米）
+^排水量：４,５７０吨；满载４,９１５ tons
+^动力：３轴伯格曼涡轮机，２９,９０４轴马力=２７.６节
+^最高航速：２９,９０４轴马力=２７.６节（５１千米/小时）
+^装甲：０.５-２.５英寸（１５-６５毫米）装甲带，１-２.５英寸（２５-６５毫米）甲板
+^武器：１２门×４.１英寸（１０.５厘米）SKL/４５倍径（８×１）；２具×１９.７英寸（５０厘米）鱼雷发射管；水雷１２０枚
+^舰员：３５４人
 ^
-^SMS Madeburg-class ships: SMS Madeburg, SMS Breslau, SMS Strassburg, SMS Stralsund
+^马格德堡级舰艇：SMS 马格德堡号，SMS 布雷斯劳号，SMS 斯特拉斯堡号，SMS 斯特拉尔松号
 
 
 
 #PRTO_Koenigsberg
-^The K枚nigsberg-class is Germany's third generation cruiser, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<C枚ln-class=PRTO_Coeln>
-cruiser.
+^柯尼斯堡级是德国第三代巡洋舰,可$LINK<升级=GCON_Upgrade>为$LINK<科隆级=PRTO_Coeln>
+巡洋舰。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{加成：}$LINK<快速护航/袭击商船=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规生命值：}４（更多...）
 
 #DESC_PRTO_Koenigsberg
-^The ships of the K枚nigsberg-class were an incremental improvement over the preceding classes of light cruisers. They were armed with a main battery of eight １５ cm SK L/４５ guns and had a designed speed of ２７.５ kn (５０.９ km/h; ３１.６ mph).
+^柯尼斯堡级舰艇是前几级轻型巡洋舰的渐进式改进。它们装备八门×１５厘米SK L/４５炮作为主炮,设计航速为２７.５节（５０.９千米/小时；３１.６英里/小时）。
 ^
-^{General Characteristics}:
+{总体特征}：
 ^
-^Laid down: August １９１４ 
-^Launched: December １９１５ 
-^Commissioned: August １９１６
-^Displacement: ５,４５０ tons, ７,１２５ tons full load
-^Length: １５１.４m (４９７ft) 
-^Beam: １４.２m (４７ft) 
-^Draft: ５.９６ m (１９.６ft)
-^Propulsion: Two sets of steam turbines, ３１,０００ ihp
-^Speed: ２７.５ knots (５０.９ km/h)
-^Complement: ４７５
-^Armament:  ８ 脳 １５ cm SK L/４５ guns; ３ 脳 ８.８ cm SK L/４５ AA guns, ４ 脳 ５０ cm (２０ in) torpedo tubes; ２００ mines
+^开工：１９１４年８月 
+^下水：１９１５年１２月 
+^服役：１９１６年８月
+^排水量：５,４５０吨，满载７,１２５吨
+^全长：１５１.４米（４９７英尺） 
+^舰宽：１４.２米（４７英尺） 
+^吃水：５.９６米（１９.６英尺）
+^动力：两套蒸汽轮机，３１,０００指示马力
+^航速：２７.５节（５０.９千米/小时）
+^舰员：４７５人
+^武器：８门×１５厘米SK L/４５炮；３门×８.８厘米SK L/４５防空炮，４具×５０厘米（２０英寸）鱼雷发射管；水雷２００枚
 ^
-^SMS K枚nigsberg-class ships: K枚nigsberg, Karlsruhe, Emden, N眉rnberg
+^柯尼斯堡级舰艇：柯尼斯堡号，卡尔斯鲁厄号、埃姆登号、纽伦堡号
 
 #PRTO_Coeln
-^The C枚ln-class was Germany's last WW I light cruiser class, and they may not upgrade.
+^科隆级是德国一战时期最后一级轻型巡洋舰,不可升级。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{加成：}$LINK<快速护航/袭击商船=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} ４ (More...)
+{常规生命值：}４（更多...）
 
 #DESC_PRTO_Coeln
-^The C枚ln class of light cruisers was Germany's last class commissioned before her defeat in World War I. Originally planned to contain ten ships, only two were completed; C枚ln and Dresden. Five were launched, but not completed: Wiesbaden, Magdeburg, Leipzig, Rostock and Frauenlob, while another three were laid down but not launched: Ersatz C枚ln, Ersatz Emden and Ersatz Karlsruhe. 
+^科隆级轻巡洋舰是德国在第一次世界大战战败前服役的最后一级轻巡。原计划建造十艘,最终只完工两艘:科隆号与德累斯顿号。五艘已下水但未完工:威斯巴登号、马格德堡号、莱比锡号、罗斯托克号与弗劳恩洛布号。另三艘已开工但未下水:替代科隆号、替代埃姆登号与替代卡尔斯鲁厄号。 
 ^
-^{General Characteristics}:
+{主要规格}:
 ^
-^Displacement: ６,１９５t standard; ８,２５２t full load
-^Length: ４９１ft (１５０m)  
-^Beam: ４６.５８ft (１４.２m) 
-^Draught: ２０.４１ft (６.２２m)
-^Propulsion: ３１,０００ hp, two shafts
-^Speed: ２７.５ knots (５０.９ km/h)
-^Complement: ５５９ 
-^Armament: Eight ５.９-in (１５ cm) (８ x １);  three ３.４５-in (８.８ cm) (３ x １);  four ２３.６-in (６０ cm) torpedo tubes; ２００
+^排水量:６,１９５吨 标准;８,２５２吨 满载
+^全长:４９１英尺 （１５０米)  
+^宽:４６.５８英尺 （１４.２米) 
+^吃水:２０.４１英尺 （６.２２米)
+^动力:３１,０００ 马力,双轴
+^航速:２７.５ 节 （５０.９ 公里/小时)
+^乘员:５５９ 
+^武器:八门 ５.９英寸 （１５ 厘米） （８ × １);  三门 ３.４５英寸 （８.８ 厘米） （３ × １);  四具 ２３.６英寸 （６０ 厘米） 鱼雷发射管;２００
 mines
 
 
 #PRTO_T
-^The Type 1898-class is Germany's first generation destroyer. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Type 1906-class Destroyer=PRTO_V>.
+^１８９８型驱逐舰是德国第一代驱逐舰。它可$LINK<升级=GCON_Upgrade>为$LINK<Type １９０６-class Destroyer=PRTO_V>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_German>了解帝国时代(AoI)中德国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值:} ３ (More...)
 
 #DESC_PRTO_T
-^German Destroyers, or Zerstorer, and Large Torpedo Boats, or Gross Torpedoboote, were basically the same and had very little difference between them. The term Destroyer did not come into effect within the German navy until the around 1914/1915. Up until this time the Torpedo Boats and Destroyers were not named except with a consecutive number and a letter denoting the Naval yard where it was built. 
+^德国驱逐舰(Zerstorer)与大型鱼雷艇(Grosses Torpedoboot)基本相同,两者之间差异甚微。德国海军直到１９１４／１９１５年前后,才开始使用驱逐舰这一称谓。在此之前,鱼雷艇与驱逐舰除了以连续编号加表示建造船厂的字母命名之外,并无其他区分方式。 
 ^
-^{General Characteristics}:
+{主要规格}:
 ^
-^Displacement: 310 tons
-^Speed 26.5 to 27 knots (50km/h)
-^Armament: three 4-pdr and three 18-inch (45cm) torpedo tubes
-^Complement: 57
+^排水量: ３１０ 吨
+^航速 ２６.５至２７ 节 （５０公里/小时)
+^武器:三门４磅炮与三具１８英寸（４５厘米）鱼雷发射管
+^乘员:５７
 ^
-^T Class Ships: 90 through 113
+^T级舰艇:９０至１１３
 
 
 #PRTO_S_One
-^The Type 1902-class is Germany's second generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Type
-1913-class=PRTO_G> Destroyer.
+^１９０２型驱逐舰是德国第二代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<Type
+１９１３-class=PRTO_G> 驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_German>了解帝国时代(AoI)中德国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值:} ３ (More...)
 
 #DESC_PRTO_S_One
-^The Type 1902-class Destroyers improved on the previous T-class destroyer design. 
+^１９０２型驱逐舰在前代T级驱逐舰的设计上有所改进。 
 ^
-^{General Characteristics}:
+{主要规格}:
 ^
-^Laid down:1902 
-^Launched: 1902 
-^Commissioned: 1903
-^Displacement: 684-875 tons
-^Length: 231 feet, 4 inches (70.5m) 
-^Beam: 25 feet, 7 inches (7.8 m) 
-^Draft: 9 feet, 10 inches (3m)
-^Complement: 80-84
-^Armament: 1-3x 3.46-inch (8.8cm) L/35; 1-3x17.7-inch (45cm) torpedo tubes
-^Propulsion: Engines/turbines: 2; 10,600-19,130 shp
-^Speed:  29.9 to 33.9 knots (55-63 km/h)
-^Range: 895-1,250 miles at 17 knots (1,400-2,000 km at 31.5km/h)
+^开工:１９０２年 
+^下水: １９０２年 
+^服役: １９０３年
+^排水量: ６８４－８７５吨
+^全长: ２３１英尺４英寸 （７０.５米） 
+^宽: ２５英尺７英寸 （７.８米） 
+^吃水: ９英尺１０英寸 （３米)
+^乘员: ８０－８４
+^武器: １－３门 ３.４６英寸（８.８厘米）L/３５舰炮;１－３具１７.７英寸（４５厘米）鱼雷发射管
+^动力: 主机/涡轮机: ２; １０,６００－１９,１３０轴马力
+^航速: ２９.９至３３.９节 （５５－６３ 公里/小时)
+^航程: ８９５－１,２５０英里/１７节 （１,４００－２,０００公里/３１.５公里/小时)
 ^
-^S One Class Ships: S138 through S149
+^S一级舰艇: S１３８至S１４９
 
 
 #PRTO_V
-^The Type 1906-class is Germany's third generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Type 1916-class destroyer=PRTO_S_Two>. 
+^１９０６型驱逐舰是德国第三代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<Type １９１６-class destroyer=PRTO_S_Two>。 
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_German>了解帝国时代(AoI)中德国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值:} ４ (More...)
 
 #DESC_PRTO_V
-^The Type 1906-class continued improvements in German destroyer design. They were armed with two 24-pdr guns, 2 machine guns, and three 18-inch (45.7cm) torpedo tubes. The ships were commissioned in 1907-1908. These ships were nearly identical to the Type 1902-class.
+^１９０６型驱逐舰延续了德国驱逐舰设计的改进路线。其装备两门２４磅炮、２挺机枪与三具１８英寸（４５.７厘米）鱼雷发射管。该级舰艇于１９０７－１９０８年间服役,与１９０２型驱逐舰几乎完全相同。
 ^
-^{General Characteristics}:
+{主要规格}:
 ^
-^Laid down:1906 
-^Launched: 1906 
-^Commissioned: 1907
-^Displacement: 684-875 tons
-^Length: 231 feet, 4 inches (70.5m) 
-^Beam: 25 feet, 7 inches (7.8 m) 
-^Draft: 9 feet, 10 inches (3m)
-^Complement: 80-84
-^Armament: 1-3x 3.46-inch (8.8cm) L/35; 1-3x17.7-inch (45cm) torpedo tubes
-^Propulsion: Engines/turbines: 2; 10,600-19,130 shp
-^Speed:  29.9 to 33.9 knots (55-63 km/h)
-^Range: 895-1,250 miles at 17 knots (1,400-2,000 km at 31.5km/h)
+^开工:１９０６年 
+^下水: １９０６年 
+^服役: １９０７年
+^排水量: ６８４－８７５吨
+^全长: ２３１英尺４英寸 （７０.５米） 
+^宽: ２５英尺７英寸 （７.８米） 
+^吃水: ９英尺１０英寸 （３米)
+^乘员: ８０－８４
+^武器: １－３门 ３.４６英寸（８.８厘米）L/３５舰炮;１－３具１７.７英寸（４５厘米）鱼雷发射管
+^动力: 主机/涡轮机: ２; １０,６００－１９,１３０轴马力
+^航速: ２９.９至３３.９节 （５５－６３ 公里/小时)
+^航程: ８９５－１,２５０英里/１７节 （１,４００－２,０００公里/３１.５公里/小时)
 ^
-^Type 1906-class ships: V150-V160
+^１９０６型舰艇: V１５０至V１６０
 
 
 #PRTO_G
-^The Type 1913-class is Germany's fourth generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Type 1918-class destroyer=PRTO_Type_1918>.
+^１９１３型驱逐舰是德国第四代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<Type １９１８-class destroyer=PRTO_Type_１９１８>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_German>了解帝国时代(AoI)中德国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值:} ４ (More...)
 
 #DESC_PRTO_G
-^The Type 1913 was mainly an improved $LINK<Type 1902-class=PRTO_S_One> destroyer. As with the $LINK<Type 1906-class=PRTO_V>, these units were almost identical to those of the $LINK<Type 1902-class=PRTO_S_One>.
+^１９１３型主要是在$LINK<Type １９０２-class=PRTO_S_One>驱逐舰基础上的改进型号。与$LINK<Type １９０６-class=PRTO_V>一样,这些舰艇几乎与$LINK<Type １９０２-class=PRTO_S_One>相同。
 ^
-^{General Characteristics}:
+{主要规格}:
 ^
-^Laid down:1913
-^Launched: 1914 
-^Commissioned: 1914
-^Displacement: 698-889 tons
-^Length: 235 feet, 4 inches (70.5m) 
-^Beam: 26 feet, 7 inches (7.8 m) 
-^Draft: 9 feet, 10 inches (3m)
-^Complement: 88
-^Armament: 1-3x 3.46-inch (8.8cm) L/35; 1-3x17.7-inch (45cm) torpedo tubes
-^Propulsion: Engines/turbines: 2; 10,600-19,130 shp
-^Speed:  31.2 to 34.0 knots 
-^Range: 895-1,250 miles at 17 knots (1,400-2,000 km at 31.5km/h)
+^开工:１９１３年
+^下水: １９１４年 
+^服役: １９１４年
+^排水量: ６９８－８８９吨
+^全长: ２３５英尺４英寸 （７０.５米） 
+^宽: ２６英尺７英寸 （７.８米） 
+^吃水: ９英尺１０英寸 （３米)
+^乘员: ８８
+^武器: １－３门 ３.４６英寸（８.８厘米）L/３５舰炮;１－３具１７.７英寸（４５厘米）鱼雷发射管
+^动力: 主机/涡轮机: ２; １０,６００－１９,１３０轴马力
+^航速: ３１.２至３４.０节 
+^航程: ８９５－１,２５０英里/１７节 （１,４００－２,０００公里/３１.５公里/小时)
 ^
-^Type 1913 ships: G192-G197.
+^１９１３型舰艇: G１９２至G１９７.
 
 
 #PRTO_S_Two
-^The Type 1916-class is Germany's fifth generation destroyer, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Type 1922-class=PRTO_Type_1922> destroyer.
+^１９１６型驱逐舰是德国第五代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<Type １９２２-class=PRTO_Type_１９２２>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_German>了解帝国时代(AoI)中德国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值:} ４ (More...)
 
 #DESC_PRTO_S_Two
-^The Type 1916 Class DD was a radical change in design philosophy for German torpedo-boats. They were the most powerful torpedo-boats built by the German Navy at the time. In other navies, these ships would be called "destroyers", but the German Navy kept the traditional torpedo boat classification. Since the existing German torpedo boats were too lightly armed to fight British torpedo boats or torpedo boat destroyers, the main focus on this new class was a much better artillery which led to significant larger ships. They were about twice as big as the largest torpedo boat class built so far. Armed with four 5.9-inch (15 cm) guns and the new 23.60-inch (60 cm) torpedoes, they were a serious threat to British destroyers, but because of the progress of the war, only two of the 12 boats laid down were ever completed.
+^１９１６型驱逐舰是德国鱼雷艇设计哲学的彻底变革。它们是当时德国海军建造的最强鱼雷艇。在其他海军中,这类舰艇被称作驱逐舰,但德国海军沿用了传统的鱼雷艇分类。由于现有德国鱼雷艇火力不足,难以对抗英国鱼雷艇或鱼雷艇驱逐舰,新级舰艇的重点在于大幅强化火炮,导致舰体规模显著扩大。其排水量约为此前建造的最大鱼雷艇级的两倍。该级装备四门５.９英寸（１５厘米）舰炮与新型２３.６０英寸（６０厘米）鱼雷,对英国驱逐舰构成严重威胁。然而由于战争进程,开工建造的１２艘中仅有两艘完工。
 ^
-^{General Characteristics}:
+{主要规格}:
 ^
-^Displacement: 2354 tons
-^Length (Waterline): 345 feet, 10inches (105.4m) 
-^Beam: 33 feet, 6inches (1.2m) 
-^Draft: 13 feet, 6 inches (4.11 m)
-^Complement:  176-188
-^Weapons: 4x 60inch (15cm) L/45; Machine guns: 4; Mines: 40
-^Propulsion: Shafts: 2; Turbines: 2
-^Performance: 5,300-5,600 shp
-^Speed: 34.5-36.9 knots (64-68km/h)
-^Range: 2,500 miles at 20 knots (4,600km at 37km/h)
+^排水量: ２３５４吨
+^全长（水线）: ３４５英尺１０英寸（１０５.４米） 
+^宽: ３３英尺６英寸（１.２米） 
+^吃水: １３英尺６英寸（４.１１米)
+^乘员: １７６－１８８
+^武器: ４门 ６０英寸（１５厘米）L/４５舰炮;机枪: ４;水雷: ４０
+^动力: 轴: ２;涡轮机: ２
+^性能: ５,３００－５,６００轴马力
+^航速: ３４.５－３６.９节（６４－６８公里/小时)
+^航程: ２,５００英里/２０节（４,６００公里/３７公里/小时)
 ^
-^Type 1916-class ships: S113 through S115; G119 through G124, B122 through B124
+^１９１６型舰艇: S１１３至S１１５;G１１９至G１２４,B１２２至B１２４
 
 
-#PRTO_Type_1918
-^The Type 1918-class is a German sixth generation destroyer design, and it $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Type 1922-class destroyers=PRTO_Type_1922> are available.
+#PRTO_Type_１９１８
+^１９１８型驱逐舰是德国第六代驱逐舰设计,一旦可建造$LINK<Type １９２２-class destroyers=PRTO_Type_１９２２>,该型号将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_German>了解帝国时代(AoI)中德国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值:} ４ (More...)
 
-#DESC_PRTO_Type_1918
-^The Type 1918-class DD was a radical change in design philosophy for German torpedo-boats. They were the most powerful torpedo-boats built by the German Navy at their time. In other navies, these ships would be called "destroyers", but the German Navy kept the traditional torpedo boat classification.Since the existing German torpedo boats were too lightly armed to fight British torpedo boats or torpedo boat destroyers, the main focus on this new class was increased firepower, which led to significantly enlarged ships. At over 2400 tons, they were about twice as big as the largest torpedo boat class built so far. Armed with four 15 cm (5.9in) guns, and the new 60cm (23.6in) torpedoes, they  were a serious threat to British destroyers, but because of the progress of the war, only two of the 12 boats laid down were ever completed.
+#DESC_PRTO_Type_１９１８
+^１９１８型驱逐舰是德国鱼雷艇设计哲学的彻底变革。它们是当时德国海军建造的最强鱼雷艇。在其他海军中,这类舰艇被称作驱逐舰,但德国海军沿用了传统的鱼雷艇分类。由于现有德国鱼雷艇火力不足,难以对抗英国鱼雷艇或鱼雷艇驱逐舰,新级舰艇的重点在于强化火力,导致舰体规模显著扩大。其排水量超过２４００吨,约为此前建造的最大鱼雷艇级的两倍。该级装备四门１５厘米（５.９英寸）舰炮与新型６０厘米（２３.６英寸）鱼雷,对英国驱逐舰构成严重威胁。然而由于战争进程,开工建造的１２艘中仅有两艘完工。
 ^
-^{General Characteristics}:
+{主要规格}:
 ^
-^Displacement: 2474 tons
-^Length (Waterline): 105.4m (345ft 10in) 
-^Beam: 10.2m (33ft 6in); Draft: 4.11m (13 ft 6 in)
-^Complement: 176-188
-^Weapons: 4x 15cm (6in) L/45; Machine guns: 4; Mines: 40
-^Propulsion: Shafts: 2; Turbines: 2
-^Performance: 5,300-5,600 shp
-^Speed: 34.5-36.9 knots (64-68 km/h)
-^Range: 2,500 miles at 20 knots (4,600km at 37km/h)
-
-
-
-#PRTO_Type_1922
-^The Type 1922-class is the seventh and final generation destroyer available to Germany, and it cannot be upgraded.
-^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
-^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
-^
-^{Total Hit Points @ Regular:} 4 (More...)
-
-#DESC_PRTO_Type_1922
-^The Type 1922 Class DD was a radical change in design philosophy for German torpedo-boats. They were the most powerful torpedo-boats build by the German Navy at their time. In other navies, these ships would be called "destroyers", but the German Navy kept the traditional torpedo boat classification.Since the existing German torpedo boats were too lightly armed to fight British torpedo boats or torpedo boat destroyers, the main focus on this new class was increased firepower, which led to significantly enlarged ships. At over 2400 tons, they were about twice as big as the largest torpedo boat class build so far. Armed with four 15 cm (5.9in) guns and the new 60 cm (23.6in) torpedoes, they  were a serious threat to British destroyers, but because of the progress of the war, only two of the 12 boats laid down were ever completed.
-^
-^{General Characteristics}:
-^
-^Displacement: 2504 tons
-^Length (Waterline): 105.4m (345ft 10in) 
-^Beam: 10.2m (33ft 6in) 
-^Draft: 4.11m (13 ft 6 in)
-^Complement: 176-188
-^Weapons: 4x 15cm (6in) L/45; Machine guns: 4; Mines: 40.
-^Propulsion: Shafts: 2; Turbines: 2
-^Performance: 5,300-5,600 shp
-^Speed: 34.5-36.9 knots (64-68 km/h)
-^Range: 2,500 miles at 20 knots (4,600km at 37km/h)
+^排水量: ２４７４吨
+^全长（水线）: １０５.４米（３４５英尺１０英寸） 
+^宽: １０.２米（３３英尺６英寸）;吃水: ４.１１米（１３英尺６英寸)
+^乘员: １７６－１８８
+^武器: ４门 １５厘米（６英寸）L/４５舰炮;机枪: ４;水雷: ４０
+^动力: 轴: ２;涡轮机: ２
+^性能: ５,３００－５,６００轴马力
+^航速: ３４.５－３６.９节（６４－６８公里/小时)
+^航程: ２,５００英里/２０节（４,６００公里/３７公里/小时)
 
 
-#PRTO_1892
-^This is a German-only torpedo boat, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Type 1902-class=PRTO_S_One> destroyer.
-^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC> 
-^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
-^
-^{Total Hit Points @ Regular:} 2 (More...)
 
-#DESC_PRTO_1892
-^Like the other small torpedo boats designed in the late 19th century, the boats of the Kleine Torpedoboot 1892 were too old and too lightly armed to be used in front line operations during World War I. Being very similar to their predecessors, all boats of this class were reclassified as mine hunters at the outbreak of the war - due to the fact that there were no specially- built mine hunters available at this time to counter the threat of large mine fields. Therefore, all boats were rebuild in 1914, removing all torpedo tubes, adding a second funnel and installing mine hunting equipment. Their names then changed form "S" + number to "T" + number.Besides the four boats that were lost because of mine hits, all other ships survived the war and were used as tenders or auxiliary ships by the Reichsmarine until they were sold and scrapped in 1921.
+#PRTO_Type_１９２２
+^１９２２型驱逐舰是德国可获得的第七代也是末代驱逐舰,无法继续升级。
 ^
-^{General Characteristics}:
+{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
 ^
-^Size (max): 168-187 tons
-^Length (total): 46.18m 
-^Beam: 5.3-5.5m 
-^Draft: 1.62m
-^Crew: 21-24
-^Weapons: one 5-cm L/30, three 45cm torpedo tubes
-^Propulsion: one shaft, one engine, three cylinder triple expansion engines
-^Speed: 21.9-23.6 knots
-^Range: 1700 miles at 12 knots
+^点击$LINK<此处=GCON_DD_and_SS_German>了解帝国时代(AoI)中德国海军鱼雷艇、驱逐舰与潜艇的世代演进。
+^
+{常规生命值:} ４ (More...)
 
-
-#PRTO_U1
-^The U1-class is Germany's first generation submarine, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<U-20 Class Submarine=PRTO_U20>. 
+#DESC_PRTO_Type_１９２２
+^１９２２型驱逐舰是德国鱼雷艇设计哲学的彻底变革。它们是当时德国海军建造的最强鱼雷艇。在其他海军中,这类舰艇被称作驱逐舰,但德国海军沿用了传统的鱼雷艇分类。由于现有德国鱼雷艇火力不足,难以对抗英国鱼雷艇或鱼雷艇驱逐舰,新级舰艇的重点在于强化火力,导致舰体规模显著扩大。其排水量超过２４００吨,约为此前建造的最大鱼雷艇级的两倍。该级装备四门１５厘米（５.９英寸）舰炮与新型６０厘米（２３.６英寸）鱼雷,对英国驱逐舰构成严重威胁。然而由于战争进程,开工建造的１２艘中仅有两艘完工。
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{主要规格}:
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
-^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
-^
-^{Total Hit Points @ Regular:} 2 (More...)
-
-#DESC_PRTO_U1
-^U-boat is the anglification of the German word U-Boot, itself an abbreviation form of Unterseeboot (its literal meaning:  {undersea boat}), the German word for submarine. The primary targets of the U-boat campaigns in both world wars were the  merchant convoys bringing supplies from Canada and the United States to Europe.The U-1 was a modification of the new "Karp" design which Krupp had built for Russia, and which in turn was a derivative of the successful Holland No.1 boat. It was joined in 1908 by a twin, U-2. By this time, the French  had a submarine force of sixty boats, the British almost as many. Germany finally took notice. The German Navy then evolved through several improved classes of submarines. The "U-2" was a slightly scaled-up version of the U-1, but with two torpedo  tubes in the bow and two in the stern. The "U-3" and "U-4" slightly scaled up in turn, and the "U-5" through "U-18" were  the first with a deck gun. Each successive class in general was bigger and had greater capability. By 1914, the German Navy had the "U-19" class, which were impressive vessels, with heavy armament, diesel power for surface  running and electric power for underwater running, and a range of 8,000 kilometers (5,000 miles). These U-boats were fully capable of conducting blue-water naval operations.
-^
-^{General Characteristics}:
-^
-^Launched: 4 Aug 1906
-^Machinery: two stroke kerosene engine, 400hp
-^Displacement: 238 tons (surfaced), 283 tons (submerged)
-^Length: 42.39m (139 ft) overall 
-^Beam: 3.75m 
-^Draft 3.17m
-^Surfaced and submerged speed: 10.8 knots (surfaced); 8.7 knots (submerged)
-^Range: 1500 miles-2400 km at 11 knots surfaced; 50 miles - 80 km at 5 knots submerged  
-^Torpedoes: 1 bow tube, 3 torpedoes
-^Max depth: 30m (98 feet)
-^Hull construction: double
-^Complement: 22
-^
-^U-1 Class Ships: U-1, U-2
+^排水量: ２５０４吨
+^全长（水线）: １０５.４米（３４５英尺１０英寸） 
+^宽: １０.２米（３３英尺６英寸） 
+^吃水: ４.１１米（１３英尺６英寸)
+^乘员: １７６－１８８
+^武器: ４门 １５厘米（６英寸）L/４５舰炮;机枪: ４;水雷: ４０.
+^动力: 轴: ２;涡轮机: ２
+^性能: ５,３００－５,６００轴马力
+^航速: ３４.５－３６.９节（６４－６８公里/小时)
+^航程: ２,５００英里/２０节（４,６００公里/３７公里/小时)
 
 
-#PRTO_U20
-^The U-20-class is Germany's second generation submarine design, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<U-50 Class Submarine=PRTO_U50>. 
+#PRTO_１８９２
+^这是德国专属鱼雷艇,可$LINK<升级=GCON_Upgrade>为$LINK<Type １９０２-class=PRTO_S_One>驱逐舰。
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{Bonuses:} $LINK<Zone of control=GCON_ZOC> 
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+^点击$LINK<此处=GCON_DD_and_SS_German>了解帝国时代(AoI)中德国海军鱼雷艇、驱逐舰与潜艇的世代演进。
 ^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
-^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值:} ２ (More...)
 
-#DESC_PRTO_U20
-^The U-20-class submarine (actually the U-19-class) introduced two major developments. First of all, it used diesel engines, secondly, it was armed with four torpedo tubes for the new 19.7-inch (50cm) torpedoes. One  of the class, the U-35 gained the distinction of becoming the highest scoring submarine of all time, sinking  224 ships with a combined gross tonnage of 535,000 tons.
+#DESC_PRTO_１８９２
+^与其他１９世纪末设计的小型鱼雷艇一样,１８９２型小型鱼雷艇（Kleine Torpedoboot １８９２）过于陈旧且火力薄弱,无法在第一次世界大战中执行前线作战任务。由于与前辈型号极为相似,该级舰艇在战争爆发时全部被重新划为猎雷艇,原因是当时缺乏专门建造的猎雷艇来应对大型雷场的威胁。因此,１９１４年所有该级舰艇均被改装,拆除全部鱼雷发射管,加装第二根烟囱,并安装猎雷设备。其舰名随后从 S +编号改为 T +编号。除了四艘因触雷损失外,其余舰艇均熬过战争,并被魏玛海军用作勤务船或辅助舰,直至１９２１年售出拆解。
 ^
-^{General Characteristics}:
+{主要规格}:
 ^
-^Launched: December 18, 1912 
-^Completed: August 5, 1913
-^Displacement: 650 tons surfaced; 837 tons (submerged)
-^Length: 210 feet, 6 inches (64.15m) 
-^Beam: 20 feet (6.10m) 
-^Draft: 11 feet, 9 inches (3.58m)
-^Power: 1700 hp (surfaced); 1200 hp (submerged)
-^Speed: 15.4 knots (28.5kp/h) (surfaced)
-^Maximum diving depth: 164 feet (50m)
-^Range: 7,600 miles-12,200 km at 8 knots (15km/h) (surfaced); 80 miles (130km)at 5 knots (9.3 km/h) (submerged)
-^Armament: 2 bow and 2 stern torpedoes; 6 torpedoes; Deck gun: 4.1-inch 10.5cm, 300 rounds
-^Complement: 35
-^
-^U-20 Class Ships: U 19 through U-22; plus U-23 through U-41, U-43 through U-50 in four subsequent U-20 improvement
-classes.
+^尺寸（最大）: １６８－１８７吨
+^全长: ４６.１８米 
+^宽: ５.３－５.５米 
+^吃水: １.６２米
+^乘员: ２１－２４
+^武器: 一门５厘米L/３０舰炮,三具４５厘米鱼雷发射管
+^动力: 单轴,单机,三缸三胀式蒸汽机
+^航速: ２１.９－２３.６节
+^航程: １７００英里/１２节
 
 
-#PRTO_U50
-^The U-50-class is Germany's third generation submarine, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Type UB III-class
-U-Boat=PRTO_UB100>.
+#PRTO_U１
+^U１级潜艇是德国第一代潜艇,可$LINK<升级=GCON_Upgrade>为$LINK<U-２０ Class Submarine=PRTO_U２０>。 
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+{BEWARE!} 本单位将在深海地块$LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
+{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^点击$LINK<此处=GCON_DD_and_SS_German>了解帝国时代(AoI)中德国海军鱼雷艇、驱逐舰与潜艇的世代演进。
+^
+{常规生命值:} ２ (More...)
 
-#DESC_PRTO_U50
-^The U-50 class submarines (actually the U-51 class) continued the steady improvements in German submarine design. Two more torpedoes were carried for a total of eight, and there were two 3.46-inch (88mm) deck guns. Also, the increased size allowed for carrying more diesel fuel, and thus an increased range. The three follow-on improvement classes increased horsepower with more powerful diesels and increased torpedo stowage to 12.
+#DESC_PRTO_U１
+^U-boat是德语U-Boot一词的英语化缩写,U-Boot本身又是Unterseeboot（直译:{undersea boat}）的缩写,即德语中的潜艇一词。两次世界大战中U艇战的主要目标是从加拿大和美国向欧洲运送补给的商船船队。U-１号是克虏伯为俄国建造的新型 Karp 设计,而后者又是成功的 Holland No.１ 艇的衍生型号。１９０８年,其姊妹艇U-２号加入服役。此时法国已拥有一支由六十艘潜艇组成的潜艇部队,英国的数量也相差无几。德国终于开始重视。德国海军随后通过几代改进型潜艇不断演进。U-２号是U-１号的略微放大版本,但舰首和舰尾各装备两具鱼雷发射管。U-３号和U-４号在此基础上再次略微放大,U-５号至U-１８号则首次加装了甲板炮。每一后续级别通常更大且性能更优。截至１９１４年,德国海军已拥有U-１９级,这些是令人印象深刻的舰艇,火力强大,水面航行使用柴油动力,水下航行使用电力,航程达８,０００公里（５,０００英里）。这些U艇完全具备远洋海军作战能力。
 ^
-^{General Characteristics}:
+{主要规格}:
 ^
-^Laid down: 1915
-^Displacement: 715 tons (surfaced); 902 tons (submerged)
-^Length: 213 feet (65m) overall 
-^Beam: 21 feet (6.4m) 
-^Draft: 11 feet, 10 inches (3.6m)  
-^Power: 2400hp surfaced; 1200hp submerged
-^Speed: 17.1 knots (surfaced); 9.1 knots (submerged)
-^Range: 9,000 miles (16,700km) at 8 knots (surfaced); 80 miles - 150km at 5 knots (submerged) 
-^Armament: 2 bow, 2 stern torpedo tubes, 6 torpedoes 
-^Deck gun: 2x 3.46-inch (88mm), 150 rounds  
-^Complement: 35
-^Max depth: 164 feet (50m)
+^下水: １９０６年８月４日
+^动力: 二冲程煤油发动机,４００马力
+^排水量: ２３８吨（水面）;２８３吨（水下)
+^全长: ４２.３９米（１３９英尺）总长 
+^宽: ３.７５米 
+^吃水: ３.１７米
+^水面与水下航速: １０.８节（水面）;８.７节（水下)
+^航程: １５００英里－２４００公里/１１节（水面）;５０英里－８０公里/５节（水下）  
+^鱼雷: １具舰首发射管,３枚鱼雷
+^最大下潜深度: ３０米（９８英尺)
+^船体结构: 双层
+^乘员: ２２
 ^
-^U-50 Class Ships: U-51 through U-56; plus 21 additional boats in three follow-on improvement classes with
-non-consecutive pennant numbers  U-57 through U-104.
-
-
-#PRTO_UB100
-^The Type UB III is Germany's fourth-generation submarine class, and $LINK<upgrades=GCON_Upgrade> to the $LINK<UB-120-class U-boat=PRTO_UB120>. These are one of the few subs that can catch convoys moving at full speed.
-^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
-^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
-^
-^{Total Hit Points @ Regular:} 2 (More...)
-
-#DESC_PRTO_UB100
-^The UB-100 was the lead ship of the very successful Type UBIII U-Boat. These boats (also known as project 44 boats) were built as torpedo attack boats. They incorporated many improvements over the earlier types and were longer, wider, and better armed. By mid-1915 one of the major problems facing the German Navy was the maintenance of the blockade around the British Isles. There was also a need for boats to make patrols in the Mediterranean. The large U-boats were in short supply and new ones were taking a long time to build, while the much smaller UB-I and UB-II classes were inadequate for the job; their endurance was insufficient, the armament poor, and the crew too few in number for protracted patrols in such a harsh environment. A requirement was therefore started for a U-boat of simple design, displacing 600 tons and most importantly, which could be quickly designed and built. The result was the UB-III class which increased torpedo tubes to five and was deeper diving.
-^
-^{General Characteristics}:
-^
-^Built: Vulcan, Hamburg, Germany
-^Commissioned: 1917
-^Displacement:(tons) 516 (surfaced); 651 (submerged)
-^Length:181 feet, 5 inches (55.3m) 
-^Beam: 19 feet (5.8m) 
-^Draft: 12 feet, 2 inches (3.7m)
-^Power: 1,100 hp (surfaced); 788 hp (surfaced); 2 shafts
-^Speed: 13.6 knots (surfaced) 8.0 knots (submerged)
-^Range: miles(km)/ knots) 9040 (16700)/6 (surfaced);  55(100)/4 (submerged).
-^Torpedoes: 10; 4/1 (bow / stern tubes)
-^Deck gun: 1x 88mm (3.46in), 160 rounds
-^Complement: 95
-^Max depth: ca. 246 feet (75m)
-^
-^UB-III Class Ships: UB-48 through UB-154 in 95 non-consecutive pennant numbers
+^U-１级舰艇: U-１, U-２
 
 
-#PRTO_UB120
-^The UB-120-class is Germany's final submarine class, and it does not upgrade. They are one of the few subs that can reach convoy speed.
+#PRTO_U２０
+^U-２０级潜艇是德国第二代潜艇设计,可$LINK<升级=GCON_Upgrade>为$LINK<U-５０ Class Submarine=PRTO_U５０>。 
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+{BEWARE!} 本单位将在深海地块$LINK<沉没=GCON_Sink>!
 ^
-^Click $LINK<here=GCON_DD_and_SS_German> to learn more about the generational evolution of Kaiserliche Marine torpedo boats, destroyers, and submarines in AoI.
+{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^点击$LINK<此处=GCON_DD_and_SS_German>了解帝国时代(AoI)中德国海军鱼雷艇、驱逐舰与潜艇的世代演进。
+^
+{常规生命值:} ２ (More...)
 
-#DESC_PRTO_UB120
-^The UB-120 was the lead ship of the very successful Type UB III U-Boat. These boats (also known as project 44 boats) were built as torpedo attack boats. They incorporated many improvements over the earlier types and were longer, wider, and better armed. By mid-1918 one of the major problems facing the German Navy was the maintenance of the blockade around the British Isles. There was also a need for boats to make patrols in the Mediterranean. The large U-boats were in short supply and new ones were taking a long time to build, while the much smaller UB I- and UB II- classes were inadequate for the job; their endurance was insufficient, the armament poor, and the crew too few in number for protracted patrols.. A requirement  was instituted for a U-boat of simple design, displacing some 600 tons, and most importantly, which could be quickly designed and built. The result was the UB-III class which increased torpedo tubes to five and was deeper diving.
+#DESC_PRTO_U２０
+^U-２０ 级潜艇（实际上为 U-１９ 级）引入了两项重大革新：一是采用柴油发动机，二是装备了４具新型 １９.７ 英寸（５０ 厘米）鱼雷发射管。该级舰中的 U-３５ 号创下历史纪录,成为有史以来击沉舰船数量最多的潜艇,共击沉 ２２４ 艘舰船,合计总吨位达 ５３,０００ 吨。
 ^
-^{General Characteristics}:
+{一般性能:}
 ^
-^Built: Vulcan, Hamburg, Germany 
-^Commissioned: 1919
-^Displacement:(tons) 516 (surfaced); 651 (submerged)
-^Length: 181 feet 5 inches (55.3m) 
-^Beam: 19 feet (5.8m) 
-^Draft: 12 feet 2 inches (3.7m)
-^Power: 1100 hp (surfaced); 788 hp (surfaced); 2 shafts
-^Speed: 13.6 knots (surfaced) 8.0 knots (submerged)
-^Range: miles(km)/ knots) 9040 (16700)/6 (surfaced)  55(100)/4 (submerged)
-^Armament: Torpedoes: 10; 4/1 (bow / stern tubes); Deck gun: 1x 88mm (3.46in), 160 rounds
-^Complement: 95
-^Max depth: ca. 246 feet (75m)
+^下水时间:１９１２ 年 １２ 月 １８ 日 
+^完工时间:１９１３ 年 ８ 月 ５ 日
+^排水量:６５０ 吨（水面）；８３７ 吨（水下）
+^全长:２１０ 英尺 ６ 英寸（６４.１５ 米） 
+^船宽:２０ 英尺（６.１０ 米）
+^吃水:１１ 英尺 ９ 英寸（３.５８ 米）
+^动力:１７００ 马力（水面）；１２００ 马力（水下）
+^航速:１５.４ 节（２８.５ 公里／小时）（水面）
+^最大下潜深度:１６４ 英尺（５０ 米）
+^航程:７,６００ 海里－１２,２００ 公里（水面航速 ８ 节,１５ 公里／小时）；８０ 海里（１３０ 公里）水下航速 ５ 节（９.３ 公里／小时）
+^武器:２ 具艏部及 ２ 具艉部鱼雷发射管；备雷 ６ 枚；甲板炮:４.１ 英寸 １０.５ 厘米,备弹 ３００ 发
+^乘员:３５ 人
 ^
-^UB_III Class Ships: UB-48 through UB-154 in 95 non-consecutive pennant numbers
+^U-２０ 级舰艇:U-１９ 至 U-２２ 号；以及后续四个 U-２０ 改进级中的 U-２３ 至 U-４１ 号、U-４３ 至 U-５０ 号。
 
+#PRTO_U５０
+^U-５０ 级是德国第三代潜艇,$LINK<升级=GCON_Upgrade>至$LINK<ＵＢ ＩＩＩ 级 Ｕ 型潜艇=PRTO_UB１００>。
+^
+{加成:}$LINK<隐形=GCON_Invisible_Units>；$LINK<鱼雷发射管加成=GCON_TT>
+^
+^点击$LINK<此处=GCON_DD_and_SS_German>可了解帝国时代(AoI)中德意志帝国海军鱼雷艇、驱逐舰和潜艇的代际演进。
+^
+{常规总生命值:}２ (More...)
+#DESC_PRTO_U５０
+^U-５０ 级潜艇（实为 U-５１ 级）延续了德国潜艇设计的稳步改进。多搭载两枚鱼雷,使总数达 ８ 枚,并装有两门 ３.４６ 英寸（８８ 毫米）甲板炮。此外,舰体增大可携带更多柴油燃料,航程也随之增加。三个后续改进级通过更大马力的柴油机提升功率,并将鱼雷搭载量增至 １２ 枚。
+^
+{一般性能:}
+^
+^铺设时间:１９１５ 年
+^排水量:７１５ 吨（水面）；９０２ 吨（水下）
+^全长:２１３ 英尺（６５ 米）
+^船宽:２１ 英尺（６.４ 米）
+^吃水:１１ 英尺 １０ 英寸（３.６ 米）
+^动力:２４００ 马力（水面）；１２００ 马力（水下）
+^航速:１７.１ 节（水面）；９.１ 节（水下）
+^航程:９,０００ 海里（１６,７００ 公里）水面航速 ８ 节；８０ 海里（１５０ 公里）水下航速 ５ 节
+^武器:２ 具艏部、２ 具艉部鱼雷发射管；备雷 ６ 枚
+^甲板炮:２ × ３.４６ 英寸（８８ 毫米）,备弹 １５０ 发
+^乘员:３５ 人
+^最大下潜深度:１６４ 英尺（５０ 米）
+^
+^U-５０ 级舰艇:U-５１ 至 U-５６ 号；以及三个后续改进级中的另外 ２１ 艘舰艇,舷号非连续,为 U-５７ 至 U-１０４ 号。
+
+#PRTO_UB１００
+^ＵＢ ＩＩＩ 型是德国第四代潜艇,$LINK<升级=GCON_Upgrade>至$LINK<ＵＢ-１２０ 级 Ｕ 型潜艇=PRTO_UB１２０>。它们是少数能追上全速航行运输船队的潜艇之一。
+^
+{加成:}$LINK<隐形=GCON_Invisible_Units>；$LINK<鱼雷发射管加成=GCON_TT>
+^
+^点击$LINK<此处=GCON_DD_and_SS_German>可了解帝国时代(AoI)中德意志帝国海军鱼雷艇、驱逐舰和潜艇的代际演进。
+^
+{常规总生命值:}２ (More...)
+#DESC_PRTO_UB１００
+^UB-１００ 号是极为成功的 UB III 型 U 型潜艇的首舰。这些潜艇（亦称 ４４ 工程艇）作为鱼雷攻击艇建造。相比早期型号,它们作出了多项改进,舰体更长、更宽、武器更强。至 １９１５ 年中期,德国海军面临的主要难题之一是维持对英伦三岛的封锁。此外,还需要舰艇前往地中海巡逻。大型 U 型潜艇供应短缺且新艇建造耗时较长,而小得多的 UB-I 和 UB-II 级又无法胜任此任务:续航力不足、武器薄弱、艇员太少,难以在这种严酷环境中执行长期巡逻。因此,德国启动了一项研制计划,要求设计一型排水量 ６００ 吨、结构简单且最重要的是能快速设计建造的 U 型潜艇。其成果便是 UB-III 级,该级将鱼雷发射管增至 ５ 具,并具备更深的下潜能力。
+^
+{一般性能:}
+^
+^建造厂:德国汉堡伏尔铿船厂
+^服役时间:１９１７ 年
+^排水量（吨）:５１６（水面）；６５１（水下）
+^全长:１８１ 英尺 ５ 英寸（５５.３ 米）
+^船宽:１９ 英尺（５.８ 米）
+^吃水:１２ 英尺 ２ 英寸（３.７ 米）
+^动力:１,１００ 马力（水面）；７８８ 马力（水下）；２ 轴
+^航速:１３.６ 节（水面）；８.０ 节（水下）
+^航程:海里（公里）／节　９,０４０（１６,７００）／６（水面）；５５（１００）／４（水下）
+^鱼雷:１０ 枚；４／１（艏／艉发射管）
+^甲板炮:１ × ８８ 毫米（３.４６ 英寸）,备弹 １６０ 发
+^乘员:９５ 人
+^最大下潜深度:约 ２４６ 英尺（７５ 米）
+^
+^UB-III 级舰艇:UB-４８ 至 UB-１５４ 号,共 ９５ 艘,舷号非连续。
+
+#PRTO_UB１２０
+^UB-１２０ 级是德国最后的潜艇级别,不可升级。它们是少数能达到运输船队航行速度的潜艇之一。
+^
+{加成:}$LINK<隐形=GCON_Invisible_Units>；$LINK<鱼雷发射管加成=GCON_TT>
+^
+^点击$LINK<此处=GCON_DD_and_SS_German>可了解帝国时代(AoI)中德意志帝国海军鱼雷艇、驱逐舰和潜艇的代际演进。
+^
+{常规总生命值:}２ (More...)
+#DESC_PRTO_UB１２０
+^UB-１２０ 号是极为成功的 UB III 型 U 型潜艇的首舰。这些潜艇（亦称 ４４ 工程艇）作为鱼雷攻击艇建造。相比早期型号,它们作出了多项改进,舰体更长、更宽、武器更强。至 １９１８ 年中期,德国海军面临的主要难题之一是维持对英伦三岛的封锁。此外,还需要舰艇前往地中海巡逻。大型 U 型潜艇供应短缺且新艇建造耗时较长,而小得多的 UB-I 和 UB-II 级又无法胜任此任务:续航力不足、武器薄弱、艇员太少,难以执行长期巡逻。因此,德国启动了一项设计要求,要求研制一型排水量约 ６００ 吨、结构简单且最重要的是能快速设计建造的 U 型潜艇。其成果便是 UB-III 级,该级将鱼雷发射管增至 ５ 具,并具备更深的下潜能力。
+^
+{一般性能:}
+^
+^建造厂:德国汉堡伏尔铿船厂
+^服役时间:１９１９ 年
+^排水量（吨）:５１６（水面）；６５１（水下）
+^全长:１８１ 英尺 ５ 英寸（５５.３ 米）
+^船宽:１９ 英尺（５.８ 米）
+^吃水:１２ 英尺 ２ 英寸（３.７ 米）
+^动力:１１００ 马力（水面）；７８８ 马力（水下）；２ 轴
+^航速:１３.６ 节（水面）；８.０ 节（水下）
+^航程:海里（公里）／节　９,０４０（１６,７００）／６（水面）；５５（１００）／４（水下）
+^武器:鱼雷:１０ 枚；４／１（艏／艉发射管）；甲板炮:１ × ８８ 毫米（３.４６ 英寸）,备弹 １６０ 发
+^乘员:９５ 人
+^最大下潜深度:约 ２４６ 英尺（７５ 米）
+^
+^UB_III 级舰艇:UB-４８ 至 UB-１５４ 号,共 ９５ 艘,舷号非连续。
 
 #PRTO_Ausonia
-^The Ausonia-class is Germany's only carrier design, and can carry three $LINK<naval aircraft=GCON_NavAv>.
+^奥索尼亚级是德国唯一的航母设计,可搭载 ３ 架$LINK<海军航空兵=GCON_NavAv>。
 ^
-^{Bonuses:} $LINK<Carrier=GCON_Carrier>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:}$LINK<航母=GCON_Carrier>；$LINK<防空=GCON_AAA>
 ^
-^Click $LINK<here=GCON_Naval_Aviation_German> to learn more about the generational evolution of Kaiserliche Marine Aviation units in AoI. (More...) 
+^点击$LINK<此处=GCON_Naval_Aviation_German>可了解帝国时代(AoI)中德意志帝国海军航空兵的代际演进。(More...)
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
-
+{常规总生命值:}３ (More...)
 #DESC_PRTO_Ausonia
-^During World War I, the German Navy made its first experiments with aircraft mother-ships which were the first step into the design of a real aircraft carrier. Such ships were able to carry several float planes that were used for fleet reconnaissance. After the first successful prototype, the converted small cruiser Stuttgart (3 Floatplanes), it was then planned to convert the older armored cruiser Roon the same way (4 Floatplanes). This project was stopped in October 1918 for a more radical design. She displaced 12,585 tons, was powered by a 2 shaft, 2 turbine Blohm & Voss geared turbine engine, and could do 21 knots on the open seas. Aircraft capacity: 13-19 float planes and 10 wheeled ones.It was then planed to convert the incomplete Italian passenger ship Ausonia - under construction at the Blohm&Voss shipyard in Hamburg - into a Flugzeugdampfer, a design which was a mixture between a aircraft mother ship and an aircraft carrier. This ship was projected to carry up to 19 float planes and 10 land based aircraft. Like other contemporary carrier designs, it had two flight decks, one large landing deck at the stern and a shorter start deck at the bow, where the aircraft could start out of the hangar directly. In difference to the existing British carrier, the Ausonia was planed to bet a island-type superstructure on the flight deck, a feature that was later used on all aircraft carriers. Although the project was started in October 1918, it was never completed since the project was stopped at the cease fire in 1918. The incomplete ship was scrapped on the shipyard in 1922.
+^第一次世界大战期间,德国海军首次尝试水上飞机母舰--这是迈向真正航空母舰设计的第一步。这类舰艇能搭载数架水上飞机,用于舰队侦察。在首个成功的原型--改装自小型巡洋舰斯图加特号（搭载 ３ 架水上飞机）之后,德国曾计划将老式装甲巡洋舰罗恩号作同样改装（搭载 ４ 架水上飞机）。该项目于 １９１８ 年 １０ 月中止,转而启动一个更为激进的设计。该舰排水量 １２,５８５ 吨,采用 ２ 轴 ２ 涡轮 布洛姆与福斯 齿轮减速涡轮机动力,在公海可达 ２１ 节。载机量:１３－１９ 架水上飞机及 １０ 架轮式飞机。德国随后计划将在汉堡布洛姆与福斯 船厂建造中的意大利客船奥索尼亚号改装为「飞机运输舰」(Flugzeugdampfer),这是一种水上飞机母舰与航母的混合设计。该舰计划搭载最多 １９ 架水上飞机和 １０ 架陆基飞机。与同时代的其他航母设计相同,它设有两层飞行甲板--尾部为大型降落甲板,舰首为较短的起飞甲板,飞机可直接从机库起飞。与当时英国现役航母不同的是,奥索尼亚号计划在飞行甲板上设置岛式上层建筑--这一特征后来被所有航母采用。该项目虽于 １９１８ 年 １０ 月启动,但由于 １９１８ 年停战而未能完工,未完工的舰体于 １９２２ 年在船厂拆毁。
 
 
 
-; _________________________________________ ITALIAN NAVAL UNITS _________________________________________
-
+; _________________________________________ 意大利海军舰艇 _________________________________________
 
 #PRTO_Gunboat_Italy
-^This is a pre-placed unit for Italy and it cannot be upgraded. 
+^这是意大利的预设单位,无法升级。
 ^
-^{Bonuses:} None  
+{加成:}无
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告！}此单位将在海洋地块$LINK<沉没=GCON_Sink>！
 ^
-^Click $LINK<here=GCON_BB_Italian> to learn more about the generational evolution of Regia Marina battleships in AoI. 
+^点击$LINK<此处=GCON_BB_Italian>可了解帝国时代(AoI)中皇家意大利海军战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
-
+{常规总生命值:}３ (More...)
 
 #PRTO_Re_Umberto
-^The Re Umberto-class is Italy's first generation pre-dreadnought battleship. It is pre-placed, and cannot be built. It $LINK<disappears=GCON_Obsolete> from your build queue once $LINK<Saint Bon-class battleships=PRTO_St_Bon> are available.
+^翁贝托级是意大利第一代前无畏舰战列舰。该舰为预设单位,无法建造。当$LINK<圣博纳级战列舰=PRTO_St_Bon>可用时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成:}无
 ^
-^Click $LINK<here=GCON_BB_Italian> to learn more about the generational evolution of Regia Marina battleships in AoI. 
+^点击$LINK<此处=GCON_BB_Italian>可了解帝国时代(AoI)中皇家意大利海军战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
+{常规总生命值:}４ (More...)
 #DESC_PRTO_Re_Umberto
-^{General Characteristics}:
+{一般性能:}
 ^
-^Laid Down: July 10, 1884
-^Standard Displacement: 13,673 tons
-^Length Overall: 127.6m (418ft 8in)
-^Beam: 23.44m (77ft) 
-^Draft: 9.29  m (30ft 6in)
-^Main Engines Horsepower  19 500
-^Max Speed: 18.5 knots
-^Range:  4000  miles (7.400km) at 10 knots
-^Complement:  733
-^Cruising Endurance: 14 days
-^Armor:  4 In (10cm) Belt; 3 In (7,5cm) Deck; 11.8 In (30cm) Conning Tower; 4 In Turret; 13.75 In (35cm)
-Barbette; 2 (5cm) In Secondary Turrets
-^Machinery: Reciprocating; Boilers: 18; Shafts: 2
-^Armament: Gun 2 X IT 13.5in 340mm 30cal Twin, Gun 8 X IT 6in 15.2cm 40cal Single, Gun 16 X IT 4.7in 12cm 40cal
-Single, Gun 16 X IT 57mm 43cal 6pdr Single, 5 x Torpedo tubes
+^铺设时间:１８８４ 年 ７ 月 １０ 日
+^标准排水量:１３,６７３ 吨
+^全长:１２７.６ 米（４１８ 英尺 ８ 英寸）
+^船宽:２３.４４ 米（７７ 英尺）
+^吃水:９.２９ 米（３０ 英尺 ６ 英寸）
+^主机马力:１９,５００
+^最高航速:１８.５ 节
+^航程:４,０００ 海里（７,４００ 公里）航速 １０ 节
+^乘员:７３３ 人
+^续航力:１４ 天
+^装甲:４ 英寸（１０ 厘米）舷侧；３ 英寸（７.５ 厘米）甲板；１１.８ 英寸（３０ 厘米）司令塔；４ 英寸炮塔；１３.７５ 英寸（３５ 厘米）炮塔座；２ 英寸（５ 厘米）副炮塔
+^动力装置:往复式蒸汽机；锅炉:１８ 台；轴:２ 根
+^武器:主炮 ２ × 意制 １３.５ 英寸 ３４０ 毫米 ３０ 倍径 双联装；火炮 ８ × 意制 ６ 英寸 １５.２ 厘米 ４０ 倍径 单装；火炮 １６ × 意制 ４.７ 英寸 １２ 厘米 ４０ 倍径 单装；火炮 １６ × 意制 ５７ 毫米 ４３ 倍径 ６ 磅 单装；５ 具鱼雷发射管
 ^
-^Umberto Class Ships - ITA Re Umberto, ITA Sardegna, ITA Sicilia
-
+^翁贝托级舰艇:意 翁贝托号、意 撒丁岛号、意 西西里号
 
 #PRTO_St_Bon
-^The Ammiraglio Di Saint Bon-class is Italy's second generation pre-dreadnought battleship. It $LINK<disappears=GCON_Obsolete> from your build queue once $LINK<Regina Margherita-class battleships=PRTO_Margherita> are available.
+^圣博纳上将级是意大利第二代前无畏舰战列舰。当$LINK<玛格丽塔王后级战列舰=PRTO_Margherita>可用时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成:}无
 ^
-^Click $LINK<here=GCON_BB_Italian> to learn more about the generational evolution of Regia Marina battleships in AoI. 
+^点击$LINK<此处=GCON_BB_Italian>可了解帝国时代(AoI)中皇家意大利海军战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
+{常规总生命值:}４ (More...)
 #DESC_PRTO_St_Bon
-^{General Characteristics}:
+{一般性能:}
 ^
-^Laid Down: July 18, 1893
-^Built By: Castellamare Di Stabia Shipyard
-^Displacement: 10,082 tons
-^Length Overall: 111.8m (366ft 10in) 
-^Beam: 21.12m (69ft 3in) 
-^Draft: 7.69m (25ft 3in)
-^Shafts:  3; Main Engines Horsepower:  14,296
-^Max Speed: 18.3 knots (34km/h)
-^Range: 3400 miles (6300km)
-^Complement  557
-^Cruising Endurance: 12 days at 10 knots
-^Armor:  9.8 In (25cm) Belt; 2.75 (7cm) In Deck; 9.8 In (25cm) Conning Tower; 9.8 In Turret; 5.9 In (15cm)
-Citadel
-^Machinery: Reciprocating; Boilers:  12
-^Armament: Gun 2 X IT 10in 250mm 40cal Model 1899, Gun 8 X IT 6in 152mm 40cal Single, Gun 8 X IT 4.7in 120mm 40cal
-Single,  Gun 8 X IT 57mm 43cal 6pdr Single; 4 X 18 inch (46cm) torpedo tubes
+^铺设时间:１８９３ 年 ７ 月 １８ 日
+^建造厂:斯塔比亚海堡船厂
+^排水量:１０,０８２ 吨
+^全长:１１１.８ 米（３６６ 英尺 １０ 英寸）
+^船宽:２１.１２ 米（６９ 英尺 ３ 英寸）
+^吃水:７.６９ 米（２５ 英尺 ３ 英寸）
+^轴数:３；主机马力:１４,２９６
+^最高航速:１８.３ 节（３４ 公里／小时）
+^航程:３,４００ 海里（６,３００ 公里）
+^乘员:５５７ 人
+^续航力:１２ 天 航速 １０ 节
+^装甲:９.８ 英寸（２５ 厘米）舷侧；２.７５ 英寸（７ 厘米）甲板；９.８ 英寸（２５ 厘米）司令塔；９.８ 英寸炮塔；５.９ 英寸（１５ 厘米）中央堡
+^动力装置:往复式蒸汽机；锅炉:１２ 台
+^武器:主炮 ２ × 意制 １０ 英寸 ２５０ 毫米 ４０ 倍径 １８９９ 型；火炮 ８ × 意制 ６ 英寸 １５２ 毫米 ４０ 倍径 单装；火炮 ８ × 意制 ４.７ 英寸 １２０ 毫米 ４０ 倍径 单装；火炮 ８ × 意制 ５７ 毫米 ４３ 倍径 ６ 磅 单装；４ × １８ 英寸（４６ 厘米）鱼雷发射管
 ^
-^Ship:  ITA Ammiraglio Di Saint Bon, ITA Emanuele Filiberto
-
+^舰艇:意 圣博纳上将号、意 埃马努埃莱·菲利贝尔托号
 
 #PRTO_Margherita
-^The Regina Margherita-class is Italy's third generation pre-dreadnought battleship, and it $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Regina Elena-class battleships=PRTO_Elena> are available.
+^玛格丽塔王后级是意大利第三代前无畏舰战列舰。当$LINK<埃琳娜王后级战列舰=PRTO_Elena>可用时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成:}无
 ^
-^Click $LINK<here=GCON_BB_Italian> to learn more about the generational evolution of Regia Marina battleships in AoI. 
+^点击$LINK<此处=GCON_BB_Italian>可了解帝国时代(AoI)中皇家意大利海军战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
+{常规总生命值:}４ (More...)
 #DESC_PRTO_Margherita
-^The Regina Margheritas were the last major project of Engineer General Benedetto Brin, and combined firepower with good protection, although the long building times led to them being obsolete on completion.
+^玛格丽塔王后级是海军工程师贝内代托·布林将军的最后一项重大工程,集火力与良好防护于一体,然而由于建造周期过长,完工时已显落后。
 ^
-^{General Characteristics}:
+{一般性能:}
 ^
-^Laid down: 20th November 1898
-^Launched: 30th May 1901
-^Completed: 14th April 1904
-^Builders: Royal Naval Yard, La Spezia, Italy
-^Complement: 820
-^Displacement: 13400 tons std, 14319 tons max
-^Length: 454ft 9in (138,6m) 
-^Beam: 78ft 3in (23,8m) 
-^Draft: 28ft 9in (8,8m)
-^Armament: Main guns 4 x 12in (305mm)(2 x 2), Secondary guns 4 x 8in (203mm)(4 x 1), Torpedo tubes 4 x 17.7in (45cm),
-Other weapons 12 x 6in (152mm),  20 x 3in (76mm), 2 x 47mm, 2 x 37mm, 2 x 10mm
-^Armor: Belt: 6in (15cm); Deck: 3.1in (8cm); Turrets: 7.9in (20cm)
-^Machinery: Engines 2 x triple expansion; Power output: 21790ihp: Shafts: 2
-^Speed: 20kts
-^Range: 5000 miles at 10kts
+^铺设时间:１８９８ 年 １１ 月 ２０ 日
+^下水时间:１９０１ 年 ５ 月 ３０ 日
+^完工时间:１９０４ 年 ４ 月 １４ 日
+^建造厂:意大利拉斯佩齐亚皇家海军船厂
+^乘员:８２０ 人
+^排水量:标准 １３,４００ 吨；满载 １４,３１９ 吨
+^全长:４５４ 英尺 ９ 英寸（１３８.６ 米）
+^船宽:７８ 英尺 ３ 英寸（２３.８ 米）
+^吃水:２８ 英尺 ９ 英寸（８.８ 米）
+^武器:主炮 ４ × １２ 英寸（３０５ 毫米）（２ × ２）；副炮 ４ × ８ 英寸（２０３ 毫米）（４ × １）；鱼雷发射管 ４ × １７.７ 英寸（４５ 厘米）；其他武器 １２ × ６ 英寸（１５２ 毫米）、２０ × ３ 英寸（７６ 毫米）、２ × ４７ 毫米、２ × ３７ 毫米、２ × １０ 毫米
+^装甲:舷侧:６ 英寸（１５ 厘米）；甲板:３.１ 英寸（８ 厘米）；炮塔:７.９ 英寸（２０ 厘米）
+^动力装置:发动机 ２ × 三胀式；输出功率:２１,７９０ 轴马力；轴:２
+^航速:２０ 节
+^航程:５,０００ 海里 航速 １０ 节
 ^
-^Margherita Class Ships - ITA Benedetto Brin, ITA Regina Margherita
-
+^玛格丽塔级舰艇:意 贝内代托·布林号、意 玛格丽塔王后号
 
 #PRTO_Elena
-^The Regina Elena-class is Italy's first generation dreadnought battleship. It cannot be upgraded, but $LINK<disappears=GCON_Obsolete> from the build queue when the $LINK<Dante Alighieri-class dreadnought=PRTO_Dante_Alighieri> becomes available.
+^埃琳娜王后级是意大利第一代无畏舰战列舰。该舰不可升级,但当$LINK<但丁·阿利吉耶里级无畏舰=PRTO_Dante_Alighieri>可用时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<护航船队=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_BB_Italian> to learn more about the generational evolution of Regia Marina battleships in AoI. 
+^点击$LINK<此处=GCON_BB_Italian>可了解帝国时代(AoI)中皇家意大利海军战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
-
+{常规总生命值:}５ (More...)
 #DESC_PRTO_Elena
-^{General Characteristics}:
+{一般性能:}
 ^
-^Laid down: June 11, 1904
-^Displacement: 13,914,00 tons
-^Length: 144.6m (474ft 5 in) 
-^Beam: 22.4m (73ft 6in) 
-^Draft: 8.58m (28ft 2in)
-^Machinery: 28 boilers; 2 shafts; Normal HP: 19000 HP
-^Speed: 20 knots (37 km/h)
-^Complement: 764
-^Armament: 8 x Main gun 304mm (12in) /L=40 (Mk IX), Secondary gun: 12 x 203mm (8in) /L=45, 16 QF gun 76 /L=40; 2
-torpedo tubes
+^铺设时间:１９０４ 年 ７ 月 １１ 日
+^排水量:１３,９１４,００ 吨
+^全长:１４４.６ 米（４７４ 英尺 ５ 英寸）
+^船宽:２２.４ 米（７３ 英尺 ６ 英寸）
+^吃水:８.５８ 米（２８ 英尺 ２ 英寸）
+^动力装置:２８ 台锅炉；２ 轴；常规马力:１９,０００
+^航速:２０ 节（３７ 公里／小时）
+^乘员:７６４ 人
+^武器:主炮 ８ × ３０４ 毫米（１２ 英寸）／L=４０（Ｍｋ ＩＸ）；次炮 １２ × ２０３ 毫米（８ 英寸）／L=４５；速射炮 １６ × ７６／L=４０；２ 具鱼雷发射管
 ^
-^Regina Elena Class Ships - ITA Regina Elena, ITA Vittorio Emanuelle, ITA Napoli, ITA Roma
-
+^埃琳娜王后级舰艇:意 埃琳娜王后号、意 维托里奥·埃马努埃莱号、意 那不勒斯号、意 罗马号
 
 #PRTO_Dante_Alighieri
-^The Dante Alighieri-class is Italy's second generation dreadnought design, and it may not be upgraded. It $LINK<disappears=GCON_Obsolete> from the build queue when the $LINK<Conte di Cavour-class battleship=PRTO_Cavour> becomes available.
+^但丁·阿利吉耶里级是意大利第二代无畏舰设计,可能无法升级。当$LINK<卡沃尔级战列舰=PRTO_Cavour>可用时,它将从建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<海军火力支援=GCON_NGFS>；$LINK<护航船队=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_BB_Italian> to learn more about the generational evolution of Regia Marina battleships in AoI. 
+^点击$LINK<此处=GCON_BB_Italian>可了解帝国时代(AoI)中皇家意大利海军战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 8 (More...)
-
+{常规总生命值:}８ (More...)
 #DESC_PRTO_Dante_Alighieri
-^Laid down on June 6, 1909, launched on August 20, 1910 and commissioned on January 15, 1913, Dante Alighieri carried a main armament of twelve 12 inch main guns mounted three per turret; one centerline forward, one centerline aft and two centerline amidships that could fire to both sides. Dante Alighieri was the only ship in its battleship class and was the first Italian dreadnought. She was designed by Vittorio Cuniberti, an early advocate of the all-big-gun battleship.
+^但丁·阿利吉耶里号于 １９０９ 年 ７ 月 ６ 日铺设,１９１０ 年 ８ 月 ２０ 日下水,１９１３ 年 １ 月 １５ 日服役,搭载主炮 １２ 门 １２ 英寸舰炮,每座炮塔装 ３ 门--舰首中轴线 １ 座、舰尾中轴线 １ 座、舷中 ２ 座（可向两舷射击）。但丁·阿利吉耶里号是该战列舰级中唯一的一艘,也是意大利首艘无畏舰。该舰由维托里奥·库尼贝尔蒂设计,他是最早倡导全大口径火炮战列舰的先驱者之一。
 ^
-^{General Characteristics}:
+{一般性能:}
 ^
-^Displacement: 19,552 tons standard, 21,600 tons full load
-^Length: 168.1 m
-^Beam: 26.6 m
-^Draught: 8.8 m
-^Propulsion: 4 shaft Parsons geared turbines, 23 boilers (7 oil fired, 16 mixed fired) 32,000 hp
-^Speed: 22 knots (41 km/h)
-^Range: 4,800 nautical miles (8,890 km) at 10 knots (19 km/h)
-^Complement: 981
-^Armament: 12 - 305 mm (12 inch) guns (4x3); 20 - 120 mm guns (4x2 turrets and 12 x1 casemates; 13 - 76 mm guns; 3 - 450 mm torpedo tubes
-^Armour: Krupp Cemented Armour - Belt: 254 mm; Deck: 38 mm; Conning tower: 305 mm; Turrets: 254 mm; Secondary battery: 98 mm
-
+^排水量:标准 １９,５５２ 吨；满载 ２１,６００ 吨
+^全长:１６８.１ 米
+^船宽:２６.６ 米
+^吃水:８.８ 米
+^动力装置:４ 轴帕森斯式齿轮减速涡轮机,２３ 台锅炉（７ 台燃油,１６ 台混烧）３２,０００ 马力
+^航速:２２ 节（４１ 公里／小时）
+^航程:４,８００ 海里（８,８９０ 公里）航速 １０ 节（１９ 公里／小时）
+^乘员:９８１ 人
+^武器:１２ 门 ３０５ 毫米（１２ 英寸）舰炮（４ × ３）；２０ 门 １２０ 毫米舰炮（４ × ２ 炮塔及 １２ × １ 炮廓）；１３ 门 ７６ 毫米舰炮；３ 具 ４５０ 毫米鱼雷发射管
+^装甲:克虏伯渗碳钢装甲--舷侧:２５４ 毫米；甲板:３８ 毫米；司令塔:３０５ 毫米；炮塔:２５４ 毫米；副炮炮廓:９８ 毫米
 
 #PRTO_Cavour
-^The Conte di Cavour-class is Italy's third generation dreadnought battleship, and it $LINK<disappears=GCON_Obsolete> once the $LINK<Andrea
-Doria-class Super Dreadnought=PRTO_Doria> is available.
+^卡沃尔级是意大利第三代无畏战列舰,且一旦
+$LINK<安德烈亚·多里亚级超级无畏舰=PRTO_Doria>可用,它就会$LINK<退役=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:}$LINK<舰炮支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_BB_Italian> to learn more about the generational evolution of Regia Marina battleships in AoI. 
+^点击$LINK<此处=GCON_BB_Italian>了解帝国时代(AoI)中意大利皇家海军(Regia Marina)战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 9 (More...)
+^{常规生命值:}９(More...)
 
 #DESC_PRTO_Cavour
-^The Conte di Cavour-class was named after the Italian statesman Count Camillo Benso di Cavour. 
+^卡沃尔级以意大利政治家卡米洛·奔索·迪·卡沃尔伯爵命名。
 ^
-^{General Characteristics}:
+^{一般特性}:
 ^
-^Laid down: 1910 
-^Launched: 1911 
-^Commissioned: 1915
-^Displacement: 23,088 tons standard, 25,086 tons full load
-^Length: 176.1m (577ft 9in)  
-^Beam: 28m (91ft 10in) 
-^Draft: 9.4m (30ft 10in)
-^Propulsion: 20 boilers, 4 shafts, 31,000 hp
-^Speed: 21.5 knots (41 km/h)
-^Range: 4,800 miles (9000km) at 10 knots
-^Complement: 1,000
-^Armament: 13 305mm (12in)/46 mm, 18 120 mm (4,75in) /50 mm, 16 76 mm(3")/50 mm, 6 76/40 mm, 3 450 mm (17,7") torpedo
-launchers
-^Armor: max 280 mm (vertical),111 mm (horizontal)
+^铺设:１９１０年
+^下水:１９１１年
+^服役:１９１５年
+^排水量:２３,０８８吨标准,２５,０８６吨满载
+^全长:１７６.１米(５７７英尺９英寸)
+^舰宽:２８米(９１英尺１０英寸)
+^吃水:９.４米(３０英尺１０英寸)
+^动力:２０台锅炉,４轴,３１,０００马力
+^航速:２１.５节(４１千米/小时)
+^航程:４,８００英里(９,０００千米)/１０节
+^乘员:１,０００
+^武器:１３门３０５毫米(１２英寸)/４６炮、１８门１２０毫米(４.７５英寸)/５０炮、１６门７６毫米(３英寸)/５０炮、６门７６/４０炮、３具４５０毫米(１７.７英寸)鱼雷
+发射管
+^装甲:舷侧最大２８０毫米,水平１１１毫米
 ^
-^Conti di Cavour Class Ships - ITA Conte di Cavour. ITA Guilio Cesare, ITA Leonardo da Vinci
+^卡沃尔级舰艇：意大利卡沃尔号、意大利朱利奥·凯撒号、意大利列奥纳多·达·芬奇号
 
 
 #PRTO_Doria
-^The Andrea Doria-class is Italy's first generation super dreadnought battleship. It cannot be upgraded, and it $LINK<disappears=GCON_Obsolete> once the $LINK<Francesco Caracciolo-class Super Dreadnought=PRTO_Caracciolo> is available.
+^安德烈亚·多里亚级是意大利第一代超级无畏战列舰,无法升级,且一旦$LINK<弗朗切斯科·卡拉乔洛级超级无畏舰=PRTO_Caracciolo>可用,它就会$LINK<退役=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{加成:}$LINK<舰炮支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空=GCON_AAA>
 ^
-^Click $LINK<here=GCON_BB_Italian> to learn more about the generational evolution of Regia Marina battleships in AoI. 
+^点击$LINK<此处=GCON_BB_Italian>了解帝国时代(AoI)中意大利皇家海军(Regia Marina)战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 10 (More...)
+^{常规生命值:}１０(More...)
 
 #DESC_PRTO_Doria
-^Andrea Doria originally carried a main armament of thirteen 12 inch (305mm) main guns with three turrets having three guns each and two turrets having two guns each; two centerline superfiring forward, two centerline super-firing aft and one centerline amidships that could fire to both sides. The higher superfiring turrets fore and aft  were the ones with only two guns. The class was powered by turbines with both oil-fired and coal-fired boilers and supplementary oil burners. Compared to contemporary foreign battleships, the Andrea Doria Class was slightly faster, slightly under armed (the 12 inch (305mm) gun was rapidly being replaced by something larger in most navies) and not as well protected. The name honored a long-lived Genoese admiral (1466-1560) who fought for just about everybody at one time or another and lost about as many battles as he won.
+^安德烈亚·多里亚号最初装备十三门１２英寸(３０５毫米)主炮,三座三联装炮塔与两座双联装炮塔;两座中线前部上层炮塔、两座中线后部上层炮塔和一座中线舷侧炮塔(可向两侧射击)。前后的较高上层炮塔为双联装。该级舰由蒸汽轮机驱动,使用燃油与燃煤混合锅炉及辅助燃油燃烧器。与同期国外战列舰相比,安德烈亚·多里亚级航速略快,但火力略逊(多数海军正迅速以更大口径主炮取代１２英寸(３０５毫米)炮),且防护稍弱。其舰名纪念一位享年甚长的热那亚海军上将(１４６６－１５６０),他曾先后效力于几乎所有势力,胜败参半。
 ^
-^{General Characteristics}:
+^{一般特性}:
 ^
-^Built by: La Spezia Shipyard
-^Laid down: March 24, 1912 
-^Launched: March 30, 1913 
-^Commissioned: June 13, 1916
-^Displacement: 26,400 tons
-^Armor: 10 inch (25cm) belt, 3.9 inch (10cm) deck, 11 inch (28cm) turrets, 11 inch conning tower
-^Overall Length: 612 feet (186,5m) 
-^Beam: 92 feet (28m) 
-^Draft: 31 feet (6,4m)
-^Speed: 22 knots (41km/h)
-^Prop: Steam turbines, 20 boilers, 4 shafts, 30,000 hp
-^Crew: 1233
-^Armament: 3 triple, 2 dual 12" (305mm)/46, 14 single 6" (152mm)/45, 13 single 3" (76mm)/50; 6x3"/50 anti-aircraft;
-3x17.7 inch (46cm) Torpedo Tubes (submerged)
+^建造方:拉斯佩齐亚船厂
+^铺设:１９１２年３月２４日
+^下水:１９１３年３月３０日
+^服役:１９１６年６月１３日
+^排水量:２６,４００吨
+^装甲:１０英寸(２５厘米)舷侧、３.９英寸(１０厘米)甲板、１１英寸(２８厘米)炮塔、１１英寸指挥塔
+^全长:６１２英尺(１８６.５米)
+^舰宽:９２英尺(２８米)
+^吃水:３１英尺(６.４米)
+^航速:２２节(４１千米/小时)
+^动力:蒸汽轮机,２０台锅炉,４轴,３０,０００马力
+^乘员:１,２３３
+^武器:３座三联装、２座双联装１２英寸(３０５毫米)/４６炮;１４门单装６英寸(１５２毫米)/４５炮;１３门单装３英寸(７６毫米)/５０炮;６门３英寸(７６毫米)/５０防空炮;
+３具１７.７英寸(４６厘米)水下鱼雷发射管
 ^
-^Andrea Doria Class Ships -  Andrea Doria, Caio Dulio
+^安德烈亚·多里亚级舰艇：安德烈亚·多里亚号、凯奥·杜伊利奥号
 
 
 #PRTO_Caracciolo
-^The Francesco Caracciolo-class is Italy's final super-dreadnought battleship class, and cannot be upgraded.
+^弗朗切斯科·卡拉乔洛级是意大利最终超级无畏战列舰级,无法升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{加成:}$LINK<舰炮支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空=GCON_AAA>
 ^
-^Click $LINK<here=GCON_BB_Italian> to learn more about the generational evolution of Regia Marina battleships in AoI. 
+^点击$LINK<此处=GCON_BB_Italian>了解帝国时代(AoI)中意大利皇家海军(Regia Marina)战列舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 12  (More...)
+^{常规生命值:}１２(More...)
 
 #DESC_PRTO_Caracciolo
-^These ships followed the Doria class and were laid down starting in 1914. WW1 interrupted construction on them and they were never completed. Scheduled completion was in 1917.
+^这些舰艇是多里亚级的后继,自１９１４年起陆续开工。WW１中断了它们的建造,均未能完工。原计划于１９１７年完工。
 ^
-^{General Characteristics}:
+^{一般特性}:
 ^
-^Laid down: 1914 but never completed
-^Displacement as Designed: 31,400 tons normal
-^Belt Armor 11.8 inches (30cm); Deck Armor 2 inches (5cm); Main Turret Armor 15.75 inches (40cm)
-^Overall Length: 661 feet (201,6m) 
-^Beam: 97 feet (29.6m) 
-^Draft: 31 feet (6,4m)
-^Speed: 28 knots (52km/h)
-^Prop: Steam turbines, 20 boilers, 4 shafts, 105,000 hp,
-^Crew: 1480
-^Armament: 8 15" (381mm)/40, 12 single 6" (152mm)/45, 8 single 4" (102mm)/45; 12-40mm/39 MG;
-^4x17.7 inch (46cm) Torpedo Tubes
+^铺设:１９１４年,未能完工
+^设计排水量:３１,４００吨正常
+^舷侧装甲１１.８英寸(３０厘米);甲板装甲２英寸(５厘米);主炮塔装甲１５.７５英寸(４０厘米)
+^全长:６６１英尺(２０１.６米)
+^舰宽:９７英尺(２９.６米)
+^吃水:３１英尺(６.４米)
+^航速:２８节(５２千米/小时)
+^动力:蒸汽轮机,２０台锅炉,４轴,１０５,０００马力
+^乘员:１,４８０
+^武器:８门１５英寸(３８１毫米)/４０炮;１２门单装６英寸(１５２毫米)/４５炮;８门单装４英寸(１０２毫米)/４５炮;１２门４０毫米/３９机枪
+^４具１７.７英寸(４６厘米)鱼雷发射管
 ^
-^Caracciolo Class Ships -  Francesco Carracciolo, Cristoforo Colombo, Marcantonio Colonna, Francesco Morosini
+^卡拉乔洛级舰艇:弗朗切斯科·卡拉乔洛号、克里斯托福罗·哥伦布号、马尔坎托尼奥·科隆纳号、弗朗切斯科·莫罗西尼号
 
 
 #PRTO_Lombardia
-^The Lombardia-class is the first and only Italian protected cruiser class. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Pisa-class Cruiser=PRTO_Pisa>.
+^伦巴第级是意大利首级且唯一的防护巡洋舰级。它会$LINK<升级=GCON_Upgrade>为$LINK<比萨级巡洋舰=PRTO_Pisa>。
 ^
-^{Bonuses:} None 
+^{加成:}无
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规生命值:}４(More...)
 
 #DESC_PRTO_Lombardia
-^The Lombardias were also called the "Regions Class" cruisers.
+^伦巴第级亦被称为大区级巡洋舰。
 ^
-^{General Characteristics}:
+^{一般特性}:
 ^
-^Laid down: 19th November 1888 
-^Launched: 12th July 1890 
-^Completed: 16th February 1893
-^Builders: Royal Naval Yard, Castellamare di Stabia
-^Complement 255
-^Displacement 2281 tons std, 2460 tons max
-^Length: 278ft 3in (84,8m) 
-^Beam: 39ft 4in (12m) 
-^Draft: 15ft 9in (4,8m)
-^Armament: Main guns: 4 x 6in (152mm) 
-^Secondary guns: 6 x 4.7in (120mm) 
-^Torpedo tubes 2 x 17.7in (45cm) 
-^Other Weapons: 10 x 57mm (2,25")
-^Armour Deck: 2in; Conning Tower: 1.9 in
-^Machinery: 2 x vertical triple expansion; Power output 6842ihp; 2 shafts.
-^Speed: 17.8kts (33 km/h)
-^Range: 2100 miles (3900km) at 10kts
+^铺设:１８８８年１１月１９日
+^下水:１８９０年７月１２日
+^建成:１８９３年２月１６日
+^建造方:斯塔比亚海堡皇家海军船厂
+^乘员:２５５
+^排水量:２,２８１吨标准,２,４６０吨最大
+^全长:２７８英尺３英寸(８４.８米)
+^舰宽:３９英尺４英寸(１２米)
+^吃水:１５英尺９英寸(４.８米)
+^武器:主炮:４门６英寸(１５２毫米)
+^副炮:６门４.７英寸(１２０毫米)
+^鱼雷发射管:２具１７.７英寸(４５厘米)
+^其他武器:１０门５７毫米(２.２５英寸)
+^装甲甲板:２英寸;指挥塔:１.９英寸
+^机械:２座立式三胀式;功率６,８４２指示马力;２轴
+^航速:１７.８节(３３千米/小时)
+^航程:２,１００英里(３,９００千米)/１０节
 ^
-^Lombardia Class Ships - ITA Elba, ITA Etruria, ITA Lombardia, ITA Puglia, ITA Umbria
+^伦巴第级舰艇:意大利厄尔巴号、意大利托斯卡纳号、意大利伦巴第号、意大利普利亚号、意大利翁布里亚号
 
 
 #PRTO_Cruiser_Italy
-^This is a pre-placed unit for the Regia Marina. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Pisa-class
-Cruiser=PRTO_Pisa>.
+^这是意大利皇家海军(Regia Marina)的预设单位。它会$LINK<升级=GCON_Upgrade>为$LINK<比萨级
+巡洋舰=PRTO_Pisa>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:}$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Cruisers_Italian> to learn more about the generational evolution of Regia Marina cruisers in AoI. 
+^点击$LINK<此处=GCON_Cruisers_Italian>了解帝国时代(AoI)中意大利皇家海军(Regia Marina)巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规生命值:}２(More...)
 
 #DESC_PRTO_Cruiser_Italy
-^The evolution of the armoured cruiser follows that of their larger cousins, generally growing in size and capability.
-The conversion from sail to steam resulted in the armored cruiser, essentially a small battleship. This occurred so
-rapidly during the late nineteenth century battleships only a few years old could be outperformed by cruisers of the
-next building run. The USA's Great White Fleet was rendered obsolete in this fashion only a few years after it sailed.
-During this time it was not uncommon for fleets to contain the very latest of an older generation as well as the latest
-designs, which were generally much larger.
+^装甲巡洋舰的发展沿袭其更大型同类的轨迹,通常在尺寸与作战能力上不断增长。
+由帆船到蒸汽的转变催生了装甲巡洋舰,本质上即小型战列舰。这一过程在十九世纪末异常迅速,
+使得仅数年舰龄的战列舰在下一次建造批次中即被新式巡洋舰超越。美国大白舰队即以此种方式
+在出航仅数年后即告过时。在此期间,舰队中同时拥有最新一代旧式舰艇与最新设计的情况颇为常见,
+后者通常远大于前者。
 
 
 #PRTO_Garibaldi
-^The Garibaldi-class is Italy's first generation cruiser design, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<San Giorgio-class
-Cruiser=PRTO_San_Giorgio>.
+^加里波第级是意大利第一代巡洋舰设计,且会$LINK<升级=GCON_Upgrade>为$LINK<圣乔治级
+巡洋舰=PRTO_San_Giorgio>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:}$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Cruisers_Italian> to learn more about the generational evolution of Regia Marina cruisers in AoI. 
+^点击$LINK<此处=GCON_Cruisers_Italian>了解帝国时代(AoI)中意大利皇家海军(Regia Marina)巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规生命值:}４(More...)
 
 #DESC_PRTO_Garibaldi
-^The Garibaldi class was another outstanding design, and were largely responsible for the popularity of armoured cruisers as additions to the battle line in the late 1890s. In an unusual combination for Italian ships, the Garibaldis sacrificed speed for fairly extensive armouring, while retaining a very heavy armament on a reasonable displacement. The design was so successful that the Italians had a hard time keeping the ships for their own navy--the first ships, to be named Giuseppe Garibaldi and Varese, were sold to Argentina. The second Giuseppe Garibaldi went to Spain, while Argentina returned to collect the second Varese and third  Giuseppe Garibaldi as well. The sixth, seventh, and eighth units of the class were finally commissioned into the Regia Marina.
+^加里波第级是又一杰出设计,在１８９０年代末对将装甲巡洋舰编入战列线这一流行做法贡献甚大。对意大利舰艇而言不同寻常的是,加里波第级牺牲速度以换取相当厚实的装甲,同时在合理排水量上保留了相当强大的火力。该设计如此成功,以致意大利难以将本级舰留为己用:前两艘以朱塞佩·加里波第号与瓦雷泽号为名售予阿根廷;第二艘朱塞佩·加里波第号转售西班牙;阿根廷再次接收第二艘瓦雷泽号与第三艘朱塞佩·加里波第号。本级第六、第七、第八艘最终编入意大利皇家海军(Regia Marina)服役。
 ^
-^{General Characteristics}:
+^{一般特性}:
 ^
-^Laid down: 1898
-^Completed: 1901
-^Displacement: 7,234 tons
-^Armament: Primary weapons: 1 x 10-inch (254mm) 40 cal. 
-^Secondary weapons: 2 x 8-inch (203mm) 45 cal. quick-firing;
-^Tertiary weapons: 14 x 6-inch (152mm) 40 cal.
-^Maximum armor belt thickness: 4.8-inch (122mm)
-^Maximum speed: 19.3 - 20.02 knots (37 km/h)
+^铺设:１８９８年
+^建成:１９０１年
+^排水量:７,２３４吨
+^武器:主炮:１门１０英寸(２５４毫米)/４０倍径
+^副炮:２门８英寸(２０３毫米)/４５倍径速射炮
+^第三级武器:１４门６英寸(１５２毫米)/４０倍径
+^最大舷侧装甲厚度:４.８英寸(１２２毫米)
+^最高航速:１９.３－２０.０２节(３７千米/小时)
 ^
-^Garibaldi Class Ships (Italy only) - ITA Giuseppe Garibaldi, ITA Varese, ITA Francesco Ferruccio
+^加里波第级舰艇(意大利):意大利朱塞佩·加里波第号、意大利瓦雷泽号、意大利弗朗切斯科·费鲁乔号
 
 
 #PRTO_Pisa
-^The Pisa-class is Italy's second generation cruiser design, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<San Giorgio-class cruiser=PRTO_San_Giorgio> is available.
+^比萨级是意大利第二代巡洋舰设计,无法升级。一旦$LINK<圣乔治级巡洋舰=PRTO_San_Giorgio>可用,它就会从建造队列中$LINK<退役=GCON_Obsolete>。
 ^
-^The $LINK<Balcan Nations=GCON_Cruisers_Balcan> also use this class.
+^$LINK<巴尔干诸国=GCON_Cruisers_Balcan>亦使用此级。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:}$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Cruisers_Italian> to learn more about the generational evolution of Regia Marina cruisers in AoI. 
+^点击$LINK<此处=GCON_Cruisers_Italian>了解帝国时代(AoI)中意大利皇家海军(Regia Marina)巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规生命值:}４(More...)
 
 #DESC_PRTO_Pisa
-^These large and fast ships were heavily armed for their size. Indeed, the Royal Italian Navy originally classified them as second class  battleships and in some ways they were similar in concept to the British Invincible Class Battle cruisers.
+^这些大型快速舰艇火力在其吨位下相当强大。事实上,意大利皇家海军(Regia Marina)最初将其划为二等战列舰,其在设计理念上与英国无敌级战列巡洋舰有几分相似。
 ^
-^{General Characteristics}:
+^{一般特性}:
 ^
-^Built: Orlando At Livorno
-^Laid Down:  1905 Jul 01
-^Displacement: 10,200 tons
-^Length Overall: 459ft 4in (140m) 
-^Beam: 69ft (21m) 
-^Draft: 24ft (7.3m)
-^Main Engines Horsepower:  20,200 ihp, 2 shafts.
-^Max Speed: 23.3 knots (43 km/h)
-^Bunkerage: 1,570 tons
-^Range: 6,270 miles (11.600 km)
-^Complement:  684
-^Cruising Endurance: 23 days at 10 knots
-^Armor:  8 In (20cm) Belt; 1.75 (4,5cm) In Deck; 6.5 in (16,5cm) Barbette; 8 in Turret; 7 in (18cm) Conning Tower
+^建造方:奥兰多船厂(里窝那)
+^铺设:１９０５年７月１日
+^排水量:１０,２００吨
+^全长:４５９英尺４英寸(１４０米)
+^舰宽:６９英尺(２１米)
+^吃水:２４英尺(７.３米)
+^主机马力:２０,２００指示马力,２轴
+^最高航速:２３.３节(４３千米/小时)
+^储煤量:１,５７０吨
+^航程:６,２７０英里(１１,６００千米)
+^乘员:６８４
+^续航力:２３天/１０节
+^装甲:８英寸(２０厘米)舷侧;１.７５英寸(４.５厘米)甲板;６.５英寸(１６.５厘米)炮座;８英寸炮塔;７英寸(１８厘米)指挥塔
 
 
 #PRTO_San_Giorgio
-^The San Giorgio-class is Italy's third generation cruiser class. It cannot be upgraded.
+^圣乔治级是意大利第三代巡洋舰级,无法升级。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+^{加成:}$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_Cruisers_Italian> to learn more about the generational evolution of Regia Marina cruisers in AoI. 
+^点击$LINK<此处=GCON_Cruisers_Italian>了解帝国时代(AoI)中意大利皇家海军(Regia Marina)巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规生命值:}４(More...)
 
 #DESC_PRTO_San_Giorgio
-^{General Characteristics}:
+^{一般特性}:
 ^
-^Laid Down: July 4, 1905
-^Standard Displacement: 10,000 tons
-^Length Overall: 140m (459ft 4in) 
-^Beam  21m (69m) 
-^Draft: 7.3m (24m)
-^Main Engines Horsepower:  19,500, 2 shafts.
-^Max Speed: 23 knots (42,5 km/h)
-^Bunkerage: 1,550 tons
-^Range: 6,270 miles (11,600 km)
-^Complement:  643
-^Cruising Endurance: 23 days at 10 knots
-^Armor:  8 (20cm) In Belt; 1.75 In (4,5cm) Deck; 8 In Barbette; 5.25 In (13,3cm) Turret; 9.75 In (25cm) Conning
-Tower
-^Machinery Type:  Reciprocating, Boilers  14
-^Armament: Gun 2 X IT 10in 25cm 45cal Model 1906 Twin; Gun 4 X IT 7.5in 19cm 45cal C 1908 Twin;  Gun 16 X IT 3in 7.6cm
-45cal C 1911 Single
+^铺设:１９０５年７月４日
+^标准排水量:１０,０００吨
+^全长:１４０米(４５９英尺４英寸)
+^舰宽:２１米(６９英尺)
+^吃水:７.３米(２４英尺)
+^主机马力:１９,５００,２轴
+^最高航速:２３节(４２.５千米/小时)
+^储煤量:１,５５０吨
+^航程:６,２７０英里(１１,６００千米)
+^乘员:６４３
+^续航力:２３天/１０节
+^装甲:８英寸(２０厘米)舷侧;１.７５英寸(４.５厘米)甲板;８英寸炮座;５.２５英寸(１３.３厘米)炮塔;９.７５英寸(２５厘米)指挥
+塔
+^机型:往复式蒸汽机,锅炉１４座
+^武器:２×意大利１０英寸(２５厘米)/４５倍径１９０６型双联装炮;４×意大利７.５英寸(１９厘米)/４５倍径１９０８型双联装炮;
+１６×意大利３英寸(７.６厘米)/４５倍径１９１１型单装炮
 ^
-^San Giorgio Class Ships - ITA San Georgio
+^圣乔治级舰艇：意大利圣乔治号
 
 
 #PRTO_Bixio
-^The Nino Bixio-class is Italy's only light cruiser class. It cannot be upgraded and it $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Sirtori-class destroyer=GCON_Obsolete> is available.
+^尼诺·比克西奥级是意大利唯一的轻巡洋舰级。它无法升级,一旦$LINK<锡尔托里级驱逐舰=GCON_Obsolete>可用,它就会从建造队列中$LINK<退役=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+^{加成:}$LINK<快速护航／袭击商船=GCON_FE_CR>
 ^
-^Click $LINK<here=GCON_Cruisers_Italian> to learn more about the generational evolution of Regia Marina cruisers in AoI. 
+^点击$LINK<此处=GCON_Cruisers_Italian>了解帝国时代(AoI)中意大利皇家海军(Regia Marina)巡洋舰的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规生命值:}４(More...)
 ^
-^The Italians classified this ship as a "Scout".
+^意大利将该舰归类为侦察舰。
 
 #DESC_PRTO_Bixio
-^{Specifications:}
+^{规格:}
 ^
-^Displacement: 3,575 tons, 4,141 full load
-^Length: 429 feet 
-^Beam: 42 feet 
-^Draft: 13.4 feet
-^Speed: 28 knots top speed
-^Range: 3,000 nautical miles at 10 knots
-^Armament: 6 x 4.7 inch, 6 x 3 inch, 2 x 2 pounder AA, Torpedo tubes 2 x 18"
-^Armor: 1 5/8" amidships deck and 3/4" ends on the deck
+^排水量:３,５７５吨,４,１４１吨满载
+^全长:４２９英尺
+^舰宽:４２英尺
+^吃水:１３.４英尺
+^航速:２８节最高
+^航程:３,０００海里/１０节
+^武器:６门４.７英寸炮、６门３英寸炮、２门２磅防空炮、２具１８英寸鱼雷发射管
+^装甲:舯部甲板１又５/８英寸,艏艉甲板３/４英寸
 
 
 
 
 #PRTO_Lampo
-^The Lampo-class is Italy's first generation destroyer class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Soldati-Class
-Destroyer=PRTO_Soldati>.
+^兰波级是意大利第一代驱逐舰级,且会$LINK<升级=GCON_Upgrade>为$LINK<索尔达蒂级
+驱逐舰=PRTO_Soldati>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+^{加成:}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>
 ^
-^Click $LINK<here=GCON_DD_and_SS_Italian> to learn more about the generational evolution of Regia Marina torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Italian>了解帝国时代(AoI)中意大利皇家海军(Regia Marina)鱼雷艇、驱逐舰与潜艇的代际演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规生命值:}３(More...)
 
 #DESC_PRTO_Lampo
-^{General Characteristics}:
+^{一般特性}:
 ^
-^Displacement: 720 tons 
-^Length 196 feet 
-^Beam 21.5 feet 
-^Draft 8.75 feet
-^Armament 4 14 pounder, 2 18" torpedo tubes
-^Speed 31 knots 
-^Range 1100 miles at 15 knots
+^排水量:７２０吨
+^全长:１９６英尺
+^舰宽:２１.５英尺
+^吃水:８.７５英尺
+^武器:４门１４磅炮、２具１８英寸鱼雷发射管
+^航速:３１节
+^航程:１,１００英里/１５节
 
 
 
 
 #PRTO_Nembo
-^The Nembo-class is Italy's second generation destroyer class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Indomito-Class
-Destroyer=PRTO_Indomito>.
+^南博级是意大利第二代驱逐舰,可$LINK<升级=GCON_Upgrade>为
+$LINK<因多米托级驱逐舰=PRTO_Indomito>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+{加成:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制区域=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Italian> to learn more about the generational evolution of Regia Marina torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Italian>了解帝国时代(AoI)中意大利王国海军的鱼雷艇、驱逐舰及潜艇世代演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规命中点总数:} ３ (More...)
 
 #DESC_PRTO_Nembo
-^{General Characteristics}:
+{总体参数}:
 ^
-^Laid down: 1899
-^Standard Displacement: 386 tons
-^Length: 210ft (64m) 
-^Beam  19ft 6in (5.94m) 
-^Draft: 7ft 6in (2.29m)
-^Main Engines: 2 shaft VTE: 5,000 ihp
-^Max Speed: 30 knots
-^Complement:  51
-^Armament: 5 2.24in (57mm) QF; 4 14in (36cm) torpedo tubes
+^铺设龙骨: １８９９
+^标准排水量: ３８６ 吨
+^全长: ２１０ft （６４m） 
+^船宽 １９ft ６in （５.９４m） 
+^吃水: ７ft ６in （２.２９m）
+^主机: ２ 轴 VTE: ５,０００ ihp
+^最高速度: ３０ 节
+^编制: ５１
+^武备: ５ 门 ２.２４in （５７mm） QF; ４ 具 １４in （３６cm） 鱼雷发射管
 ^
-^Nembo Class Ships - ITA Aquilone, ITA Borea, ITA Zeffiro, ITA Espero
+^南博级舰艇 - 意 大风鹰、意 大东北风、意 大西风、意 大希望风
 
 
 #PRTO_Soldati
-^The Soldati-class is Italy's third generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the
-$LINK<Pilo-class=PRTO_Pilo> destroyer.
+^索尔达蒂级是意大利第三代驱逐舰,可$LINK<升级=GCON_Upgrade>为
+$LINK<皮洛级=PRTO_Pilo>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+{加成:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制区域=GCON_ZOC> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Italian> to learn more about the generational evolution of Regia Marina torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Italian>了解帝国时代(AoI)中意大利王国海军的鱼雷艇、驱逐舰及潜艇世代演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规命中点总数:} ３ (More...)
 
 #DESC_PRTO_Soldati
-^{General Characteristics}:
+{总体参数}:
 ^
-^Laid down: 1909
-^Displacement: 420 tons
-^Length: 211ft (64.3m) 
-^Beam  20ft (6m) 
-^Draft: 7ft (2.2m)
-^Main Engines: 2 shaft VTE: 5,000 ihp
-^Max Speed: 29 knots
-^Complement:  51
-^Armament: 4 14 pounder; 3 18in (45.5cm) torpedo tubes
+^铺设龙骨: １９０９
+^排水量: ４２０ 吨
+^全长: ２１１ft （６４.３m） 
+^船宽 ２０ft （６m） 
+^吃水: ７ft （２.２m）
+^主机: ２ 轴 VTE: ５,０００ ihp
+^最高速度: ２９ 节
+^编制: ５１
+^武备: ４ 门 １４ 磅炮; ３ 具 １８in （４５.５cm） 鱼雷发射管
 ^
-^Soldati Class Ships - Artigliere, Bersagliere, Corazziere, Garibaldino, Granatiere, Lanciere, Soldati, Alpino,
-Fuciliere, Pontiere, Ascaro.
+^索尔达蒂级舰艇 - 炮兵、狙击兵、装甲兵、游击战队员、掷弹兵、枪骑兵、士兵、阿尔卑斯山地兵、
+火枪手、架桥兵、侦察兵。
 
 
 #PRTO_Indomito
-^The Indomito-class is Italy's fourth generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Sirtori-class=PRTO_Sirtori> destroyer.
+^因多米托级是意大利第四代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<西尔托里级=PRTO_Sirtori>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制区域=GCON_ZOC>; $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Italian> to learn more about the generational evolution of Regia Marina torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Italian>了解帝国时代(AoI)中意大利王国海军的鱼雷艇、驱逐舰及潜艇世代演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规命中点总数:} ３ (More...)
 
 #DESC_PRTO_Indomito
-^{General Characteristics}:
+{总体参数}:
 ^
-^Laid down: 1910
-^Displacement: 672-770 metric tons (741-849 short tons)
-^Length: 237 ft 11 in (72.5 m) (wl); 239 ft 6 in (73.0 m) (oa)
-^Beam: 24 ft (7.3 m)
-^Draft: 7 ft 11 in (2.4 m)
-^Propulsion: 2 shafts, 2 × Tosi steam turbines, 4 × Thornycroft boilers, 16,000 horsepower (12,000 kW) designed/17,620 shaft horsepower (13,140 kW) maximum
-^Speed: 30 knots (56 km/h) designed, 35.79 knots (66.28 km/h) maximum
-^Endurance: 1,200 nmi (2,200 km) @ 14 kn (26 km/h), 500 nmi (930 km) @ 25 kn (46 km/h), 350 nmi (650 km) @ 30 kn (56 km/h)
-^Complement: 4-5 officers, 65-74 sailors
-^Armament: 	1 × 4.7 in (120 mm)/40; 4 × 3 in (76 mm)/40; 2 × 17.7 in (450 mm) torpedo tubes
+^铺设龙骨: １９１０
+^排水量: ６７２-７７０ 公吨 （７４１-８４９ short tons）
+^全长: ２３７ ft １１ in （７２.５ m） （wl）; ２３９ ft ６ in （７３.０ m） （oa）
+^船宽: ２４ ft （７.３ m）
+^吃水: ７ ft １１ in （２.４ m）
+^动力: ２ 轴, ２ 台 Tosi 蒸汽轮机, ４ 台 Thornycroft 锅炉, 设计 １６,０００ 马力 （１２,０００ kW） / 最大 １７,６２０ 轴马力 （１３,１４０ kW）
+^速度: 设计 ３０ 节 （５６ km/h） / 最大 ３５.７９ 节 （６６.２８ km/h）
+^续航: １,２００ 海里 （２,２００ km） @ １４ 节 （２６ km/h）, ５００ 海里 （９３０ km） @ ２５ 节 （４６ km/h）, ３５０ 海里 （６５０ km） @ ３０ 节 （５６ km/h）
+^编制: ４-５ 名军官, ６５-７４ 名水兵
+^武备: １ 门 ４.７ in （１２０ mm）/４０; ４ 门 ３ in （７６ mm）/４０; ２ 具 １７.７ in （４５０ mm） 鱼雷发射管
 ^
-^Indomito Class Ships - Impavido, Impetuoso, Insidioso, Intrepido, Irrequieto, Indomito
+^因多米托级舰艇 - 无畏、无畏、无畏、无畏、无畏、因多米托
 
 
 #PRTO_Pilo
-^The Pilo-class is Italy's fifth generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Palestro-class=PRTO_Palestro>
-destroyer.
+^皮洛级是意大利第五代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<帕莱斯特罗级=PRTO_Palestro>
+驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制区域=GCON_ZOC>; $LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Italian> to learn more about the generational evolution of Regia Marina torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Italian>了解帝国时代(AoI)中意大利王国海军的鱼雷艇、驱逐舰及潜艇世代演进。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规命中点总数:} ３ (More...)
 
 #DESC_PRTO_Pilo
-^{General Characteristics}:
+{总体参数}:
 ^
-^Laid down: 1913
-^Standard Displacement: 615 tons
-^Length: 239ft (112.8m) 
-^Beam  24ft (7.3m) 
-^Draft: 8ft 8in (2.7m)
-^Main Engines: 2 shaft turbines
-^Max Speed: 31.8 knots
-^Complement:  51
-^Armament: 5 4in (105mm) QF; 4 18in (45.5cm) torpedo tubes
+^铺设龙骨: １９１３
+^标准排水量: ６１５ 吨
+^全长: ２３９ft （１１２.８m） 
+^船宽 ２４ft （７.３m） 
+^吃水: ８ft ８in （２.７m）
+^主机: ２ 轴 蒸汽轮机
+^最高速度: ３１.８ 节
+^编制: ５１
+^武备: ５ 门 ４in （１０５mm） QF; ４ 具 １８in （４５.５cm） 鱼雷发射管
 ^
-^Pilo Class Ships - Rosolino Pilo, Giuseppe Cesare Abba, Pilade Bronzetti, Giuseppe Missori, Antonio Mosto, Ippolito Nievo.
+^皮洛级舰艇 - 罗索利诺·皮洛、朱塞佩·切萨雷·阿巴、皮拉德·布朗泽蒂、朱塞佩·米索里、安东尼奥·莫斯托、伊波利托·尼耶沃。
 
 
 #PRTO_Sirtori
-^The Sirtori-class is Italy's sixth generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Curtatone-class=PRTO_Curatone>
-destroyer.
+^西尔托里级是意大利第六代驱逐舰,可$LINK<升级=GCON_Upgrade>为$LINK<库尔塔托内级=PRTO_Curatone>
+驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Fast escort/convoy raider=GCON_FE_CR> 
+{加成:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制区域=GCON_ZOC>; $LINK<快速护航／袭击商船=GCON_FE_CR> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Italian> to learn more about the generational evolution of Regia Marina torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Italian>了解帝国时代(AoI)中意大利王国海军的鱼雷艇、驱逐舰及潜艇世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规命中点总数:} ４ (More...)
 
 #DESC_PRTO_Sirtori
-^{General Characteristics}:
+{总体参数}:
 ^
-^Displacement: ７９０ tons
-^Length: ２４１ft, ２in (７３.５m) 
-^Beam: ２４ft (７.３m) 
-^Draught: ９ft, ４in (２.８m)
-^Propulsion: ２ shaft Tosi steam turbines, ４ Thornycroft type boilers, １５,５００ shp
-^Speed: ３０ knots
-^Complement: ８５
-^Armament:   ６ 脳 ４in (１０２mm);  ４ 脳 １７.７in (４５cm) torpedo tubes; １０ mines
+^排水量: ７９０ 吨
+^全长: ２４１ft, ２in （７３.５m） 
+^船宽: ２４ft （７.３m） 
+^吃水: ９ft, ４in （２.８m）
+^动力: ２ 轴 Tosi 蒸汽轮机, ４ 台 Thornycroft 型锅炉, １５,５００ shp
+^速度: ３０ 节
+^编制: ８５
+^武备:   ６ 门 ４in （１０２mm）;  ４ 具 １７.７in （４５cm） 鱼雷发射管; １０ 枚水雷
 ^
-^Sirtori Class Ships - Giuseppe Sirtori, Giovanni Acerbi, Vincenzo Giordano Orsini, Francesco Stucco, Francesco
-Nullo,  Simone Schiaffino, Audace
+^西尔托里级舰艇 - 朱塞佩·西尔托里、乔瓦尼·阿切尔比、温琴佐·乔丹诺·奥尔西尼、弗朗切斯科·斯图科、弗朗切斯科
+努洛、西莫内·斯基亚菲诺、奥达切
 
 
 #PRTO_Palestro
-^The Palestro-class is Italy's seventh generation destroyer design, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Curtatone-class=PRTO_Curatone> destroyer is available.
+^帕莱斯特罗级是意大利第七代驱逐舰设计,无法升级。一旦$LINK<库尔塔托内级=PRTO_Curatone>驱逐舰可用,它将$LINK<从建造队列中消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制区域=GCON_ZOC>; $LINK<快速护航／袭击商船=GCON_FE_CR>; $LINK<防空=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Italian> to learn more about the generational evolution of Regia Marina torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Italian>了解帝国时代(AoI)中意大利王国海军的鱼雷艇、驱逐舰及潜艇世代演进。
 ^
-^{Total Hit Points @ Regular:} 4
+{常规命中点总数:} ４
 
 #DESC_PRTO_Palestro
-^{General Characteristics}:
+{总体参数}:
 ^
-^Displacement: ８７６ long tons (８９０ t) standard, ８９０ long tons (９００ t) full load
-^Length: ８４.７２ m (２７７ ft １１ in)
-^Beam: ８ m (２６ ft ３ in)
-^Draught: ２.４６ m (８ ft １ in)
-^Propulsion: ２ shaft Zoelly steam turbines, ４ Thornycroft type boilers, ２２,０００ hp (１６,４００ kW)
-^Speed: ３２ knots (３７ mph; ５９ km/h)
-^Range: １,８００ nmi (３,３００ km) at １５ kn (１７ mph; ２８ km/h)
-^Complement: １１７
-^Armament: ４ 脳 ４ inch guns (２x２); ２ 脳 ３ inch AA guns (２脳２); ６ 脳 ３１.２ mm machine guns; ６ 脳 ４５０ mm (１８ in) torpedo tubes (２脳３); １６ mines
+^排水量: ８７６ 长吨 （８９０ t） 标准, ８９０ 长吨 （９００ t） 满载
+^全长: ８４.７２ m （２７７ ft １１ in）
+^船宽: ８ m （２６ ft ３ in）
+^吃水: ２.４６ m （８ ft １ in）
+^动力: ２ 轴 Zoelly 蒸汽轮机, ４ 台 Thornycroft 型锅炉, ２２,０００ hp （１６,４００ kW）
+^速度: ３２ 节 （３７ mph; ５９ km/h）
+^航程: １,８００ 海里 （３,３００ km） @ １５ 节 （１７ mph; ２８ km/h）
+^编制: １１７
+^武备: ４ 门 ４ 英寸炮 (２x２); ２ 门 ３ 英寸高射炮 (２x２); ６ 门 ３１.２ mm 机枪; ６ 具 ４５０ mm （１８ in） 鱼雷发射管 (２x３); １６ 枚水雷
 
 #PRTO_Curatone
-^The Curtatone-class is Italy's eighth destroyer class, and it cannot be upgraded.
+^库尔塔托内级是意大利第八代驱逐舰,无法升级。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:} $LINK<侦测隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT>; $LINK<控制区域=GCON_ZOC>; $LINK<快速护航／袭击商船=GCON_FE_CR>; $LINK<防空=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Italian> to learn more about the generational evolution of Regia Marina torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Italian>了解帝国时代(AoI)中意大利王国海军的鱼雷艇、驱逐舰及潜艇世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规命中点总数:} ４ (More...)
 
 #DESC_PRTO_Curatone
-^The Curtatone class were a group of destroyers built for the Italian Navy. They were the first destroyers to be built by the Italians after the end of World War One and were the first ships of this type to use twin rather than single mountings. The ships were originally ordered at the same time as the Palestro class destroyers but were postponed due to steel shortages. The opportunity was taken to modify the design to incorporate experience and lengthen the sips by ４.５ m. The ships were later modernized for escort duties with the twin guns being replaced by singles and the triple ４５０mm torpedo tubes replaced by twin ５３３mm torpedo tubes. Extra light AA guns were also fitted and the ３ inch guns removed.
+^库尔塔托内级是意大利海军建造的一组驱逐舰。它们是意大利在第一次世界大战结束后建造的首批驱逐舰,也是该类型舰艇中首批使用双联装而非单装炮塔的舰艇。这些舰艇最初与帕莱斯特罗级驱逐舰同期订购,但因钢材短缺而推迟建造。借此机会对设计进行了改进,汲取经验并将舰体延长 ４.５ m。这些舰艇后来为执行护航任务进行了现代化改装,双联装炮塔被单装炮塔取代,三联装 ４５０mm 鱼雷发射管被双联装 ５３３mm 鱼雷发射管取代。还加装了额外的轻型高射炮,并拆除了 ３ 英寸炮。
 ^
-^{General Characteristics}:
+{总体参数}:
 ^
-^Displacement: ８７６ long tons (８９０ t) standard, ８９０ long tons (９００ t) full load
-^Length: ８４.７２ m (２７７ ft １１ in) 
-^Beam: ８ m (２６ ft ３ in) 
-^Draught: ２.４６ m (８ ft １ in)
-^Propulsion: ２ shaft Zoelly steam turbines, ４ Thornycroft type boilers, ２２,０００ hp (１６,４００ kW)
-^Speed: ３２ knots (３７ mph; ５９ km/h)
-^Range: １,８００ nmi (３,３００ km) at １５ kn (１７ mph; ２８ km/h)
-^Complement: １１７
-^Armament:   ４ 脳 ４ inch guns (２x２); ２ 脳 ３ inch AA guns (２脳２); ６ 脳 ３１.２ mm machine guns; ６ 脳 ４５０ mm (１８ in) torpedo
-tubes (２脳３); １６ mines
+^排水量: ８７６ 长吨 （８９０ t） 标准, ８９０ 长吨 （９００ t） 满载
+^全长: ８４.７２ m （２７７ ft １１ in） 
+^船宽: ８ m （２６ ft ３ in） 
+^吃水: ２.４６ m （８ ft １ in）
+^动力: ２ 轴 Zoelly 蒸汽轮机, ４ 台 Thornycroft 型锅炉, ２２,０００ hp （１６,４００ kW）
+^速度: ３２ 节 （３７ mph; ５９ km/h）
+^航程: １,８００ 海里 （３,３００ km） @ １５ 节 （１７ mph; ２８ km/h）
+^编制: １１７
+^武备:   ４ 门 ４ 英寸炮 (２x２); ２ 门 ３ 英寸高射炮 (２x２); ６ 门 ３１.２ mm 机枪; ６ 具 ４５０ mm （１８ in） 鱼雷发射管
+(２x３); １６ 枚水雷
 
 
 #PRTO_Glauco
-^The Glauco-class is Italy's first generation submarine, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Medusa Class Submarine=PRTO_Medusa>. 
+^格劳科级是意大利第一代潜艇,可$LINK<升级=GCON_Upgrade>为$LINK<美杜莎级潜艇=PRTO_Medusa>。 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{注意!} 该单位将在深海地块中$LINK<沉没=GCON_Sink>!
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units> 
+{加成:} $LINK<隐形=GCON_Invisible_Units> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Italian> to learn more about the generational evolution of Regia Marina torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Italian>了解帝国时代(AoI)中意大利王国海军的鱼雷艇、驱逐舰及潜艇世代演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规命中点总数:} ２ (More...)
 
 #DESC_PRTO_Glauco
-^{General Characteristics}:
+{总体参数}:
 ^
-^Complete: 1905
-^Displacement: 157 tons (surfaced); 240 tons (submerged)
-^Length: 120ft 9in (36.8m) 
-^Beam: 14ft 1 in (4.3m) 
-^Draft: 8ft 8in (2.6m)
-^Machinery: 2 x Fiat gasoline engines; 2 shafts; 600bhp (surfaced), 2 x electric motors, 170hp (submerged)
-^Speed: 13 knots (surfaced), 6 knots (submerged)
-^Range: 900 miles (1,650km) at 8 knots surfaced
-^Armament: 2 x 17.7 (450mm) torpedo tubes;
-^Complement: 15
+^完工: １９０５
+^排水量: １５７ 吨 （水上）; ２４０ 吨 （水下）
+^全长: １２０ft ９in （３６.８m） 
+^船宽: １４ft １ in （４.３m） 
+^吃水: ８ft ８in （２.６m）
+^动力: ２ 台 Fiat 汽油机; ２ 轴; ６００bhp （水上）, ２ 台电动机, １７０hp （水下）
+^速度: １３ 节 （水上）, ６ 节 （水下）
+^航程: ９００ 英里 （１,６５０ km） @ ８ 节 水上
+^武备: ２ 具 １７.７ （４５０mm） 鱼雷发射管;
+^编制: １５
 ^
-^Glauco Class Ships - Narvalo, Otaria, Squalo, Tricheco
+^格劳科级舰艇 - 独角鲸、海狮、鲨鱼、海象
 
 
 #PRTO_Medusa
-^The Medusa is Italy's second generation submarine, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<F-class Submarine=PRTO_F>. 
+^美杜莎级是意大利第二代潜艇,可$LINK<升级=GCON_Upgrade>为$LINK<F 级潜艇=PRTO_F>。 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{注意!} 该单位将在深海地块中$LINK<沉没=GCON_Sink>!
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+{加成:} $LINK<隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Italian> to learn more about the generational evolution of Regia Marina torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Italian>了解帝国时代(AoI)中意大利王国海军的鱼雷艇、驱逐舰及潜艇世代演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规命中点总数:} ２ (More...)
 
 #DESC_PRTO_Medusa
-^{General Characteristics}:
+{总体参数}:
 ^
-^Displacement: 265 tons surfaced, 324 tons submerged
-^Length: 45.1 metres (148 ft 0 in)
-^Beam: 4.4 metres (14 ft 5 in)
-^Draught: 3.2 metres (10 ft 6 in)
-^Propulsion: 2 shafts, Scott-FIAT 6-cyl Diesels, 2 Electric motors, 650 / 400 hp
-^Speed: 13 knots (24 km/h) surfaced, 8.5 knots (15.7 km/h) submerged
-^Range: 1,100 nautical miles at 8.5 knots surfaced
-^Complement: 18
-^Armament: 	2 x 18 inch torpedo tubes - 4 torpedoes, 1 x 12pdr gun
+^排水量: ２６５ 吨 水上, ３２４ 吨 水下
+^全长: ４５.１ 米 （１４８ ft ０ in）
+^船宽: ４.４ 米 （１４ ft ５ in）
+^吃水: ３.２ 米 （１０ ft ６ in）
+^动力: ２ 轴, Scott-FIAT ６ 缸柴油机, ２ 台电动机, ６５０ / ４００ hp
+^速度: １３ 节 （２４ km/h） 水上, ８.５ 节 （１５.７ km/h） 水下
+^航程: １,１００ 海里 @ ８.５ 节 水上
+^编制: １８
+^武备: ２ 具 １８ in 鱼雷发射管 - ４ 枚鱼雷, １ 门 １２ 磅炮
 ^
-^Medusa Class Ships - Argo, Fisalia, Jalea, Jantina, Medusa, Salpa, Velella, Zoea, Atropo
+^美杜莎级舰艇 - 阿尔戈、菲萨利亚、贾莱娅、詹蒂娜、美杜莎、萨尔帕、维莱拉、佐伊娅、阿特罗波
 
 
 #PRTO_F
-^The F-class is Italy's third generation submarine, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Provano-class=PRTO_Provano>
-submarine. 
+^F 级是意大利第三代潜艇,可$LINK<升级=GCON_Upgrade>为$LINK<普罗瓦诺级=PRTO_Provano>
+潜艇。 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{注意!} 该单位将在深海地块中$LINK<沉没=GCON_Sink>!
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+{加成:} $LINK<隐形=GCON_Invisible_Units>; $LINK<鱼雷发射管加成=GCON_TT> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_Italian> to learn more about the generational evolution of Regia Marina torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_Italian>了解帝国时代(AoI)中意大利王国海军的鱼雷艇、驱逐舰及潜艇世代演进。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规命中点总数:} ２ (More...)
 
 #DESC_PRTO_F
-^{General Characteristics}:
+{总体参数}:
 ^
-^Laid down: 1915 
-^Completed 1916-1917
-^Displacement: 260 tons surface; 318 tons submerged
-^Length: 149.5 feet (45.6m) 
-^Beam: 13.75 feet (4.2m) 
-^Draft: 10.75 feet (3.3m)
-^Machinery: 2 Fiat Diesel 700 BHP (238kw)
-^Max. Speed: 13 knots (24km/h) surface; 8 knots (14km/h) submerged.
-^Range: 1,800 miles (3300km)  at 8.5 knots
-^Fuel: 12 tons oil Complement: 21
-^Armament: 1 14 pdr AA; 2 17.7 inch (45cm) Torpedo tubes
+^铺设龙骨: １９１５ 
+^完工 １９１６-１９１７
+^排水量: ２６０ 吨 水上; ３１８ 吨 水下
+^全长: １４９.５ ft （４５.６m） 
+^船宽: １３.７５ ft （４.２m） 
+^吃水: １０.７５ ft （３.３m）
+^动力: ２ 台 Fiat 柴油机 ７００ BHP （２３８kw）
+^最高速度: １３ 节 （２４km/h） 水上; ８ 节 （１４km/h） 水下。
+^航程: １,８００ 英里 （３３００km） @ ８.５ 节
+^燃料: １２ 吨 油料 编制: ２１
+^武备: １ 门 １４ 磅高射炮; ２ 具 １７.７ in （４５cm） 鱼雷发射管
 ^
-^F Class Ships - F1, F2, F3, F4, F5, F6, F7, F7, F8, F9, F10, F11, F12, F13, F14, F15, F16, F17, F18, F19, F20, F21
+^F 级舰艇 - F１, F２, F３, F４, F５, F６, F７, F７, F８, F９, F１０, F１１, F１２, F１３, F１４, F１５, F１６, F１７, F１８, F１９, F２０, F２１
 
 
 #PRTO_Provano
