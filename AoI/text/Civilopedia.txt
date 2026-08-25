@@ -438,22 +438,22 @@ GCON_Queen_Wilhelmina
 ^下方列出所有美国空军单位。注意,所有[战斗机]单位可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。所有[轰炸机]单位彼此$LINK<淘汰=GCON_Obsolete>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<寇蒂斯 JN-２ 战斗机=PRTO_Curtiss_Jenny>
-*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
-*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
-*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
-*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
-*$LINK<寇蒂斯 P-１ 战斗机=PRTO_P１>
+^*$LINK<寇蒂斯 JN-２ 战斗机=PRTO_Curtiss_Jenny>
+^*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
+^*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
+^*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
+^*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
+^*$LINK<寇蒂斯 P-１ 战斗机=PRTO_P１>
 ^
 {双翼轰炸机:}
-*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet_US>
-*$LINK<汉德利·佩奇 ０／４００ 轰炸机=PRTO_O４００>
-*$LINK<马丁 MB-１ 轰炸机=PRTO_MB１>
-*$LINK<马丁 NBS-１ 轰炸机=PRTO_NBS１>
+^*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet_US>
+^*$LINK<汉德利·佩奇 ０／４００ 轰炸机=PRTO_O４００>
+^*$LINK<马丁 MB-１ 轰炸机=PRTO_MB１>
+^*$LINK<马丁 NBS-１ 轰炸机=PRTO_NBS１>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_American>查看美国海军飞机。
 
@@ -464,22 +464,22 @@ GCON_Queen_Wilhelmina
 ^下方列出所有奥匈帝国空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<福克 E.I 出口战斗机=PRTO_E１>
-*$LINK<福克 E.III 出口战斗机=PRTO_E３>
-*$LINK<信天翁 D.II 出口战斗机=PRTO_D２>
-*$LINK<信天翁 D.III 出口战斗机=PRTO_D３>
-*$LINK<信天翁 D.V 出口战斗机=PRTO_D５>
-*$LINK<福克 D.VII 出口战斗机=PRTO_D７>
-*$LINK<阿拉多 SD I 出口战斗机=PRTO_Arado>
+^*$LINK<福克 E.I 出口战斗机=PRTO_E１>
+^*$LINK<福克 E.III 出口战斗机=PRTO_E３>
+^*$LINK<信天翁 D.II 出口战斗机=PRTO_D２>
+^*$LINK<信天翁 D.III 出口战斗机=PRTO_D３>
+^*$LINK<信天翁 D.V 出口战斗机=PRTO_D５>
+^*$LINK<福克 D.VII 出口战斗机=PRTO_D７>
+^*$LINK<阿拉多 SD I 出口战斗机=PRTO_Arado>
 ^
 {双翼轰炸机:}
-*$LINK<戈塔 G.IV 出口轰炸机=PRTO_Gotha４_Austria>
-*$LINK<戈塔 G.V 出口轰炸机=PRTO_Gotha５>
-*$LINK<齐柏林 施塔肯 R VI 出口轰炸机=PRTO_Staaken>
+^*$LINK<戈塔 G.IV 出口轰炸机=PRTO_Gotha４_Austria>
+^*$LINK<戈塔 G.V 出口轰炸机=PRTO_Gotha５>
+^*$LINK<齐柏林 施塔肯 R VI 出口轰炸机=PRTO_Staaken>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看奥匈帝国海军飞机。
 
@@ -489,20 +489,20 @@ GCON_Queen_Wilhelmina
 ^下方列出所有巴尔干空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
-*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
-*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
-*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
-*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
-*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
+^*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
+^*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
+^*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
+^*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
+^*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
+^*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
 ^
 {双翼轰炸机:}
-*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
-*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
+^*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
+^*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看巴尔干海军飞机。
 
@@ -512,20 +512,20 @@ GCON_Queen_Wilhelmina
 ^下方列出所有比利时空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
-*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
-*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
-*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
-*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
-*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
+^*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
+^*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
+^*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
+^*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
+^*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
+^*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
 ^
 {双翼轰炸机:}
-*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
-*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
+^*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
+^*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看比利时海军飞机。
 
@@ -535,22 +535,22 @@ GCON_Queen_Wilhelmina
 ^下方列出所有布尔空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<福克 E.I 出口战斗机=PRTO_E１>
-*$LINK<福克 E.III 出口战斗机=PRTO_E３>
-*$LINK<信天翁 D.II 出口战斗机=PRTO_D２>
-*$LINK<信天翁 D.III 出口战斗机=PRTO_D３>
-*$LINK<信天翁 D.V 出口战斗机=PRTO_D５>
-*$LINK<福克 D.VII 出口战斗机=PRTO_D７>
-*$LINK<阿拉多 SD I 出口战斗机=PRTO_Arado>
+^*$LINK<福克 E.I 出口战斗机=PRTO_E１>
+^*$LINK<福克 E.III 出口战斗机=PRTO_E３>
+^*$LINK<信天翁 D.II 出口战斗机=PRTO_D２>
+^*$LINK<信天翁 D.III 出口战斗机=PRTO_D３>
+^*$LINK<信天翁 D.V 出口战斗机=PRTO_D５>
+^*$LINK<福克 D.VII 出口战斗机=PRTO_D７>
+^*$LINK<阿拉多 SD I 出口战斗机=PRTO_Arado>
 ^
 {双翼轰炸机:}
-*$LINK<戈塔 G.IV 出口轰炸机=PRTO_Gotha４_Austria>
-*$LINK<戈塔 G.V 出口轰炸机=PRTO_Gotha５>
-*$LINK<齐柏林 施塔肯 R VI 出口轰炸机=PRTO_Staaken>
+^*$LINK<戈塔 G.IV 出口轰炸机=PRTO_Gotha４_Austria>
+^*$LINK<戈塔 G.V 出口轰炸机=PRTO_Gotha５>
+^*$LINK<齐柏林 施塔肯 R VI 出口轰炸机=PRTO_Staaken>
 
 
 
@@ -559,27 +559,27 @@ GCON_Queen_Wilhelmina
 ^下方列出所有英国空军单位。注意,所有[战斗机]单位可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。所有[轰炸机]单位彼此$LINK<淘汰=GCON_Obsolete>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<艾尔科 DH.２ 战斗机=PRTO_DH２>
-*$LINK<S.E.５a 战斗机=PRTO_SE５a>
-*$LINK<索普维斯 骆驼战斗机=PRTO_Sopwith_Camel>
-*$LINK<布里斯托 F.２ 战斗机=PRTO_F２>
-*$LINK<索普维斯 鹬战斗机=PRTO_Sopwith_Snipe>
-*$LINK<阿姆斯特朗 惠特沃斯 红鹫战斗机=PRTO_Siskin>
+^*$LINK<艾尔科 DH.２ 战斗机=PRTO_DH２>
+^*$LINK<S.E.５a 战斗机=PRTO_SE５a>
+^*$LINK<索普维斯 骆驼战斗机=PRTO_Sopwith_Camel>
+^*$LINK<布里斯托 F.２ 战斗机=PRTO_F２>
+^*$LINK<索普维斯 鹬战斗机=PRTO_Sopwith_Snipe>
+^*$LINK<阿姆斯特朗 惠特沃斯 红鹫战斗机=PRTO_Siskin>
 ^
 {双翼轰炸机:}
-*$LINK<阿芙罗 ５０４ 轰炸机=PRTO_Avro_５０４>
-*$LINK<汉德利·佩奇 ０／１００ 轰炸机=PRTO_O１００>
-*$LINK<汉德利·佩奇 ０／４００ 轰炸机=PRTO_O４００>
-*$LINK<汉德利·佩奇 V／１５００ 轰炸机=PRTO_V１５００>
-*$LINK<维克斯 维米轰炸机=PRTO_Vimy>
-*$LINK<维克斯 弗吉尼亚轰炸机=PRTO_Virginia_Bomber>
+^*$LINK<阿芙罗 ５０４ 轰炸机=PRTO_Avro_５０４>
+^*$LINK<汉德利·佩奇 ０／１００ 轰炸机=PRTO_O１００>
+^*$LINK<汉德利·佩奇 ０／４００ 轰炸机=PRTO_O４００>
+^*$LINK<汉德利·佩奇 V／１５００ 轰炸机=PRTO_V１５００>
+^*$LINK<维克斯 维米轰炸机=PRTO_Vimy>
+^*$LINK<维克斯 弗吉尼亚轰炸机=PRTO_Virginia_Bomber>
 ^
 {对地攻击:} G/A
-*$LINK<索普维斯 蝾螈式 对地攻击战斗机=PRTO_Salamander>
+^*$LINK<索普维斯 蝾螈式 对地攻击战斗机=PRTO_Salamander>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_British>查看英国皇家海军航空兵飞机。
 
@@ -589,22 +589,22 @@ GCON_Queen_Wilhelmina
 ^下方列出所有法国空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
-*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
-*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
-*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
-*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
-*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
+^*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
+^*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
+^*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
+^*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
+^*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
+^*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
 ^
 {双翼轰炸机:}
-*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
-*$LINK<汉德利·佩奇 ０／４００ 轰炸机=PRTO_O４００>
-*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
-*$LINK<法尔曼 F.１４０ 超级大力神轰炸机=PRTO_F１４０>
+^*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
+^*$LINK<汉德利·佩奇 ０／４００ 轰炸机=PRTO_O４００>
+^*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
+^*$LINK<法尔曼 F.１４０ 超级大力神轰炸机=PRTO_F１４０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看法国海军航空兵飞机。
 
@@ -616,20 +616,20 @@ GCON_Queen_Wilhelmina
 ^注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
-*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
-*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
-*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
-*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
-*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
+^*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
+^*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
+^*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
+^*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
+^*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
+^*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
 ^
 {双翼轰炸机:}
-*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
-*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
+^*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
+^*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 
 
 #GCON_Air_German
@@ -637,27 +637,27 @@ GCON_Queen_Wilhelmina
 ^下方列出所有德国空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<齐柏林飞艇=PRTO_Zeppelin_Germany>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<齐柏林飞艇=PRTO_Zeppelin_Germany>
 ^
 {双翼战斗机:}
-*$LINK<福克 E.I 战斗机=PRTO_E１>
-*$LINK<福克 E.III 战斗机=PRTO_E３>
-*$LINK<信天翁 D.II 战斗机=PRTO_D２>
-*$LINK<信天翁 D.III 战斗机=PRTO_D３>
-*$LINK<信天翁 D.V 战斗机=PRTO_D５>
-*$LINK<福克 D.VII 战斗机=PRTO_D７>
-*$LINK<阿拉多 SD I 战斗机=PRTO_Arado>
+^*$LINK<福克 E.I 战斗机=PRTO_E１>
+^*$LINK<福克 E.III 战斗机=PRTO_E３>
+^*$LINK<信天翁 D.II 战斗机=PRTO_D２>
+^*$LINK<信天翁 D.III 战斗机=PRTO_D３>
+^*$LINK<信天翁 D.V 战斗机=PRTO_D５>
+^*$LINK<福克 D.VII 战斗机=PRTO_D７>
+^*$LINK<阿拉多 SD I 战斗机=PRTO_Arado>
 ^
 {双翼轰炸机:}
-*$LINK<戈塔 G.IV 轰炸机=PRTO_Gotha４>
-*$LINK<戈塔 G.V 轰炸机=PRTO_Gotha５>
-*$LINK<齐柏林 施塔肯 R VI 轰炸机=PRTO_Staaken>
-*$LINK<齐柏林 施塔肯 R VII 轰炸机=PRTO_Staaken>
+^*$LINK<戈塔 G.IV 轰炸机=PRTO_Gotha４>
+^*$LINK<戈塔 G.V 轰炸机=PRTO_Gotha５>
+^*$LINK<齐柏林 施塔肯 R VI 轰炸机=PRTO_Staaken>
+^*$LINK<齐柏林 施塔肯 R VII 轰炸机=PRTO_Staaken>
 ^
 {对地攻击:} G/A
-*$LINK<AEG J.I 对地攻击战斗机=PRTO_J１>
-*$LINK<AEG J.II 对地攻击战斗机=PRTO_J２>
+^*$LINK<AEG J.I 对地攻击战斗机=PRTO_J１>
+^*$LINK<AEG J.II 对地攻击战斗机=PRTO_J２>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_German>查看德国帝国海军飞机。
 
@@ -667,21 +667,21 @@ GCON_Queen_Wilhelmina
 ^下方列出所有意大利空军单位。注意,所有[战斗机]单位可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。所有[轰炸机]单位彼此$LINK<淘汰=GCON_Obsolete>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
-*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
-*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
-*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
-*$LINK<比亚乔 P.２ 战斗机=PRTO_P２>
+^*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
+^*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
+^*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
+^*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
+^*$LINK<比亚乔 P.２ 战斗机=PRTO_P２>
 ^
 {双翼轰炸机:}
-*$LINK<卡普罗尼 Ca.１ 轰炸机=PRTO_Caproni１>
-*$LINK<卡普罗尼 Ca.３ 轰炸机=PRTO_Caproni３>
-*$LINK<卡普罗尼 Ca.５ 轰炸机=PRTO_Caproni５>
-*$LINK<卡普罗尼 Ca.４６ 轰炸机=PRTO_Caproni４６>
+^*$LINK<卡普罗尼 Ca.１ 轰炸机=PRTO_Caproni１>
+^*$LINK<卡普罗尼 Ca.３ 轰炸机=PRTO_Caproni３>
+^*$LINK<卡普罗尼 Ca.５ 轰炸机=PRTO_Caproni５>
+^*$LINK<卡普罗尼 Ca.４６ 轰炸机=PRTO_Caproni４６>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看意大利皇家海军飞机。
 
@@ -691,20 +691,20 @@ GCON_Queen_Wilhelmina
 ^下方列出所有日本空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
-*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
-*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
-*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
-*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
-*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
+^*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
+^*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
+^*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
+^*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
+^*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
+^*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
 ^
 {双翼轰炸机:}
-*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
-*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
+^*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
+^*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Japanese>查看日本帝国海军航空队飞机。
 
@@ -714,20 +714,20 @@ GCON_Queen_Wilhelmina
 ^下方列出所有荷兰空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
-*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
-*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
-*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
-*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
-*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
+^*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
+^*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
+^*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
+^*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
+^*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
+^*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
 ^
 {双翼轰炸机:}
-*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
-*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
+^*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
+^*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看荷兰海军飞机。
 
@@ -737,22 +737,22 @@ GCON_Queen_Wilhelmina
 ^下方列出所有奥斯曼空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<福克 E.I 出口战斗机=PRTO_E１>
-*$LINK<福克 E.III 出口战斗机=PRTO_E３>
-*$LINK<信天翁 D.II 出口战斗机=PRTO_D２>
-*$LINK<信天翁 D.III 出口战斗机=PRTO_D３>
-*$LINK<信天翁 D.V 出口战斗机=PRTO_D５>
-*$LINK<福克 D.VII 出口战斗机=PRTO_D７>
-*$LINK<阿拉多 SD I 出口战斗机=PRTO_Arado>
+^*$LINK<福克 E.I 出口战斗机=PRTO_E１>
+^*$LINK<福克 E.III 出口战斗机=PRTO_E３>
+^*$LINK<信天翁 D.II 出口战斗机=PRTO_D２>
+^*$LINK<信天翁 D.III 出口战斗机=PRTO_D３>
+^*$LINK<信天翁 D.V 出口战斗机=PRTO_D５>
+^*$LINK<福克 D.VII 出口战斗机=PRTO_D７>
+^*$LINK<阿拉多 SD I 出口战斗机=PRTO_Arado>
 ^
 {双翼轰炸机:}
-*$LINK<戈塔 G.IV 出口轰炸机=PRTO_Gotha４>
-*$LINK<戈塔 G.V 出口轰炸机=PRTO_Gotha５>
-*$LINK<齐柏林 施塔肯 R VI 出口轰炸机=PRTO_Staaken>
+^*$LINK<戈塔 G.IV 出口轰炸机=PRTO_Gotha４>
+^*$LINK<戈塔 G.V 出口轰炸机=PRTO_Gotha５>
+^*$LINK<齐柏林 施塔肯 R VI 出口轰炸机=PRTO_Staaken>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看奥斯曼帝国海军飞机。
 
@@ -763,20 +763,20 @@ GCON_Queen_Wilhelmina
 ^下方列出所有葡萄牙空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
-*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
-*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
-*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
-*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
-*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
+^*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
+^*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
+^*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
+^*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
+^*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
+^*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
 ^
 {双翼轰炸机:}
-*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
-*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
+^*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
+^*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看葡萄牙海军飞机。
 
@@ -787,20 +787,20 @@ GCON_Queen_Wilhelmina
 ^下方列出所有俄国空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
-*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
-*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
-*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
-*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
-*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
+^*$LINK<莫拉纳-索尔尼埃 L 战斗机=PRTO_Morane>
+^*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
+^*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
+^*$LINK<SPAD 七式战斗机=PRTO_SPADVII>
+^*$LINK<SPAD 十三式战斗机=PRTO_SPADXIII>
+^*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
 ^
 {双翼轰炸机:}
-*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
-*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
+^*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
+^*$LINK<法尔曼 F.６０ 大力神轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看俄国帝国海军航空兵飞机。
 
@@ -810,22 +810,22 @@ GCON_Queen_Wilhelmina
 ^下方列出所有斯堪的纳维亚空军单位。注意,所有双翼飞机可直接彼此$LINK<升级=GCON_Upgrade>[按序列]。详情请查看各单位条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<福克 E.I 出口战斗机=PRTO_E１>
-*$LINK<福克 E.III 出口战斗机=PRTO_E３>
-*$LINK<信天翁 D.II 出口战斗机=PRTO_D２>
-*$LINK<信天翁 D.III 出口战斗机=PRTO_D３>
-*$LINK<信天翁 D.V 出口战斗机=PRTO_D５>
-*$LINK<福克 D.VII 出口战斗机=PRTO_D７>
-*$LINK<阿拉多 SD I 出口战斗机=PRTO_Arado>
+^*$LINK<福克 E.I 出口战斗机=PRTO_E１>
+^*$LINK<福克 E.III 出口战斗机=PRTO_E３>
+^*$LINK<信天翁 D.II 出口战斗机=PRTO_D２>
+^*$LINK<信天翁 D.III 出口战斗机=PRTO_D３>
+^*$LINK<信天翁 D.V 出口战斗机=PRTO_D５>
+^*$LINK<福克 D.VII 出口战斗机=PRTO_D７>
+^*$LINK<阿拉多 SD I 出口战斗机=PRTO_Arado>
 ^
 {双翼轰炸机:}
-*$LINK<戈塔 G.IV 出口轰炸机=PRTO_Gotha４>
-*$LINK<戈塔 G.V 出口轰炸机=PRTO_Gotha５>
-*$LINK<齐柏林 施塔肯 R VI 出口轰炸机=PRTO_Staaken>
+^*$LINK<戈塔 G.IV 出口轰炸机=PRTO_Gotha４>
+^*$LINK<戈塔 G.V 出口轰炸机=PRTO_Gotha５>
+^*$LINK<齐柏林 施塔肯 R VI 出口轰炸机=PRTO_Staaken>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看斯堪的纳维亚海军飞机。
 
@@ -836,20 +836,20 @@ GCON_Queen_Wilhelmina
 ^以下列出西班牙全部空中单位。所有双翼机单位彼此可直接$LINK<升级=GCON_Upgrade>[按顺序]。详情请查阅各条目。
 ^
 {飞艇:}
-*$LINK<海上侦察机=PRTO_Sea_Scout>
-*$LINK<高级飞艇=PRTO_Zeppelin>
+^*$LINK<海上侦察机=PRTO_Sea_Scout>
+^*$LINK<高级飞艇=PRTO_Zeppelin>
 ^
 {双翼战斗机:}
-*$LINK<莫拉纳-索尔尼埃 L 型战斗机=PRTO_Morane>
-*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
-*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
-*$LINK<SPAD S.VII 战斗机=PRTO_SPADVII>
-*$LINK<SPAD S.XIII 战斗机=PRTO_SPADXIII>
-*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
+^*$LINK<莫拉纳-索尔尼埃 L 型战斗机=PRTO_Morane>
+^*$LINK<纽波特 １１ 战斗机=PRTO_Nie１１>
+^*$LINK<纽波特 １７ 战斗机=PRTO_Nie１７>
+^*$LINK<SPAD S.VII 战斗机=PRTO_SPADVII>
+^*$LINK<SPAD S.XIII 战斗机=PRTO_SPADXIII>
+^*$LINK<波泰 ２５ 战斗机=PRTO_Potez_２５>
 ^
 {双翼轰炸机:}
-*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
-*$LINK<法曼 F.６０ 歌利亚轰炸机=PRTO_F６０>
+^*$LINK<布雷盖 １４ 轰炸机=PRTO_Breguet>
+^*$LINK<法曼 F.６０ 歌利亚轰炸机=PRTO_F６０>
 ^
 ^点击$LINK<此处=GCON_Naval_Aviation_Generic>查看西班牙舰队航空兵飞机。
 
@@ -886,11 +886,11 @@ GCON_Queen_Wilhelmina
 ^
 ^两栖攻击指由海上运输舰直接攻击沿海地形的敌方部队或城市。本场景中,仅以下五个单位具备该能力:
 ^
-*$LINK<德意志帝国海军步兵=PRTO_German_Naval_Infantry>
-*$LINK<海军步兵=PRTO_Naval_Infantry>
-*$LINK<英国皇家海军陆战队轻步兵=PRTO_Royal_Marine>
-*$LINK<美国海军陆战队员=PRTO_US_Marine>
-*$LINK<美国一战海军陆战队员=PRTO_US_Marine_WW１>
+^*$LINK<德意志帝国海军步兵=PRTO_German_Naval_Infantry>
+^*$LINK<海军步兵=PRTO_Naval_Infantry>
+^*$LINK<英国皇家海军陆战队轻步兵=PRTO_Royal_Marine>
+^*$LINK<美国海军陆战队员=PRTO_US_Marine>
+^*$LINK<美国一战海军陆战队员=PRTO_US_Marine_WW１>
 
 
 #GCON_Armored_Recon
@@ -926,32 +926,32 @@ GCON_Queen_Wilhelmina
 ^以下列出美国全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<１.６５英寸 哈奇开斯山地炮连=PRTO_Hotchkiss_Mtn_Gun>
-*$LINK<３英寸 哈奇开斯山地炮连=PRTO_３_Inch>
+^*$LINK<１.６５英寸 哈奇开斯山地炮连=PRTO_Hotchkiss_Mtn_Gun>
+^*$LINK<３英寸 哈奇开斯山地炮连=PRTO_３_Inch>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_US>
-*$LINK<西姆斯-达德利炸药炮连=PRTO_Dynamite_Gun>
-*$LINK<４.７英寸 M１９０６ 野战炮连=PRTO_４.７>
-*$LINK<１５５毫米 GPF 炮连=PRTO_１５５mm_GPF>
-*$LINK<法式７５毫米野战炮连=PRTO_７５mm>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_US>
+^*$LINK<西姆斯-达德利炸药炮连=PRTO_Dynamite_Gun>
+^*$LINK<４.７英寸 M１９０６ 野战炮连=PRTO_４.７>
+^*$LINK<１５５毫米 GPF 炮连=PRTO_１５５mm_GPF>
+^*$LINK<法式７５毫米野战炮连=PRTO_７５mm>
 ^
 {榴弹炮:}重型
-*$LINK<８英寸野战榴弹炮连=PRTO_８>
+^*$LINK<８英寸野战榴弹炮连=PRTO_８>
 ^
 {铁道炮:}重型
-*$LINK<１４英寸铁道炮=PRTO_１４>
+^*$LINK<１４英寸铁道炮=PRTO_１４>
 ^
 {重型臼炮:}攻城
-*$LINK<９.２英寸攻城榴弹炮连=PRTO_９.２>
+^*$LINK<９.２英寸攻城榴弹炮连=PRTO_９.２>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Austrian
@@ -959,31 +959,31 @@ GCON_Queen_Wilhelmina
 ^以下列出奥匈帝国全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
+^*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_Germany>
-*$LINK<C９６野战炮连=PRTO_C９６>
-*$LINK<７.７厘米 FK ９６ 野战炮连=PRTO_FK９６>
-*$LINK<７.７厘米 FK １７ 野战炮连=PRTO_FK１７>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_Germany>
+^*$LINK<C９６野战炮连=PRTO_C９６>
+^*$LINK<７.７厘米 FK ９６ 野战炮连=PRTO_FK９６>
+^*$LINK<７.７厘米 FK １７ 野战炮连=PRTO_FK１７>
 ^
 {榴弹炮:}重型
-*$LINK<１０.５厘米野战榴弹炮９８连=PRTO_１０.５cm９８>
-*$LINK<克虏伯M０５ １２厘米榴弹炮连=PRTO_１２cm>
-*$LINK<１０.５厘米野战榴弹炮０９连=PRTO_１０.５cm０９>
-*$LINK<克虏伯１５厘米野战榴弹炮１９１３=PRTO_１５cm>
+^*$LINK<１０.５厘米野战榴弹炮９８连=PRTO_１０.５cm９８>
+^*$LINK<克虏伯M０５ １２厘米榴弹炮连=PRTO_１２cm>
+^*$LINK<１０.５厘米野战榴弹炮０９连=PRTO_１０.５cm０９>
+^*$LINK<克虏伯１５厘米野战榴弹炮１９１３=PRTO_１５cm>
 ^
 {重型臼炮:}攻城
-*$LINK<斯柯达３０５毫米攻城臼炮=PRTO_３０５mm>
+^*$LINK<斯柯达３０５毫米攻城臼炮=PRTO_３０５mm>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Balcan
@@ -991,28 +991,28 @@ GCON_Queen_Wilhelmina
 ^以下列出巴尔干国家全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
+^*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_GB>
-*$LINK<QF １３磅炮连=PRTO_１３_Pounder>
-*$LINK<QF １８磅炮连=PRTO_１８_Pounder>
-*$LINK<BL ６０磅炮连=PRTO_６０_Pounder>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_GB>
+^*$LINK<QF １３磅炮连=PRTO_１３_Pounder>
+^*$LINK<QF １８磅炮连=PRTO_１８_Pounder>
+^*$LINK<BL ６０磅炮连=PRTO_６０_Pounder>
 ^
 {榴弹炮:}重型
-*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
+^*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
 ^
 {重型臼炮:}攻城
-*$LINK<通用攻城臼炮=PRTO_Siege_Mortar>
+^*$LINK<通用攻城臼炮=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Romania
@@ -1020,27 +1020,27 @@ GCON_Queen_Wilhelmina
 ^以下列出罗马尼亚全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
+^*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
 ^
 {炮兵单位:}野战/中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_Russia>
-*$LINK<７６.２毫米 普蒂洛夫 M１９００ 野战炮连=PRTO_Putilov>
-*$LINK<７６.２毫米 普蒂洛夫 M１９０２ 野战炮连=PRTO_Putilov_１９０２>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_Russia>
+^*$LINK<７６.２毫米 普蒂洛夫 M１９００ 野战炮连=PRTO_Putilov>
+^*$LINK<７６.２毫米 普蒂洛夫 M１９０２ 野战炮连=PRTO_Putilov_１９０２>
 ^
 {炮兵单位:}重型
-*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
+^*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
 ^
 {炮兵单位:}攻城
-*$LINK<通用攻城臼炮连=PRTO_Siege_Mortar>
+^*$LINK<通用攻城臼炮连=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产并需[工业]资源。
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Belgium
@@ -1048,58 +1048,58 @@ GCON_Queen_Wilhelmina
 ^以下列出比利时全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
+^*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_GB>
-*$LINK<QF １３磅炮连=PRTO_１３_Pounder>
-*$LINK<QF １８磅炮连=PRTO_１８_Pounder>
-*$LINK<BL ６０磅炮连=PRTO_６０_Pounder>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_GB>
+^*$LINK<QF １３磅炮连=PRTO_１３_Pounder>
+^*$LINK<QF １８磅炮连=PRTO_１８_Pounder>
+^*$LINK<BL ６０磅炮连=PRTO_６０_Pounder>
 ^
 {榴弹炮:}重型
-*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
+^*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
 ^
 {重型臼炮:}攻城
-*$LINK<通用攻城臼炮=PRTO_Siege_Mortar>
+^*$LINK<通用攻城臼炮=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 #GCON_Arty_Boer
 炮兵:布尔共和国
 ^以下列出布尔全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
+^*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_Germany>
-*$LINK<C９６野战炮连=PRTO_C９６>
-*$LINK<７.７厘米 FK ９６ 野战炮连=PRTO_FK９６>
-*$LINK<７.７厘米 FK １７ 野战炮连=PRTO_FK１７>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_Germany>
+^*$LINK<C９６野战炮连=PRTO_C９６>
+^*$LINK<７.７厘米 FK ９６ 野战炮连=PRTO_FK９６>
+^*$LINK<７.７厘米 FK １７ 野战炮连=PRTO_FK１７>
 ^
 {榴弹炮:}重型
-*$LINK<１０.５厘米野战榴弹炮９８连=PRTO_１０.５cm９８>
-*$LINK<克虏伯M０５ １２厘米榴弹炮连=PRTO_１２cm>
-*$LINK<克虏伯１５厘米野战榴弹炮１９１３=PRTO_１５cm>
+^*$LINK<１０.５厘米野战榴弹炮９８连=PRTO_１０.５cm９８>
+^*$LINK<克虏伯M０５ １２厘米榴弹炮连=PRTO_１２cm>
+^*$LINK<克虏伯１５厘米野战榴弹炮１９１３=PRTO_１５cm>
 ^
 {重型臼炮:}攻城
-*$LINK<通用攻城臼炮=PRTO_Siege_Mortar>
+^*$LINK<通用攻城臼炮=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产并需[工业]资源。
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_British
@@ -1107,33 +1107,33 @@ GCON_Queen_Wilhelmina
 ^以下列出英国陆军全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<１.６５英寸 哈奇开斯山地炮=PRTO_Hotchkiss_Mtn_Gun>
-*$LINK<３.７英寸山地榴弹炮连=PRTO_３.７>
+^*$LINK<１.６５英寸 哈奇开斯山地炮=PRTO_Hotchkiss_Mtn_Gun>
+^*$LINK<３.７英寸山地榴弹炮连=PRTO_３.７>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_GB>
-*$LINK<QF １３磅炮连=PRTO_１３_Pounder>
-*$LINK<QF １８磅炮连=PRTO_１８_Pounder>
-*$LINK<BL ６０磅炮连=PRTO_６０_Pounder>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_GB>
+^*$LINK<QF １３磅炮连=PRTO_１３_Pounder>
+^*$LINK<QF １８磅炮连=PRTO_１８_Pounder>
+^*$LINK<BL ６０磅炮连=PRTO_６０_Pounder>
 ^
 {榴弹炮:}重型
-*$LINK<BL ５英寸榴弹炮连=PRTO_５>
-*$LINK<QF ４.５英寸榴弹炮连=PRTO_４.５>
-*$LINK<６英寸榴弹炮 ３０CTW 连=PRTO_６>
+^*$LINK<BL ５英寸榴弹炮连=PRTO_５>
+^*$LINK<QF ４.５英寸榴弹炮连=PRTO_４.５>
+^*$LINK<６英寸榴弹炮 ３０CTW 连=PRTO_６>
 ^
 {铁道炮:}重型
-*$LINK<１３.５英寸铁道炮=PRTO_１３.５>
+^*$LINK<１３.５英寸铁道炮=PRTO_１３.５>
 ^
 {重型臼炮:}攻城
-*$LINK<９.４５英寸重型攻城臼炮=PRTO_９.４５>
+^*$LINK<９.４５英寸重型攻城臼炮=PRTO_９.４５>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_French
@@ -1141,31 +1141,31 @@ GCON_Queen_Wilhelmina
 ^以下列出法国全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<１.６５英寸 哈奇开斯山地炮连=PRTO_Hotchkiss_Mtn_Gun>
-*$LINK<６５毫米 Mle １９０６ 山地炮连=PRTO_６５mm>
-*$LINK<１０５毫米 Mle １９０９ 山地炮连=PRTO_１０５mm>
+^*$LINK<１.６５英寸 哈奇开斯山地炮连=PRTO_Hotchkiss_Mtn_Gun>
+^*$LINK<６５毫米 Mle １９０６ 山地炮连=PRTO_６５mm>
+^*$LINK<１０５毫米 Mle １９０９ 山地炮连=PRTO_１０５mm>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_France>
-*$LINK<７５毫米 Mle １８９７ 野战炮连=PRTO_７５mm>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_France>
+^*$LINK<７５毫米 Mle １８９７ 野战炮连=PRTO_７５mm>
 ^
 {榴弹炮:}重型
-*$LINK<１５５毫米 Mle １８７７ 榴弹炮连=PRTO_１５５mm>
-*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
+^*$LINK<１５５毫米 Mle １８７７ 榴弹炮连=PRTO_１５５mm>
+^*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
 ^
 {铁道炮:}重型
-*$LINK<３２０毫米 Mle １８７０/９３ 铁道炮=PRTO_３２０mm>
+^*$LINK<３２０毫米 Mle １８７０/９３ 铁道炮=PRTO_３２０mm>
 ^
 {重型臼炮:}攻城
-*$LINK<２８０毫米 圣沙蒙攻城臼炮=PRTO_２８０mm>
+^*$LINK<２８０毫米 圣沙蒙攻城臼炮=PRTO_２８０mm>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Generic
@@ -1173,26 +1173,26 @@ GCON_Queen_Wilhelmina
 ^以下列出通用炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {炮兵单位:}野战/中型
-*$LINK<通用野战加农炮连=PRTO_Field_Cannon>
-*$LINK<通用骑炮兵连=PRTO_Horse_Artillery>
-*$LINK<通用野战炮连=PRTO_Artillery>
+^*$LINK<通用野战加农炮连=PRTO_Field_Cannon>
+^*$LINK<通用骑炮兵连=PRTO_Horse_Artillery>
+^*$LINK<通用野战炮连=PRTO_Artillery>
 ^
 {炮兵单位:}山地
-*$LINK<通用山地炮连=PRTO_Mt_Gun>
+^*$LINK<通用山地炮连=PRTO_Mt_Gun>
 ^
 {炮兵单位:}重型
-*$LINK<通用榴弹炮连=PRTO_Howitzer>
+^*$LINK<通用榴弹炮连=PRTO_Howitzer>
 ^
 {炮兵单位:}攻城
-*$LINK<通用攻城臼炮连=PRTO_Siege_Mortar>
+^*$LINK<通用攻城臼炮连=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产并需[工业]资源。
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 
@@ -1201,34 +1201,34 @@ GCON_Queen_Wilhelmina
 ^以下列出德国全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
+^*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_Germany>
-*$LINK<C９６野战炮连=PRTO_C９６>
-*$LINK<７.７厘米 FK ９６ 野战炮连=PRTO_FK９６>
-*$LINK<７.７厘米 FK １７ 野战炮连=PRTO_FK１７>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_Germany>
+^*$LINK<C９６野战炮连=PRTO_C９６>
+^*$LINK<７.７厘米 FK ９６ 野战炮连=PRTO_FK９６>
+^*$LINK<７.７厘米 FK １７ 野战炮连=PRTO_FK１７>
 ^
 {榴弹炮:}重型
-*$LINK<１０.５厘米野战榴弹炮９８连=PRTO_１０.５cm９８>
-*$LINK<克虏伯M０５ １２厘米榴弹炮连=PRTO_１２cm>
-*$LINK<１０.５厘米野战榴弹炮０９连=PRTO_１０.５cm０９>
-*$LINK<克虏伯１５厘米野战榴弹炮１９１３=PRTO_１５cm>
+^*$LINK<１０.５厘米野战榴弹炮９８连=PRTO_１０.５cm９８>
+^*$LINK<克虏伯M０５ １２厘米榴弹炮连=PRTO_１２cm>
+^*$LINK<１０.５厘米野战榴弹炮０９连=PRTO_１０.５cm０９>
+^*$LINK<克虏伯１５厘米野战榴弹炮１９１３=PRTO_１５cm>
 ^
 {铁道炮:}重型
-*$LINK<巴黎大炮重型野战加农炮=PRTO_Paris_Gun>
+^*$LINK<巴黎大炮重型野战加农炮=PRTO_Paris_Gun>
 ^
 {重型臼炮:}攻城
-*$LINK<大贝尔莎攻城臼炮=PRTO_Big_Bertha>
+^*$LINK<大贝尔莎攻城臼炮=PRTO_Big_Bertha>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Italian
@@ -1236,25 +1236,25 @@ GCON_Queen_Wilhelmina
 ^以下列出意大利全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<山地炮连=PRTO_Mt_Gun>
+^*$LINK<山地炮连=PRTO_Mt_Gun>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_Italy>
-*$LINK<安萨尔多-施耐德 １４９A 野战炮连=PRTO_Ansaldo>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_Italy>
+^*$LINK<安萨尔多-施耐德 １４９A 野战炮连=PRTO_Ansaldo>
 ^
 {榴弹炮:}重型
-*$LINK<榴弹炮连=PRTO_Howitzer>
+^*$LINK<榴弹炮连=PRTO_Howitzer>
 ^
 {重型臼炮:}攻城
-*$LINK<攻城臼炮=PRTO_Siege_Mortar>
+^*$LINK<攻城臼炮=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Japanese
@@ -1262,28 +1262,28 @@ GCON_Queen_Wilhelmina
 ^以下列出日本全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
+^*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_Japan>
-*$LINK<７.７厘米 FK ９６ 野战炮连=PRTO_FK９６>
-*$LINK<７.７厘米 FK １７ 野战炮连=PRTO_FK１７>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_Japan>
+^*$LINK<７.７厘米 FK ９６ 野战炮连=PRTO_FK９６>
+^*$LINK<７.７厘米 FK １７ 野战炮连=PRTO_FK１７>
 ^
 {榴弹炮:}重型
-*$LINK<克虏伯M０５ １２厘米榴弹炮连=PRTO_１２cm>
-*$LINK<克虏伯１５厘米野战榴弹炮１９１３=PRTO_１５cm>
+^*$LINK<克虏伯M０５ １２厘米榴弹炮连=PRTO_１２cm>
+^*$LINK<克虏伯１５厘米野战榴弹炮１９１３=PRTO_１５cm>
 ^
 {重型臼炮:}攻城
-*$LINK<攻城臼炮=PRTO_Siege_Mortar>
+^*$LINK<攻城臼炮=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Lowlands
@@ -1291,28 +1291,28 @@ GCON_Queen_Wilhelmina
 ^以下列出荷兰全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
+^*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_GB>
-*$LINK<QF １３磅炮连=PRTO_１３_Pounder>
-*$LINK<QF １８磅炮连=PRTO_１８_Pounder>
-*$LINK<BL ６０磅炮连=PRTO_６０_Pounder>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_GB>
+^*$LINK<QF １３磅炮连=PRTO_１３_Pounder>
+^*$LINK<QF １８磅炮连=PRTO_１８_Pounder>
+^*$LINK<BL ６０磅炮连=PRTO_６０_Pounder>
 ^
 {榴弹炮:}重型
-*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
+^*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
 ^
 {重型臼炮:}攻城
-*$LINK<通用攻城臼炮=PRTO_Siege_Mortar>
+^*$LINK<通用攻城臼炮=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Ottoman
@@ -1320,30 +1320,30 @@ GCON_Queen_Wilhelmina
 ^以下列出土耳其全部炮兵单位。各类型(即山地炮、野战炮等)彼此可直接$LINK<升级=GCON_Upgrade>[按顺序](高射炮除外)。详情请查阅各条目。
 ^
 {山地炮:}轻型
-*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
+^*$LINK<７５毫米 克虏伯山地炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山地炮连=PRTO_７.５cm>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_Germany>
-*$LINK<C９６野战炮连=PRTO_C９６>
-*$LINK<７.７厘米 FK ９６ 野战炮连=PRTO_FK９６>
-*$LINK<７.７厘米 FK １７ 野战炮连=PRTO_FK１７>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_Germany>
+^*$LINK<C９６野战炮连=PRTO_C９６>
+^*$LINK<７.７厘米 FK ９６ 野战炮连=PRTO_FK９６>
+^*$LINK<７.７厘米 FK １７ 野战炮连=PRTO_FK１７>
 ^
 {榴弹炮:}重型
-*$LINK<１０.５厘米野战榴弹炮９８连=PRTO_１０.５cm９８>
-*$LINK<克虏伯M０５ １２厘米榴弹炮连=PRTO_１２cm>
-*$LINK<克虏伯１５厘米野战榴弹炮１９１３=PRTO_１５cm>
+^*$LINK<１０.５厘米野战榴弹炮９８连=PRTO_１０.５cm９８>
+^*$LINK<克虏伯M０５ １２厘米榴弹炮连=PRTO_１２cm>
+^*$LINK<克虏伯１５厘米野战榴弹炮１９１３=PRTO_１５cm>
 ^
 {重型臼炮:}攻城
-*$LINK<通用攻城臼炮=PRTO_Siege_Mortar>
+^*$LINK<通用攻城臼炮=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用高射炮兵=PRTO_AA_Artillery>
-*$LINK<通用高射炮=PRTO_Vickers_AA>
+^*$LINK<通用高射炮兵=PRTO_AA_Artillery>
+^*$LINK<通用高射炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Portugal
@@ -1351,28 +1351,28 @@ GCON_Queen_Wilhelmina
 ^以下为葡萄牙所有炮兵部队，每种类型（如山炮、野战炮等）按[顺序]直接$LINK<升级=GCON_Upgrade>，高射炮除外。详情请查阅各部队条目。
 ^
 {山炮:}轻型
-*$LINK<７５毫米克虏伯山炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山炮连=PRTO_７.５cm>
+^*$LINK<７５毫米克虏伯山炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山炮连=PRTO_７.５cm>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_GB>
-*$LINK<QF １３磅炮连=PRTO_１３_Pounder>
-*$LINK<QF １８磅炮连=PRTO_１８_Pounder>
-*$LINK<BL ６０磅炮连=PRTO_６０_Pounder>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_GB>
+^*$LINK<QF １３磅炮连=PRTO_１３_Pounder>
+^*$LINK<QF １８磅炮连=PRTO_１８_Pounder>
+^*$LINK<BL ６０磅炮连=PRTO_６０_Pounder>
 ^
 {榴弹炮:}重型
-*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
+^*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
 ^
 {重型迫击炮:}攻城
-*$LINK<通用攻城迫击炮=PRTO_Siege_Mortar>
+^*$LINK<通用攻城迫击炮=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用防空炮兵=PRTO_AA_Artillery>
-*$LINK<通用防空炮=PRTO_Vickers_AA>
+^*$LINK<通用防空炮兵=PRTO_AA_Artillery>
+^*$LINK<通用防空炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Romania
@@ -1380,28 +1380,28 @@ GCON_Queen_Wilhelmina
 ^以下为罗马尼亚所有炮兵部队，每种类型（如山炮、野战炮等）按[顺序]直接$LINK<升级=GCON_Upgrade>，高射炮除外。详情请查阅各部队条目。
 ^
 {山炮:}轻型
-*$LINK<７５毫米克虏伯山炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山炮连=PRTO_７.５cm>
+^*$LINK<７５毫米克虏伯山炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山炮连=PRTO_７.５cm>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_GB>
-*$LINK<QF １３磅炮连=PRTO_１３_Pounder>
-*$LINK<QF １８磅炮连=PRTO_１８_Pounder>
-*$LINK<BL ６０磅炮连=PRTO_６０_Pounder>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_GB>
+^*$LINK<QF １３磅炮连=PRTO_１３_Pounder>
+^*$LINK<QF １８磅炮连=PRTO_１８_Pounder>
+^*$LINK<BL ６０磅炮连=PRTO_６０_Pounder>
 ^
 {榴弹炮:}重型
-*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
+^*$LINK<１５５毫米 Mle １９１４ 榴弹炮连=PRTO_１５５mm１９１４>
 ^
 {重型迫击炮:}攻城
-*$LINK<通用攻城迫击炮=PRTO_Siege_Mortar>
+^*$LINK<通用攻城迫击炮=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用防空炮兵=PRTO_AA_Artillery>
-*$LINK<通用防空炮=PRTO_Vickers_AA>
+^*$LINK<通用防空炮兵=PRTO_AA_Artillery>
+^*$LINK<通用防空炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Russian
@@ -1409,26 +1409,26 @@ GCON_Queen_Wilhelmina
 ^以下为俄国所有炮兵部队，每种类型（如山炮、野战炮等）按[顺序]直接$LINK<升级=GCON_Upgrade>，高射炮除外。详情请查阅各部队条目。
 ^
 {山炮:}轻型
-*$LINK<山炮连=PRTO_Mt_Gun>
+^*$LINK<山炮连=PRTO_Mt_Gun>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_Russia>
-*$LINK<７６.２毫米 Putilov Ｍ１９００ 野战炮连=PRTO_Putilov>
-*$LINK<７６.２毫米 Putilov Ｍ１９０２ 野战炮连=PRTO_Putilov_１９０２>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_Russia>
+^*$LINK<７６.２毫米 Putilov Ｍ１９００ 野战炮连=PRTO_Putilov>
+^*$LINK<７６.２毫米 Putilov Ｍ１９０２ 野战炮连=PRTO_Putilov_１９０２>
 ^
 {榴弹炮:}重型
-*$LINK<榴弹炮连=PRTO_Howitzer>
+^*$LINK<榴弹炮连=PRTO_Howitzer>
 ^
 {重型迫击炮:}攻城
-*$LINK<攻城迫击炮=PRTO_Siege_Mortar>
+^*$LINK<攻城迫击炮=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用防空炮兵=PRTO_AA_Artillery>
-*$LINK<通用防空炮=PRTO_Vickers_AA>
+^*$LINK<通用防空炮兵=PRTO_AA_Artillery>
+^*$LINK<通用防空炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Scandinavia
@@ -1436,30 +1436,30 @@ GCON_Queen_Wilhelmina
 ^以下为斯堪的纳维亚所有炮兵部队，每种类型（如山炮、野战炮等）按[顺序]直接$LINK<升级=GCON_Upgrade>，高射炮除外。详情请查阅各部队条目。
 ^
 {山炮:}轻型
-*$LINK<７５毫米克虏伯山炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山炮连=PRTO_７.５cm>
+^*$LINK<７５毫米克虏伯山炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山炮连=PRTO_７.５cm>
 ^
 {野战炮:}中型
-*$LINK<骑炮兵连=PRTO_Horse_Arty_Germany>
-*$LINK<C９６ 野战炮连=PRTO_C９６>
-*$LINK<７.７厘米 FK ９６ 野战炮连=PRTO_FK９６>
-*$LINK<７.７厘米 FK １７ 野战炮连=PRTO_FK１７>
+^*$LINK<骑炮兵连=PRTO_Horse_Arty_Germany>
+^*$LINK<C９６ 野战炮连=PRTO_C９６>
+^*$LINK<７.７厘米 FK ９６ 野战炮连=PRTO_FK９６>
+^*$LINK<７.７厘米 FK １７ 野战炮连=PRTO_FK１７>
 ^
 {榴弹炮:}重型
-*$LINK<１０.５厘米 ９８ 式野战榴弹炮连=PRTO_１０.５cm９８>
-*$LINK<克虏伯 Ｍ０５ １２厘米榴弹炮连=PRTO_１２cm>
-*$LINK<克虏伯 １５厘米 １９１３ 式野战榴弹炮=PRTO_１５cm>
+^*$LINK<１０.５厘米 ９８ 式野战榴弹炮连=PRTO_１０.５cm９８>
+^*$LINK<克虏伯 Ｍ０５ １２厘米榴弹炮连=PRTO_１２cm>
+^*$LINK<克虏伯 １５厘米 １９１３ 式野战榴弹炮=PRTO_１５cm>
 ^
 {重型迫击炮:}攻城
-*$LINK<攻城迫击炮=PRTO_Siege_Mortar>
+^*$LINK<攻城迫击炮=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用防空炮兵=PRTO_AA_Artillery>
-*$LINK<通用防空炮=PRTO_Vickers_AA>
+^*$LINK<通用防空炮兵=PRTO_AA_Artillery>
+^*$LINK<通用防空炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Arty_Spain
@@ -1467,26 +1467,26 @@ GCON_Queen_Wilhelmina
 ^以下为西班牙所有炮兵部队，每种类型（如山炮、野战炮等）按[顺序]直接$LINK<升级=GCON_Upgrade>，高射炮除外。详情请查阅各部队条目。
 ^
 {山炮:}轻型
-*$LINK<７５毫米克虏伯山炮连=PRTO_Krupp７５mm>
-*$LINK<７.５厘米 GebK２４７(n) 山炮连=PRTO_７.５cm>
+^*$LINK<７５毫米克虏伯山炮连=PRTO_Krupp７５mm>
+^*$LINK<７.５厘米 GebK２４７(n) 山炮连=PRTO_７.５cm>
 ^
 {野战炮:}中型
-*$LINK<通用野战加农炮连=PRTO_Field_Cannon>
-*$LINK<通用野战炮连=PRTO_Artillery>
+^*$LINK<通用野战加农炮连=PRTO_Field_Cannon>
+^*$LINK<通用野战炮连=PRTO_Artillery>
 ^
 {榴弹炮:}重型
-*$LINK<榴弹炮连=PRTO_Howitzer>
+^*$LINK<榴弹炮连=PRTO_Howitzer>
 ^
 {重型迫击炮:}攻城
-*$LINK<攻城迫击炮=PRTO_Siege_Mortar>
+^*$LINK<攻城迫击炮=PRTO_Siege_Mortar>
 ^
 {防空:}
-*$LINK<通用防空炮兵=PRTO_AA_Artillery>
-*$LINK<通用防空炮=PRTO_Vickers_AA>
+^*$LINK<通用防空炮兵=PRTO_AA_Artillery>
+^*$LINK<通用防空炮=PRTO_Vickers_AA>
 ^
 {化学武器:}自动生产
-*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
-*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
+^*$LINK<氯气罐=PRTO_Chlorine_Gas_Shell>
+^*$LINK<芥子气罐=PRTO_Mustard_Gas_Shell>
 
 
 #GCON_Assimilation
@@ -1526,22 +1526,22 @@ ensures that if you want one of the auto-produced units that your research will 
 ^本剧本中的美国海军战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
 ^
 {前无畏舰:}
-*$LINK<USS 缅因号=PRTO_Maine>
-*$LINK<USS 德克萨斯号=PRTO_Texas>
-*$LINK<印第安纳级=PRTO_Indiana>
-*$LINK<弗吉尼亚级=PRTO_Virginia>
+^*$LINK<USS 缅因号=PRTO_Maine>
+^*$LINK<USS 德克萨斯号=PRTO_Texas>
+^*$LINK<印第安纳级=PRTO_Indiana>
+^*$LINK<弗吉尼亚级=PRTO_Virginia>
 ^
 {无畏舰:}
-*$LINK<科尔萨吉级=PRTO_Kearsage>
-*$LINK<南卡罗来纳级=PRTO_SC>
-*$LINK<佛罗里达级=PRTO_Florida>
+^*$LINK<科尔萨吉级=PRTO_Kearsage>
+^*$LINK<南卡罗来纳级=PRTO_SC>
+^*$LINK<佛罗里达级=PRTO_Florida>
 ^
 {超级无畏舰:}
-*$LINK<内华达级=PRTO_Nevada>
-*$LINK<宾夕法尼亚级=PRTO_Pennsylvania>
-*$LINK<新墨西哥级=PRTO_New_Mexico>
-*$LINK<田纳西级=PRTO_Tennessee_BB>
-*$LINK<科罗拉多级=PRTO_Colorado>
+^*$LINK<内华达级=PRTO_Nevada>
+^*$LINK<宾夕法尼亚级=PRTO_Pennsylvania>
+^*$LINK<新墨西哥级=PRTO_New_Mexico>
+^*$LINK<田纳西级=PRTO_Tennessee_BB>
+^*$LINK<科罗拉多级=PRTO_Colorado>
 
 
 #GCON_BB_Austrian
@@ -1549,17 +1549,17 @@ ensures that if you want one of the auto-produced units that your research will 
 ^本剧本中的奥匈帝国海军（K.u.K. Kriegsmarine）战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
 ^
 {近海炮舰:}
-*$LINK<皇帝马克斯级近海炮舰=PRTO_Kaiser_Max>
+^*$LINK<皇帝马克斯级近海炮舰=PRTO_Kaiser_Max>
 ^
 {前无畏舰:}
-*$LINK<君主级=PRTO_Monarch>
-*$LINK<哈布斯堡级=PRTO_Habsburg>
-*$LINK<大公级=PRTO_Erzherzog>
-*$LINK<拉德茨基级=PRTO_Radetzky>
+^*$LINK<君主级=PRTO_Monarch>
+^*$LINK<哈布斯堡级=PRTO_Habsburg>
+^*$LINK<大公级=PRTO_Erzherzog>
+^*$LINK<拉德茨基级=PRTO_Radetzky>
 ^
 {无畏舰:}
-*$LINK<特格特霍夫级=PRTO_Tegetthoff>
-*$LINK<代用君主级=PRTO_Ersatz_Monarch>
+^*$LINK<特格特霍夫级=PRTO_Tegetthoff>
+^*$LINK<代用君主级=PRTO_Ersatz_Monarch>
 
 
 #GCON_BB_British
@@ -1567,21 +1567,21 @@ ensures that if you want one of the auto-produced units that your research will 
 ^本剧本中的皇家海军战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
 ^
 {前无畏舰:}
-*$LINK<皇家主权级=PRTO_RS>
-*$LINK<宏伟级=PRTO_Majestic>
-*$LINK<卡诺珀斯级=PRTO_Canopus>
-*$LINK<邓肯级=PRTO_Duncan>
-*$LINK<爱德华七世级=PRTO_KEVII>
+^*$LINK<皇家主权级=PRTO_RS>
+^*$LINK<宏伟级=PRTO_Majestic>
+^*$LINK<卡诺珀斯级=PRTO_Canopus>
+^*$LINK<邓肯级=PRTO_Duncan>
+^*$LINK<爱德华七世级=PRTO_KEVII>
 ^
 {无畏舰:}
-*$LINK<无畏号级=PRTO_Dreadnought_BB>
-*$LINK<圣文森特级=PRTO_St_Vincent>
+^*$LINK<无畏号级=PRTO_Dreadnought_BB>
+^*$LINK<圣文森特级=PRTO_St_Vincent>
 ^
 {超级无畏舰:}
-*$LINK<铁公爵级=PRTO_Iron_Duke>
-*$LINK<伊丽莎白女王级=PRTO_QE>
-*$LINK<复仇级=PRTO_Revenge>
-*$LINK<N３ 级=PRTO_N３>
+^*$LINK<铁公爵级=PRTO_Iron_Duke>
+^*$LINK<伊丽莎白女王级=PRTO_QE>
+^*$LINK<复仇级=PRTO_Revenge>
+^*$LINK<N３ 级=PRTO_N３>
 
 
 #GCON_BB_French
@@ -1589,17 +1589,17 @@ ensures that if you want one of the auto-produced units that your research will 
 ^本剧本中的法国海军（Marine Nationale）战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
 ^
 {前无畏舰:}
-*$LINK<马尔索级=PRTO_Marceau>
-*$LINK<查理曼级=PRTO_Charlemagne>
-*$LINK<共和国级=PRTO_Republique>
-*$LINK<自由级=PRTO_Liberte>
+^*$LINK<马尔索级=PRTO_Marceau>
+^*$LINK<查理曼级=PRTO_Charlemagne>
+^*$LINK<共和国级=PRTO_Republique>
+^*$LINK<自由级=PRTO_Liberte>
 ^
 {无畏舰:}
-*$LINK<丹顿级=PRTO_Danton>
-*$LINK<诺曼底级=PRTO_Normandie>
+^*$LINK<丹顿级=PRTO_Danton>
+^*$LINK<诺曼底级=PRTO_Normandie>
 ^
 {超级无畏舰:}
-*$LINK<里昂级=PRTO_Lyon>
+^*$LINK<里昂级=PRTO_Lyon>
 
 
 #GCON_BB_German
@@ -1607,21 +1607,21 @@ ensures that if you want one of the auto-produced units that your research will 
 ^本剧本中的德国海军（Kaiserliche Marine）战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
 ^
 {前无畏舰:}
-*$LINK<齐格弗里德级=PRTO_Siegfried>
-*$LINK<勃兰登堡级=PRTO_Brandenburg>
-*$LINK<腓特烈皇帝级=PRTO_Kaiser_I>
-*$LINK<不伦瑞克级=PRTO_Braunschweig>
-*$LINK<德意志级=PRTO_Deutschland>
+^*$LINK<齐格弗里德级=PRTO_Siegfried>
+^*$LINK<勃兰登堡级=PRTO_Brandenburg>
+^*$LINK<腓特烈皇帝级=PRTO_Kaiser_I>
+^*$LINK<不伦瑞克级=PRTO_Braunschweig>
+^*$LINK<德意志级=PRTO_Deutschland>
 ^
 {无畏舰:}
-*$LINK<拿骚级=PRTO_Nassau>
-*$LINK<皇帝级=PRTO_Kaiser_II>
-*$LINK<国王级=PRTO_Konig>
+^*$LINK<拿骚级=PRTO_Nassau>
+^*$LINK<皇帝级=PRTO_Kaiser_II>
+^*$LINK<国王级=PRTO_Konig>
 ^
 {超级无畏舰:}
-*$LINK<巴伐利亚级=PRTO_Bayern>
-*$LINK<萨克森级=PRTO_Sachsen>
-*$LINK<L ２０ a 级=PRTO_L２０a>
+^*$LINK<巴伐利亚级=PRTO_Bayern>
+^*$LINK<萨克森级=PRTO_Sachsen>
+^*$LINK<L ２０ a 级=PRTO_L２０a>
 
 
 #GCON_BB_Italian
@@ -1629,21 +1629,21 @@ ensures that if you want one of the auto-produced units that your research will 
 ^本剧本中的意大利皇家海军（Regia Marina）战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
 ^
 {炮舰:}
-*$LINK<１８９５年前炮舰=PRTO_Gunboat_Italy>
+^*$LINK<１８９５年前炮舰=PRTO_Gunboat_Italy>
 ^
 {前无畏舰:}
-*$LINK<翁贝托王级=PRTO_Re_Umberto>
-*$LINK<圣博尼级=PRTO_St_Bon>
-*$LINK<玛格丽塔王后级=PRTO_Margherita>
-*$LINK<埃琳娜王后级=PRTO_Elena>
+^*$LINK<翁贝托王级=PRTO_Re_Umberto>
+^*$LINK<圣博尼级=PRTO_St_Bon>
+^*$LINK<玛格丽塔王后级=PRTO_Margherita>
+^*$LINK<埃琳娜王后级=PRTO_Elena>
 ^
 {无畏舰:}
-*$LINK<但丁·阿利吉耶里级=PRTO_Dante_Alighieri>
-*$LINK<卡沃尔伯爵级=PRTO_Cavour>
+^*$LINK<但丁·阿利吉耶里级=PRTO_Dante_Alighieri>
+^*$LINK<卡沃尔伯爵级=PRTO_Cavour>
 ^
 {超级无畏舰:}
-*$LINK<安德烈亚·多里亚级=PRTO_Doria>
-*$LINK<弗朗切斯科·卡拉乔洛级=PRTO_Caracciolo>
+^*$LINK<安德烈亚·多里亚级=PRTO_Doria>
+^*$LINK<弗朗切斯科·卡拉乔洛级=PRTO_Caracciolo>
 
 
 #GCON_BB_Japan
@@ -1651,21 +1651,21 @@ ensures that if you want one of the auto-produced units that your research will 
 ^本剧本中的日本帝国海军战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
 ^
 {近海炮舰:}
-*$LINK<日本近海炮舰=PRTO_Gunboat_Jap>
+^*$LINK<日本近海炮舰=PRTO_Gunboat_Jap>
 ^
 {前无畏舰:}
-*$LINK<富士级=PRTO_Fuji>
-*$LINK<敷岛级=PRTO_Shikishima>
-*$LINK<鹿岛级=PRTO_Kashima>
+^*$LINK<富士级=PRTO_Fuji>
+^*$LINK<敷岛级=PRTO_Shikishima>
+^*$LINK<鹿岛级=PRTO_Kashima>
 ^
 {无畏舰:}
-*$LINK<萨摩级=PRTO_Satsuma>
+^*$LINK<萨摩级=PRTO_Satsuma>
 ^
 {超级无畏舰:}
-*$LINK<摄津级=PRTO_Setsu>
-*$LINK<扶桑级=PRTO_Ise>
-*$LINK<长门级=PRTO_Nagato>
-*$LINK<土佐级=PRTO_Tosa>
+^*$LINK<摄津级=PRTO_Setsu>
+^*$LINK<扶桑级=PRTO_Ise>
+^*$LINK<长门级=PRTO_Nagato>
+^*$LINK<土佐级=PRTO_Tosa>
 
 
 #GCON_BB_Russian
@@ -1673,17 +1673,17 @@ ensures that if you want one of the auto-produced units that your research will 
 ^本剧本中的俄罗斯帝国海军战列舰{并非直接升级}，而是按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各舰条目。
 ^
 {近海炮舰:}
-*$LINK<近海炮舰=PRTO_Gunboat_Russia>
+^*$LINK<近海炮舰=PRTO_Gunboat_Russia>
 ^
 {前无畏舰:}
-*$LINK<彼得巴甫洛夫斯克级=PRTO_Petropavlosk>
-*$LINK<佩尔绥维特级=PRTO_Perseviet>
-*$LINK<博罗季诺级=PRTO_Borodino>
-*$LINK<保罗一世皇帝级=PRTO_Pavel>
+^*$LINK<彼得巴甫洛夫斯克级=PRTO_Petropavlosk>
+^*$LINK<佩尔绥维特级=PRTO_Perseviet>
+^*$LINK<博罗季诺级=PRTO_Borodino>
+^*$LINK<保罗一世皇帝级=PRTO_Pavel>
 ^
 {无畏舰:}
-*$LINK<甘古特级=PRTO_Gangut>
-*$LINK<玛丽亚皇后级=PRTO_Mariya>
+^*$LINK<甘古特级=PRTO_Gangut>
+^*$LINK<玛丽亚皇后级=PRTO_Mariya>
 
 
 #GCON_Blitz_Attack
@@ -4078,13 +4078,13 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为美国的所有机械化单位。其坦克$LINK<升级=GCON_Upgrade>至另一型号,但方式并不规则。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<福特 Ｔ 型装甲车=PRTO_Model_T>
+^*$LINK<福特 Ｔ 型装甲车=PRTO_Model_T>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<６吨型１９１７轻型坦克=PRTO_６_Ton>
-*$LINK<ＭｋⅤ级坦克=PRTO_MkV>
-*$LINK<ＭｋⅧ级 自由号 坦克=PRTO_MkVIII>
-*$LINK<雷诺 ＮＣ 轻型坦克 出口型=PRTO_Renault_NC>
+^*$LINK<６吨型１９１７轻型坦克=PRTO_６_Ton>
+^*$LINK<ＭｋⅤ级坦克=PRTO_MkV>
+^*$LINK<ＭｋⅧ级 自由号 坦克=PRTO_MkVIII>
+^*$LINK<雷诺 ＮＣ 轻型坦克 出口型=PRTO_Renault_NC>
 
 
 #GCON_Mech_Austrian
@@ -4092,11 +4092,11 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为奥匈帝国的所有机械化单位。其坦克按[顺序]$LINK<升级=GCON_Upgrade>至下一型号。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<罗姆费尔装甲车=PRTO_Romfell>
+^*$LINK<罗姆费尔装甲车=PRTO_Romfell>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<ＬＫ Ｉ 级轻型坦克=PRTO_LK_I>
-*$LINK<ＬＫ Ⅱ 级轻型坦克=PRTO_LK_II>
+^*$LINK<ＬＫ Ｉ 级轻型坦克=PRTO_LK_I>
+^*$LINK<ＬＫ Ⅱ 级轻型坦克=PRTO_LK_II>
 
 
 #GCON_Mech_Balcan
@@ -4104,11 +4104,11 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为巴尔干各国的所有机械化单位。其坦克彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
+^*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
-*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
+^*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_Belgium
@@ -4116,11 +4116,11 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为比利时的所有机械化单位。其坦克彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<密涅瓦装甲车=PRTO_Minerva>
+^*$LINK<密涅瓦装甲车=PRTO_Minerva>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
-*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
+^*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_British
@@ -4128,16 +4128,16 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为英国陆军的所有机械化单位。它们几乎全部按[顺序]$LINK<升级=GCON_Upgrade>至下一型号（ＭｋⅧ级到维克斯 Ｍｋ１ 除外）。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<奥斯汀 Ｍｋ１ 装甲车=PRTO_Austin_Mk２_Armoured_Car>
-*$LINK<奥斯汀 Ｍｋ３ 装甲车=PRTO_Mk３>
-*$LINK<劳斯莱斯装甲车=PRTO_Rolls_Royce>
+^*$LINK<奥斯汀 Ｍｋ１ 装甲车=PRTO_Austin_Mk２_Armoured_Car>
+^*$LINK<奥斯汀 Ｍｋ３ 装甲车=PRTO_Mk３>
+^*$LINK<劳斯莱斯装甲车=PRTO_Rolls_Royce>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<Ｍｋ Ｉ 级坦克=PRTO_MkI>
-*$LINK<Ｍｋ Ⅳ 级坦克=PRTO_MkIV>
-*$LINK<Ｍｋ Ⅴ 级坦克=PRTO_MkV>
-*$LINK<Ｍｋ Ⅷ 级坦克=PRTO_MkVIII>
-*$LINK<维克斯 Ｍｋ１ 中型坦克=PRTO_Vickers_Mk１>
+^*$LINK<Ｍｋ Ｉ 级坦克=PRTO_MkI>
+^*$LINK<Ｍｋ Ⅳ 级坦克=PRTO_MkIV>
+^*$LINK<Ｍｋ Ⅴ 级坦克=PRTO_MkV>
+^*$LINK<Ｍｋ Ⅷ 级坦克=PRTO_MkVIII>
+^*$LINK<维克斯 Ｍｋ１ 中型坦克=PRTO_Vickers_Mk１>
 
 
 #GCON_Mech_French
@@ -4145,13 +4145,13 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为法国的所有机械化单位。其全部按[顺序]相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<怀特装甲车=PRTO_Renault>
+^*$LINK<怀特装甲车=PRTO_Renault>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<施耐德 ＣＡ１ 级坦克=PRTO_CA１>
-*$LINK<ＦＴ－１７级轻型坦克=PRTO_FT１７>
-*$LINK<Ｃｈａｒ ２C 级重型坦克=PRTO_Char２C>
-*$LINK<雷诺 ＮＣ 级轻型坦克=PRTO_Renault_NC>
+^*$LINK<施耐德 ＣＡ１ 级坦克=PRTO_CA１>
+^*$LINK<ＦＴ－１７级轻型坦克=PRTO_FT１７>
+^*$LINK<Ｃｈａｒ ２C 级重型坦克=PRTO_Char２C>
+^*$LINK<雷诺 ＮＣ 级轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_German
@@ -4159,13 +4159,13 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为德国的所有机械化单位。它们按[顺序]相互$LINK<淘汰=GCON_Obsolete>，但 ＬＫ 系列除外（ＬＫ Ｉ 至 ＬＫ Ⅱ 直接$LINK<升级=GCON_Upgrade>）。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<埃尔哈特装甲车=PRTO_Ehrhardt>
+^*$LINK<埃尔哈特装甲车=PRTO_Ehrhardt>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<Ａ７Ｖ级坦克=PRTO_A７V>
-*$LINK<ＬＫ Ｉ 级轻型坦克=PRTO_LK_I>
-*$LINK<Ｋ 车厢 超重型坦克=PRTO_K_Wagon>
-*$LINK<ＬＫ Ⅱ 级轻型坦克=PRTO_LK_II>
+^*$LINK<Ａ７Ｖ级坦克=PRTO_A７V>
+^*$LINK<ＬＫ Ｉ 级轻型坦克=PRTO_LK_I>
+^*$LINK<Ｋ 车厢 超重型坦克=PRTO_K_Wagon>
+^*$LINK<ＬＫ Ⅱ 级轻型坦克=PRTO_LK_II>
 
 
 #GCON_Mech_Italian
@@ -4173,11 +4173,11 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为意大利的所有机械化单位。其坦克彼此直接$LINK<升级=GCON_Upgrade>。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<兰西亚－安萨尔多 ＩＺ=PRTO_Lancia>
+^*$LINK<兰西亚－安萨尔多 ＩＺ=PRTO_Lancia>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
-*$LINK<菲亚特 ３０００级 轻型坦克=PRTO_Fiat３０００>
+^*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^*$LINK<菲亚特 ３０００级 轻型坦克=PRTO_Fiat３０００>
 
 
 #GCON_Mech_Japanese
@@ -4185,11 +4185,11 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为日本的所有机械化单位。其坦克彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
+^*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
-*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
+^*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_Lowlands
@@ -4197,11 +4197,11 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为尼德兰的所有机械化单位。其坦克彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<密涅瓦装甲车=PRTO_Minerva>
+^*$LINK<密涅瓦装甲车=PRTO_Minerva>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
-*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
+^*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_Ottoman
@@ -4209,8 +4209,8 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为奥斯曼帝国的所有机械化单位。其坦克按[顺序]彼此直接$LINK<升级=GCON_Upgrade>。详情请查阅各项。
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<ＬＫ Ｉ 级轻型坦克=PRTO_LK_I>
-*$LINK<ＬＫ Ⅱ 级轻型坦克=PRTO_LK_II>
+^*$LINK<ＬＫ Ｉ 级轻型坦克=PRTO_LK_I>
+^*$LINK<ＬＫ Ⅱ 级轻型坦克=PRTO_LK_II>
 
 
 #GCON_Mech_Portugal
@@ -4218,11 +4218,11 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为葡萄牙的所有机械化单位。其坦克彼此直接$LINK<升级=GCON_Upgrade>。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
+^*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
-*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
+^*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_Romania
@@ -4230,11 +4230,11 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为罗马尼亚的所有机械化单位。其坦克彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
+^*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
-*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
+^*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 
@@ -4243,13 +4243,13 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为俄国的所有机械化单位。其装甲车和坦克均彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<俄巴尔特装甲车=PRTO_Russo-Balt_Armoured_Car>
-*$LINK<奥斯汀 Ｍｋ３ 装甲车=PRTO_Mk３>
-*$LINK<奥斯汀－普季洛夫装甲车=PRTO_Austin-Putilov>
+^*$LINK<俄巴尔特装甲车=PRTO_Russo-Balt_Armoured_Car>
+^*$LINK<奥斯汀 Ｍｋ３ 装甲车=PRTO_Mk３>
+^*$LINK<奥斯汀－普季洛夫装甲车=PRTO_Austin-Putilov>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
-*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
+^*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_Mech_Scandinavia
@@ -4257,11 +4257,11 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为斯堪的纳维亚的所有机械化单位。其坦克按[顺序]彼此直接$LINK<升级=GCON_Upgrade>。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
+^*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<ＬＫ Ｉ 级轻型坦克=PRTO_LK_I>
-*$LINK<ＬＫ Ⅱ 级轻型坦克=PRTO_LK_II>
+^*$LINK<ＬＫ Ｉ 级轻型坦克=PRTO_LK_I>
+^*$LINK<ＬＫ Ⅱ 级轻型坦克=PRTO_LK_II>
 
 
 #GCON_Mech_Spain
@@ -4269,11 +4269,11 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^以下为西班牙的所有机械化单位。其坦克彼此相互$LINK<淘汰=GCON_Obsolete>。详情请查阅各项。
 ^
 {装甲车:} 
-*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
+^*$LINK<奥斯汀 Ｍｋ３=PRTO_Mk３>
 ^
 {坦克:}这些单位需要[工业]资源。
-*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
-*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
+^*$LINK<ＦＴ－１７轻型坦克=PRTO_FT１７>
+^*$LINK<雷诺 ＮＣ 轻型坦克=PRTO_Renault_NC>
 
 
 #GCON_MM
@@ -4297,12 +4297,12 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^
 ^
 {动员效果}
-* 动员期间,正在建造军事单位的城市,在每个至少已产出一个$LINK<工业值=GCON_Shields>的方格上
+^* 动员期间,正在建造军事单位的城市,在每个至少已产出一个$LINK<工业值=GCON_Shields>的方格上
 中额外产出一个。
 ^处于动员状态的文明:
-* 只能建造军事单位和军事类城市设施。
-* 不得建造平时设施。
-* 除非签署和平条约,否则无法回到平时状态。
+^* 只能建造军事单位和军事类城市设施。
+^* 不得建造平时设施。
+^* 除非签署和平条约,否则无法回到平时状态。
 
 
 #GCON_Moods
@@ -4311,21 +4311,21 @@ $LINK<国库=GCON_Treasury> 中扣除。
 ^每位市民都处于[开心]、[满足]或[不满]状态之一。
 ^
 {什么会让他们沮丧？}
-* $LINK<人口过剩=GCON_Overpopulation>。
-* $LINK<强迫劳役=GCON_Hurry_Production>。
-* $LINK<征兵=GCON_Draft>。
-* $LINK<战争疲劳=GCON_War_Weariness>。
+^* $LINK<人口过剩=GCON_Overpopulation>。
+^* $LINK<强迫劳役=GCON_Hurry_Production>。
+^* $LINK<征兵=GCON_Draft>。
+^* $LINK<战争疲劳=GCON_War_Weariness>。
 ^
 {什么会让他们高兴？}
 ^为了消除城市中的不满情绪,你可以建造设施或采取行动,产生[开心]或[满足]
 $LINK<表情=GCON_Happy_Faces>。每个开心表情将一位市民从满足变为开心；每个满足表情
 则将一位市民从不满变为满足。
 ^
-* 建造产生幸福感的建筑(数量不少!)
-* 将各类$LINK<奢侈品=GCON_ResourcesL>运入城市。
-* 将部分市民转换为$LINK<演员=GCON_Specialists>。
-* 使用内政顾问界面的娱乐滑块增加娱乐经费。
-* 在城市驻扎军事单位(军警)。
+^* 建造产生幸福感的建筑(数量不少!)
+^* 将各类$LINK<奢侈品=GCON_ResourcesL>运入城市。
+^* 将部分市民转换为$LINK<演员=GCON_Specialists>。
+^* 使用内政顾问界面的娱乐滑块增加娱乐经费。
+^* 在城市驻扎军事单位(军警)。
 ^
 ^若城市中不满的人数多于开心的人数,城市便陷入$LINK<内乱=GCON_Disorder>。满足的市民
 和专员则被忽略。
@@ -4353,88 +4353,88 @@ $LINK<被同化=GCON_Assimilation>为另一种国籍。
 海军航空兵:美国
 {航空母舰:}
 ^
-*$LINK<兰利级=PRTO_Langley>
+^*$LINK<兰利级=PRTO_Langley>
 ^
 {战斗机／侦察机:}这些海军双翼机之间可以直接$LINK<升级=GCON_Upgrade>。点击对应条目以查看详情。
 ^
-*$LINK<沃特 VE-７ 战斗机=PRTO_VE_７>
-*$LINK<沃特 VE-９ 战斗机=PRTO_VE_７_Mod>
+^*$LINK<沃特 VE-７ 战斗机=PRTO_VE_７>
+^*$LINK<沃特 VE-９ 战斗机=PRTO_VE_７_Mod>
 ^
 {鱼雷轰炸机:}这些海军双翼机之间可以直接$LINK<升级=GCON_Upgrade>。点击对应条目以查看详情。
 ^
-*$LINK<道格拉斯 DT-１ 轰炸机=PRTO_DT_１>
-*$LINK<道格拉斯 DT-２ 轰炸机=PRTO_DT_２>
+^*$LINK<道格拉斯 DT-１ 轰炸机=PRTO_DT_１>
+^*$LINK<道格拉斯 DT-２ 轰炸机=PRTO_DT_２>
 
 
 #GCON_Naval_Aviation_British
 海军航空兵:大不列颠
 {航空母舰:}只有两艘阿格斯级单位共享同一条$LINK<升级=GCON_Upgrade>路线。点击对应条目以查看详情。
 ^
-*$LINK<阿格斯号舰体=PRTO_Argus_Hull>,这是预设的唯一单位
+^*$LINK<阿格斯号舰体=PRTO_Argus_Hull>,这是预设的唯一单位
 ^
-*$LINK<阿格斯级=PRTO_Argus>
-*$LINK<赫尔墨斯级=PRTO_Hermes>
+^*$LINK<阿格斯级=PRTO_Argus>
+^*$LINK<赫尔墨斯级=PRTO_Hermes>
 ^
 {战斗机／侦察机:}这些海军双翼机之间会互相$LINK<取代=GCON_Obsolete>。点击对应条目以查看详情。
 ^
-*$LINK<索普威斯骆驼 ２.F１ 战斗机=PRTO_Sopwith_Camel_２F１>
-*$LINK<费尔雷捕蝇者战斗机=PRTO_Flycatcher>
+^*$LINK<索普威斯骆驼 ２.F１ 战斗机=PRTO_Sopwith_Camel_２F１>
+^*$LINK<费尔雷捕蝇者战斗机=PRTO_Flycatcher>
 ^
 {鱼雷轰炸机:}这些海军双翼机之间会互相$LINK<取代=GCON_Obsolete>。点击对应条目以查看详情。
 ^
-*$LINK<索普威斯 T.１ 杜鹃轰炸机=PRTO_Cuckoo>
-*$LINK<布莱克本飞镖轰炸机=PRTO_Dart>
+^*$LINK<索普威斯 T.１ 杜鹃轰炸机=PRTO_Cuckoo>
+^*$LINK<布莱克本飞镖轰炸机=PRTO_Dart>
 
 
 #GCON_Naval_Aviation_Generic
 海军航空兵:通用
 {水上飞机母舰:}
 ^
-*$LINK<水上飞机母舰=PRTO_Seaplane_Tender>
+^*$LINK<水上飞机母舰=PRTO_Seaplane_Tender>
 ^
 {战斗机／侦察机:}这些海军双翼机之间可以直接$LINK<升级=GCON_Upgrade>。点击对应条目以查看详情。
 ^
-*$LINK<水上飞机=PRTO_Seaplane>
-*$LINK<水上战斗机=PRTO_Seaplane_Mod>
+^*$LINK<水上飞机=PRTO_Seaplane>
+^*$LINK<水上战斗机=PRTO_Seaplane_Mod>
 ^
 {鱼雷轰炸机:}这些海军双翼机之间可以直接$LINK<升级=GCON_Upgrade>。点击对应条目以查看详情。
 ^
-*$LINK<鱼雷轰炸机=PRTO_Torpedo_Bomber>
-*$LINK<改进型鱼雷轰炸机=PRTO_Torpedo_Bomber_Mod>
+^*$LINK<鱼雷轰炸机=PRTO_Torpedo_Bomber>
+^*$LINK<改进型鱼雷轰炸机=PRTO_Torpedo_Bomber_Mod>
 
 
 #GCON_Naval_Aviation_German
 海军航空兵:德国
 {航空母舰:}
 ^
-*$LINK<奥索尼亚级=PRTO_Ausonia>
+^*$LINK<奥索尼亚级=PRTO_Ausonia>
 ^
 {战斗机／侦察机:}这些海军双翼机之间会互相$LINK<取代=GCON_Obsolete>。点击对应条目以查看详情。
 ^
-*$LINK<容克斯 D.I 战斗机=PRTO_Junkers_D１>
-*$LINK<亨克尔 HD ２３ 战斗机=PRTO_HD_２３>
+^*$LINK<容克斯 D.I 战斗机=PRTO_Junkers_D１>
+^*$LINK<亨克尔 HD ２３ 战斗机=PRTO_HD_２３>
 ^
 {鱼雷轰炸机:}这些海军双翼机之间会互相$LINK<取代=GCON_Obsolete>。点击对应条目以查看详情。
 ^
-*$LINK<信天翁 W.５ 轰炸机=PRTO_W５>
-*$LINK<AEG J.II T 轰炸机=PRTO_J２_T>
+^*$LINK<信天翁 W.５ 轰炸机=PRTO_W５>
+^*$LINK<AEG J.II T 轰炸机=PRTO_J２_T>
 
 
 #GCON_Naval_Aviation_Japanese
 海军航空兵:日本
 {航空母舰:}
 ^
-*$LINK<凤翔级=PRTO_Hosho>
+^*$LINK<凤翔级=PRTO_Hosho>
 ^
 {战斗机／侦察机:}这些海军双翼机之间会互相$LINK<取代=GCON_Obsolete>。点击对应条目以查看详情。
 ^
-*$LINK<格洛斯特雀鹰战斗机=PRTO_Sparrowhawk>
-*$LINK<三菱 １MF 战斗机=PRTO_１MF>
+^*$LINK<格洛斯特雀鹰战斗机=PRTO_Sparrowhawk>
+^*$LINK<三菱 １MF 战斗机=PRTO_１MF>
 ^
 {鱼雷轰炸机:}这些海军双翼机之间会互相$LINK<取代=GCON_Obsolete>。点击对应条目以查看详情。
 ^
-*$LINK<索普威斯 T.１ 杜鹃轰炸机=PRTO_Cuckoo>
-*$LINK<三菱 B１M 轰炸机=PRTO_B１M>
+^*$LINK<索普威斯 T.１ 杜鹃轰炸机=PRTO_Cuckoo>
+^*$LINK<三菱 B１M 轰炸机=PRTO_B１M>
 
 
 
@@ -5436,164 +5436,164 @@ $LINK<商业区=BLDG_Marketplace> 是否存在。
 #GCON_Sea_Lowlands
 海军单位:尼德兰
 {Coastal Gunships:} 它们$LINK<升级=GCON_Upgrade>直接[按序列]。
-*$LINK<１８９５年前武装炮舰=PRTO_Gunboat_Dutch>
-*$LINK<通用海岸防御炮舰=PRTO_Huascar>
-*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
+^*$LINK<１８９５年前武装炮舰=PRTO_Gunboat_Dutch>
+^*$LINK<通用海岸防御炮舰=PRTO_Huascar>
+^*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
 {Torpedo Boats:} 
-*$LINK<通用鱼雷艇=PRTO_TB>
+^*$LINK<通用鱼雷艇=PRTO_TB>
 ^
 {Destroyers:} 这后三个$LINK<升级=GCON_Upgrade>直接[按序列]。
-*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
-*$LINK<Roofdier 级=PRTO_Fret>
-*$LINK<改良 Roofdier 级=PRTO_Lynx>
-*$LINK<Roofdier 级 二代=PRTO_Panter>
+^*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
+^*$LINK<Roofdier 级=PRTO_Fret>
+^*$LINK<改良 Roofdier 级=PRTO_Lynx>
+^*$LINK<Roofdier 级 二代=PRTO_Panter>
 ^
 {Protected Cruisers:}
-*$LINK<Holland 级=PRTO_Holland_PC>
+^*$LINK<Holland 级=PRTO_Holland_PC>
 ^
 {Armoured Cruisers:} 
-*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
+^*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
 {Light Cruisers:}
-*$LINK<通用轻巡洋舰=PRTO_CL>
-*$LINK<Sumatra 级=PRTO_Sumatra>
+^*$LINK<通用轻巡洋舰=PRTO_CL>
+^*$LINK<Sumatra 级=PRTO_Sumatra>
 ^
 {Submarines:}
-*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
-*$LINK<KV 级=PRTO_KV>
+^*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
+^*$LINK<KV 级=PRTO_KV>
 
 
 #GCON_Sea_Ottoman
 海军单位:奥斯曼帝国
 {Ironclad Gunships:}
-*$LINK<Messudieh 级 装甲炮舰=PRTO_Messudieh>
-*$LINK<Osmaniye 级 装甲炮舰=PRTO_Osmaniye>
+^*$LINK<Messudieh 级 装甲炮舰=PRTO_Messudieh>
+^*$LINK<Osmaniye 级 装甲炮舰=PRTO_Osmaniye>
 ^
 {Coastal Gunships:}
-*$LINK<通用海岸炮舰=PRTO_Huascar>
-*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
+^*$LINK<通用海岸炮舰=PRTO_Huascar>
+^*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
 {Torpedo Boats:}
-*$LINK<１８９５年前鱼雷艇=PRTO_TB_Ottoman>
-*$LINK<通用鱼雷艇=PRTO_TB>
+^*$LINK<１８９５年前鱼雷艇=PRTO_TB_Ottoman>
+^*$LINK<通用鱼雷艇=PRTO_TB>
 ^
 {Destroyers:} 德制型号$LINK<升级=GCON_Upgrade>直接[按序列]。
-*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
-*$LINK<Type １９１８=PRTO_Type_１９１８>
-*$LINK<Type １９２２=PRTO_Type_１９２２>
+^*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
+^*$LINK<Type １９１８=PRTO_Type_１９１８>
+^*$LINK<Type １９２２=PRTO_Type_１９２２>
 ^
 {Protected Cruisers:}
-*$LINK<１８９５年前防护巡洋舰=PRTO_Cruiser_Ottoman>
-*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
+^*$LINK<１８９５年前防护巡洋舰=PRTO_Cruiser_Ottoman>
+^*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
 {Armoured Cruisers:} 
-*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
+^*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
 {Light Cruisers:} 
-*$LINK<通用轻巡洋舰=PRTO_CL>
+^*$LINK<通用轻巡洋舰=PRTO_CL>
 ^
 {Battlecruisers:} 
-*$LINK<Yavuz Selim 级=PRTO_Yavuz>
+^*$LINK<Yavuz Selim 级=PRTO_Yavuz>
 ^
 {Battleships:} 合同单位$LINK<升级=GCON_Upgrade>为 Reshadiye 级。点击条目查看详情。
-*$LINK<英国战列舰合同=PRTO_Reshadiye_Immobile>
-*$LINK<Reshadiye 级=PRTO_Reshadiye>
+^*$LINK<英国战列舰合同=PRTO_Reshadiye_Immobile>
+^*$LINK<Reshadiye 级=PRTO_Reshadiye>
 ^
 {Submarines:}
-*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
+^*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Sea_Portugal
 海军单位:葡萄牙
 {Coastal Gunships:}
-*$LINK<１８９５年前海岸装甲炮舰=PRTO_Gunboat_Portugal>
-*$LINK<通用海岸防御炮舰=PRTO_Huascar>
-*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
+^*$LINK<１８９５年前海岸装甲炮舰=PRTO_Gunboat_Portugal>
+^*$LINK<通用海岸防御炮舰=PRTO_Huascar>
+^*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
 {Torpedo Boats:} [１８９５年前]型号$LINK<升级=GCON_Upgrade>为下方通用驱逐舰。
-*$LINK<１８９５年前鱼雷艇=PRTO_TB_Portugal>
-*$LINK<通用鱼雷艇=PRTO_TB>
+^*$LINK<１８９５年前鱼雷艇=PRTO_TB_Portugal>
+^*$LINK<通用鱼雷艇=PRTO_TB>
 ^
 {Destroyers:}
-*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
+^*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
 ^
 {Protected Cruisers:}
-*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
+^*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
 {Armoured Cruisers:} 
-*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
+^*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
 {Light Cruisers:} 
-*$LINK<通用轻巡洋舰=PRTO_CL>
+^*$LINK<通用轻巡洋舰=PRTO_CL>
 ^
 {Submarines:}
-*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
+^*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Sea_Scandinavia
 海军单位:斯堪的纳维亚
 {Coastal Battleships:} 各级$LINK<淘汰=GCON_Obsolete>彼此[按序列]。
-*$LINK<Svea 级=PRTO_Svea>
-*$LINK<Tordenskjold 级=PRTO_Tordenskjold>
-*$LINK<Oden 级=PRTO_Oden>
-*$LINK<Eidsvold 级=PRTO_Eidsvold>
-*$LINK<Dristigheten 级=PRTO_Dristigheten>
-*$LINK<Aeran 级=PRTO_Aran>
-*$LINK<Bjoergvin 级=PRTO_Bjorgvin>
-*$LINK<Sverige 级=PRTO_Sverige>
+^*$LINK<Svea 级=PRTO_Svea>
+^*$LINK<Tordenskjold 级=PRTO_Tordenskjold>
+^*$LINK<Oden 级=PRTO_Oden>
+^*$LINK<Eidsvold 级=PRTO_Eidsvold>
+^*$LINK<Dristigheten 级=PRTO_Dristigheten>
+^*$LINK<Aeran 级=PRTO_Aran>
+^*$LINK<Bjoergvin 级=PRTO_Bjorgvin>
+^*$LINK<Sverige 级=PRTO_Sverige>
 ^
 {Torpedo Boats:} 
-*$LINK<通用鱼雷艇=PRTO_TB>
+^*$LINK<通用鱼雷艇=PRTO_TB>
 ^
 {Destroyers:}
-*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
+^*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
 ^
 {Protected Cruisers:}
-*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
+^*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
 {Armoured Cruisers:} 
-*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
+^*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
 {Light Cruisers:}
-*$LINK<通用轻巡洋舰=PRTO_CL>
+^*$LINK<通用轻巡洋舰=PRTO_CL>
 ^
 {Submarines:}
-*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
+^*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Sea_Spain
 海军单位:西班牙
 {Coastal Gunships:} Barbette$LINK<升级=GCON_Upgrade>为海岸战列舰。
-*$LINK<１８９５年前 Barbette 装甲炮舰=PRTO_Spanish_Barbette>
-*$LINK<通用海岸防御炮舰=PRTO_Huascar>
-*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
+^*$LINK<１８９５年前 Barbette 装甲炮舰=PRTO_Spanish_Barbette>
+^*$LINK<通用海岸防御炮舰=PRTO_Huascar>
+^*$LINK<通用海岸战列舰=PRTO_Coastal_BB>
 ^
 {Battleships:} 
-*$LINK<Espana 级=PRTO_Espana>
+^*$LINK<Espana 级=PRTO_Espana>
 ^
 {Torpedo Boats:} 
-*$LINK<通用鱼雷艇=PRTO_TB>
+^*$LINK<通用鱼雷艇=PRTO_TB>
 ^
 {Destroyers:}
-*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
+^*$LINK<通用驱逐舰=PRTO_Early_Destroyer>
 ^
 {Protected Cruisers:}
-*$LINK<１８９５年前型号防护巡洋舰=PRTO_Cruiser_Spain>
-*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
+^*$LINK<１８９５年前型号防护巡洋舰=PRTO_Cruiser_Spain>
+^*$LINK<通用防护巡洋舰=PRTO_Protected_Cruiser>
 ^
 {Armoured Cruisers:} 后两个$LINK<升级=GCON_Upgrade>[按序列]。
-*$LINK<Garibaldi 级 出口型=PRTO_Garibaldi_Export>
-*$LINK<Princesa de Asturias 级=PRTO_Asturias>
-*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
+^*$LINK<Garibaldi 级 出口型=PRTO_Garibaldi_Export>
+^*$LINK<Princesa de Asturias 级=PRTO_Asturias>
+^*$LINK<通用装甲巡洋舰=PRTO_Armoured_Cruiser>
 ^
 {Light Cruisers:} Victoria Eugenia$LINK<升级=GCON_Upgrade>为 Blas de Lezo。
-*$LINK<通用轻巡洋舰=PRTO_CL>
-*$LINK<Reina Victoria Eugenia 级=PRTO_Eugenia>
-*$LINK<Blas de Lezo 级=PRTO_Lezo>
+^*$LINK<通用轻巡洋舰=PRTO_CL>
+^*$LINK<Reina Victoria Eugenia 级=PRTO_Eugenia>
+^*$LINK<Blas de Lezo 级=PRTO_Lezo>
 ^
 {Submarines:}
-*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
+^*$LINK<通用海岸潜艇=PRTO_Coastal_SS>
 
 
 #GCON_Shields
@@ -5865,734 +5865,734 @@ Klyden 战略总览
 
 
 #GCON_Territory
-Territory
+疆界
 ^
-^Every civilization has [territory] (areas of the map claimed as national land). The extent of your territory is the
-sum of all terrain squares under the cultural influence of your cities, which in turn is a result of the $LINK<cultural
-value=GCON_Culture> of each city.
+^每个文明都有[疆界](在地图上被声称为国土的区域)。你的疆界范围就是
+你所有城市文化影响范围内的地形格之总和,这又取决于每座城市的$LINK<文
+化值=GCON_Culture>。
 ^
-^{Borders}
-^Your territory is defined by your [borders], which are drawn in your civilization's color, and clearly mark your
-cultural boundaries. The area within your borders is [friendly] territory.
+{疆界:}
+^你的疆界由[边界]界定,这些边界以你文明的颜色绘制,清楚地标出你的文化边界。边界内的区域就是[友好]疆界。
 ^
-^{Advantages of Friendly Territory}
-^Your territory has several characteristics beneficial to you.
-^* Rival civilizations cannot benefit from the roads or rails within your territory without a $LINK<right of
-passage=GCON_Agreements> agreement.
-^* You can always $LINK<"see"=GCON_Maps> squares in friendly territory
-^* tradeable $LINK<resources=GCON_ResourcesN> are easier to get when found within your territory 
-^* You can eject rival military units from your territory during diplomatic negotiations.
+{友好疆界的优势:}
+^你的疆界有几项对你有利的特性:
+^$*没有$LINK<通行权=GCON_Agreements>协议,敌方文明无法使用你疆界内的道路或铁路。
+^$*你总能$LINK<查看=GCON_Maps>友好疆界内的格子
+^$*可交易的$LINK<资源=GCON_ResourcesN>在你的疆界内被发现时更易获取
+^$*在外交谈判中,你可以驱逐疆界内的敌方军事单位。
+
+
 
 
 #GCON_Torpedo_Bomber
-Torpedo Bomber Airplanes
+鱼雷轰炸机
 ^
-^These special units are carrier-based aircraft that have one purpose: to attack and sink enemy vessels.
+^这些特殊单位是舰载飞机,唯一目的就是攻击并击沉敌方舰船。
 ^
-^As reference, here's a list of all members of this class:
-^{Britain}: $LINK<Sopwith T.1 Cuckoo Bomber=PRTO_Cuckoo>, $LINK<Blackburn Dart Bomber=PRTO_Dart>
-^{Germany}: $LINK<Albatros W.5 Bomber=PRTO_W5>, $LINK<AEG J.II T Bomber=PRTO_J2_T>
-^{Japan}: $LINK<Sopwith T.1 Cuckoo Bomber=PRTO_Cuckoo>, $LINK<Mitsubishi B1M Bomber=PRTO_B1M>
-^{USA}: $LINK<Douglas DT-1=PRTO_DT_1>, $LINK<Douglas DT-2=PRTO_DT_2>
-^{Generic}: $LINK<Torpedo Bomber=PRTO_Torpedo_Bomber>, $LINK<Improved Torpedo Bomber=PRTO_Torpedo_Bomber_Mod>
+^作为参考,以下是本类别的所有成员:
+{英国:}$LINK<索普威斯 T.１ 杜鹃轰炸机=PRTO_Cuckoo>、$LINK<布莱克本达特轰炸机=PRTO_Dart>
+{德国:}$LINK<信天翁 W.５ 轰炸机=PRTO_W５>、$LINK<AEG J.II T 轰炸机=PRTO_J２_T>
+{日本:}$LINK<索普威斯 T.１ 杜鹃轰炸机=PRTO_Cuckoo>、$LINK<三菱 B１M 轰炸机=PRTO_B１M>
+{美国:}$LINK<道格拉斯 DT-１=PRTO_DT_１>、$LINK<道格拉斯 DT-２=PRTO_DT_２>
+{通用:}$LINK<鱼雷轰炸机=PRTO_Torpedo_Bomber>、$LINK<改进型鱼雷轰炸机=PRTO_Torpedo_Bomber_Mod>
 
 
 #GCON_Trade
-Trade and Trade routes
+贸易及贸易路线
 ^
-^Air and Sea trade are disabled in all versions of AoI. This is an El Justo trademark with all his scenarios as it has
-been proven to reduce turn times by up 700%!
+^所有版本的帝国时代(AoI)都禁用了空运与海运贸易。这是 El Justo 所有剧本中的招牌设定,经证明可以将
+回合时间缩短高达７００%!
 ^
-^{Domestic Trade}
-^Domestic trade occurs automatically between cities of the same civilization that are [connected] to each other. Any
-tradeable $LINK<resource=GCON_ResourcesN> within your territory that is connected to any city is shared by [all]
-connected cities. Every city that is connected to a resource has that resource in the appropriate box of the City
-Display.
+{国内贸易:}
+^国内贸易在同一文明内相互[连接]的城市之间自动进行。你疆界内任何
+可交易的$LINK<资源=GCON_ResourcesN>只要与任意城市相连,就会被[所有]
+相连城市共享。每座与该资源相连的城市都会在城市显示面板的相应栏位中显示该资源。
+
 ^
-^{Foreign Trade}
-^A single resource icon is enough to supply the needs of an entire civilization. Excess resources may be traded to
-other civilizations only if the capital cities of both civilizations are connected. You trade strategic and luxury
-resources with other civilizations during diplomatic negotiations.
+{对外贸易:}
+^单个资源图标即可满足整个文明的需求。富余资源只能在双方首都相连的情况下才能与其他文明交易。
+战略与奢侈资源在外交谈判中与其他文明进行交易。
 ^
-^{Trade Route Connections} Two cities are connected if any one of the following are true:
-^* there is a $LINK<road=GCON_Worker_Jobs> or $LINK<railroad=GCON_Worker_Jobs> running between them.
+{贸易路线连接:}两个城市在下列任一条件满足时即视为相连:
+^$*$LINK<道路=GCON_Worker_Jobs>或$LINK<铁路=GCON_Worker_Jobs>在它们之间连通。
 ^
-^The only exception involves enemy territory: two cities are not connected if the only road/rail that connects them
-passes through enemy territory.
+^唯一的例外涉及敌方疆界:若连接两座城市的唯一道路／铁路穿越敌方疆界,则两座城市不相连。
+
+
 
 
 #GCON_Transport
-Transport
+运输
 ^
-^Some naval units can carry or [transport] other units.
+^部分海军单位可以运载或[运输]其他单位。
 ^
-^{Ships}
-^Ships can be boarded from any shoreline by simply moving the rider onto the ship. They may also be boarded from
-inside a coastal city by right-clicking the unit in the garrison box and selecting from the menu, or using the Load
-command button when on the main map.
+{舰船:}
+^舰船可由任何海岸上下船,只需将乘员移至舰船即可。也可在城市守备栏中右键点击该单位并从菜单中选择,
+或当该单位在主地图上时使用装载命令按钮,从沿海城市内登船。
+
 
 
 #GCON_Treasury
-Treasury
+国库
 ^
-^The [treasury] is where your empire's wealth is stored. Each turn, the net income from each of your cities is
-combined, costs are deducted, and the remainder is placed into your treasury. On some turns, gold may have to be drawn
-out of the treasury to cover costs. Balancing your need to spend with your need to build a substantial store of liquid
-wealth is an interesting challenge.
+^[国库]是储存帝国财富的地方。每一回合,你各城市的净收入相加、扣除开销,余额便存入国库。在某些回合,
+可能需要从国库中提取金币以支付开销。在消费需求与积累充裕流动财富的需求之间取得平衡,是一项耐人寻味的挑战。
 ^
-^{Gold}
-^You use gold from the treasury to pay:
-^* $LINK<Maintenance=GCON_Maintenance> costs for city improvements.
-^* Support for military units in excess of those allowed by your $LINK<government=GCON_Governments> types.
-^* Payments you may be making to rival civilizations as part of a $LINK<diplomatic agreement=GCON_Agreements>.
-^* To build $LINK<Embassies=GCON_Embassies> and conduct diplomatic and espionage missions.
-^* To $LINK<hurry production=GCON_Hurry_Production> of city build projects.
+{金币:}
+^你用国库中的金币支付:
+^$*$LINK<维护=GCON_Maintenance>费用,用于城市设施。
+^$*超过你的$LINK<政府=GCON_Governments>类型所允许数量的军事单位的维持费。
+^$*根据$LINK<外交协议=GCON_Agreements>可能需要向其他文明支付的款项。
+^$*建造$LINK<大使馆=GCON_Embassies>及开展外交与间谍行动的费用。
+^$*$LINK<赶工建造=GCON_Hurry_Production>城市建设项目的开销。
+
+
 
 
 #GCON_TT
-Torpedo Tube Bonus
+鱼雷发射管加成
 ^
-^Units with this bonus possess a rate-of-fire of three (3) or greater. The more torpedo tubes (TT) that a vessel has, the higher the rate of fire (RoF). The more advanced the torpedo design, the higher the bombardment number. This bonus applies only to submarines, torpedo boats, and destroyers.
+^拥有此加成的单位射速达３或更高。舰船拥有的鱼雷发射管(TT)越多,射速(RoF)就越高。鱼雷设计越先进,轰击数值就越高。本加成仅适用于潜艇、鱼雷艇和驱逐舰。
 
 
 #GCON_Unit_Support
-Supporting Military Units
+免费维持单位
 ^
-^Generally, each military unit must be supported with one gold per turn from its $LINK<treasury=GCON_Treasury>.
-However, each form of $LINK<government=GCON_Governments> defers these costs for a certain number of units, depending
-upon how many towns, cities, or metros the civilization controls. Click on the government link to see the appropriate data.
+^通常,每支军事单位须由其所属$LINK<国库=GCON_Treasury>每回合支付１枚金币作为维持费。但是,每种$LINK<政府=GCON_Governments>
+形式都会根据文明所控制的乡镇、城市或大都市数量,为一定数量的单位免除此项费用。点击政府链接以查看相应数据。
 ^
-^*$LINK<Anarchy=GOVT_Anarchy>
-^*$LINK<Meiji Oligarchy=GOVT_Meiji_Oligarchy>
-^*$LINK<Tsarist Monarchy=GOVT_Tsarist_Monarchy>
-^*$LINK<Oligarchic Republic=GOVT_Oligarchic_Republic>
-^*$LINK<French Third Republic=GOVT_French_Third_Republic>
-^*$LINK<Deutsches Reich=GOVT_Deutsches_Reich>
-^*$LINK<Federal Republic=GOVT_Federal_Republic>
-^*$LINK<Nominal Constitutional Monarchy=GOVT_Nominal_Const_Monarchy>
-^*$LINK<Absolute Monarchy=GOVT_Absolute_Monarchy>
-^*$LINK<Constitutional Monarchy=GOVT_Const_Monarchy>
-^*$LINK<Islamic Sultanate=GOVT_Islamic_Sultanate>
-^*$LINK<Dual Monarchy=GOVT_Dual_Monarchy>
-^*$LINK<Italian Constitutional Monarchy=GOVT_Const_Monarchy_Italy>
+^$*$LINK<无政府=GOVT_Anarchy>
+^$*$LINK<明治寡头政治=GOVT_Meiji_Oligarchy>
+^$*$LINK<沙皇专制=GOVT_Tsarist_Monarchy>
+^$*$LINK<寡头共和=GOVT_Oligarchic_Republic>
+^$*$LINK<法兰西第三共和国=GOVT_French_Third_Republic>
+^$*$LINK<德意志帝国=GOVT_Deutsches_Reich>
+^$*$LINK<联邦共和国=GOVT_Federal_Republic>
+^$*$LINK<名义立宪君主制=GOVT_Nominal_Const_Monarchy>
+^$*$LINK<绝对君主制=GOVT_Absolute_Monarchy>
+^$*$LINK<立宪君主制=GOVT_Const_Monarchy>
+^$*$LINK<伊斯兰苏丹国=GOVT_Islamic_Sultanate>
+^$*$LINK<二元君主国=GOVT_Dual_Monarchy>
+^$*$LINK<意大利立宪君主制=GOVT_Const_Monarchy_Italy>
+
 
 
 #GCON_Upgrade
-Upgrading Units
-^Units with this ability can get "refitted" so long as they meet a few requirements:
+单位升级
+^具备此能力的单位可以"改装",只要满足以下几项要求:
 ^
-^All of the requisite resource/s must be in the strategic resource box of the city where the unit is intended to be upgraded.
+^所有必需的资源必须位于准备升级单位所在城市的战略资源栏中。
 ^
-^{Ground Units} can upgrade at a $LINK<Military Academy=BLDG_Military_Academy> or a $LINK<Colonial Military Academy=BLDG_Barracks>.
+{陆军单位}可在$LINK<军事学院=BLDG_Military_Academy>或$LINK<殖民军营=BLDG_Barracks>进行升级。
 ^
-^The {British Empire} can also upgrade ground units at:
-^*$LINK<Canadian Confederation=BLDG_Canadian_Confederation> great wonder in Ottawa
-^*$LINK<Commonwealth of Australia=BLDG_Commonwealth_of_Australia> great wonder in Canberra
+^{大英帝国}也可在以下地点升级陆军单位:
+^$*$LINK<加拿大联邦=BLDG_Canadian_Confederation>奇观(位于渥太华)
+^$*$LINK<澳大利亚联邦=BLDG_Commonwealth_of_Australia>奇观(位于堪培拉)
 ^
-^{France} can upgrade ground units at:
-^*$LINK<French Foreign Legion HQ=BLDG_French_Foreign_Legion_HQ> great wonder in Algiers
+{法国}可在以下地点升级陆军单位:
+^$*$LINK<法国外籍军团总部=BLDG_French_Foreign_Legion_HQ>奇观(位于阿尔及尔)
 ^
-^{Sea Units} can upgrade at a $LINK<Naval Academy=BLDG_Naval_Academy>, a $LINK<Naval Base=BLDG_Naval_Base>, a $LINK<Naval Station=BLDG_Naval_Station>, or a $LINK<Coaling Station=BLDG_Coaling_Station>.
+{海军单位}可在$LINK<海军学院=BLDG_Naval_Academy>、$LINK<海军基地=BLDG_Naval_Base>、$LINK<海军站=BLDG_Naval_Station>或$LINK<加煤站=BLDG_Coaling_Station>进行升级。
 ^
-^The {British Empire} can also upgrade sea units at:
-^*$LINK<Canadian Shipyards=BLDG_Canadian_Shipyard>
-^*$LINK<Australian Shipyards=BLDG_Australian_Shipyard>
+^{大英帝国}也可在以下地点升级海军单位:
+^$*$LINK<加拿大造船厂=BLDG_Canadian_Shipyard>
+^$*$LINK<澳大利亚造船厂=BLDG_Australian_Shipyard>
 ^
-^{Air Units} can upgrade at an $LINK<Army Air Corps HQ=BLDG_Airport> or an $LINK<Airfield=BLDG_Airfield>; the $LINK<Wright Flyer=BLDG_Wright_Brothers> great wonder allows for it too.
+{空军单位}可在$LINK<陆军航空兵司令部=BLDG_Airport>或$LINK<机场=BLDG_Airfield>进行升级;$LINK<莱特兄弟飞行器=BLDG_Wright_Brothers>奇观同样允许升级。
 
 
 #GCON_Upgrade_Strategy
-Upgrade Strategy
-^For those that are not veterans of 3.0, be aware that upgrading units does not work like you would expect in a typical Civ scenario, especially when it comes to naval units. In general, your old capital ships have no upgrade path so you will be stuck with them until you lose them from attrition or decide to scrap them. Smaller units (but not all) will have upgrade paths that will allow you to upgrade them as new classes are made available. Cav never does have an upgrade and home infantry upgrades once. 
+升级战略
+^对于那些并非《文明３》３.０版本老玩家的玩家,请注意本剧本中的单位升级并不像一般《文明》剧本那样按常理运作,海军单位尤其如此。一般来说,你的旧式主力舰没有升级路线,只能任其在战损中损失,或主动将其报废。较小单位(但并非全部)拥有升级路径,使你能在新级别可用时升级它们。骑兵单位永远不能升级,本土步兵只能升级一次。 
 
 #GCON_US_Vol_Infantry
-U.S. Volunteer Infantry
-^{U.S. Volunteer Infantry:} It can only be built in the $LINK<U.S. overseas holdings=GCON_Colony>, and does not upgrade.
+美国志愿步兵
+{美国志愿步兵:}只能在$LINK<美国海外领地=GCON_Colony>建造,且无法升级。
 ^
-^{Stats:} cost: 300, 2 mvmt, 10a, 8d, total HPs @ regular: 4
+{数据:}花费:３００、２移动力、１０攻击、８防御,普通状态总生命值:４
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible>  
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible>  
 ^
-^Click $LINK<here=GCON_Ground_American> to learn more about ground units for the U.S. in AoI. (More...)
+^点击$LINK<此处=GCON_Ground_American>以了解更多关于美国在帝国时代(AoI)中的陆军单位。(More...)
 
 
 #GCON_US_Vol_Cavalry
-U.S. Volunteer Cavalry
-^{U.S. Volunteer Cavalry:} It can only be built in the $LINK<U.S. overseas holdings=GCON_Colony>, and does not upgrade.
+美国志愿骑兵
+{美国志愿骑兵:}只能在$LINK<美国海外领地=GCON_Colony>建造,且无法升级。
 ^
-^{Stats:} cost: 400, 3 mvmt, 12a, 6d, total HPs @ regular: 3
+{数据:}花费:４００、３移动力、１２攻击、６防御,普通状态总生命值:３
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack>  
+{加成:}$LINK<闪电战=GCON_Blitz_Attack>  
 ^
-^Click $LINK<here=GCON_Ground_American> to learn more about ground units for the U.S. in AoI. (More...)
+^点击$LINK<此处=GCON_Ground_American>以了解更多关于美国在帝国时代(AoI)中的陆军单位。(More...)
 
 
 #GCON_Victory
-Victory Conditions
+胜利条件
 ^
-^To check your current level of victory at any time during play, press the {F8} key to open the Victory Status Screen,
-or press the {V} button located in the lower right corner of the screen.
+^欲随时查看当前的胜利进度,请按{F８}键打开胜利状态界面,
+或按屏幕右下角的{V}按钮。
 ^
-^There are the five ways to win:
+^本游戏有五种获胜方式:
 ^
-^{Domination}
-^Have 66% of the world's land surface within your $LINK<borders=GCON_Territory> as well as 66% of the world's population within your cities. This can be accomplished either by military measures or by $LINK<cultural=GCON_Culture> development (or, more likely, a combination of the two).
+{征服}
+^在你的$LINK<疆界=GCON_Territory>内拥有世界陆地面积的６６%以及世界人口的６６%。这可以通过军事手段或$LINK<文化=GCON_Culture>
+发展(更可能是两者结合)实现。
 ^
-^{Conquest}
-^A purely military solution: conquer the world, civilization by civilization. If you eliminate [all] civilizations from the game, you win. Good luck with that, though...it's never been done in the history of the scenario.
+{征服战争}
+^纯军事解决方案:逐个文明征服世界。若你将[所有]文明从游戏中消灭,即获胜。不过祝你好运……这在剧本史上从未完成过。
 ^
-^{Diplomacy}
-^Getting yourself elected to the head of the League of Nations requires excellent diplomatic skills. After the $LINK<League of Nations=BLDG_League_of_Nations> is built, there are periodic votes by the council to elect a Leader. To be elected, a candidate must win a majority of all votes. If you are the one, you win the game.
+{外交}
+^要当选国际联盟领袖需要出色的外交技巧。$LINK<国际联盟=BLDG_League_of_Nations>建成后,理事会定期投票选举领袖。候选人须赢得多数票方可当选。如果你当选,即为游戏获胜者。
 ^
-^[Candidates]
-^There are always two, and sometimes three, candidates. To be a candidate in an election a civilization must, either:
-^	* have built the League of Nations
-^	* control at least 25% of the world's territory
-^	* control at least 25% of the world's population
+{[候选人]}
+^通常有两到三名候选人。要成为选举候选人,文明必须满足以下任一条件:
+^	* 已建成国际联盟
+^	* 控制世界疆界的至少２５%
+^	* 控制世界人口的至少２５%
 ^
-^If only one civilization is eligible, then the second candidate is the civilization with the largest population. (More...)
-
+^若仅有一个文明符合条件,则第二候选人为人口最多的文明。(More...)
 #DESC_GCON_Victory
-^{Histograph}
-^[Age of Imperialism] runs until the year 1924. If the game ends and no one has conquered or dominated the world,
-wowed the world diplomatic aplomb, then the winner is determined by constructing a [histograph.] 
+{纪元柱状图:}
+^[帝国时代]持续至１９２４年。若游戏结束时无人以军事征服、文化主导、
+外交魅力折服世界,则由构建[纪元柱状图]决定胜负。
 ^
-^A histograph looks at the total "Score" generated by all civilizations turn by turn over the course of the game. The
-civilization that generated the highest score -- on average -- wins. Being powerful in one era is just as valuable as
-being powerful in a later era.
+^纪元柱状图考察所有文明在整个游戏中逐回合累计的"得分"。按平均
+得分最高的文明获胜。在某一时代强大,与在后续时代强大同样有价值。
+
 ^
-^{Victory Point Total}
-^If you amass 6,440 VP before 1925 you win.
+{胜利点总分:}
+^若你在１９２５年之前累积６,４４０胜利点,即获胜。
 
 
 #GCON_Victory_Point_Locations
-Victory Point Locations
-^These obelisk-looking landmarks generate $LINK<Victory Points=GCON_Victory> when occupied. One [victory point] is awarded for every turn that it's occupied. They also cash in the $LINK<raw materials units=PRTO_Raw_Materials>. Below is a list of all the {Victory Point Locations} in AoI:
+胜利点位置
+^这些方尖碑状的地标在被占领时会产生$LINK<胜利点=GCON_Victory>。每占领一回合即奖励[胜利点]一枚。它们还可将$LINK<原材料单位=PRTO_Raw_Materials>变现。以下是帝国时代(AoI)中所有{胜利点位置}的列表:
 ^
-^The term "near" means that it's {not} on a city tile and that it's within a square or two of said city.
+^术语"附近"指的是{不}在城市地块上且距该城市一两格以内的位置。
 ^
-^{British Empire:} London, Plymouth, Liverpool, Dublin, Glasgow
-^{France:} Paris Metro x ２, Marseille, eastern Border with Germany x ２
-^{Russia:} St. Petersburg, Moscow, near Warsaw, near Vladivostok, near Kiev, near Odessa
-^{Germany:} Berlin, Hamburg, near K枚nigsberg, near Breslau, near Strassburg
-^{USA}: Washington DC, Philly, New York, Boston, Chicago, SF
-^{Japan:} Tokyo, Osaka, in Korea along border with Russia x ３
-^{Portugal:} Lisbon, Porto, The Azores, Madeira Islands
-^{Italy:} Roma, Bologna, Milan Metro x ２, northeastern border with Austria
-^{Netherlands:} Amsterdam x １, SE border w/ Germany x ２, S border w/ Belgium x １, coastal Holland x １
-^{Belgium:} Brussels x １, SE border w/ Germany x ３, coastal Belgium x １
-^{Balkan Nations:} Athens x １, Belgrade x １, Sofia x １, Podgorica x １ 
-^{Ottoman Empire:} Constantinople, near Thrace, near Thessaloniki, near Trabzon
-^{Brazil:} Rio de Janeiro, near S茫o Paulo, near Manaus
-^{Central America:} Guatemala, Tegucigalpa
-^{Argentina:} Buenos Aires, Bahia Blanca, near Comodora Rivadavia
-^{Scandinavia:} Stockholm, Oslo, Copenhagen, Kalmar, Trondheim
-^{La Plata:} Asunci贸n, Lima, near Ilo
-^{Austria-Hungary:} Wien, Budapest, Triest, near Lemberg, near Krakau
-^{Spain:} Madrid, Barcelona, Santander, Cartagena
-^{Uruguay:} Montevideo, Concordia
-^{Chile:} Santiago, Punta Arenas, near Arica
-^{New Granada:} Bogot谩, Caracas, Panama City
-^{Mexico:} Ciudad de Mexico, near Monterrey, near Santa Rosalia
+{大英帝国:}伦敦、普利茅斯、利物浦、都柏林、格拉斯哥
+{法国:}巴黎大都会×２、马赛、与德国东部边境×２
+{俄罗斯:}圣彼得堡、莫斯科、华沙附近、符拉迪沃斯托克附近、基辅附近、敖德萨附近
+{德国:}柏林、汉堡、柯尼斯堡附近、布雷斯劳附近、斯特拉斯堡附近
+{美国}:华盛顿、费城、纽约、波士顿、芝加哥、旧金山
+{日本:}东京、大阪、朝鲜半岛与俄罗斯边境×３
+{葡萄牙:}里斯本、波尔图、亚速尔群岛、马德拉群岛
+{意大利:}罗马、博洛尼亚、米兰大都会×２、与奥地利东北部边境
+{荷兰:}阿姆斯特丹×１、与德国东南边境×２、与比利时南境×１、荷兰沿海×１
+{比利时:}布鲁塞尔×１、与德国东南边境×３、比利时沿海×１
+{巴尔干诸国:}雅典×１、贝尔格莱德×１、索非亚×１、波德戈里察×１ 
+{奥斯曼帝国:}君士坦丁堡、色雷斯附近、塞萨洛尼基附近、特拉布宗附近
+{巴西:}里约热内卢、圣保罗附近、马瑙斯附近
+{中美洲:}危地马拉、特古西加尔巴
+{阿根廷:}布宜诺斯艾利斯、布兰卡港、里瓦达维亚海军准将城附近
+{斯堪的纳维亚:}斯德哥尔摩、奥斯陆、哥本哈根、卡尔马、特隆赫姆
+{拉普拉塔诸国:}亚松森、利马、伊洛附近
+{奥匈帝国:}维也纳、布达佩斯、的里雅斯特、利沃夫附近、克拉科夫附近
+{西班牙:}马德里、巴塞罗那、桑坦德、卡塔赫纳
+{乌拉圭:}蒙得维的亚、康科迪亚
+{智利:}圣地亚哥、蓬塔阿雷纳斯、阿里卡附近
+{新格兰纳达:}波哥大、加拉加斯、巴拿马城
+{墨西哥:}墨西哥城、蒙特雷附近、圣罗萨莉亚附近
 
 
 #GCON_VII
-Very Important Game-Related Information
-^When you start the scenario, there are some "hidden" wonders that will be available to be built once you have built the correct improvement. If you can, make sure you build a $LINK<stadium=BLDG_Stadium>, $LINK<research lab=BLDG_Research_Lab>, and $LINK<publishing company=BLDG_Publisher>. These are pre-reqs for some nice wonders. Also, until you have an elite naval unit, you won't be able to build the "marines" auto-production improvement which will give you troops capable of amphibious assaults.
+非常重要的游戏信息
+^当你开始剧本时,有一些"隐藏"奇观在建造相应改良设施后便可建造。条件允许的话,请务必建造$LINK<体育场=BLDG_Stadium>、$LINK<实验室=BLDG_Research_Lab>及$LINK<出版社=BLDG_Publisher>。这些是若干精彩奇观的前置条件。此外,在你拥有精英级海军单位之前,你无法建造"海军陆战队"自动生产设施,届时你才能拥有具备两栖攻击能力的部队。
 ^
-^Beware of the $LINK<volcanos=GCON_Stratovolcano>. They can blow but none will ever hit a city due to their placements. However, units on a tile that gets hit will get wiped out. So be careful.
+^请警惕$LINK<火山=GCON_Stratovolcano>。它们可能喷发,但由于位置原因,任何火山都不会击中城市。然而,位于被击中地块上的单位会被消灭。请务必小心。
 ^
-^Be advised that some sea units can $LINK<sink=GCON_Sink> in ocean tiles. Read the individual entries to be safe. Lastly, certain city improvements can $LINK<explode=GCON_Explode> in v4.0. Anything chemical related (Chem Plants and Chem Weapon Programs) and cordite related (coal) is susceptible.  
+^另请注意,部分海军单位可在海洋地块$LINK<沉没=GCON_Sink>。为安全起见,请阅读各单位的说明。最后,某些城市改良设施在 v４.０ 中可能$LINK<爆炸=GCON_Explode>。任何化学品相关(化工厂与化学武器项目)及无烟火药相关(煤炭)的设施都易受影响。  
 
 
 #GCON_War_Weariness
-War Weariness
+厌战情绪
 ^
-^When [you] initiate the conflict your people will tolerate it for a while, but then may become quite unhappy. When
-someone else declares the war, especially a traditional enemy, your people are more forgiving. Carrying on a defensive
-war, that is keeping your troops at home, is more tolerable than offensive campaigns.
+^当[你]主动发起冲突时,你的人民会暂时容忍,但随后可能变得极为不满。当他人宣战时,尤其是世代宿敌,
+你的人民则较为宽容。进行防御性战争,即让部队留守本土,比进攻性战役更易令人接受。
 ^
-^The only way to end [war weariness] is to stop the war. You can use all your normal tricks to $LINK<make 'em
-happier=GCON_Moods>, but the war weariness remains until the war stops.
+^结束[厌战情绪]的唯一方法就是停止战争。你可以运用所有常规手段$LINK<使他们
+更快乐=GCON_Moods>,但厌战情绪将持续到战争结束。
+
 
 
 #GCON_We_Love_The_King_Day
-We Love the __ Day
+「我们爱国王日」
 ^
-^At certain points in the game, if the population of a city has been well provided for and are happy, a city-wide
-celebration will occur in that city, called "We Love the --leader title-- Day".
+^在游戏中的某些时刻,若某座城市的人口得到妥善照顾且生活幸福,该城将举行全城庆典,称为"我们爱——领袖称号——日"。
+
 ^
-^The provisions for this to occur are:
+^{触发条件:}
 ^
-^	The city cannot be starving
-^	The city cannot have any resisters
-^	The city cannot have any unhappy citizens
-^	There must be more happy citizens than content citizens, and
-^	The city must be large enough (size 20 or more, i.e., city size level 2)
+^	该城市不得处于饥饿状态
+^	该城市不得有任何抵抗者
+^	该城市不得有任何不快乐的市民
+^	快乐的市民人数必须多于满足的市民人数,且
+^	城市规模须足够大(规模２０或以上,即城市规模等级２)
 ^
-^The benefits of having a "We Love the __ Day" celebration are:
+^举办"我们爱__日"庆典的益处:
 ^
-^	The chance of the city converting to another civ is halved,
-^	Waste in the city is reduced, and
-^	The effectiveness of enemy spy propaganda missions against the city is reduced.
+^	该城市被其他文明转化的概率减半,
+^	城市的浪费减少,且
+^	敌方间谍宣传行动对该城市的效力降低。
 
 
 #GCON_Worker_Jobs
-Worker Actions
-^ see also $LINK<Worker Actions (Advanced)=GCON_Worker_Jobs_Advanced>
+工人指令
+^ 另见$LINK<工人指令(高级)=GCON_Worker_Jobs_Advanced>
 ^
-^{Irrigate (I)}
-^Increases $LINK<food=GCON_Food> output.
+{灌溉(I)}
+^增加$LINK<食物=GCON_Food>产出。
 ^
-^{Build Mine (M)}
-^Increases $LINK<shield=GCON_Shields> output.
+{建造矿场(M)}
+^增加$LINK<盾=GCON_Shields>产出。
 ^
-^{Build Road (R)}
-^Increases $LINK<commercial=GCON_Commerce> output and speeds movement. Both coal and iron are needed to construct railroads.
+{建造道路(R)}
+^增加$LINK<商业=GCON_Commerce>产出并加快移动速度。建造铁路需要煤炭与铁矿。
 ^
-^{Build Railroad (R)}
-^Increases $LINK<irrigation=TFRM_Irrigation> or $LINK<mine=TFRM_Mine> output, and provides unlimited movement. Requires [both] {Iron} and {Coal} resources.
+{建造铁路(R)}
+^增加$LINK<灌溉=TFRM_Irrigation>或$LINK<矿场=TFRM_Mine>产出,并提供无限移动。需要同时拥有{铁矿}与{煤矿}资源。
 ^
-^{Plant Forest (N)}
-^Adds a $LINK<forest=TERR_Forest> to a square. Requires the $LINK<Conservationism=TECH_Conservationism> tech.
+{种植森林(N)}
+^在某地块上添加$LINK<森林=TERR_Forest>。需要$LINK<保护主义=TECH_Conservationism>科技。
 ^
-^{Clear Damage (Shift-C)}
-^Removes $LINK<pollution=GCON_Pollution>, including fallout from a $LINK<volcanic eruption=GCON_Stratovolcano>,
-and $LINK<craters=GCON_Craters>.
+{清除污染(Shift-C)}
+^移除$LINK<污染=GCON_Pollution>,包括$LINK<火山喷发=GCON_Stratovolcano>造成的沉降物
+及$LINK<弹坑=GCON_Craters>。
 ^
-^{Build Trench Works (Ctrl-F)}
-^Increases a square's $LINK<defensive value=GCON_Terrain_Combat> by 50%.
+{建造壕沟工事(Ctrl-F)}
+^提升地块的$LINK<防御值=GCON_Terrain_Combat>５０%。
 ^
-^{Build Adv Trench Works (Ctrl-F)}
-^Turns trench works into advanced trench works, doubling the square's $LINK<defensive value=GCON_Terrain_Combat>. (More...)
+{建造高级壕沟工事(Ctrl-F)}
+^将壕沟工事升级为高级壕沟工事,使该地块的$LINK<防御值=GCON_Terrain_Combat>翻倍。(More...)
 
 #DESC_GCON_Worker_Jobs
 ^
-^{Build Airfield (Ctrl-Shift-A)}
-^$LINK<Airfields=GCON_Airfields> function in the same manner that a city with an airport would for air units. It becomes available after discovering $LINK<Biplane Fighters I=TECH_Biplane_Fighters_I>.
+{建造机场(Ctrl-Shift-A)}
+^$LINK<机场=GCON_Airfields>的功能与拥有机场的城市对空军单位的作用相同。在研究$LINK<双翼战斗机Ｉ=TECH_Biplane_Fighters_I>之后方可使用。
 ^
-^{Build Outpost (Ctrl-O)}
-^$LINK<Outposts=GCON_Outposts> eliminate fog of war in neutral or owned territory.
+{建造前哨站(Ctrl-O)}
+^$LINK<前哨站=GCON_Outposts>可消除中立或己方疆界内的战争迷雾。
 
 
 #GCON_Worker_Jobs_Advanced
-Worker Actions (Advanced)
-^ see also $LINK<Worker Actions=GCON_Worker_Jobs>
+工人指令(高级)
+^ 另见$LINK<工人指令=GCON_Worker_Jobs>
 ^
-^{Road to (Ctrl-R)}
-^Builds a road to a particular destination.
+{道路至(Ctrl-R)}
+^向特定目的地建造道路。
 ^
-^{Rail to (Ctrl-Shift-R)}
-^Builds a railroad to a particular destination.
+{铁路至(Ctrl-Shift-R)}
+^向特定目的地建造铁路。
 ^
-^{Automate (A)}
-^Causes control of the worker to be relinquished while it performs automated tasks.
+{自动化(A)}
+^放弃对该工人的控制,由其自动执行任务。
 ^
-^{Automate: Build Trade Network (Ctrl-N)}
-^Automates the worker, giving it the task of linking all cities to your capital city.
+{自动化:建造贸易网(Ctrl-N)}
+^将该工人自动化,赋予其将所有城市连接至首都的任务。
 ^
-^{Automate: Irrigate to Nearest City (Ctrl-I)}
-^Automates the worker, giving it the task of irrigating the nearest city.
+{自动化:灌溉至最近城市(Ctrl-I)}
+^将该工人自动化,赋予其灌溉最近城市的任务。
 ^
-^{Automate: Clear Damage (Shift-D)}
-^Automates the worker, giving it the task of clearing all nearby pollution, including $LINK<craters=GCON_Craters> and
-fallout from a $LINK<volcanic eruption=GCON_Stratovolcano>.
+{自动化:清除污染(Shift-D)}
+^将该工人自动化,赋予其清除附近所有污染的任务,包括$LINK<弹坑=GCON_Craters>和
+$LINK<火山喷发=GCON_Stratovolcano>造成的沉降物。
 ^
-^{Automate: This City Only (Shift-I)}
-^Automates the worker, allowing it to perform automated tasks to improve the nearest city. (More...)
+{自动化:仅本城(Shift-I)}
+^将该工人自动化,允许其执行自动化任务以改良最近的城市。(More...)
 
 #DESC_GCON_Worker_Jobs_Advanced
 ^
-^{Automate: No Altering (Shift-A)}
-^Automates the worker, allowing it to perform automated tasks that do not change existing tile improvements.
+{自动化:不改造(Shift-A)}
+^自动化工人,允许其执行不会更改现有地块改良设施的自动化任务。
 ^
-^{Automate: No Altering/This City Only (Ctrl-Shift-I)}
-^Automates the worker, allowing it to perform automated tasks to improve the nearest city and that do not change
-existing tile improvements.
+{自动化:不改造/仅本城(Ctrl-Shift-I)}
+^自动化工人,允许其执行改善最近城市的自动化任务,且不会更改
+现有地块改良设施。
 
 
 #GCON_ZOC
-Zone of Control
+控制区
 ^
-^Some military units have a [zone of control] that influences the eight squares surrounding the unit. This represents
-the unit's ability to project its combat power into surrounding areas. Such units attack enemies that enter the zone of
-control without initiating a full battle.
+^部分军事单位拥有[控制区],可影响单位周围八格地块。这体现了该单位
+将战斗力投射至邻近区域的能力。这些单位会攻击进入控制区的敌人,但不会
+触发完整的战斗。
 
 
 #GCON_King_Umberto_I
-King Umberto I
+翁贝托一世
 ^
-^The reign of Humbert I was a time of social upheaval, even though it was later claimed to have been a tranquil belle 茅poque. Social tensions mounted as a consequence of the relatively recent occupation of the kingdom of the Two Sicilies, spreading of socialist ideas, public hostility against the colonialist plans of the various governments, and the numerous crackdowns on civil liberties.
+^翁贝托一世的统治是一个社会动荡的时代,尽管后世常称之为宁静的美好年代。社会矛盾因不久前对两西西里王国的占领、社会主义思想的传播、公众对历届政府殖民计划的敌视,以及层出不穷的侵犯公民自由之举而日益尖锐。
 ^
-^In foreign policy Humbert I approved the Triple Alliance with Austria-Hungary and Germany, repeatedly visiting Vienna
-and Berlin. Many in Italy, however, viewed with hostility an alliance with the former Austrian enemies in the
-independence wars, who were still occupying areas claimed by Italy. He was also favourably disposed towards the policy
-of colonial expansion inaugurated in １８８５ by the occupation of the Eritrean city of Massawa. He was suspected of
-aspiring to a vast empire in north-east Africa, a suspicion which tended somewhat to diminish his popularity after the
-Italian army was routed by the Ethiopians at the battle of Adowa on １ March １８９６
+^在外交政策上,翁贝托一世批准了与奥匈帝国和德国结成的三国同盟,并多次
+访问维也纳与柏林。然而,意大利国内许多人对与昔日独立战争中宿敌奥地利的同盟怀有
+敌意,因为奥地利仍占据着意大利声称拥有主权的地区。他还倾向于支持殖民扩张政策,
+并于１８８５年通过占领厄立特里亚城市马萨瓦开启了相关进程。他被怀疑
+企图在东北非建立庞大帝国,这一嫌疑在意大利军队于
+１８９６年３月１日在阿杜瓦战役中被埃塞俄比亚人击溃之后,多少削弱了他的人气。
 
 
 #GCON_King_George_I
-King George I
+乔治一世
 ^
-^He was born in Copenhagen, the second son of King Christian IX of Denmark and Louise of Hesse. He was brother to
-Alexandra of Denmark (Queen consort of King Edward VII of the United Kingdom) and Maria Fyodorovna, consort of
-Alexander III of Russia. He began his career in the Danish navy, and was elected King of the Hellenes on March 30,
-1863 following the deposition of King Otto.
+^他出生于哥本哈根,是丹麦国王克里斯蒂安九世与黑森的路易丝之子,排行第二。他是大不列颠
+国王爱德华七世的王后丹麦的亚历山德拉,以及俄国亚历山大三世的配偶
+玛丽亚·费奥多罗芙娜的兄长。他早年供职于丹麦海军,于 １８６３ 年 ３ 月 ３０ 日在奥托国王
+被废黜之后被选为希腊国王。
 ^
-^He ruled Greece with some success, overseeing the consolidation of Greek rule over Thessaly and Epirus and the
-suppression of a rebellion in Crete. However, following the Balkan War which began in 1912, he was shot in the back and
-killed by a madman while taking a walk in Thessaloniki. He was a popular ruler.
+^他统治希腊颇有成效,主导巩固了希腊对色萨利与伊庇鲁斯的统治,
+并镇压了克里特叛乱。然而,１９１２ 年爆发的巴尔干战争之后,他在塞萨洛尼基散步时被
+一名疯子从背后开枪身亡。他是一位广受爱戴的统治者。
 
 
 #GCON_King_Carlos_I
-King Carlos I
+卡罗尔一世
 ^
-^Prince Karl Eitel Friedrich Zephyrinus Ludwig of Hohenzollern-Sigmaringen was born in Sigmaringen, the second son of Prince Karl Anton of Hohenzollern-Sigmaringen and his wife, Princess Josephine of Baden. After finishing his elementary studies, Karl entered the Cadet School in M眉nster. In １８５７ he was attending the courses of the Artillery School in Berlin. Up to １８６６ (when he accepted the crown of Romania) he was a Prussian officer. He took part in the Second Schleswig War, particularly at the assault of the Fredericia citadel and Dybb酶l, experience which would be very useful to him later on in the Russo-Turkish war. Although he was quite frail and not very tall, prince Karl was reported to be the perfect soldier, healthy, disciplined, and also a very good politician with liberal ideas. He was familiar with several European languages. His family being closely related to the Bonaparte family (one of his grandmothers was a Beauharnais, Jos茅phine's niece-in-law, and the other a Murat, Joachim's niece Marie Antoinette Murat), they enjoyed very good relations with Napoleon III of France. Romania was, at the time, under the influence of French culture and Napoleon's recommendation of Prince Karl of Hohenzollern-Sigmaringen weighed heavy in the eyes of Romanian politicians of the time, as did his blood relation to the ruling Prussian family. Ion Br?tianu was the Romanian politician sent to negotiate with Karl and his family the possibility of installing Karl on the Romanian throne.
+^霍亨索伦-锡格马林根亲王卡尔·艾特尔·弗里德里希·泽菲林努斯·路德维希出生于锡格马林根,是霍亨索伦-锡格马林根亲王卡尔·安东与其妻巴登的约瑟芬公主之次子。完成初等学业后,卡尔进入明斯特的军校。１８５７年,他在柏林炮兵学校进修课程。直至１８６６年(他接受了罗马尼亚王位),他一直是一名普鲁士军官。他参加了第二次石勒苏益格战争,尤其参与了弗雷德里西亚要塞与迪伯尔的突击作战,这些经验后来在俄土战争中对他大有助益。虽然他身体瘦弱且不算高大,但据称是完美军人的典范 - 健康、纪律严明,同时也是一位怀有自由主义思想的出色政治家。他通晓数种欧洲语言。他的家族与波拿巴家族关系密切(其祖母之一为博阿尔内的约瑟芬侄媳,另一位是缪拉的侄女玛丽·安托瓦内特·缪拉),与法兰西的拿破仑三世关系极佳。当时罗马尼亚深受法国文化影响,而拿破仑对霍亨索伦-锡格马林根的卡尔亲王的举荐,加之其与普鲁士王室的血缘关系,在当时的罗马尼亚政治家眼中举足轻重。扬·布拉蒂亚努是受罗马尼亚方面委派去与卡尔及其家族商谈将其扶上罗马尼亚王位可能性的谈判代表。
 
 
 #GCON_President_Antonio_Caro
-Antonio Caro
+安东尼奥·卡罗
 ^
-^During a civil war in １８８５, however, Liberal dissidents allied themselves with the Conservatives and captured control
-of the national government. Under the leadership of dissident Liberal Rafael N煤帽ez and Conservative Miguel Antonio
-Caro, the victors wrote a new constitution in １８８６. The Constitution of １８８６, which remained in force until １９９１,
-restored the privileges of the Catholic Church, limited suffrage to adult males who passed the literacy requirement,
-restricted civil liberties, centralized administration, and greatly strengthened the power of the executive branch.
+^然而,１８８５年的内战期间,自由派异议分子与保守派联手,夺取了
+国家政府的控制权。在异议派自由党人拉斐尔·尼涅斯与保守派米格尔·安东尼奥
+卡罗的领导下,胜利于１８８６年制定了新宪法。这部宪法一直沿用至１９９１年,
+它恢复了天主教会的特权,将选举权限定于通过识字要求的成年男性,
+限制了公民自由,加强了中央集权,并极大地强化了行政部门的权力。
 ^
-^Caro exercised an immense influence upon the government of his country but his most lasting legacy was his literary
-achievements, which have given him a conspicuous place in the history of Spanish literature. He translated Virgil into
-Spanish and wrote several works on philosophy.
+^卡罗对其国家的政府施加强大的影响力,但他最持久的遗产在于其文学
+成就,这为他在西班牙文学史上赢得了显著的地位。他将维吉尔译为
+西班牙语,并撰写了多部哲学著作。
 
 
 #GCON_Kaiser_Wilhelm_II
-Kaiser Wilhelm II
+德皇威廉二世
 ^
-^Kaiser Wilhelm was impetuous and somewhat imperious by nature. Early in his reign he fired the cautious Bismarck and took it upon himself to conduct Germany's foreign diplomacy. He abandoned many of Bismarck's initiatives and disavowed the secret treaties which Bismarck had set up to guard Germany's interests. For all his life, Wilhelm had a love-hate relationship with Great Britain (he was a grandson of Queen Victoria) which directed many of his policies. In military matters he seems to have been preoccupied with keeping up with the Jones's. Basically though he was at heart a decent man who was out of his depth. History has shown that the was not the demon that allied propaganda made him out to be nor did he wish for or initiate World War I. He was victim of circumstances and did not possess the greatness as either a national leader or a statesman to reverse the tide of events leading to war. 1918 found him in a situation similar to that of his cousin, Tsar Nicholas. He misjudged the feelings of his people and the mood of the army and was forced to abdicate. He fled to Holland where he lived out the rest of a long life watching with disappointment the rise of Adolf Hitler and the Nazis.
+^德皇威廉生性冲动,略显专横。执政初期,他便解除了谨小慎微的俾斯麦,并亲自掌管德国的对外外交。他放弃了俾斯麦的诸多主张,并否认了俾斯麦为维护德国利益而设的秘密条约。威廉一生对大不列颠怀有爱恨交织的情感(他是维多利亚女王的外孙),这影响了他的许多政策。在军事事务上,他似乎始终热衷于与邻国一较高下。然而本质上,他是个心善之人,只是力有不逮。历史已经表明,他既非协约国宣传所描绘的恶魔,也从未希望或主动挑起第一次世界大战。他是大势的牺牲品,既不具备国家领袖的伟大,也无政治家的才略,无法扭转走向战争的潮流。１９１８ 年他与表弟沙皇尼古拉处境相似。他误判了臣民的情绪与军队的士气,被迫退位。他逃往荷兰,在那里度过了漫长的余生,目睹阿道夫·希特勒与纳粹的崛起,失望不已。
 
 
 #GCON_Tsar_Nicholas_II
-Tsar Nicholas II
+沙皇尼古拉二世
 ^
-^Nicholas II was the last Emperor of Russia, Grand Duke of Finland, and claimed the title of King of Poland. His official title was Nicholas II, Emperor and Autocrat of All the Russias, and he is currently regarded as Saint Nicholas the Passion Bearer by the Russian Orthodox Church.
+^尼古拉二世是俄国末代皇帝、芬兰大公,并自称波兰国王。其正式头衔是全俄罗斯皇帝兼专制君主尼古拉二世,如今被俄罗斯东正教尊奉为圣殉道者尼古拉。
 ^
-^Nicholas II ruled from 1894 until his abdication on 15 March 1917. His reign saw Imperial Russia go from being one of the foremost great powers of the world to an economic and military disaster. Critics nicknamed him Bloody Nicholas because of the Khodynka Tragedy, Bloody Sunday, and those anti-Semitic pogroms that occurred during his reign. As head of state, he approved the Russian mobilization of August 1914 which marked the first fatal step into World War I and thus into the demise of the Romanov dynasty.
+^尼古拉二世自 １８９４ 年起执政,直至 １９１７ 年 ３ 月 １５ 日退位。在其统治期间,沙皇俄国从世界一流强国沦为经济与军事上的灾难。批评者因其执政期间发生的霍登卡惨案、血腥星期日事件以及多起反犹暴行,而给他起了血腥尼古拉的绰号。作为国家元首,他批准了 １９１４ 年 ８ 月的俄国动员,这标志着走向第一次世界大战、并最终导致罗曼诺夫王朝覆亡的决定性一步。
 ^
-^Nicholas II abdicated following the February Revolution of 1917 during which he and his family were imprisoned first in the Alexander Palace at Tsarskoe Selo, then later in the Governor's Mansion in Tobolsk, and finally at the Ipatiev House in Yekaterinburg. Nicholas II, his wife, his son, his four daughters, the family's medical doctor, the Tsar's Valet, the Empress' Lady in Waiting and the family's cook were all killed in the same room by the Bolsheviks on the night of 17 July 1918. This led to the canonization of Nicholas II, his wife the Empress and their children as martyrs by various groups tied to the Russian Orthodox Church within Russia and, prominently, by the Russian Orthodox Church outside Russia.
+^尼古拉二世在 １９１７ 年二月革命后退位,他与家人先后被囚禁于沙皇村亚历山大宫、托博尔斯克总督府,最后被关押在叶卡捷琳堡的伊帕季耶夫宅。１９１８ 年 ７ 月 １７ 日夜,尼古拉二世、其妻、其子、四个女儿、家族医生、沙皇贴身男仆、皇后女官以及家族厨师,均在同一房间被布尔什维克杀害。这导致尼古拉二世、皇后及子女被与俄罗斯东正教相关的多个团体,以及尤为重要的境外俄罗斯东正教会追封为殉道圣徒。
 
 
 #GCON_Dowager_Empress_Cixi
-Dowager Empress Cixi
+慈禧太后
 ^
-^When Emperor Guangxu, the nephew, attained maturity, Cixi retired to the country, though she kept herself informed
-through a network of spies. After China lost the First Sino-Japanese War (1894-1895), Guangxu implemented many reforms
-in what came to be known as the "Hundred Days' Reform." In reaction, Cixi worked with the military and conservative
-forces to stage a coup d'etat and take power again as active regent, confining the emperor to his palace.
+^当侄子光绪皇帝成年亲政后,慈禧退居颐和园,但仍通过遍布的眼线网络
+掌握朝中动向。１８９４ 至 １８９５ 年中日甲午战争中国战败之后,光绪推行了一系列改革,
+史称百日维新。作为回应,慈禧与军中及守旧势力联手发动政变,重新
+以摄政身份掌权,将光绪皇帝幽禁于宫中。
 ^
-^The next year, Cixi supported the forces behind the Boxer Rebellion, an anti-reform and anti-foreign rebellion. When foreign troops retaliated by entering the Forbidden City and capturing Peking (Beijing), Cixi accepted the offered peace terms. As appeasement, she eventually implemented the reforms that she had stopped her nephew from instituting. She continued to rule, her power much diminished, until her death in 1908. Emperor Guangxu died as she was dying, reportedly poisoned at her direction. Her actual power surpassed that of another great Queen who was her contemporary, England's Queen Victoria.
+^次年,慈禧支持义和团运动,这是一场反对改革与排外的叛乱。当外国军队报复性地攻入紫禁城、占领北京后,慈禧接受了对方提出的议和条件。作为安抚,她最终还是推行了当初阻止侄子光绪实施的改革。她继续执政,直至 １９０８ 年去世,此时其权力已大为削弱。光绪皇帝据说在其临终之际被慈禧下令毒杀。其实际权势超越了与她同时代的另一位伟大女王 - 英国的维多利亚女王。
 
 
 #GCON_Emperor_Mutsuhito
-Emperor Mutsuhito
+明治天皇
 ^
-^Emperor Meiji was the symbolic leader of the Meiji Restoration, in which the Tokugawa shogunate was abolished by
-Imperial forces following the Boshin War. The Charter Oath, a five-point statement of the nature of the new
-government, abolished feudalism and proclaimed a modern democratic government for Japan. Although a parliament was
-formed, it had no real power, and neither did Emperor Meiji. Power had passed from the Tokugawa into the hands of
-those Daimyo and other samurai who had led the Restoration. Japan was thus controlled by the Genro, an oligarchy,
-which comprised the most powerful men of the military, political, and economic spheres. The Meiji Restoration is a
-source of pride for the Japanese, as it and the accompanying industrialization allowed Japan to become the preeminent
-power in the Pacific and a major player in the world within a generation. Yet, Emperor Meiji's role in the Restoration
-is debatable. He certainly did not control Japan, but how much influence he wielded is unknown.
+^明治天皇是明治维新的象征性领袖,在戊辰战争中,德川幕府被
+皇军推翻。明治维新以五项誓文昭示新政体之性质,废除了封建制度,
+并宣布建立现代民主政体的日本。虽然设立了议会,但议会并无实权,
+明治天皇本人亦然。权力已由德川家族转入主导维新的诸大名与武士手中。
+日本由此由元老掌控,这是一个由军政经各界最有权势之人组成的寡头集团。
+明治维新是日本人引以为豪的成就,因为它与伴随而来的工业化使日本
+在一代人之内崛起为太平洋地区的头号强国,也是世界舞台上的重要力量。
+然而,明治天皇在维新中所扮演的角色仍存争议。他显然并未真正掌控日本,
+但其究竟有多大影响力,至今仍是未解之谜。
 
 
 #GCON_President_Felix_Faure
-President Felix Faure
+费利克斯·福尔总统
 ^
-^He was born in Paris, being the son of a small furniture maker. Having started as a tanner and merchant at Le Havre, he acquired considerable wealth, was elected to the National Assembly on the ２１st of August １８８１, and took his seat as a member of the Left, interesting himself chiefly in matters concerning economics, railways and the navy. In November １８８２ he became under-secretary for the colonies in Ferry's ministry, and retained the post till １８８５. He held the same post in Tirard's ministry in １８８８, and in １８９３ was made vice-president of the chamber.
+^他出生于巴黎,是位小型家具制造商之子。他最初在勒阿弗尔做制革商与商人,积攒了相当的财富,于 １８８１ 年 ８ 月 ２１ 日当选为国民议会议员,并以左翼议员身份就座,主要关注经济、铁路与海军事务。１８８２ 年 １１ 月,他在弗雷内阁中出任殖民副大臣,并任职至 １８８５ 年。１８８８ 年他在蒂阿尔内阁中继续担任此职,１８９３ 年当选为议会议员副议长。
 ^
-^In １８９４ he obtained cabinet rank as minister of marine in the administration of Charles Dupuy. In the January following he was unexpectedly elected President of the Republic upon the resignation of President Casimir-P茅rier. The principal cause of his elevation was the determination of the various sections of the moderate republican party to exclude Henri Brisson, who had had a majority of votes on the first ballot, but had failed to obtain an absolute majority. To accomplish this end it was necessary to unite the party, and unity could only be secured by the nomination of some one who offended nobody. Faure answered perfectly to this description.
+^１８９４ 年他在查理·杜皮伊内阁中出任海军大臣,跻身内阁行列。次年 １ 月,卡齐米尔-佩里耶总统辞职后,他出人意料地当选为法兰西共和国总统。其当选的主要原因在于温和共和派各派系决心阻击亨利·布利松 - 后者虽在第一轮投票中获得多数票,但未能取得绝对多数。要实现这一目标,各派必须联合起来,而要实现联合,只能提名一位各方均不反感的人选。福尔恰好完全符合这一要求。
 
 
 #GCON_Queen_Victoria
-Queen Victoria
+维多利亚女王
 ^
-^{Victoria's Legacy} Queen Victoria was Britain's first modern monarch. Previous monarchs had been active players in
-the process of  government. A series of legal reforms saw the House of Commons' power increase, at the expense of the
-Lords and the monarchy, with the monarch's role becoming more symbolic. Since Victoria's reign the monarch has had, in
-Walter Bagehot's words, "the right to be consulted, the right to advise, and the right to warn".
+{维多利亚的遗产} 维多利亚女王是英国首位现代君主。此前,君主们都是
+政府运作过程中的积极参与者。一系列法律改革使下议院的权力得以扩大,代价是上议院与
+君主的权力被削弱,君主的角色变得更具象征意义。自维多利亚时代起,君主便拥有了
+用沃尔特·白芝浩的话来说,被征询的权利、进言的权利与告诫的权利。
 ^
-^Victoria's monarchy became more symbolic than political, with a strong emphasis on morality and family values, in contrast to the sexual, financial and personal scandals that had been associated with previous members of the House of Hanover and which had discredited the monarchy. Victoria's reign created for Britain the concept of the 'family monarchy' with which the burgeoning middle classes could identify.
+^维多利亚的君主制变得比政治更具象征意义,强调道德与家庭价值,这与汉诺威王朝先前成员所涉及的性、财务与个人丑闻形成鲜明对比,后者曾使君主制声名狼藉。维多利亚的统治为英国创造了家庭君主制的概念,使新兴的中产阶级得以认同。
 ^
-^Internationally Victoria was a major figure, not just in image or in terms of Britain's influence through the empire, but also because of family links throughout Europe's royal families, earning her the affectionate nickname "the grandmother of Europe". An example of that status can be seen in the fact that three of the main monarchs with countries involved in the First World War on opposite sides were themselves either grandchildren of Victoria's or married to a grandchild of hers.
+^在国际舞台上,维多利亚是举足轻重的人物,这不仅体现在她的形象或通过帝国对英国的影响,还因她与欧洲各王室之间的姻亲关系,因而赢得欧洲祖母这一亲切绰号。这种地位的一个例证是:第一次世界大战中站在对立两方的三大主要君主,要么是维多利亚的孙辈,要么是娶了其孙辈之人。
 
 
 #GCON_King_Alfonso_XIII
-King Alfonso XIII
+阿方索十三世
 ^
-^In 1902, on attaining his 16th year, the King assumed control of the government. During his reign Spain lost its last
-colonies in Cuba, Puerto Rico and the Philippines; lost several wars in north Africa; saw the start of the Spanish
-Generation of 1927, and endured the dictatorship of Miguel Primo de Rivera.
+^１９０２ 年,国王年满十六岁,亲自执掌国政。在其统治期间,西班牙失去了古巴、波多黎各与
+菲律宾等最后的殖民地;在北非屡战屡败;见证了 １９２７ 年一代西班牙作家的崛起,
+并经历了米格尔·普里莫·德里维拉的独裁统治。
 ^
-^When the Second Spanish Republic was proclaimed on April 14, 1931, he abandoned the country with no formal abdication. When the Spanish Civil War broke out, Alfonso made it clear he favoured the military uprising against the Popular Front government, but General Francisco Franco in September 1936 declared that the Nationalists would never accept Alfonso as king (the supporters of the rival Carlist made an important part of the Franco army). First he went into exile in France. Later he moved to Fascist Italy, and died in Rome in 1941 after leaving his successory rights to his fourth, but second surviving, son Juan de Borbon, Count of Barcelona.
+^１９３１ 年 ４ 月 １４ 日第二西班牙共和国宣告成立时,他未正式退位即离开西班牙。西班牙内战爆发时,阿方索明确表示支持反对人民阵线政府的军方起义,但弗朗西斯科·佛朗哥将军于 １９３６ 年 ９ 月宣布,民族主义者绝不会接受阿方索为国王(其竞争对手卡洛斯派的支持者构成了佛朗哥军队的重要部分)。他首先流亡法国,后迁往法西斯意大利,１９４１ 年在罗马去世,临终前将继承权留给了其第四子(也是第二尚存之子)巴塞罗那伯爵胡安·德·波旁。
 
 
 #GCON_King_Oskar_II
-Oskar II
+奥斯卡二世
 ^
-^His acute intelligence and his aloofness from the dynastic considerations affecting most European  sovereigns gave
-the king considerable weight as an arbitrator in international questions. At the request of the United Kingdom,
-Germany and the United States in 1889 he appointed the chief justice of Samoa, and he was again called in to arbitrate
-in Samoan  affairs in 1899. In 1897 he was empowered to appoint a fifth arbitrator if necessary in the Venezuelan
-dispute, and he was called  in to act as umpire in the Anglo-American arbitration treaty that was quashed by the United
-States Senate. He won many friends in  England by his outspoken and generous support of Britain at the time of the
-Second Boer War (1899-1902), expressed in a declaration  printed in The Times of the May 2, 1900, when continental
-opinion was almost universally hostile.
+^他敏锐的智慧以及超脱于多数欧洲君主所受王朝考量的态度,使
+这位国王在国际事务仲裁中具有相当分量。应大不列颠、德国
+与美国的请求,他于 １８８９ 年任命了萨摩亚首席法官,并于 １８９９ 年再次被请出
+面调停萨摩亚事务。１８９７ 年他受权在必要时委派第五名仲裁人,以处理委内瑞拉争端;
+后又受邀担任美英仲裁条约的裁判,但该条约最终被美国参议院否决。第二次布尔战争
+(１８９９ 至 １９０２)期间,他公开慷慨地声援英国,并于 １９００ 年 ５ 月 ２ 日在《泰晤士报》
+发表声明,在欧洲大陆舆论几乎一边倒敌视英国之时,赢得了英国众多朋友的尊敬。
+
 
 
 #GCON_President_Jose_Zelaya
-Jose Zelaya
+何塞·塞拉亚
 ^
-^Taking advantage of divisions within the conservative ranks, Jos茅 Santos Zelaya led a liberal revolt that brought him
-to power in １８９３. Zelaya ended the longstanding dispute with the United Kingdom over the Atlantic Coast in １８９４, and
-reincorporated the Mosquito Coast into Nicaragua.
+^塞拉亚利用保守派阵营内部的分裂,领导自由派起义,并于１８９３年夺得政权。
+塞拉亚于１８９４年结束了与大不列颠长期以来的大西洋沿岸争端,
+将莫斯科托海岸重新并入尼加拉瓜。
 ^
-^Zelaya was of Nicaragua's liberal party and enacted a number of progressive programs, including improving public
-education, building railroads, and establishing steam ship lines. However, his wish for personal power often led him
-to policies contrary to democratic principles. He was reelected president in １９０２ and again in １９０６. Zelaya had
-ambitions of reuniting the United States of Central America, with, he hoped, himself as national president. With this
-aim in mind, he gave aid to liberal federalist factions in other Central American nations.
+^塞拉亚属于尼加拉瓜自由党,推行了一系列进步政策,包括改进公共
+教育、修建铁路以及开辟轮船航线。然而,其对个人权力的追求时常驱使他采取
+违背民主原则的政策。他于１９０２年再次当选总统,并于１９０６年三度连任。塞拉亚
+怀有重建中美洲合众国的雄心,并希望由自己出任国家总统。为此,
+他资助其他中美洲国家内的自由派联邦主义者。
 ^
-^The Zelaya administration had growing friction with the United States government, which started giving aid to his
-Conservative opponents in Nicaragua. In １９０７, U.S. warships seized some of Nicaragua's sea ports. Zelaya's allies
-fought the conservatives and U.S. funded mercenaries battling against them. In October １９０９, officers of Zelaya's
-government executed some captured rebels; two United States mercenaries were among them, and the U.S. government
-declared their execution grounds for formal intervention. At the start of December United States Marines were landed
-on Nicaragua's Caribbean Sea coast. On １７ December, １９０９, Zelaya resigned and left for exile in Mexico. A U.S.
-sponsored conservative regime was installed in his place. The U.S. Marines stayed in Nicaragua through １９２５.
+^塞拉亚政府与美国政府之间的摩擦日益加剧,后者开始向其在尼加拉瓜的
+保守派反对派提供援助。１９０７年,美国军舰扣押了尼加拉瓜的部分海港。
+塞拉亚的盟友与保守派及受美国资助的雇佣兵作战。１９０９年 １０ 月,
+塞拉亚政府的军官处决了一批被俘的叛乱分子,其中包括两名美国雇佣兵,
+美国政府遂以此处决为正式干预的借口。１２ 月初,美国海军陆战队在尼加拉瓜
+加勒比海沿岸登陆。１９０９年 １２ 月 １７ 日,塞拉亚辞职并流亡墨西哥。
+一个由美国扶持的保守派政权取而代之。美国海军陆战队在尼加拉瓜一直驻扎至１９２５年。
 
 
 #GCON_President_Paul_Kruger
-Paul Kruger
+保罗·克鲁格
 ^
-^Kruger got his start in the commandos, eventually becoming Commandant-General of the South African Republic. He was
-appointed member of a commission of the Volksraad, the republican parliament that was to draw up a constitution. In
-1873, Kruger resigned as Commandant-General, and for a time he held no office and retired to his farm. In 1874 he was
-elected to the Executive Council and shortly after that became Vice-President of the Transvaal. Following the
-annexation of the Transvaal by Britain in 1877, Kruger became the leader of the resistance movement.
+^克鲁格起步于突击队,最终成为南非共和国总司令。他被任命为人民议会
+委员会委员,该议会负责起草宪法。１８７３ 年,克鲁格辞去总司令一职,
+曾一度未任公职,隐居于自己的农场。１８７４ 年他当选为行政委员会成员,
+此后不久出任德兰士瓦副总统。１８７７ 年英国吞并德兰士瓦之后,
+克鲁格成为抵抗运动的领袖。
 ^
-^The First Boer War, also known as the "War of Independence", started in 1880, and the British forces were defeated in the decisive battle at Majuba in 1881. Once again, Kruger played an important role in the negotiations with the British, which led to the restoration of the Transvaal's independence under British suzerainty. In 1880 Kruger was elected President of the Transvaal.
+^第一次布尔战争又称独立战争,于 １８８０ 年爆发,英军于 １８８１ 年在马朱巴之战中遭遇决定性失败。克鲁格再次在与英国的谈判中发挥了重要作用,最终促成在英国宗主权下恢复德兰士瓦的独立。１８８０ 年克鲁格当选为德兰士瓦总统。
 ^
-^In the Transvaal, things changed rapidly after the discovery of gold on the Witwatersrand. This momentous discovery
-was to have far-reaching political repercussions and to give rise to the [uitlander], or foreigner, problem, which was
-eventually to cause the fall of the Republic. In 1898, Kruger was elected President for the fourth and last time. The
-Second Boer War broke out in 1899. Later that year, Kruger fled Africa and went into exile as British forces advanced
-on the capital.
+^在德兰士瓦,威特沃特斯兰德发现黄金之后,局势迅速发生变化。这一重大
+发现产生了深远的政治影响,并引发了[外侨]问题,即外国人问题,最终
+导致了共和国的覆亡。１８９８ 年,克鲁格第四次也是最后一次当选总统。
+第二次布尔战争于 １８９９ 年爆发。
+是年后期,英军向首都推进,克鲁格逃离非洲,开始了流亡生涯。
 
 
 #GCON_Sultan_Abdulhamid
-Sultan Abdulhamid
+苏丹阿卜杜勒哈米德二世
 ^
-^Sultan Hamid was the last relatively-autonomous Sultan of the Ottoman Empire. Unfortunately, he presided over thirty
-three years of decline. The Ottoman Empire had long been acknowledged as the sick man of Europe. While its European
-neighbors were making railroads, automobiles, electric lights and even airplanes, the Ottoman empire was unable to
-develop much advanced industry. The Ottoman subjects rarely saw benefit from the attempted reforms carried out under
-the Sultan's reign. Eventually, Abdulhamid was viewed as giving in too much to reformist demands and he was deposed in
-favor of his brother.
+^哈米德苏丹是奥斯曼帝国最后一位拥有相当自主权的苏丹。不幸的是,他在位期间
+目睹了帝国三十三年的衰落。奥斯曼帝国长期被视为欧洲病夫。当其欧洲
+邻国纷纷兴建铁路、汽车、电灯乃至飞机之时,奥斯曼帝国却无力
+发展出多少先进工业。苏丹治下推行的改革尝试鲜少惠及奥斯曼臣民。
+最终,阿卜杜勒哈米德被视为对改革派的要求让步过多,因而被废黜,
+由其弟继位。
 
 
 #GCON_Prudente_Jose_Barros
-Jose Barros
+若泽·巴罗斯
 ^
-^Previously he had been the Governor of the State of S茫o Paulo. His presidency marked the beginning of a period when the Brazilian presidency rotated between the governors of the populous and prosperous states of Sao Paulo and Minas Gerais. This informal but real distribution of power was called the [politics of the governors]. The system consolidated the state oligarchies around families that had been members of the old monarchical elite. And to check the nationalizing tendencies of the army, this oligarchic republic and its state components strengthened the navy and the state police. In the larger states, the state police were soon turned into small armies.
+^此前他曾担任圣保罗州州长。其总统任期开启了一个新时代 - 巴西总统之位由人口稠密、经济发达的圣保罗州与米纳斯吉拉斯州州长轮流担任。这种非正式却真实存在的权力分配被称为[州长政治]。该制度巩固了源自旧君主制精英家族周围的各州寡头势力。为制约军队的国家化倾向,这个寡头共和国及其所属各州大力发展海军和州警察。在一些较大的州,州警察很快演变为小型军队。
 
 
 #GCON_President_Ulises_Heureaux
-President Ulises Heureaux
+乌利塞斯·乌雷乌亚总统
 ^
-^Ulises Heureaux (October 21, 1845 - July 26, 1899) was president of the Dominican Republic from 1 September 1882 to 1 September 1883, from 6 January to 27 February 1887 and again from 30 April 1889 until his assassination, maintaining power between his terms. He is regarded as a brutal dictator, incorporating members of rival political factions into his government, and developed an extensive network of secret police and informants to avert rebellions, assassinating or forcing into exile the politicians who he could not co-opt.
+^乌利塞斯·乌雷乌亚(１８４５ 年 １０ 月 ２１ 日-１８９９ 年 ７ 月 ２６ 日)曾于 １８８２ 年 ９ 月 １ 日至 １８８３ 年 ９ 月 １ 日、１８８７ 年 １ 月 ６ 日至 ２ 月 ２７ 日两度担任多米尼加共和国总统,１８８９ 年 ４ 月 ３０ 日起三度出任该职直至遇刺身亡,在其任期之间他还持续把持国政。他被视为残暴的独裁者 - 他将敌对政治派别的成员纳入政府,建立了广泛的秘密警察与线人网络以防范叛乱,暗杀或流放了那些他无法收买的政客。
 ^
-^Heureaux enriched himself and his followers through extensive private investments in the emerging export economy, in which "the separation between the president's private means and state finances was vague, fluid and almost non-existent." He had his own secret telegraph code, publicly documented comparatively recently, that he used to control his troops and police.
+^乌雷乌亚通过在新兴出口经济中进行广泛的私人投资聚敛了财富,其间总统的私人财产与国家财政之间的界限模糊、流动且几乎不存在。他拥有自己的秘密电报密码,该密码直到较近期才被公开披露,他借此掌控军队与警察。
 ^
-^During the last two decades of the 19th century, sugar surpassed tobacco as the country's main export, as a result of an influx of Cuban sugar planters following the Ten Years' War. Heureaux granted them large tracts of land in the southeastern coastal plain, where they built the nation's first mechanized sugar mills.
+^１９ 世纪最后二十年,得益于十年战争后涌入的古巴甘蔗种植园主,蔗糖超越烟草成为该国主要出口品。乌雷乌亚将东南沿海平原的大片土地授予他们,他们在那里建成了全国首批机械化糖厂。
 ^
-^During his reign, he undertook many ambitious projects to modernize the country, including the electrification of Santo Domingo, the construction of a bridge over the Ozama River, and the initiation of inland rail service on a single-track line linking Santiago to Puerto Plata.
+^在其统治期间,他主持了多项雄心勃勃的国家现代化项目,包括圣多明各的电气化、跨奥萨马河大桥的建设,以及连接圣地亚哥与普拉塔港的单线内陆铁路客运服务。
 
 
 #GCON_Emperor_Franz_Josef_I
-Emperor Franz Josef I
+弗朗茨·约瑟夫一世皇帝
 ^
-^Franz Joseph I was Emperor of Austria who reigned from 1848 until 1916 and King of Hungary from 1867 until 1916. He started his military career as a colonel in the Austrian army at the young age of 13, and from that point onwards, his fashion was dictated by army style and for the rest of his life he normally wore the uniform of a junior officer.
+^弗朗茨·约瑟夫一世自 １８４８ 年至 １９１６ 年在位,任奥地利皇帝,并自 １８６７ 年至 １９１６ 年任匈牙利国王。他 １３ 岁便以奥地利军队上校身份开始军事生涯,自此其衣着风格皆由军装所定,余生通常身着初级军官制服。
 ^
-^In 1848, after his uncle Ferdinand abdicated the throne (and the mild-mannered Franz Karl was renunciated) Franz Joseph succeeded as Emperor of Austria. It was at this time that he first became known by his second as well as his first given name. The name "Franz Joseph" was chosen deliberately to bring back memories of the new Emperor's great-granduncle, Emperor Joseph II, remembered as a modernizing reformer.
+^１８４８ 年,其叔父斐迪南退位(而性情温和的弗朗茨·卡尔亦放弃继承权)后,弗朗茨·约瑟夫继位为奥地利皇帝。此时他的全名才首次以第二个名字与第一个名字并列的形式为世人所知。弗朗茨·约瑟夫这一名字的选用颇具深意,意在唤起人们对这位新皇帝曾叔祖约瑟夫二世皇帝的记忆 - 后者被视为推动现代化的改革者。
 ^
-^During his reign, Franz Josef remained immensely respected as a ruler and person. Despite the political squabbling within his empire, his calm patriarchal manner held the kingdom together.
+^在其统治期间,弗朗茨·约瑟夫作为统治者与个人始终广受敬重。尽管帝国内部政治纷争不断,他沉稳的家长作风维系着王国的统一。
 ^
-^His 68-year reign is the third-longest in the recorded history of Europe (after those of Louis XIV of France and Johannes II, Prince of Liechtenstein).
+^其长达 ６８ 年的统治在欧洲有文字记载的历史中位列第三(仅次于法国路易十四与列支敦士登约翰二世亲王)。
 
 
 #GCON_Presidente_Porfiro_Diaz
-Porfirio Diaz
+波菲利奥·迪亚斯
 ^
-^Following his rise to the presidency, Mexico was occupied by France, which attempted to establish the Second Mexican
-Empire. D铆az became something of a hero due to his participation in the war against the French, where he won several
-important victories. He led the cavalry in the celebrated Battle of Puebla of １８６２, and remained popular well after
-the defeat of the French and the death of Juarez in １８７２.
+^迪亚斯登上总统之位后,法国占领了墨西哥,企图建立第二墨西哥帝国。由于在反法战争中取得多次重要胜利,迪亚斯成为民族英雄。
+他率领骑兵参加了备受赞誉的１８６２年普埃布拉之战;在法国人被击败、华雷斯于１８７２年去世后,他也一直享有很高的人气。
 ^
-^In １８７６ he overthrew the government of President Sebasti谩n Lerdo de Tejada. Initially, he was something of a radical,
-in his early career he had been the one of the leaders of the "Liberales Rojos" faction. He advanced a platform of
-reform. After appointing himself President in １８７６, he served one term and then dutifully stepped down in favor of
-Manuel Gonz谩lez, one of his underlings. The four-year period that followed was marked by corruption and official
-incompetence, so that when D铆az stepped up in the next election he was a welcome replacement. In any case D铆az had the
-constitution amended, first to allow two terms in office, and then to remove all restrictions on re-elections.
+^１８７６年,他推翻了塞巴斯蒂安·勒多·德·特哈达总统的政府。早年他曾是红色自由派领袖之一,初入政坛时算得上激进分子。
+他推进了一系列改革议程。
+１８７６年他自立为总统,完成一届任期后依约让位于其部下曼努埃尔·冈萨雷斯。
+接下来的四年里政治腐败、官员无能之风盛行,因此迪亚斯在下届选举中再次出马时,受到民众的热烈欢迎。
+无论如何,迪亚斯推动了宪法修正,先是允许连任一次,后又取消所有连任限制。
 ^
-^He maintained power through manipulation of votes, but also through simple violence and assassination of his
-opponents, which consequently were small in number. He was a cunning politician and knew very well how to manipulate
-people to his advantage. A phrase used to describe the order of his rule was "Pan, o palo" ("Bread, or the stick"),
-meaning that one could either accept what was willing to be given, or face harsh consequences.
+^他既靠操纵选票维持权力,也不惜采用赤裸裸的暴力和暗杀手段消灭反对派,因此反对派人数很少。
+他是个狡猾的政治家,深谙操纵民意以谋私利之道。
+形容其统治秩序的著名说法是面包或棍棒,意即要么接受他愿意给予的,要么面对严厉后果。
 ^
-^In a １９０８ interview James Creelman, D铆az stated that Mexico was ready for democracy and elections and that he would
-step down and allow other candidates to compete for the presidency. Francisco I. Madero chose to run. D铆az, however,
-did not approve of Madero and had him jailed on election day in １９１０, provoking the Mexican Revolution.
+^在１９０８年的一次采访中,迪亚斯对詹姆斯·克里尔曼表示,墨西哥已准备好实行民主和选举。
+弗朗西斯科·马德罗决定参选。然而,迪亚斯并不认可马德罗,在１９１０年的大选日将其逮捕入狱,由此引发了墨西哥革命。
+
+
+
+
+
 
 
 #GCON_King_Carlos_I
-Carlos I
+卡洛斯一世
 ^
-^Carlos became King in １８８９. An intelligent but vastly extravagant man, Carlos's policies, wastefulness and
-extramarital affairs effectively sealed the fate of the Portuguese monarchy. Colonial treaties with the United Kingdom
-(one signed in １８９０ that defined their African borders along the Zambezi and Congo rivers and another signed in １８９９,
-that confirmed colonial treaties of the １７th Century) stabilized the situation in Africa. Domestically, Portugal was
-twice declared bankrupt - in １８９２, and again in １９０２ - causing industrial disturbances, socialist and republican
-antagonism and press criticism of the monarchy. Carlos responded by appointing Jo茫o Franco as prime minister and
-subsequently accepting parliament dissolution.
+^卡洛斯于１８８９年即位为国王。他虽才华出众,却挥霍无度,其政策、奢靡生活及婚外情实际宣判了葡萄牙君主制的死刑。
+与英国签订的两份殖民条约——一份于１８９０年签订,确定了以赞比西河和刚果河为界的非洲殖民地边界;另一份于１８９９年签订,确认了１７世纪的殖民条约——使非洲局势趋于稳定。
+在国内,葡萄牙于１８９２年和１９０２年两度宣告破产,引发了产业动乱、社会主义和共和主义的对立,以及新闻界对君主制的批评。
+卡洛斯任用了若昂·佛朗哥为首相,随后又同意解散议会。
 ^
-^On February １, １９０８ the royal family returned from the palace of Vila Vi莽osa to Lisbon. On their way to the royal palace, the royal carriage with Carlos I and his family was fired on by members of the Republican Party. The king died immediately, his heir Lu铆s Filipe was mortally wounded, and Prince Manuel was hit in an arm.
+^１９０８年２月１日,王室一家从维拉·维索萨宫返回里斯本。
+在前往王宫的途中,卡洛斯一世及其家人乘坐的皇家马车遭到共和党人开枪袭击。
+国王当场身亡,继承人路易·菲利普受致命伤,曼努埃尔王子手臂中弹。
+
 
 
 #GCON_King_Leopold_II
-King Leopold II
+利奥波德二世
 ^
-^Leopold II (9 April 1835 - 17 December 1909) was King of the Belgians. Born in Brussels the second (but eldest surviving) son of Leopold I, he succeeded his father to the throne in 1865 and remained king until his death. He was the brother of Empress Carlota of Mexico and first cousin to Queen Victoria of the United Kingdom. He is chiefly remembered as the founder and sole owner of the Congo Free State, a private project undertaken by the King. The state included the entire area now known as the Democratic Republic of the Congo. He ran the Congo brutally, as his personal fiefdom; for him it was a business venture. A friend of Henry Morton Stanley, he used Stanley to help him lay claim to the territory he called Congo. Leopold thought of himself as an astute businessman and he once spent a week in Seville studying Spanish records of their trade with their Latin American colonies.
-^
-^The regime of Leopold's African colony, the Congo Free State, became one of the most infamous international scandals of the turn of the century. The famous 1904 report by the British Consul Roger Casement led to the arrest and punishment of white officials who had been responsible for cold-blooded mass killings during a rubber-collecting expedition in 1903 (including one Belgian national for causing the shooting of at least 122 Congolese people). Most sources on deaths in the Congo during the period of Leopold's control from 1885 to 1908 indicate they were around ten million. A similar regime was in place in the French Congo.
-
-
+^利奥波德二世（１８３５年４月９日－１９０９年１２月１７日）是为比利时国王。生于布鲁塞尔,是利奥波德一世的次子（但唯一幸存的嫡子）,他于１８６５年继承父亲王位,直至去世。
+他既是墨西哥皇后卡洛塔的兄长,也是英国维多利亚女王的第一代表兄。
+他最让后人铭记的是刚果自由邦的创立者和唯一所有者——这是国王的私人项目。该邦包含了今天刚果民主共和国的全部疆域。
+他将刚果作为个人领地残酷统治;对他而言这不过是一门生意。
+他是亨利· Morton·斯坦利的朋友,曾利用斯坦利帮助自己宣称为其命名为刚果的领土的主权。利奥波德自视为精明的商人,他曾专程前往塞维利亚待上一周,研究西班牙人与拉丁美洲殖民地的贸易档案。^^利奥波德的非洲殖民地——刚果自由邦的统治制度,成为世纪之交最臭名昭著的国际丑闻之一。１９０４年英国领事罗杰·凯斯门特的著名报告揭示了１９０３年一次橡胶采集远征中白种官员冷血屠杀事件,导致肇事者（其中包括一名比利时人,因下令屠杀至少１２２名刚果平民）被捕并受到惩处。关于利奥波德１８８５至１９０８年统治刚果期间死亡人数的多数资料估计约为１０００万。法国刚果也存在着类似的制度。
 #GCON_Queen_Wilhelmina
-Queen Wilhelmina
-^Wilhelmina (Wilhelmina Helena Pauline Maria; 31 August 1880 - 28 November 1962) was Queen regnant of the Kingdom of the Netherlands from 1890 to 1948. She ruled the Netherlands for fifty-eight years, longer than any other Dutch monarch. Her reign saw World War I and World War II, the economic crisis of 1933, and the decline of the Netherlands as a major colonial empire. Outside the Netherlands she is primarily remembered for her role in World War II, in which she proved to be a great inspiration to the Dutch resistance.
-^
-^Tactful, and careful to operate within the limitations of what was expected by the Dutch people and their elected representatives, the strong-willed Wilhelmina became a forceful personality who spoke and acted her mind. These qualities showed up early on in her reign when, at the age of 20, Queen Wilhelmina ordered a Dutch warship to South Africa to rescue Paul Kruger, the embattled President of the Transvaal. Wilhelmina had a stern dislike of the United Kingdom[citation needed], which had annexed the republics of Transvaal and Orange Free State in the Boer War. The Boers were descendants of early Dutch colonists, to whom Wilhelmina felt very closely linked. Nevertheless, in 1940, King George VI sent the warship HMS Hereward, to rescue Wilhelmina, her family and her Government and bring them to safety in the UK, which offered facilities including broadcasting time on the BBC to the Netherlands. Queen Wilhelmina also had a keen understanding of business matters and her investments made her the world's richest woman, a status retained by her daughter and by her granddaughter, Queen Beatrix. Prior to the outbreak of the First World War, the young Wilhelmina visited the powerful German Emperor William II, who boasted to the Queen of a relatively small country, "my guards are seven feet tall and yours are only shoulder-high to them." Wilhelmina smiled politely and replied, "Quite true, Your Majesty, your guards are seven feet tall. But when we open our dikes, the water is ten feet deep!"
-
+威廉敏娜女王
+^威廉敏娜（全名威廉敏娜·海伦娜·保琳·玛丽亚;１８８０年８月３１日－１９６２年１１月２８日）是自１８９０年至１９４８年荷兰王国的在位女王。她在位共五十八年,比任何其他荷兰君主都长。
+她的统治历经两次世界大战、１９３３年的经济危机,以及荷兰作为殖民大国的衰落。
+在荷兰之外,人们铭记的主要是她在二战中的表现——她曾极大地激励了荷兰抵抗运动。
+^^威廉敏娜性格谨慎,行事小心地遵循荷兰人民及其民选代表的期望;同时她又意志坚定、敢作敢为。这些品质在她的统治初期便展露无遗:在２０岁那年,威廉敏娜女王曾命令一艘荷兰战舰前往南非,营救陷入困境的德兰士瓦共和国总统保罗·克鲁格。威廉敏娜对英国怀着强烈的厌恶（来源不明）,因为英国在布尔战争期间吞并了德兰士瓦和奥兰治自由邦这两个布尔人共和国。布尔人是最早的荷兰殖民者后裔,威廉敏娜与他们有着深厚的认同感。然而在１９４０年,乔治六世国王派出 HMS 赫里沃德号战舰,将威廉敏娜及其家人与政府救出,送至英国避难,英国也提供了包括在 BBC 播报时段在内的各种便利。威廉敏娜女王还具有敏锐的商业头脑,她的投资使她成为世界上最富有的女性——这一身份由其女儿和其孙女贝娅特丽克丝女王传承。一战爆发前,年轻的威廉敏娜曾拜访权倾一时的德皇威廉二世。德皇向这位小国女王夸口道:我的卫兵都有七英尺高,你的卫兵只到他们肩膀高。威廉敏娜礼貌地微笑回答:陛下说得不错,您的卫兵确实有七英尺高。但一旦我们打开堤坝,水深就有十英尺!
 
 
 #GCON_President_German_Riesco
-President German Riesco
+赫尔曼·里斯科总统
 ^
-^Germ谩n Riesco Err谩zuriz (May ２８, １８５４ - December ８, １９１６) was President of Chile between １９０１ and １９０６.
+^赫尔曼·里斯科·埃拉苏里斯（１８５４年５月２８日－１９１６年１２月８日）于１９０１年至１９０６年间担任智利总统。
 ^
-^Germ谩n Riesco's first incursion in politics was when elected as a senator for Talca in １９００. After the sudden death of president Federico Err谩zuriz Echaurren and due to the proximity of the presidential elections, he was proclaimed candidate by the Liberal Alliance, on March ８, １９０１. This alliance was formed by the radicals, the democrats, the Balmacedists and the liberals, even though Riesco was more of a Conservative.
+^赫尔曼·里斯科初次涉足政坛是于１９００年当选塔尔卡参议员。
+在总统弗雷德里科·埃拉苏里斯·埃乔伦突然逝世之后,由于总统选举迫在眉睫,他于１９０１年３月８日被自由联盟推举为候选人。
+该联盟由激进派、民主派、巴尔马塞达派和自由派组成,尽管里斯科本人更为保守。
 ^
-^From the beginning his candidacy was strongly opposed by the clerical-conservative groups. Their newspaper El Porvenir led a campaign accusing him of being a "threat against religion". Nonetheless, he was elected by a huge majority of votes, thanks mainly to the fact that he had almost no political exposure, since most of his life had been spent in the judiciary. Himself summarized his appeal by saying that he wasn't a threat to anybody. He assumed on September １８, １９０１.
-^
-^During his presidency, the so called "social question" suddenly became critical. Between １９０３ and １９０５, there were a great many strikes in different areas: miners, ship-loaders and railroad workers in the north of the country; house-painters, tanners, postal workers, policemen, garbage collectors and bus drivers in Santiago; coal miners in La Calera, Lebu, Lota and Coronel, ship-loaders in Valpara铆so; most of which ended in deaths and injuries of the protesters. There were also a number of riots that resulted in over ３００ deaths, and a devastating earthquake that leveled the city of Valparaiso.
-
-
+^从一开始,他的候选人资格就受到教会-保守派集团的强烈反对。
+他们的报纸《El Porvenir》发起运动,指控他是宗教的威胁。
+尽管如此,他仍以压倒性多数当选,主要得益于他几乎没有任何政治经历——他大半生都在司法界度过。他自述其吸引力在于他对任何人都没有威胁。他于１９０１年９月１８日就任。^^在其任期内,所谓社会问题突然变得严峻。１９０３至１９０５年间,各地爆发了大量罢工:北部的矿工、码头装卸工、铁路工人,以及圣地亚哥的油漆工、皮革工、邮政工人、警察、环卫工人和公交司机;拉卡莱拉、莱布、洛塔和科罗内尔的煤矿工人,瓦尔帕莱索的码头装卸工——多数以抗议者死伤告终。期间还发生多起骚乱,共造成３００余人死亡,以及一场将瓦尔帕莱索夷为平地的毁灭性地震。
 #GCON_President_Jose_Uriburu
-President Jose Uriburu
+何塞·乌里布鲁总统
 ^
-^Jos茅 Evaristo de Uriburu y 脕lvarez de Arenales (November １９, １８３１ - October １５, １９１４) was President of Argentina from ２３ January １８９５ to １２ October １８９８. He was an adept diplomat; participating as arbiter on the peace negotiations on the War of the Pacific between Chile, Per煤 and Bolivia. During his presidency, he helped reform Argentina's Constitution and later served as a Senator.
-
-
+^何塞·埃瓦里斯托·德·乌里布鲁·伊·阿尔瓦雷斯·德·阿雷纳莱斯（１８３１年１１月１９日－１９１４年１０月１５日）于１８９５年１月２３日至１８９８年１０月１２日担任阿根廷总统。
+他是位能干的外交官,在智利、秘鲁和玻利维亚间的太平洋战争和平谈判中担任仲裁人。
+在其任期内,他协助推进了阿根廷宪法改革,后曾任参议员。
 #GCON_President_Mariano_Baptista
-President Mariano Baptista
-^Mariano Baptista Caserta (born in Calchani on July １６, １８３２; died in Cochabamba on March １９, １９０７) was President of Bolivia during the １８９２-９６ period. A member of the Conservative Party, he was renowned for his stirring oratorical style. Much more agreeable and less severe than his predecessor Aniceto Arce, Baptista vowed to open up the political process and decompress the climate of mutual mistrust between Liberals and Conservatives. To this end, he proclaimed amnesty and did his best to rule transparently and by the rule of law. However, popular fatigue with the Conservatives' successful efforts at replicating themselves in power eroded his support. His reputation took another serious blow when ex-President Hilari贸n Daza, who had decided to return to Bolivia from exile to explain his controversial actions during the War of the Pacific, was murdered by his own guards upon entering the country from Chile via railway. His murder was never explained, and no one was punished. Most Bolivians felt that Daza's presence (and willingness to talk) discomforted many old wartime leaders of Conservative persuasion (including Arce) and reopened barely healed wounds. In sum, Daza's murder was hung around Baptista like an albatross for the rest of his life. Meanwhile, the political climate continued to deteriorate, presaging the coming of the end of Conservative rule. Still, some important international treaties were signed during the Baptista administration, especially with Argentina in regard to the Puna de Atacama, with Paraguay concerning the disputed Chaco region, and others with Brazil and Peru. Baptista was also involved in the signing of the first (preliminary) peace treaty ending the War of the Pacific. He retired from politics after the end of his term and died in １９０７.
-
+马里亚诺·巴普蒂斯塔总统
+^马里亚诺·巴普蒂斯塔·卡塞塔（１８３２年７月１６日生于卡尔查尼;１９０７年３月１９日卒于科恰班巴）是玻利维亚１８９２至１８９６年间的总统。
+他是保守党成员,以其激动人心的演说风格著称。巴普蒂斯塔远比其前任阿尼塞托·阿尔赛更随和也更温和,他誓言开放政治进程,缓解自由派和保守派之间相互猜忌的气氛。为此,他宣布大赦,尽力以公开透明、依法治国的方式施政。然而,民众对保守派在执政中自我复制的成功手法日益感到厌倦,使其支持率不断下降。另一记重击是其声誉——前总统伊拉里翁·达萨曾决定结束流亡生涯、回到玻利维亚,解释自己在太平洋战争期间的争议行为,却在由智利乘火车进入本国时被其卫队谋杀。谋杀始终未得到解释,也无人受罚。多数玻利维亚人认为,达萨的出现（以及他愿意开口谈论此事）令许多保守派的老一辈战时领袖（包括阿尔赛）感到不安,重新撕开了那些尚未愈合的伤疤。总之,达萨遇害这件事如同一只信天翁,在巴普蒂斯塔余生中始终缠绕着他。同时,政治气候持续恶化,预示着保守党统治的终结。尽管如此,巴普蒂斯塔政府期间仍签署了一些重要的国际条约,特别是与阿根廷关于普纳·阿塔卡马的协定,与巴拉圭关于有争议的查科地区的协定,以及与巴西、秘鲁签订的其他条约。巴普蒂斯塔还参与了结束太平洋战争的首份（预备）和约的签署。他卸任后退出政界,并于１９０７年去世。
 
 
 #GCON_President_Grover_Cleveland
-President Grover Cleveland
+格罗弗·克利夫兰总统
 ^
-^Stephen Grover Cleveland was both the 22nd and 24th President of the United States. Cleveland is the only President to serve two non-consecutive terms (1885-1889 and 1893-1897) and therefore is the only individual to be counted twice in the numbering of the presidents. He was the winner of the popular vote for President three times-in 1884, 1888, and 1892-and was the only Democrat elected to the Presidency in the era of Republican political domination that lasted from 1860 to 1912. Cleveland's admirers praise him for his honesty, independence, integrity, and commitment to the principles of classical liberalism. As a leader of the Bourbon Democrats, he opposed imperialism, taxes, subsidies and inflationary policies, but as a reformer he also worked against corruption, patronage, and bossism.
-^
-^Some of Cleveland's actions caused controversy even within his own party. His intervention in the Pullman Strike of 1894 in order to keep the railroads moving angered labor unions, and his support of the gold standard and opposition to free silver alienated the agrarian wing of the Democrats. Furthermore, critics complained that he had little imagination and seemed overwhelmed by the nation's economic disasters-depressions and strikes-in his second term.[2] Even so, his reputation for honesty and good character survived the troubles of his second term. Biographer Allan Nevins wrote, "in Grover Cleveland the greatness lies in typical rather than unusual qualities. He had no endowments that thousands of men do not have. He possessed honesty, courage, firmness, independence, and common sense. But he possessed them to a degree other men do not."
-
-
+^史蒂芬·格罗弗·克利夫兰曾先后担任美国第２２任和第２４任总统。
+克利夫兰是唯一一位在不连续的两届任期（１８８５至１８８９年和１８９３至１８９７年）担任总统的人,因此也是总统编号中唯一被计算两次的人。
+他在１８８４年、１８８８年和１８９２年三度赢得总统选举普选票,是１８６０至１９１２年共和党政治主导时代唯一当选总统的民主党人。
+克利夫兰的崇拜者赞扬他的诚实、独立、正直以及对古典自由主义原则的坚守。
+作为老派民主党人的领袖,他反对帝国主义、税收、补贴和通货膨胀政策;但作为改革者,他也致力于打击腐败、任人唯亲和裙带关系。^^克利夫兰的一些举措即便在其党内也引发了争议。他于１８９４年介入普尔曼罢工以维持铁路运营,激怒了工会;他支持金本位制、反对自由银本位制,疏远了民主党的农业派系。此外,批评者抱怨他缺乏想象力,在第二任期内面对全国性的经济灾难——萧条和罢工时似乎手忙脚乱。尽管如此,他诚实善良的名声在第二任期的风波中依然完好无损。传记作家艾伦·内文斯写道:格罗弗·克利夫兰的伟大之处在于典型而非非凡的品质。成千上万的人也拥有这些天赋:诚实、勇气、坚定、独立与常识。但他拥有这些品质的程度是他人所不及的。
 #GCON_Shah_Nasser_al_Din
-Shah Nasser Al Din
+纳赛尔·阿尔-丁沙阿
 ^
-^He persecuted minor religious sects and this increased when an attempt  was made to assassinate him in 1852. He was
-the first Persian monarch to visit Europe and was reportedly amazed with the technology  he saw there. Nasser-al-Din
-introduced a number of western innovations to Iran, including a modern postal system, train transport,  a banking
-system and newspaper publishing.
+^他曾迫害过一些小宗教派别,这种迫害在１８５２年有人试图刺杀他之后愈演愈烈。
+他是首位访问欧洲的波斯君主,据称对所见的西方科技惊叹不已。
+纳赛尔·阿尔-丁将许多西方新事物引入伊朗,包括现代邮政系统、铁路交通、银行体系和报刊出版。
 ^
-^Nasser-al-Din was assassinated in 1896 when he was visiting and praying in the shrine of Shah-Abdol-Azim. Shortly
-before his death  he is reported to have said "I will rule you differently if I survive!"
+^纳赛尔·阿尔-丁于１８９６年在前往沙阿·阿卜杜勒·阿齐姆圣陵祈祷时遇刺身亡。
+临死前据传他曾说:我若幸免于难,定当以不同的方式统治你们!
+
 
 
 #GCON_King_Menelek_II
-King Menelek II
+孟尼利克二世
 ^
-^Emperor Menelik II baptized as Sahle Maryam was Negus of Shewa (１８６６-１８８９), then n盲g盲st of Ethiopia from １８８９ to his death.
+^孟尼利克二世皇帝,洗礼名为萨勒·马里亚姆,曾于１８６６至１８８９年间担任绍阿王国的尼格斯,又于１８８９年至其去世时为止担任埃塞俄比亚的万格斯。
 ^
-^Menelik II was fascinated by modernity, and like Tewodros II before him, had a keen ambition to introduce Western technological and administrative advances into Ethiopia. Following the rush by the major powers to establish diplomatic relations following the Ethiopian victory at Adowa, more and more westerners began to travel to Ethiopia looking for trade, farming, hunting and mineral exploration concessions. Menelik II founded the first modern bank in Ethiopia, the Bank of Abyssinia, introduced the first modern postal system, signed the agreement and initiated work that established the Addis Ababa-Djibouti railway with the French, introduced electricity to Addis Ababa, as well as the telephone, telegraph, the motor car and modern plumbing. He attempted unsuccessfully to introduce coinage to replace the Maria Theresa thaler.
+^孟尼利克二世对现代事物十分着迷,与之前的特沃德罗斯二世一样,他怀有将西方技术与行政进步引入埃塞俄比亚的强烈志向。
+阿杜瓦大捷之后各大国争相与埃塞俄比亚建交,越来越多的西方人前往埃塞俄比亚,寻求贸易、农场、狩猎和矿产勘探的特许权。
+孟尼利克二世在埃塞俄比亚创立了首家现代银行——阿比西尼亚银行,引入了首个现代邮政系统,签署了与法国合作修建亚的斯亚贝巴-吉布提铁路的协议并启动相关工程,将电力、电话、电报、汽车和现代管道设施引入亚的斯亚贝巴。
+他还曾尝试用硬币取代玛丽亚·特蕾莎银元,但未能成功。
 ^
-^During the １８９０s, Menelik heard about the modern method of executing criminals using electric chairs, and he ordered ３ for his kingdom. When the chairs arrived, Menelik learnt they would not work, as Ethiopia did not yet have an electrical power industry. Rather than waste his investment, Menelik used one of the chairs as his throne, sending another to Lique Mequas Abate. During a particularly devastating famine caused by Rinderpest early in his reign, Menelik II personally went out with a hand-held hoe to furrow the fields to show that there was no shame in plowing fields by hand without oxen, something Ethiopian highlanders had been too proud to consider previously. He also forgave taxes during this particularly severe famine.
-^
-^Later in his reign, he established the first Cabinet of Ministers to help in the administration of the Empire, appointing trusted and widely respected nobles and retainers to the first Ministries.
-
-
+^在１８９０年代,孟尼利克听说了使用电椅处决犯人的现代方式,他为自己的王国订购了３把电椅。
+电椅运到时,孟尼利克才发现它们无法运作,因为埃塞俄比亚尚无电力工业。他不愿浪费这笔投资,于是将其中一把电椅作为自己的王座,另一把送给了利克·梅夸斯·阿巴特。在其执政早期,牛瘟引发了一场特别严重的饥荒,孟尼利克二世亲自手持锄头下地犁田,以示手工无牛耕田并不丢脸——这曾是埃塞俄比亚高原居民因骄傲而不愿考虑之事。他还减免了那次严重饥荒期间的赋税。^^在其执政后期,他设立了首个大臣内阁以协助帝国政务管理,挑选受信赖且广受敬重的贵族与近臣出任首批大臣职务。
 #GCON_King_Chulalongkorn
-King Chulalongkorn
+朱拉隆功国王
 ^
-^Phra Bat Somdet Phra Poramintharamaha Chulalongkorn Phra Chunla Chom Klao Chao Yu Hua, or Rama Vwas the fifth monarch of Siam under the House of Chakri. He was known to the Siamese of his time as Phra Buddhachao Luang (The Royal Buddha). He is considered one of the greatest kings of Siam. His reign was characterized by the modernization of Siam, immense government and social reforms, and territorial cessations to the British Empire and French Indochina. As Siam was threatened by Western expansionism, Chulalongkorn, through his policies and acts, managed to save Siam from being colonized. All his reforms were dedicated to Siam鈥檚 insurance of survival in the midst of Western colonialism, so that Chulalongkorn earned the epithet Phra Piya Maharaj (The Great Beloved King).
-
-
+^帕拉巴特·颂德·帕拉·博明塔拉玛哈·朱拉隆功·帕拉春拉·春克拉奥·昭育华,即拉玛五世,是却克里王朝下的暹罗第五位君主。
+在当时的暹罗人眼中,他被尊称为帕拉布达昭銮（皇家佛陀）。
+他被视为暹罗最伟大的国王之一。其统治时代以暹罗的现代化、宏大的政府与社会改革,以及向大英帝国和法属印度支那割让领土为特征。面对西方扩张主义的威胁,朱拉隆功通过其政策与作为,成功使暹罗免于沦为殖民地。他的一切改革都致力于让暹罗在西方殖民主义的夹缝中求得生存,因而朱拉隆功获得了帕拉比雅·马哈拉杰（伟大慈父王）的美名。
 #GCON_President_Emilio_Aguinaldo
-President Emilio Aguinaldo
+埃米利奥·阿吉纳尔多总统
 ^
-^Emilio Aguinaldo y Famy (March 22, 1869 - February 6, 1964) was a Filipino general, politician, and independence leader. He played an instrumental role in Philippine independence during the Philippine Revolution against Spain and the Philippine-American War that resisted American occupation. He eventually pledged his allegiance to the US government.
+^埃米利奥·阿吉纳尔多·伊·法米（１８６９年３月２２日－１９６４年２月６日）是菲律宾将军、政治家和独立运动领袖。
+在反抗西班牙的菲律宾革命和反抗美国占领的菲美战争中,他在争取菲律宾独立的过程中发挥了关键作用。
+他最终向美国政府宣誓效忠。
 ^
-^In the Philippines, Aguinaldo is considered to be the country's first and the youngest Philippine President.
-
-
+^在菲律宾,阿吉纳尔多被视为该国首任也是最年轻的菲律宾总统。
 #GCON_Dalai_Lama_Thubten_Gyatso
-Dalai Lama Thubten Gyatso
+达赖喇嘛土登·嘉措
 ^
-^Thubten Gyatso (February 12 1876 - December 17 1933), was the 13th Dalai Lama of Tibet, and in 1878, he was recognized as the reincarnation of the Dalai Lama. He was escorted to Lhasa and given his pre-novice vows by the Panchen Lama, Tenpai Wangchuk, and named "Ngawang Lobsang Thupten Gyatso Jigdral Chokley Namgyal". In 1879, he was enthroned at the Potala Palace, but did not assume political power until 1895, after he had reached his majority.
+^土登·嘉措（１８７６年２月１２日－１９３３年１２月１７日）是第十三世达赖喇嘛;１８７８年,他被认定为达赖喇嘛的转世灵童。
+他被护送至拉萨,由班禅喇嘛丹贝旺秋授以出家戒,并赐名为阿旺罗桑土登嘉措吉札尔却莱南杰。
+１８７９年,他在布达拉宫坐床,但直至１８９５年成年后才正式执掌政权。
 ^
-^Thubten Gyatso was an intelligent reformer who proved himself a skillful politician when Tibet became a pawn in the great game between Imperial Russia, China, and the British Empire. He was responsible for countering the British expedition to Tibet, restoring discipline in monastic life, and increasing the number of lay officials to avoid excessive power being placed in the hands of the monks.
-
-
+^土登·嘉措是一位有才智的改革者,在西藏沦为沙俄、中国与大英帝国大博弈棋子时,展现出了娴熟的政治手腕。他负责挫败英国对西藏的远征,整顿僧侣生活的纪律,并增加世俗官员的数量,以避免僧侣掌握过多权力。
 #GCON_General_Jose_Marti
-General Jose Marti
+何塞·马蒂将军
 ^
-^Jos茅 Juli谩n Mart铆 P茅rez was a Cuban national hero and an important figure in Latin American literature. In his short life he was a poet, an essayist, a journalist, a revolutionary philosopher, a translator, a professor, a publisher, and a political theorist. Through his writings and political activity, he became a symbol for Cuba's bid for independence against Spain in the １９th century, and is referred to as the "Apostle of Cuban Independence". He also fought against the threat of United States expansionism into Cuba. From adolescence, he dedicated his life to the promotion of liberty, political independence for Cuba and intellectual independence for all Spanish Americans.
+^何塞·胡利安·马蒂·佩雷斯是古巴民族英雄,也是拉丁美洲文学中的重要人物。
+在他短暂的一生中,他身兼诗人、散文家、记者、革命哲学家、译者、教授、出版人和政治理论家。
+通过其著作与政治活动,他成为古巴在１９世纪争取独立对抗西班牙的象征,被誉为古巴独立的使徒。
+他还反对美国扩张主义对古巴的威胁。
+自少年起,他便将毕生精力投入到促进自由、古巴政治独立以及所有西班牙美洲人的精神独立之中。
 ^
-^Born in Havana, Mart铆 began his political activism at a young age. He would travel extensively in Spain, Latin America, and the United States raising awareness and support for the cause of Cuban independence. His unification of the Cuban 茅migr茅 community, particularly in Florida, was crucial to the success of the Cuban War of Independence against Spain. He was a key figure in the planning and execution of this war, as well as the designer of the Cuban Revolutionary Party and its ideology. He died in military action on May １９, １８９５.
-^
-^Mart铆 is considered one of the great turn-of-the-century Latin American intellectuals. His written works consist of a series of poems, essays, letters, lectures, a novel, and even a children's magazine. He wrote for numerous Latin American and American newspapers; he also founded a number of newspapers himself. His newspaper Patria was a key instrument in his campaign for Cuban independence. After his death, one of his poems from the book, "Versos Sencillos" (Simple Verses) was adapted to the song, "Guantanamera," which has become the definitive patriotic song of Cuba.
-
-
+^马蒂生于哈瓦那,自年少时便开始了他的政治活动生涯。他曾在西班牙、拉丁美洲和美国广泛游历,为古巴独立事业奔走呼号、争取支持。他对古巴侨民社区,特别是佛罗里达地区侨民社区的团结,是古巴独立战争取得胜利的关键所在。他既是这场战争规划与执行的关键人物,也是古巴革命党及其意识形态的设计者。他于１８９５年５月１９日在军事行动中阵亡。^^马蒂被视为世纪之交拉丁美洲最伟大的知识分子之一。其著作包含系列诗篇、散文、书信、讲稿、一部小说,甚至一本儿童杂志。他为拉美及美国的众多报纸撰稿,自己也创办了多份报纸。他的报纸《Patria》是其争取古巴独立运动的关键工具。他去世后,其诗集《简朴的诗句》中的一首诗被改编成歌曲 Guantanamera,这首歌已成为古巴最具代表性的爱国歌曲。
 #GCON_President_Juan_Idiarte_Borda
-President Juan Idiarte Borda
-^Idiarte's presidency was beset by a number of severe difficulties which found their origins in a host of commercial, ideological and personality issues, in the background of Uruguay's intermittent Civil War. In addition, the nature of the ruling Colorado Party of the period was seen as particularly fractious. Idiarte's term of office, however, was also characterized by a program of public works. This included the development of the Port of Montevideo and the establishment of a national Bank. On August ２５, １８９７ Idiarte was assassinated by a man whose name, Arredondo, had been printed several months previously in El D铆a, edited by Jos茅 Batlle y Ord贸帽ez, ostensibly but erroneously identifying him as a would-be assassin during a previous incident earlier that year. While Idiarte's family warned him of an assassination plot on the part of his party enemies, and although the assassin was a known strong supporter of Batlle, the latter successfully maintained a plausible deniability in connection with the crime, the only instance to date of a presidential assassination in the history of Uruguay. Subsequently, the reputation of Idiarte was greatly overshadowed by that of Jos茅 Batlle y Ord贸帽ez, who later became a longserving President. Idiarte was succeeded as President by Juan Lindolfo Cuestas.
+胡安·伊迪亚尔特·博尔达总统
+^伊迪亚尔特任期内困难重重,根源在于乌拉圭内战频仍的背景下一系列商业、意识形态和派系纷争。
+此外,当时的执政党红党的派系斗争也尤为激烈。
+不过,伊迪亚尔特任期内也以一系列公共工程著称,包括开发蒙得维的亚港和设立国家银行。
+１８９７年８月２５日,伊迪亚尔特被一名男子暗杀。
+此人名叫阿雷东多,其名字已于数月前被何塞·巴特列·奥多涅兹主编的《El Día》刊登,诬指其为当年早些时候一起未遂暗杀事件的刺客。
+尽管伊迪亚尔特的家人曾警告他党内政敌的暗杀阴谋,且凶手确为巴特列的坚定支持者,但后者成功维持了与本案的合理撇清——这是乌拉圭历史上首例总统遇刺事件。
+此后,伊迪亚尔特的名声大大被何塞·巴特列·奥多涅兹盖过,后者后来成为长期执政的总统。
+伊迪亚尔特之后由胡安·林多尔福·奎斯塔斯继任总统之位。
 
 
 
-
-; _______________________________________________ PRTO (UNITS) SECTION __________________________________
-
-
-
-;   ____________________________________________ NON-MILITARY GENERIC UNITS_____________________________________________
-
-
+; _______________________________________________ PRTO (UNITS) SECTION __________________________________;   ____________________________________________ NON-MILITARY GENERIC UNITS_____________________________________________
 #PRTO_Raw_Materials
-^Raw materials are the reason for the existence of colonialism, and are produced by the $LINK<Colonial Government Building=BLDG_Colonial_Govt> and many wonders. These units must be gathered by the Colonial Powers in their colonies and then shipped back to their home country. 
+^原材料是殖民主义存在的根本原因,由$LINK<殖民地政府大楼=BLDG_Colonial_Govt>及众多奇观产出。这些单位必须由列强在其殖民地采集,然后运回本土。 
 ^ 
-^This can be accomplished through two methods: The first is to 'secure' the 'raw materials' with colonial troops or any ground forces you have available in the area where the 'raw materials' are. This is accomplished by clicking the 'secure button' while one of your ground forces is occupying the same tile that the raw materials unit is on. (Once secured, the text for a ground unit carrying raw materials will appear in red when right-clicked.) Load units carrying raw materials onto transports and ship them to your $LINK<Victory Point Locations=GCON_Victory_Point_Locations>. Primarily, Victory Point locations are at one's capital. They are also in other major cities, strategic crossroads, as well as captured Capitals and cities with Victory Point locations. (More...) 
-
+^这可通过两种方式完成:第一种是用殖民地部队或当地可用的地面部队护卫原材料单位——只需在地面部队占用了与原材料相同地块时,点击「护卫」按钮即可。（护卫成功后,右击携带原材料的地面单位时,相关文本会以红色显示。）
+将携带原材料的单位装上运输船,并运往你的$LINK<胜利点所在地=GCON_Victory_Point_Locations>。胜利点所在地主要设于首都,在其他主要城市、战略要道,以及被占领的首都和设有胜利点的城市中也有分布。（More...） 
 #DESC_PRTO_Raw_Materials 
 ^(Con't) Once a unit carrying raw materials arrives at one of your $LINK<Victory Point Locations=GCON_Victory_Point_Locations>, a pop-up window will appear and notify you that you've "cashed in more raw materials". You receive two (2) victory points and 25 Gold for each cashed in 'raw materials'! 
 ^ 
@@ -6603,27 +6603,27 @@ President Juan Idiarte Borda
 
 
 #PRTO_Worker
-^Colonial Conscript Workers are worker units which build improvements. They can improve the terrain around cities or build railways to improve your infrastructure during the war. These units are useful, but are not nearly as good at combat improvements as the $LINK<Civil Engineer=PRTO_Civil_Engineer>. 
-^Colonial Conscript Workers, because they are conscripts, are less efficient and only have a 50% worker rate. You can learn about the kinds of work that the Civilian Conscript Worker can do, $LINK<here=GCON_Worker_Jobs> and also $LINK<here=GCON_Worker_Jobs_Advanced>.
+^殖民地征召工人是建造改良设施的工人单位。他们可以改良城市周边的地形,或在战时铺设铁路以改善基础设施。
+这些单位颇为实用,但其作战改良能力远不及$LINK<土木工程师=PRTO_Civil_Engineer>。
+^殖民地征召工人因系征召而来,效率较低,工人工作效率仅有普通工人的一半。
+想要了解殖民地征召工人的工作种类,请查看$LINK<此处=GCON_Worker_Jobs>以及$LINK<此处=GCON_Worker_Jobs_Advanced>。
 ^
-^You can produce these workers overseas with the discovery of $LINK<Colonial Administration I=TECH_Colonial_Admin_I>.
-
-
+^在海外研发出$LINK<殖民地行政Ｉ=TECH_Colonial_Admin_I>后,你就可以生产这类工人。
 #PRTO_POW
-^These are captured enemy units that become cheap labor once under your captivity. They have a worker rate that's only 68% of normal $LINK<Civil Engineers=PRTO_Civil_Engineer>. 
+^这些是被俘的敌方单位,在被俘后成为廉价劳动力。他们作为工人的效率仅为普通$LINK<土木工程师=PRTO_Civil_Engineer>的６８%。 
 
 
 #PRTO_Civil_Engineer
-^Civil Engineers are efficient worker units who can perform many kinds of improvements to your infrastructure. You can learn about the kinds of work that the Civilian Engineers can do, $LINK<here=GCON_Worker_Jobs> and also $LINK<here=GCON_Worker_Jobs_Advanced>. You cannot build them; they are produced by your $LINK<capital=BLDG_Palace> every 13 turns.
+^土木工程师是高效的工人单位,可以对基础设施进行多种改良。想要了解他们能执行的工作种类,请查看$LINK<此处=GCON_Worker_Jobs>以及$LINK<此处=GCON_Worker_Jobs_Advanced>。你无法自行建造他们;他们由你的$LINK<首都=BLDG_Palace>每１３回合自动产出。
 
 #PRTO_Overseas_Engineer
-^Overseas Engineers are efficient worker units who can perform many kinds of improvements to your infrastructure. You can learn about the kinds of work that the Overseas Engineers can do, $LINK<here=GCON_Worker_Jobs> and also $LINK<here=GCON_Worker_Jobs_Advanced>.
+^海外工程师是高效率的工人单位，可对你的基础设施进行多种改良。可 $LINK<在此处=GCON_Worker_Jobs> 了解海外工程师能完成的工作种类，也可 $LINK<在此处=GCON_Worker_Jobs_Advanced> 查看进阶内容。
 ^
-^Unlike the $LINK<Civil Engineers=PRTO_Civil_Engineer>, these can be produced ONLY by neutral powers with access to the Industry resource.
+^与 $LINK<民用工程师=PRTO_Civil_Engineer> 不同，海外工程师只能由拥有工业资源的中立势力生产。
 
 
 #PRTO_ZPLAN
-^Z-Settlers are a contingency plan in case cities are destroyed and you want them back. To use it, you need to use a save editor, as there is no in-game way to create one. And unless you are using my heavily modded version, this shouldn't be visible either.
+^Z-移民是一项应急方案，以防城市被毁后需要将其恢复。使用时需要借助存档编辑器，因为游戏中无法创建。除非你使用了我深度修改的版本，否则此项在正常游戏中也不应可见。
 
 
 ;   ____________________________________________LEADER / ARMY UNITS_____________________________________________
@@ -6631,23 +6631,23 @@ President Juan Idiarte Borda
 
 
 #PRTO_Great_Leader
-^Leaders can arise when an $LINK<elite unit=GCON_Experience> wins a battle. The leader may be used either to create an $LINK<army corps=GCON_Army_Corps> or to
- $LINK<hurry=GCON_Hurry_Production> production in a city. When the leader does either of these things it is consumed.
+^当一名 $LINK<精锐单位=GCON_Experience> 赢得战斗后，可能会产生领袖。领袖可用于组建 $LINK<军级单位=GCON_Army_Corps>，也可
+ $LINK<加速=GCON_Hurry_Production> 城市的生产。无论执行哪项动作，领袖都会被消耗。
 ^
-^Throughout history, special individuals have come to prominence on the world stage. Each embodied in some way the
-ideals and dreams of their people, causing legions to follow their lead. These great leaders of mankind were capable of
-feats that created benefits well beyond what they could achieve by themselves. On the battlefield, they inspired their
-troops to conquer their fear and accomplish goals thought impossible. Within civilian society, these figures corralled
-diverse goals and opinions into a powerful, unified focus. Once organized, these social entities became capable of
-pushing their society steadily into the bright future they all hoped to visit.
+^纵观历史，总有一些杰出人物登上世界舞台。他们各自以某种方式承载了其
+人民的理想与梦想，吸引万千追随者。这些人类历史上的伟大领袖能够取得
+远超个人能力的功业。在战场上，他们激励其
+部队克服恐惧，完成看似不可能的任务；在民间社会，这些人物将
+不同的目标和意见凝聚成强大统一的意志。这些社会实体一旦组织起来，便能
+稳步将其社会推向他们共同向往的光明未来。
 
 
 #PRTO_Corps
-^An army corps can load one (1) military unit, and acts as a "superunit" with the following abilities: They can "see" up to two squares away, exert a $LINK<zone of control=GCON_ZOC>, can $LINK<attack multiple times during a turn=GCON_Blitz_Attack>, and $LINK<pillage land tiles=GCON_Pillage>. You may find more information on Corps $LINK<HERE=GCON_Army_Corps>.
+^军级单位可装载一支（１）军事单位，并作为具备以下能力的超级单位：其视野可达两格外，可施加 $LINK<控制区=GCON_ZOC>，能够 $LINK<在同一回合内多次攻击=GCON_Blitz_Attack>，并能 $LINK<掠夺地块=GCON_Pillage>。有关军级单位的更多信息，请见 $LINK<此处=GCON_Army_Corps>。
 ^
-^Starting with the Napoleonic Wars, Divisions were often combined together into a higher formation known as an
-$LINK<Army Corps=GCON_Army_Corps>. The Army Corps permitted the Army Commander to exercise command and control over
-much larger armies.
+^自拿破仑战争起，各师常被合并为更高一级的编制，即
+$LINK<军级单位=GCON_Army_Corps>。军级编制使集团军司令能够对
+更大规模的军队实施指挥与控制。
 ^
 
 
@@ -6660,14 +6660,14 @@ much larger armies.
 
 #PRTO_Mahdi_Mounted_Warrior
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 普通：} ５ (More...)
 
 #DESC_PRTO_Mahdi_Mounted_Warrior
 ^
 
 #PRTO_Mahdi_Rifleman
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+{总生命值 @ 普通：} ６ (More...)
 
 #DESC_PRTO_Mahdi_Rifleman
 ^
@@ -6675,7 +6675,7 @@ much larger armies.
 
 #PRTO_Mahdi_Warrior
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 普通：} ５ (More...)
 
 #DESC_PRTO_Mahdi_Warrior
 ^
@@ -6685,14 +6685,14 @@ much larger armies.
 
 #PRTO_Temne_Mounted_Warrior
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值 @ 普通：} ３ (More...)
 
 #DESC_PRTO_Temne_Mounted_Warrior
 ^
 
 #PRTO_Temne_Rifleman
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 普通：} ５ (More...)
 
 #DESC_PRTO_Temne_Rifleman
 ^
@@ -6700,7 +6700,7 @@ much larger armies.
 
 #PRTO_Temne_Warrior
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值 @ 普通：} ４ (More...)
 
 #DESC_PRTO_Temne_Warrior
 ^
@@ -6710,14 +6710,14 @@ much larger armies.
 
 #PRTO_Mende_Mounted_Warrior
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值 @ 普通：} ３ (More...)
 
 #DESC_PRTO_Mende_Mounted_Warrior
 ^
 
 #PRTO_Mende_Rifleman
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 普通：} ５ (More...)
 
 #DESC_PRTO_Mende_Rifleman
 ^
@@ -6725,7 +6725,7 @@ much larger armies.
 
 #PRTO_Mende_Warrior
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值 @ 常规:} ４ (More...)
 
 #DESC_PRTO_Mende_Warrior
 ^
@@ -6734,58 +6734,58 @@ much larger armies.
 
 
 #PRTO_Hehe_Mounted_Warrior
-^These units are meant to represent the Hehe rebellion, one of the most famous anti-colonials rebellions in East Africa.
+^这些部队旨在代表赫赫起义,东非最著名的反殖民起义之一。
 ^
-^From a gameplay perspective, keep in mind that these units can generate more of themselves after being victorious. (and are effectively immobile)
+^从游戏玩法来看,请注意这些部队在胜利后可以自我复制。（且实际无法移动）
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值 @ 常规:} ３ (More...)
 
 
 #DESC_PRTO_Hehe_Mounted_Warrior
-^The rebellion happened in １８９１ during the reign of chief Mkwawa. Mkwawa had accumulated power through war and intimidation of his enemies. The Hehe territory expanded greatly northwards in early １８８０鈥檚 through the Mkwawas brutal leadership. Tribes living along the caravan routes near central Tanganyika (now Tanzania) were attacked and displaced to pave way for the most powerful group, the Hehe. His next step involved killing supporters of Germany on the Wakaguru and the Wagogo tribes, including Germans. It's from this point that the conflict itself begun.
-^For most of the rebellion, the German caravans were constantly attacked, as well as the German's allies on the region.
-^Peace was not achieved until １８９８, when a trapped Mkwawa shot himself. His head was send to Germany as a trophy. The Hehe didn't rise again, albeit the tribe remained strong.
-^Today Mkwawa remains a renown national hero in the history of the country of Tanzania.
+^起义发生于１８９１年,正值酋长姆克瓦瓦在位期间。姆克瓦瓦通过战争和恐吓敌人积累了权力。在姆克瓦瓦残暴的领导下,赫赫人的领土在１８８０年代初期大幅向北扩张。沿中坦噶尼喀（今坦桑尼亚）商队路线生活的部落遭到袭击和驱逐,以便为最强大的赫赫人让路。他的下一步行动涉及杀害瓦卡古鲁和瓦戈戈部落中的德国支持者,包括德国人本人。冲突即从此开始。
+^在起义的大部分时间里,德国商队不断遭到袭击,该地区的德国盟友也同样未能幸免。
+^和平直到１８９８年才得以实现,当时陷入绝境的姆克瓦瓦开枪自杀。其头颅被送往德国作为战利品。赫赫人再未崛起,但该部落仍保持强大。
+^时至今日,姆克瓦瓦仍是坦桑尼亚历史上著名的民族英雄。
 ^
-^Source: http://streamafrica.com/culture/hehe-rebellion/
+^来源:http://streamafrica.com/culture/hehe-rebellion/
 
 #PRTO_Hehe_Rifleman
-^These units are meant to represent the Hehe rebellion, one of the most famous anti-colonials rebellions in East Africa.
+^这些部队旨在代表赫赫起义,东非最著名的反殖民起义之一。
 ^
-^From a gameplay perspective, keep in mind that these units can generate more of themselves after being victorious. (and are effectively immobile)
+^从游戏玩法来看,请注意这些部队在胜利后可以自我复制。（且实际无法移动）
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 常规:} ５ (More...)
 
 #DESC_PRTO_Hehe_Rifleman
-^The rebellion happened in １８９１ during the reign of chief Mkwawa. Mkwawa had accumulated power through war and intimidation of his enemies. The Hehe territory expanded greatly northwards in early １８８０鈥檚 through the Mkwawas brutal leadership. Tribes living along the caravan routes near central Tanganyika (now Tanzania) were attacked and displaced to pave way for the most powerful group, the Hehe. His next step involved killing supporters of Germany on the Wakaguru and the Wagogo tribes, including Germans. It's from this point that the conflict itself begun.
+^起义发生于１８９１年,正值酋长姆克瓦瓦在位期间。姆克瓦瓦通过战争和恐吓敌人积累了权力。在姆克瓦瓦残暴的领导下,赫赫人的领土在１８８０年代初期大幅向北扩张。沿中坦噶尼喀（今坦桑尼亚）商队路线生活的部落遭到袭击和驱逐,以便为最强大的赫赫人让路。他的下一步行动涉及杀害瓦卡古鲁和瓦戈戈部落中的德国支持者,包括德国人本人。冲突即从此开始。
 ^
-^Peace was not achieved until １８９８, when a trapped Mkwawa shot himself. His head was send to Germany as a trophy. The Hehe didn't rise again, albeit the tribe remained strong.
-^Today Mkwawa remains a renown national hero in the history of the country of Tanzania.
+^和平直到１８９８年才得以实现,当时陷入绝境的姆克瓦瓦开枪自杀。其头颅被送往德国作为战利品。赫赫人再未崛起,但该部落仍保持强大。
+^时至今日,姆克瓦瓦仍是坦桑尼亚历史上著名的民族英雄。
 ^
-^Source: http://streamafrica.com/culture/hehe-rebellion/
+^来源:http://streamafrica.com/culture/hehe-rebellion/
 
 
 #PRTO_Hehe_Warrior
-^These units are meant to represent the Hehe rebellion, one of the most famous anti-colonials rebellions in East Africa.
+^这些部队旨在代表赫赫起义,东非最著名的反殖民起义之一。
 ^
-^From a gameplay perspective, keep in mind that these units can generate more of themselves after being victorious. (and are effectively immobile)
+^从游戏玩法来看,请注意这些部队在胜利后可以自我复制。（且实际无法移动）
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值 @ 常规:} ４ (More...)
 
 #DESC_PRTO_Hehe_Warrior
-^The rebellion happened in １８９１ during the reign of chief Mkwawa. Mkwawa had accumulated power through war and intimidation of his enemies. The Hehe territory expanded greatly northwards in early １８８０鈥檚 through the Mkwawas brutal leadership. Tribes living along the caravan routes near central Tanganyika (now Tanzania) were attacked and displaced to pave way for the most powerful group, the Hehe. His next step involved killing supporters of Germany on the Wakaguru and the Wagogo tribes, including Germans. It's from this point that the conflict itself begun.
+^起义发生于１８９１年,正值酋长姆克瓦瓦在位期间。姆克瓦瓦通过战争和恐吓敌人积累了权力。在姆克瓦瓦残暴的领导下,赫赫人的领土在１８８０年代初期大幅向北扩张。沿中坦噶尼喀（今坦桑尼亚）商队路线生活的部落遭到袭击和驱逐,以便为最强大的赫赫人让路。他的下一步行动涉及杀害瓦卡古鲁和瓦戈戈部落中的德国支持者,包括德国人本人。冲突即从此开始。
 ^
-^Peace was not achieved until １８９８, when a trapped Mkwawa shot himself. His head was send to Germany as a trophy. The Hehe didn't rise again, albeit the tribe remained strong.
-^Today Mkwawa remains a renown national hero in the history of the country of Tanzania.
+^和平直到１８９８年才得以实现,当时陷入绝境的姆克瓦瓦开枪自杀。其头颅被送往德国作为战利品。赫赫人再未崛起,但该部落仍保持强大。
+^时至今日,姆克瓦瓦仍是坦桑尼亚历史上著名的民族英雄。
 ^
-^Source: http://streamafrica.com/culture/hehe-rebellion/
+^来源:http://streamafrica.com/culture/hehe-rebellion/
 
 ;   ____________________________________________ HOVA FACTION_____________________________________________
 
 
 #PRTO_Hova_Rifleman
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 常规:} ５ (More...)
 
 #DESC_PRTO_Hova_Rifleman
 ^
@@ -6793,7 +6793,7 @@ much larger armies.
 
 #PRTO_Hova_Warrior
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值 @ 常规:} ４ (More...)
 
 #DESC_PRTO_Hova_Warrior
 ^
@@ -6804,14 +6804,14 @@ much larger armies.
 
 #PRTO_Aro_Mounted_Warrior
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值 @ 常规:} ３ (More...)
 
 #DESC_PRTO_Aro_Mounted_Warrior
 ^
 
 #PRTO_Aro_Rifleman
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 常规:} ５ (More...)
 
 #DESC_PRTO_Aro_Rifleman
 ^
@@ -6819,7 +6819,7 @@ much larger armies.
 
 #PRTO_Aro_Warrior
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值 @ 常规:} ４ (More...)
 
 #DESC_PRTO_Aro_Warrior
 ^
@@ -6829,7 +6829,7 @@ much larger armies.
 
 #PRTO_Mioma_Mounted_Warrior
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值 @ 常规:} ３ (More...)
 
 #DESC_PRTO_Mioma_Mounted_Warrior
 ^
