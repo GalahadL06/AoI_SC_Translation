@@ -17611,346 +17611,346 @@ T 代表鱼雷)折叠翼飞机的规格要求。DT 采用焊接钢制机身,前段和中段包覆铝蒙皮,后段包
 ^{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_Naval_Infantry
-^Marines (from the English adjective marine, meaning of the sea, from Latin marinus ("maritime"), via French marin(e), of the sea) are military forces optimised for operations at sea. Historically the marine forces are a infantry forces part of a navy. However, in some countries the marine force is under independent command. Tasks undertaken by marines have included providing security in a warship whilst at sea, reflecting the pressed nature of the ships' company and the risk of mutiny. Other tasks would include boarding of vessels during combat or capture of prize ships and providing manpower for raiding ashore in support of the naval objectives. Marine elements would also contribute to the campaign ashore, in support of the military objective. The exact term marine does not exist in many other languages. Typically, foreign equivalents are called naval infantry (e.g., as in Spain, Germany, and Russia) or coastal infantry. In French-speaking countries, two terms exist which could be translated as marine: troupes de marine and fusiliers-marins; similar pseudo-translations exist elsewhere, e.g., Fuzileiros Navais in Portuguese. The word marine means Navy in many European languages such as Spanish, French, Italian, German, Dutch, Swedish and Norwegian.
+^海军陆战队（英文 marine 一词源于拉丁语 marinus,意为「海的」,经由法语 marin(e) 传入,意为「属于海洋的」）是为海上行动而优化的军事力量。历史上,海军陆战队是隶属于海军的步兵部队。然而在某些国家,海军陆战队由独立指挥部指挥。陆战队承担的任务包括在军舰停泊于海上时提供安保——这反映出舰上人员的拥挤状况以及哗变风险。其他任务还包括在战斗时强行登船、俘获战利品船只,以及为支援海军目标而实施沿海突袭。陆战队员也会参与陆上战役,以支援陆战目标。「marine」一词在许多其他语言中并无准确对应译名。通常,对应的外文部队被称为海军步兵（如西班牙、德国和俄罗斯）或海岸步兵。在法语国家,存在两个可译为 marine 的术语：海军殖民地部队（troupes de marine）和海军步兵（fusiliers-marins）；其他语言中也存在类似的伪译,例如葡萄牙语中的海军步兵（Fuzileiros Navais）。在西班牙语、法语、意大利语、德语、荷兰语、瑞典语和挪威语等许多欧洲语言中,「marine」一词即意为「海军」。
 
 
 
 #PRTO_Overseas_Rifle
-^This is the first of the lower-ended and generic overseas builds for the $LINK<non-colonial powers=GCON_Neutral_Powers>. They upgrade to the $LINK<Expeditionary Rifle unit=PRTO_Expeditionary_Rifle>.
+^这是面向 $LINK<非殖民=GCON_Neutral_Powers> 文明的基础型海外部队中的首款。其可升级为 $LINK<远征步枪部队=PRTO_Expeditionary_Rifle>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:} ４
 
 
-;   ____________________________________________ ABYSSINIAN GROUND UNITS _____________________________________________
+;   ____________________________________________ 阿比西尼亚陆军 _____________________________________________
 
 
 
 #PRTO_Abyssinian_Rifleman
-^This is the Abyssinian's first generation Infantry unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Abyssinian Infantry=PRTO_Abyssinian_Infantry>.
+^这是阿比西尼亚的第一代步兵单位,可 $LINK<升级=GCON_Upgrade> 为 $LINK<阿比西尼亚步兵=PRTO_Abyssinian_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Abyssinia> to learn more about ground units for Abyssinia. 
+^点击 $LINK<此处=GCON_Ground_Abyssinia> 了解阿比西尼亚陆军详情。 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:} ４
 
 
 
 #PRTO_Abyssinian_Infantry
-^This is the second generation infantry unit for Abyssinia, and they do not upgrade.
+^这是阿比西尼亚的第二代步兵单位,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Abyssinia> to learn more about ground units for Abyssinia. 
+^点击 $LINK<此处=GCON_Ground_Abyssinia> 了解阿比西尼亚陆军详情。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:} ５
 
 
 
-;   ____________________________________________ ARGENTINIAN GROUND UNITS _____________________________________________
+;   ____________________________________________ 阿根廷陆军 _____________________________________________
 
 
 
 #PRTO_Argentinian_Rifleman
-^This is the first generation infantry unit for Argentina, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Argentinian Infantry Unit=PRTO_Argentinian_Infantry>.
+^这是阿根廷的第一代步兵单位,可 $LINK<升级=GCON_Upgrade> 为 $LINK<阿根廷步兵=PRTO_Argentinian_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Argentina> to learn more about ground units for Argentina. 
+^点击 $LINK<此处=GCON_Ground_Argentina> 了解阿根廷陆军详情。 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:} ４
 
 
 
 #PRTO_Argentinian_Infantry
-^This is the second generation infantry unit for Argentina, and it does not upgrade.
+^这是阿根廷的第二代步兵单位,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Argentina> to learn more about ground units for Argentina. 
+^点击 $LINK<此处=GCON_Ground_Argentina> 了解阿根廷陆军详情。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:} ５
 
 
 
-;   __________________________________  GROUND UNITS _____________________________________________
+;   __________________________________  奥地利陆军 _____________________________________________
 
 
 
 #PRTO_Austrian_Infantry
-^{Austrian Infantry:} This is the first generation infantry unit. It can only be built in areas with access to the [Industry] resource and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Austrian Infantry WW1 Unit=PRTO_Austrian_Infantry_WW1>.
+^{奥地利步兵:} 这是第一代步兵单位。仅能在拥有 [Industry] 资源的地区建造,可 $LINK<升级=GCON_Upgrade> 为 $LINK<一战奥匈步兵=PRTO_Austrian_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:} ５
 ^
-^{Austrian Overseas Infantry:} It can only be built in in areas with access to the [Colonialism] resource. It cannot be upgraded. 
+^{奥地利海外步兵:} 仅能在拥有 [Colonialism] 资源的地区建造,无法升级。 
 ^ 
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^{Total Hit Points @ Regular:} 4 
+^{常规总生命值:} ４ 
 ^
-^Click $LINK<here=GCON_Ground_Austrian> to learn more about ground units for Austria-Hungary. (More...)
+^点击 $LINK<此处=GCON_Ground_Austrian> 了解奥匈陆军详情。 (More...)
 
 #DESC_PRTO_Austrian_Infantry
-^Austria and Hungary both had their own standing armies. In 1914 Austria had 40,000 soldiers and Hungary had 30,000.
-There was also the Imperial and Royal Army that was drawn from all parts of the Empire. The 350,000 men in this army
-gave their allegiance direct to Emperor Franz Josef. Recruits for all three armies were obtained by conscription.
+^奥地利和匈牙利都拥有各自的常备军。１９１４ 年,奥地利拥有 ４ 万士兵,匈牙利拥有 ３ 万。
+此外还有由帝国全境抽调组成的帝国皇家军。该军的 ３５ 万名士兵
+直接效忠皇帝弗朗茨·约瑟夫。三支部队的兵员均通过征兵获得。
 
 
 
-#PRTO_Austrian_Infantry_WW1
-^This is the second generation Austrian Infantry Unit available to the Austrian component of Austro-Hungary. This unit
-in areas with access to the [Industry] resource and does not upgrade.
+#PRTO_Austrian_Infantry_WW１
+^这是奥匈帝国奥地利部分可用的第二代步兵单位。该单位
+仅能在拥有 [Industry] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Austrian> to learn more about ground units for Austria-Hungary. 
+^点击 $LINK<此处=GCON_Ground_Austrian> 了解奥匈陆军详情。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值:} ５ (More...)
 
-#DESC_PRTO_Austrian_Infantry_WW1
-^On the outbreak of the First World War Austro-Hungary was able to mobilize 2.25 million men. This was fairly small
-when one compares it to the 4 million mobilized by the French Army. Attempts were made to rapidly expand the size of
-the army and recruitment posters in 15 different languages appeared all over the Empire.
+#DESC_PRTO_Austrian_Infantry_WW１
+^一战爆发时,奥匈帝国可动员 ２２５ 万兵力。相较于法国动员的 ４００ 万,这一数字
+相对较小。帝国曾试图迅速扩充军队规模,并在整个帝国境内张贴
+１５ 种不同语言的征兵海报。
 ^
-^Language was a major problem for the Imperial and Royal Army. Around 80 per cent of all officers in the army were
-German speakers. However, this was true of only 30 per cent of other ranks and this created difficulties, especially
-for Czechs, Ruthenes and other racial minorities. In the first year of the war, Austro-Hungary lost 40 per cent of its
-troops, including most of its experienced officers. Over 500,000 men had been taken prisoner. Army morale was poor and
-nationalist resentment increased. This was reflected by the mass surrender in April 1915 of the Czech unit fighting
-against Russia on the Eastern Front.
+^语言问题是帝国皇家军面临的主要难题。约 ８０％ 的军官为德语使用者,但
+下级官兵中仅有 ３０％ 为德语使用者,这给捷克人、鲁塞尼亚人及其他少数民族造成
+了严重困难。战争第一年,奥匈帝国便损失了 ４０％ 的兵力,包括大多数资深军官,
+逾 ５０ 万士兵被俘。军队士气低落,民族主义不满情绪日益高涨。１９１５ 年 ４ 月,
+东线对俄作战的捷克部队大规模投降便是这一状况的体现。
 ^
-^Official figures suggest that 1.54 million men in the  army were killed during the war. A further
-1.22 million were taken prisoner and about 2 million were wounded during the conflict.
+^官方数据显示,战争期间奥匈军队共有 １５４ 万士兵阵亡,另有
+１２２ 万士兵被俘,约 ２００ 万士兵负伤。
+
 
 
 
 #PRTO_Hungarian_Infantry
-^This is the first generation infantry unit available to the Hungarian component of Austro-Hungary. This unit can only be built in areas with access to the [Industry] resource and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Hungarian Infantry WW1=PRTO_Hungarian_Infantry_WW1>.
+^这是奥匈帝国匈牙利部分可用的第一代步兵单位。仅能在拥有 [Industry] 资源的地区建造,可 $LINK<升级=GCON_Upgrade> 为 $LINK<一战匈牙利步兵=PRTO_Hungarian_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Austrian> to learn more about ground units for Austria-Hungary. 
+^点击 $LINK<此处=GCON_Ground_Austrian> 了解奥匈陆军详情。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值:} ５ (More...)
 
 #DESC_PRTO_Hungarian_Infantry
-^Austria and Hungary both had their own standing armies. In 1914 Austria had 40,000 soldiers and Hungary had 30,000.
-There was also the Imperial and Royal Army that was drawn from all parts of the Empire. The 350,000 men in this army
-gave their allegiance direct to Emperor Franz Josef. Recruits for all three armies were obtained by conscription.
+^奥地利和匈牙利都拥有各自的常备军。１９１４ 年,奥地利拥有 ４ 万士兵,匈牙利拥有 ３ 万。
+此外还有由帝国全境抽调组成的帝国皇家军。该军的 ３５ 万名士兵
+直接效忠皇帝弗朗茨·约瑟夫。三支部队的兵员均通过征兵获得。
 
 
 
-#PRTO_Hungarian_Infantry_WW1
-^This is the second generation Hungarian Infantry Unit available to the Hungarian component of Austro-Hungary. This
-unit can only be built in areas with access to the [Industry] resource and cannot be upgraded.
+#PRTO_Hungarian_Infantry_WW１
+^这是奥匈帝国匈牙利部分可用的第二代步兵单位。该单位
+仅能在拥有 [Industry] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Austrian> to learn more about ground units for Austria-Hungary. 
+^点击 $LINK<此处=GCON_Ground_Austrian> 了解奥匈陆军详情。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:} ５
 
 
 
 #PRTO_Austrian_Cavalry
-^This is the cavalry unit available to Austro-Hungary. It can only be built in areas with access to the [Industry] resource and cannot be upgraded.
+^这是奥匈帝国可用的骑兵单位。仅能在拥有 [Industry] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:} $LINK<突袭=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Austrian> to learn more about ground units for Austria-Hungary. 
+^点击 $LINK<此处=GCON_Ground_Austrian> 了解奥匈陆军详情。 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:} ４
 
 
 
 #PRTO_Sturm_Austrian
-^These specialized Austro-Hungarian infantry units cannot be built, but are auto-produced every 12 turns by the $LINK<Sturmtruppen Academy Austria=BLDG_Sturm_Austrian>.
+^这些奥匈帝国专用步兵单位无法直接建造,而是由 $LINK<奥地利冲锋队学院=BLDG_Sturm_Austrian> 每 １２ 回合自动生产。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:} $LINK<突袭=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Austrian> to learn more about ground units for Austria-Hungary. 
+^点击 $LINK<此处=GCON_Ground_Austrian> 了解奥匈陆军详情。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:} ５
 
 
 #PRTO_Landesschutzen
-^These are specialized Austro-Hungarian WW1 infantry units that cannot be built, but are auto-produced every 10 turns by the $LINK<Landesschutzen Akademie Wonder=BLDG_Landesschutzen_Akademie>.
+^这些奥匈帝国一战专用步兵单位无法直接建造,而是由 $LINK<Landesschutzen 学院奇观=BLDG_Landesschutzen_Akademie> 每 １０ 回合自动生产。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack>; $LINK<Pillage=GCON_Pillage>; $LINK<Ignore movement costs=GCON_Ignore> for hills, mountains, grassland, plains, jungle, forest, desert, flood plains, and tundra
+^{加成:} $LINK<突袭=GCON_Blitz_Attack>; $LINK<掠夺=GCON_Pillage>; 丘陵、山地、草原、平原、丛林、森林、沙漠、洪泛平原与苔原上 $LINK<无视移动消耗=GCON_Ignore>
 ^
-^Click $LINK<here=GCON_Ground_Austrian> to learn more about ground units for Austria-Hungary. 
+^点击 $LINK<此处=GCON_Ground_Austrian> 了解奥匈陆军详情。 
 ^
-^{Total Hit Points @ Regular:} 6
+^{常规总生命值:} ６
 
 #DESC_PRTO_Landesschutzen
-Established １９ December １８７０ with ten Tirolian Landessch眉tzen (Territorial Infantry) battalions, there were two companies of mounted infantry added in １８７２. In １９０６ they were reorganized in the pattern of the Italian Alpini as pure mountain troops. Despite being territorial forces, the Tirolians were used in the First World War in many theatres and took heavy losses.
+Landesschützen（领土步兵）于 １８７０ 年 １２ 月 １９ 日由十个蒂罗尔 Landesschützen（领土步兵）营组建成立,１８７２ 年增设两个山地骑兵连。１９０６ 年,他们仿照意大利阿尔卑斯山地部队的编制被重组为纯粹的山地部队。尽管属于领土部队,蒂罗尔人在一战多个战场投入使用,伤亡惨重。
 
 
 
-;   ____________________________________________ BALKAN GROUND UNITS _____________________________________________
+;   ____________________________________________ 巴尔干陆军 _____________________________________________
 
 
 
 #PRTO_Greek_Infantry
-^This is the first generation Greek infantry unit for the Balkan countries. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Greek Infantry WW1 unit=PRTO_Greek_Infantry_WW1>.
+^这是巴尔干国家使用的第一代希腊步兵单位,可 $LINK<升级=GCON_Upgrade> 为 $LINK<一战希腊步兵=PRTO_Greek_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Balcan> to learn more about ground units for the Balkan countries. 
+^点击 $LINK<此处=GCON_Ground_Balcan> 了解巴尔干国家陆军详情。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值:} ５ (More...)
 
 #DESC_PRTO_Greek_Infantry
-^The Royal Hellenic Army was small but well trained and was designed to defend Greece from its more rapacious
-neighbors, particularly Turkey. The Greek infantryman acquitted himself well during the Greco-Turkish War (1897), the
-First Balkan War (1912), the Second Balkan War (1913), and World War I (1917-1918).
+^希腊皇家陆军规模虽小,但训练有素,旨在抵御来自更为贪婪的邻国（尤其是土耳其）的威胁。
+希腊步兵在希土战争（１８９７）、第一次巴尔干战争（１９１２）、第二次巴尔干战争（１９１３）以及一战（１９１７—１９１８）期间表现出色。
 
 
-#PRTO_Greek_Infantry_WW1
-^This is the second generation Greek infantry unit for the Balkan countries. It cannot be upgraded.
-^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
-^
-^Click $LINK<here=GCON_Ground_Balcan> to learn more about ground units for the Balkan countries. 
-^
-^{Total Hit Points @ Regular:} 5 (More...)
 
-#DESC_PRTO_Greek_Infantry_WW1
-^In peacetime the Greek Army contained about 32,000 men. However, during the Balkan Wars (1912-13) this was increased
-to 210,000. Senior officers were strongly royalist and like King Constantine I tended to support Germany in its
-disputes with Britain.
+#PRTO_Greek_Infantry_WW１
+^这是巴尔干国家使用的第二代希腊步兵单位,无法升级。
 ^
-^On the outbreak of the First World War, the Greek prime minister, Eleftherios Venizelos, favoured an alliance with
-Britain, France and Russia against the Central Powers. Venizelos wanted Greece to give military aid to the Allies
-during the Dardanelles campaign, and when King Constantine I refused to agree, he resigned from office.
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^When Eleftherios Venizelos was re-elected after a landslide victory in March 1915, he ordered the mobilization of the Greek Army. Over 150,000 men were called up and most of them were sent to help defend the borders of Serbia. When
-Venizelos invited the Allied forces to Salonika he was dismissed by King Constantine I.
+^点击 $LINK<此处=GCON_Ground_Balcan> 了解巴尔干国家陆军详情。 
 ^
-^Eleftherios Venizelos escaped to Crete where he formed a provisional revolutionary government. With the support of
-Allied forces at Salonika, Venizelos made plans to march on Athens. In June 1917 King Constantine I was deposed and
-Venizelos was able to regain power.
+^{常规总生命值:} ５ (More...)
+
+#DESC_PRTO_Greek_Infantry_WW１
+^平时希腊陆军约为 ３２,０００ 人,但在巴尔干战争（１９１２－１３）期间扩充至
+２１０,０００。高级军官多为坚定的保皇派,他们与国王康斯坦丁一世一样,倾向于在
+与英国的争端中支持德国。
 ^
-^On 29th June, 1917, Eleftherios Venizelos declared war on the Central Powers. The 60,000 soldiers recruited by
-Venizelos in Crete, provided the core of the new army. Eventually 250,000 Greek soldiers saw action in the war,
-including the highly successful Vardar Offensive. During the war, the Greek Army had around 15,000 men killed and
-another 85,000 wounded.
+^第一次世界大战爆发时,希腊首相埃莱夫塞里奥斯·韦尼泽洛斯主张与英国、
+法国和俄国结盟,共同对抗同盟国。韦尼泽洛斯希望希腊在达达尼尔海峡战役中向
+协约国提供军事援助,但当国王康斯坦丁一世拒绝同意时,他辞去了职务。
+^
+^韦尼泽洛斯于 １９１５ 年 ３ 月以压倒性优势再度当选后,下令动员希腊陆军,共征召超过 １５０,０００ 人,其中大部分被派往协助保卫塞尔维亚边境。当
+韦尼泽洛斯邀请协约国军队进驻萨洛尼卡时,他被国王康斯坦丁一世解职。
+^
+^韦尼泽洛斯逃往克里特岛,在那里组建了临时革命政府。在萨洛尼卡协约国军队的支援下,
+他制定了向雅典进军的计划。１９１７ 年 ６ 月,国王康斯坦丁一世被废黜,
+韦尼泽洛斯得以重掌政权。
+^
+^１９１７ 年 ６ 月 ２９ 日,韦尼泽洛斯对同盟国宣战。韦尼泽洛斯在克里特征募的
+６０,０００ 名士兵组成了新军的主力。最终共有 ２５０,０００ 名希腊军人投入战斗,
+其中包括十分成功的瓦尔达尔攻势。战争期间,希腊陆军约有 １５,０００ 人阵亡,
+另有约 ８５,０００ 人负伤。
 
 
 
 #PRTO_Serbian_Infantry
-^This is the first generation Serbian Infantry unit for the Balkan countries. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Serbian Infantry WW1 unit=PRTO_Serbian_Infantry_WW1>. 
+^这是巴尔干国家第一代塞尔维亚步兵单位。它可$LINK<升级=GCON_Upgrade>为$LINK<塞尔维亚步兵 WW１ 单位=PRTO_Serbian_Infantry_WW１>。 
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{奖励:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Balcan> to learn more about ground units for the Balkan countries. 
+^点击$LINK<此处=GCON_Ground_Balcan>了解巴尔干国家地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值总计:} ５ (More...)
 
 #DESC_PRTO_Serbian_Infantry
-^The Serbians were tough fighters who were at war almost constantly in the part of the nineteenth and the first part
-of the twentieth centuries. At first they were at war to gain their independence and then that of their neighbors.
-Later, they were heavily engaged in World War I. The Serbian Army frequently interfered in Serbian politics.
+^塞尔维亚人是顽强的战士,在十九世纪大部分时间及二十世纪初几乎战事不断。早期他们为争取
+自身独立以及邻国的独立而战。其后,他们又深度卷入第一次世界大战。塞尔维亚军队
+时常干预塞尔维亚的政治。
 
 
 
-#PRTO_Serbian_Infantry_WW1
-^This is the second generation Serbian Infantry unit for the Balkan countries, and it does not upgrade.
+#PRTO_Serbian_Infantry_WW１
+^这是巴尔干国家第二代塞尔维亚步兵单位,且不可升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{奖励:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Balcan> to learn more about ground units for the Balkan countries. 
+^点击$LINK<此处=GCON_Ground_Balcan>了解巴尔干国家地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值总计:} ５ (More...)
 
-#DESC_PRTO_Serbian_Infantry_WW1
-^A law passed in 1901 made all male Serbians aged between 21 and 46 liable for compulsory military service. By 1912
-the system provided an army of about 260,000 men. This was about 10% of the adult population.
+#DESC_PRTO_Serbian_Infantry_WW１
+^１９０１ 年通过的一项法令规定,所有 ２１ 至 ４６ 岁的塞尔维亚男性均须服兵役。截至 １９１２ 年,
+该体制可提供约 ２６０,０００ 人的军队,约占成年人口的 １０%。
 ^
-In 1912 Serbia joined with Greece, Bulgaria and Montenegro to form the Balkan League. In October 1912 the Balkan League  armies captured most of the Turkish territory in Europe. The conflict was brought to an end by the signing of the Treaty  of London in May, 1913.
+１９１２ 年,塞尔维亚与希腊、保加利亚及门的内哥罗联合组成巴尔干同盟。１９１２ 年 １０ 月,巴尔干同盟军队占领了土耳其在欧洲的大部分领土。１９１３ 年 ５ 月《伦敦条约》的签订终结了这场冲突。
 ^
-^On the outbreak of the First World War, Serbia had an army of 360,000 men. During 1914, the Serbian Army resisted
-three successive  offensives. However, it virtually exhausted the Army's manpower and it was forced to
-recruit men over sixty. The army also accepted women. It is estimated that the Serbian Army suffered about 125,000
-deaths during the First World War. About 65 per cent were due to sickness, especially the typhus epidemic that had
-taken place in Serbian trenches during the autumn of 1915.
+^第一次世界大战爆发时,塞尔维亚拥有一支 ３６０,０００ 人规模的军队。１９１４ 年间,塞尔维亚陆军抵御了
+三次连续的攻势。然而,这几乎耗尽了该军的人力,迫使其不得不
+招募六十岁以上的男性入伍。这支军队还接纳了女性。据估计,塞尔维亚陆军在一战期间
+约有 １２５,０００ 人阵亡,其中约 ６５% 死于疾病,尤其是 １９１５ 年秋季
+在塞尔维亚战壕中肆虐的斑疹伤寒疫情。
 
 
 #PRTO_Bulgarian_Infantry
-^This is the first generation Bulgarian Infantry unit for the Balkan countries. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Bulgarian Infantry WW1 unit=PRTO_Bulgarian_Infantry_WW1>. 
+^这是巴尔干国家第一代保加利亚步兵单位。它可$LINK<升级=GCON_Upgrade>为$LINK<保加利亚步兵 WW１ 单位=PRTO_Bulgarian_Infantry_WW１>。 
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{奖励:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Balcan> to learn more about ground units for the Balkan countries. 
+^点击$LINK<此处=GCON_Ground_Balcan>了解巴尔干国家地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值总计:} ５ (More...)
 
 #DESC_PRTO_Bulgarian_Infantry
-^Bulgaria was militarily the most powerful of the four Balkan League states, with a large, well-trained and well-equipped army. Bulgaria mobilized a total of 599,878 men out of a population of 4.3 million. The Bulgarian field army counted for nine infantry divisions, one cavalry division and 1,116 artillery units. Commander in Chief was Tsar Ferdinand, while the actual command was in the hands of his deputy, General Michail Savov. The Bulgarians also possessed a small navy of six torpedo boats, which were restricted to operations along the country's Black Sea coast. Bulgaria's war aims were focused on Thrace and Macedonia. It deployed its main force in Thrace, forming three armies. The First Army (79,370 men), under general Vasil Kutinchev with three infantry divisions, was deployed to the south of Yambol, with direction of operations along the Tundzha river. The Second Army (122,748 men), under general Nikola Ivanov, with two infantry divisions and one infantry brigade, was deployed west of the First and was assigned to capture the strong fortress of Adrianople (Edirne). According to the plans, the Third Army (94,884 men), under general Radko Dimitriev, was deployed east of and behind the First, and was covered by the cavalry division hiding it from the Turkish view. The Third Army had three infantry divisions and was assigned to cross the Stranja mountain and to take the fortress of Kirk Kilisse. The 2nd (49,180) and 7th (48,523 men) divisions were assigned independent roles, operating in Western Thrace and eastern Macedonia respectively.
+^在军事上,保加利亚是巴尔干同盟四国中最强大的,拥有一支规模庞大、训练有素、装备精良的军队。在 ４３０ 万人口中,保加利亚共动员了 ５９９,８７８ 人。其野战军包括 ９ 个步兵师、１ 个骑兵师和 １,１１６ 个炮兵单位。总指挥为沙皇斐迪南,实际指挥权由其副手米哈伊尔·萨沃夫将军掌握。保加利亚还拥有一支由 ６ 艘鱼雷艇组成的小型海军,活动范围仅限于本国的黑海沿岸。保加利亚的战争目标聚焦于色雷斯和马其顿。其主力部署于色雷斯,组成三支军队。第一集团军（７９,３７０ 人）由瓦西里·库金切夫将军指挥,辖 ３ 个步兵师,部署于扬博尔以南,作战方向沿登扎河推进。第二集团军（１２２,７４８ 人）由尼古拉·伊万诺夫将军指挥,辖 ２ 个步兵师和 １ 个步兵旅,部署于第一集团军以西,负责攻克坚固的亚得里亚堡（埃迪尔内）。按计划,第三集团军（９４,８８４ 人）由拉德科·迪米特里耶夫将军指挥,部署于第一集团军以东及其后方,由骑兵师掩护以隐蔽其行踪。第三集团军下辖 ３ 个步兵师,任务为翻越斯特兰贾山脉并夺取基尔克基利塞要塞。第 ２ 师（４９,１８０ 人）和第 ７ 师（４８,５２３ 人）则分别承担独立任务,分别在西色雷斯与东马其顿作战。
 
-#PRTO_Bulgarian_Infantry_WW1
-^This is the second generation Bulgarian Infantry unit for the Balkan countries, and it does not upgrade. 
+#PRTO_Bulgarian_Infantry_WW１
+^这是巴尔干国家第二代保加利亚步兵单位,且不可升级。 
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{奖励:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Balcan> to learn more about ground units for the Balkan countries. 
+^点击$LINK<此处=GCON_Ground_Balcan>了解巴尔干国家地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值总计:} ５ (More...)
 
-#DESC_PRTO_Bulgarian_Infantry_WW1
-^In the aftermath of the Balkan Wars, Bulgarian opinion turned against Russia and the western powers, whom the Bulgarians felt had done nothing to help them. The government of Vasil Radoslavov aligned Bulgaria with Germany and Austria-Hungary, even though this meant also becoming an ally of the Ottomans, Bulgaria's traditional enemy. But Bulgaria now had no claims against the Ottomans, whereas Serbia, Greece and Romania (allies of Britain and France) were all in possession of lands perceived in Bulgaria as Bulgarian. Bulgaria, recuperating from the Balkan Wars, sat out the first year of World War I, but when Germany promised to restore the boundaries of the Treaty of San Stefano, Bulgaria, which had the largest army in the Balkans, declared war on Serbia in October 1915. Britain, France and Italy then declared war on Bulgaria. Although Bulgaria, in alliance with Germany, Austria-Hungary and the Ottomans, won military victories against Serbia and Romania, occupying much of Macedonia (taking Skopje in October), advancing into Greek Macedonia, and taking Dobruja from the Romanians in September 1916, the war soon became unpopular with the majority of Bulgarian people, who suffered great economic hardship. The Agrarian Party leader, Aleksandur Stamboliyski, was imprisoned for his opposition to the war. The Russian Revolution of February 1917 had a great effect in Bulgaria, spreading antiwar and anti-monarchist sentiment among the troops and in the cities. In June Radoslavov's government resigned. Mutinies broke out in the army and Stamboliyski was released.
+#DESC_PRTO_Bulgarian_Infantry_WW１
+^巴尔干战争之后,保加利亚民意转向反对俄国和西方列强,认为他们对保加利亚的困境未予任何援助。瓦西里·拉多斯拉沃夫领导的政府使保加利亚与德国和奥匈帝国结盟,尽管这意味着成为保加利亚宿敌奥斯曼的盟友。然而此时保加利亚对奥斯曼已无诉求,但塞尔维亚、希腊和罗马尼亚（均为英国与法国的盟友）却占据了保加利亚眼中本属保加利亚的领土。保加利亚在巴尔干战争后得以恢复,坐观了一战的第一年,但当德国承诺恢复《圣斯特凡诺条约》的边界后,拥有巴尔干地区最大军队的保加利亚于 １９１５ 年 １０ 月对塞尔维亚宣战。英国、法国和意大利随即对保加利亚宣战。尽管保加利亚与德国、奥匈帝国和奥斯曼结盟,对塞尔维亚和罗马尼亚赢得了军事胜利,占领了大部分马其顿地区（１０ 月攻入斯科普里）、推进至希腊马其顿,并于 １９１６ 年 ９ 月从罗马尼亚人手中夺取了多布罗加,但这场战争很快失去了大多数保加利亚民众的支持,他们承受了巨大的经济困苦。农业党领袖亚历山大·斯塔姆博利斯基因其反对战争的立场遭到监禁。１９１７ 年 ２ 月俄国革命对保加利亚产生了巨大影响,在军队和城市中传播反战和反君主制情绪。６ 月,拉多斯拉沃夫政府辞职,军队中爆发哗变,斯塔姆博利斯基获释。
 
 
-#PRTO_Evzone_1895
-^This is the first generation Greek Evzone Infantry unit for the Balkan Nations. It can't be built although it's $LINK<autoproduced=GCON_Auto-Production> by the $LINK<Port of Piraeus wonder=BLDG_Port_of_Piraeus> in Athens, Greece.
+#PRTO_Evzone_１８９５
+^这是巴尔干国家第一代希腊 Evzone 步兵单位。它无法直接建造,而是由位于希腊雅典的$LINK<比雷埃夫斯港奇观=BLDG_Port_of_Piraeus>$LINK<自动生产=GCON_Auto-Production>。
 ^
-^{Bonuses:} $LINK<Ignore movement costs=GCON_Ignore> for hills, mountains, grassland, plains, jungle, forest, desert, flood plains, and tundra 
+{奖励:} $LINK<无视移动力消耗=GCON_Ignore> —— 适用于丘陵、山地、草原、平原、丛林、森林、沙漠、河漫滩和冻土地形 
 ^
-^Click $LINK<here=GCON_Ground_Balcan> to learn more about ground units for the Balkan countries. 
+^点击$LINK<此处=GCON_Ground_Balcan>了解巴尔干国家地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值总计:} ５ (More...)
 
-#DESC_PRTO_Evzone_1895
-^In December 1867, the first four elite "Evzone" light battalions were formed, of four companies each (soon expanded to five), with the task of guarding the frontier. On 12 December 1868, the Royal Guard detachment, initially named Agema (?????), later the "Palace Guard" (?????????? ??????), composed of two Evzone infantry companies and a cavalry troop, was formed. In 1880-1881, the Evzone units were expanded to nine battalions. They participated in the disastrous 1897 war with Turkey as elements of the regular infantry divisions. In the aftermath of the war, through various reorganizations, the number of Evzone battalions varied from eight to six, operating either independently or divided between the infantry divisions, and were among the first units to be equipped with machine guns.
+#DESC_PRTO_Evzone_１８９５
+^１８６７ 年 １２ 月,首批四支精锐「Evzone」轻步兵营组建而成,每营四连（随后扩编为五连）,其任务为守卫边境。１８６８ 年 １２ 月 １２ 日,皇家卫队分队正式建立,初名阿格玛（即希腊文「Agema」）,后改称「宫廷卫队」（即希腊文「Anaktoriki Froura」）,下辖 ２ 个 Evzone 步兵连与 １ 个骑兵排。１８８０－８１ 年间,Evzone 部队扩编为 ９ 个营。他们参与了 １８９７ 年与土耳其的那场灾难性战争,作为常规步兵师的一部分投入战斗。战后,经多次整编,Evzone 营的数量在 ６ 至 ８ 个之间变动,既可独立作战,也可分散配属各步兵师,且是最早装备机枪的部队之一。
 
 
 #PRTO_Evzone
-^This is the second generation Greek Evzone Infantry unit for the Balkan Nations. It can't be built although it's $LINK<autoproduced=GCON_Auto-Production> by the $LINK<Evzone HQ wonder=BLDG_Evzone> in Athens, Greece.
+^这是巴尔干国家第二代希腊 Evzone 步兵单位。它无法直接建造,而是由位于希腊雅典的$LINK<Evzone 总部奇观=BLDG_Evzone>$LINK<自动生产=GCON_Auto-Production>。
 ^
-^{Bonuses:} $LINK<Ignore movement costs=GCON_Ignore> for hills, mountains, grassland, plains, jungle, forest, desert, flood plains, and tundra 
+{奖励:} $LINK<无视移动力消耗=GCON_Ignore> —— 适用于丘陵、山地、草原、平原、丛林、森林、沙漠、河漫滩和冻土地形 
 ^
-^Click $LINK<here=GCON_Ground_Balcan> to learn more about ground units for the Balkan countries. 
+^点击$LINK<此处=GCON_Ground_Balcan>了解巴尔干国家地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值总计:} ５ (More...)
 
 #DESC_PRTO_Evzone
-^During the Balkan Wars, eight Evzone battalions existed which operated independently on the vanguard or the flanks of the army. They distinguished themselves for their fighting spirit, but suffered high casualties, especially among officers. The Evzone units, totalling at their height five regiments, fought with distinction as elite shock troops in the First World War, the Asia Minor Campaign and the Greco-Italian War. During the German invasion in 1941, a memorable event occurred: on April 27, as the German Army was entering Athens, the Germans ascended to the Acropolis of Athens and ordered the young Evzone who was guarding the flag post, Konstantinos Koukidis, to haul the Greek flag down and replace it with the swastika flag. The young soldier did so, but refused to hand over the Greek flag to the Germans, and instead wrapped himself in it and fell off the Acropolis to his death. After the occupation of the country, in 1943, the collaborationist government raised a number of "Security Battalions", which were dressed in the Evzone uniform and participated in operations against the EAM-ELAS partisans. They were derisively known as Germanotsoliades or Tagmatasfalites, and were disbanded after liberation in 1944. After the war, the reconstituted Hellenic Army did not raise the Evzone regiments again, their elite status and role being assumed by the newly established Mountain Raiding Companies (LOK) special forces. Only the purely ceremonial Royal Guard remained until 1973, when, with the abolition of the monarchy, it was re-designated as the Presidential Guard.
+^在巴尔干战争期间,共有八个 Evzone 营独立活动于部队的前锋或侧翼。他们以高昂的战斗精神而著称,但也付出了沉重的伤亡,尤以军官为甚。Evzone 部队在鼎盛时期编为五个团,先后在第一次世界大战、小亚细亚战役及希意战争（Greco-Italian War）中作为精锐突击部队表现出色。１９４１ 年德国入侵期间,发生了一件令人难忘的事件：４ 月 ２７ 日,德军进入雅典时,德国人登上雅典卫城,命令守卫旗杆的年轻 Evzone 卫兵康斯坦丁诺斯·库基迪斯（Konstantinos Koukidis）降下希腊国旗,换上纳粹旗帜。这位年轻士兵照做了,但拒绝将希腊国旗交给德军,而是将国旗裹在身上,从卫城坠下身亡。在 １９４３ 年国家被占领期间,亲德傀儡政府组建了若干「治安营」（Security Battalions）,他们身穿 Evzone 制服,参与了对抗 EAM-ELAS 游击队的行动。这些部队被嘲称为「Germanotsoliades」或「Tagmatasfalites」,于 １９４４ 年解放后被解散。战后,重建的希腊陆军未再重建 Evzone 团,其精锐地位和角色由新成立的山区突袭连（LOK）特种部队接替。仅有纯粹礼仪性质的皇家卫队保留,直至 １９７３ 年,随着君主制被废除,皇家卫队被重新命名为总统卫队。
 
 
 
 #PRTO_Rumanian_Infantry
-^This is the first generation Romanian Infantry unit for Romania. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Rumanian Infantry WW1 unit=PRTO_Rumanian_Infantry_WW1>.
+^这是罗马尼亚第一代罗马尼亚步兵单位。它可$LINK<升级=GCON_Upgrade>为$LINK<罗马尼亚步兵 WW１ 单位=PRTO_Rumanian_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{奖励:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Romania> to learn more about ground units for Romania. 
+^点击$LINK<此处=GCON_Ground_Romania>了解罗马尼亚地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5
+{常规生命值总计:} ５
 
 
 
-#PRTO_Rumanian_Infantry_WW1
-^This is the second generation Romanian Infantry unit for Romania, and it does not upgrade.
+#PRTO_Rumanian_Infantry_WW１
+^这是罗马尼亚第二代罗马尼亚步兵单位,且不可升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{奖励:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Romania> to learn more about ground units for Romania. 
+^点击$LINK<此处=GCON_Ground_Romania>了解罗马尼亚地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5
+{常规生命值总计:} ５
 
 
 
@@ -17959,600 +17959,600 @@ taken place in Serbian trenches during the autumn of 1915.
 
 
 #PRTO_Boer_Rifleman
-^This is the first generation infantry unit for the Boer Republics (Afrikaners). It $LINK<upgrades=GCON_Upgrade> to the $LINK<Boer Infantry unit=PRTO_Boer_Infantry>.
+^这是布尔共和国（阿非利卡人）第一代步兵单位。它可$LINK<升级=GCON_Upgrade>为$LINK<布尔步兵单位=PRTO_Boer_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{奖励:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Boer> to learn more about ground units for the Boer Republics. 
+^点击$LINK<此处=GCON_Ground_Boer>了解布尔共和国地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值总计:} ４ (More...)
 
 #DESC_PRTO_Boer_Rifleman
-^The Afrikaner, or Boers as they are popularly known, honed their military skills fighting the various native  peoples
-of Africa. The Boers were dressed in their everyday farming clothes, which were a neutral or earthtone khaki clothing, whereas the British uniforms were still bright scarlet red, a stark contrast to the African landscape, which enabled
-the Boers, being expert marksmen, to easily snipe at British troops from a distance.
+^阿非利卡人,亦即俗称的布尔人,通过与非洲各土著部族的战斗磨练出了出色的军事技能。
+布尔人身着日常的农作服装,即色调素净或为大地色卡其布,而英军军服仍是鲜艳的猩红色,与非洲景观形成鲜明对比,这使得作为
+神射手的布尔人能够在远距离轻易狙杀英军。
 
 
 #PRTO_Boer_Infantry
-^This is the second generation infantry unit for the Boer Republics (Afrikaners). It cannot be upgraded.
+^这是布尔共和国（阿非利卡人）第二代步兵单位。它无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{奖励:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Boer> to learn more about ground units for the Boer Republics. 
+^点击$LINK<此处=GCON_Ground_Boer>了解布尔共和国地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5
+{常规生命值总计:} ５
 
 
 
 #PRTO_Boer_Cavalry
-^This is the light cavalry unit for the Boer Republics, and it cannot be upgraded.
+^这是布尔共和国的轻骑兵单位,且无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+{奖励:} $LINK<闪电攻击=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Boer> to learn more about ground units for the Boer Republics. 
+^点击$LINK<此处=GCON_Ground_Boer>了解布尔共和国地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 3
+{常规生命值总计:} ３
 
 
 #PRTO_Boer_Commando
-^The Boer Commandos are a special unit of the Boer Republics (Afrikaners), and they cannot be upgraded.
+^布尔突击队（Boer Commandos）是布尔共和国（阿非利卡人）的特殊单位,且无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+{奖励:} $LINK<闪电攻击=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Boer> to learn more about ground units for the Boer Republics. 
+^点击$LINK<此处=GCON_Ground_Boer>了解布尔共和国地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值总计:} ４ (More...)
 
 #DESC_PRTO_Boer_Commando
-^Outgunned and outmanned by the troops of the British Empire, the Boer Republics developed a new form of warfare to
-capitalize on those strengths that they did have. The Boer Commandos were hard hitting troops whose hallmarks were
-speed, mobility and stealth with an emphasis on both teamwork and self reliance. Many operations were conducted at
-night and the Commandos were not intended to either fight pitched battles or to remain continuously in contact with
-the enemy. They were masters of infiltration, patrol, reconnaissance, and the hit and run raid.
+^在大英帝国军队面前既火力不足又兵力悬殊,布尔共和国发展出了一种新的作战方式,以
+发挥他们真正具备的长处。布尔突击队是一支以火力猛烈著称的部队,其特点是速度、
+机动力与隐秘性,强调团队合作与单兵自主能力。许多行动在夜间进行,突击队既不打算
+进行阵地战,也不打算持续与敌军保持接触。他们精于渗透、巡逻、侦察,以及打了
+就跑的突袭。
 ^
-^The word commando comes from the Portuguese and first came to international attention when adopted by the Afrikaners
-of South Africa in the late 19th century. In Afrikaans, one meaning of the word kommando is "command". It was
-therefore used in the sense of a particular military command. Similarly, in English, "a commando" originally meant a
-small military unit devoted to raiding tactics. Eventually the word came to mean an individual within such units, as a
-result of people reading and hearing about the deeds of "the commandos" and misunderstanding what the word's singular
-would mean.
+^「突击队」（commando）一词源自葡萄牙语,于 １９ 世纪末被南非的阿非利卡人采用,
+首次进入国际视野。在阿非利卡语中,「kommando」的一个含义是「command（命令）」。
+因此它被用来指一种特定的军事指挥。同样,在英语中,「a commando」最初指的是
+一支采用突袭战术的小型军事单位。后来该词开始指这类单位中的个体,因为人们
+读到或听到「the commandos」的事迹时,误解了其单数形式所应表达的
+含义。
 ^
-^Afrikaner communities formed commandos among themselves, in their conflicts with other southern African peoples like
-the Xhosa, and during and after the Great Trek, with others like the Zulu. Communities and farmsteads provided
-self-equipped, mounted men whenever a commando was mustered. By the time of the Second Boer War against the United
-Kingdom, the Afrikaner commandos fought one of the classic guerrilla campaigns. The initial phases of the war were
-fought conventionally, but in the final phase, 8,000 Afrikaner commandos occupied the attention of the 450,000 British
-Army personnel - ten times as many British soldiers as during the first phases of the war.
+^阿非利卡人社群彼此之间,在与南部非洲其他民族（例如科萨人）冲突期间,以及在大迁徙
+期间和之后与祖鲁人等的冲突中,都组建过突击队。每当突击队集结时,各社区与农场
+便提供自行装备的骑手。到第二次布尔战争对抗联合王国时,阿非利卡突击队打的是
+一场经典的游击战。战争初期阶段以常规方式作战,但在最后阶段,８,０００ 名阿非利卡
+突击队牵制了 ４５０,０００ 名英军——兵力是战争初期阶段的 １０
+倍。
 
 
 
-;   ____________________________________________ BRAZILIAN GROUND UNITS _____________________________________________
+;   ____________________________________________ 巴西陆军单位 _____________________________________________
 
 
 
 #PRTO_Brazilian_Rifleman
-^This is the first generation infantry unit for Brazil. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Brazilian Infantry Unit=PRTO_Brazilian_Infantry>.
+^这是巴西的第一代步兵建造单位。它可$LINK<升级=GCON_Upgrade>为 $LINK<巴西步兵单位=PRTO_Brazilian_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Brazil> to learn more about ground units for Brazil. 
+^点击 $LINK<此处=GCON_Ground_Brazil> 了解更多巴西地面单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_Brazilian_Rifleman
-^Brazil has always had one of the better trained armies in the so-called "third world". The latter part of the
-nineteenth century saw the Brazilian army guard the country against the territorial ambitions of its neighbors. The
-beginning years of the twentieth saw it primarily defending the established regime against internal revolution. Brazil
-was neutral during World War I.
+^巴西一直以来都拥有所谓「第三世界」中最训练有素的军队之一。１９ 世纪后期,巴西
+军队守卫国家抵御邻国的领土野心。２０ 世纪初期,主要任务变为防御已建立的政权免遭
+内部革命。巴西在第一次世界大战期间保持
+中立。
 
 
 #PRTO_Brazilian_Infantry
-^This is the second generation infantry unit for Brazil, and it does not upgrade.
+^这是巴西的第二代步兵建造单位,且无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Brazil> to learn more about ground units for Brazil. 
+^点击 $LINK<此处=GCON_Ground_Brazil> 了解更多巴西地面单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:} ５
 
 
 
-; ________________________________________________BRITISH EMPIRE GROUND UNITS ________________________
+; ________________________________________________大英帝国陆军单位 ________________________
 
 
 
 #PRTO_Aussie_Home_Gd
-^The Australian Home Guard is a cheaply produced defensive infantry unit available to the British Empire in Australia. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Australian Home Guard WW1 unit=PRTO_Aussie_Home_Gd_WW1>, and also serves as Australia's first generation draft unit.
+^澳大利亚国民警卫队是大英帝国在澳大利亚可用的一种低成本防御性步兵单位。它可$LINK<升级=GCON_Upgrade>为 $LINK<澳大利亚国民警卫队一战单位=PRTO_Aussie_Home_Gd_WW１>,同时也是澳大利亚的第一代征兵单位。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft> 
+^{加成:} $LINK<可征召=GCON_Draft> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解更多大英帝国步兵类单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 3
+^{常规总生命值:} ３
 
 
-#PRTO_Aussie_Home_Gd_WW1
-^The Australian Home Guard WW1 is an upgraded model of the $LINK<Australian Home Guard=PRTO_Aussie_Home_Gd>, and it doesn't upgrade any further. It is also Australia's second generation draft unit.
+#PRTO_Aussie_Home_Gd_WW１
+^一战时期澳大利亚国民警卫队是 $LINK<澳大利亚国民警卫队=PRTO_Aussie_Home_Gd> 的升级型号,且无法进一步升级。它也是澳大利亚的第二代征兵单位。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft> 
+^{加成:} $LINK<可征召=GCON_Draft> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解更多大英帝国步兵类单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:} ４
 
 
 #PRTO_Kiwi_Home_Gd
-^The New Zealand (or Kiwi) Home Guard is a cheaply produced defensive infantry unit available to the British Empire in New Zealand. It $LINK<upgrades=GCON_Upgrade> to the $LINK<New Zealand (Kiwi) Home Guard WW1 unit=PRTO_Kiwi_Home_Gd_WW1>, and serves as NZ's first generation draft unit.
+^新西兰（即「Kiwi」）国民警卫队是大英帝国在新西兰可用的一种低成本防御性步兵单位。它可$LINK<升级=GCON_Upgrade>为 $LINK<新西兰（Kiwi）国民警卫队一战单位=PRTO_Kiwi_Home_Gd_WW１>,同时也是新西兰的第一代征兵单位。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft>  
+^{加成:} $LINK<可征召=GCON_Draft>  
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解更多大英帝国步兵类单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 3
+^{常规总生命值:} ３
 
 
-#PRTO_Kiwi_Home_Gd_WW1
-^The New Zealand (Kiwi) Home Guard WW1 is an upgraded model of the $LINK<New Zealand (Kiwi) Home Guard=PRTO_Kiwi_Home_Gd>, and it doesn't upgrade any further. It is also New Zealand's second generation draft unit.
+#PRTO_Kiwi_Home_Gd_WW１
+^一战时期新西兰（Kiwi）国民警卫队是 $LINK<新西兰（Kiwi）国民警卫队=PRTO_Kiwi_Home_Gd> 的升级型号,且无法进一步升级。它也是新西兰的第二代征兵单位。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft>  
+^{加成:} $LINK<可征召=GCON_Draft>  
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解更多大英帝国步兵类单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:} ４
 
 
 #PRTO_Canadian_Home_Gd
-^The Canadian Home Guard is a cheaply produced defensive infantry unit available to the British Empire in Canada. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Canadian Home Guard WW1 unit=PRTO_Canadian_Home_Gd_WW1>, and also serves as Canada's first generation draft unit.
+^加拿大国民警卫队是大英帝国在加拿大可用的一种低成本防御性步兵单位。它可$LINK<升级=GCON_Upgrade>为 $LINK<加拿大国民警卫队一战单位=PRTO_Canadian_Home_Gd_WW１>,同时也是加拿大的第一代征兵单位。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft>  
+^{加成:} $LINK<可征召=GCON_Draft>  
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解更多大英帝国步兵类单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 3
+^{常规总生命值:} ３
 
 
-#PRTO_Canadian_Home_Gd_WW1
-^The Canadian Home Guard WW1 is an upgraded model of the $LINK<Canadian Home Guard=PRTO_Canadian_Home_Gd>, and it doesn't upgrade any further. It is also Canada's second generation draft unit.
+#PRTO_Canadian_Home_Gd_WW１
+^一战时期加拿大国民警卫队是 $LINK<加拿大国民警卫队=PRTO_Canadian_Home_Gd> 的升级型号,且无法进一步升级。它也是加拿大的第二代征兵单位。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft>  
+^{加成:} $LINK<可征召=GCON_Draft>  
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解更多大英帝国步兵类单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:} ４
 
 
 #PRTO_Tommy
-^The British Infantry is the British Empire's first generation infantry unit, and it only can be produced in areas with access to the [Industry] resource. It $LINK<upgrades=GCON_Upgrade> to the $LINK<British Infantry WW1 Unit=PRTO_Tommy_WW1>.
+^英国步兵是大英帝国的第一代步兵建造单位,只能出产于拥有 [Industry]（工业）资源的地区。它可$LINK<升级=GCON_Upgrade>为 $LINK<英国步兵一战单位=PRTO_Tommy_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解更多大英帝国步兵类单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+^{常规总生命值:} ６ (More...)
 
 #DESC_PRTO_Tommy
-^In contrast to the Royal Navy, Royal Marines and Royal Air Force, the British Army does not include "royal" in its
-title, because of its roots as a collection of disparate units, many of which themselves do bear the "royal" prefix.
-The British Army has taken part in campaigns throughout the world, and has a long and distinguished history in
-warfare.
+^与皇家海军、皇家海军陆战队和皇家空军不同,英国陆军在名称中并不包含「皇家」一词,
+原因在于其源头是一些分散的单位,其中许多单位本身就带有「皇家」前缀。英国陆军参与了
+遍布全球的战役,在战争史上有悠久而杰出的
+历史。
 ^
-^At the outbreak of the First World War in August 1914, the British Army was a small, professional force of 247,000
-soldiers, over half of which were posted overseas in garrisons throughout the British Empire. The regular Army was
-supported by 224,000 reservists and 269,000 soldiers of the Territorial Force. The size of the Army was in stark
-contrast to the Royal Navy which was the largest navy in the world, while many of the Army's continental counterparts,
-such as the French and German Armies (both of whom employed conscription) numbered nearly 1 million troops and were
-part of highly militarized societies.
+^１９１４ 年 ８ 月第一次世界大战爆发时,英国陆军是一支仅有 ２４７,０００ 人的小型
+职业化部队,其中过半被派驻在大英帝国各地的海外驻防地。常规陆军由 ２２４,０００ 名
+预备役人员以及 ２６９,０００ 名本土防卫军士兵组成。相对于当时世界上最大的海军——
+皇家海军而言,陆军的规模相形见绌;而许多欧洲大陆的军队,例如法国陆军与德国陆军
+（两者均实施征兵制）,各拥有近 １００ 万兵力,是高度军事化社会的
+组成部分。
 
 
 
-#PRTO_Tommy_WW1
-^The British Infantry WW1 unit is the British Empire's second generation infantry unit, and it can only be produced in areas with access to the [Industry] resource. The British Infantry WW1 unit cannot be upgraded.
+#PRTO_Tommy_WW１
+^英国步兵一战单位是大英帝国的第二代步兵建造单位,只能出产于拥有 [Industry]（工业）资源的地区。该单位无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解更多大英帝国步兵类单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+^{常规总生命值:} ６ (More...)
 
-#DESC_PRTO_Tommy_WW1
-^The British Tommy, the popular name for the British rifleman, carried the British flag around the world. The
-professional British soldier died in the trenches in France to be replaced by a conscript army.
+#DESC_PRTO_Tommy_WW１
+^英国「汤米」（Tommy）是英国步兵的俗称,他们将英国旗帜带到了世界各地。职业化的
+英国士兵在法国的战壕中死伤殆尽,被一支由征召兵组成的军队所取代。
 ^
-^By 1914, the United Kingdom's dominance of the world had been challenged by numerous other powers, notably Germany.
-The UK was allied with France (by the Entente Cordiale) and Russia, and when war broke out in 1914, the British Army
-sent the British Expeditionary Force to France and Belgium to prevent Germany from occupying these countries. The War
-would be the most devastating in British military history, with over 900,000 men killed and over 2 million wounded.  In
-the early part of the war, the professional force of the BEF was decimated and, by turns, a volunteer (and then
-conscripted) force replaced it. Major battles included the Battle of the Somme. Advances in technology saw the advent
-of the tank and aircraft which were to be decisive in future battles. Trench warfare dominated strategy, and the use of
-chemical and poison gases added to the devastation.
+^到 １９１４ 年时,联合王国对世界的支配地位已受到诸多其他大国的挑战,其中以德国最为明显。
+英国与法国（根据「英法协约」）以及俄国结盟;１９１４ 年战争爆发时,英国陆军派出
+英国远征军前往法国与比利时,以阻止德国占领这些国家。这场战争成为英国军事史上最
+具毁灭性的战争,造成逾 ９０ 万士兵阵亡、逾 ２００ 万人受伤。战争初期,英国远征军的
+职业化部队被大量歼灭,随后由志愿兵（再后来是征召兵）部队取而代之。主要战役包括索
+姆河战役。技术的进步催生了坦克与飞机,它们在日后作战中具有决定性作用。堑壕战
+主宰了战略,而化学武器与毒气的使用更增添了
+战争的惨烈。
 
 
 
 #PRTO_British_Cavalry
-^This is the British Cavalry unit, which can be built only in areas with access to the [Industry] resource..
+^这是英国骑兵单位,只能在拥有 [Industry]（工业）资源的地区建造。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_British_Contd_2> to learn more about mounted units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British_Contd_２> 了解更多大英帝国骑乘单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_British_Cavalry
-^Following the demise of cavalry operations on the Western Front in World War I, the British Cavalry provided the
-cadre and traditions for the newly emerging tank units. The British Cavalry consisted of Life Guards, Guards,
-Dragoons, Hussars, and Lancers.
+^随着第一次世界大战西线骑兵作战式微,英国骑兵为新兴的装甲部队提供了骨干与传统。
+英国骑兵由生命卫队、卫队、龙骑兵、骠骑兵以及枪
+骑兵组成。
 
 
 
 #PRTO_Royal_Marine
-^The Royal Marine Light Infantry is a British Empire specialized infantry force. Royal Marines are not buildable, but are instead auto-produced by the $LINK<Royal Naval Academy=BLDG_Royal_Naval_Academy> every 20 turns.
+^皇家海军陆战队轻步兵是大英帝国的一支专业步兵部队。皇家海军陆战队不可建造,而是由 $LINK<皇家海军学院=BLDG_Royal_Naval_Academy> 每 ２０ 回合自动产出一队。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack>; $LINK<Amphibious=GCON_Amphibious_Attack>; $LINK<Pillage=GCON_Pillage>; $LINK<Ignore movement costs=GCON_Ignore> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>; $LINK<两栖作战=GCON_Amphibious_Attack>; $LINK<掠夺=GCON_Pillage>; $LINK<无视移动消耗=GCON_Ignore> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解更多大英帝国步兵类单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_Royal Marine
-^The first unit of English naval infantry, originally called the Duke of York and Albany's Maritime Regiment of Foot and soon becoming known as the Admiral's Regiment, was formed on October 28, 1664, with an initial strength of 1200 infantrymen, and the name "Marines" first appeared in official records in 1672. However, the naval infantry remained a part of the British Army until 1755, when His Majesty's Marine Forces, fifty companies in three divisions, headquartered at Chatham, Portsmouth, and Plymouth, were formed under Admiralty control. In 1802, they were titled the Royal Marines.
+^英国海军步兵的第一支单位最初名为「约克及奥尔巴尼公爵海军步兵团」,很快改称为「海军上将团」,于 １６６４ 年 １０ 月 ２８ 日成立,初始兵力为 １,２００ 名步兵,而「海军陆战队」（Marines）一词首次出现于 １６７２ 年的官方档案。然而,这支海军步兵在此前一直隶属于英国陆军,直到 １７５５ 年国王陛下的海军陆战队（共 ５０ 个连、３ 个师,总部设在查塔姆、朴茨茅斯与普利茅斯）转由海军部管辖。１８０２ 年,其正式命名为皇家海军陆战队。
 ^
-^The Royal Marine Artillery (RMA) was formed as a separate unit in 1804. As their uniforms were the blue of the Royal Regiment of Artillery this group was nicknamed the "Blue Marines" and the infantry element, who wore the scarlet uniforms of the British infantry, became known as the "Red Marines", often given the derogatory nickname "Lobsters" by ordinary sailors. In 1855 the infantry forces were renamed the Royal Marines Light Infantry (RMLI) and in 1862 the name was slightly altered to Royal Marine Light Infantry. It was not until 1923 that the separate artillery and light infantry forces were formally amalgamated into the Corps of Royal Marines.
+^皇家海军陆战队炮兵（RMA）于 １８０４ 年成为独立单位。因其军服为皇家炮兵团之蓝色,该群体获得了「蓝衣海军陆战队员」的绰号;而身着英国步兵猩红色军服的步兵单元则被称为「红衣海军陆战队员」,常被普通水手冠以「龙虾」的蔑称。１８５５ 年,步兵部队改名为皇家海军陆战队轻步兵（RMLI）;１８６２ 年,名称略改为皇家海军陆战队轻步兵。直到 １９２３ 年,炮兵与轻步兵这两支独立部队才正式合并为皇家海军陆战队。
 ^
-^For the first part of the 20th Century, the Royal Marines' role was the traditional one of providing shipboard
-infantry for security, boarding parties and small-scale landings. The Marines' other traditional position on a Royal
-Navy ship is manning "A" turret. During the First World War, Royal Marines took part in the amphibious landing at
-Gallipoli in 1915, and, in 1918, led the raid at Zeebrugge.
+^在 ２０ 世纪前半段,皇家海军陆战队的角色仍是传统性地提供舰上步兵,
+负责安保、登船行动以及小规模登陆。其在皇家海军舰船上的另一传统位置
+是操作「A」炮塔。在第一次世界大战期间,皇家海军陆战队参加了 １９１５ 年
+加里波利的两栖登陆,并于 １９１８ 年率队袭击了泽布吕赫。
 
 
 #PRTO_British_Colonial_Infantry
-^The British Empire's Colonial Infantry unit is produced by their $LINK<colonies=GCON_Colony> as a supplement to the motherland's foot units.
+^大英帝国的殖民地步兵单位由其 $LINK<殖民地=GCON_Colony> 生产,作为本土步兵单位的补充。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解更多大英帝国步兵类单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:} ４
 
 
 #PRTO_British_Colonial_Cavalry
-^The British Empire's Colonial Calvary unit is produced by their $LINK<colonies=GCON_Colony> as a supplement to the motherland's horse units.
+^大英帝国的殖民地骑兵单位由其 $LINK<殖民地=GCON_Colony> 生产,作为本土骑兵单位的补充。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_British_Contd_2> to learn more about mounted units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British_Contd_２> 了解更多大英帝国骑乘单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:} ３ (More...)
 
 #DESC_PRTO_British_Colonial_Cavalry
-^Most of Britain's colonial cavalry served in India. The British Indian Army maintained scores of regiments of
-cavalry, officered by British and manned by Indian sowars (cavalrymen). The legendary exploits of this branch lives on
-in literature and early films.
+^英国殖民骑兵的大部分服役于印度。英国印度军队维持着数十个骑兵团,由英国人担任军官,印度索瓦尔(骑兵)担任士兵。这一兵种的传奇事迹至今仍流传于
+文学作品
+与早期电影之中。
 ^
-^Among the more famous regiments that continue to be figure in lineages of modern Indian
-and Pakistani Armies are:
+^在传承至今并继续列入现代印度与巴基斯坦陆军序列的著名团队中,
+包括:
 ^
-^Governor General's Bodyguard
-^Skinner's Horse (3rd Bengal Cavalry) (1st Duke of York's Own Bengal Cavalry)
-^Gardner's Lancers
-^Hodson's Horse (10th Duke of Cambridge's Own Bengal Lancers)
-^Probyn's Horse
-^Royal Deccan Horse
-^Poona Horse
-^Queen's Own Guides Cavalry
-^17th Bengal Lancers
-^1st Prince Albert Victor's Own Regiment of Cavalry, Punjab Frontier Force
+^总督直属卫队
+^斯金纳骑兵(第 ３ 孟加拉骑兵,即约克公爵第 １ 直属孟加拉骑兵)
+^加德纳枪骑兵
+^霍德森骑兵(剑桥公爵第 １０ 直属孟加拉枪骑兵)
+^普罗宾骑兵
+^皇家德干骑兵
+^浦那骑兵
+^女王直属向导骑兵
+^第 １７ 孟加拉枪骑兵
+^第 １ 阿尔伯特亲王维克托直属骑兵团(旁遮普边防部队)
 
 
 
 #PRTO_Canadian_Infantry
-^This is the first generation Canadian Infantry Unit, and it can only be built by the British Empire in Canada. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Canadian WWI Infantry unit=PRTO_Canadian_Infantry_WW1>.
+^这是第一代加拿大步兵单位,仅可由大英帝国在加拿大建造。可$LINK<升级=GCON_Upgrade>为$LINK<加拿大一战步兵单位=PRTO_Canadian_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类型单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值:} ５ (More...)
 
 #DESC_PRTO_Canadian_Infantry
-^In 1914 Canada had just over 3,000 regular soldiers. Based at harbor fortifications, the Canadian Army was backed up
-by a militia of local volunteers. Expecting a war in Europe, during the summer of 1914 the Canadian government asked
-for volunteers to join a Canadian Expeditionary Force (CEF).
+^１９１４ 年加拿大仅有３,０００ 余名正规军士兵。以港口防御工事为基地,加拿大陆军由地方志愿民兵作为后备。鉴于欧洲战事迫在眉睫,１９１４ 年夏加拿大政府征召
+志愿者
+加入加拿大远征军(CEF)。
 
 
 
-#PRTO_Canadian_Infantry_WW1
-^This is the second generation Canadian Infantry Unit. It can only be built by the British Empire in Canada and cannot
-be upgraded.
+#PRTO_Canadian_Infantry_WW１
+^这是第二代加拿大步兵单位。仅可由大英帝国在加拿大建造,且
+无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类型单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+^{常规总生命值:} ６ (More...)
 
-#DESC_PRTO_Canadian_Infantry_WW1
-^Over 30,000 Canadian soldiers reached Britain for training at Salisbury Plain in October 1914. Lieutenant-General William Anderson and the 1st Canadian Division arrived on the Western Front in February 1915 and immediately saw action at Ypres. Over the next two weeks the Canadians suffered 5,500 casualties. Men in Canada were enthusiastic volunteers and by 1916 two more divisions had been sent to France. Almost 600,000 Canadians joined the army during the First World War. Of these, 418,000 served overseas with the Canadian Expeditionary Force (CEF). The CEF had 210,000 casualties, of whom, 56,500 were killed in action.
+#DESC_PRTO_Canadian_Infantry_WW１
+^１９１４ 年１０ 月,逾 ３０,０００ 名加拿大士兵抵达英国,在索尔兹伯里平原受训。第 １ 加拿大师的威廉·安德森中将及其部队于 １９１５ 年 ２ 月抵达西线,并立即在伊珀尔投入战斗。此后两周内,加拿大部队伤亡达 ５,５００ 人。加拿大本土男性踊跃志愿参战,至 １９１６ 年又有两个师被派往法国。第一次世界大战期间,加拿大共计近 ６００,０００ 人参军。其中 ４１８,０００ 人随加拿大远征军(CEF)赴海外服役。CEF 共有 ２１０,０００ 人伤亡,其中 ５６,５００ 人阵亡。
 
 
 
 #PRTO_Canadian_Cavalry
-^This is the Canadian Cavalry (also called Canadian Mounted Infantry, or Mounties) unit. It can only be built by the British Empire in Canada and cannot be upgraded.
+^这是加拿大骑兵(亦称加拿大骑乘步兵或骑警)单位。仅可由大英帝国在加拿大建造,且无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:} $LINK<闪电攻击=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_British_Contd_2> to learn more about mounted units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British_Contd_２> 了解大英帝国骑乘单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:} ４
 
 
 
 #PRTO_Australian_Infantry
-^This is the first generation Australian Infantry unit, and it can only be built by the British Empire in Australia. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Australian Infantry WWI Unit=PRTO_Australian_Infantry_WW1>.
+^这是第一代澳大利亚步兵单位,仅可由大英帝国在澳大利亚建造。可$LINK<升级=GCON_Upgrade>为$LINK<澳大利亚一战步兵单位=PRTO_Australian_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类型单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值:} ５ (More...)
 
 #DESC_PRTO_Australian_Infantry
-^Australia's regular army was formed in 1901 and was backed-up by a part-time volunteer militia. All males of combat
-age were required by law to undertake military training on a regular basis. On the outbreak of the First World War the
-Australian government immediately offered to supply Britain with 20,000 troops. As the regular army was organised
-solely for home defence, a new overseas force, the Australian Imperial Force (AIF) was formed.
+^澳大利亚正规军于 １９０１ 年组建,由兼职志愿民兵作为后备。所有适龄男性
+依法须定期接受军训。第一次世界大战爆发之际,澳大利亚政府立即提议向英国
+提供 ２０,０００ 兵力。由于正规军仅用于本土防御,一支新的海外部队——澳大利亚
+帝国部队(AIF)随即组建。
 
 
 
-#PRTO_Australian_Infantry_WW1
-^This is the second generation Australian Infantry unit, and it can only be built by the British Empire in Australia. It does not upgrade.
+#PRTO_Australian_Infantry_WW１
+^这是第二代澳大利亚步兵单位,仅可由大英帝国在澳大利亚建造。不再升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类型单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+^{常规总生命值:} ６ (More...)
 
-#DESC_PRTO_Australian_Infantry_WW1
-^Australia's regular army was formed in 1901 and was backed-up by a part-time volunteer militia. All males of combat
-age were required by law to undertake military training on a regular basis. On the outbreak of the First World War the
-Australian government immediately offered to supply Britain with 20,000 troops. As the regular army was organised
-solely for home defence, a new overseas force, the Australian Imperial Force (AIF) was formed.
+#DESC_PRTO_Australian_Infantry_WW１
+^澳大利亚正规军于 １９０１ 年组建,由兼职志愿民兵作为后备。所有适龄男性
+依法须定期接受军训。第一次世界大战爆发之际,澳大利亚政府立即提议向英国
+提供 ２０,０００ 兵力。由于正规军仅用于本土防御,一支新的海外部队——澳大利亚
+帝国部队(AIF)随即组建。
 
 
 
 #PRTO_Australian_Cavalry
-^The Australian Light Horse Regiment is a cavalry unit, and it can only be built by the British Empire in Australia. It cannot be upgraded.
+^澳大利亚轻骑兵团为骑兵单位,仅可由大英帝国在澳大利亚建造。无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:} $LINK<闪电攻击=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_British_Contd_2> to learn more about mounted units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British_Contd_２> 了解大英帝国骑乘单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_Australian_Cavalry
-^The Australian Light Horse soldiers were mounted infantry who served during the Second Boer War and World War I. The
-Light Horse differed from cavalry in that they usually fought dismounted, using their horses as transport to the
-battlefield and as a means of swift disengagement when retreating or retiring.
+^澳大利亚轻骑兵为骑乘步兵,服役于第二次布尔战争及第一次世界大战。轻骑兵与
+骑兵的区别在于,他们通常以徒步方式作战,仅将马匹用作往返战场的运输工具,并在
+撤退或撤离时用于迅速脱离。
 
 
 
 #PRTO_Highlander
-^The Scottish Highlander Infantry is a specialized Infantry unit with higher attack and defense values. It cannot be built, but is instead auto-produced by the $LINK<Royal Highland Regimental HQ wonder=BLDG_Highlander> every 12 turns.
+^苏格兰高地步兵为具备较高攻防数值的特种步兵单位。无法建造,而是由$LINK<皇家高地团团部奇观=BLDG_Highlander>每 １２ 回合自动产出。
 ^
-^{Bonuses:} None 
+^{加成:} 无 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类型单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 6
+^{常规总生命值:} ６
 
 #DESC_PRTO_Highlander
-^During World War I the 25 battalions of Black Watch fought mainly in France and Flanders, except for the 2nd Battalion which fought in Mesopotamia and Palestine, and the 10th Battalion, which was in the Balkans. Only the 1st and 2nd battalions were regulars, with the rest either part of the Territorial Force or New Army. The Black Watch served with the British 51st (Highland) Division (World War I).
+^第一次世界大战期间,黑卫团的 ２５ 个营主要在法国及佛兰德作战,唯第 ２ 营于美索不达米亚与巴勒斯坦作战,第 １０ 营则驻扎于巴尔干。仅第 １ 营与第 ２ 营为正规军,其余各营或属地方军,或属新军。黑卫团服役于英国第 ５１(高地)师(第一次世界大战)。
 
 
 
 #PRTO_NZ_Infantry
-^This is the first generation New Zealand Infantry unit, and it can only be built by the British Empire in New Zealand. It $LINK<upgrades=GCON_Upgrade> to the $LINK<New Zealand Infantry WWI Unit=PRTO_NZ_Infantry_WW1>.
+^这是第一代新西兰步兵单位,仅可由大英帝国在新西兰建造。可$LINK<升级=GCON_Upgrade>为$LINK<新西兰一战步兵单位=PRTO_NZ_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类型单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值:} ５ (More...)
 
 #DESC_PRTO_NZ_Infantry
-^From the age of twelve all males in New Zealand received military training. In 1911 New Zealand formed a 25,000,
-part-time national militia. Most of the men who volunteered to join the New Zealand Expeditionary Force (NZEF) in
-August 1914 came from this Territorial Army.
+^新西兰自 １２ 岁起对所有男性实施军训。１９１１ 年新西兰组建了一支 ２５,０００ 人的
+兼职国民民兵。１９１４ 年 ８ 月志愿加入新西兰远征军(NZEF)者多来自这支
+地方军。
 
 
 
-#PRTO_NZ_Infantry_WW1
-^This is New Zealand's second generation Infantry unit, and it can only be built by the British Empire in New Zealand. It cannot be upgraded.
+#PRTO_NZ_Infantry_WW１
+^这是新西兰第二代步兵单位,仅可由大英帝国在新西兰建造。无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类型单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+^{常规总生命值:} ６ (More...)
 
-#DESC_PRTO_NZ_Infantry_WW1
-^The New Zealand Expeditionary Force was joined with the Australian Imperial Force in Australia. The two forces were sent to Egypt for training with British weapons. It was decided to put Australian and New Zealand forces together to form the Australian and New Zealand Army Corps (ANZAC). Some were used to defend Suez but most of them were sent to the Gallipoli Front. The ANZACs suffered over 33,600 losses (over one-third killed) by the time they were ordered to withdraw in January 1916. The New Zealand troops were then transferred to the Western Front in France.
+#DESC_PRTO_NZ_Infantry_WW１
+^新西兰远征军于澳大利亚与澳大利亚帝国部队合流。两军赴埃及接受英式武器训练。澳新部队被合编为澳大利亚与新西兰军团(ANZAC)。部分部队用于保卫苏伊士,但主力被派往加利波利前线。１９１６ 年 １ 月奉命撤退时,ANZAC 部队已损失逾 ３３,６００ 人(逾三分之一阵亡)。此后,新西兰部队被调往法国西线。
 ^
-^During the First World War over 124,000 New Zealanders, almost 10 per cent of the population, joined the army. Of
-these, 100,000 served overseas and the high percentage who served on the front-line is reflected in the fact that they
-suffered 58,000 casualties, including 17,000 men killed.
+^第一次世界大战期间,逾 １２４,０００ 名新西兰人(约占总人口的十分之一)参军。其中
+１００,０００ 人赴海外作战,其前线服役比例之高,在伤亡数据中尤为明显——新西兰部队伤亡达 ５８,０００ 人,其中 １７,０００ 人阵亡。
+
 
 
 #PRTO_NZ_Cavalry
-^The New Zealand Light Horse Regiment is a cavalry unit, and it can only be built by the British Empire in New Zealand. It cannot be upgraded.
+^新西兰轻骑兵团为骑兵单位,仅可由大英帝国在新西兰建造。无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:} $LINK<闪电攻击=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_British_Contd_2> to learn more about mounted units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British_Contd_２> 了解大英帝国骑乘单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_NZ_Cavalry
-^The NZ Light Horse soldiers were mounted infantry who served during the Second Boer War and World War I. The
-Light Horse differed from cavalry in that they usually fought dismounted, using their horses as transport to the
-battlefield and as a means of swift disengagement when retreating or retiring.
+^新西兰轻骑兵为骑乘步兵,服役于第二次布尔战争及第一次世界大战。轻骑兵与
+骑兵的区别在于,他们通常以徒步方式作战,仅将马匹用作往返战场的运输工具,
+并在撤退或撤离时用于迅速脱离。
 
 
 #PRTO_British_Indian_Infantry
-^This is the first generation British Indian Infantry unit. It can only be built in India by the British Empire, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<British Indian Infantry WW1 Unit=PRTO_Indian_Infantry_WW1>.
+^这是第一代英属印度步兵单位。仅能由大英帝国在印度建造,可$LINK<升级=GCON_Upgrade>为 $LINK<一战英属印度步兵单位=PRTO_Indian_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_British_Indian_Infantry
-^The Indian Army was reorganized by Lord Kitchener while he was commander-in-chief in India (1902-09). Kitchener
-established an army of 10 divisions (155,000) backed by an internal security force of some 80,000 troops. About a
-quarter of the infantry and cavalry troops and almost all artillery personnel in the army were British.
+^印度军队在其驻印总司令基钦纳勋爵任内（１９０２-０９ 年）进行了重组。基钦纳
+建立起一支由 １０ 个师（１５５,０００ 人）组成的野战军,并辅以约 ８０,０００ 人的内部治安部队。军中约
+四分之一的步兵与骑兵,以及几乎全部炮兵人员皆为英军。
 
 
-#PRTO_Indian_Infantry_WW1
-^This is the second generation British Indian Infantry Unit. It can only be built in India by the British Empire and
-cannot be upgraded.
+#PRTO_Indian_Infantry_WW１
+^这是第二代英属印度步兵单位。仅能由大英帝国在印度建造,且
+无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:} ４ (More...)
 
-#DESC_PRTO_Indian_Infantry_WW1
-^By November 1918 the Indian Army contained 573,000 men and more than 1.3 million men served during wartime, of whom
-about 72,000 men were killed.
+#DESC_PRTO_Indian_Infantry_WW１
+^至 １９１８ 年 １１ 月,印度军队已扩充至 ５７３,０００ 人,战时服役总人数逾 １３０ 万,其中
+约 ７２,０００ 人阵亡。
 
 
 
 #PRTO_EEF_Infantry
-^This unit can not be built although it is autoproduced by $LINK<Egyptian Exp Force=BLDG_Egyptian_Exp_Force> wonder. 
+^该单位无法建造,但由 $LINK<埃及远征军=BLDG_Egyptian_Exp_Force> 奇观自动生产。 
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_EEF_Infantry
-^Egyptian Expeditionary Force formed in March 1916 to command the growing British military forces in Egypt. It was originally commanded by Sir Archibald Murray, later by Edmund Allenby. It consisted of the British XX and XXI Infantry Corps, along with several divisions of cavalry. Though the force initially consisted mostly of British and Egyptian troops, most of these were sent to the Western Front to help repel Germany's Spring Offensive. In the meantime, new troops were then dispatched from India, Australia, and New Zealand, and Anzacs in particular made up a large portion of the army. The force also included a small contingent of French and Italian troops. The force's role evolved from a defense of Egypt to the invasion of Palestine which involved entering Jerusalem on December 11, 1917 during World War I, and Allenby's successful campaign of 1918, resulting in the capture of Damascus.
+^埃及远征军组建于 １９１６ 年 ３ 月,以统辖日益壮大的驻埃及英军部队。其首任司令为阿奇博尔德·默里爵士,后由埃德蒙·艾伦比接任。下辖英国第 ２０ 与第 ２１ 步兵军,以及若干骑兵师。该部队起初主要由英军与埃军组成,但其中大部被调往西线以协助抵御德军春季攻势。其间,从印度、澳大利亚与新西兰陆续调入新部队,其中澳新军团士兵尤占该军的大宗。部队中还编有少量法军与意军分遣队。该部队的任务由防御埃及逐步演变为入侵巴勒斯坦,并于 １９１７ 年 １２ 月 １１ 日在一战中进入耶路撒冷,随后于 １９１８ 年发动艾伦比的胜利攻势,攻克大马士革。
 
 
 
-#PRTO_S_African_Infantry_WW1
-^This unit can not be built although it is autoproduced by $LINK<Union Defense Force=BLDG_Union_Defense_Force> wonder. 
+#PRTO_S_African_Infantry_WW１
+^该单位无法建造,但由 $LINK<南非联邦国防军=BLDG_Union_Defense_Force> 奇观自动生产。 
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5
+{常规总生命值:} ５
 
 
 #PRTO_British_Askari
-^The British Askari WWI is a British East African native colonial troop. The $LINK<King's African Rifles Wonder=BLDG_KAR> produces one of these units every 10 turns, and they do not upgrade.
+^英军阿斯卡里一战单位是英属东非的本土殖民部队。$LINK<国王非洲步枪队总部奇观=BLDG_KAR> 每 １０ 回合生产一队该单位,且不可升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about ground units for the British. 
+^点击 $LINK<此处=GCON_Ground_British> 了解英国地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:} ４ (More...)
 
 #DESC_PRTO_British_Askari
-^The British Imperial British East African Company raised units of askaris from amongst the Swahili people, the Sudanese and Somalis. There was no official uniform, nor standardised weaponry. Many of the askaris campaigned in their native dress. Officers wore civilian clothes. From 1895 the British askaris were organised into a regular, uniformed force called the East African Rifles, later part of the King's African Rifles. The designation of "askari" was retained for locally recruited personnel in the King's African Rifles, smaller military units and colonial police forces until the end of British rule in Kenya, Tanganyika and Uganda during the period 1961-63.
+^大英帝国英属东非公司从斯瓦希里人、苏丹人与索马里人中招募阿斯卡里组成部队。该部队既无统一制服,也无制式武器。许多阿斯卡里以本土装束作战,军官则着便装。自 １８９５ 年起,英属阿斯卡里被整编为一支身着统一制服的正规部队——东非来复枪团,后并入国王非洲步枪队。「阿斯卡里」这一称谓沿用至国王非洲步枪队的小型军事单位及殖民地警察部队的本地招募人员,直至 １９６１-６３ 年英国统治在肯尼亚、坦噶尼喀与乌干达终结。
 
-#PRTO_British_Askari_1895
-^The British Askari 1895 is a British East African native colonial troop. The $LINK<British East Africa Wonder=BLDG_British_East_Africa> produces one of these units every 32 turns, and they do not upgrade.
+#PRTO_British_Askari_１８９５
+^英军 １８９５ 年型阿斯卡里是英属东非的本土殖民部队。$LINK<英属东非奇观=BLDG_British_East_Africa> 每 ３２ 回合生产一队该单位,且不可升级。
 ^
-^{Bonuses:} None 
+{加成:} 无 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about ground units for the British.  
+^点击 $LINK<此处=GCON_Ground_British> 了解英国地面单位的更多信息。  
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:} ４ (More...)
 
-#DESC_PRTO_British_Askari_1895
-^The British Imperial British East African Company raised units of askaris from amongst the Swahili people, the Sudanese and Somalis. There was no official uniform, nor standardised weaponry. Many of the askaris campaigned in their native dress. Officers wore civilian clothes. From 1895 the British askaris were organised into a regular, uniformed force called the East African Rifles, later part of the King's African Rifles. The designation of "askari" was retained for locally recruited personnel in the King's African Rifles, smaller military units and colonial police forces until the end of British rule in Kenya, Tanganyika and Uganda during the period 1961-63.
+#DESC_PRTO_British_Askari_１８９５
+^大英帝国英属东非公司从斯瓦希里人、苏丹人与索马里人中招募阿斯卡里组成部队。该部队既无统一制服,也无制式武器。许多阿斯卡里以本土装束作战,军官则着便装。自 １８９５ 年起,英属阿斯卡里被整编为一支身着统一制服的正规部队——东非来复枪团,后并入国王非洲步枪队。「阿斯卡里」这一称谓沿用至国王非洲步枪队的小型军事单位及殖民地警察部队的本地招募人员,直至 １９６１-６３ 年英国统治在肯尼亚、坦噶尼喀与乌干达终结。
 
 
 #DESC_PRTO_British_Askari
-^The British Imperial British East African Company raised units of askaris from amongst the Swahili people, the Sudanese and Somalis. There was no official uniform, nor standardised weaponry. Many of the askaris campaigned in their native dress. Officers wore civilian clothes. From 1895 the British askaris were organised into a regular, uniformed force called the East African Rifles, later part of the King's African Rifles. The designation of "askari" was retained for locally recruited personnel in the King's African Rifles, smaller military units and colonial police forces until the end of British rule in Kenya, Tanganyika and Uganda during the period 1961-63.
+^大英帝国英属东非公司从斯瓦希里人、苏丹人与索马里人中招募阿斯卡里组成部队。该部队既无统一制服,也无制式武器。许多阿斯卡里以本土装束作战,军官则着便装。自 １８９５ 年起,英属阿斯卡里被整编为一支身着统一制服的正规部队——东非来复枪团,后并入国王非洲步枪队。「阿斯卡里」这一称谓沿用至国王非洲步枪队的小型军事单位及殖民地警察部队的本地招募人员,直至 １９６１-６３ 年英国统治在肯尼亚、坦噶尼喀与乌干达终结。
 
-#PRTO_Irish_Infantry_WW1
-^The Irish Infantry WW1 is a regular in the British Army. The $LINK<36th (Ulster) Division HQ Wonder=BLDG_36th_Ulster> produces one of these units every 12 turns, and they do not upgrade.
+#PRTO_Irish_Infantry_WW１
+^一战爱尔兰步兵是英军中的常规部队。$LINK<第 ３６（阿尔斯特）师总部奇观=BLDG_３６th_Ulster> 每 １２ 回合生产一队该单位,且不可升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about ground units for the British.  
+^点击 $LINK<此处=GCON_Ground_British> 了解英国地面单位的更多信息。  
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:} ４ (More...)
 
-#DESC_PRTO_Irish_Infantry_WW1
-^Irish volunteers to the British cause in the Great War were apportioned into Kitchener's "New Army" model that was adopted in the wake of the outbreak of the Great War in 1914. Forces were drawn primarily from Northern Ireland although there were some from the lower counties that volunteered (a fraction though compared with the 'Unionists' in Northern Ireland). The Kitchener plan for reorganization of the British Army included the formation of six (6) 'Army Groups' that were labeled K1 through K6. Each group consisted of six (6) whole divisions and their accompanying artillery, cavalry, and staff attachments. The 10th (Irish) Division served in K1, the 16th (Irish) Division was assigned to Army Group K2, and the 36th (Ulster) Division with K6. 
+#DESC_PRTO_Irish_Infantry_WW１
+^响应大英事业的志愿爱尔兰人,在 １９１４ 年大战爆发后,被纳入了基钦纳所推行的「新军」模式。部队主要来自北爱尔兰,虽也有少量来自南部诸郡的志愿者（其人数相较北爱尔兰的「统一派」仍属少数）。基钦纳的英军重组计划包括组建 ６ 支「集团军」,编号 K１ 至 K６。每支集团军下辖 ６ 个完整的师,以及随属的炮兵、骑兵与参谋部。第 １０（爱尔兰）师隶属 K１,第 １６（爱尔兰）师隶属 K２,第 ３６（阿尔斯特）师隶属 K６。 
 ^
-^Captain Wilfred Spender of the Ulster Division's HQ staff after the Battle of the Somme was quoted in the press as saying, "I am not an Ulsterman but yesterday, the 1st. July, as I followed their amazing attack, I felt that I would rather be an Ulsterman than anything else in the world." The final sentences of Captain Wilfred Spender's account furthered his viewpoint:
+^阿尔斯特师总部参谋部的 Wilfred Spender 上尉在索姆河战役后被报界引述：「我并非阿尔斯特人,但昨日,即 ７ 月 １ 日,当我目睹他们惊人的冲锋时,我深感世上再无比身为阿尔斯特人更令人自豪之事。」Spender 上尉记述的末段进一步阐明其观感:
 ^
-^"The Ulster Division has lost more than half the men who attacked and, in doing so, has sacrificed itself for the Empire which has treated them none too well. The much derided Ulster Volunteer Force has won a name which equals any in history. Their devotion, which no doubt has helped the advance elsewhere, deserved the gratitude of the British Empire. It is due to the memory of these brave fellows that their beloved Province [sic] shall be fairly treated."
+^「阿尔斯特师已折损逾半数投入进攻的官兵,他们为帝国献出了自己——而帝国对他们一向不善。那个饱受讥讽的阿尔斯特志愿军,赢得了史册上任何部队都无愧承受的声名。他们的忠诚无疑有助他处的推进,亦应受大英帝国之感念。为告慰这些勇士英灵,他们的挚爱省份[原文如此]理应获得公正之对待。」
 ^
-^After the war had ended, King George V paid tribute to the 36th Division saying, "Throughout the long years of struggle ... the men of Ulster have proved how nobly they fight and die ...".
+^大战结束后,国王乔治五世向第 ３６ 师致敬,言道：「在漫长的征战岁月里……阿尔斯特健儿已证明,他们何其英勇地奋战与捐躯……」。
 
 
-#PRTO_Gurkha_1895
-^This is a first generation unit that can't be built. It's autoproduced by the $LINK<British India wonder=BLDG_British_India> in Calcutta, India.
+#PRTO_Gurkha_１８９５
+^这是一支无法建造的第一代单位。由印度加尔各答的 $LINK<英属印度奇观=BLDG_British_India> 自动生产。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:} ４ (More...)
 
-#DESC_PRTO_Gurkha_1895
-^From the end of the Indian Rebellion of 1857 until the start of the First World War the Gurkha Regiments saw active service in Burma, Afghanistan, the North-East Frontier and the North-West Frontiers of India, Malta (the Russo-Turkish War, 1877-78), Cyprus, Malaya, China (the Boxer Rebellion of 1900) and Tibet (Younghusband's Expedition of 1905). Between 1901 and 1906, the Gurkha regiments were renumbered from the 1st to the 10th and redesignated as the Gurkha Rifles. In this time, the Brigade of Gurkhas, as the regiments came to be collectively known, was expanded to twenty battalions within the ten regiments.
+#DESC_PRTO_Gurkha_１８９５
+^自 １８５７ 年印度民族大起义结束,直至一战爆发前夕,廓尔喀团队曾在缅甸、阿富汗、东北边境与印度西北边境、马耳他（１８７７-７８ 年俄土战争）、塞浦路斯、马来亚、中国（１９００ 年义和团事变）以及西藏（１９０５ 年荣赫鹏远征）中执行任务。１９０１ 至 １９０６ 年间,廓尔喀团队由 １ 至 １０ 重新编号,并改称廓尔喀来复枪团。在此期间,廓尔喀旅——廓尔喀团队的总称——扩充至下辖 １０ 个团的 ２０ 个营。
 
 
 #PRTO_Gurkha
-^This is a second generation unit that can't be built. It's autoproduced by the $LINK<Brigade of Gurkhas HQ wonder=BLDG_Gurkha>
+^这是一支无法建造的第二代单位。由 $LINK<廓尔喀旅总部奇观=BLDG_Gurkha> 自动生产。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_British> to learn more about infantry-type units for the British Empire. 
+^点击 $LINK<此处=GCON_Ground_British> 了解大英帝国步兵类单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规总生命值:} ５ (More...)
 
 #DESC_PRTO_Gurkha
-^During World War I (1914-18), more than 200,000 Gurkhas served in the British Army, suffering approximately 20,000 casualties, and receiving almost 2,000 gallantry awards. The number of Gurkha battalions was increased to thirty-three, and Gurkha units were placed at the disposal of the British high command by the Nepalese government for service on all fronts. Many Nepalese volunteers served in noncombat roles, serving in units such as the Army Bearer Corps and the labour battalions, but there were also large numbers that served in combat in France, Turkey, Palestine, and Mesopotamia. They served on the battlefields of France in the Loos, Givenchy, Neuve Chapelle and Ypres; in Mesopotamia, Persia, Suez Canal and Palestine against Turkish advance, Gallipoli and Salonika. One detachment served with Lawrence of Arabia, while during the Battle of Loos (June-December 1915) a battalion of the 8th Gurkhas fought to the last man, hurling themselves time after time against the weight of the German defences, and in the words of the Indian Corps commander, Lieutenant-General Sir James Willcocks, "... found its Valhalla". During the ultimately unsuccessful Gallipoli campaign in 1915, the Gurkhas were among the first to arrive and the last to leave. The 1st/6th Gurkhas, having landed at Cape Helles, led the assault during the first major operation to take out a Turkish high point, and in doing so captured a feature that later became known as "Gurkha Bluff". At Sari Bair they were the only troops in the whole campaign to reach and hold the crest line and look down on the Straits, which was the ultimate objective. The 2nd Battalion of the 3rd Gurkha Rifles (2nd/3rd Gurkha Rifles) was involved in the conquest of Baghdad. Following the end of the war, the Gurkhas were returned to India and during the interwar years, they were largely kept away from the internal strife and urban conflicts of the sub-continent, instead being employed largely on the frontiers and in the hills where fiercely independent tribesmen were a constant source of troubles. As such, between the World Wars, the Gurkha regiments fought in the Third Afghan War in 1919 and then participated in numerous campaigns on the North-West Frontier, mainly in Waziristan, where they were employed as garrison troops defending the frontier, keeping the peace amongst the local populace and keeping the lawless and often openly hostile Pathan tribesmen in check. During this time the North-West Frontier was the scene of considerable political and civil unrest and the troops stationed at Razmak, Bannu and Wanna saw an extensive amount of action.
+^一战期间（１９１４-１８ 年）,逾 ２００,０００ 名廓尔喀人服役于英军,阵亡约 ２０,０００ 人,获颁近 ２,０００ 项英勇嘉奖。廓尔喀营的数量增至 ３３ 个,尼泊尔政府将廓尔喀部队交由英军最高指挥部支配,以供各战线调遣。众多尼泊尔志愿者担任非战斗角色,在陆军担架兵团与劳工营等单位中服役,但也有大批人员在法国、土耳其、巴勒斯坦与美索不达米亚参与战斗。他们转战于法国的洛斯、纪梵希、讷韦沙佩勒与伊普尔等地;在美索不达米亚、波斯、苏伊士运河与巴勒斯坦抗击土耳其的推进;亦奋战于加里波利与萨洛尼卡。一支分遣队随「阿拉伯的劳伦斯」作战;而在 １９１５ 年 ６-１２ 月的洛斯战役中,第 ８ 廓尔喀团的一个营战至最后一人,屡次向德军坚固防线发起冲锋,正如印度军团司令詹姆斯·威尔科克斯中将所言,他们「……步入了英灵殿」。在 １９１５ 年最终未能奏功的加里波利战役中,廓尔喀部队既是最先抵达者,亦是最后撤离者。第 １/６ 廓尔喀团在海角之滩登陆后,率先发起首场旨在夺取一处土耳其制高点的重大作战,顺势夺取了后来被称为「廓尔喀崖」的高地。在萨里巴尔,他们成为整场战役中唯一抵达并守住山脊线、俯瞰海峡（即最终目标）的部队。第 ３ 廓尔喀来复枪团第 ２ 营（第 ２/３ 廓尔喀来复枪团）则参与了攻克巴格达之役。战争结束后,廓尔喀部队返回印度。在两次世界大战之间的岁月里,他们大多被调离次大陆内部纷争与城市冲突,转而在边境与山区执行任务。他们继续驻扎在边界哨所与山间兵站,以维护英属印度的北部疆域。然而,廓尔喀部队亦曾在 １９１８-２２ 年间第三度进入美索不达米亚,协助镇压当地的部落叛乱;并在 １９１９ 年驻防阿富汗,其中第 ２/３ 廓尔喀来复枪团与第 １/２ 廓尔喀来复枪团参与了胜利的瓦齐里斯坦战役。
 
-;   _____________________________________ CENTRAL AMERICAN GROUND UNITS _____________________________________________
+;   _____________________________________ 中美洲地面单位 _____________________________________________
 
 
 
 #PRTO_C_American_Rifleman
-^This is the first generation infantry Unit for Central America, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Central American Infantry=PRTO_C_American_Infantry>.
+^这是中美洲的第一代步兵单位,可$LINK<升级=GCON_Upgrade>为 $LINK<中美洲步兵=PRTO_C_American_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_C_America> to learn more about ground units for Central America. 
+^点击 $LINK<此处=GCON_C_America> 了解中美洲地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 4
+{常规总生命值:} ４
 
 
 
 #PRTO_C_American_Infantry
-^This is the second generation infantry unit for Central America. It cannot be upgraded.
+^这是中美洲的第二代步兵单位,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:} $LINK<可编军=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_C_America> to learn more about ground units for Central America. 
+^点击 $LINK<此处=GCON_C_America> 了解中美洲地面单位的更多信息。 
 ^
-^{Total Hit Points @ Regular:} 5
+{常规总生命值:} ５
 
 
 
-;   ____________________________________________ CHILEAN GROUND UNITS _____________________________________________
+;   ____________________________________________ 智利地面单位 _____________________________________________
 
 
 
