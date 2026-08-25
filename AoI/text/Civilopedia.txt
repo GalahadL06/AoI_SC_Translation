@@ -9175,1407 +9175,1407 @@ L 级=PRTO_Improved_L>潜艇。
 ^{常规生命值：}２(More...)
 
 #DESC_PRTO_Argus_Hull
-^{General characteristics}:
+{基本参数}:
 ^
-^Displacement: 14,450 tons standard, 15,775 tons loaded
-^Length: 566 ft (173 m) overall; flight deck 470 ft (140 m) 
-^Beam: 68 ft 0 in (20.7 m) 
-^Flight Deck 85 ft (26 m) 
-^Draught: 21 ft 0 in (6.4 m)
-^Propulsion: Twelve cylindrical boilers; four Parsons geared turbines @ 20,000 hp, four shafts
-^Speed: 20.75 knots (38.43 km/h) 
-^Range: 4,370 nautical miles (8,090 km) at 16 knots (30 km/h) 
-^Complement: 401 (total); 272, excluding air group 
-^Armament: four 1 x 4" AA; four machine-guns; four Lewis guns
-^Aircraft carried: up to 18 (normal) or 20 (maximum)
+^排水量：１４，４５０吨（标准） １５，７７５吨（满载）
+^全长：５６６英尺（１７３米）总长；飞行甲板４７０英尺（１４０米） 
+^型宽：６８英尺 ０英寸（２０.７米） 
+^飞行甲板：８５英尺（２６米） 
+^吃水：２１英尺 ０英寸（６.４米）
+^动力：１２台圆筒形锅炉；４台帕森斯减速齿轮轮机＠２０，０００马力，４轴
+^航速：２０.７５节（３８.４３千米／小时） 
+^航程：４，３７０海里（８，０９０千米）＠１６节（３０千米／小时） 
+^编制：４０１（总计）；２７２（不含航空队） 
+^武器：４门１联装４英寸防空炮；４挺机枪；４挺路易斯机枪
+^载机量：最多１８架（正常）或２０架（最大）
 
 
 #PRTO_Argus
-^This is the British Empire's first generation aircraft carrier, and it cannot be upgraded. It carries three $LINK<naval aircraft=GCON_NavAv>.
+^这是大英帝国的第一代航空母舰，无法升级。它搭载三架$LINK<海军航空兵=GCON_NavAv>。
 ^
-^{Bonuses:} $LINK<Carrier=GCON_Carrier>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成：}$LINK<航空母舰=GCON_Carrier>;$LINK<防空防御=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_British> to learn more about the generational evolution of the Royal Naval Air Service in AoI. (More...) 
+^点击$LINK<此处=GCON_Naval_Aviation_British>了解皇家海军航空兵在帝国时代(AoI)中的世代演变。(More...) 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值：}４(More...)
 
 #DESC_PRTO_Argus
-^HMS Argus was a British aircraft carrier from 1918 until 1944. She was the world's first example of what is now the standard pattern of aircraft carrier, with a "flush deck" enabling wheeled aircraft to take-off and land. Argus had the nickname "Ditty Box" due to its similarity to the article of a sailor's kit.Argus was launched 2 December 1917 and was commissioned 6 September 1918, just before the end of the First World War. Due to her small size (approx. 14,000 tonnes) and relatively slow speed, she was of limited use as a combat vessel. Instead, she was used primarily to develop the techniques of aircraft carrier combat and train aviators in the operation of aircraft at sea. This is a "King" unit.
+^HMS Argus 号是大英帝国于１９１８年至１９４４年间服役的一艘航空母舰。她是世界上第一艘采用如今已成为标准航空母舰样式的航母（其"直通式甲板"使轮式飞机得以起降。Argus 号因其外形酷似水兵随身工具箱而获得绰号"小工具箱"。Argus 号于１９１７年１２月２日下水，并于１９１８年９月６日）一战结束前不久，，正式服役。由于其吨位较小（约１４，０００吨）且航速较慢，作为战斗舰艇使用价值有限。因此，她主要用于发展航空母舰作战技术及训练飞行员在海上操作飞机。这是一个国王单位。
 ^
-^{General characteristics}:
+{基本参数}:
 ^
-^Displacement: 14,450 tons standard, 15,775 tons loaded
-^Length: 566 ft (173 m) overall; flight deck 470 ft (140 m) 
-^Beam: 68 ft 0 in (20.7 m) 
-^Flight Deck 85 ft (26 m) 
-^Draught: 21 ft 0 in (6.4 m)
-^Propulsion: Twelve cylindrical boilers; four Parsons geared turbines @ 20,000 hp, four shafts
-^Speed: 20.75 knots (38.43 km/h) 
-^Range: 4,370 nautical miles (8,090 km) at 16 knots (30 km/h) 
-^Complement: 401 (total); 272, excluding air group 
-^Armament: four 1 x 4" AA; four machine-guns; four Lewis guns
-^Aircraft carried: up to 18 (normal) or 20 (maximum)
+^排水量：１４，４５０吨（标准） １５，７７５吨（满载）
+^全长：５６６英尺（１７３米）总长；飞行甲板４７０英尺（１４０米） 
+^型宽：６８英尺 ０英寸（２０.７米） 
+^飞行甲板：８５英尺（２６米） 
+^吃水：２１英尺 ０英寸（６.４米）
+^动力：１２台圆筒形锅炉；４台帕森斯减速齿轮轮机＠２０，０００马力，４轴
+^航速：２０.７５节（３８.４３千米／小时） 
+^航程：４，３７０海里（８，０９０千米）＠１６节（３０千米／小时） 
+^编制：４０１（总计）；２７２（不含航空队） 
+^武器：４门１联装４英寸防空炮；４挺机枪；４挺路易斯机枪
+^载机量：最多１８架（正常）或２０架（最大）
 
 #PRTO_Hermes
-^The Hermes-class is a second generation British carrier design, and it cannot be upgraded. It carries four $LINK<naval aircraft=GCON_NavAv>.
+^赫尔墨斯级是大英帝国的第二代航空母舰设计，无法升级。它搭载四架$LINK<海军航空兵=GCON_NavAv>。
 ^
-^{Bonuses:} $LINK<Carrier=GCON_Carrier>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成：}$LINK<航空母舰=GCON_Carrier>;$LINK<防空防御=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_Naval_Aviation_British> to learn more about the generational evolution of the Royal Naval Air Service in AoI. (More...) 
+^点击$LINK<此处=GCON_Naval_Aviation_British>了解皇家海军航空兵在帝国时代(AoI)中的世代演变。(More...) 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值：}５(More...)
 
 #DESC_PRTO_Hermes
-^The HMS Hermes of the British Royal Navy was the first ship in any navy to be designed and built as an aircraft carrier, although the Imperial Japanese Navy's Hosho was the first to be commissioned. The design of Hermes preceded and influenced that of the Hosho, and while she was launched before the Hosho was laid down, her commissioning did not occur until more than six months after the Hosho. Like Hosho, Hermes was based on a cruiser-type hull, and the design incorporated lessons learned from the operation of the earlier carriers such as HMS Furious and HMS Argus. Notably, this included a full-length flush flight deck and an island superstructure and funnel to starboard. The latter innovation allowed the ship to be conned effectively but did not interfere with air operations. The logic behind placing it to starboard was that early aircraft were powered by rotary engines that rotated in a clockwise manner (when viewed from the rear). The whirling mass generated considerable torque, and aircraft tended to yaw to their left upon take off. It was therefore desirable that they would turn away from any potential obstructions.
+^英国皇家海军的 HMS Hermes 号是任何海军中第一艘被设计并建造为航空母舰的舰艇，尽管日本帝国海军的凤翔号是首艘服役的航母。Hermes 号的设计先于并影响了凤翔号的设计，虽然她在凤翔号铺设龙骨之前下水，但其服役时间却比凤翔号晚了六个月以上。与凤翔号相似，Hermes 号基于巡洋舰型船体建造，其设计吸取了从 HMS Furious 和 HMS Argus 等早期航母运营中总结的经验教训。值得注意的是，该设计采用了全长直通式飞行甲板，以及位于右舷的舰岛上层建筑与烟囱。后者创新使得该舰得以有效操控，但又不妨碍航空作业。将其设置在右舷的逻辑是：早期飞机由旋转式发动机驱动，从后向前看为顺时针旋转。旋转质量产生相当大的扭矩，飞机起飞时往往向左偏航。因此，使飞机在起飞时远离任何潜在障碍物是合乎需要的。
 ^
-^{General characteristics}:
+{基本参数}:
 ^
-^Displacement: 10,850 tons standard, 13,000 tons loaded
-^Length: 182.3 metres (598 feet) 
-^Beam: 21.4 metres (70 feet) 
-^Draught: 5.7 metres (19 feet)
-^Propulsion: geared Parson steam turbines, two shafts, 6 boilers; 40,000shp (29,828kW)
-^Speed: 25 knots (46 km/h)
-^Complement: 664 excluding aircrew 
-^Armament:   six 5.5-inch (14cm) guns, Three 4-inch (10.2cm) AA guns
-^Armour:  Belt 51-76mm (2-3 inches), Hangar deck 25mm (1 inches), shields 25mm (1 inch)
-^Aircraft carried: Up to 20
+^排水量：１０，８５０吨（标准） １３，０００吨（满载）
+^全长：１８２.３米（５９８英尺） 
+^型宽：２１.４米（７０英尺） 
+^吃水：５.７米（１９英尺）
+^动力：帕森斯减速齿轮蒸汽轮机，２轴，６台锅炉；４０，０００轴马力（２９，８２８千瓦）
+^航速：２５节（４６千米／小时）
+^编制：６６４人（不含空勤人员） 
+^武器：６门５.５英寸（１４厘米）炮，３门４英寸（１０.２厘米）防空炮
+^装甲：舷侧５１－７６毫米（２－３英寸），机库甲板２５毫米（１英寸），护盾２５毫米（１英寸）
+^载机量：最多２０架
 
 
-; ________________________________________ CHILEAN NAVAL UNITS ________________________________
+; ________________________________________ 智利海军单位 ________________________________
 
 
 #PRTO_TB_Chile
-^Some are pre-placed; they can be built and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Almirante Lynch-class destroyer=PRTO_Lynch>.
+^部分为预设单位；它们可以建造，并$LINK<升级=GCON_Upgrade>为$LINK<阿尔米兰特·林奇级驱逐舰=PRTO_Lynch>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>
+{加成：}$LINK<控制范围=GCON_ZOC>
 ^
-^Click $LINK<here=GCON_Sea_Chile> to learn more about Chilean sea units in AoI.
+^点击$LINK<此处=GCON_Sea_Chile>了解智利在帝国时代(AoI)中的海军单位。
 ^
-^{Total Hit Points @ Regular:} 2
+{常规生命值：}２
 
 
 #PRTO_Lynch
-^The Almirante Lynch-class is Chile's first generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Almirante Williams-class=PRTO_Williams> destroyer.
+^阿尔米兰特·林奇级是智利的第一代驱逐舰，$LINK<升级=GCON_Upgrade>为$LINK<阿尔米兰特·威廉姆斯级=PRTO_Williams>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制范围=GCON_ZOC>;$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Sea_Chile> to learn more about Chilean sea units in AoI.
+^点击$LINK<此处=GCON_Sea_Chile>了解智利在帝国时代(AoI)中的海军单位。
 ^
-^{Total Hit Points @ Regular:} 3 
+{常规生命值：}３ 
 ^
-^The class of ships was named after Admiral Patricio Lynch, Chilean sailor, hero of the War of the Pacific. (More...)
+^该级舰艇以智利海军将领、太平洋战争英雄帕特里西奥·林奇上将命名。(More...)
 
 #DESC_PRTO_Lynch
-^The Almirante Lynch class destroyers were a group of ships built for the Chilean Navy just before World War I. The Chileans had long been customers of British shipyards and ordered six ships from J. Samuel White in １９１１. These destroyers were a private design by J. Samuel White that were significantly larger and heavier armed than their contemporary British destroyers. They had four funnels, a tall, narrow fore funnel and three broad, short funnels behind. They were initially armed with six single QF ４ inch guns, unusually arranged with four on the forecastle - two sided in front of the wheelhouse and two sided abreast it - the remaining pair being sided on the quarterdeck. These guns were of a novel Elswick design for the Chileans and when the ships were rearmed they were replaced with standard Royal Navy models. As rearmed in １９１８ they carried a BL ４.７ inch gun on the forecastle and another on a bandstand between the after pair of funnels, retained the pair of ４ inch guns abreast the wheelhouse and had two QF ２ pounder pom-poms. Only two ships were delivered before the outbreak of war and served in the Chilean Navy until １９４５. The remaining four ships were purchased by the British in １９１４ and fought in the Royal Navy during World War I as the Faulknor class flotilla leaders. The three surviving ships were returned to the friendly nation of Chile in １９２０, but being worn out were scrapped in １９３３.
+^阿尔米兰特·林奇级驱逐舰是智利海军在一战前夕向英国订购建造的一组舰艇。智利长期以来一直是英国船厂的客户，并于１９１１年从 J. Samuel White 公司订购了六艘舰艇。这些驱逐舰为 J. Samuel White 的私人设计，比同时期的英国驱逐舰明显更大且武装更强。它们有四根烟囱：一根高而窄的前烟囱和后面三根宽而短的烟囱。最初装备六门单装 QF ４英寸炮，其布置与众不同（四门位于舰首楼，两门位于驾驶台前方两侧、两门位于驾驶台两侧）剩下两门布置在舰尾甲板。这些炮是为智利特别设计的 Elswick 新型号，当舰艇重新武装时被标准的英国皇家海军型号所取代。１９１８年重新武装后，舰首装备一门 BL ４.７英寸炮，在后面一对烟囱之间的旋转台上另装一门，保留驾驶台两侧的两门４英寸炮，并装备两门 QF ２磅砰砰炮。战前只有两艘舰艇交付并服役至１９４５年的智利海军。其余四艘舰艇于１９１４年被英国购得，在一战期间作为福尔克诺级驱逐领舰在英国皇家海军中作战。三艘幸存舰艇于１９２０年归还友好国家智利，但因已破旧不堪，于１９３３年被拆解。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Displacement: １,４３０ long tons (１,４５３ t) standard １,８５０ long tons (１,８８０ t) full load 
-^Length: １０１ m (３３１ ft ４ in) 
-^Beam: ９.９ m (３２ ft ６ in) 
-^Draught: ３.３５ m (１１ ft ０ in) 
-^Propulsion: ６ 脳 Foster-White type Water-tube boilers ３ shaft Parsons direct turbines ３０,０００ hp (２２,３７１ kW) 
-^Speed: ３１ knots (５７ km/h; ３６ mph) 
-^Range: ４,２０５ nmi (７,７８８ km) at １５ kn (２８ km/h; １７ mph) with ４０３ tons coal, ８３ tons oil 
-^Complement: １６０ (１９７ in ex-British ships) 
-^Armament: As built;
-^６ 脳 ４ in L/４０ QF Mark VI, single mounting P Mk. XI
-^２ 脳 twin tubes for ２１ in (５３０ mm) torpedoes (４ 脳 single in Botha)
+^排水量：１，４３０长吨（１，４５３公吨）（标准） １，８５０长吨（１，８８０公吨）（满载） 
+^全长：１０１米（３３１英尺 ４英寸） 
+^型宽：９.９米（３２英尺 ６英寸） 
+^吃水：３.３５米（１１英尺 ０英寸） 
+^动力：６台 Foster-White 型水管锅炉，３轴帕森斯直接驱动轮机，３０，０００马力（２２，３７１千瓦） 
+^航速：３１节（５７千米／小时；３６英里／小时） 
+^航程：４，２０５海里（７，７８８千米）＠１５节（２８千米／小时；１７英里／小时），载煤４０３吨、燃油８３吨 
+^编制：１６０人（前英国舰艇为１９７人） 
+^武器：建造时为
+^６×４英寸 Ｌ／４０ QF Mark Ⅵ 单装 P Mk. Ⅺ
+^２×双联装２１英寸（５３０毫米）鱼雷发射管（Botha 号为４×单装）
 
 
 
 #PRTO_Williams
-^The Almirante Williams-class is Chile's second and final generation destroyer.
+^阿尔米兰特·威廉姆斯级是智利的第二代也是最后一代驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成：}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制范围=GCON_ZOC>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空防御=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_Sea_Chile> to learn more about Chilean sea units in AoI.
+^点击$LINK<此处=GCON_Sea_Chile>了解智利在帝国时代(AoI)中的海军单位。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值：}４(More...)
 
 #DESC_PRTO_Williams
-^These ships are technically part of the Almirante Lynch class destroyer (１９１２) group, a six-ship class of destroyers built in the United Kingdom for the Chilean Navy; only two were delivered before World War I; the surviving three of the other four, which had all been appropriated by the Royal Navy, were repurchased by Chile in １９２０ and were classed as the Almirante Williams class.
+^这些舰艇技术上属于阿尔米兰特·林奇级驱逐舰（１９１２年）组，是为智利海军在英国建造的六艘驱逐舰；一战前只交付了两艘；其余四艘中幸存的３艘（曾被英国皇家海军全部征用）于１９２０年被智利重新购回，并被重新编为阿尔米兰特·威廉姆斯级。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Displacement: １,７００ tons 
-^Length: ３３１ feet (１００.９ m) 
-^Beam: ３２.６ feet (９.９ m) 
-^Draught: １１ feet (３.４ m) 
-^Propulsion: ６ White-Forster type water-tube boilers, steam turbines, ３ shafts, ３０,０００ shp 
-^Speed: ３２ knots 
-^Complement: １９７ 
-^Armament: 
-^As rebuilt in １９１８:
-^４ 脳 ４" L/４０ QF Mark VI, single mounting P Mk. XI
-^２ x ４.７" BL
-^２ x ２ pdr pom pom anti-aircraft
-^２ 脳 twin tubes for ２１" torpedoes (４脳single" Botha)
+^排水量：１，７００吨 
+^全长：３３１英尺（１００.９米） 
+^型宽：３２.６英尺（９.９米） 
+^吃水：１１英尺（３.４米） 
+^动力：６台 White-Forster 型水管锅炉，蒸汽轮机，３轴，３０，０００轴马力 
+^航速：３２节 
+^编制：１９７人 
+^武器： 
+^１９１８年改装后:
+^４×４英寸 Ｌ／４０ QF Mark Ⅵ 单装 P Mk. Ⅺ
+^２×４.７英寸 BL
+^２×２磅砰砰高射炮
+^２×双联装２１英寸鱼雷发射管（Botha 号为４×单装）
 
 
 
 #PRTO_Latorre_Immobile
-^This is a $LINK<"King Unit"=GCON_King> and it upgrades to the $LINK<Almirante Latorre-class=PRTO_Latorre>.
+^这是一个$LINK<国王单位=GCON_King>，升级为$LINK<阿尔米兰特·拉托雷级=PRTO_Latorre>。
 ^
-^{Bonuses:} None
+{加成：}无
 ^
-^{Total Hit Points @ Regular:} 1
+{常规生命值：}１
 ^
-^Click $LINK<here=GCON_Sea_Chile> to learn more about Chilean sea units in AoI. (More...)
+^点击$LINK<此处=GCON_Sea_Chile>了解智利在帝国时代(AoI)中的海军单位。(More...)
 
 #DESC_PRTO_Latorre_Immobile
-^Almirante Latorre (named after the Chilean Admiral Juan Jos茅 Latorre) was a battleship which served with the Chilean Navy from after World War I through World War II into the late １９５０s. Latorre was ordered by the Chilean Navy from the British shipyard of Armstrong Whitworth to a design of Armstrongs naval architect Eustace Tennyson d'Eyncourt. At the outbreak of World War I she was purchased by the British for service in the Royal Navy and completed as HMS Canada. Her sister ship the Almirante Cochrane was less far forward in construction, and was purchased at a lesser price in １９１７ to be converted into an aircraft carrier, HMS Eagle. As part of the ４th Battle Squadron Canada saw action at the battle of Jutland.
+^阿尔米兰特·拉托雷（以智利海军上将胡安·何塞·拉托雷命名）是一艘战列舰，于一战之后至二战晚期一直服役于智利海军直至１９５０年代末。拉托雷号由智利海军向英国阿姆斯特朗·惠特沃斯船厂订购，由阿姆斯特朗的海军建筑师尤斯塔斯·坦尼森·当库尔特设计。一战爆发时，她被英国购入服役于皇家海军，并完工为 HMS Canada 号。她的姊妹舰阿尔米兰特·科克伦号建造进度较慢，并于１９１７年以较低价格被购入改装为航空母舰，即 HMS Eagle 号。作为第四战列分舰队的一员，Canada 号参加了日德兰海战。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Ordered: １９１１
-^Laid down: January １９１２ at Portsmouth dockyard 
-^Launched: １２ October １９１２ 
-^Commissioned: March １９１４
-^Displacement: ２５,０００ tons (normal), ２９,５００ deep load
-^Length: ６２２ feet ９ inches (１９０m) 
-^Beam: ９０ feet (２７.５m) 
-^Draft: ３２ feet ９ inches (１０m)
-^Propulsion: ４ shaft Parsons Turbines, driving four propellers, １８ Babcock & Wilcox or Yarrow boilers delivering
-２９,０００ hp
-^Speed: ２１.２５ knots (３９,４ km/h)
-^Range: １４,０００ nm (２６.０００ km) at １０ knots (１８,５ km/h)
-^Complement: ９２５
-^Armament: Main battery: ten １３.５-inch (３４cm) guns in five twin turrets
-^Secondary battery: twelve ６-inch (１５cm)/４５ guns in single casemate mountings; two ３-inch (７６mm) anti-aircraft guns;
-Four ２１-inch (５３ cm) submerged beam torpedo tubes
+^订购：１９１１年
+^铺设：１９１２年１月（朴茨茅斯船厂） 
+^下水：１９１２年１０月１２日 
+^服役：１９１４年３月
+^排水量：２５，０００吨（正常） ２９，５００吨（超载）
+^全长：６２２英尺 ９英寸（１９０米） 
+^型宽：９０英尺（２７.５米） 
+^吃水：３２英尺 ９英寸（１０米）
+^动力：４轴帕森斯轮机，驱动四个螺旋桨，１８台 Babcock & Wilcox 或 Yarrow 锅炉，输出
+２９，０００马力
+^航速：２１.２５节（３９.４千米／小时）
+^航程：１４，０００海里（２６，０００千米）＠１０节（１８.５千米／小时）
+^编制：９２５人
+^武器：主炮：十门１３.５英寸（３４厘米）炮，装于５座双联装炮塔
+^副炮：十二门６英寸（１５厘米）／４５炮，单装炮廓式炮座；两门３英寸（７６毫米）防空炮；
+四门２１英寸（５３厘米）水下舷侧鱼雷发射管
 
 
 
 #PRTO_Latorre
-^The Almirante Latorre-class is a British built super dreadnought battleship available to Chile. It is the upgraded version of the $LINK<"King Unit"=GCON_King>.
+^阿尔米兰特·拉托雷级是英国建造、可供智利使用的超级无畏战列舰。它是$LINK<国王单位=GCON_King>的升级版本。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+{加成：}$LINK<海军炮火支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空防御=GCON_AAA>
 ^
-^{Total Hit Points @ Regular:} 8
+{常规生命值：}８
 ^
-^Click $LINK<here=GCON_Sea_Chile> to learn more about Chilean sea units in AoI. (More...)
+^点击$LINK<此处=GCON_Sea_Chile>了解智利在帝国时代(AoI)中的海军单位。(More...)
 
 #DESC_PRTO_Latorre
-^Almirante Latorre (named after the Chilean Admiral Juan Jos茅 Latorre) was a battleship which served with the Chilean Navy from after World War I through World War II into the late １９５０s. Latorre was ordered by the Chilean Navy from the British shipyard of Armstrong Whitworth to a design of Armstrongs naval architect Eustace Tennyson d'Eyncourt. At the outbreak of World War I she was purchased by the British for service in the Royal Navy and completed as HMS Canada. Her sister ship the Almirante Cochrane was less far forward in construction, and was purchased at a lesser price in １９１７ to be converted into an aircraft carrier, HMS Eagle. As part of the ４th Battle Squadron Canada saw action at the battle of Jutland.
+^阿尔米兰特·拉托雷（以智利海军上将胡安·何塞·拉托雷命名）是一艘战列舰，于一战之后至二战晚期一直服役于智利海军直至１９５０年代末。拉托雷号由智利海军向英国阿姆斯特朗·惠特沃斯船厂订购，由阿姆斯特朗的海军建筑师尤斯塔斯·坦尼森·当库尔特设计。一战爆发时，她被英国购入服役于皇家海军，并完工为 HMS Canada 号。她的姊妹舰阿尔米兰特·科克伦号建造进度较慢，并于１９１７年以较低价格被购入改装为航空母舰，即 HMS Eagle 号。作为第四战列分舰队的一员，Canada 号参加了日德兰海战。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Ordered: １９１１
-^Laid down: January １９１２ at Portsmouth dockyard 
-^Launched: １２ October １９１２ 
-^Commissioned: March １９１４
-^Displacement: ２５,０００ tons (normal), ２９,５００ deep load
-^Length: ６２２ feet ９ inches (１９０m) 
-^Beam: ９０ feet (２７.５m) 
-^Draft: ３２ feet ９ inches (１０m)
-^Propulsion: ４ shaft Parsons Turbines, driving four propellers, １８ Babcock & Wilcox or Yarrow boilers delivering
-２９,０００ hp
-^Speed: ２１.２５ knots (３９,４ km/h)
-^Range: １４,０００ nm (２６.０００ km) at １０ knots (１８,５ km/h)
-^Complement: ９２５
-^Armament: Main battery: ten １３.５-inch (３４cm) guns in five twin turrets
-^Secondary battery: twelve ６-inch (１５cm)/４５ guns in single casemate mountings; two ３-inch (７６mm) anti-aircraft guns;
-Four ２１-inch (５３ cm) submerged beam torpedo tubes
+^订购：１９１１年
+^铺设：１９１２年１月（朴茨茅斯船厂） 
+^下水：１９１２年１０月１２日 
+^服役：１９１４年３月
+^排水量：２５，０００吨（正常） ２９，５００吨（超载）
+^全长：６２２英尺 ９英寸（１９０米） 
+^型宽：９０英尺（２７.５米） 
+^吃水：３２英尺 ９英寸（１０米）
+^动力：４轴帕森斯轮机，驱动四个螺旋桨，１８台 Babcock & Wilcox 或 Yarrow 锅炉，输出
+２９，０００马力
+^航速：２１.２５节（３９.４千米／小时）
+^航程：１４，０００海里（２６，０００千米）＠１０节（１８.５千米／小时）
+^编制：９２５人
+^武器：主炮：十门１３.５英寸（３４厘米）炮，装于５座双联装炮塔
+^副炮：十二门６英寸（１５厘米）／４５炮，单装炮廓式炮座；两门３英寸（７６毫米）防空炮；
+四门２１英寸（５３厘米）水下舷侧鱼雷发射管
 
 
 
-; ________________________________________ FRENCH NAVAL UNITS ________________________________
+; ________________________________________ 法国海军单位 ________________________________
 
 
 
 #PRTO_Marceau
-^The Marceau-class is France's first generation pre-dreadnought battleship. This unit is pre-placed, cannot be
-built, and it cannot upgrade.
+^马赛级是法国的第一代前无畏战列舰。该单位为预设、不可建造，
+且无法升级。
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^Click $LINK<here=GCON_BB_French> to learn more about the generational evolution of Marine Nationale battleships in AoI.
+^点击$LINK<此处=GCON_BB_French>了解法国海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值：}３(More...)
 
 #DESC_PRTO_Marceau
-^The constant fluctuation of naval ministries in France during the 1880s and the policy of slow, simultaneous construction on many ships at once led to all three of the Marceau class taking over ten years to complete --an unfortunate circumstance, which ruined their ability to operate as first-rate vessels. Only token effort was made to keep up with the rapid changes in technology during their decade-long construction, and for the most part the ships were left unaltered. The Marceau was fitted with compound armour of iron and steel while newer ships in other navies received nickel-steel and then face-hardened  Harvey armour of far greater effectiveness. Her 34cm (13.4in) guns were only 28 calibers long, while French arsenals in the interim developed far more powerful 40- and 45-caliber weapons; and she had compound engines instead of the more efficient triple  expansion that had since been developed.
+^１８８０年代法国海军部的频繁更迭以及多艘舰艇同时缓慢建造的政策，导致马赛级三艘舰全部耗时超过十年才完工，，这一不幸的状况彻底毁了它们作为一等战舰的作战能力。在长达十年的建造过程中，仅作出了些许努力来跟上技术的飞速变化，而舰艇本身大部分保持原样未作改动。马赛号装备了铁与钢的复合装甲，而其他海军的较新舰艇已采用镍钢以及效果远胜一筹的面硬化哈维装甲。她的３４厘米（１３.４英寸）炮仅有２８倍径长，而法国兵工厂在此期间已研制出威力强大得多的４０和４５倍径武器；她还采用了复合式发动机，而非此后开发的更为高效的三胀式发动机。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Laid down: 1881; Completed: 1891
-^Displacement: 10,558 tons
-^Primary weapons: 4 x 34cm (13.4-inch) 28.5 cal; Secondary weapons: 8 x 14cm (5.5-inch) quick-firing
-^Maximum speed: 16 knots
+^铺设：１８８１年；建成：１８９１年
+^排水量：１０，５５８吨
+^主炮：４×３４厘米（１３.４英寸）２８.５倍径；副炮：８×１４厘米（５.５英寸）速射炮
+^最高航速：１６节
 ^
-^Marceau Class Ships: Marceau, Neptune, Magenta
+^马赛级舰艇：马赛号、海王号、洋红号
 
 
 #PRTO_Charlemagne
-^The Charlemagne-class is France's second generation pre-dreadnought battleship, and does not upgrade. Once you can build $LINK<Republique-class Battleships=PRTO_Republique>, this class $LINK<disappears=GCON_Obsolete> from your build queue.
+^查理曼级是法国的第二代前无畏战列舰，不会升级。一旦你可以建造$LINK<共和级战列舰=PRTO_Republique>，该级将从你的建造队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None
+{加成：}无
 ^
-^Click $LINK<here=GCON_BB_French> to learn more about the generational evolution of Marine Nationale battleships in AoI.
+^点击$LINK<此处=GCON_BB_French>了解法国海军战列舰在帝国时代(AoI)中的世代演变。
 ^ 
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值：}３(More...)
 
 #DESC_PRTO_Charlemagne
-^The Charlemagne class marked the French Navy's final acceptance of the armament layout that had already become standard in other countries, with four 30.5 cm (12in) guns carried in twin turrets forward and aft. They were also notable in the French service for being built to a uniform plan, after a decade or more of dissimilar designs. Nevertheless, they were not good ships mainly because of their small displacement. Protection continued to be relatively poor. 
+^查理曼级标志着法国海军最终接受了已成为其他国家标准的武器布局：四门３０.５厘米（１２英寸）炮装于前后各一座双联装炮塔。该级舰艇在法国海军中的另一个显著特点是：经过十多年各不相同的型号设计后，首次按照统一方案建造。然而，由于排水量较小，它们并不是优秀的舰艇。防护水平也一直相对较差。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Laid down: 1894; Completed: 1899
-^Displacement: 11,100 tons
-^Primary weapons: 4 x 30.5 cm (12-inch) 40 cal 
-^Secondary weapons: 10 x 14 cm (5.5-inch) 45 cal  
-^Tertiary weapons: 6 x 10 cm (3.9-inch) 45 cal
-^Armor: 14.5-inch (37cm) Harvey nickel-steel
-^Maximum speed: 18 knots (33km/h)
+^铺设：１８９４年；建成：１８９９年
+^排水量：１１，１００吨
+^主炮：４×３０.５厘米（１２英寸）４０倍径 
+^副炮：１０×１４厘米（５.５英寸）４５倍径 
+^第三级武器：６×１０厘米（３.９英寸）４５倍径
+^装甲：１４.５英寸（３７厘米）哈维镍钢
+^最高航速：１８节（３３千米／小时）
 ^
-^Charlemagne Class Ships: Charlemagne, Saint Louis, Gaulois
+^查理曼级舰艇：查理曼号、圣路易号、高卢号
 
 
 #PRTO_Republique
-^The Republique-class is France's third generation pre-dreadnought battleship class, and it does not upgrade. It $LINK<disappears=GCON_Obsolete> from your build queue once $LINK<Liberte-class Battleships=PRTO_Liberte> are available.
+^共和级是法国的第三代前无畏战列舰，不会升级。一旦可以建造$LINK<自由级战列舰=PRTO_Liberte>，它将$LINK<从建造队列中消失=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^Click $LINK<here=GCON_BB_French> to learn more about the generational evolution of Marine Nationale battleships in AoI.
+^点击$LINK<此处=GCON_BB_French>了解法国海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值：}５(More...)
 
 #DESC_PRTO_Republique
-^{General Characteristics}:
+{基本参数}:
 ^
-^Laid down: December 1, 1901 
-^Launched: September 4, 1904 
-^Completed: December 1, 1906
-^Displacement: 14605 tons
-^Speed: 19 knots (35 km/h)
-^Length: 133.81m (439ft) 
-^Beam 24.26m (79ft 7in)
-^Complement: 766
-^Armament: Main gun: 4 x 30.5cm (12-in)/L=40;  12 x 16.5cm (6.5-in) /L=45; 6 x 165 /L=45; 25 x QF gun 47 /L=43,
-torpedo tubes
+^铺设：１９０１年１２月１日 
+^下水：１９０４年９月４日 
+^建成：１９０６年１２月１日
+^排水量：１４，６０５吨
+^航速：１９节（３５千米／小时）
+^全长：１３３.８１米（４３９英尺） 
+^型宽：２４.２６米（７９英尺 ７英寸）
+^编制：７６６人
+^武器：主炮：４×３０.５厘米（１２英寸）／Ｌ＝４０；１２×１６.５厘米（６.５英寸）／Ｌ＝４５；６×１６.５厘米／Ｌ＝４５；２５×４７毫米速射炮／Ｌ＝４３，
+鱼雷发射管
 ^
-^Republique Class Ships: Republique, Patrie
+^共和级舰艇：共和号、祖国号
 
 
 #PRTO_Liberte
-^The Liberte-class is France's fourth and final generation pre-dreadnought battleship, and it does not upgrade. It $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<Danton-class Battleships=PRTO_Danton> can be built.
+^自由级是法国第四代也是末代前无畏战列舰,且不可升级。当能建造$LINK<丹顿级战列舰=PRTO_Danton>时,它将从建造队列中$LINK<过时=GCON_Obsolete>。
 ^
-^{Bonuses:} None 
+{加成:}无 
 ^
-^Click $LINK<here=GCON_BB_French> to learn more about the generational evolution of Marine Nationale battleships in AoI.
+^点击$LINK<此处=GCON_BB_French>了解法国海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+{常规生命值 @ 普通:}６ (More...)
 
 #DESC_PRTO_Liberte
-^{General Characteristics}:
+{基本参数}:
 ^
-^Laid Down: November 2, 1902 
-^Launched: April 19, 1905 
-^Completed: March 1, 1908
-^Displacement: 14489 tons
-^Speed: 19 knots (35km/h)
-^Complement: 739
-^Armament: Main gun 4 x 30.5cm (12in)/L=40; 10  x 19.5cm (7.7in)/L=50; 13 x QF gun 65 /L=45; QF gun 47 /L=43; torpedo
-tubes
+^开工:１９０２年１１月２日 
+^下水:１９０５年４月１９日 
+^完工:１９０８年３月１日
+^排水量:１４４８９吨
+^航速:１９节（３５km/h）
+^乘员:７３９
+^武器:主炮 ４ x ３０.５cm（１２in）/L=４０;１０ x １９.５cm（７.７in）/L=５０;１３ x 速射炮 ６５ /L=４５;速射炮 ４７ /L=４３;鱼雷发射
+管
 ^
-^Liberte Class Ships: Democratie, Liberte, Justice, Verite
+^自由级舰艇:Democratie、Liberte、Justice、Verite
 
 
 #PRTO_Danton
-^The Danton-class is France's first generation dreadnought-class battleship, and it does not upgrade. It $LINK<disappears=GCON_Obsolete> from your build queue once $LINK<Courbet-class Dreadnoughts=PRTO_Courbet> are available.
+^丹顿级是法国第一代无畏级战列舰,且不可升级。当$LINK<科尔贝级无畏舰=PRTO_Courbet>可建造时,它将从建造队列中$LINK<过时=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS> 
+{加成:}$LINK<海军炮火支援=GCON_NGFS> 
 ^
-^Click $LINK<here=GCON_BB_French> to learn more about the generational evolution of Marine Nationale battleships in AoI.
+^点击$LINK<此处=GCON_BB_French>了解法国海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 7 (More...)
+{常规生命值 @ 普通:}７ (More...)
 
 #DESC_PRTO_Danton
-^{General Characteristics}:
+{基本参数}:
 ^
-^Laid down: February 1, 1906 
-^Launched: July 4, 1909 
-^Completed: June 1, 1911
-^Displacement: 18,318 tons
-^Speed: 19.4 knots (36km/h)
-^Range: 3370 miles (6.250km) at 10 knots
-^Machinery: 4 screws; 4 turbines
-^Length: 146.6m (481ft) overall; Beam - 25.8m (84ft 8in)
-^Complement: 681
-^Armament: 4 x Main gun 305mm (12in) /L=45, 12 x Main gun 240mm (9,45in) /L=50, 16 x QF gun 75 /L=65, 10 x QF gun 47
-/L=43 2 x 2 torpedo tubes
+^开工:１９０６年２月１日 
+^下水:１９０９年７月４日 
+^完工:１９１１年６月１日
+^排水量:１８,３１８吨
+^航速:１９.４节（３６km/h）
+^航程:３３７０英里（６,２５０km）@ １０ 节
+^动力:４轴;４涡轮
+^全长:１４６.６m（４８１ft）;型宽 ２５.８m（８４ft ８in）
+^乘员:６８１
+^武器:４ x 主炮 ３０５mm（１２in）/L=４５,１２ x 主炮 ２４０mm（９,４５in）/L=５０,１６ x 速射炮 ７５ /L=６５,１０ x 速射炮 ４７
+/L=４３ ２ x ２ 鱼雷发射管
 ^
-^Danton Class Ships - Danton, Condorcet, Diderot, Mirabeau, Vergniaud, Voltaire
+^丹顿级舰艇:Danton、Condorcet、Diderot、Mirabeau、Vergniaud、Voltaire
 
 
 #PRTO_Courbet
-^The Courbet-class is France's second generation dreadnought class battleship, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can construct $LINK<Normandie-class battleships=PRTO_Normandie>.
+^科尔贝级是法国第二代无畏战列舰,且不可升级。当你能建造$LINK<诺曼底级战列舰=PRTO_Normandie>时,它将从建造队列中$LINK<过时=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<海军炮火支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_BB_French> to learn more about the generational evolution of Marine Nationale battleships in AoI.
+^点击$LINK<此处=GCON_BB_French>了解法国海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 9 (More...)
+{常规生命值 @ 普通:}９ (More...)
 
 #DESC_PRTO_Courbet
-^{General Characteristics}:
+{基本参数}:
 ^
-^Laid down: １ September １９１０ 
-^Launched: ２３ September １９１１ 
-^Completed: １９ November １９１３
-^Displacement: ２２,１８９ tons
-^Length: １６６.０m (５４４ ft ７ in) 
-^Beam: ２７.９m (８８ ft ７ in) 
-^Draught: ８.８０m (２９ ft)
-^Propulsion: ２４ Niclausse boilers, four Parsons steam turbines
-^Speed: ２０ knots (３７ km/h)
-^Range: １１４０ nautical miles (２１００km) at full speed
-^Complement: １０８５ to １１００
-^Armament: １２ 脳 １２ in (３０５ mm) ４５ calibre guns; ２２ 脳 ５.４ in (１３８.６ mm) ５５ calibre guns; ４ 脳 ４７ mm (１,８５in) guns; ４ 脳
-１７.７ in (４５０ mm) torpedo tubes
+^开工:１９１０年９月１日 
+^下水:１９１１年９月２３日 
+^完工:１９１３年１１月１９日
+^排水量:２２,１８９吨
+^全长:１６６.０m（５４４ ft ７ in） 
+^型宽:２７.９m（８８ ft ７ in） 
+^吃水:８.８０m（２９ ft）
+^动力:２４ Niclausse 锅炉,四台 Parsons 蒸汽涡轮
+^航速:２０节（３７ km/h）
+^航程:１１４０海里（２１００km）全速
+^乘员:１０８５ to １１００
+^武器:１２ x １２ in（３０５ mm）４５ 倍径炮;２２ x ５.４ in（１３８.６ mm）５５ 倍径炮;４ x ４７ mm（１,８５in）炮;４ x
+１７.７ in（４５０ mm）鱼雷发射管
 ^
-^Courbet Class Ships: Courbet, Jean Bart, Paris
+^科尔贝级舰艇:Courbet、Jean Bart、Paris
 
 
 #PRTO_Normandie
-^The Normandie-class is France's first generation Super Dreadnought Battleship class. It cannot be upgraded, and it $LINK<disappears=GCON_Obsolete> from your build queue once $LINK<Lyon-class Super Dreadnoughts=PRTO_Lyon> become available.
+^诺曼底级是法国第一代超级无畏战列舰。它不可升级,且当$LINK<里昂级超级无畏舰=PRTO_Lyon>可建造时,它将从建造队列中$LINK<过时=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:}$LINK<海军炮火支援=GCON_NGFS>;$LINK<防空=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_BB_French> to learn more about the generational evolution of Marine Nationale battleships in AoI.
+^点击$LINK<此处=GCON_BB_French>了解法国海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 9 (More...)
+{常规生命值 @ 普通:}９ (More...)
 
 #DESC_PRTO_Normandie
-^{General Characteristics}:
+{基本参数}:
 ^
-^Laid down: 18 April 1913
-^Launched: 19 October 1914 
-^Completed: construction stopped because of WW I
-^Displ: 25,230 tons full load
-^Length : 579.5 feet (176,6m) 
-^Beam: 88.5 feet (27m) 
-^Draft: 28.5 feet (8,7m)
-^Machinery: VTE engines, 2 shafts plus turbines, 2 shafts, 21 boilers; 32,000 hp
-^Speed: 21 knots (39km/h)
-^Range:6500 nm (12.000km) at 12 knots
-^Complement: 1200
-^Armament: 3 quad 13.4in (340mm)/45, 24x5.5in (138mm)/55, 6 47 mm, 6 17.7 inch (45cm) Torpedo tubes (submerged)
-^Armor: 4.7-11.8 inch (30cm) belt, 2 inch (5cm) deck, 11.2 inch (28,4cm) barbettes, 13.4 inch (34cm) turrets, 11.8
-inch (30cm) CT
+^开工:１９１３年４月１８日
+^下水:１９１４年１０月１９日 
+^完工:因一战停建
+^排水量:２５,２３０吨满载
+^全长:５７９.５英尺（１７６,６m） 
+^型宽:８８.５英尺（２７m） 
+^吃水:２８.５英尺（８,７m）
+^动力:VTE 发动机,２轴 + 涡轮,２轴,２１座锅炉;３２,０００ 马力
+^航速:２１节（３９km/h）
+^航程:６５００ nm（１２.０００km）@ １２ 节
+^乘员:１２００
+^武器:３组 ４联 １３.４in（３４０mm）/４５,２４ x ５.５in（１３８mm）/５５,６ ４７ mm,６ １７.７ inch（４５cm）鱼雷发射管（潜没式）
+^装甲:４.７-１１.８ inch（３０cm）舷带,２ inch（５cm）甲板,１１.２ inch（２８,４cm）炮座,１３.４ inch（３４cm）炮塔,１１.８
+inch（３０cm）指挥塔
 ^
-^Normandie Class Ships: Normandie, Languedoc, Gascogne, Flandre, Bearn
+^诺曼底级舰艇:Normandie、Languedoc、Gascogne、Flandre、Bearn
 
 
 #PRTO_Lyon
-^The Lyon-class battleship is France's second generation super dreadnought, and cannot be upgraded.
+^里昂级战列舰是法国第二代超级无畏舰,且不可升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:}$LINK<海军炮火支援=GCON_NGFS>;$LINK<护航=GCON_Convoy_Escort>;$LINK<防空=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_BB_French> to learn more about the generational evolution of Marine Nationale battleships in AoI.
+^点击$LINK<此处=GCON_BB_French>了解法国海军战列舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 9
+{常规生命值 @ 普通:}９
 
 #DESC_PRTO_Lyon
-^The Lyon-class was planned from １９１４, but was cancelled due to the outbreak of the First World War one. No ship of the Lyon type was laid down. The ships were to be named Lyon, Duquesne, Lille and Tourville. (More...)
+^里昂级自 １９１４ 年开始规划,但因第一次世界大战爆发而被取消。里昂级没有一艘舰艇开工建造。这些舰艇本应命名为里昂、Duquesne、Lille 和 Tourville。(More...)
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Displacement: ２９ ０００ tonnes
-^Length: １９３.５ metres
-^Beam: ２９.３５ metres
-^Draught: ８.８ metres
-^Propulsion: Vertical Triple Expansion engine
-^Speed: ２１ knots (３９ km/h)
-^Range: ６,０００ nautical miles (１１,０００ km) at １０ knots (１９ km/h)
-^Armament:  １６ x ３４cm/４５ Mod猫le １９１２ in quadruple turrets; ２４ x １３.９cm;  ４８ x ４７mm AA;  １３.２ mm MG's; ４５cm torpedoes
-^Armour:  Side: ３０cm midship, ５１-１１９mm ends;  Deck: up to ６３.５mm;  Barbettes: ３３０cm; Turrets: ３４cm face;  Conning
-Tower: ３０cm
+^排水量:２９ ０００吨
+^全长:１９３.５米
+^型宽:２９.３５米
+^吃水:８.８米
+^动力:立式三胀式蒸汽机
+^航速:２１节（３９ km/h）
+^航程:６,０００海里（１１,０００ km）@ １０ 节（１９ km/h）
+^武器:１６ x ３４cm/４５ Modèle １９１２ 四联炮塔炮;２４ x １３.９cm;４８ x ４７mm 高射炮;１３.２ mm 机枪;４５cm 鱼雷
+^装甲:舷侧:３０cm 中段,５１-１１９mm 两端;甲板:最高 ６３.５mm;炮座:３３０cm;炮塔:３４cm 面;指挥
+塔:３０cm
 
 
 #PRTO_Cruiser_France
-^This is a first-generation protected cruiser design with moderate attack and defense capabilities. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Catinat-class=PRTO_Catinat> cruiser.
+^这是第一代防护巡洋舰设计,具有中等攻防能力。它$LINK<升级=GCON_Upgrade>为$LINK<卡蒂纳级=PRTO_Catinat>巡洋舰。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^{Total Hit Points @ Regular:} 2
+{常规生命值 @ 普通:}２
 
 
 
 #PRTO_Friant
-^The Friant-class is France's first generation protected cruiser. It is pre-placed, and cannot be built, but $LINK<upgrades=GCON_Upgrade>
-to the $LINK<Gloire-class=PRTO_Gloire> cruiser.
+^弗里安级是法国第一代防护巡洋舰。它为预设单位,无法建造,但$LINK<升级=GCON_Upgrade>
+为$LINK<光荣级=PRTO_Gloire>巡洋舰。
 ^
-^{Bonuses:} None 
+{加成:}无 
 ^
-^Click $LINK<here=GCON_Cruisers_French> to learn more about the generational evolution of Marine Nationale cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_French>了解法国海军巡洋舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值 @ 普通:}２ (More...)
 
 #DESC_PRTO_Friant
-^{General Characteristics}:
+{基本参数}:
 ^
-^Laid down: 1891
-^Completed: 1895
-^Displacement: 3,982 tons
-^Primary weapons: 6 x 6.4-inch (163mm) 45 cal.
-^Secondary weapons: 4 x 3.9-inch (100mm)
-^Maximum speed: 18.7 knots
+^开工:１８９１
+^完工:１８９５
+^排水量:３,９８２吨
+^主武器:６ x ６.４英寸（１６３mm） ４５ 倍径
+^副武器:４ x ３.９英寸（１００mm）
+^最高速度:１８.７节
 ^
-^Friant Class Ships - Bugeaud, Chasseloup-Laubat, Friant
+^弗里安级舰艇:Bugeaud、Chasseloup-Laubat、Friant
 
 
 #PRTO_Catinat
-^The Catinat-class is France's second generation protected cruiser and $LINK<upgrades=GCON_Upgrade> to the $LINK<Edgar Quinet-class
-Cruiser=PRTO_EQ>.
+^卡蒂纳级是法国第二代防护巡洋舰,$LINK<升级=GCON_Upgrade>为$LINK<埃德加·基内级
+巡洋舰=PRTO_EQ>。
 ^
-^{Bonuses:} None 
+{加成:}无 
 ^
-^{Total Hit Points @ Regular:} 2
+{常规生命值 @ 普通:}２
 ^
-^Click $LINK<here=GCON_Cruisers_French> to learn more about the generational evolution of Marine Nationale cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_French>了解法国海军巡洋舰在帝国时代(AoI)中的世代演变。
 ^
-^This class was built primarily to commerce raid and feature a unimpressive armament for their size. (More...)
+^该级舰艇主要建造用于商船袭击,其武装在同尺寸舰艇中并不突出。(More...)
 
 #DESC_PRTO_Catinat
-^{General Characteristics}:
+{基本参数}:
 ^
-^Completed: 1897
-^Displacement: 8,151 tons
-^Length: 393.5 feet (120m) 
-^Beam: 58.5 feet (17,9m) 
-^Draft: 23.7 feet (7,2m)
-^Complement: 604
-^Armament: 2 x 6.4 inch (163mm); 6 x 5.5 inch (140mm) QF, 10 x 3 pdr, 2 18 inch (457mm) torpedo tubes
-^Speed: 23.5 knots (44 km/h)
+^完工:１８９７
+^排水量:８,１５１吨
+^全长:３９３.５英尺（１２０m） 
+^型宽:５８.５英尺（１７,９m） 
+^吃水:２３.７英尺（７,２m）
+^乘员:６０４
+^武器:２ x ６.４ inch（１６３mm）;６ x ５.５ inch（１４０mm） QF,１０ x ３ pdr,２ １８ inch（４５７mm）鱼雷发射管
+^航速:２３.５节（４４ km/h）
 
 
 #PRTO_Gloire
-^The Gloire-class is France's first generation armored cruiser design, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Edgar Quinet-class cruiser=PRTO_EQ>.
+^光荣级是法国第一代装甲巡洋舰设计,$LINK<升级=GCON_Upgrade>为$LINK<埃德加·基内级巡洋舰=PRTO_EQ>。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_French> to learn more about the generational evolution of Marine Nationale cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_French>了解法国海军巡洋舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值 @ 普通:}４ (More...)
 
 #DESC_PRTO_Gloire
-^Several improvements marked the Gloire and her four sisters. Horsepower was increased and partial oil propulsion was available as well as coal, for a half-knot more in speed. An extra 500 tons displacement allowed for four of the 16.47 cm (6,5in) guns to be carried in turrets atop the upper deck rather than casemates. Additionally, the armour distribution was modified, providing a thicker belt but a reduction on the turrets. As with other French armoured cruisers, the intention to use the Gloires for commerce raiding resulted in the acceptance of a comparatively weak armament.
+^光荣级及其四艘姊妹舰有多项改进。马力增加,且部分动力可使用石油代替煤炭,航速提高半节。多出的５００吨排水量使 １６.４７ cm（６,５in）炮中的４门得以安装于上层甲板的炮塔中,而非炮廓中。此外,装甲分布经过调整,舷带增厚而炮塔减薄。与其他法国装甲巡洋舰相同,光荣级用于商船袭击的用途决定了其武器相对薄弱。
 ^
-^{General Characteristics}:
+{基本参数}:
 ^
-^Completed: 1903
-^Displacement: 10,212 tons
-^Length: 458.6 feet (140m) 
-^Beam: 51.5 feet (15,7m) 
-^Draft: 24.6 feet (7,5m)
-^Complement: 615
-^Armament: 2 x 7.6 inch (193mm); 8 x 6.4 inch (163mm), 6 x 3.9 inch (100mm), 18 x 3 pdr, 2 torpedo tubes
-^Armor: side 6 inch (15cm); turrets 6.8 inch (17,3cm); conning tower 6 inch
-^Propulsion: 3 shafts, horizontal triple expansion engines, 24 boilers, 21,800hp Speed: 21.5 knots (40 km/h)
+^完工:１９０３
+^排水量:１０,２１２吨
+^全长:４５８.６英尺（１４０m） 
+^型宽:５１.５英尺（１５,７m） 
+^吃水:２４.６英尺（７,５m）
+^乘员:６１５
+^武器:２ x ７.６ inch（１９３mm）;８ x ６.４ inch（１６３mm）,６ x ３.９ inch（１００mm）,１８ x ３ pdr,２ 鱼雷发射管
+^装甲:舷侧 ６ inch（１５cm）;炮塔 ６.８ inch（１７,３cm）;指挥塔 ６ inch
+^动力:３轴,卧式三胀式蒸汽机,２４座锅炉,２１,８００马力 航速:２１.５节（４０ km/h）
 ^
-^Gloire Class Ships - Amiral Aube, Conde, Gloire, Sully, Marseillaise
+^光荣级舰艇:Amiral Aube、Conde、Gloire、Sully、Marseillaise
 
 
 #PRTO_EQ
-^The Edgar Quinet-class is France's second generation armored cruiser, and it cannot be upgraded.
+^埃德加·基内级是法国第二代装甲巡洋舰,且不可升级。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_French> to learn more about the generational evolution of Marine Nationale cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_French>了解法国海军巡洋舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规生命值 @ 普通:}５ (More...)
 
 #DESC_PRTO_EQ
-^{General Characteristics}:
+{基本参数}:
 ^
-^Completed: 1907
-^Displacement: 14,100 tons
-^Length: 521.4 feet (159m) 
-^Beam: 70.6 feet (21,6m) 
-^Draft: 27.6 feet (8.4m)
-^Complement: 860
-^Armament: 14 x 7.6 inch (193mm); 8 x 9 pdr, 24 3-pdr, 2 torpedo tubes
-^Armor: side 6.75 inch (17.3cm) amidships, 3 inch (7.6cm) ends; turrets 6 inch (15cm);
-^conning tower 10 inch (25cm), 2.5 inch (6.3cm) deck.
-^Propulsion: 3 shafts, vertical triple expansion engines, 40 boilers, 36,00hp Speed: 23 knots (43 km/h)
+^完工:１９０７
+^排水量:１４,１００吨
+^全长:５２１.４英尺（１５９m） 
+^型宽:７０.６英尺（２１,６m） 
+^吃水:２７.６英尺（８.４m）
+^乘员:８６０
+^武器:１４ x ７.６ inch（１９３mm）;８ x ９ pdr,２４ ３-pdr,２ 鱼雷发射管
+^装甲:舷侧 ６.７５ inch（１７.３cm）舯部,３ inch（７.６cm）端部;炮塔 ６ inch（１５cm）;
+^指挥塔 １０ inch（２５cm）,２.５ inch（６.３cm）甲板。
+^动力:３轴,立式三胀式蒸汽机,４０座锅炉,３６,００马力 航速:２３节（４３ km/h）
 ^
-^Class ships - Edgar Quinet, Waldeck Rousseau
+^级舰艇:Edgar Quinet、Waldeck Rousseau
 
 
 #PRTO_Duguay
-^The Duguay-Trouin class is France's only light cruiser design, and it cannot be upgraded.
+^杜盖-特鲁安级是法国唯一的轻巡洋舰设计,且不可升级。
 ^
-^{Bonuses:} $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:}$LINK<快速护航/袭击商船=GCON_FE_CR>; $LINK<防空=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_Cruisers_French> to learn more about the generational evolution of Marine Nationale cruisers in AoI.
+^点击$LINK<此处=GCON_Cruisers_French>了解法国海军巡洋舰在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值 @ 普通:}４ (More...)
 
 #DESC_PRTO_Duguay
-^The Duguay-Trouin was launched in the early １９２０s. She was named after Ren茅 Duguay-Trouin, Sieur du Gu茅, French privateer, admiral and Commander in the Order of Saint-Louis. 
+^杜盖-特鲁安号于１９２０年代初期下水。她以法国私掠船船长、海军上将、圣路易勋章指挥官勒内·杜盖-特鲁安(盖地领主)命名。
 ^
-^{General Characteristics}
+{总体性能}
 ^
-^Displacement: ７,２４９ tons (standard), ９３５０ tons (full load)
-^Length: １８１.３０ m (５９５ ft) overall 
-^Beam: １７.５０ m (５６.５ ft) 
-^Draught: ６.１４ m, ６.３０ full load (１７ ft)
-^Propulsion: ４-shaft Parsons single-reduction geared turbines; ８ Guyot boilers; １０２,０００ shp
-^Speed: ３３ knots (６１ km/h)
-^Range: ３,０００ nautical miles (６,０００ km) at １５ knots (２８ km/h)
-^Complement: ２７ officers, ５５１ sailors
-^Armament:    ８ 脳 １５.５cm (６.１in) (４ 脳 ２);  ４ 脳 ７５mm anti-aircraft (４ 脳 １);  １２ 脳 ５５cm torpedo tubes (４ 脳 ３)
-^Armour: deck: ２０mm; magazine box ３０mm; turrets and tower: ３０mm
+^排水量:７,２４９吨(标准),９,３５０吨(满载)
+^全长:１８１.３０米(５９５英尺)总长
+^船宽:１７.５０米(５６.５英尺)
+^吃水:６.１４米,满载６.３０米(１７英尺)
+^动力:４轴帕森斯单级减速齿轮涡轮;８台盖约锅炉;１０２,０００轴马力
+^速度:３３节(６１公里/小时)
+^航程:３,０００海里(６,０００公里),１５节时(２８公里/小时)
+^编制:２７名军官,５５１名水兵
+^武器:８门１５.５厘米(６.１英寸)炮(４座×２);４门７５毫米防空炮(４座×１);１２具５５厘米鱼雷发射管(４座×３)
+^装甲:甲板２０毫米;弹药库箱３０毫米;炮塔与指挥塔:３０毫米
 
 
 #PRTO_TB_France
-^This is a [pre-1895] model French torpedo boat. It's pre-placed and they $LINK<upgrade=GCON_Upgrade> to the $LINK<Cyclone-class destroyer=PRTO_Cyclone>.
+^这是[１８９５年前]型号的法国鱼雷艇。它为预设单位,会$LINK<升级=GCON_Upgrade>为$LINK<旋风级驱逐舰=PRTO_Cyclone>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>
+{加成:}$LINK<控制区=GCON_ZOC>
 ^
-^{Total Hit Points @ Regular:} 2
+{常规生命值 @ 普通:}２
 
 
 #PRTO_Filibustier
-^The Filibustier-class is France's first generation torpedo boat. It is pre-placed and cannot be built, but $LINK<upgrades=GCON_Upgrade> to the $LINK<Arquebuse-class destroyer=PRTO_Arquebuse>.
+^弗利布斯蒂耶级是法国第一代鱼雷艇。它为预设单位、不可建造,但会$LINK<升级=GCON_Upgrade>为$LINK<阿奎布斯级驱逐舰=PRTO_Arquebuse>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC> 
+{加成:}$LINK<控制区=GCON_ZOC>
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰和潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值 @ 普通:}２(More...)
 
 #DESC_PRTO_Filibustier
 ^
-^Completed: 1894
-^Displacement: 123 tons
-^Speed: 26 knots
-^Armament: 2 x 1 pounder; 2 15 inch (38cm) torpedo tubes
-^Crew 23
+^完工:１８９４年
+^排水量:１２３吨
+^速度:２６节
+^武器:２门１磅炮;２具１５英寸(３８厘米)鱼雷发射管
+^乘员:２３人
 
 
 #PRTO_Cyclone
-^The Cyclone-class is France's second generation torpedo boat, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Claymore-class Destroyer=PRTO_Claymore>.
+^旋风级是法国第二代鱼雷艇,会$LINK<升级=GCON_Upgrade>为$LINK<克莱莫级驱逐舰=PRTO_Claymore>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC> 
+{加成:}$LINK<控制区=GCON_ZOC>
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰和潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值 @ 普通:}２(More...)
 
 #DESC_PRTO_Cyclone
-^{General Characteristics}
+{总体性能}
 ^
-^Laid down: １８９６
-^Completed: １８９８ - １９０１
-^Displacement: １１９ tons
-^Armament: ２ x ４７-mm (１,８５in): Secondary weapons: ２ x １５-inch (３８cm) torpedo tubes
-^Armor: none
-^Maximum speed: ２９ knots (５４km/h)
+^铺设龙骨:１８９６年
+^完工:１８９８－１９０１年
+^排水量:１１９吨
+^武器:２门４７毫米(１.８５英寸):副武器:２具１５英寸(３８厘米)鱼雷发射管
+^装甲:无
+^最高速度:２９节(５４公里/小时)
 ^
-^Cyclone Class Ships -Cyclone, Bourrasque, Rafale, Bor茅e, Tramontane
+^旋风级舰艇－旋风、狂风、阵风、北风、西北风
 
 
 #PRTO_Arquebuse
-^The Arquebuse-class is France's first generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Bouclier-class Destroyer=PRTO_Bouclier> destroyer.
+^阿奎布斯级是法国第一代驱逐舰,会$LINK<升级=GCON_Upgrade>为$LINK<布克里耶级驱逐舰=PRTO_Bouclier>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+{加成:}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰和潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值 @ 普通:}３(More...)
 
 #DESC_PRTO_Arquebuse
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: 298 tons
-^Speed: 28 knots
-^Complement: 60
-^Armament: One 65-mm (2,5in) and six 47mm (1,85in) and two 15-inch (38cm) Torpedo Tubes
+^排水量:２９８吨
+^速度:２８节
+^编制:６０人
+^武器:一门６５毫米(２.５英寸)炮、六门４７毫米(１.８５英寸)炮与两具１５英寸(３８厘米)鱼雷发射管
 ^
-^Arquebuse Class Ships - Carabine, Sarbacane, Arquebuse, Arbalete, Mousquet, Javeline, Sagaie, Epieu, Harpon,  Fronde,
-Francisique, Sabre, Dard, Baliste, Mousqueton, Arc, Pistolet, Belier, Catapulte, Bombarde
+^阿奎布斯级舰艇－卡宾枪、吹箭枪、阿奎布斯、弩、滑膛枪、标枪、梭镖、长矛、鱼叉、投石索、狼牙棒、
+弗朗西斯剑、马刀、飞镖、弩炮、短火枪、弓、手枪、撞城锤、弹射器、射石炮
 
 
 #PRTO_Claymore
-^The Claymore-class is France's second generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Arabe-class
-Destroyer=PRTO_Arabe>.
+^克莱莫级是法国第二代驱逐舰,会$LINK<升级=GCON_Upgrade>为$LINK<阿拉伯级
+驱逐舰=PRTO_Arabe>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC> 
+{加成:}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰和潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值 @ 普通:}３(More...)
 
 #DESC_PRTO_Claymore
-^The Claymore Class destroyers were built at Rochefort Dockyard except, Cognee, Hache and Massue which were built at Toulon Dockyard. They featured the new 18 - inch (43cm) torpedo, which made the destroyer top heavy, so to reduce weight the closed bridge was replaced with a open bridge. In general the Claymore was a poorly designed ship and not particularly effective.
+^克莱莫级驱逐舰由罗什福尔船厂建造,但科涅、斧与大棒号由土伦船厂建造。它们装备了新型１８英寸(４３厘米)鱼雷,使驱逐舰重心过高,因此为减重将封闭式舰桥替换为开放式舰桥。总体而言,克莱莫号设计拙劣,效果不佳。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Commissioned: 1905
+^服役:１９０５年
 ^
-^Displacement: 335 tons
-^Speed: 28 knots (52 km/h)
-^Complement: 62
-^Max draft: 10.5 feet (3.2m)
-^Armament: one 9 pounder, 4 6 pounder, 2 18 inch (455mm) torpedoes
+^排水量:３３５吨
+^速度:２８节(５２公里/小时)
+^编制:６２人
+^最大吃水:１０.５英尺(３.２米)
+^武器:一门９磅炮、４门６磅炮、２具１８英寸(４５５毫米)鱼雷
 
-^Claymore Class Ships - Stylet, Tromblon, Pierrier, Obusier, Mortier, Claymore, Carquois, Trident, Fleuret, Coutelas,
-Cognee, Hache, Massue
+^克莱莫级舰艇－细长刺剑、短管炮、石弹炮、榴弹炮、迫击炮、克莱莫、箭袋、三叉戟、花剑、弯刀、
+科涅、斧、大棒
 
 
 #PRTO_Bouclier
-^The Bouclier-class is France's third generation destroyer, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Bourrasque-class=PRTO_Bourasque>
-destroyer.
+^布克里耶级是法国第三代驱逐舰,会$LINK<升级=GCON_Upgrade>为$LINK<狂风级=PRTO_Bourasque>
+驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>;$LINK<护航商船=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰和潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值 @ 普通:}３(More...)
 
 #DESC_PRTO_Bouclier
-^{General Characteristics}:
+{总体性能}:
 ^
-^Tonnage: 800 t 
-^Speed: 30 knots 
-^Complement: 80 
-^Armament: 2-10cm/6-6.5cm/4-45cm tt
+^吨位:８００吨
+^速度:３０节
+^编制:８０人
+^武器:２门１０厘米炮、６门６.５厘米炮、４具４５厘米鱼雷发射管
 ^
-^Bouclier Class Ships - Bouclier, Boutefeu, Casque, Cimeterre, Dague, Faulx, Rourche, Capitaine Mehl, Commandant Bory,
- Commandant Riviere, Dehorter, and Francis Garnier
+^布克里耶级舰艇－布克里耶、炮口火、头盔、弯刀、匕首、长柄镰、长矛、梅尔上尉、博里司令官、
+里维耶尔司令官、迪奥特与弗朗西斯·加尼耶
 
 
 #PRTO_Arabe
-^The Arabe-class is France's fourth generation destroyer, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Chacal-class=PRTO_Chacal> destroyer.
+^阿拉伯级是法国第四代驱逐舰,会$LINK<升级=GCON_Upgrade>为$LINK<沙卡尔级=PRTO_Chacal>驱逐舰。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>;$LINK<护航商船=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰和潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{常规生命值 @ 普通:}３(More...)
 
 #DESC_PRTO_Arabe
-^The Arabe Class destroyers were named after the different peoples of the French Empire. These ships were built in Japan because France and Britain did not have the capability to build more ships. These destroyers were built in approximately five months. The Arabe class was modeled on the Japanese Kaba class.
+^阿拉伯级驱逐舰以法兰西帝国不同民族命名。这些舰艇在日本建造,因为法国和英国都无力建造更多舰艇。这些驱逐舰约五个月建成。阿拉伯级以日本河马级为蓝本。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Displacement: 685 tons
-^Speed: 29 Knots (54 km/h)
-^Range: 2,000 nautical miles (3700 km) at 12 Knots
-^Complement: 86
-^Armament: One 120mm (4.7 inch) Gun, Three 76mm, One 76mm (3in) AA and Four 450mm (17.7 inch) torpedo Tubes
+^排水量:６８５吨
+^速度:２９节(５４公里/小时)
+^航程:１２节时２,０００海里(３７００公里)
+^编制:８６人
+^武器:一门１２０毫米(４.７英寸)炮、三门７６毫米炮、一门７６毫米(３英寸)防空炮与四具４５０毫米(１７.７英寸)鱼雷发射管
 ^
-^Arabe Class Ships - Algerien, Annamite, Arabe, Bambara, Hova, Kabyle, Marocain, Sakalava, Senegalais, Somali,
-Tonkinois and Touareg
+^阿拉伯级舰艇－阿尔及利亚人、安南人、阿拉伯人、班巴拉人、霍瓦人、卡比尔人、摩洛哥人、萨卡拉瓦人、塞内加尔人、索马里人、
+东京人与图阿雷格人
 
 
 #PRTO_Bourasque
-^The Bourrasque-class is France's fifth generation destroyer class, and cannot be upgraded. It $LINK<disappears=GCON_Obsolete> once the $LINK<Chacal-class destroyers=PRTO_Chacal> become available.
+^狂风级是法国第五代驱逐舰,无法升级。一旦$LINK<沙卡尔级驱逐舰=PRTO_Chacal>可用,它即$LINK<退役=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成:}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>;$LINK<护航商船=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰和潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值 @ 普通:}４(More...)
 
 #DESC_PRTO_Bourasque
-^This class was a group of twelve French navy destroyers (contre-torpilleur) laid down in 1923 and commissioned from 1926 to 1936. Along with the heavier Chacal class, they were part of a plan to modernize the French fleet after World War I. The Bourrasques were smaller and slower than the Chacals, but were nonetheless comparable with the British 'W' class. The class saw varied service in the Second World War, in five different navies, on both sides. These ships were named after types of wind.
+^该级是１９２３年铺设龙骨、１９２６至１９３６年间服役的十二艘法国海军驱逐舰(contre-torpilleur)。与较重的沙卡尔级一起,它们是第一次世界大战后法国海军现代化计划的一部分。狂风级比沙卡尔级更小、更慢,但仍可与英国W级相媲美。该级在二战中曾在五个不同海军中服役,交战双方均有。这些舰艇以风的名字命名。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Type: Destroyer
-^Displacement: 1298 tons standard, 1968 tons full load
-^Length: 106 metres 
-^Beam: 9.64 metres 
-^Draught: 4.3 metres
-^Propulsion: 2 shaft Geared turbines, 3 boilers giving 31000 SHP
-^Speed: 33 knots
-^Range: 2150 nmi at 14 knots
-^Complement: 7 officers, 138 men
-^Armament: 4 x 13cm (5.1-in)(2x1); 37mm (0.5-in) AA; 6 x 21.7-in (55cm) torpedo tubes (2x3)
+^类型:驱逐舰
+^排水量:１２９８吨标准,１９６８吨满载
+^全长:１０６米
+^船宽:９.６４米
+^吃水:４.３米
+^动力:２轴齿轮涡轮,３台锅炉提供３１０００轴马力
+^速度:３３节
+^航程:１４节时２１５０海里
+^编制:７名军官,１３８名水兵
+^武器:４门１３厘米(５.１英寸)炮(２门单装);３７毫米(０.５英寸)防空炮;６具２１.７英寸(５５厘米)鱼雷发射管(２组三联)
 
 
 #PRTO_Chacal
-^The Chacal-class is France's final destroyer design, and cannot be upgraded.
+^沙卡尔级是法国最后的驱逐舰设计,无法升级。
 ^
-^{Bonuses:} $LINK<Detect invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>; $LINK<Zone of control=GCON_ZOC>; $LINK<Fast escort/convoy raider=GCON_FE_CR>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成:}$LINK<侦测隐形=GCON_Invisible_Units>;$LINK<鱼雷发射管加成=GCON_TT>;$LINK<控制区=GCON_ZOC>;$LINK<快速护航/商船袭击舰=GCON_FE_CR>;$LINK<防空=GCON_AAA>
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰和潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规生命值 @ 普通:}４(More...)
 
 #DESC_PRTO_Chacal
-^The Chacal-class, sometimes known as the Jaguar class, were a group of six French navy large destroyers (contre-torpilleur) built commencing 1923. Designed as larger, more capable counterparts to the Bourasque class, they set a standard for French destroyer design until the mid-1930s. All were named for wild animals: Chacal means jackal, and the other five were named for big cats. 
+^沙卡尔级,有时亦称美洲豹级,是一组六艘法国海军大型驱逐舰(contre-torpilleur),自１９２３年开始建造。作为狂风级更大、更强的对应型号,它们为法国驱逐舰设计树立了标杆,直至１９３０年代中期。所有舰艇均以野生动物命名:沙卡尔意为胡狼,其余五艘以大型猫科动物命名。
 ^
-^{General Characteristics}:
+{总体性能}:
 ^
-^Type: Destroyer
-^Displacement: 2126 tons standard, 3098 tons full load
-^Length: 127m 
-^Beam: 11.2 m
-^Draught: 3.65 m
-^Propulsion: Geared turbines, 5 boilers giving 55000 SHP
-^Speed: 35.5 knots
-^Complement: 8 officers, 196 men
-^Armament: 5x 130 mm (5.1 in) guns   2 x 37 mm /50 DCA - 3.7 cm Mod 1933 AA guns   6 x 550 mm (21 in) torpedo tubes
+^类型:驱逐舰
+^排水量:２１２６吨标准,３０９８吨满载
+^全长:１２７米
+^船宽:１１.２米
+^吃水:３.６５米
+^动力:齿轮涡轮,５台锅炉提供５５０００轴马力
+^速度:３５.５节
+^编制:８名军官,１９６名水兵
+^武器:５门１３０毫米(５.１英寸)炮;２门３７毫米/５０双用防空炮-３.７厘米１９３３型防空炮;６具５５０毫米(２１英寸)鱼雷发射管
 
 
 #PRTO_Naiade
-^The Naiade-class is France's first generation of submarines, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Brumaire-class=PRTO_Brumaire>
-submarine. 
+^纳伊亚德级是法国第一代潜艇,会$LINK<升级=GCON_Upgrade>为$LINK<布鲁梅尔级=PRTO_Brumaire>
+潜艇。
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告!}该单位在海洋地块上会$LINK<沉没=GCON_Sink>!
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units> 
+{加成:}$LINK<隐形=GCON_Invisible_Units>
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰和潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2
+{常规生命值 @ 普通:}２
 ^
-^The Naide Class was France's first successful class of submarines. (More...)
+^纳伊亚德级是法国第一代成功的潜艇。(More...)
 
 #DESC_PRTO_Naiade
-^{General Characteristics}:
+{总体性能}:
 ^
-^Laid down: 20 February 1904
-^Displacement: 70.5 tons surfaced and 73.6 tons submerged
-^Propulsion: reciprocating steam engine
-^Speed: 7.2 knots surfaced and 5.98 knots submerged
-^Range of 200 nm (370km) at 5.5 knots or 30 miles (55km) submerged at 4.1 knots
-^Armament: 2x 17.7 -inch (45cm) torpedo tubes
-^Complement: 12
-^Hull: Single hull
+^铺设龙骨:１９０４年２月２０日
+^排水量:水面７０.５吨,水下７３.６吨
+^动力:往复式蒸汽机
+^速度:水面７.２节,水下５.９８节
+^航程:５.５节时２００海里(３７０公里),或４.１节水下３０英里(５５公里)
+^武器:２具１７.７英寸(４５厘米)鱼雷发射管
+^编制:１２人
+^船体:单壳
 ^
-^General Class Ships - Alose (Q33), Anguille  (Q32 ), Bonite  (Q19), Castor  (Q26), Dorade (Q22), Esturgeon  (Q18),
- Grondin (Q31), Loutre  (Q25), Ludion  (Q24), Lynx (Q23), Meduse (Q29), Naiade (Q15), Otarie (Q28), Oursin (Q30),
-Perle  (Q17), Phoque (Q27),Protee  (Q16), Souffleur (Q21), Thon (Q20), Truite (Q34)
+^同级舰艇－西鲱(Ｑ３３)、鳗鱼(Ｑ３２)、鲣鱼(Ｑ１９)、海狸(Ｑ２６)、鲷鱼(Ｑ２２)、鲟鱼(Ｑ１８)、
+鲂鮄(Ｑ３１)、水獭(Ｑ２５)、浮沉子(Ｑ２４)、山猫(Ｑ２３)、水母(Ｑ２９)、纳伊亚德(Ｑ１５)、海狮(Ｑ２８)、海胆(Ｑ３０)、
+珍珠(Ｑ１７)、海豹(Ｑ２７)、变形怪(Ｑ１６)、喷水鲸(Ｑ２１)、金枪鱼(Ｑ２０)、鳟鱼(Ｑ３４)
 
 
 #PRTO_Pluviose
-^The Pluviose Class is France's second generation submarine, and $LINK<upgrades=GCON_Upgrade> to the
-$LINK<Amphitrite-class=PRTO_Amphitrite> submarine. 
+^普卢维约斯级是法国第二代潜艇，可$LINK<升级=GCON_Upgrade>为
+$LINK<安菲特律特级=PRTO_Amphitrite>潜艇。 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告！} 本单位将在海洋地块上$LINK<沉没=GCON_Sink>！
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>
+{加成：}$LINK<隐形=GCON_Invisible_Units>
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值：}２(More...)
 
 #DESC_PRTO_Pluviose
-^The Pluviose Class of submarine were built for coastal duties. They were powered by reciprocating steam engines and thus took a considerable time to dive. Once submerged though they were considered reliable and sea worthy but only within the Mediterranean. 
+^普卢维约斯级潜艇专为近海任务建造。它们采用往复式蒸汽发动机驱动，故而需耗费相当长时间方能下潜。然而一旦下潜，其可靠性与适航性便得到认可，但仅限于地中海海域内活动。 
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Laid down: May 27, 1907 
-^Completed: 1908
-^Displacement: surfaced 398 tons; submerged 550 tons
-^Length: 167 ft 4 inches (51.1 m) 
-^Beam: 16 ft 4 inches (4.9m) 
-^Draft: 16 feet 3 inches (3.0m)
-^Propulsion: reciprocating steam engine; two boilers; 700 hp, two electric motors, 450 shp; two shafts
-^Surface speed: 12 knots; submerged: 8 knots
-^Range: 50 nautical miles (90km) at 5 knots
-^Complement: 24
-^Armament: 1 bow torpedo tube; 2 hull mounted drop collars
+^铺设：１９０７年５月２７日 
+^建成：１９０８年
+^排水量：水面上３９８吨；水下５５０吨
+^全长：１６７英尺４英寸（５１.１米） 
+^型宽：１６英尺４英寸（４.９米） 
+^吃水：１６英尺３英寸（３.０米）
+^动力：往复式蒸汽发动机；２台锅炉；７００马力；２台电动机，４５０轴马力；双轴
+^水面航速：１２节；水下：８节
+^航程：以５节航行５０海里（９０千米）
+^编制：２４人
+^武器：１具艏部鱼雷发射管；２具船体外置鱼雷投放轨
 ^
-^Pluviose Class Ships -  Ampere  (Q68), Berthelot (Q66), Cugnot (Q76), Floreal (Q54), Fresnel (Q65), Fructidor (Q58),
-Gay-Lussac (Q69), Germinal (Q53), Giffard (Q77), Messidor  (Q56), Monge (Q67), Papin (Q64), Pluviose (Q51), Prairial
-(Q55),  Thermidor (Q57), Vendemiaire (Q59), Ventose (Q52), Watt (Q75)
+^普卢维约斯级舰艇 — 安培（Q６８）、贝特洛（Q６６）、居纽（Q７６）、花月（Q５４）、菲涅尔（Q６５）、果月（Q５８）、
+盖-吕萨克（Q６９）、芽月（Q５３）、吉法尔（Q７７）、收获月（Q５６）、蒙日（Q６７）、帕潘（Q６４）、普卢维约斯（Q５１）、牧月
+（Q５５）、热月（Q５７）、葡月（Q５９）、风月（Q５２）、瓦特（Q７５）
 
 
 #PRTO_Brumaire
-^The Brumaire Class is France's third generation submarine, and they $LINK<upgrade=GCON_Upgrade> to the $LINK<Armide-class
-Submarine=PRTO_Armide>. 
+^布鲁迈尔级是法国第三代潜艇，可$LINK<升级=GCON_Upgrade>为$LINK<阿尔米德级
+潜艇=PRTO_Armide>。 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告！} 本单位将在海洋地块上$LINK<沉没=GCON_Sink>！
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+{加成：}$LINK<隐形=GCON_Invisible_Units>；$LINK<鱼雷发射管加成=GCON_TT> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值：}２(More...)
 
 #DESC_PRTO_Brumaire
-^{General Characteristics}:
+{基本参数}：
 ^
-^Laid down: 29 April 1911
-^Displacement: 397 tons (surfaced); 551 tons (submerged)
-^Length: 170ft 11in (52,1m) 
-^Beam: 17ft 9 in (5,4m) 
-^Draft: 10ft 2in (3,1m)
-^Machinery: 2 x M.A.N. diesel engines; 2 shafts; 1680hp (surfaced), 1320hp (submerged), 2x electric motors
-^Speed: 13 knots (surfaced), 8.8 knots (submerged)
-^Range: 17800 miles (33.000km) at 10 knots (surfaced), 84 miles (150km) at 4 knots
-^Armament: 1 bow torpedo tube, 2 torpedoes; 4 drop collars, 2 external cradles, 6 torpedoes
-^Complement: 29
+^铺设：１９１１年４月２９日
+^排水量：３９７吨（水面）；５５１吨（水下）
+^全长：１７０英尺１１英寸（５２.１米） 
+^型宽：１７英尺９英寸（５.４米） 
+^吃水：１０英尺２英寸（３.１米）
+^动力：２台Ｍ.Ａ.Ｎ.柴油发动机；双轴；１６８０马力（水面），１３２０马力（水下），２台电动机
+^航速：１３节（水面），８.８节（水下）
+^航程：以１０节航行１７８００英里（３３０００千米）（水面），以４节航行８４英里（１５０千米）
+^武器：１具艏部鱼雷发射管，２枚鱼雷；４具鱼雷投放轨，２具外挂鱼雷架，６枚鱼雷
+^编制：２９人
 ^
-^Brumaire Class Submarines - Arago (Q86), Bernouilli (Q83), Brumaire (Q60)
+^布鲁迈尔级潜艇 — 阿拉戈（Q８６）、伯努利（Q８３）、布鲁迈尔（Q６０）
 
 
 #PRTO_Amphitrite
-^The Amphitrite Class is France's fourth generation submarine, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<O'Byrne-class=PRTO_OByrne>
-submarine. 
+^安菲特律特级是法国第四代潜艇，可$LINK<升级=GCON_Upgrade>为$LINK<奥布莱恩级=PRTO_OByrne>
+潜艇。 
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告！} 本单位将在海洋地块上$LINK<沉没=GCON_Sink>！
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT> 
+{加成：}$LINK<隐形=GCON_Invisible_Units>；$LINK<鱼雷发射管加成=GCON_TT> 
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值：}２(More...)
 
 #DESC_PRTO_Amphitrite
-^The Amphitrite, as was typical with most French submarine designs, did not have torpedo tubes but instead was fitted with a number of external drop collars and cradles mounted on the outer casing. Consequently, these boats could not be resupplied with torpedoes at sea. 
+^安菲特律特级潜艇一如大多数法国潜艇的设计惯例，未配备鱼雷发射管，而是安装了若干外挂于耐压艇壳外壁的鱼雷投放轨与鱼雷架。因此，这些潜艇无法在海上进行鱼雷再装填。 
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Laid down: 9 June 1914
-^Displacement: 413 tons (surfaced), 567 tons (submerged)
-^Length: 176 ft 10in (53,9m) 
-^Beam: 16ft 9in (5,1m) 
-^Draft: 11ft 2in (3,4m)
-^Machinery: 2 x M.A.N. diesel engines; 2 shafts; 1600hp (surfaced), 1400hp (submerged), 2x electric motors
-^Speed: 13 knots (surfaced), 9 knots (submerged)
-^Range: 1300 miles (240km) at 9 knots (surfaced), 100 miles (185km) at 5 knots (submerged)
-^Armament: 6 x drop collars, 2x external cradles, 8 torpedoes
+^铺设：１９１４年６月９日
+^排水量：４１３吨（水面），５６７吨（水下）
+^全长：１７６英尺１０英寸（５３.９米） 
+^型宽：１６英尺９英寸（５.１米） 
+^吃水：１１英尺２英寸（３.４米）
+^动力：２台Ｍ.Ａ.Ｎ.柴油发动机；双轴；１６００马力（水面），１４００马力（水下），２台电动机
+^航速：１３节（水面），９节（水下）
+^航程：以９节航行１３００英里（２４０千米）（水面），以５节航行１００英里（１８５千米）（水下）
+^武器：６具鱼雷投放轨，２具外挂鱼雷架，８枚鱼雷
 ^
-^Amphitrite Class Ships - Amarante (Q99), Amphitrite (Q94), Andromaque (Q101), Arethuse (Q97), Ariane (Q100), Artemis
-(Q96), Astree (Q95), Atalante (Q98)
+^安菲特律特级舰艇 — 阿玛兰特（Q９９）、安菲特律特（Q９４）、安德洛玛刻（Q１０１）、阿雷图斯（Q９７）、阿里阿德涅（Q１００）、阿耳忒弥斯
+（Q９６）、阿斯忒瑞亚（Q９５）、阿塔兰特（Q９８）
 
 
 #PRTO_Armide
-^The Armide-class is France's fifth generation submarine. It cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once the $LINK<O'Byrne-class=PRTO_OByrne> submarines become available.
+^阿尔米德级是法国第五代潜艇。无法进行升级。当$LINK<奥布莱恩级=PRTO_OByrne>潜艇可建造时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>
+{加成：}$LINK<隐形=GCON_Invisible_Units>；$LINK<鱼雷发射管加成=GCON_TT>
 ^
-^{BEWARE!} This unit will $LINK<sink=GCON_Sink> in ocean tiles!
+{警告！} 本单位将在海洋地块上$LINK<沉没=GCON_Sink>！
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+{常规生命值：}２(More...)
 
 #DESC_PRTO_Armide
-^{General Characteristics}:
+{基本参数}：
 ^
-^Laid down: July 1915
-^Displacement: 457 tons (surfaced), 670 tons (submerged)
-^Length: 184 ft 5in (56,2m) 
-^Beam: 17ft 1in (5,2m) 
-^Draft: 9ft 10in (3m)
-^Machinery: 2 x diesel engines; 2 shafts; 4400hp (surfaced), 1800hp (submerged), 2x electric motors
-^Speed: 17.5 knots (surfaced), 11 knots (submerged)
-^Range: 2600 miles (4800km) at 11 knots (surfaced), 160 miles (300km) at 5 knots (submerged)
-^Armament: 6 x bow torpedo tubes, 8 torpedo tubes; 1 x 47mm (1,85in) deck gun
+^铺设：１９１５年７月
+^排水量：４５７吨（水面），６７０吨（水下）
+^全长：１８４英尺５英寸（５６.２米） 
+^型宽：１７英尺１英寸（５.２米） 
+^吃水：９英尺１０英寸（３米）
+^动力：２台柴油发动机；双轴；４４００马力（水面），１８００马力（水下），２台电动机
+^航速：１７.５节（水面），１１节（水下）
+^航程：以１１节航行２６００英里（４８００千米）（水面），以５节航行１６０英里（３００千米）（水下）
+^武器：６具艏部鱼雷发射管，８具鱼雷发射管；１门４７毫米（１.８５英寸）甲板炮
 
 
 #PRTO_OByrne
-^The O'Byrne-class is France's final submarine design, and cannot be upgraded.
+^奥布莱恩级是法国最终的潜艇设计方案，无法进行升级。
 ^
-^{Bonuses:} $LINK<Invisible=GCON_Invisible_Units>; $LINK<Torpedo Tube Bonus=GCON_TT>
+{加成：}$LINK<隐形=GCON_Invisible_Units>；$LINK<鱼雷发射管加成=GCON_TT>
 ^
-^Click $LINK<here=GCON_DD_and_SS_French> to learn more about the generational evolution of Marine Nationale torpedo boats, destroyers, and submarines in AoI.
+^点击$LINK<此处=GCON_DD_and_SS_French>了解法国海军鱼雷艇、驱逐舰与潜艇在帝国时代(AoI)中的世代演变。
 ^
-^{Total Hit Points @ Regular:} 2
+{常规生命值：}２
 
 #DESC_PRTO_OByrne
-^{General Characteristics}:
+{基本参数}：
 ^
-^Laid down: July 1915
-^Displacement: 457 tons (surfaced), 670 tons (submerged)
-^Length: 184 ft 5in (56,2m) 
-^Beam: 17ft 1in (5,2m) 
-^Draft: 9ft 10in (3m)
-^Machinery: 2 x diesel engines; 2 shafts; 4400hp (surfaced), 1800hp (submerged), 2x electric motors
-^Speed: 17.5 knots (surfaced), 11 knots (submerged)
-^Range: 2600 miles (4800km) at 11 knots (surfaced), 160 miles (300km) at 5 knots (submerged)
-^Armament: 6 x bow torpedo tubes, 8 torpedo tubes; 1 x 47mm (1,85in) deck gun
+^铺设：１９１５年７月
+^排水量：４５７吨（水面），６７０吨（水下）
+^全长：１８４英尺５英寸（５６.２米） 
+^型宽：１７英尺１英寸（５.２米） 
+^吃水：９英尺１０英寸（３米）
+^动力：２台柴油发动机；双轴；４４００马力（水面），１８００马力（水下），２台电动机
+^航速：１７.５节（水面），１１节（水下）
+^航程：以１１节航行２６００英里（４８００千米）（水面），以５节航行１６０英里（３００千米）（水下）
+^武器：６具艏部鱼雷发射管，８具鱼雷发射管；１门４７毫米（１.８５英寸）甲板炮
 
 
-; _________________________________________ GERMAN NAVAL UNITS ____________________________________________
+; _________________________________________ 德国海军舰艇 ____________________________________________
 
 
 
 #PRTO_Siegfried
-^A pre-placed and unbuildable design, this is Germany's first battleship design. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Braunschweig-class battleship=PRTO_Braunschweig>.
+^这是一款预放置且无法建造的设计，为德国第一代战列舰设计。可$LINK<升级=GCON_Upgrade>为$LINK<布伦瑞克级战列舰=PRTO_Braunschweig>。
 ^
-^{BEWARE!} This unit can $LINK<sink=GCON_Sink> in Ocean tiles!
+{警告！} 本单位可能在海洋地块上$LINK<沉没=GCON_Sink>！
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^Click $LINK<here=GCON_BB_German> to learn more about the generational evolution of Kaiserliche Marine battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_German>了解德意志帝国海军战列舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 2 
+{常规生命值：}２ 
 
 #DESC_PRTO_Siegfried
-^{General Characteristics}:
+{基本参数}：
 ^
-^Laid down: 1889
-^Complement: 270
-^Displacement 3500 tons
-^Length: 239ft, 4in (73m) 
-^Beam: 49ft, 1in (15m) 
-^Draft: 17ft 3in  (5.3m)
-^Armament: 3 x 9.4 in (24cm); 10 x 3.5-in (8.8cm); 4 17.7in (45cm) torpedo tubes
-^Armour: Turrets 11.8 inches (20cm); Belt 13.8 inches (24cm); Deck 2.4 inches (2cm)
-^Engines: Vertical triple expansion; Power output: 4,800 ihp; 2 shafts
-^Speed: 15.3 knots
+^铺设：１８８９年
+^编制：２７０人
+^排水量：３５００吨
+^全长：２３９英尺４英寸（７３米） 
+^型宽：４９英尺１英寸（１５米） 
+^吃水：１７英尺３英寸（５.３米）
+^武器：３门９.４英寸（２４厘米）炮；１０门３.５英寸（８.８厘米）炮；４具１７.７英寸（４５厘米）鱼雷发射管
+^装甲：炮塔１１.８英寸（２０厘米）；舷侧１３.８英寸（２４厘米）；甲板２.４英寸（２厘米）
+^动力：立式三胀式蒸汽机；功率输出：４８００指示马力；２轴
+^航速：１５.３节
 
 
 #PRTO_Brandenburg
-^The Brandenburg-class is Germany's first generation pre-dreadnought battleship design. It $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Kaiser Friedrich-class battleship=PRTO_Kaiser_I>.
+^勃兰登堡级是德国第一代前无畏级战列舰设计。当您能够建造$LINK<腓特烈皇帝级战列舰=PRTO_Kaiser_I>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^Click $LINK<here=GCON_BB_German> to learn more about the generational evolution of Kaiserliche Marine battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_German>了解德意志帝国海军战列舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 4
+{常规生命值：}４
 
 #DESC_PRTO_Brandenburg
-^SMS Kurfürst Friedrich Wilhelm, launched in １８９１ in Wilhelmshaven, was the first iron-built ocean-going ship of the line (Linienschiff) of the German Imperial Navy. Two more ships of her class were launched the same year (SMS Brandenburg and SMS Weiβenburg) and a fourth in １８９２ (SMS W欧rth). These ships were innovative in that they mounted ６ heavy guns when most other ships only mounted four.
+^ＳＭＳ 库尔菲尔斯特·腓特烈·威廉号于１８９１年在威廉港下水，为德意志帝国海军首艘铁制远洋战列舰（Ｌｉｎｉｅｎｓｃｈｉｆｆ）。同年另有该级两艘舰下水（ＳＭＳ 勃兰登堡号与ＳＭＳ 魏森堡号），１８９２年第四艘（ＳＭＳ 沃斯号）下水。这些舰艇颇具创新精神，彼时多数战舰仅装备４门重炮，而它们安装了６门重炮。
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Displacement: １０,５００ tons (１０,６６８ tonnes) 
-^Length: ３７９.５８ ft (１１５.７０ m) 
-^Beam: ６４ ft (２０ m) 
-^Draught: ２６ ft (７.９ m) 
-^Propulsion: ２ shafts triple expansion １０,０００ ihp (７,５００ kW) 
-^Speed: １７ knots (３１ km/h) 
-^Range: ４,５００ nautical miles (８,３００ km) at １０ knots (２０ km/h) 
-^Complement: ５６８ 
-^Armament: ４ × ２８ cm (１１ in) BL / ４０ caliber guns, ２ × ２８ cm (１１ in) BL / ３５ caliber guns, ８ × １０.５ cm (４.１ in) QF guns, ８ × ８.８ cm (３.５ in) QF guns, ３ × ４５ cm (１８ in) torpedo tubes 
-^Armor: Belt １２–１６ inches, turrets ９ inches (２３０ mm), deck ３ inches (７６ mm)
+^排水量：１０５００吨（１０６６８公吨） 
+^全长：３７９.５８英尺（１１５.７０米） 
+^型宽：６４英尺（２０米） 
+^吃水：２６英尺（７.９米） 
+^动力：２轴三胀式蒸汽机，１００００指示马力（７５００千瓦） 
+^航速：１７节（３１千米／小时） 
+^航程：以１０节航行４５００海里（８３００千米）（２０千米／小时） 
+^编制：５６８人 
+^武器：４门２８厘米（１１英寸）后装线膛炮／４０倍径，２门２８厘米（１１英寸）后装线膛炮／３５倍径，８门１０.５厘米（４.１英寸）速射炮，８门８.８厘米（３.５英寸）速射炮，３具４５厘米（１８英寸）鱼雷发射管 
+^装甲：舷侧１２—１６英寸，炮塔９英寸（２３０毫米），甲板３英寸（７６毫米）
 
 
 #PRTO_Kaiser_I
-^Kaiser Friedrich-class is Germany's second generation pre-dreadnought battleship, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Braunschweig-class Battleships=PRTO_Braunschweig>.
+^腓特烈皇帝级是德国第二代前无畏级战列舰，无法进行升级。当您能够建造$LINK<布伦瑞克级战列舰=PRTO_Braunschweig>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^Click $LINK<here=GCON_BB_German> to learn more about the generational evolution of Kaiserliche Marine battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_German>了解德意志帝国海军战列舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 5
+{常规生命值：}５
 
 #DESC_PRTO_Kaiser_I
-^The Kaisers were larger, faster and better protected than British ships, but mounted only 9.4-inch guns in the belief that rate of fire was better than weight of fire. When these ships were constructed, they were only known as the "Kaiser-class". To distinguish these ships from the later built dreadnoughts of the Kaiser-class, the class of the early "Kaisers" was renamed in Kaiser Friedrich-class as the first ship of this class was Kaiser Friedrich III.
+^皇帝级战列舰较英国同类舰艇更大、更快、防护更佳，但仅配备９.４英寸主炮——这源于当时的信念：射速优于火力。这些舰艇建造时仅称皇帝级。为与后来的皇帝级无畏舰相区别，这些早期皇帝级被重新命名为腓特烈皇帝级，因该级首舰为腓特烈三世皇帝号。
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Builders: Kaiserlichewerft, Wilhelmshaven, Germany
-^Laid down: April 1896 
-^Launched: 14 September 1897 
-^Commissioned: 13 February 1900
-^Complement: 651
-^Displacement: 11,100 tons std; 11780 tons max
-^Length: 411 feet, 3 inches (125.3m) 
-^Beam: 66 feet, 9 inches (20.35m) 
-^Draft: 26 feet, 9 inches (8.15m)
-^Armament: Main guns: 4 x 9.4-inch (24cm)/40 (2 x 2) 
-^Secondary guns: 14 x 5.9-inch (15cm)/40 (14 x 1) 
-^Torpedo tubes: 5 x 17.7-inch (45cm) 
-^Other Weapons 12 x 3.46-inch (88mm)/35 (12 x 1)
-^Armor: Belt: 11 inches  on 9 inch teak; Waterline belt: 4 inches (10cm); Deck: 2-3 inches (5-7.6cm); C.T.: 1-10
-inches (2.5-25.4cm); Turrets: 5 9 inches (13-23cm)
-^Engines: 12 x Marine boilers; 3 x vertical triple expansion; Power output: 13,000ihp; shafts: 3
-^Speed: 17kts (31.5 km/h).
-^Range: 2,200NM at 12kts (4100km at 22km/h)
-^Fuel: 1,000 tons coal
+^建造厂：威廉港皇帝船厂，德国
+^铺设：１８９６年４月 
+^下水：１８９７年９月１４日 
+^服役：１９００年２月１３日
+^编制：６５１人
+^排水量：１１１００吨（标准）；１１７８０吨（满载）
+^全长：４１１英尺３英寸（１２５.３米） 
+^型宽：６６英尺９英寸（２０.３５米） 
+^吃水：２６英尺９英寸（８.１５米）
+^武器：主炮：４门９.４英寸（２４厘米）／４０倍径炮（２×２） 
+^副炮：１４门５.９英寸（１５厘米）／４０倍径炮（１４×１） 
+^鱼雷发射管：５具１７.７英寸（４５厘米） 
+^其他武器：１２门３.４６英寸（８８毫米）／３５倍径炮（１２×１）
+^装甲：舷侧：９英寸柚木之上覆１１英寸装甲；水线带：４英寸（１０厘米）；甲板：２—３英寸（５—７.６厘米）；指挥塔：１—１０
+英寸（２.５—２５.４厘米）；炮塔：５—９英寸（１３—２３厘米）
+^动力：１２台船用锅炉；３台立式三胀式蒸汽机；功率输出：１３０００指示马力；３轴
+^航速：１７节（３１.５千米／小时）
+^航程：以１２节航行２２００海里（４１００千米／２２千米每小时）
+^燃料：１０００吨煤
 ^
-^Kaiser Friedrich-class Ships - Kaiser Barbarossa, Kaiser Friedrich III class name, Kaiser Karl Der Grosse,  Kaiser
-Wilhelm II, Kaiser Wilhelm Der Grosse.
+^腓特烈皇帝级舰艇 — 巴巴罗萨皇帝号、腓特烈三世皇帝号（本级命名舰）、卡尔大帝皇帝号、
+威廉二世皇帝号、威廉大帝皇帝号。
 
 
 #PRTO_Braunschweig
-^Braunschweig-class is Germany's third generation pre-dreadnought class, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Deutschland-class Battleships=PRTO_Deutschland>.
+^布伦瑞克级是德国第三代前无畏级战列舰，无法进行升级。当您能够建造$LINK<德意志级战列舰=PRTO_Deutschland>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^Click $LINK<here=GCON_BB_German> to learn more about the generational evolution of Kaiserliche Marine battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_German>了解德意志帝国海军战列舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 6
+{常规生命值：}６
 
 #DESC_PRTO_Braunschweig
-^Braunschweigs were a result of the Second Navy Bill. Though smaller than British ships, firepower and protection was improved considerably over previous classes. 
+^布伦瑞克级是第二次海军法案的产物。尽管体型较英国同类舰艇为小，但火力与防护较前级均有显著提升。 
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Builders: Germaniawerft, Kiel, Germany
-^Laid down: 1901 
-^Launched: 20 December 1902 
-^Commissioned: 15th October 1904
-^Complement: 743
-^Displacement: 13,200 tons std; 14,390 tons max
-^Length: 419 feet (127.7m) 
-^Beam: 72 feet, 8 inches (22.15m) 
-^Draft: 26 feet, 9 inches  (8.15m)
-^Armament: Main guns: 4 x 11-inch (28cm)/40 (2 x 2) 
-^Secondary guns: 14 x 6.7-inch (17cm)/35 (14 x 1) 
-^Torpedo tubes: 6 x 17.7-inch (45cm) 
-^Other Weapons: 18 x 3.46-inch (88mm)/30 (18 x 1)
-^Armour Belt: 4-8 inches teak; Waterline belt: 4 inches (10cm); Deck: 2 4 inches (5-10cm); C.T.: 3-12 inches
-(7.6-30.5cm); Turrets: 2-10 inches (5-25cm)
-^Engines 14 x Marine boilers; 3 x vertical triple expansion producing 16,000ohp; 3 shafts.
-^Speed: 18kts (33.3 km/h)
-^Range 6,500NM at 10kts (12,000 km at 18.5km/h)
-^Fuel: 1,600 tons coal
+^建造厂：基尔日耳曼尼亚船厂，德国
+^铺设：１９０１年 
+^下水：１９０２年１２月２０日 
+^服役：１９０４年１０月１５日
+^编制：７４３人
+^排水量：１３２００吨（标准）；１４３９０吨（满载）
+^全长：４１９英尺（１２７.７米） 
+^型宽：７２英尺８英寸（２２.１５米） 
+^吃水：２６英尺９英寸（８.１５米）
+^武器：主炮：４门１１英寸（２８厘米）／４０倍径炮（２×２） 
+^副炮：１４门６.７英寸（１７厘米）／３５倍径炮（１４×１） 
+^鱼雷发射管：６具１７.７英寸（４５厘米） 
+^其他武器：１８门３.４６英寸（８８毫米）／３０倍径炮（１８×１）
+^装甲舷侧：４—８英寸柚木；水线带：４英寸（１０厘米）；甲板：２—４英寸（５—１０厘米）；指挥塔：３—１２英寸
+（７.６—３０.５厘米）；炮塔：２—１０英寸（５—２５厘米）
+^动力：１４台船用锅炉；３台立式三胀式蒸汽机，功率１６０００轴马力；３轴
+^航速：１８节（３３.３千米／小时）
+^航程：以１０节航行６５００海里（１２０００千米／１８.５千米每小时）
+^燃料：１６００吨煤
 ^
-^Braunschweig-class Ships: SMS Braunschweig, SMS Elsass, SMS Lothringen, SMS Pruessen
+^布伦瑞克级舰艇：ＳＭＳ 布伦瑞克号、ＳＭＳ 阿尔萨斯号、ＳＭＳ 洛林号、ＳＭＳ 普鲁士号
 
 
 #PRTO_Deutschland
-^The Deutschland-class is Germany's the fourth and final pre-dreadnought battleship class. It cannot be upgraded, but $LINK<disappears=GCON_Obsolete> from your build queue once you can construct $LINK<Kaiser-class dreadnoughts=PRTO_Kaiser_II>.
+^德意志级是德国第四代亦即最后一代前无畏级战列舰。无法进行升级，但当您能够建造$LINK<皇帝级无畏舰=PRTO_Kaiser_II>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} None 
+{加成：}无 
 ^
-^Click $LINK<here=GCON_BB_German> to learn more about the generational evolution of Kaiserliche Marine battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_German>了解德意志帝国海军战列舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 6
+{常规生命值：}６
 
 #DESC_PRTO_Deutschland
-^The last of the German pre-dreadnoughts, the Deutschlands were a development of the Braunschweigs, and along with them, would form the post World War I Navy. The Deutschlands were named after the German nation.
+^作为德国前无畏舰的绝唱，德意志级由布伦瑞克级发展而来，并将与后者一同成为一战后的海军主力。德意志级以德意志民族为名。
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Builders: Germaniawerft, Kiel, Germany
-^Laid down: 20 June 1903 
-^Launched 19 November 1904 
-^Commissioned: 3 August 1906
-^Complement: 745
-^Displacement 13190 tons std, 14220 tons max
-^Length: 418 feet 6 inches (127.5m) 
-^Beam: 72 feet, 8 inches (22.15m) 
-^Draft: 27 feet (8.2m)
-^Armament: Main guns: 4 x 11-inch (28cm)/40 (2 x 2); Secondary guns: 14 x 6.7-inch (17cm)/40 (14 x 1); Torpedo tubes 6
-x 17.7-inch (45cm). Other weapons 20 x 3.5-inch (88mm)/30 (20 x 1)
-^Armor: Belt: 9 inches on 3-inch teak; Waterline belt: 4 inches (10cm); Deck: 1.5 inches (38mm); Turrets: 2-11 inches
-(5-28cm)
-^Engines: 12 x Marine boilers; 3 x vertical triple expansion; shafts: 3; Power output 20000ihp
-^Speed 18kts (33.4km/h)
-^Range: 4800NM at 12kts (8,900km at 22.2km/h)
-^Fuel: 1690 tons coal.
+^建造厂：基尔日耳曼尼亚船厂，德国
+^铺设：１９０３年６月２０日 
+^下水：１９０４年１１月１９日 
+^服役：１９０６年８月３日
+^编制：７４５人
+^排水量：１３１９０吨（标准），１４２２０吨（满载）
+^全长：４１８英尺６英寸（１２７.５米） 
+^型宽：７２英尺８英寸（２２.１５米） 
+^吃水：２７英尺（８.２米）
+^武器：主炮：４门１１英寸（２８厘米）／４０倍径炮（２×２）；副炮：１４门６.７英寸（１７厘米）／４０倍径炮（１４×１）；鱼雷发射管：６具
+１７.７英寸（４５厘米）。其他武器：２０门３.５英寸（８８毫米）／３０倍径炮（２０×１）
+^装甲：舷侧：３英寸柚木之上覆９英寸装甲；水线带：４英寸（１０厘米）；甲板：１.５英寸（３８毫米）；炮塔：２—１１英寸
+（５—２８厘米）
+^动力：１２台船用锅炉；３台立式三胀式蒸汽机；３轴；功率输出２００００指示马力
+^航速：１８节（３３.４千米／小时）
+^航程：以１２节航行４８００海里（８９００千米／２２.２千米每小时）
+^燃料：１６９０吨煤。
 ^
-^Deutschland-class Ships: SMS Deutschland, SMS Hannover, SMS Pommern, SMS Schlesien, SMS Schleswig-Holstein
+^德意志级舰艇：ＳＭＳ 德意志号、ＳＭＳ 汉诺威号、ＳＭＳ 波美拉尼亚号、ＳＭＳ 西里西亚号、ＳＭＳ 石勒苏益格-荷尔斯泰因号
 
 
 #PRTO_Nassau
-^The Nassau-class is Germany's first generation dreadnought battleship, and they do not upgrade. This class $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Kaiser-class Dreadnoughts=PRTO_Kaiser_II>.
+^拿骚级是德国第一代无畏级战列舰，无法进行升级。当您能够建造$LINK<凯撒级无畏舰=PRTO_Kaiser_II>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>
+{加成：}$LINK<海军炮火支援=GCON_NGFS>；$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_BB_German> to learn more about the generational evolution of Kaiserliche Marine battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_German>了解德意志帝国海军战列舰在帝国时代(AoI)中的世代演变。（更多...）
 ^ 
-^{Total Hit Points @ Regular:} 8
+{常规生命值：}８
 
 #DESC_PRTO_Nassau
-^The main turrets were laid out in an unusual and distinctive hexagonal pattern in this class, necessitated by the machinery layout. This was not seen as a waste as the offside turrets were considered a reserve in battle that could be used by turning the ship around if the nearside turrets were knocked out. The class is also unusual in having the distinctive "goose necked" crane abreast the aft funnel. The main armament layout was dictated mainly by the retention of triple expansion machinery rather than using less bulky turbines. Unlike the early British Dreadnoughts, they retained a heavy anti-torpedo boat armament. The ships were not good sea-boats, and bilge keels were fitted, which improved the problem. For the wing turrets the magazines were above the shell rooms.
+^本级主炮塔采用了非同寻常且独具特色的六边形布局，这是机械布局所决定的。这并非浪费——对侧炮塔被视为战斗中的预备火力，可在近侧炮塔被毁时通过调转船身使用。该级另一特点是后烟囱旁设有独特的鹅颈式起重机。主炮布局主要受制于继续使用三胀式蒸汽机而非更为紧凑的蒸汽轮机。与早期英国无畏舰不同，本级保留了重型反鱼雷艇武器。该级舰航海性能欠佳，后加装舭龙骨改善此问题。翼炮塔的弹药库位于弹药舱之上。
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Built: Wilhelmshaven Navy Yard, Germany
-^Laid down: July 1907 
-^Completed: May 1910
-^Length 479 feet, 4 inches (146.1m) overall 
-^Beam: 88 feet, 5 inches (27m) 
-^Draft 29 feet, 3 inches (8.9m) deep load
-^Displacement: 18,570 tons normal, 21,000 tons deep load
-^Propulsion: 3 shaft Vertical Triple Expansion, 22,000 ihp, 19knots
-^Speed: 26,244 ihp = 20.0 knots (37km/h)
-^Armour: 3-12 inch (7.6-30.5cm) belts, 2-11 inch (5-28cm) barbettes, 11 inch (28cm) turret, 2.5 inch (6.5cm) decks
-^Armament: 12 x 11-inch (28cm) SKL/45 (6 x 2); 12 x 5.9-inch (15cm) (12 x 1); 16 x 3.45-inch (88mm)(16 x 1); 6 x
-17.7-inch (45cm) torpedo tubes
-^Complement: 1008
+^建造厂：威廉港海军船厂，德国
+^铺设：１９０７年７月 
+^完工：１９１０年５月
+^全长：４７９英尺４英寸（１４６.１米）
+^型宽：８８英尺５英寸（２７米） 
+^吃水：２９英尺３英寸（８.９米）（满载）
+^排水量：１８５７０吨（标准）；２１０００吨（满载）
+^动力：３轴立式三胀式蒸汽机；２２０００指示马力；１９节
+^航速：２６２４４指示马力＝２０.０节（３７千米／小时）
+^装甲：舷侧３-１２英寸（７.６-３０.５厘米）；炮座２-１１英寸（５-２８厘米）；炮塔１１英寸（２８厘米）；甲板２.５英寸（６.５厘米）
+^武器：１２门１１英寸（２８厘米）SKL/４５炮（６×２）；１２门５.９英寸（１５厘米）（１２×１）；１６门３.４５英寸（８８毫米）（１６×１）；６具
+１７.７英寸（４５厘米）鱼雷发射管
+^编制：１００８人
 ^
-^Nassau Class Ships: SMS Nassau, SMS Posen, SMS Westfalen, SMS Rheinland
+^拿骚级舰艇：ＳＭＳ 拿骚号、ＳＭＳ 波森号、ＳＭＳ 威斯特法伦号、ＳＭＳ 莱茵兰号
 
 
 #PRTO_Kaiser_II
-^The Kaiser-class is Germany's second generation dreadnought battleship design, and it does not upgrade. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Konig-class Dreadnoughts=PRTO_Konig>.
+^凯撒级是德国第二代无畏级战列舰设计，无法升级。当您能够建造$LINK<柯尼希级无畏舰=PRTO_Konig>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>
+{加成：}$LINK<海军炮火支援=GCON_NGFS>；$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_BB_German> to learn more about the generational evolution of Kaiserliche Marine battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_German>了解德意志帝国海军战列舰在帝国时代(AoI)中的世代演变。（更多...）
 ^ 
-^{Total Hit Points @ Regular:} 11
+{常规生命值：}１１
 
 #DESC_PRTO_Kaiser_II
-^The Kaisers were the first German battleships to have steam turbines and superimposed turrets. Protection was also improved from the previous ships.
+^凯撒级战列舰是首批采用蒸汽轮机与重迭炮塔布局的德国战列舰。相较前级，其防护水平也有所提升。
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Laid down: October 1909
-^Launched: 22 March 1911 
-^Commissioned: 1 August 1912
-^Builders: Kaiserliche Werft, Kiel, Germany
-^Complement: 1,085
-^Displacement 24530 tons std, 26790 tons max
-^Length: 565 feet, 6 inches (172.3m) 
-^Beam: 95 feet, 1 inch (29m) 
-^Draft: 29 feet, 4 inches (8.95m)
-^Armament: Main guns: 10 x 12-inch (30.5cm)(2 x 5) 
-^Secondary guns: 14 x 5.9-inch (15cm)(14 x 1) 
-^Torpedo tubes: 5 x 19.7-inch (50cm) 
-^Other weapons: 9 x 3.46-inch (8.8mm)(9 x 1)
-^Armour: Turrets 11.8 inches (30cm), Belt 13.8 inches (35cm), Deck 2.4 inches (6cm), Conning tower 15.75 inches (40cm)
-^Engines: Steam turbines; Power output: 31000shp; 3 shafts
-^Speed: 21.5kts (39.8km/h)
-^Range: 7200NM at 12 knots (13300km at 22.2km/h)
+^铺设：１９０９年１０月
+^下水：１９１１年３月２２日 
+^服役：１９１２年８月１日
+^建造厂：基尔皇帝船厂，德国
+^编制：１０８５人
+^排水量：２４５３０吨（标准）；２６７９０吨（满载）
+^全长：５６５英尺６英寸（１７２.３米） 
+^型宽：９５英尺１英寸（２９米） 
+^吃水：２９英尺４英寸（８.９５米）
+^武器：主炮：１０门１２英寸（３０.５厘米）（２×５） 
+^副炮：１４门５.９英寸（１５厘米）（１４×１） 
+^鱼雷发射管：５具１９.７英寸（５０厘米） 
+^其他武器：９门３.４６英寸（８.８毫米）（９×１）
+^装甲：炮塔１１.８英寸（３０厘米）；舷侧１３.８英寸（３５厘米）；甲板２.４英寸（６厘米）；指挥塔１５.７５英寸（４０厘米）
+^动力：蒸汽轮机；功率输出：３１０００轴马力；３轴
+^航速：２１.５节（３９.８千米／小时）
+^航程：以１２节航行７２００海里（１３３００千米／２２.２千米每小时）
 ^
-^Dreadnoughts of the SMS Kaiser-class: SMS Friedrich Der Grosse, SMS Kaiser, SMS Kaiserin, SMS Konig Albert, SMS Prinzregent
-Luitpold
+^凯撒级无畏舰：ＳＭＳ 腓特烈大帝号、ＳＭＳ 凯撒号、ＳＭＳ 凯萨琳号、ＳＭＳ 阿尔贝特国王号、ＳＭＳ 路易特波尔德摄政王号
+路易特波尔德
 
 
 #PRTO_Konig
-^The K枚nig-class battleship is Germany's the third and final dreadnought battleship, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your queue when you can build the $LINK<Bayern-class Super Dreadnoughts=PRTO_Bayern>.
+^柯尼希级战列舰是德国第三代也是最后一代无畏级战列舰，无法进行升级。当您能够建造$LINK<巴伐利亚级超无畏舰=PRTO_Bayern>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>
+{加成：}$LINK<海军炮火支援=GCON_NGFS>；$LINK<护航=GCON_Convoy_Escort>
 ^
-^Click $LINK<here=GCON_BB_German> to learn more about the generational evolution of Kaiserliche Marine battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_German>了解德意志帝国海军战列舰在帝国时代(AoI)中的世代演变。（更多...）
 ^ 
-^{Total Hit Points @ Regular:} １１
+{常规生命值：}１１
 
 #DESC_PRTO_Konig
-^The K枚nigs had improved protection due to the lack of wing turrets. As with the Prinzregent Luitpold, the cruising diesels intended for the K枚nigs were never fitted. At Jutland, several of the K枚nigs were badly damaged, but they were saved by their good armor and construction. 
+^柯尼希级由于未设翼炮塔，防护得以改善。与摄政王路易特波尔德号一样，柯尼希级原计划装备的巡航柴油机最终未能安装。在日德兰海战中，多艘柯尼希级舰艇严重受损，但得益于优良的装甲与建造工艺，最终均得以保全。 
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Laid down: October １９１１; Launched: １ March １９１３; Commissioned: ９ August １９１４
-^Builders: Kaiserliche Werft, Wilhemlshaven, Germany
-^Complement: １１４０ 
-^Displacement: ２５,５９５ tons std; ２８,３８０ tons max
-^Length: ５７５ feet, ６ inches (１７５.４m) 
-^Beam: ９６ feet, ９ inches (２９.５m) 
-^Draft: ２９ feet, ９ inches (９m)
-^Main guns: １０ x １２-inch (３０cm) (２ x ５) 
-^Secondary guns: １４ x ５.９-inch (１５cm) (１４ x １) 
-^Torpedo tubes: ５ x １９.７-inch (５０cm) 
-^Other Weapons: ６ x ３.４６-inch (８８mm)(９ x １)
-^Armor: Turrets １１.８ inches (３０cm); Belt １３.８ inches (３５cm); Deck ２.４ inches (６cm)
-^Engines: Steam turbines; Power output: ３１０００shp; Shafts: ３
-^Speed: ２１kts (３９km/h)
-^Range: ８０００NM at １２kts (１４,８００km at ２２km/h)
+^铺设：１９１１年１０月；下水：１９１３年３月１日；服役：１９１４年８月９日
+^建造厂：威廉皇帝船厂，威廉港，德国
+^编制：１１４０人 
+^排水量：２５５９５吨（标准）；２８３８０吨（满载）
+^全长：５７５英尺６英寸（１７５.４米） 
+^型宽：９６英尺９英寸（２９.５米） 
+^吃水：２９英尺９英寸（９米）
+^主炮：１０门１２英寸（３０厘米）（２×５） 
+^副炮：１４门５.９英寸（１５厘米）（１４×１） 
+^鱼雷发射管：５具１９.７英寸（５０厘米） 
+^其他武器：６门３.４６英寸（８８毫米）（９×１）
+^装甲：炮塔１１.８英寸（３０厘米）；舷侧１３.８英寸（３５厘米）；甲板２.４英寸（６厘米）
+^动力：蒸汽轮机；功率输出：３１０００轴马力；轴数：３
+^航速：２１节（３９千米／小时）
+^航程：以１２节航行８０００海里（１４８００千米／２２千米每小时）
 ^
-^K枚nig-class Ships: SMS Grosser Kurfurst, SMS K枚nig, SMS Kronprinz, SMS Kronprinz Wilhelm, SMS Markgraf.
+^柯尼希级舰艇：ＳＭＳ 大选帝侯号、ＳＭＳ 柯尼希号、ＳＭＳ 王储号、ＳＭＳ 威廉王储号、ＳＭＳ 侯爵号。
 
 
 #PRTO_Bayern
-^The Bayern-class is Germany's first generation super dreadnought battleship, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Sachsen-class Super Dreadnoughts=PRTO_Sachsen>.
+^巴伐利亚级是德国第一代超无畏级战列舰，无法进行升级。当您能够建造$LINK<萨克森级超无畏舰=PRTO_Sachsen>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+{加成：}$LINK<海军炮火支援=GCON_NGFS>；$LINK<护航=GCON_Convoy_Escort>；$LINK<防空=GCON_AAA>
 ^
-^Click $LINK<here=GCON_BB_German> to learn more about the generational evolution of Kaiserliche Marine battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_German>了解德意志帝国海军战列舰在帝国时代(AoI)中的世代演变。（更多...）
 ^ 
-^{Total Hit Points @ Regular:} 12
+{常规生命值：}１２
 
 #DESC_PRTO_Bayern
-^The Bayern class was a group of four battleships built by the German Kaiserliche Marine. The class comprised Bayern, Baden, Sachsen, and W眉rttemberg. The Bayerns were originally planned with twelve twelve inch guns, but that would have required wing turrets, and along with the British Queen Elizabeths being built with fifteen inch guns, persuaded the Germans to move up to fifteen inches as well. When the Bayerns were completed their main armament consisted of eight １５-inch (３８cm) guns in four turrets. 
+^巴伐利亚级是德意志帝国海军建造的四艘战列舰。本级包括巴伐利亚号、巴登号、萨克森号与符腾堡号。巴伐利亚级最初计划配备十二门１２英寸主炮，但这需要翼炮塔设计；而与同时建造的英国伊丽莎白女王级一样，这也促使德国将主炮口径提升至１５英寸。巴伐利亚级完工时，其主炮为四座炮塔中的八门１５英寸（３８厘米）炮。 
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Builder: Howaldtswerke Kiel
-^Laid down: ２０ August １９１３ 
-^Launched: １８ February １９１５ 
-^Commissioned: １８ March １９１６ 
-^Fate: Scuttled ２１ June １９１９
-^Displacement: ３２,２００ tons
-^Length: １８０m (５９０ ft ７ in) 
-^Beam: ３０m (９８ ft ５ in) 
-^Draft: ９.４m (３０ft  １０in)
-^Propulsion: ３ steam turbines, ５５,９６７ shp
-^Speed: ２２ knots (４０.７ km/h)
-^Range: ５,０００ at １２ knots
-^Complement: １,２７１
-^Armament: ８ x ３８cm (１５-in) guns; １６ x １５cm (５.９-in) guns; ２ x ８.８cm (３.４６-in) guns; ５ x ６０cm (２３.６-in) torpedo tubes
+^建造厂：基尔霍瓦兹船厂
+^铺设：１９１３年８月２０日 
+^下水：１９１５年２月１８日 
+^服役：１９１６年３月１８日 
+^结局：１９１９年６月２１日自沉
+^排水量：３２２００吨
+^全长：１８０米（５９０英尺７英寸） 
+^型宽：３０米（９８英尺５英寸） 
+^吃水：９.４米（３０英尺１０英寸）
+^动力：３台蒸汽轮机；５５９６７轴马力
+^航速：２２节（４０.７千米／小时）
+^航程：以１２节航行５０００海里
+^编制：１２７１人
+^武器：８门３８厘米（１５英寸）主炮；１６门１５厘米（５.９英寸）副炮；２门８.８厘米（３.４６英寸）炮；５具６０厘米（２３.６英寸）鱼雷发射管
 ^
-^Bayern Class Ships: SMS Baden, SMS Bayern, (SMS Sachsen and SMS Wurttemberg launched but not completed)
+^巴伐利亚级舰艇：ＳＭＳ 巴登号、ＳＭＳ 巴伐利亚号（ＳＭＳ 萨克森号与ＳＭＳ 符腾堡号已下水但未完工）
 
 
 #PRTO_Sachsen
-^The Saschen-class battleship is Germany's second generation super-dreadnought battleship. It cannot be upgraded, and $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<L20a-class Super Dreadnoughts=PRTO_L20a>.
+^萨克森级战列舰是德国第二代超无畏级战列舰。该舰无法升级，当您能够建造$LINK<L２０a级超无畏舰=PRTO_L２０a>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+{加成：}$LINK<海军炮火支援=GCON_NGFS>；$LINK<护航=GCON_Convoy_Escort>；$LINK<防空=GCON_AAA>
 ^
-^Click $LINK<here=GCON_BB_German> to learn more about the generational evolution of Kaiserliche Marine battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_German>了解德意志帝国海军战列舰在帝国时代(AoI)中的世代演变。（更多...）
 ^ 
-^{Total Hit Points @ Regular:} 12
+{常规生命值：}１２
 
 #DESC_PRTO_Sachsen
-^The Sachsen was a close sister of the $LINK<Bayern-class Super Dreadnought Battleship=PRTO_Bayern>. 
+^萨克森级是$LINK<巴伐利亚级超无畏战列舰=PRTO_Bayern>的近亲姊妹舰。 
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Builders: Germania Werft, Kiel, Germany
-^Laid down: 7 April 1914 
-^Launched: 21 November 1916
-^Complement: 1,173
-^Displacement: 2,8330 tons std; 31950 tons max
-^Length: 590 feet, 6 inches (180m) 
-^Beam: 98 feet, 3 inches (30m) 
-^Draft: 30 feet, 9 inches (9.3m)
-^Main guns: 8 x 15-inch (38cm)(2 x 4) 
-^Secondary guns: 16 x 5.9-inch (15cm) (16 x 1) 
-^Torpedo tubes: 5 x 23.6-inch (60cm) 
-^Other Weapons: 4 x 3.46-inch (88mm)(4 x 1)
-^Armor: Turrets 13.8 inches (35cm); Belt: 13.8 inches; Deck 4.7inches (12cm)
-^Engines: Steam turbines; Power output: 48000shp; Shafts: 3
-^Speed: 22kts (40.7km/h)
-^Range: 8,000NM at 12kts (14,800km at 22.2 km/h)
+^建造厂：基尔日耳曼尼亚船厂，德国
+^铺设：１９１４年４月７日 
+^下水：１９１６年１１月２１日
+^编制：１１７３人
+^排水量：２８３３０吨（标准）；３１９５０吨（满载）
+^全长：５９０英尺６英寸（１８０米） 
+^型宽：９８英尺３英寸（３０米） 
+^吃水：３０英尺９英寸（９.３米）
+^主炮：８门１５英寸（３８厘米）（２×４） 
+^副炮：１６门５.９英寸（１５厘米）（１６×１） 
+^鱼雷发射管：５具２３.６英寸（６０厘米） 
+^其他武器：４门３.４６英寸（８８毫米）（４×１）
+^装甲：炮塔１３.８英寸（３５厘米）；舷侧：１３.８英寸；甲板：４.７英寸（１２厘米）
+^动力：蒸汽轮机；功率输出：４８０００轴马力；轴数：３
+^航速：２２节（４０.７千米／小时）
+^航程：以１２节航行８０００海里（１４８００千米／２２.２千米每小时）
 ^
-^SMS Sachsen-class Ships: SMS Sachsen
+^ＳＭＳ 萨克森级舰艇：ＳＭＳ 萨克森号
 
 
-#PRTO_L20a
-^The L20a-class is a German battleship design, and it cannot be upgraded.
+#PRTO_L２０a
+^L２０a级是德国一战末期设计的战列舰，无法进行升级。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA>
+{加成：}$LINK<海军炮火支援=GCON_NGFS>；$LINK<护航=GCON_Convoy_Escort>；$LINK<防空=GCON_AAA>
 ^
-^Click $LINK<here=GCON_BB_German> to learn more about the generational evolution of Kaiserliche Marine battleships in AoI. (More...)
+^点击$LINK<此处=GCON_BB_German>了解德意志帝国海军战列舰在帝国时代(AoI)中的世代演变。（更多...）
 ^ 
-^{Total Hit Points @ Regular:} 16
+{常规生命值：}１６
 
-#DESC_PRTO_L20a
-^L20a-class was a design plan for a class of battleships to be built in 1918 for the Kaiserliche Marine during World War I. The design was selected on 2 October 1917, and construction was to have started 11 September 1918. The ships would have been significantly larger than the preceding Bayern-class battleships. The ships would have been the first German warship to have mounted guns larger than 16-inch (40.6cm). 
+#DESC_PRTO_L２０a
+^L２０a级是德意志帝国海军一战期间计划于１９１８年建造的战列舰设计方案。该设计于１９１７年１０月２日获批，原计划于１９１８年９月１１日开始建造。该级舰艇将比前级巴伐利亚级战列舰大得多。该级舰艇将成为德国首级装备大于１６英寸（４０.６厘米）主炮的战舰。 
 ^
-^{General characteristics}:
+{基本参数}：
 ^
-^Displacement: 43,800 tons normal, 48,700 tons full load
-^Length: 781 ft (238m) 
-^Beam: 110 ft (33.5m)  
-^Draught: 29 ft 6 in (9 m), 32 ft 6 in (9.9m) full load
-^Propulsion: 4-shaft turbines, 22 Schulz-Thornycroft boilers  100,000 shp
-^Speed: 26 knots
-^Armament: 8 x 16.5-inch (42 cm) SKL/45 guns; 12 x 5.9-inch (15cm) SKL/45 guns; 8 x 3.45-inch (88cm) or 4.1-in (10.5
-cm) Flak L/45 guns; 3 x 23.6-in (60 cm) or 27.6-in (70 cm) torpedo tubes
-^Armour: Belt: 350mm-130mm; Bulkheads: 250mm-60mm; Battery: 170 mm; Barbettes: 350mm-100mm; Turrets: 350mm-150mm;
-Conning Tower: 350mm-150mm
+^排水量：４３８００吨（标准）；４８７００吨（满载）
+^全长：７８１英尺（２３８米） 
+^型宽：１１０英尺（３３.５米）  
+^吃水：２９英尺６英寸（９米）；３２英尺６英寸（９.９米）（满载）
+^动力：４轴蒸汽轮机；２２台舒尔茨-桑尼克罗夫特锅炉；１０００００轴马力
+^航速：２６节
+^武器：８门１６.５英寸（４２厘米）SKL/４５炮；１２门５.９英寸（１５厘米）SKL/４５炮；８门３.４５英寸（８８厘米）或４.１英寸（１０.５
+厘米）Flak L/４５防空炮；３具２３.６英寸（６０厘米）或２７.６英寸（７０厘米）鱼雷发射管
+^装甲：舷侧：３５０-１３０毫米；隔舱壁：２５０-６０毫米；炮座：１７０毫米；炮座围壁：３５０-１００毫米；炮塔：３５０-１３０毫米；
+指挥塔：３５０-１３０毫米
 
 
 #PRTO_Von_der_Tann
-^The Von der Tann-class is Germany's first generation battlecruiser class, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Moltke-class Battlecruisers=PRTO_Moltke>.
+^冯·德·坦恩级是德国第一代战列巡洋舰，无法进行升级。当您能够建造$LINK<毛奇级战列巡洋舰=PRTO_Moltke>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 8 (More...)
+{常规生命值：}８（更多...）
 
 #DESC_PRTO_Von_der_Tann
-^SMS Von der Tann was the first battlecruiser built for the German Kaiserliche Marine as well as Germany's first turbine-powered major warship. Built by Blohm & Voss, Hamburg, Von der Tann was to be the workhorse of the Scouting Squadron. The  ship had relatively small guns (11-inch - 28cm) when compared to her British counterparts (12-inch - 30.5cm), but was far better armoured. SMS Von der Tann was named after Ludwig Freiherr von und zu der Tann-Rathsamhausen, a Bavarian general who fought in the Franco-Prussian War of 1870. The Von der Tann was the only ship in its class.
+^ＳＭＳ冯·德·坦恩号是德意志帝国海军建造的首级战列巡洋舰，也是德国首艘以蒸汽轮机为主动力的大型军舰。该舰由汉堡布洛姆·福斯船厂建造，是侦察分舰队的当家主力。本舰火炮（１１英寸-２８厘米）较英国同类（１２英寸-３０.５厘米）偏小，但防护则远胜之。ＳＭＳ冯·德·坦恩号以路德维希·弗赖赫尔·冯·祖·德·坦恩-拉特萨姆豪森命名，此人是１８７０年普法战争中的巴伐利亚将军。冯·德·坦恩级仅此一艘。
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Displacement: 19,370 tonnes planned, 21,300 tonnes full load
-^Length: 563 feet, 4 inches (171.7m) 
-^Beam: 87 feet, 3 inches (26.6m) 
-^Draft: 29 feet, 3inches (8.91m)
-^Propulsion: 4 screws, Parsons Turbines, 43,600 hp (39 MW)
-^Speed: 24.8 knots (46km/h)
-^Armor: 10 inches (25cm) belt; 9 inches (23cm) turrets
-^Range: 4,400 nm at 14 knots
-^Complement: 1,174
-^Armament: 8 11.2-inch (28.4cm); .50-calibre guns (4x2); 10 5.9-inch (15cm) guns; 16 3.45-inch (88mm) guns
+^排水量：１９３７０吨（设计）；２１３００吨（满载）
+^全长：５６３英尺４英寸（１７１.７米） 
+^型宽：８７英尺３英寸（２６.６米） 
+^吃水：２９英尺３英寸（８.９１米）
+^动力：４桨，帕森斯蒸汽轮机；４３６００马力（３９兆瓦）
+^航速：２４.８节（４６千米／小时）
+^装甲：舷侧１０英寸（２５厘米）；炮塔９英寸（２３厘米）
+^航程：以１４节航行４４００海里
+^编制：１１７４人
+^武器：８门１１.２英寸（２８.４厘米）.５０倍径主炮（４×２）；１０门５.９英寸（１５厘米）副炮；１６门３.４５英寸（８８毫米）炮
 
 
 #PRTO_Moltke
-^The Moltke-class is Germany's second generation battlecruiser, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Derfflinger-class Battlecruisers=PRTO_Derfflinger>.
+^毛奇级是德国第二代战列巡洋舰，无法进行升级。当您能够建造$LINK<德弗林格尔级战列巡洋舰=PRTO_Derfflinger>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort> 
+{加成：}$LINK<海军炮火支援=GCON_NGFS>；$LINK<护航=GCON_Convoy_Escort> 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 9 (More...)
+{常规生命值：}９（更多...）
 
 #DESC_PRTO_Moltke
-^Better protection than the Von der Tann led to the Moltkes being slightly slower. Their advanced engine design gave them much trouble, particularly in the Goeben. SMS Moltke was named for Helmuth von Moltke the Elder (1800-1891), Chief of the  Prussian, then German, General Staff 1857-1888. 
+^较冯·德·坦恩号更佳的防护使毛奇级航速略有下降。其先进的动力设计带来诸多麻烦，尤其在戈本号上尤为明显。ＳＭＳ毛奇号以老毛奇（赫尔穆特·冯·毛奇，１８００-１８９１）命名，此人于１８５７至１８８８年间担任普鲁士及德意志帝国总参谋长。 
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Builders Blohm & Voss, Hamburg, Germany
-^Laid down: 7 December 1908 
-^Launched: 4July 1910 
-^Commissioned: 13 September 1911
-^Complement: 1,053
-^Displacement: 22,800 tons std; 25,200 tons max
-^Length: 611feet, 9 inches (186.5m) 
-^Beam: 96 feet, 8 inches (29.5m) 
-^Draft: 29 feet, 5 inches (9m)
-^Armament: Main guns: 10 x 11-inch (28cm)/50 (2 x 5) 
-^Secondary guns: 12 x 5.9-inch (15cm)/45 (12 x 1) 
-^Torpedo tubes: 4 x 19.7-inch (50cm) 
-^Other Weapons 12 x 3.46-inch (88mm)/45
-^Armor: Turrets: 9.8 inches (25cm); Belt: 10.6 inches (27cm); Deck: 2 inches (5cm); C.T.: 13.7 inches (35cm)
-^Engines 24 x Marine boilers; 4 x Parsons steam turbines; Power output 52,000shp; Shafts: 4
-^Speed: 25kts (46.3 km/h); Range: 4,120NM at 14kts (7,600km at 26km/h)
+^建造厂：汉堡布洛姆·福斯船厂，德国
+^铺设：１９０８年１０月７日 
+^下水：１９１０年４月 
+^服役：１９１１年９月１３日
+^编制：１０５３人
+^排水量：２２８００吨（标准）；２５２００吨（满载）
+^全长：６１１英尺９英寸（１８６.５米） 
+^型宽：９６英尺８英寸（２９.５米） 
+^吃水：２９英尺５英寸（９米）
+^武器：主炮：１０门１１英寸（２８厘米）／５０倍径（２×５） 
+^副炮：１２门５.９英寸（１５厘米）／４５倍径（１２×１） 
+^鱼雷发射管：４具１９.７英寸（５０厘米） 
+^其他武器：１２门３.４６英寸（８８毫米）／４５倍径
+^装甲：炮塔：９.８英寸（２５厘米）；舷侧：１０.６英寸（２７厘米）；甲板：２英寸（５厘米）；指挥塔：１３.７英寸（３５厘米）
+^动力：２４台船用锅炉；４台帕森斯蒸汽轮机；功率输出５２０００轴马力；轴数：４
+^航速：２５节（４６.３千米／小时）；航程：以１４节航行４１２０海里（７６００千米／２６千米每小时）
 ^
-^Moltke-class ships: SMS Moltke, SMS Goeben.
+^毛奇级舰艇：ＳＭＳ 毛奇号、ＳＭＳ 戈本号。
 
 
 #PRTO_Derfflinger
-^The Derfflinger-class is Germany's third generation battle cruiser, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Mackensen-class Battlecruisers=PRTO_Mackensen>.
+^德弗林格尔级是德国第三代战列巡洋舰，无法进行升级。当您能够建造$LINK<马肯森级战列巡洋舰=PRTO_Mackensen>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成：}$LINK<海军炮火支援=GCON_NGFS>；$LINK<护航=GCON_Convoy_Escort>；$LINK<防空=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 10 (More...)
+{常规生命值：}１０（更多...）
 
 #DESC_PRTO_Derfflinger
-^SMS Derfflinger was named after Brandenburg Field Marshal Reichsfreiherr Georg von Derfflinger. The Derfflinger-class incorporated various improvements over previous designs, including increased speed and better sea keeping. 
+^ＳＭＳ德弗林格尔号以勃兰登堡陆军元帅帝国男爵格奥尔格·冯·德弗林格尔命名。德弗林格尔级在多方位较前级设计有所改进，包括更高的航速与更好的适航性。 
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Launched: １４ June １９１３
-^Displacement: ２７,０００ tons
-^Length: ６９０ feet ３ inches (２１０m) 
-^Beam: ９５ feet, ２ inches (２９m) 
-^Draft: ２７ feet, ３ inches (８.３m)
-^Propulsion: ４ shaft Parsons turbines, ６３,０００ shp
-^Speed: ２７ knots (５０km/h)
-^Complement: ４４ officers and １,０６８ men
-^Armament: ８ x １２-inch (３０.５cm) SKL/５０ (４ x ２), １２ x ５.９-inch (１５cm)(１２ x １), ４ x ３.４５-inch (８８mm)(４ x １), ４ x
-１９.７-inch (５０cm) torpedo tubes
+^下水：１９１３年６月１４日
+^排水量：２７０００吨
+^全长：６９０英尺３英寸（２１０米） 
+^型宽：９５英尺２英寸（２９米） 
+^吃水：２７英尺３英寸（８.３米）
+^动力：４轴帕森斯蒸汽轮机；６３０００轴马力
+^航速：２７节（５０千米／小时）
+^编制：军官４４人，士兵１０６８人
+^武器：８门１２英寸（３０.５厘米）SKL/５０炮（４×２），１２门５.９英寸（１５厘米）（１２×１），４门３.４５英寸（８８毫米）（４×１），４具
+１９.７英寸（５０厘米）鱼雷发射管
 ^
-^Derfflinger-class ships: SMS Derfflinger, SMS L眉tzow, SMS Hindenburg
+^德弗林格尔级舰艇：ＳＭＳ 德弗林格尔号、ＳＭＳ 吕措夫号、ＳＭS 兴登堡号
 
 
 #PRTO_Mackensen
-^The Mackensen-class is Germany's fourth generation battle cruiser, and it cannot be upgraded. It $LINK<disappears=GCON_Obsolete> from your build queue once you can build the $LINK<Ersatz Yorck-class Battlecruisers=PRTO_Ersatz_Yorck>.
+^马肯森级是德国第四代战列巡洋舰，无法进行升级。当您能够建造$LINK<约克号替代级战列巡洋舰=PRTO_Ersatz_Yorck>时，本级将$LINK<消失=GCON_Obsolete>于建造队列中。
 ^
-^{Bonuses:} $LINK<Naval gunfire support=GCON_NGFS>; $LINK<Convoy escort=GCON_Convoy_Escort>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+{加成：}$LINK<海军炮火支援=GCON_NGFS>；$LINK<护航=GCON_Convoy_Escort>；$LINK<防空=GCON_AAA> 
 ^
-^Click $LINK<here=GCON_Cruisers_German> to learn more about the generational evolution of Kaiserliche Marine cruisers in AoI. (More...)
+^点击$LINK<此处=GCON_Cruisers_German>了解德意志帝国海军巡洋舰在帝国时代(AoI)中的世代演变。（更多...）
 ^
-^{Total Hit Points @ Regular:} 11 (More...)
+{常规生命值：}１１（更多...）
 
 #DESC_PRTO_Mackensen
-^The Mackensens were started but were not finished, due to wartime priorities shifting to U-Boats and Destroyers. It was believed that staying behind the British in gun size would have allowed for greater protection. Mackensen was named for German Field Marshal August von Mackensen (1849-1945). 
+^马肯森级已开工但未完工，因战时优先级转向潜艇与驱逐舰。德国认为在主炮口径上落后于英国可换取更强的防护。马肯森号以德国陆军元帅奥古斯特·冯·马肯森（１８４９-１９４５）命名。 
 ^
-^{General Characteristics}:
+{基本参数}：
 ^
-^Builders Blohm & Voss, Hamburg, Germany
-^Laid down: 30 January 1915 
-^Launched: 21 April 1917
-^Complement: 1,185
-^Displacement 30,760 tons std, 35,050 tons max
-^Length: 734 feet, 9 inches (224m) 
-^Beam: 99 feet, 7 inches (30.3m) 
-^Draft: 30 feet, 6 inches (9.3m)
-^Armament: Main guns: 8 x 13.78-inch (35cm)/45 (2 x 4) 
-^Secondary guns: 14 x 5.9-inch(15cm)/45 (14 x 1) 
-^Torpedo Tubes: 4 x 23.6-inch (60cm) 
-^Other Weapons: 8 x 3.46-inch(88mm)/45
-^Armour: Turrets: 12.6 inches (32cm); Belt: 11.8 inches (30cm); Deck: 4.7 inches (12cm); C.T.: 13.7 inches (35cm)
-^Engines 32 x Walter boilers; 4 x Marine steam turbines; Power output: 90,000shp; shafts: 4
-^Speed: 27kts (50km/h)
-^Range 4,200NM at 10kts (7,800km at 18.5 km/h)
+^建造厂：汉堡布洛姆·福斯船厂，德国
+^铺设：１９１５年１月３０日 
+^下水：１９１７年４月２１日
+^编制：１１８５人
+^排水量：３０７６０吨（标准）；３５０５０吨（满载）
+^全长：７３４英尺９英寸（２２４米） 
+^型宽：９９英尺７英寸（３０.３米） 
+^吃水：３０英尺６英寸（９.３米）
+^武器：主炮：８门１３.７８英寸（３５厘米）／４５倍径（２×４） 
+^副炮：１４门５.９英寸（１５厘米）／４５倍径（１４×１） 
+^鱼雷发射管：４具２３.６英寸（６０厘米） 
+^其他武器：８门３.４６英寸（８８毫米）／４５倍径
+^装甲：炮塔：１２.６英寸（３２厘米）；舷侧：１１.８英寸（３０厘米）；甲板：４.７英寸（１２厘米）；指挥塔：１３.７英寸（３５厘米）
+^动力：３２台沃尔特锅炉；４台船用蒸汽轮机；功率输出：９００００轴马力；轴数：４
+^航速：２７节（５０千米／小时）
+^航程：以１０节航行４２００海里（７８００千米／１８.５千米每小时）
 ^
-^Mackensen-class Ships: SMS Furst Bismarck, SMS Ersatz Friedrich Carl, SMS Graf Spee, SMS Mackensen,  SMS Prinz Eitel
-Friedrich, SMS Ersatz Freya
+^马肯森级舰艇：ＳＭＳ 俾斯麦亲王号、ＳＭＳ 替代腓特烈·卡尔号、ＳＭＳ 施佩伯爵号、ＳＭＳ 马肯森号、ＳＭＳ 艾特尔·腓特烈亲王号、
+ＳＭＳ 替代弗蕾娅号
 
 
 #PRTO_Ersatz_Yorck
