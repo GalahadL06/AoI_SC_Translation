@@ -22584,11 +22584,13 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^点击 $LINK<此处=GCON_Mech_Austrian> 了解更多奥匈帝国机械化单位详情。 
 ^
 ^{常规总生命值:}５ (More...)
+
 #DESC_PRTO_Romfell
 ^战前,奥匈帝国军队曾被推荐过几种装甲战车设计方案。首先是戴姆勒装甲车,早在 １９０５ 年便已建造,并由厂商自行测试但被军方拒绝。拒绝的原因之一是一场失败的演示,场面闹出丑闻——这辆车惊散了多位观演的高官们的马匹,老皇帝弗朗茨·约瑟夫本人也大为恼火,郑重地对随从表示这种东西今后不得再用于军事用途。真正建造出的第一辆罗姆费尔装甲车是在 １９１５ 年夏于布达佩斯完成的,实际上应被视为一项匈牙利人的创举。实际建造工作由布达佩斯的陆军汽车应急库（Armees Automobil Ersatzdepot）承担,必要时也调用了私人企业的资源。该车于 １９１５ 年 ８ 月最后几周完工。其外形设计极为现代,甚至相当优雅,两侧呈曲线形。配备一座可全周旋转的低矮炮塔,采用四轮驱动,装用实心橡胶轮胎。武器为一挺 Schwarzlose M０７/１２ 重机枪,备弹 ３０００ 发。Schwarzlose 主要用于对地射击,但射界仰角也相当自由,赋予该车一定的防空能力。罗姆费尔的行程在 １００ 至 １５０ 公里之间,最大时速 ２６ 公里。其另一现代特征是装备了无线电台,采用西门子公司制造的莫尔斯电报机。装甲厚度为 ６ 毫米,整车重量约 ３ 吨。车长 ５.６７ 米,高 ２.４８ 米,宽 １.８ 米。 
 
 
 ; ______________________________________________ BRITISH EMPIRE ARMOURED CARS _____________________________
+
 
 
 #PRTO_Austin_Mk２_Armoured_Car
@@ -22599,6 +22601,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^点击 $LINK<此处=GCON_Mech_British> 了解帝国时代(AoI)中英军机械化单位的代际演进。
 ^
 ^{常规总生命值:}４ (More...)
+
 #DESC_PRTO_Austin_Mk２_Armoured_Car
 ^装甲车最初由英军用于偏远殖民前哨的警务。直至一战爆发时,欧洲的盟军已开始使用加装护甲的敞篷车辆,车上架设机枪或其他轻型火炮。其设计由多种可选车身组成,可使底盘迅速改装以适应不同任务。
 ^
@@ -22615,6 +22618,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^{悬挂}:４×２ 轮　作战
 ^{行程}:２００ 公里（１２０ 英里）
 ^{速度}:５５ 公里／小时（３４ 英里／小时）
+
 #PRTO_Mk３
 ^车体后部与驾驶舱经过改装,后部设有副驾驶位,机枪加装侧护板,前方观察缝采用防弹玻璃,不再设大型侧窗,亦无后舱门。重量 ５.３ 吨。公路时速约 ６０ 公里／小时,公路行程 ２００ 公里。乘员 ４-５ 人。共建造 ６０ 辆。
 ^
@@ -22623,6 +22627,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^点击 $LINK<此处=GCON_Mech_British> 了解帝国时代(AoI)中英军机械化单位的代际演进。
 ^
 ^本单位无法升级;但英国在研发出 $LINK<高级机动化运输=TECH_Armoured_Cars_II> 后,它便会从英国建造队列中 $LINK<消失=GCON_Obsolete>。
+
 #DESC_PRTO_Mk３
 ^{总体特性}:
 ^
@@ -22639,6 +22644,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^{行程}:２００ 公里（１２０ 英里）
 ^{速度}:５５ 公里／小时（３４ 英里／小时）
 
+
 #PRTO_Rolls_Royce
 ^劳斯莱斯装甲车是大英帝国第三代（也是最后一代）装甲车,无法升级。
 ^
@@ -22647,6 +22653,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^点击 $LINK<此处=GCON_Mech_British> 了解帝国时代(AoI)中英军机械化单位的代际演进。
 ^
 ^{常规总生命值:}５
+
 #DESC_PRTO_Rolls_Royce
 ^{总体特性}:
 ^
@@ -22669,6 +22676,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ; _____________________________________________ FRENCH ARMOURED CARS ____________________________
 
 
+
 #PRTO_Renault
 ^怀特装甲车是法国唯一的装甲车设计,无法升级。
 ^
@@ -22677,6 +22685,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^点击 $LINK<此处=GCON_Mech_French> 了解帝国时代(AoI)中法军机械化单位的代际演进。
 ^
 ^{常规总生命值:}５ (More...)
+
 #DESC_Renault
 ^{总体特性}:
 ^
@@ -22693,6 +22702,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ; ________________________________________ GERMAN ARMOURED CARS ___________________________________
 
 
+
 #PRTO_Ehrhardt
 ^埃尔哈特 Strassenpanzerwagen 是德国唯一的装甲车单位,无法升级。
 ^
@@ -22701,6 +22711,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^点击 $LINK<此处=GCON_Mech_German> 了解帝国时代(AoI)中德军机械化单位的代际演进。
 ^
 ^{常规总生命值:}５ (More...)
+
 #DESC_PRTO_Ehrhardt
 ^当德军决定组建更多装甲车部队时,新型装甲车的生产订单只下给了埃尔哈特公司一家,因为戴姆勒和比辛均忙于其他战时任务。首批 １２ 辆于 [年份缺失] 年制造的埃尔哈特装甲车被用于组建装甲机动车机枪排 [队号缺失]——比首支实验部队规模更小,每排装备两辆装甲车和若干运输车辆。此后又订购了 ２０ 辆埃尔哈特装甲车。这些新车与 [年份缺失] 年的原型车十分相似,但吸取了三款实验车辆的使用经验作了若干改进。最重要的是整车重量减轻了近 Ｘ.Ｘ 吨。增装了底部防护,炮塔改为可旋转而非固定,观察孔防护也得到加强。散热器装甲经过改良,采用与戴姆勒 [年份缺失] 年型号类似的水平格栅,可由驾驶员通过手柄调节,前大灯也加装了装甲护罩,后轮同样包入护罩内。还装有带可伸缩高天线的无线电台。由于该设备仅在车辆停驶时使用,加上占用车内宝贵空间,因此普遍不受乘员欢迎。尽管车身较大,在搭载正常 Ｘ-Ｘ 名乘员时内部仍相当局促。部分车辆先于 [年份缺失] 年在罗马尼亚方向首次成功使用,随后于 [年份缺失] 年投入乌克兰战线。战后,因东部边境局势动荡,德国又于 [年份缺失] 年制造了 ２０ 辆同型车。该车与 [年份缺失] 年型号几乎完全相同,仅有外观上的细微变化;但当时德国钢铁工业凋敝,只能提供品质低劣的装甲,防护能力明显不足。
 ^
@@ -22718,6 +22729,8 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ; _____________________________________________ ITALIAN ARMOURED CARS ______________________________
 
 
+
+
 #PRTO_Lancia
 ^兰西亚-安萨尔多 IZ 是意大利唯一的装甲车单位,无法升级。
 ^
@@ -22726,6 +22739,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^点击 $LINK<此处=GCON_Mech_Italian> 了解帝国时代(AoI)中意大利机械化单位的代际演进。
 ^
 ^{常规总生命值:}５ (More...)
+
 #DESC_PRTO_Lancia
 ^兰西亚-安萨尔多 IZM 装甲车以兰西亚 IZ 卡车为基础,在当时属于相当先进的设计。火力方面,该车装有一挺炮塔机枪和顶部小炮塔上的另一挺机枪,使其火力颇为可观。车顶加装钢轨,可用于切割铁丝网。因意大利作战地形所限,一战中该车使用较少,有许多被送往北非执行警察任务。截至 １９１８ 年总产量为 １２０ 辆。一战结束后部分车辆被送往阿尔巴尼亚,在那里多年间成为该国唯一的装甲力量。另有部分送往西班牙,在西班牙内战期间被意大利军队使用。此时因车型已显陈旧,表现不佳。
 ^
@@ -22746,6 +22760,8 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ; _______________________________________ LOWLANDS ARMOURED CARS ___________________________
 
 
+
+
 #PRTO_Minerva
 ^密涅瓦装甲车是比利时和荷兰唯一的装甲车单位,无法升级。
 ^
@@ -22754,6 +22770,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^点击 $LINK<此处=GCON_Mech_Lowlands> 了解荷兰机械化单位,或 $LINK<此处=GCON_Mech_Belgium> 了解比利时机械化单位。 
 ^
 ^{常规总生命值:}４ (More...)
+
 
 #DESC_PRTO_Minerva
 ^比利时军队在 １９１４ 年之前的摩托化进程中走在前列,是首批大规模装备装甲车的国家。从战争伊始,比利时军队便在实战中使用装备机枪的机动车,自 ８ 月中旬起,这些车辆中的许多已加装了约 ５ 毫米厚的装甲板。大部分车辆基于标准汽车改装——其底盘为安特卫普的密涅瓦公司生产的 ３８CV 型 ４ 缸发动机汽车。（唯一的改装是将原本的单后轮改为双后轮。）该车为敞篷式,没有车门——乘员须从两侧翻越车体上下。１９１６ 年起生产的后期型号将战斗舱完全封闭。总重约 ４ 吨,最高时速约 ４０ 公里／小时。１９１４ 年型共建造 ２５-３０ 辆,直到 １９１４ 年 １０ 月密涅瓦工厂被德军占领为止。这款装甲车设计基本可靠,最后一批车辆直到 １９３５ 年才从比利时军队退役。德军缴获了 ４ 辆密涅瓦装甲车,其中部分被用于入侵罗马尼亚。
@@ -22774,6 +22791,8 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ; ______________________________________ RUSSIAN ARMOURED CARS ______________________________
 
 
+
+
 #PRTO_Russo-Balt_Armoured_Car
 ^罗斯索-巴尔特装甲车是俄军第一代装甲车,可 $LINK<升级=GCON_Upgrade> 为 $LINK<奥斯汀 Mk４ 装甲车=PRTO_Mk４>。
 ^
@@ -22782,6 +22801,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^点击 $LINK<此处=GCON_Mech_Russian> 了解帝国时代(AoI)中俄军机械化单位的代际演进。
 ^
 ^{常规总生命值:}４ (More...)
+
 #DESC_Russo-Balt_Armoured_Car
 ^罗斯索-巴尔特（Russo-Balt,亦作 Russobalt 或 Russo-Baltique）是俄国的第一家汽车制造商,于 １９０９ 至 １９２３ 年间生产汽车。装甲车最初由英军用于偏远殖民前哨的警务。直至一战爆发时,欧洲的盟军已开始使用加装护甲的敞篷车辆,车上架设机枪或其他轻型火炮或火炮部件。其中最受欢迎的英制装甲车是纳皮尔,最早于 １９１２ 年投产。其设计由多种可选车身组成,可使底盘迅速改装以适应不同任务。
 ^
@@ -22795,6 +22815,8 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^{副武器}:某些型号以 ３７ 毫米自动炮取代机枪 
 ^{发动机}:６５ 马力
 ^{速度}:３０ 公里／小时
+
+
 #PRTO_Mk４
 ^奥斯汀 Mk４ 装甲车是俄军第二代装甲车,无法升级。
 ^
@@ -22803,6 +22825,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^点击 $LINK<此处=GCON_Mech_Russian> 了解帝国时代(AoI)中俄军机械化单位的代际演进。
 ^
 ^{常规总生命值:}５
+
 #DESC_PRTO_Mk４
 ^{总体特性}:
 ^
@@ -22817,6 +22840,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ^{悬挂}:４×２ 轮　作战
 ^{行程}:２００ 公里（１２０ 英里）
 ^{速度}:５５ 公里／小时（３４ 英里／小时）
+
 #PRTO_Austin-Putilov
 ^奥斯汀-普蒂洛夫是俄国的第三代装甲车,且无法升级。
 ^
@@ -23395,214 +23419,214 @@ very enthusiastic about it and accomplished results the French thought impossibl
 
 
 #BLDG_Askari_Barracks
-^{Type}: Wonder
+^{类型}:奇观
 ^
-^{Prerequisites}:
-^$LINK<The Great War advance=TECH_The_Great_War>; $LINK<German E. Africa building and resource=BLDG_German_E_Africa> 
+^{前置条件:}
+^$LINK<大战科技=TECH_The_Great_War>;$LINK<德属东非建筑与资源=BLDG_German_E_Africa>
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<culture=GCON_Culture> and $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^Increases chance of a $LINK<Great military leader=GCON_Leaders> appearing.
-^Allows $LINK<veteran=GCON_Experience> ground units to be produced in this city. Troops at these locations heal in 1 turn and may also upgrade here if their upgrade path allows.
+^{效果:}
+^每回合额外提供 １ 点$LINK<文化=GCON_Culture>与$LINK<工业=GCON_Shields>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^提高$LINK<伟大军事领袖=GCON_Leaders>出现的几率。
+^允许在本城市生产$LINK<老兵=GCON_Experience>地面单位。这些位置的部队 １ 回合即可回复,且在升级路线允许的情况下可在此升级。
 ^
-^{Auto-produces}: 1 $LINK<Askari Infantry Unit=PRTO_Askari> every 10 turns. (More...)
+^{自动生产:}:每 １０ 回合生产 １ 名$LINK<阿斯卡里步兵=PRTO_Askari>。(More...)
 
 #DESC_BLDG_Askari_Barracks
-^Askari is an Arabic, Persian and Swahili word meaning [soldier]. It was frequently used to describe indigenous troops in East Africa and the Middle East serving European colonial powers but also describes policemen and security guards. The German Askari troops in World War I were particularly well trained and disciplined and were able to stand up to western troops.
+^阿斯卡里(Askari)是阿拉伯语、波斯语与斯瓦希里语中意为[士兵]的词,常用于指代在东非与中东为欧洲殖民列强效力的本地部队,有时也指警察与保安。德国在一战中的阿斯卡里部队训练有素、纪律严明,能够与西方军队正面抗衡。
 
 
 
 #BLDG_Red_Cross
-^{Type}: Small wonder
+^{类型}:小奇观
 ^
-^{Prerequisites}:
-^$LINK<Hospital=BLDG_Hospital> in the city in which the wonder will be built
+^{前置条件:}
+^$LINK<医院=BLDG_Hospital>必须建在该奇观所在的城市
 ^
-^{Benefits}:
-^Allows military units to heal in enemy territory.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city. (More...)
+^{效果:}
+^允许军事单位在敌方领土上回复。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。(More...)
 
 #DESC_BLDG_Red_Cross
-^While fundamentally in conflict with the destructive goals of war, physicians must still proffer aid to those in need. The practice of repairing the personal damage of war, sometimes actually during the fight itself, has a number of benefits beyond the obvious. A paramount one is that of morale, since the soldiers of an army that contains surgeons are assured care if they fall in battle.
+^虽然战争本质上以破坏为目的,但医师仍须向伤者伸出援手。修补战争对个人的创伤(有时甚至是战火正酣时的救治)除显而易见的益处外,还有诸多好处。其中首要的是士气——一支拥有军医的部队,其士兵会确信自己在受伤后会得到救治。
 
 
 
 #BLDG_Bersaglieri
-^{Type}: Wonder
+^{类型}:奇观
 ^
-^{Prerequisites}:
-^$LINK<The Great War advance=TECH_The_Great_War>; $LINK<Roma City Wonder=BLDG_Roma>; $LINK<Italian Constitutional Monarchy=GOVT_Nominal_Const_Monarchy>
+^{前置条件:}
+^$LINK<大战科技=TECH_The_Great_War>;$LINK<罗马城奇观=BLDG_Roma>;$LINK<意大利立宪君主制=GOVT_Nominal_Const_Monarchy>
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<culture=GCON_Culture> and $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
+^{效果:}
+^每回合额外提供 １ 点$LINK<文化=GCON_Culture>与$LINK<工业=GCON_Shields>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^
-^{Auto-produces}:
-^1 $LINK<Italian Bersaglieri WW1 Unit=PRTO_Bersaglieri_WW1> every ten (10) turns. (More...)
+^{自动生产:}:
+^每 １０ 回合生产 １ 名$LINK<意大利一战狙击兵=PRTO_Bersaglieri_WW１>。(More...)
 
 #DESC_BLDG_Bersaglieri
-^The Bersaglieri are an elite corps of the Italian army created by General Alessandro Lamarmora in 1836. They have always been a high-mobility infantry unit, and can be still recognized from the particular hat they wear, which is decorated with capercaillie feathers. The Bersaglieri were deployed abroad for the first time in the Crimean War, by the order of one of the founders of Italian unification, Cavour. On 20 September 1870, they entered Rome through Porta Pia, ending the temporal power of the Pope, and completing the unification of Italy. While in the past their mobility was helped by their training in running and by the aid of bicycles, now they are mostly mechanised.
+^狙击兵团是意大利陆军的精英部队,由亚历山德罗·拉马尔莫拉将军于 １８３６ 年创建。他们一直是高机动性的步兵单位,至今仍可凭其特别的帽子加以识别——帽子上装饰有松鸡羽毛。狙击兵团首次海外部署是在克里米亚战争期间,由意大利统一运动奠基人之一加富尔下令。１８７０ 年 ９ 月 ２０ 日,他们经由罗马的庇护门入城,终结了教皇的世俗权力,完成了意大利的统一。过去,其机动性依靠跑步训练与自行车辅助;如今他们已基本实现机械化。
 
 
 
 #BLDG_British_India
-^{Type}: Pre-placed wonder in Calcutta
+^{类型}:加尔各答预置奇观
 ^
-^{Benefits}:
-^Gives 2 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^City growth causes +2 citizens instead of +1.
-^Reduces $LINK<corruption=GCON_Corruption> in nearby cities.
-^Removes population $LINK<pollution=GCON_Pollution>. (More...)
+^{效果:}
+^每回合额外提供 ２ 点$LINK<文化=GCON_Culture>。
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^城市增长时增加 ２ 名市民(而非 １ 名)。
+^降低附近城市的$LINK<腐败=GCON_Corruption>。
+^消除人口造成的$LINK<污染=GCON_Pollution>。(More...)
 
 #DESC_BLDG_British_India
-^The highly professional, well trained, volunteer Army of India was a mainstay of the overseas British Empire in two
-World Wars. This wonder represents Britain's ability to draw on the vast material and population resources of India
-for the defense of the empire.
+^在两次世界大战中,训练有素、纪律严明的志愿印度军队一直是海外大英帝国的中坚力量。
+这一奇观象征着英国能够从印度庞大的人力与物力资源中汲取力量,
+以捍卫其帝国。
 
 
 
 #BLDG_British_South_Africa
-^{Type}: Pre-placed wonder in Cape Town
+^{类型}:开普敦预置奇观
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^Reduces $LINK<corruption=GCON_Corruption> in nearby cities. (More...)
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^降低附近城市的$LINK<腐败=GCON_Corruption>。(More...)
 
 #DESC_BLDG_British_South_Africa
-^The British South Africa Company (BSAC) was established by Cecil Rhodes through the amalgamation of the Central Search Association and the Exploring Company Ltd., receiving a royal charter in 1889. Modeling the BSAC on the British East India Company, Rhodes hoped it would enable colonisation and economic exploitation across much of south-central Africa, as part of the "Scramble for Africa". The company's directors included the Duke of Abercorn, Rhodes himself and the financier Alfred Beit.
+^不列颠南非公司(BSAC)由塞西尔·罗得斯通过合并中央勘探协会与探险有限公司而设立,于 １８８９ 年获得皇家特许状。罗得斯以英国东印度公司为蓝本,希望借此实现对南部非洲中部大部分地区的殖民与经济掠夺,服务于瓜分非洲这一狂潮。公司的董事包括阿伯康公爵、罗得斯本人以及金融家阿尔弗雷德·贝特。
 
 
 
 #BLDG_Canadian_Confederation
-^{Type}: Pre-placed wonder in Ottawa
+^{类型}:渥太华预置奇观
 ^
-^{Benefits}:
-^Gives 2 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city.
-^Allows $LINK<veteran=GCON_Experience> ground units to be produced in this city. Troops at these locations heal in 1 turn and may also upgrade here if their upgrade path allows.
-^Reduces $LINK<corruption=GCON_Corruption> in nearby cities.
-^Doubles city defense values.
+^{效果:}
+^每回合额外提供 ２ 点$LINK<工业=GCON_Shields>。
+^每回合额外提供 １ 点$LINK<文化=GCON_Culture>。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^允许在本城市生产$LINK<老兵=GCON_Experience>地面单位。这些位置的部队 １ 回合即可回复,且在升级路线允许的情况下可在此升级。
+^降低附近城市的$LINK<腐败=GCON_Corruption>。
+^使本城市的防御值加倍。
 ^
-^{Auto-produces}:
-^1 $LINK<Civil Engineer=PRTO_Civil_Engineer> every 20 turns. (More...)
+^{自动生产:}:
+^每 ２０ 回合生产 １ 名$LINK<土木工程师=PRTO_Civil_Engineer>。(More...)
 
 #DESC_BLDG_Canadian_Confederation
-^All the colonies which would become involved in Canadian Confederation in 1867 were initially part of New France and
-were once ruled by France. The British Empire's first acquisition in what would become Canada was Acadia, acquired by
-the 1713 Treaty of Utrecht (though the Acadian population retained loyalty to New France, and was eventually expelled
-by the British in the 1755 Great Upheaval). The British renamed Acadia Nova Scotia. The rest of New France was acquired
-by the British Empire by the Treaty of Paris (1763), which ended the Seven Years' War. Most of New France became the
-Province of Quebec, while present-day New Brunswick was annexed to Nova Scotia. In 1769, present-day Prince Edward
-Island, which had been a part of Acadia, was renamed "St John's Island" and organized as a separate colony (it was
-renamed PEI in 1798 in honour of Prince Edward, Duke of Kent and Strathearn).
+^所有最终参与 １８６７ 年加拿大联邦的殖民地,
+最初都是新法兰西的一部分,
+曾由法国统治。
+大英帝国在今日加拿大境内的首次获得是阿卡迪亚,
+根据 １７１３ 年《乌得勒支条约》取得。
+尽管阿卡迪亚居民仍忠于新法兰西,最终在 １７５５ 年
+大动荡中被英国人驱逐。英国将阿卡迪亚更名为新斯科舍。
+新法兰西其余部分由大英帝国 １７６３ 年《巴黎条约》获得,
+魁北克省由此设立,新不伦瑞克则被并入新斯科舍。
 ^
-^Canadian Confederation, or the Confederation of Canada, was the process by which a federal dominion - called the
-Dominion of Canada - was formed as of July 1, 1867 from the various provinces, colonies, and territories of British
-North America.
+^加拿大联邦,或称加拿大邦联,是 １８６７ 年 ７ 月 １ 日由英属北美的各省份、殖民地与领地合并形成联邦自治领——
+即加拿大自治领——的过程。
 ^
-^Before 1867, British North America was a collection of six separate colonies: Nova Scotia, New Brunswick, the
-Province of Canada (now Quebec and Ontario), Newfoundland, Prince Edward Island, and British Columbia. Only the first
-three listed here entered into Confederation at first, but all did eventually, the last being Newfoundland in 1949.
-The remainder of modern-day Canada was made up of Rupert's Land and North-Western Territory, which were owned by the
-Hudson's Bay Company and ceded to Canada in 1870, and the Arctic Islands, which were under direct British control and
-became part of Canada in 1880.
+^１８６７ 年以前,英属北美是六个独立殖民地的集合:新斯科舍、新不伦瑞克、加拿大省(今魁北克与安大略)、
+纽芬兰、爱德华王子岛与不列颠哥伦比亚。
+最初只有前三个加入联邦,但最终全部加入,
+纽芬兰于 １９４９ 年最后加入。
+今日加拿大的其余部分由哈德逊湾公司拥有的鲁珀特地
+与北极群岛构成,分别于 １８７０ 年与 １８８０ 年并入。
 
 
 
 #BLDG_Chasseur_Alpin
-^{Type}: Wonder
+^{类型}:奇观
 ^
-^{Prerequisites}:
-^$LINK<The Great War advance=TECH_The_Great_War>; $LINK<Military Academy=BLDG_Military_Academy>; $LINK<French Third Republic=GOVT_French_Third_Republic> 
+^{前置条件:}
+^$LINK<大战科技=TECH_The_Great_War>;$LINK<军事学院=BLDG_Military_Academy>;$LINK<法兰西第三共和国=GOVT_French_Third_Republic>
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> and $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>与$LINK<文化=GCON_Culture>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^
-^{Auto-produces}:
-^1 $LINK<French Chasseur Alpin WW1 Unit=PRTO_Chasseur_Alpin> every ten (10) turns. (More...)
+^{自动生产:}:
+^每 １０ 回合生产 １ 名$LINK<法国一战阿尔卑斯猎兵=PRTO_Chasseur_Alpin>。(More...)
 
 #DESC_BLDG_Chasseur_Alpin
-^Specialized units such as mountain troops require additional schooling and training in order to be able to carry out
-their special roles. Additionally, these schools serve as repositories of the specialized unit's history which serve
-to foster morale, loyalty, and to build elan. The Chasseur Alpin Academy trains the elite French mountain troops.
+^诸如山地部队之类的特殊单位,需要额外的学校与训练方能完成其特殊任务。
+此外,这些学校还充当着特种部队历史的宝库,有助于鼓舞士气、培育忠诚、激发锐气。
+阿尔卑斯猎兵学院训练的是法国精英山地部队。
 
 
 #BLDG_Coaling_Station
-^{Type}: Improvement
-^{Prerequisites}:
-^$LINK<Colonial Admin. I advance=TECH_Colonial_Admin_I>; $LINK<Colonial Gov't Building=BLDG_Colonial_Govt> 
-^*Must be on the coast
-^*Required resource must be within the city's limit
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city.
-^Allows $LINK<veteran=GCON_Experience> sea units to be produced in this city. Units at these locations heal in 1 turn and may also upgrade here if their upgrade path allows.
-^{Negatives}:
-^{BEWARE!} This improvement can $LINK<explode!=GCON_Explode>. (More...)
+^{类型}:改良设施
+^{前置条件:}
+^$LINK<殖民管理 Ｉ 科技=TECH_Colonial_Admin_I>;$LINK<殖民政府大楼=BLDG_Colonial_Govt>
+^*必须建在海岸上
+^*所需资源必须位于城市范围内
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^允许在本城市生产$LINK<老兵=GCON_Experience>海上单位。这些位置的单位 １ 回合即可回复,且在升级路线允许的情况下可在此升级。
+^{负面效果:}
+^{小心!}该改良设施会$LINK<爆炸!=GCON_Explode>。(More...)
 
 #DESC_BLDG_Coaling_Station
-^The range and and endurance of early steam ships was limited by the amount of coal that they could carry in their
-onboard bunkers. Thus early on, a key diplomatic goal of the foreign ministries of the $LINK<colonial
-powers=GCON_Colonial_Powers> was the negotiation for rights to establish coaling stations on foreign territory. A
-coaling station consisted of pre-positioned coal supplies located at various port facilities around the world. The
-owner of the coaling station could then refuel its merchant fleet and naval ships as required.
+^早期蒸汽船的航程与续航力,受限于其自身煤舱所能装载的煤炭量。
+因此从很早开始,各$LINK<殖民国=GCON_Colonial_Powers>
+外交部的一项关键外交目标,
+就是争取在外国领土上建立加煤站的权益。
+加煤站由预先部署在世界各港的煤炭储备组成,
 
 
 
 #BLDG_Coal_Mine
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Advanced Mining Techniques advance=TECH_Adv_Mining_Techniques> 
+^{前置条件:}
+^$LINK<先进采矿技术科技=TECH_Adv_Mining_Techniques>
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city.
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^
-^{Negatives}:
-^{BEWARE!} This improvement can $LINK<explode!=GCON_Explode>. (More...)
+^{负面效果:}
+^{小心!}该改良设施会$LINK<爆炸!=GCON_Explode>。(More...)
 
 #DESC_BLDG_Coal_Mine
-^Coal mining is the extraction of coal from the Earth for use as fuel. Coal has been used for centuries. Roman
-histories describe coal as a heating source of last resort in Brittania. The earliest use of coal in the Americas was
-by the Aztecs. They used coal not only for fire, but as ornaments as well. Coal was discovered in Eastern North
-America in the 18th century. With the Industrial Revolution, steam engines came into increasing use, and coal became
-the preferred fuel for these engines. As central and northern England contains an abundance of coal, many mines were
-situated in these areas.
+^煤炭开采是指从地球中采掘煤炭以作燃料使用。
+煤炭的使用已延续数个世纪。罗马人的史籍
+将煤炭描述为不列颠最后才会启用的取暖来源。
+煤炭在美洲的最早使用可追溯至阿兹特克人——
+他们不仅用煤炭生火,还将其用作装饰品。
+煤炭于 １８ 世纪在北美东部被发现。
 
 
 
 #BLDG_Constabulary
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Colonial Gov't Building=BLDG_Colonial_Govt> 
+^{前置条件:}
+^$LINK<殖民政府大楼=BLDG_Colonial_Govt>
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Increases resistance to $LINK<propaganda=GCON_Espionage_Missions>.
-^Reduces local $LINK<corruption=GCON_Corruption>. (More...)
+^{效果:}
+^增强抵御$LINK<宣传=GCON_Espionage_Missions>的能力。
+^降低本地的$LINK<腐败=GCON_Corruption>。(More...)
 
 #DESC_BLDG_Constabulary
-^Colonial Constabularies are military or para-military type force consisting of soldiers trained for police duties.
-These were mostly established by various $LINK<Colonial Powers=GCON_Colonial_Powers>. These forces also performed
-military functions by maintaining "mobile forces" of organized units. In Europe such forces are called Gendarmeries or
-(in Italy) Carabinieri.
+^殖民警察部队是一类由接受过警务训练的士兵组成的军事或准军事力量。
+它们多由各$LINK<殖民国=GCON_Colonial_Powers>组建。这些部队还通过维持由成建制单位组成的
+机动力量来执行军事职能。在欧洲,这类部队通常称为宪兵队(
+在意大利则称为 Carabinieri)。
 
 
 
@@ -23834,193 +23858,154 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 
 
 #BLDG_Diamond_Mine
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Precious Metals & Stones advance=TECH_Precious_Metals_&_Stones> 
+^{前置条件:}
+^$LINK<贵金属与宝石科技=TECH_Precious_Metals_&_Stones> 
 ^
-^$LINK<Diamonds=GOOD_Diamonds> must be within the city's radius
+^$LINK<钻石资源=GOOD_Diamonds> 必须在城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city.
-^Increases $LINK<luxury=GCON_Happy_Faces> output by 50% in this city. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^使本城市$LINK<奢侈品=GCON_Happy_Faces>产出提高 ５０％。(More...)
 #DESC_BLDG_Diamond_Mine
-^The production and distribution of diamonds is largely consolidated in the hands of a few key players, and
-concentrated in traditional diamond trading centers (the most important being Antwerp). The De Beers company holds a
-clearly dominant position in the industry, and has done so since soon after its founding in 1888. De Beers owns or
-controls a significant portion of the world's rough diamond production facilities (mines) and distribution channels
-for gem-quality diamonds. The company and its subsidiaries own mines that produce some 40 percent of annual world
-diamond production. At one time it was thought over 80 percent of the world's rough diamonds passed through the
-Diamond Trading Company (DTC, a subsidiary of De Beers) in London, but presently the figure is estimated at less than
-50 percent. De Beers used its monopoly position to establish strict price controls, and market diamonds directly to
-consumers in world markets.
-
-
-
+^钻石的生产与销售集中于少数主要参与者之手,并集中于传统钻石交易中心(其中最重要的是安特卫普)。
+戴比尔斯公司自 １８８８ 年成立后不久便在该行业中占据明显主导地位,并保持至今。
+戴比尔斯拥有或控制着世界大部分粗钻生产设施(矿山)和宝石级钻石分销渠道。
+该公司及其子公司拥有约占全球年度钻石产量 ４０％ 的矿山。
+曾几何时,业界认为全球超过 ８０％ 的粗钻均经由戴比尔斯在伦敦的
+子公司——钻石贸易公司(DTC)。
+但目前这一比例估计已降至 ５０％ 以下。
+戴比尔斯利用其垄断地位建立严格的价格管控。
+并通过其分销渠道在世界市场上直接向消费者销售钻石。
 #BLDG_Secret_Police_HQ
-^{Type}: Pre-placed wonder in Batavia
+^{类型}:雅加达预置奇观
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> and $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^Reduces $LINK<corruption=GCON_Corruption> in nearby cities. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>与$LINK<文化=GCON_Culture>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^降低附近城市的$LINK<腐败=GCON_Corruption>。(More...)
 #DESC_BLDG_Secret_Police_HQ
-^The Dutch East Indies, or Netherlands East Indies, (Dutch: Nederlands-Indi毛; Indonesian: Hindia Belanda) was the name
-of the colonies set up by the Dutch East India Company, which came under administration of the Netherlands during the
-１９th century.
-
-
-
+^荷属东印度群岛(荷兰语:Nederlands-Indie;印度尼西亚语:Hindia Belanda)是荷兰殖民地的名号,
+由荷兰东印度公司设立的殖民地。
+在 １９ 世纪,这些殖民地改由荷兰政府管辖。
 #BLDG_Egyptian_Exp_Force
-^{Type}: Wonder
+^{类型}:奇观
 ^
-^{Prerequisites}:
-^$LINK<The Great War advance=TECH_The_Great_War>; $LINK<Cairo wonder=BLDG_The_Great_Pyramids>; $LINK<British Constitutional Monarchy=GOVT_Const_Monarchy> 
+^{前置条件:}
+^$LINK<大战科技=TECH_The_Great_War>;$LINK<开罗奇观=BLDG_The_Great_Pyramids>;$LINK<英国君主立宪政体=GOVT_Const_Monarchy> 
 ^
-^$LINK<British Egypt resource=GOOD_Egypt> within the city's radius
+^$LINK<英国埃及资源=GOOD_Egypt> 必须在城市范围内
 ^
-^{Benefits}:
-^Allows $LINK<veteran=GCON_Experience> ground units to be produced in this city. Troops at these locations heal in 1 turn and may also upgrade here if their upgrade path allows.
-^Gives 1 extra $LINK<shield=GCON_Shields> and $LINK<culture=GCON_Culture> per turn.
-^Increases chance of a $LINK<Great military leader=GCON_Leaders> appearing.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city. 
+^{效果:}
+^允许在本城市生产$LINK<老兵=GCON_Experience>地面单位。这些位置的部队 １ 回合即可回复,且在升级路线允许的情况下可在此升级。
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>与$LINK<文化=GCON_Culture>。
+^增加$LINK<伟大军事领袖=GCON_Leaders>出现的几率。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^
-^{Autoproduces}: $LINK<EEF Infantry WW1=PRTO_EEF_Infantry> every six (6) turns (More...)
-
+^{自动生产:}:每 ６ 回合自动生产 １ 名$LINK<EEF 一战步兵=PRTO_EEF_Infantry>。(More...)
 #DESC_BLDG_Egyptian_Exp_Force
-^The Egyptian Expeditionary Force was formed in March 1916 to command the growing British and Commonwealth military forces in Egypt during World War I. It was originally commanded by Sir Archibald Murray, later by Edmund Allenby. Though the force initially consisted mostly of British and Egyptian troops, most of these were sent to the Western Front in early 1918 to help repell Germany's Spring Offensive. In the meantime, new troops were then dispatched from India, Australia, and New Zealand, and Anzacs in particular made up a large portion of the army. Though it was feared that mostly Muslim Indian troops might desert and join Turkey (who had declared a jihad against the Allies early in the war), this fear proved unfounded, as the Indians fought valiantly on the front lines of most of the army's major engagements. The force's role evolved from a defense of Egypt to the invasion of Palestine which involved: the capture of Beersheba and Gaza in October-November 1917 entering Jerusalem on December 11, 1917, and Allenby's successful campaign of 1918, resulting in the defeat of the Turks at Megiddo, and the capture of Damascus, Beirut, and Aleppo, ultimately forcing Turkey's exit from the war.
-
-
-
+^埃及远征军于 １９１６ 年 ３ 月组建,旨在统一指挥一战期间在埃及日益壮大的英国及英联邦武装力量。其首任司令为阿奇博尔德·默里爵士,后由埃德蒙·艾伦比接任。该部队起初主要由英国与埃及军队组成,但其中大部于 １９１８ 年初被调往西线,以协助抵御德国的春季攻势。其间,由印度、澳大利亚与新西兰调来的新部队陆续抵达,澳新军团(Anzac)在该军中尤为庞大。尽管战前曾有人担心以穆斯林为主体的印度部队可能叛逃并加入土耳其(土耳其在战争初期曾对协约国发动圣战),事实证明这种担忧毫无根据——印度部队在大多数重大战役的前线都表现得极为英勇。该部队的角色由起初保卫埃及逐步演变为入侵巴勒斯坦,其作战包括:１９１７ 年 １０—１１ 月攻占贝尔谢巴与加沙、１９１７ 年 １２ 月 １１ 日进入耶路撒冷,以及 １９１８ 年艾伦比的胜利战役——大败土耳其于美吉多,并夺取大马士革、贝鲁特与阿勒颇,最终迫使土耳其退出战争。
 #BLDG_Prison
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Colonial Administration VII advance=TECH_Colonial_Admin_VII>; $LINK<Colonial Constabulary=BLDG_Constabulary> 
+^{前置条件:}
+^$LINK<殖民管理 VII 科技=TECH_Colonial_Admin_VII>;$LINK<殖民警察局=BLDG_Constabulary> 
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。(More...)
 #DESC_BLDG_Prison
-^For most of history, imprisoning has not been a punishment in itself, but rather a way to confine criminals until corporal or capital punishment was administered. There were prisons used for detention in Jerusalem in Old Testament times. Dungeons were used to hold prisoners; those who were not killed or left to die there often became galley slaves or faced penal transportations. In other cases debtors were often thrown into debtor's prisons, until they paid their jailers enough money in exchange for a limited degree of freedom.
-
-
-
+^在历史的大部分时间里,监禁本身并非刑罚,而是在罪犯被执行体罚或死刑前用于关押的手段。在耶路撒冷的旧约时代便已有用于拘留的监牢。地牢用于关押囚犯;未被处死或任其自生自灭者往往成为划桨奴隶或被流放服苦役。此外,债务人常被投入债务监狱,直到向狱卒支付足够的赎金以换取一定程度的自由。
 #BLDG_Flamenwerfer_Akademie
-^{Type}: Wonder
+^{类型}:奇观
 ^
-^{Prerequisites}:
-^$LINK<The Great War advance=TECH_The_Great_War>; $LINK<Military Academy=BLDG_Military_Academy>; $LINK<Deutsches Reich government type=GOVT_Deutsches_Reich> 
+^{前置条件:}
+^$LINK<大战科技=TECH_The_Great_War>;$LINK<军事学院=BLDG_Military_Academy>;$LINK<德意志帝国政体=GOVT_Deutsches_Reich> 
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^
-^{Auto-produces}:
-^1 $LINK<German Flammenwerfer Unit=PRTO_Flammenwerfer> every seven (7) turns. (More...)
-
+^{自动生产:}:
+^每 ７ 回合自动生产 １ 名$LINK<德国火焰喷射器兵=PRTO_Flammenwerfer>。(More...)
 #DESC_BLDG_Flamenwerfer_Akademie
-^The German Army first began experimenting with flame-throwers in 1900 and were issued to special battalions eleven
-years later. The flame-thrower used pressurized air, carbon dioxide or nitrogen to force oil through a nozzle. Ignited
-by a small charge, the oil became a jet of flame. Flame-throwers were first used at the Western Front in October 1914.
-Operated by two men, they were mainly used to clear enemy soldiers from front-line trenches. At first they had a range
-of 25 metres but later this was increased to 40 metres. This meant they were only effective over narrow areas of No
-Man's Land. Another problem was that the flame-thrower was difficult to move around and only contained enough oil to
-burn 40 seconds at the time. Soldiers who operated flame-throwers had a short-life span because as soon as they used
-them they were the target of rifle and machine-gun fire.
-
-
-
+^德军于 １９００ 年首次试验火焰喷射器,十一年后正式装备给特种营。
+火焰喷射器通过压缩空气、二氧化碳或氮气将燃油经喷嘴射出,由小型点火装置引燃,使油料化作烈焰。
+火焰喷射器最早于 １９１４ 年 １０ 月投入西线使用,通常由两人操作,主要用于清理前线战壕中的敌方士兵。
+起初射程仅 ２５ 米,后增至 ４０ 米。
+这意味着它只能有效地覆盖狭长的无人区。
+另一项难题是火焰喷射器难以移动,初期的油料也只够持续燃烧 ４０ 秒。
+操作火焰喷射器的士兵寿命通常极短,因为一旦使用,
+便立即成为步枪与机枪火力集火的目标。
 #BLDG_Ford_Factory
-^{Type}: Wonder
+^{类型}:奇观
 ^
-^{Prerequisites}:
-^$LINK<Motorized Transportation advance=TECH_Armoured_Cars_I>; $LINK<Manufacturing Plant=BLDG_Manufacturing_Plant> 
+^{前置条件:}
+^$LINK<摩托化运输科技=TECH_Armoured_Cars_I>;$LINK<制造工厂=BLDG_Manufacturing_Plant> 
 ^
-^*Required resources must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 2 extra $LINK<shield=GCON_Shields> and $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city. 
-^$LINK<Great Invention=GCON_Invention> bonus (More...)
-
+^{效果:}
+^每回合额外提供 ２ 点$LINK<工业=GCON_Shields>与$LINK<文化=GCON_Culture>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^$LINK<伟大发明=GCON_Invention> 加成(More...)
 #DESC_BLDG_Ford_Factory
-^An assembly line is a manufacturing process in which parts (usually interchangeable parts) are added to a product in a sequential manner using optimally planned logistics to create a finished product much faster than with handcrafting-type methods. The assembly line developed by Ford Motor Company between 1908 and 1915 made assembly lines famous in the following decade through the social ramifications of mass production, such as the affordability of the Ford Model T and the introduction of high wages for Ford workers. However, the various preconditions for the development at Ford stretched far back into the 19th century, from the gradual realization of the dream of interchangeability, to the concept of reinventing workflow and job descriptions using analytical methods. Ford was the first company to build large factories around the concept. Mass production via assembly lines is widely considered to be the catalyst which initiated the modern consumer culture by making possible low unit-cost for manufactured goods. It is often said that Ford's production system was ingenious because it turned Ford's own workers into new customers. Put another way, Ford innovated its way to a lower price point and by doing so turned a huge potential market into a reality. Not only did this mean that Ford enjoyed much larger demand, but the resulting larger demand also allowed further economies of scale to be exploited, further depressing unit price, which tapped yet another portion of the demand curve. This bootstrapping quality of growth made Ford famous and set an example for other industries.
-
-
-
+^装配线是一种制造工艺,通过预先优化的物流顺序将零部件(通常为可互换零件)依次添加到产品上,从而以远快于手工制造的速度完成成品。福特汽车公司于 １９０８ 至 １９１５ 年间发展出的装配线,在随后十年里因大规模生产带来的深远社会影响而闻名于世——例如福特 T 型车的廉价与福特工人的高薪。然而,福特得以进行这一革新的诸多前提其实可追溯至 １９ 世纪,既有可互换零件理念的逐步实现,也包括运用分析方法重塑工作流程与岗位的概念。福特是首家围绕这一概念建造大型工厂的企业。通过装配线进行的大规模生产被广泛视为现代消费文化的催化剂,它使制成品实现了低成本。有人常说福特的制造系统之所以精妙,在于它把福特自己的工人变成了新客户。换言之,福特通过创新实现了更低的售价,从而将庞大的潜在市场变为现实。这不仅意味着福特享有更大的需求,更大的需求又带来更大的规模经济,进一步压低单价,触及需求曲线上新的部分。这种自我强化的增长特性使福特声名远扬,并为其他行业树立了榜样。
 #BLDG_French_Foreign_Legion_HQ
-^{Type}: Pre-placed wonder in Algiers
+^{类型}:阿尔及尔预置奇观
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> and $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^Reduces local $LINK<corruption=GCON_Corruption>.
-^Allows $LINK<veteran=GCON_Experience> ground units to be produced in this city. Troops at these locations heal in 1 turn and may also upgrade here if their upgrade path allows. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>与$LINK<文化=GCON_Culture>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^降低本地的$LINK<腐败=GCON_Corruption>。
+^允许在本城市生产$LINK<老兵=GCON_Experience>地面单位。这些位置的部队 １ 回合即可回复,且在升级路线允许的情况下可在此升级。(More...)
 #DESC_BLDG_French_Foreign_Legion_HQ
-^The Legion was primarily used to protect and expand the French colonial empire during the 19th century, but it also fought in all French wars including the Franco-Prussian War and both World Wars. The Foreign Legion has remained an important part of the French Army. It has survived three Republics, one empire, two World Wars, the rise and fall of mass conscript armies, the dismantling of the French colonial empire and the French loss of the legion's birthplace, Algeria. The Legion is known as an elite military unit whose training focuses not only on traditional military skills but also on its strong esprit de corps. As its men come from different countries with different cultures, this is a widely accepted solution to strengthen them enough to work as a team. Consequently, training is often described as not only physically challenging, but also extremely psychologically stressful.
-
-
-
+^该军团主要用于 １９ 世纪保护并扩展法兰西殖民帝国,但它也参与了法国所有战争,包括普法战争与两次世界大战。外籍军团一直是法国军队的重要组成部分,先后经历三个共和国、一个帝国、两次世界大战、大规模征召军队的兴衰、法兰西殖民帝国的解体以及失去军团发源地阿尔及利亚。军团以精锐部队著称,其训练不仅注重传统军事技能,还注重培育强烈的团队精神。其成员来自不同国家、拥有不同文化,这被广泛认为是使他们凝聚为团队的有效办法。因此,其训练常被描述为不仅在身体上极具挑战性,而且在心理上也极为严苛。
 #BLDG_French_Indochina
-^{Type}: Pre-placed wonder in Saigon
+^{类型}:西贡预置奇观
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> and $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^Reduces $LINK<corruption=GCON_Corruption> in nearby cities. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>与$LINK<文化=GCON_Culture>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^降低附近城市的$LINK<腐败=GCON_Corruption>。(More...)
 #DESC_BLDG_French_Indochina
-^French Indochina was a federation of protectorates in Southeast Asia, part of the French colonial empire. It
-consisted of Cochin China, Tonkin, Annam (all of which now form Vietnam), Laos, and Cambodia. France assumed
-sovereignty over Annam and Tonkin after the Franco-Chinese War which lasted from 1884 to 1885. French Indochina was
-formed in October 1887 from Annam, Tonkin, Cochin China, and the Kingdom of Cambodia; Laos was added in 1893. The
-federation lasted until 1954. The capital of French Indochina was Saigon. The French formally left the local rulers in
-power, who were the Emperors of Vietnam, Kings of Cambodia, and Kings of Luang Prabang, but in fact gathered all
-powers in their hands, the local rulers acting only as figureheads.
-
-
-
+^法属印度支那是法属殖民帝国在东南亚的一系列保护领地的联合体,
+由交趾支那、东京、安南(均属今日越南)、老挝和柬埔寨组成。
+法国于 １８８４ 至 １８８５ 年的中法战争后取得对安南与东京的主权。
+法属印度支那于 １８８７ 年 １０ 月由安南、东京、交趾支那与柬埔寨王国组建;
+老挝则于 １８９３ 年并入。
+该联盟一直存在至 １９５４ 年,首府位于西贡。
+法国表面上让越南皇帝、柬埔寨国王与琅勃拉邦国王等本地统治者继续掌权,
 #BLDG_Newspaper
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Publishing Company=BLDG_Publisher> 
+^{前置条件:}
+^$LINK<出版社=BLDG_Publisher> 
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 2 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 2 $LINK<happy faces=GCON_Happy_Faces> in this city.
-^Reduces local $LINK<corruption=GCON_Corruption>.
-^Increases resistance to $LINK<propaganda=GCON_Espionage_Missions> and reduces $LINK<war weariness=GCON_War_Weariness>. (More...)
-
+^{效果:}
+^每回合额外提供 ２ 点$LINK<文化=GCON_Culture>。
+^本城市获得 ２ 个$LINK<笑脸=GCON_Happy_Faces>。
+^降低本地的$LINK<腐败=GCON_Corruption>。
+^加强对$LINK<宣传=GCON_Espionage_Missions>的抵御,并降低$LINK<厌战=GCON_War_Weariness>。(More...)
 #DESC_BLDG_Newspaper
-^Since newspapers began as a journal (record of current events), the profession involved in the making of newspapers began to be called journalism. In the yellow journalism era of the 19th century, many newspapers in the United States relied on sensational stories that were meant to anger or excite the public, rather than to inform. The restrained style of reporting that relies on fact checking and accuracy regained popularity around World War II. Criticism of journalism is varied and sometimes vehement. Credibility is questioned because of anonymous sources; errors in facts, spelling, and grammar; real or perceived bias; and scandals involving plagiarism and fabrication. In the past, newspapers have often been owned by so-called press barons, and were used either as a rich man's toy, or a political tool. More recently in the United States, a number of newspapers are being run by large media corporations such as Gannett, The McClatchy Company, Hearst Corporation, Cox Enterprises, Landmark Media Enterprises LLC, Morris Corporation, The Tribune Company, Hollinger International, News Corporation. Newspapers have, in the modern world, played an important role in the exercise of freedom of expression. Whistle-blowers, and those who "leak" stories of corruption in political circles often choose to inform newspapers before other mediums of communication, relying on the perceived willingness of newspaper editors to expose the secrets and lies of those who would rather cover them. However, there have been many circumstances of the political autonomy of newspapers being curtailed. Opinions of other writers and readers are expressed in the op-ed ("opposite the editorial page") and letters to the editors sections of the paper. Some ways newspapers have tried to improve their credibility are: appointing ombudsmen, developing ethics policies and training, using more stringent corrections policies, communicating their processes and rationale with readers, and asking sources to review articles after publication.
-
-
+^由于报纸最初作为一种(记录时事的)期刊而存在,制作报纸的职业便开始被称为新闻业。在 １９ 世纪的黄色新闻时代,美国许多报纸依赖耸人听闻的报道,意图激怒或刺激公众,而非提供信息。依靠事实核查与准确性的克制式报道风格,则在二战前后重新流行。对新闻业的批评多种多样,有时十分激烈。其可信度常因匿名消息来源、事实与语法错误、真实或被认为的偏向,以及剽窃与造假丑闻而受到质疑。过去,报纸常常由所谓媒体大亨所有,被视为富人的玩物或政治工具。美国近年来,许多报纸由大型媒体集团运营,如甘尼特、麦克拉奇公司、赫斯特集团、考克斯企业、Landmark 媒体企业、Morris 公司、论坛公司、Hollinger 国际、新闻集团。报纸在现代世界中,在行使言论自由方面发挥着重要作用。吹哨人以及披露政界腐败故事的人,常常选择首先将信息提供给报纸,而非其他媒介,因他们相信报纸编辑更愿意揭露那些宁愿掩盖真相者的秘密与谎言。然而,在许多情况下,报纸的政治自治曾受到限制。其他作者与读者的观点通常以社论版对页(所谓的评论版对面)和读者来信的形式呈现于报纸中。报纸为提升可信度曾采取的一些方法包括:设立新闻评议员、制定与培训新闻伦理政策、采用更严格的更正制度、向读者披露其流程与原理、并要求消息来源核实相关事实。
 #BLDG_War_College
-^{Type}: Small Wonder
+^{类型}:小型奇观
 ^
-^{Prerequisites}:
-^$LINK<Military Academy=BLDG_Military_Academy>; Victorious $LINK<Corps=PRTO_Corps>
+^{前置条件:}
+^$LINK<军事学院=BLDG_Military_Academy>;胜利的$LINK<军团=PRTO_Corps>
 ^
-^{Benefits}:
-^Increases chance of a $LINK<Great military leader=GCON_Leaders> appearing. (More...)
-
+^{效果:}
+^增加$LINK<伟大军事领袖=GCON_Leaders>出现的几率。(More...)
 #DESC_BLDG_War_College
-^Established from the principles learned in the Spanish-American War, the U.S Army War College was founded by Secretary of War, Elihu Root (one of El Justo's all time favorite figures in American history), and formally established by General Order 155 on November 27, 1901. Washington Barracks - now called Fort Lesley J. McNair - in Washington, D.C. was chosen as the site. Theodore Roosevelt attended the Masonic laying of the cornerstone of Roosevelt Hall on February 21, 1903. The first president of the Army War College was Gen. Tasker H. Bliss and the first students attended the College in 1904. The College remained at Washington Barracks until 1940, when it was closed due to World War II. It reopened in 1950 at Fort Leavenworth, and moved one year later to its present location.
-
-
-
+^根据美西战争中所汲取的经验教训,美国陆军战争学院由陆军部长伊利胡·鲁特(El Justo 一生最钟爱的美国历史人物之一)发起,并根据 １９０１ 年 １１ 月 ２７ 日第 １５５ 号军令正式成立。校址选在华盛顿特区的华盛顿兵营——现称莱斯利·J·麦克奈尔堡。西奥多·罗斯福于 １９０３ 年 ２ 月 ２１ 日出席了罗斯福厅奠基的共济会仪式。学院首任院长为塔斯克·H·布利斯将军,首批学员于 １９０４ 年入学。学院一直留在华盛顿兵营,直到 １９４０ 年因二战而关闭。学院于 １９５０ 年在莱文沃思堡重新开办,一年后迁至现址。
 #BLDG_French_W_Africa
 ^{Type}: Pre-placed wonder in Dakar.
 ^
