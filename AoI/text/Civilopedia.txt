@@ -19416,195 +19416,195 @@ concept "to serve" was deeply ingrained in all the soldiers culture.
 
 
 #PRTO_Peruvian_Rifleman
-^This is the first generation infantry unit for the Peruvian component of La Plata (C. South America). It $LINK<upgrades=GCON_Upgrade> to the $LINK<Peruvian Infantry Unit=PRTO_Peruvian_Infantry>.
+^这是秘鲁的第一代步兵单位,属拉普拉塔阵营（中南美洲）,可$LINK<升级=GCON_Upgrade>为 $LINK<秘鲁步兵=PRTO_Peruvian_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_La_Plata> to learn more about ground units for La Plata. 
+^点击 $LINK<此处=GCON_Ground_La_Plata> 了解拉普拉塔陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 
 
 
 #PRTO_Peruvian_Infantry
-^This is the second generation infantry unit for the Peruvian component of La Plata (C. South America). It does not upgrade.
+^这是秘鲁的第二代步兵单位,属拉普拉塔阵营（中南美洲）,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_La_Plata> to learn more about ground units for La Plata. 
+^点击 $LINK<此处=GCON_Ground_La_Plata> 了解拉普拉塔陆军详情。
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
+;   ____________________________________________ 尼德兰陆军 _____________________________________________
 
-;   ____________________________________________ LOWLANDS GROUND UNITS _____________________________________________
 
 
 
 #PRTO_Dutch_Infantry
-^This is the first generation infantry unit for the Netherlands. It can only be built in areas with access to the [Industry] resource. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Dutch Infantry WW1 Unit=PRTO_Dutch_Infantry_WW1>.
+^这是荷兰的第一代步兵单位。仅可在拥有 [工业] 资源的地区建造,可$LINK<升级=GCON_Upgrade>为 $LINK<一战荷兰步兵=PRTO_Dutch_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Lowlands> to learn more about ground units for the Dutch. 
+^点击 $LINK<此处=GCON_Ground_Lowlands> 了解荷兰陆军详情。
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
-#PRTO_Dutch_Infantry_WW1
-^This is the second generation infantry unit for the Netherlands. It must be built in areas with access to the [Industry] resource and cannot be upgraded.
+#PRTO_Dutch_Infantry_WW１
+^这是荷兰的第二代步兵单位。仅可在拥有 [工业] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Lowlands> to learn more about ground units for the Dutch. 
+^点击 $LINK<此处=GCON_Ground_Lowlands> 了解荷兰陆军详情。
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
 #PRTO_Belgian_Congo_Infantry
-^The Belgian Colonial Infantry can only be built by Belgium in areas that have access to the [Colonialism] resource. It cannot be upgraded.
+^比利时殖民地步兵仅可由比利时在拥有 [殖民主义] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about ground units for the Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 
 
 #PRTO_Belgian_Infantry
-^This is the first generation infantry unit for Belgium. It can only be built
-in areas with access to the [Industry] resource and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Belgian Infantry WW1 Unit=PRTO_Belgian_Infantry_WW1>.
+^这是比利时的第一代步兵单位。仅可在拥有 [工业] 资源的地区建造,可$LINK<升级=GCON_Upgrade>为 $LINK<一战比利时步兵=PRTO_Belgian_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about ground units for the Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时陆军详情。
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
+
 
 
 
 #PRTO_Lewis_Gun_Belgian
-^This model of the Lewis Machine Gun is available to the British Empire in $LINK<Australia=GOOD_Australia>. It does not upgrade.
+^这款路易斯机枪型号供大英帝国在 $LINK<澳大利亚=GOOD_Australia> 使用。它无法升级。
 ^
-^{Bonuses:} $LINK<attack multiple times during a turn=GCON_Blitz_Attack>; $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:} $LINK<一回合内多次攻击=GCON_Blitz_Attack>; $LINK<控制范围=GCON_ZOC>; $LINK<还击=GCON_Return_Fire> 加成; $LINK<步兵支援=GCON_Infantry_Support> 加成
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about machine gun units for Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时机枪单位详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Lewis_Gun_Belgian
-^The Lewis Gun was a pre-WWI era American design of machine gun most widely used by the British and Imperial armies  that continued to see service all the way through to WWII. It is visually distinctive because of the wide tubular  cooling shroud around the barrel, and the top mounted drum magazines. The Lewis gun or Lewis Automatic Machine Rifle was invented by US Army Colonel Isaac Newton Lewis in 1911 but was not instantly adopted by the Americans. This may have been due to a clash of personalities with the American selection officer. It could fire 550 .303 rounds per minute. The gun weighed 12 kg (28 lb), only about half as much as a typical machine gun of the era such as the Vickers machine gun, and was primarily chosen because it could be carried and used by a single soldier. It was also relatively cheap at about one sixth the cost of a Vickers, and was issued in droves to soldiers on the Western Front. In total only 62 parts made up the gun. (Six Lewis guns could be produced in the same time as a Vickers gun.)
+^路易斯机枪是一战前由美国设计的机枪,被英国及帝国军队广泛使用,一直服役到二战时期。其外观特征显著:枪管外包裹着宽大的管状散热套筒,并采用顶置的弹鼓供弹。路易斯机枪（又称路易斯自动机枪）由美国陆军上校艾萨克·牛顿·路易斯于 １９１１ 年发明,但并未立即被美军采纳,这可能源于其与美国选型官员之间的人事冲突。该枪每分钟可发射 ５５０ 发 .３０３ 子弹。全枪重 １２ 公斤（２８ 磅）,仅约为同时期典型机枪（如维克斯机枪）重量的一半,其主要优势在于可由单兵携带使用。此外,该枪价格相对低廉,约为维克斯机枪的六分之一,在西线战场上被大量配发给士兵。整枪总共仅由 ６２ 个部件组成。（生产六挺路易斯机枪的时间仅能造出一挺维克斯机枪。）
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Weight: 28 pounds (13 kg)
-^Length: 50.5 inches (1,280 mm)
-^Barrel length: 26.5 inches (670 mm)
-^Width: 4.5 inches (110 mm)
-^Cartridge: .303 British, .30-06 Springfield
-^Action: Gas operated
-^Rate of fire: 500-600 rounds/min
-^Muzzle velocity: 2440 ft/s
-^Effective range: 880 yards (800 m)
-^Maximum range: 3,500 yards (3,200 m)
-^Feed system: 47 or 97-round drum magazine
-^Sights: Blade and Tangent Leaf
+^重量:２８ 磅（１３ 公斤）
+^全长:５０.５ 英寸（１,２８０ 毫米）
+^枪管长度:２６.５ 英寸（６７０ 毫米）
+^宽度:４.５ 英寸（１１０ 毫米）
+^弹药:.３０３ 英制、.３０-０６ 春田
+^动作方式:导气式
+^射速:５００-６００ 发／分
+^初速:２,４４０ 英尺／秒
+^有效射程:８８０ 码（８００ 米）
+^最大射程:３,５００ 码（３,２００ 米）
+^供弹方式:４７ 或 ９７ 发弹鼓
+^瞄准具:刀形与切线式觇孔
 
 
 
-#PRTO_Belgian_Infantry_WW1
-^This is the second generation infantry unit for Belgium. It can only be built in areas with access to the [Industry] resource and cannot be upgraded.
+#PRTO_Belgian_Infantry_WW１
+^这是比利时的第二代步兵单位。仅可在拥有 [工业] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about ground units for the Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时陆军详情。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值:}５ (More...)
 
-#DESC_PRTO_Belgian_Infantry_WW1
-^In 1914 the Belgian Army had six infantry divisions (43,000 men), with 115,000 in reserve. This did not provide enough men to staff Belgium's fortresses on the country's border and the German Army quickly overwhelmed these defences in August 1914. As Belgium occupied the only wide open space between France and Germany, its neutrality was a vital component of the  European balance of power. The foreign policy of King Albert I, who had ruled the country since 1909, was to maintain a  neutral stance between its two powerful and antagonistic neighbors and did not join either the Triple Alliance or the  Triple Entente.
+#DESC_PRTO_Belgian_Infantry_WW１
+^１９１４ 年时,比利时陆军拥有六个步兵师（４３,０００ 人）,另有 １１５,０００ 人的预备役部队。这一兵力不足以守卫比利时边境的各要塞,德军于 １９１４ 年 ８ 月迅速突破了这些防线。由于比利时地处法、德之间唯一一片开阔地带,它的中立是欧洲势力均衡的关键要素。自 １９０９ 年起执政的国王阿尔贝一世的外交政策是在两大对立强邻之间保持中立,不加入三国同盟,也不加入三国协约。
 ^
-^King Albert I, the commander-in-chief of the Belgian Army, withdrew his forces and with the help of the British
-Expeditionary Army and the French Army, was able to hold a line just inside western Belgium. Conscription of men in
-the small part of Belgium under Allied control raised the average strength of the Belgian Army to 170,000 men. A total
-of 267,000 men served in the army in the First World War, of whom about 54,000 were wounded and 14,000 killed.
+^比利时陆军总司令阿尔贝一世国王在英军远征军与法军的支援下,率部撤退至比利时西部边境一带构筑防线。在盟军控制下的比利时狭小领土内征召兵员,使比利时陆军的平均兵力扩充至 １７０,０００ 人。第一次世界大战期间,共有 ２６７,０００ 人在比利时陆军中服役,其中约 ５４,０００ 人负伤,１４,０００ 人阵亡。
+
+
+
 
 #PRTO_Force_Publique
-^These units cannot be built, but are auto-produced by the $LINK<Force Publique HQ=BLDG_Force_Publique> every 10 turns.
+^该单位无法建造,由 $LINK<公共部队总部=BLDG_Force_Publique> 每 １０ 回合自动生产。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about ground units for Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Force_Publique
-^The "Public Force" or Force Publique (FP) was the official armed force for what is now the Democratic Republic of the Congo from １８８５, (when the territory was known as the Congo Free State), through the period of direct Belgian rule (１９０８ to １９６０). Immediately following independence, the FP was retitled as the Congo National Army (ANC). The FP was initially conceived in １８８５ when King L茅opold II of Belgium, who held the Congo Free State as his private property, ordered his Secretary of the Interior to create military and police forces for the State. Soon afterwards, in １８８６, Leopold dispatched a number of Belgian officers and non- commissioned officers to the territory to create this military force. The officer corps of the Force Publique consisted entirely of whites. They comprised a mixture of Belgian regular soldiers and mercenaries from other countries who were drawn by the prospect of wealth or simply attracted to the adventure of service in Africa.
+^「公共部队」（Force Publique,简称 FP）是刚果民主共和国（其前身为刚果自由邦）的官方武装力量,自 １８８５ 年起存续至比利时直接统治时期（１９０８ 至 １９６０ 年）。独立后,FP 即更名为刚果国民军（ANC）。FP 最早于 １８８５ 年由将刚果自由邦视为私人领地的比利时国王利奥波德二世下令设立,命其内政大臣组建国家军事与警察力量。随后于 １８８６ 年,利奥波德派遣一批比利时军官与士官前往该地,创建这支军事力量。公共部队的军官团完全由白人组成,既有比利时正规军士兵,也包含来自其他国家、为财富或为非洲服役冒险经历所吸引的雇佣兵。
 ^
-^Click $LINK<here=DESC_BLDG_Force_Publique> tp learn more about the Force Publique.
+^点击 $LINK<此处=DESC_BLDG_Force_Publique> 了解公共部队的更多详情。
 
 
-#PRTO_Force_Publique_1895
-^These units cannot be built and are pre-placed.
+#PRTO_Force_Publique_１８９５
+^该单位无法建造,为预设单位。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about ground units for Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Force_Publique_１８９５
-^The "Public Force" or Force Publique (FP) was the official armed force for what is now the Democratic Republic of the Congo from １８８５, (when the territory was known as the Congo Free State), through the period of direct Belgian rule (１９０８ to １９６０). Immediately following independence, the FP was retitled as the Congo National Army (ANC). The FP was initially conceived in １８８５ when King L茅opold II of Belgium, who held the Congo Free State as his private property, ordered his Secretary of the Interior to create military and police forces for the State. Soon afterwards, in １８８６, Leopold dispatched a number of Belgian officers and non- commissioned officers to the territory to create this military force. The officer corps of the Force Publique consisted entirely of whites. They comprised a mixture of Belgian regular soldiers and mercenaries from other countries who were drawn by the prospect of wealth or simply attracted to the adventure of service in Africa.
+^「公共部队」（Force Publique,简称 FP）是刚果民主共和国（其前身为刚果自由邦）的官方武装力量,自 １８８５ 年起存续至比利时直接统治时期（１９０８ 至 １９６０ 年）。独立后,FP 即更名为刚果国民军（ANC）。FP 最早于 １８８５ 年由将刚果自由邦视为私人领地的比利时国王利奥波德二世下令设立,命其内政大臣组建国家军事与警察力量。随后于 １８８６ 年,利奥波德派遣一批比利时军官与士官前往该地,创建这支军事力量。公共部队的军官团完全由白人组成,既有比利时正规军士兵,也包含来自其他国家、为财富或为非洲服役冒险经历所吸引的雇佣兵。
 ^
-^Click $LINK<here=DESC_BLDG_Force_Publique> to learn more about the Force Publique.
+^点击 $LINK<此处=DESC_BLDG_Force_Publique> 了解公共部队的更多详情。
 
 
 #PRTO_Dutch_Colonial_Infantry
-^The Dutch Colonial Infantry can only be built by Lowland $LINK<colonies=GCON_Colony>. It cannot be upgraded.
+^荷兰殖民地步兵仅可由低地国家的 $LINK<殖民地=GCON_Colony> 建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Lowlands> to learn more about ground units for the Dutch. 
+^点击 $LINK<此处=GCON_Ground_Lowlands> 了解荷兰陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 
 
-#PRTO_KNIL_Infantry_1895
-^These units cannot be built but are auto-produced by the
-$LINK<Dutch East Indies=BLDG_Dutch_East_Indies> wonder in Batavia every 43 turns.
+#PRTO_KNIL_Infantry_１８９５
+^该单位无法建造,由位于雅加达的
+$LINK<荷属东印度奇观=BLDG_Dutch_East_Indies> 每 ４３ 回合自动生产。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Lowlands> to learn more about ground units for the Netherlands. 
+^点击 $LINK<此处=GCON_Ground_Lowlands> 了解荷兰陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_KNIL_Infantry_1895
 ^
 
 #PRTO_KNIL_Infantry
-^These units cannot be built, but are auto-produced by the
-$LINK<KNIL HQ=BLDG_KNIL> every 10 turns.
+^该单位无法建造,由
+$LINK<KNIL 总部=BLDG_KNIL> 每 １０ 回合自动生产。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Lowlands> to learn more about ground units for the Netherlands. 
+^点击 $LINK<此处=GCON_Ground_Lowlands> 了解荷兰陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_KNIL_Infantry
 ^
 
 #PRTO_Dutch_Cavalry
-^{Dutch Cavalry:} It can only be built in areas with access to the [Industry] resource. It does not upgrade.
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack>
-^{Total Hit Points @ Regular:} 4
+^{荷兰骑兵:}仅可在拥有 [工业] 资源的地区建造,无法升级。
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>
+^{常规总生命值:}４
 ^
-^Click $LINK<here=GCON_Ground_Lowlands> to learn more about mounted units for the Dutch. 
+^点击 $LINK<此处=GCON_Ground_Lowlands> 了解荷兰骑乘单位详情。
 ^
-^{Dutch Colonial Cavalry:} This unit is buildable only in the Dutch $LINK<colonies=GCON_Colony>. It does not upgrade.
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
-^{Total Hit Points @ Regular:} 3
+^{荷兰殖民地骑兵:}该单位仅可在荷兰 $LINK<殖民地=GCON_Colony> 建造,无法升级。
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>
+^{常规总生命值:}３
 
 
 
@@ -19820,47 +19820,47 @@ $LINK<KNIL HQ=BLDG_KNIL> every 10 turns.
 
 
 #PRTO_Arab_Raider
-^骆驼骑兵是奥斯曼帝国的廉价骆驼骑乘单位,只能在奥斯曼帝国的$LINK<非工业化地区=GCON_Colony>建造,且无法升级。
+^骆驼骑兵是奥斯曼帝国的廉价骑乘单位,仅可在奥斯曼帝国的 $LINK<非工业化地区=GCON_Colony> 生产,无法升级。
 ^
-{加成:}$LINK<闪电攻击=GCON_Blitz_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>
 ^
-^点击 $LINK<此处=GCON_Ground_Ottoman> 了解更多奥斯曼帝国骑乘单位的信息。 
+^点击 $LINK<此处=GCON_Ground_Ottoman> 了解更多奥斯曼帝国骑乘单位详情。
 ^
-{总生命值 @ 常规:} ３
+^{常规总生命值:}３
 
 
-;   ____________________________________________ PERSIAN GROUND UNITS _____________________________________________
+
 
 
 #PRTO_Persian_Cavalry
-^波斯哥萨克是单代骑乘单位,且无法升级。
+^波斯哥萨克是单代骑乘单位,无法升级。
 ^
-{加成:}$LINK<闪电攻击=GCON_Blitz_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>
 ^
-^点击 $LINK<此处=GCON_Ground_Persia> 了解更多波斯骑乘单位的信息。 
+^点击 $LINK<此处=GCON_Ground_Persia> 了解更多波斯骑乘单位详情。
 ^
-{总生命值 @ 常规:} ３
+^{常规总生命值:}３
 
 
 #PRTO_Persian_Rifleman
-^这是波斯的第一代步兵单位,且可$LINK<升级=GCON_Upgrade>为 $LINK<波斯步兵单位=PRTO_Persian_Infantry>。
+^这是波斯的第一代步兵单位,可$LINK<升级=GCON_Upgrade>为 $LINK<波斯步兵单位=PRTO_Persian_Infantry>。
 ^
-{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^点击 $LINK<此处=GCON_Ground_Persia> 了解更多波斯地面单位的信息。 
+^点击 $LINK<此处=GCON_Ground_Persia> 了解更多波斯陆军单位详情。
 ^
-{总生命值 @ 常规:} ４
+^{常规总生命值:}４
 
 
 
 #PRTO_Persian_Infantry
-^这是波斯的第二代步兵单位,且无法升级。
+^这是波斯的第二代步兵单位,无法升级。
 ^
-{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^点击 $LINK<此处=GCON_Ground_Persia> 了解更多波斯地面单位的信息。 
+^点击 $LINK<此处=GCON_Ground_Persia> 了解更多波斯陆军单位详情。
 ^
-{总生命值 @ 常规:} ５
+^{常规总生命值:}５
 
 
 
@@ -19868,59 +19868,59 @@ $LINK<KNIL HQ=BLDG_KNIL> every 10 turns.
 
 
 #PRTO_Portuguese_Infantry
-^这是葡萄牙的第一代步兵单位,仅能在拥有 [工业] 资源的地区建造。它可$LINK<升级=GCON_Upgrade>为 $LINK<葡萄牙一战步兵单位=PRTO_Portuguese_Infantry_WW１>。
+^这是葡萄牙的第一代步兵单位,仅可在拥有 [工业] 资源的地区建造,可$LINK<升级=GCON_Upgrade>为 $LINK<一战葡萄牙步兵=PRTO_Portuguese_Infantry_WW１>。
 ^
-{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙地面单位的信息。 
+^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙陆军单位详情。
 ^
-{总生命值 @ 常规:} ５
+^{常规总生命值:}５
 
 
 
 #PRTO_Portuguese_Infantry_WW１
-^这是葡萄牙的第二代步兵单位,仅能在拥有 [工业] 资源的地区建造,且无法升级。
+^这是葡萄牙的第二代步兵单位,仅可在拥有 [工业] 资源的地区建造,无法升级。
 ^
-{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙地面单位的信息。 
+^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙陆军单位详情。
 ^
-{总生命值 @ 常规:} ５ (More...)
+^{常规总生命值:}５ (More...)
 
 #DESC_PRTO_Portuguese_Infantry_WW１
-^１９１４ 年 ８ 月 ７ 日,葡萄牙总统阿里亚加宣布支持协约国。此时,葡萄牙军队拥有超过 ３.３ 万人。到 １９１４ 年 １１ 月,葡萄牙军队已在莫桑比克与德属东非的边境与德军发生小规模冲突。然而,此事件并未引发全面宣战。
+^１９１４ 年 ８ 月 ７ 日,葡萄牙总统阿里亚加（de Arriaga）宣布支持协约国。此时,葡萄牙陆军已拥有逾 ３３,０００ 名士兵。到 １９１４ 年 １１ 月,葡萄牙部队已在莫桑比克与德属东非的边境与德军发生小规模冲突。然而,此举并未引发全面宣战。
 
 
 
 #PRTO_Portuguese_Cavalry
-^这是葡萄牙骑兵单位,仅能在拥有 [工业] 资源的地区建造,且无法升级。
+^这是葡萄牙骑兵单位,仅可在拥有 [工业] 资源的地区建造,无法升级。
 ^
-{加成:}$LINK<闪电攻击=GCON_Blitz_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>
 ^
-^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙地面单位的信息。 
+^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙陆军单位详情。
 ^
-{总生命值 @ 常规:} ４
+^{常规总生命值:}４
 
 
 #PRTO_Portuguese_Colonial_Inf
-^这是葡萄牙的$LINK<殖民地=GCON_Colony>步兵部队,且无法升级。
+^这是葡萄牙的 $LINK<殖民地=GCON_Colony> 步兵部队,无法升级。
 ^
-{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙地面单位的信息。 
+^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙陆军单位详情。
 ^
-{总生命值 @ 常规:} ４
+^{常规总生命值:}４
 
 
 
 #PRTO_Portuguese_Colonial_Cav
-^这是葡萄牙的$LINK<殖民地=GCON_Colony>骑兵单位,且无法升级。
+^这是葡萄牙的 $LINK<殖民地=GCON_Colony> 骑兵部队,无法升级。
 ^
-{加成:}$LINK<闪电攻击=GCON_Blitz_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>
 ^
-^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙地面单位的信息。 
+^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙陆军单位详情。
 ^
-{总生命值 @ 常规:} ３
+^{常规总生命值:}３
 
 
 
@@ -19928,108 +19928,108 @@ $LINK<KNIL HQ=BLDG_KNIL> every 10 turns.
 
 
 #PRTO_Russian_Infantry
-{俄军步兵:} 这是第一代步兵单位,仅能在拥有 [工业] 资源的地区建造,且可$LINK<升级=GCON_Upgrade>为 $LINK<俄军一战步兵单位=PRTO_Russian_Inf_WW１>。
+^{俄军步兵:} 这是第一代步兵单位。仅可在拥有 [工业] 资源的地区建造,可$LINK<升级=GCON_Upgrade>为 $LINK<一战俄军步兵=PRTO_Russian_Inf_WW１>。
 ^
-{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
-{总生命值 @ 常规:} ５
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
+^{常规总生命值:}５
 ^
-{俄军殖民地步兵:} 仅能在$LINK<俄国控制的帝国领地=GCON_Colony>建造,且无法升级。
-^ 
-{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
-{总生命值 @ 常规:} ４ 
+^{俄军殖民地步兵:} 仅可在俄国控制的 $LINK<帝国领地=GCON_Colony> 建造,无法升级。
 ^
-^点击 $LINK<此处=GCON_Ground_Russian> 了解更多俄国在帝国时代(AoI)的地面单位信息。 (More...)
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
+^{常规总生命值:}４
+^
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多帝国时代(AoI)中俄军陆军单位详情。 (More...)
 
 #DESC_PRTO_Russian_Infantry
-^１９１４ 年,俄国拥有世界上规模最大的军队。然而,俄国落后的公路和铁路网络使这些士兵的有效部署十分困难。１９１４ 年俄军步兵的标准武器是莫辛-纳甘步枪,机枪部队则装备了在俄国本土制造的现代马克沁机枪。
+^１９１４ 年时,俄国拥有世界上规模最大的军队。然而,俄国落后的公路与铁路网使这些士兵的有效部署极为困难。１９１４ 年的标准步兵武器为莫辛-纳甘步枪,机枪部队则使用俄国本土生产的现代马克沁机枪。
 
 
 #PRTO_Imperial_Guard
-^该单位无法建造。它由俄国的$LINK<圣彼得堡城市奇观=BLDG_St_Pete>自动生产。
+^该单位无法建造,由俄国的 $LINK<圣彼得堡城市奇观=BLDG_St_Pete> 自动生产。
 ^
-{总生命值 @ 常规:} ５
+^{常规总生命值:}５
 ^
-^点击 $LINK<此处=GCON_Ground_Russian> 了解更多俄国在帝国时代(AoI)的地面单位信息。 (More...)
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多帝国时代(AoI)中俄军陆军单位详情。 (More...)
 
 #DESC_PRTO_Imperial_Guard
-^在俄罗斯帝国中,帝国近卫军("Leib-Guards")源于德语 "Leibwaechter"(侍卫),其职责是保障君主安全,最初由彼得大帝于 １６９０ 年代参照普鲁士惯例组建。二十世纪初,该部队包括 １３ 个步兵团、４ 个步枪团、１４ 个骑兵团以及其他一些单位。这些部队于 １９１８ 年被撤销。帝国近卫军部队并非完全由俄族人组成,其中也包括立陶宛、芬兰和乌克兰籍官兵。
+^在俄罗斯帝国中,帝国俄军近卫军（Imperial Russian Guard,「Leib-Guards」）源自德语词「Leibwaechter」（意为「亲卫」）,其职责为保障君主安全。该部队最初于 １６９０ 年代由彼得大帝参照普鲁士惯例组建。到 ２０ 世纪初,近卫军已包括 １３ 个步兵团、４ 个步枪团与 １４ 个骑兵团,以及其他若干单位。１９１８ 年,近卫军被解散。帝国俄军近卫军并非完全由俄族士兵组成,其中亦包括立陶宛、芬兰与乌克兰籍官兵。
 
 
 
 #PRTO_Russian_Colonial_Infantry
-{俄军步兵:} 这是第一代步兵单位,仅能在拥有 [工业] 资源的地区建造,且可$LINK<升级=GCON_Upgrade>为 $LINK<俄军一战步兵单位=PRTO_Russian_Inf_WW１>。
+^{俄军步兵:} 这是第一代步兵单位。仅可在拥有 [工业] 资源的地区建造,可$LINK<升级=GCON_Upgrade>为 $LINK<一战俄军步兵=PRTO_Russian_Inf_WW１>。
 ^
-{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
-{总生命值 @ 常规:} ５
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
+^{常规总生命值:}５
 ^
-{俄军殖民地步兵:} 仅能在$LINK<俄国控制的帝国领地=GCON_Colony>建造,且无法升级。
-^ 
-{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
-{总生命值 @ 常规:} ４ 
+^{俄军殖民地步兵:} 仅可在俄国控制的 $LINK<帝国领地=GCON_Colony> 建造,无法升级。
 ^
-^点击 $LINK<此处=GCON_Ground_Russian> 了解更多俄国在帝国时代(AoI)的地面单位信息。 (More...)
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
+^{常规总生命值:}４
+^
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多帝国时代(AoI)中俄军陆军单位详情。 (More...)
 
 #DESC_PRTO_Russian_Colonial_Infantry
-^俄罗斯帝国(改革前俄文拼写:Rossiyskaya Imperiya,现代俄文:Rossiyskaya Imperiya,音译:Rossiyskaya Imperiya)是存在于 １７２１ 年至 １９１７ 年俄国革命之间的国家。它是俄罗斯沙皇国的继承者,也是苏联的前身。它是世界历史上最大的帝国之一,陆地面积仅次于大英帝国和蒙古帝国:在 １８６６ 年的某一时期,其疆域从东欧横跨亚洲延伸至北美洲。１９ 世纪初,俄国是世界上最大的国家,北起北冰洋,南至黑海,西临波罗的海,东达太平洋。其拥有 １.７６４ 亿臣民,是当时世界第三人口大国,仅次于清朝中国和大英帝国。它在经济、民族和宗教方面存在巨大差异。其由皇帝统治的政府是欧洲最后的绝对君主制政权之一。在 １９１４ 年 ８ 月第一次世界大战爆发前,俄国是欧洲五大强国之一。
+^俄罗斯帝国（改革前俄语拼写: ?????????? ???????,现代俄语: ????????? ???????,音译: 罗斯西斯卡亚·因佩里亚）是一个存续于 １７２１ 年至 １９１７ 年俄国革命之间的国家。它是俄罗斯沙皇国的继承者,也是苏联的前身。它是世界历史上最大的帝国之一,在疆域上仅次于大英帝国与蒙古帝国:１８６６ 年前后,其疆域自东欧横跨亚洲,一直延伸至北美洲。１９ 世纪初,俄国是世界上面积最大的国家,从北冰洋一路延伸至南方的黑海,从西边的波罗的海延伸至东边的太平洋。拥有 １７,６４０ 万子民,其人口规模在当时位居世界第三,仅次于清朝与大英帝国。帝国内部在经济、民族与宗教方面存在着巨大的差异。由沙皇统治的政府,是欧洲最后的绝对君主制政权之一。在 １９１４ 年 ８ 月一战爆发前夕,俄国是欧洲五大强国之一。
 
 
 #PRTO_Russian_Inf_WW１
-^这是第二代俄军步兵单位。俄军一战步兵单位仅能在拥有 [工业] 资源的地区建造,且
+^这是俄军第二代步兵单位。一战俄军步兵仅可在拥有 [工业] 资源的地区建造,
 无法升级。
 ^
-{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^点击 $LINK<此处=GCON_Ground_Russian> 了解更多俄国在帝国时代(AoI)的地面单位信息。 
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多帝国时代(AoI)中俄军陆军单位详情。
 ^
-{总生命值 @ 常规:} ５ (More...)
+^{常规总生命值:}５ (More...)
 
 #DESC_PRTO_Russian_Inf_WW１
-^在第一次世界大战初期,俄军主要集中于东线,但
-也有部分分遣队服役于巴尔干战线和西线。在坦能堡战役和
-罗兹战役中的早期失败造成了惨重伤亡,到 １９１６ 年夏,俄军已损失近 ３００ 万人。
+^一战初期,俄军主要集中于东线作战,但
+也有部分分遣队部署于巴尔干战线与西线。在坦能堡战役与
+洛兹战役中遭遇的早期挫败造成了重大伤亡,到 １９１６ 年夏,俄军已损失近 ３ 百万兵力。
 ^
-^高死亡率使得征兵愈发困难。多座城市爆发了征兵暴动,且由于
-士兵拒绝向示威者开枪,政府于 １９１７ 年 ２ 月垮台。为阻止东线的战败,
-亚历山大·克伦斯基推动了"妇女敢死营"的组建。
+^高死亡率令征兵愈发困难。多座城市爆发征兵暴动,加之
+士兵拒绝向示威者开枪,政府遂于 １９１７ 年 ２ 月倒台。为阻止东线战局崩溃,
+亚历山大·克伦斯基鼓励组建「妇女敢死营」。
 ^
-^１９１７ 年 ７ 月俄军克伦斯基攻势的失败,既摧毁了军队,也摧毁了政府的意志。十月
-革命使列宁在俄国掌权。布尔什维克政府立即开始谈判,
-东线的战斗最终于 １９１７ 年 １２ 月 １６ 日正式结束。
+^１９１７ 年 ７ 月俄军发动的克伦斯基攻势失败,既瓦解了军队本身,也摧毁了政府的意志。十月
+革命将列宁送上了俄国的权力顶峰。布尔什维克政府立即展开谈判,
+东线战事于 １９１７ 年 １２ 月 １６ 日正式终结。
 ^
-^第一次世界大战期间,约有 １５００ 万人曾在俄军中服役。伤亡总数估计为 １８０
-万阵亡、２８０ 万负伤、２４０ 万被俘。
+^一战期间共有近 １,５００ 万人曾在俄军中服役。据估计,伤亡总计包括 １.８
+百万阵亡、 ２.８ 百万负伤以及 ２.４ 百万被俘。
 
 
 
 #PRTO_Russian_Cavalry
-^俄军骑兵(亦称"哥萨克")仅能在拥有 [工业] 资源的地区建造,且无法升级。当该单位随着$LINK<大战科技=TECH_The_Great_War>$LINK<过时=GCON_Obsolete>时,将被$LINK<俄军骑乘步兵=PRTO_Russian_Mtd_Infantry>在建造队列中取代。
+^俄军骑兵,亦称「哥萨克」,仅可在拥有 [工业] 资源的地区建造,无法升级。当该单位因 $LINK<大战科技=TECH_The_Great_War> 而$LINK<过时=GCON_Obsolete>时,将在生产队列中被 $LINK<俄军骑乘步兵=PRTO_Russian_Mtd_Infantry> 替换。
 ^
-{加成:}$LINK<闪电攻击=GCON_Blitz_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>
 ^
-^点击 $LINK<此处=GCON_Ground_Russian> 了解更多俄国在帝国时代(AoI)的地面单位信息。 
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多帝国时代(AoI)中俄军骑乘单位详情。
 ^
-{总生命值 @ 常规:} ３ (More...)
+^{常规总生命值:}３ (More...)
 
 #DESC_PRTO_Russian_Cavalry
-^俄军骑兵(尤其是其精锐的哥萨克部队)在俄国广袤乡村的巡逻与侦察中尤为有效。在缺少道路或铁路的地区,他们往往是唯一可用的
-部队。
-
+^俄军骑兵,尤其是其精锐的哥萨克部队,在俄国广袤国土的巡逻与侦察任务中表现得格外高效。在那些道路与
+铁路皆付阙如的偏远地区,他们往往是唯一
+可用的兵力。
 ^
-^哥萨克团约有 ３０ 个。每个扎营地(哥萨克地域共同体)都拥有独特的军服,颜色为灰色、蓝色或绿色,搭配红色、深红、黄色或
-浅蓝色镶边。虽然大多数哥萨克担任骑兵,但部分扎营地中也有步兵和炮兵单位。三个哥萨克团连同
-帝国近卫军的一部分,以及 {Konvoi}——沙皇的骑乘卫队。
+^哥萨克约有三十个团。每个「扎莫日」（Host,即哥萨克地域性社团）都拥有独特的军服,
+颜色包括灰色、蓝色或绿色,镶边则为红色、深红、黄色或浅蓝色。多数哥萨克担任骑兵,
+但部分「扎莫日」中亦有步兵与炮兵部队。三个哥萨克团连同{Konvoi}
+（沙皇的骑乘卫队）共同构成了帝国近卫军的一部分。
 ^
-^哥萨克人作为独立而精锐的群体意识,赋予了他们对沙皇政府的强烈忠诚。在 １９０５-０６ 年广泛的工人和农民动乱期间,
-哥萨克部队经常被用于镇压国内骚乱。帝国政府高度依赖哥萨克人的所谓可靠性,然而到二十世纪初,他们独立的社区和半封建的兵役制度
-日益被视为过时。俄军并不特别看重哥萨克人,
-认为他们缺乏正规军的纪律与训练。因此,哥萨克部队常被拆分成小分队,
-用作侦察兵、通信员或仪仗护卫。１９１７ 年 ２ 月革命爆发时,哥萨克人
-似乎同样对沙皇的统治心怀失望,驻圣彼得堡的哥萨克团加入了起义。尽管只有少数部队参与,但他们的叛变(以及
-Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
-
-
-
-
+^哥萨克人作为一个独立而精英化的群体,
+对沙皇政府怀有强烈的忠诚感。哥萨克部队常被用于镇压国内动乱,
+尤见于 １９０５ 至 １９０６ 年间广泛的工人与农民骚乱。帝国政府高度依赖哥萨克人所具备的
+「可靠性」,然而至 ２０ 世纪初,这些独立社区及其半封建式的兵役制度
+日益被视为过时。俄军本身对哥萨克评价不高,认为他们缺乏正规军的纪律与训练。
+因此,哥萨克部队常被拆散为小队,充任侦察兵、通信员或仪仗护卫。
+当 １９１７ 年 ２ 月革命到来之际,哥萨克人对沙皇领导普遍感到失望,
+驻圣彼得堡的哥萨克团加入了起义。虽说仅有少数部队参与其中,
+但他们（连同 Konvoi）的倒戈给尼古拉二世政府带来了沉重的心理打击,
+加速了他的退位。
 
 
 #PRTO_Russian_Colonial_Cavalry
@@ -20086,7 +20086,7 @@ Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
 ^{常规总生命值:}５ (More...)
 
 #DESC_PRTO_Russian_Assault
-^俄军一战时期的精锐突击部队（连、营级）于 １９１６ 年组建,称为 udarnye chasti（突击部队）或 chasti smerti（死亡部队）。其中最著名的部队是 １９１７ 年 ８ 月组建的「第一科尔尼洛夫突击团」。俄制首款量产冲锋枪——费德洛夫冲锋枪（Fedorov avtomat）——正是为该部队研制。然而俄国革命的爆发打断了以费德洛夫冲锋枪重整步兵的计划,到 １９１７ 年 １０ 月仅有少数步兵单位列装该枪。该部队在 １９１６ 年夏季著名的布鲁西洛夫攻势中彻底击溃了奥匈加利西亚战线上的敌军。
+^俄军一战时期的精锐突击部队（连、营级）于 １９１６ 年组建,称为 udarnye chasti（突击部队）或 chasti smerti（死亡部队）。其中最著名的部队是 １９１７ 年 ８ 月组建的「第一科尔尼洛夫突击团」。俄制首款量产冲锋枪--费德洛夫冲锋枪（Fedorov avtomat）--正是为该部队研制。然而俄国革命的爆发打断了以费德洛夫冲锋枪重整步兵的计划,到 １９１７ 年 １０ 月仅有少数步兵单位列装该枪。该部队在 １９１６ 年夏季著名的布鲁西洛夫攻势中彻底击溃了奥匈加利西亚战线上的敌军。
 
 
 
@@ -20264,11 +20264,11 @@ Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
 
 
 #PRTO_Tibetan_Rifleman
-^这是西藏的第一代步兵单位,可$LINK<升级=GCON_Upgrade>为$LINK<西藏步兵=PRTO_Tibetan_Infantry>。
+^这是西藏的第一代步兵单位,可$LINK<升级=GCON_Upgrade>为 $LINK<西藏步兵=PRTO_Tibetan_Infantry>。
 ^
-^{加成:}$LINK<可加入军团=GCON_Army_Eligible>
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^点击$LINK<此处=GCON_Ground_Tibet>了解帝国时代(AoI)中西藏陆军单位的更多信息。
+^点击 $LINK<此处=GCON_Ground_Tibet> 了解更多帝国时代(AoI)中西藏陆军单位详情。 
 ^
 ^{常规总生命值:}３
 
@@ -20277,22 +20277,24 @@ Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
 #PRTO_Tibetan_Infantry
 ^这是西藏的第二代步兵单位,无法升级。
 ^
-^{加成:}$LINK<可加入军团=GCON_Army_Eligible>
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^点击$LINK<此处=GCON_Ground_Tibet>了解帝国时代(AoI)中西藏陆军单位的更多信息。
+^点击 $LINK<此处=GCON_Ground_Tibet> 了解更多帝国时代(AoI)中西藏陆军单位详情。 
 ^
 ^{常规总生命值:}５
 
 
-;   ____________________________________________ URUGUAYAN GROUND UNITS _____________________________________________
+
+;   ____________________________________________ 乌拉圭陆军单位 _____________________________________________
+
 
 
 #PRTO_Uruguayan_Rifleman
-^这是乌拉圭的第一代步兵单位,可$LINK<升级=GCON_Upgrade>为$LINK<乌拉圭步兵=PRTO_Uruguayan_Infantry>。
+^这是乌拉圭的第一代步兵单位,可$LINK<升级=GCON_Upgrade>为 $LINK<乌拉圭步兵单位=PRTO_Uruguayan_Infantry>。
 ^
-^{加成:}$LINK<可加入军团=GCON_Army_Eligible>
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^点击$LINK<此处=GCON_Ground_Uruguay>了解帝国时代(AoI)中乌拉圭陆军单位的更多信息。
+^点击 $LINK<此处=GCON_Ground_Uruguay> 了解更多帝国时代(AoI)中乌拉圭陆军单位详情。 
 ^
 ^{常规总生命值:}４
 
@@ -20301,182 +20303,223 @@ Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
 #PRTO_Uruguayan_Infantry
 ^这是乌拉圭的第二代步兵单位,无法升级。
 ^
-^{加成:}$LINK<可加入军团=GCON_Army_Eligible>
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^点击$LINK<此处=GCON_Ground_Uruguay>了解帝国时代(AoI)中乌拉圭陆军单位的更多信息。
+^点击 $LINK<此处=GCON_Ground_Uruguay> 了解更多帝国时代(AoI)中乌拉圭陆军单位详情。 
 ^
 ^{常规总生命值:}５
 
 
-;   ____________________________________________ USA GROUND UNITS _____________________________________________
+
+;   ____________________________________________ 美国陆军单位 _____________________________________________
+
 
 
 #PRTO_US_Infantry
-^点击$LINK<此处=GCON_US_Vol_Infantry>了解美利坚志愿步兵的详细信息。
+^点击 $LINK<此处=GCON_US_Vol_Infantry> 查看美国志愿步兵相关详情。
 ^
-^{美国步兵:}这是美国的第一代步兵单位。仅可在拥有[工业]资源的地区建造,可$LINK<升级=GCON_Upgrade>为$LINK<美国一战步兵=PRTO_US_Infantry_WW１>。
+^{美军步兵:} 这是美国的第一代步兵单位。仅可在拥有 [工业] 资源的地区建造,可$LINK<升级=GCON_Upgrade>为 $LINK<一战美军步兵=PRTO_US_Infantry_WW１>。
 ^
-^{加成:}$LINK<可加入军团=GCON_Army_Eligible>
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
 ^{常规总生命值:}６ (More...)
 
-
 #DESC_PRTO_US_Infantry
-^１７７５ 年至 １７８９ 年 ８ 月 ７ 日期间,已建立的联邦军队为大陆军。在后一日期,大陆军被新设立的战争部下属的美国陆军取代。美国陆军的结构按宪法确立为正规军、被召至联邦服役的州民兵部队,以及为应对紧急情况而设立的志愿兵部队。这种编制一直持续到内战爆发,即首次实施征兵之时。由于设立了专门接纳征召兵作战的单位,国民军作为征兵部队的概念已名实俱备。志愿兵部队最后一次使用是在 １８９９ 年至约 １９０２ 年的美菲战争期间。志愿兵在菲律宾战争中表现卓越。此后,正规军、州民兵和国民军作为标准被编纂入典。１９０８ 年,组建了组织预备役军团,以便在战时提供训练有素的军官和士兵。
+^在 １７７５ 年至 １７８９ 年 ８ 月 ７ 日之间,既有的联邦军队即为大陆军（Continental Army）。
+后者于该日被新成立的战争部（War Department）下辖的美利坚合众国陆军所取代。
+美军的体制依宪法设立,包括正规军（Regular Army）、被征召至联邦服役的州民兵
+（State Militias）单位,以及为应对紧急情况而组建的志愿兵（Volunteers）单位。
+这一体制一直延续至南北战争爆发与首次征兵制度实施时为止。
+国民军（National Army）作为征召军的概念由此实质性确立,
+因为各部队的组建皆旨在容纳征召兵投入作战。志愿兵部队最后一次被启用,
+是在 １８９９ 年至约 １９０２ 年的美菲战争期间。志愿兵部队在菲律宾战争中表现卓越。
+此后,正规军、州民兵与国民军的编制便正式定型。１９０８ 年,组织化预备役军团
+（Organized Reserve Corps）成立,旨在为战时提供受过训练的军官与士兵。
 ^
-^第一次世界大战期间,组建了国民军参与作战。战后,国民军被解散,由正规军、组织预备役军团及州民兵取代。
+^一战期间,「国民军」被组建以投入作战。战争结束后即行复员,其职能由正规军、组织化
+预备役军团与州民兵共同接替。
 ^
 
 
 
 #PRTO_US_Infantry_WW１
-^这是美国的第二代步兵单位。仅可在拥有[工业]资源的地区建造,无法升级。
+^这是美国的第二代步兵单位。仅可在拥有 [工业] 资源的地区建造,无法升级。
 ^
-^{加成:}$LINK<可加入军团=GCON_Army_Eligible>
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^点击$LINK<此处=GCON_Ground_American>了解帝国时代(AoI)中美国陆军单位的更多信息。
+^点击 $LINK<此处=GCON_Ground_American> 了解更多帝国时代(AoI)中美国陆军单位详情。 
 ^
 ^{常规总生命值:}６ (More...)
 
-
 #DESC_PRTO_US_Infantry_WW１
-^１９１４ 年,美国陆军共有 ９８,０００ 人,其中约 ４５,０００ 人驻扎海外。正规军由 ２７,０００ 人的国民警卫队作为后备。１９１４ 年 １２ 月,伦纳德·伍德将军协助成立了国家安全联盟,并开始主张通过征兵扩大美国陆军规模。伍德罗·威尔逊总统将常备军扩编至 １４０,０００ 人作为回应。
+^１９１４ 年时,美军编制共有 ９８,０００ 人,其中约 ４５,０００ 人驻于海外。
+正规军之外,另有 ２７,０００ 人的国民警卫队作为后援。１９１４ 年 １２ 月,伦纳德·伍德将军协助成立
+国家安全联盟（National Security League）,并主张以征兵制来扩充美军规模。伍德罗·威尔逊总统随即回应,将常备军扩编至 １４０,０００ 人。
 ^
-^１９１７ 年 ４ 月美国对德宣战,威尔逊派遣由约翰·潘兴将军指挥的美国远征军(AEF)前往西线。由休·约翰逊准将起草的《选征兵役法》很快在国会通过。该法授权威尔逊总统征召不超过 ４ 个师的志愿步兵部队。
+^１９１７ 年 ４ 月美国对德宣战后,威尔逊派遣约翰·潘兴将军统率下的美国远征军（AEF）
+前往西线。由休·约翰逊准将起草的《选征兵役法》（Selective Service Act）
+旋即获国会通过。该法授权威尔逊总统可招募一支不超过 ４ 个师的志愿步兵部队。
 ^
-^所有 ２１ 至 ２１ 周岁之间的男性均须登记服兵役。截至 １９１８ 年 ９ 月 １２ 日,共有 ２３,９０８,５６６ 人登记,最终约 ４,０００,０００ 人被征入武装部队,其中 ５０% 在战争期间部署海外。到 １９１８ 年 ７ 月,在法美军士兵已超过 １００ 万。约翰·潘兴将军部署美军部队,于 ５ 月和 ６ 月分别协助法军防守第三次埃纳河战役和马恩河战役中的西线。美军还参加了勒阿梅尔和北运河的盟军攻势,随后潘兴在圣米耶尔和默兹-阿尔贡发动了自己的攻势。最终共有 ２００ 多万部队抵达欧洲,但很多人到得太晚未能参战。美国远征军在战争期间伤亡达 ２６４,０００ 人。据统计共有 １１２,４３２ 名美国人阵亡,其中约 ５０% 死于疾病(主要是流感)。
+^凡年满 ２１ 至 ３０ 岁的男性均须登记服兵役。截至 １９１８ 年 ９ 月 １２ 日,
+登记人数已达 ２３,９０８,５６６ 人。最终约有 ４,０００,０００ 人被征入军中。
+其中约 ５０％ 曾在战时赴海外服役。到 １９１８ 年 ７ 月,驻法美军已超过百万。
+在 ５ 月的第三次埃纳河战役与 ６ 月的马恩河战役中,
+潘兴将军率部协助法军守卫西线。在勒阿梅尔与北方运河攻势之前,
+美军亦随联军共同行动,随后潘兴亲自发起圣米耶勒攻势与默兹-阿尔贡攻势。
+最终赴欧美军超过 ２００ 万人,但其中相当部分抵达过晚,未及参战。
+美国远征军一战期间伤亡达 ２６４,０００ 人。据估算,美军阵亡人数为 １１２,４３２ 人。
+其中约 ５０％ 死于疾病（多为流感）。
+
 
 
 
 #PRTO_US_Cavalry
-^点击$LINK<此处=GCON_US_Vol_Cavalry>了解美利坚志愿骑兵的详细信息。
+^点击 $LINK<此处=GCON_US_Vol_Cavalry> 查看美国志愿骑兵相关详情。
 ^
-^{美国骑兵:}仅可在拥有[工业]资源的地区建造,无法升级。
+^{美军骑兵:} 仅可在拥有 [工业] 资源的地区建造,无法升级。
 ^
-^{加成:}$LINK<闪电攻击=GCON_Blitz_Attack>
+^{加成:} $LINK<闪电攻击=GCON_Blitz_Attack> 
 ^
 ^{常规总生命值:}４ (More...)
 
-
 #DESC_PRTO_US_Cavalry
-^美国骑兵是一支骑马骑兵部队,存在于 １７７５ 年至 １９４２ 年的各个时期。平原骑兵在将美国势力扩展至北美西部地区方面发挥了重要作用。从 １８６５ 年美国内战结束至 １９ 世纪末,美国骑兵频繁与美洲原住民作战。１８９８ 年,美国陆军骑兵和志愿骑兵在美西战争古巴战役中发挥了重要作用。西奥多·罗斯福辞去海军助理部长职务,以中校军衔加入志愿骑兵。
+^美国骑兵是一支骑马作战的骑兵部队,自 １７７５ 年至 １９４２ 年间以多种形式存在。平原骑兵在将美国的势力扩展至北美西部方面发挥了重要作用。自 １８６５ 年南北战争结束至 １９ 世纪末,美军骑兵频繁与美洲原住民交战。１８９８ 年,美军骑兵[与]志愿骑兵部队在美西战争的古巴战役中扮演了重要角色。西奥多·罗斯福辞去海军部助理部长之职,只为以中校军衔加入志愿骑兵部队。
 
 
 
 #PRTO_US_Marine
-^美国海军陆战队是一支强大的专业化步兵单位。无法建造,但每 ２０ 回合由$LINK<美国海军学院=BLDG_US_Naval_Academy>自动产出。美国的第一代步兵单位。可$LINK<升级=GCON_Upgrade>为$LINK<美国一战海军陆战队=PRTO_US_Marine_WW１>。
+^美国海军陆战队员是精锐的专业化步兵单位。该单位无法建造,而是由 $LINK<美国海军学院=BLDG_US_Naval_Academy> 每 ２０ 回合自动生产一队。美国第一代步兵单位,可$LINK<升级=GCON_Upgrade>为 $LINK<一战海军陆战队员=PRTO_US_Marine_WW１>。
 ^
-^{加成:}$LINK<闪电攻击=GCON_Blitz_Attack>;$LINK<两栖攻击=GCON_Amphibious_Attack>;$LINK<劫掠=GCON_Pillage>;
-^$LINK<忽略地形移动消耗=GCON_Ignore>(沙漠、平原、草原、苔原、河漫滩、山脉、丘陵、森林、丛林)
+^{加成:} $LINK<闪电攻击=GCON_Blitz_Attack>;$LINK<两栖攻击=GCON_Amphibious_Attack>;$LINK<掠夺能力=GCON_Pillage>; 
+^$LINK<无视陆地移动消耗=GCON_Ignore> 适用于沙漠、平原、草原、苔原、河漫滩、山地、丘陵、森林与丛林 
 ^
-^点击$LINK<此处=GCON_Ground_American>了解帝国时代(AoI)中美国陆军单位的更多信息。
+^点击 $LINK<此处=GCON_Ground_American> 了解更多帝国时代(AoI)中美国陆军单位详情。 
 ^
 ^{常规总生命值:}４ (More...)
 
-
 #DESC_PRTO_US_Marine
-^至 ２０ 世纪初,海军陆战队无论在制度层面还是组织层面都已成长为两栖作战的主要倡导者和核心组成部分。１９ 世纪后半叶,海军陆战队在朝鲜、１８９９ 年古巴、１８９９—１９１３ 年菲律宾和中国的义和团运动中均有作战行动。一战前后,海军陆战队在加勒比海地区如 １９１５—１９３４ 年的海地和尼加拉瓜执行任务。这些行动被称为香蕉战争,此期间在反叛乱和游击作战中获得的经验被归纳整理进海军陆战队作战条令。美国海军陆战队(USMC)是美国军队的一个分支,最初于 １７７５ 年组建,负责舰对舰作战、舰上安保,并协助登陆部队作战。
+^到 ２０ 世纪初,海军陆战队无论在制度层面还是组织层面均已显著发展,成为两栖作战的主要倡导者与核心力量。１９ 世纪下半叶,海军陆战队先后在朝鲜、古巴（１８９９ 年）、菲律宾（１８９９－１９１３ 年）以及中国 Boxer Rebellion 期间执行作战任务。在一战前后数年,陆战队在加勒比海地区,如海地（１９１５－１９３４ 年）与尼加拉瓜等地频繁行动。这些行动被统称为「香蕉战争」（Banana Wars）,期间所积累的反叛乱与游击作战经验被纳入海军陆战队条令。美国海军陆战队（USMC）是美军的一支军种,最初于 １７７５ 年组建,负责舰对舰作战、舰上安保以及协助部队登陆。
 
 
 
 #PRTO_US_Marine_WW１
-^美国一战海军陆战队单位是$LINK<美国海军陆战队=PRTO_US_Marine>的升级版,仅可在美国本土建造。
+^一战海军陆战队员单位是 $LINK<美国海军陆战队员=PRTO_US_Marine> 的升级版,仅可在美国本土建造。
 ^
-^{加成:}$LINK<闪电攻击=GCON_Blitz_Attack>;$LINK<两栖攻击=GCON_Amphibious_Attack>;$LINK<劫掠=GCON_Pillage>;
-^$LINK<忽略地形移动消耗=GCON_Ignore>(沙漠、平原、草原、苔原、河漫滩、山脉、丘陵、森林、丛林)
+^{加成:} $LINK<闪电攻击=GCON_Blitz_Attack>;$LINK<两栖攻击=GCON_Amphibious_Attack>;$LINK<掠夺能力=GCON_Pillage>; 
+^$LINK<无视陆地移动消耗=GCON_Ignore> 适用于沙漠、平原、草原、苔原、河漫滩、山地、丘陵、森林与丛林  
 ^
-^点击$LINK<此处=GCON_Ground_American>了解帝国时代(AoI)中美国陆军单位的更多信息。
+^点击 $LINK<此处=GCON_Ground_American> 了解更多帝国时代(AoI)中美国陆军单位详情。 
 ^
 ^{常规总生命值:}５
 
-
 #DESC_PRTO_US_Marine_WW１
-^一战中,久经沙场的老兵海军陆战队员在美国参战中发挥了核心作用。在贝洛森林之战中,海军陆战队部队冲锋在前,赢得了首战先锋的声誉。此战确立了海军陆战队在现代历史中的声誉。在战斗呐喊「撤退?见鬼,我们刚到!」(威廉斯上尉)和「冲啊,你们这些混蛋,你们想永生吗?」(时为军士长、后来的军士长丹·戴利,两度荣誉勋章获得者)的鼓舞下,海军陆战队将德军逐出该地区。
+^一战期间,久经沙场、富有作战经验的海军陆战队员在美国参战过程中扮演了核心角色。在贝洛林战役
+（Battle of Belleau Wood）中,海军陆战队冲锋在前,赢得了「First to Fight」（率先投入战斗）的美誉。
+此役亦标志着海军陆战队在现代史上声誉的诞生。在战场上
+「撤退?见鬼,我们才刚到!」（Retreat? Hell, we just got here!）——洛伊德·威廉姆斯上尉,与
+「来吧,你们这些混蛋,你们想永远活下去吗?」——时任枪炮军士长、两次荣誉勋章获得者
+丹·戴利中士的呐喊鼓舞下,陆战队将士将德军逐出了该地区。
 ^
-^德军称海军陆战队为「Teufelhunden」(魔鬼犬),这一绰号海军陆战队至今仍引以为豪。海军陆战队参战时拥有 ５１１ 名军官和 １３,２１４ 名士兵,至 １９１８ 年 １１ 月 １１ 日,兵力已达到 ２,４００ 名军官和 ７０,０００ 名士兵。
+^德军将海军陆战队称为「Teufelhunden」,即「Devil Dogs」（恶魔犬）,这一绰号至今仍为陆战队员所自豪地沿用。海军陆战队开战时仅有 ５１１ 名军官与 １３,２１４ 名士兵,而至 １９１８ 年 １１ 月 １１ 日,总兵力已增至 ２,４００ 名军官与 ７０,０００ 名士兵。
 
 
-;   ____________________________________________ MACHINE GUN UNITS _____________________________________________
+;   ____________________________________________ 机枪单位 _____________________________________________
 
 
-; _____________________________________ NON-COLONIAL MG UNITS __________________________
+
+; _____________________________________ 非殖民地机枪单位 __________________________
 
 
 #PRTO_Maxim_Export
-^马克沁机枪是$LINK<次要国家=GCON_Neutral_Powers>唯一可用的机枪。
+^马克沁机枪是 $LINK<中立国=GCON_Neutral_Powers> 唯一可用的机枪。
 ^
-^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
+^{加成:} $LINK<控制范围=GCON_ZOC>;$LINK<还击加成=GCON_Return_Fire> 
 ^
 ^{常规总生命值:}４ (More...)
 
-
 #DESC_PRTO_Maxim_Export
-^马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一挺自动机枪。与加特林和加德纳机枪使用摇把不同,马克沁机枪利用每发子弹的后坐力完成退壳与装填。试验表明,它每分钟可发射 ５００ 发子弹,火力约相当于 １００ 支当时的栓动步枪。马克沁机枪采用水冷方式(通过包裹枪管的约一加仑容量的水套),由 ２５０ 发织物弹带供弹。相比现代机枪,马克沁机枪笨重且不便操作,通常需要 ４ 至 ６ 人小组操作。然而,在当时,它是唯一能取代缓慢发射的栓动步枪的武器,其极端致命性对过时的冲锋战术具有毁灭性的打击效果。令人惊讶的是,马克沁机枪被英国拒之门外,但却受到世界各国的热情引进和仿制,无论大国还是小国。
+^马克沁机枪由出生于美国、后入籍英国的希尔勒姆·马克沁爵士于 １８８５ 年发明,
+是首支以自身动力运作的机枪。马克沁机枪并未沿用加特林机枪与加德纳机枪所用的曲柄手摇结构,
+而是借助每发子弹后坐力的能量,完成抛出弹壳与装填下一发子弹的动作。
+测试显示其每分钟可发射 ５００ 发子弹,火力大致相当于约 １００ 支同时代的栓动步枪。
+马克沁机枪采用水冷式设计（通过套在枪管外、容水约 １ 加仑的水套实现冷却）,
+并由 ２５０ 发布制弹带供弹。与许多现代机枪相比,马克沁机枪体积庞大且操作笨拙,
+通常需要 ４ 至 ６ 人编组协同操作。然而,在当时它是慢速栓动步枪之外的唯一选择,
+其极端的杀伤力在对抗过时的冲锋战术时产生了毁灭性的效果。
+令人意外的是,马克沁机枪被英国军队拒之门外,却受到了世界其他国家——无论大国小国——
+的积极引进与特许生产。
 ^
-^{通用规格:}
+^{总体规格:}
 ^
-^重量:６２ 公斤（１３６.７ 磅）
-^弹药:７.９２×５７ 毫米
-^射速:每分钟 ４００ 发
-^初速:９００ 米/秒（２９５３ 英尺/秒）
-^有效射程:２２００ 码（２０１２ 米）
-^最大射程:４０００ 码（３６５８ 米）
-^供弹系统:２５０ 发织物弹带
+^重量: ６２ 公斤（１３６.７ 磅）
+^弹药: ７.９２×５７ 毫米
+^射速: 每分钟 ４００ 发
+^初速: ９００ 米／秒（２９５３ 英尺／秒）
+^有效射程: ２,２００ 码（２,０１２ 米）
+^最大射程: ４,０００ 码（３,６５８ 米）
+^供弹方式: ２５０ 发布制弹带
 
 
-; ________________________________AUSTRO-HUNGARY MG UNITS _______________________________
+
+; ________________________________奥匈帝国机枪单位 _______________________________
 
 
 #PRTO_Maxim_Austria
-^这是奥匈帝国的第一代机枪单位,可$LINK<升级=GCON_Upgrade>为$LINK<施瓦茨洛泽机枪=PRTO_Schwarzloze>。
+^这是奥匈帝国的第一代机枪单位,可$LINK<升级=GCON_Upgrade>为 $LINK<施瓦茨洛泽机枪=PRTO_Schwarzloze>。
 ^
-^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
+^{加成:} $LINK<控制范围=GCON_ZOC>;$LINK<还击加成=GCON_Return_Fire> 
 ^
-^点击$LINK<此处=GCON_Ground_Austrian>了解奥匈帝国机枪单位的更多信息。
+^点击 $LINK<此处=GCON_Ground_Austrian> 了解更多奥匈帝国机枪单位详情。 
 ^
 ^{常规总生命值:}４
 
-
 #DESC_PRTO_Maxim_Austria
-^马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一挺自动机枪。与加特林和加德纳机枪使用摇把不同,马克沁机枪利用每发子弹的后坐力完成退壳与装填。试验表明,它每分钟可发射 ５００ 发子弹,火力约相当于 １００ 支当时的栓动步枪。马克沁机枪采用水冷方式(通过包裹枪管的约一加仑容量的水套),由 ２５０ 发织物弹带供弹。相比现代机枪,马克沁机枪笨重且不便操作,通常需要 ４ 至 ６ 人小组操作。然而,在当时,它是唯一能取代缓慢发射的栓动步枪的武器,其极端致命性对过时的冲锋战术具有毁灭性的打击效果。令人惊讶的是,马克沁机枪被英国拒之门外,但却受到世界各国的热情引进和仿制,无论大国还是小国。
+^马克沁机枪由出生于美国、后入籍英国的希尔勒姆·马克沁爵士于 １８８５ 年发明,
+是首支以自身动力运作的机枪。马克沁机枪并未沿用加特林机枪与加德纳机枪所用的曲柄手摇结构,
+而是借助每发子弹后坐力的能量,完成抛出弹壳与装填下一发子弹的动作。
+测试显示其每分钟可发射 ５００ 发子弹,火力大致相当于约 １００ 支同时代的栓动步枪。
+马克沁机枪采用水冷式设计（通过套在枪管外、容水约 １ 加仑的水套实现冷却）,
+并由 ２５０ 发布制弹带供弹。与许多现代机枪相比,马克沁机枪体积庞大且操作笨拙,
+通常需要 ４ 至 ６ 人编组协同操作。然而,在当时它是慢速栓动步枪之外的唯一选择,
+其极端的杀伤力在对抗过时的冲锋战术时产生了毁灭性的效果。
+令人意外的是,马克沁机枪被英国军队拒之门外,却受到了世界其他国家——无论大国小国——
+的积极引进与特许生产。
 ^
-^{通用规格:}
+^{总体规格:}
 ^
-^重量:６２ 公斤（１３６.７ 磅）
-^弹药:７.９２×５７ 毫米
-^射速:每分钟 ４００ 发
-^初速:９００ 米/秒（２９５３ 英尺/秒）
-^有效射程:２２００ 码（２０１２ 米）
-^最大射程:４０００ 码（３６５８ 米）
-^供弹系统:２５０ 发织物弹带
-
+^重量: ６２ 公斤（１３６.７ 磅）
+^弹药: ７.９２×５７ 毫米
+^射速: 每分钟 ４００ 发
+^初速: ９００ 米／秒（２９５３ 英尺／秒）
+^有效射程: ２,２００ 码（２,０１２ 米）
+^最大射程: ４,０００ 码（３,６５８ 米）
+^供弹方式: ２５０ 发布制弹带
 
 
 #PRTO_Schwarzloze
-^１９１２ 年施瓦茨洛泽 Ｍ７／１２ 机枪营是奥匈帝国可用的机枪单位,无法升级。
+^１９１２ 式施瓦茨洛泽 M７/１２ 机枪营是奥匈帝国可用的机枪单位,无法升级。
 ^
-^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
+^{加成:} $LINK<控制范围=GCON_ZOC>;$LINK<还击加成=GCON_Return_Fire> 
 ^
-^点击$LINK<此处=GCON_Ground_Austrian>了解奥匈帝国机枪单位的更多信息。
+^点击 $LINK<此处=GCON_Ground_Austrian> 了解更多奥匈帝国机枪单位详情。 
 ^
 ^{常规总生命值:}４
 
-
 #DESC_PRTO_Schwarzloze
-^施瓦茨洛泽机枪是奥匈帝国陆军的标准机枪。该武器由德国人安德烈亚斯·威廉·施瓦茨洛泽在奥地利研制,重 ２４ 公斤(含枪架 ４４ 公斤),采用水冷,枪管较短。它由 ２５０ 发弹匣织物弹带供弹,每分钟最高可发射 ５２０ 发子弹,实际射速略低。
+^施瓦茨洛泽机枪是奥军的制式机枪。该枪由德国人安德烈亚斯·威廉·施瓦茨洛泽在奥地利研发,重 ２４ 公斤（连同枪架共 ４４ 公斤）,采用水冷方式,枪管相对较短。它通过 ２５０ 发布制弹带供弹,理论上每分钟可发射最多 ５２０ 发子弹,但实际射速略低。
 ^
-^{通用规格:}
+^{总体规格:}
 ^
-^重量:４１.４ 公斤（枪身与三脚架）
-^长度:９４５ 毫米
-^枪管长度:５３０ 毫米
-^弹药:８×５０ 毫米 R,８×５６ 毫米 R
-^动作方式:肘节延迟后坐
-^射速:每分钟 ４００—５８０ 发（Ｍ.０７/１２）
-^供弹系统:２５０ 发弹带
+^重量: ４１.４ 公斤（枪身与三脚架）
+^长度: ９４５ 毫米
+^枪管长度: ５３０ 毫米
+^弹药: ８×５０ 毫米 R,８×５６ 毫米 R
+^运作方式: 肘节延迟后座
+^射速: 每分钟 ４００-５８０ 发（M.０７/１２）
+^供弹方式: ２５０ 发弹带
 
 
-; ________________________________BOER MG UNITS _______________________________
+; ________________________________布尔机枪单位 _______________________________
 
 
 #PRTO_MG_０８_Boer
@@ -20505,6 +20548,10 @@ Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
 
 
 
+
+
+
+
 #PRTO_MG_１５_Boer
 ^ＭＧ ０８／１５(Maschinengewehr ０８／１５,即ＭＧ １５)是德制第三代机枪,可$LINK<升级=GCON_Upgrade>为$LINK<ＭＧ ０８／１８ 机枪=PRTO_MG_１８_Boer>。
 ^
@@ -20529,6 +20576,10 @@ Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
 ^有效射程:２２００ 码（２０１２ 米）
 ^最大射程:４０００ 码（３６５８ 米）
 ^供弹系统:２５０ 发织物弹带
+
+
+
+
 
 
 #PRTO_MG_１８_Boer
@@ -20560,6 +20611,7 @@ Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
 ; ____________________________________ BRITISH EMPIRE MG UNITS __________________
 
 
+
 #PRTO_Maxim_GB
 ^马克沁机枪是大英帝国的第一代机枪单位,可$LINK<升级=GCON_Upgrade>为$LINK<维克斯机枪营=PRTO_Vickers>。
 ^
@@ -20582,6 +20634,14 @@ Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
 ^有效射程:２２００ 码（２０１２ 米）
 ^最大射程:４０００ 码（３６５８ 米）
 ^供弹系统:２５０ 发织物弹带
+
+
+
+
+
+
+
+
 
 
 
@@ -20706,6 +20766,7 @@ Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
 ; ____________________________________ FRENCH MG UNITS _____________________________________
 
 
+
 #PRTO_Hotchkiss_M１８９７
 ^哈奇开斯Ｍ１８９７机枪营是法国第一代机枪单位,可$LINK<升级=GCON_Upgrade>为$LINK<哈奇开斯Ｍ１９１４机枪营=PRTO_Hotchkiss_M１９１４>。
 ^
@@ -20762,29 +20823,29 @@ Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
 
 
 #PRTO_French_Chauchat
-^The Chauchat is a light machine gun available to France. It does not upgrade.
+^绍沙轻机枪是法国可用的一挺轻型机枪。无法升级。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>加成
 ^
-^Click $LINK<here=GCON_Ground_French> to learn more about machine gun units for France. 
+^点击$LINK<此处=GCON_Ground_French>了解法国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 #DESC_PRTO_French_Chauchat
-^The Chauchat (pronounced 'show-shah') was the primary light machine gun used by the French in World War I. Over 250,000 were manufactured, making it the most widely manufactured automatic weapon of World War I. It was also among the first light machine gun designs of the early 1900s. The program set the standard for 20th century firearm projects - a new lighter automatic firearm that used cheap construction techniques. Like many later projects later in the century that sacrificed quality for quantity, the firearm itself had often noted performance issues though it did have many features that would become more common, such as a pistol grip and select-fire.
+^绍沙(发音「show-shah」)是法国在一战中使用的主要轻型机枪。生产超过 ２５ 万挺,是量产最多的自动武器。也是 ２０ 世纪初最早期的轻型机枪设计之一。该项目为 ２０ 世纪的火器项目树立了标准——一种使用廉价制造工艺的新型轻型自动武器。像后来世纪中那些为数量牺牲质量的项目一样,该枪本身常有性能问题,但它确实具有许多后来变得更为常见的特性,比如手枪式握把和选择射击。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Weight: 9.07 kilograms (20 lb)
-^Length: 1,143 millimeters (45 in)
-^Barrel length: 470 millimeters (18.5 in)
-^Cartridge: 8x50mmR Lebel, others
-^Action: Long recoil with gas assist
-^Rate of fire: 240 rounds/min
-^Muzzle velocity: 630 m/s
-^Effective range: 200 m
-^Maximum range: 2000 m
-^Feed system: 20-round magazine
+^重量:９.０７ 公斤（２０ 磅）
+^长度:１１４３ 毫米（４５ 英寸）
+^枪管长度:４７０ 毫米（１８.５ 英寸）
+^弹药:８×５０ 毫米 R 勒贝尔,其他
+^动作方式:长后坐加气体辅助
+^射速:每分钟 ２４０ 发
+^初速:６３０ 米／秒
+^有效射程:２００ 米
+^最大射程:２０００ 米
+^供弹系统:２０ 发弹匣
 
 
 
@@ -20793,177 +20854,177 @@ Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
 
 
 #PRTO_Maxim_Germany
-^The Maxim is a first generation German machine gun unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Maschinengewehr 08 Battalion=PRTO_Maschinengewehr_08>.
+^马克沁机枪是德国第一代机枪单位,可$LINK<升级=GCON_Upgrade>为 $LINK<ＭＧ ０８ 机枪营=PRTO_Maschinengewehr_０８>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>加成
 ^
-^Click $LINK<here=GCON_Ground_German> to learn more about machine gun units for Germany. 
+^点击$LINK<此处=GCON_Ground_German>了解德国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 DESC_PRTO_Maxim_Germany
-^Invented by American-born Briton Sir Hiram Maxim in 1885, the Maxim gun was the first self-powered machine gun.
-Instead of using a crank handle like the Gatling and Gardner guns, the mechanism of the Maxim gun used the energy of
-each bullet's recoil force to eject the spent cartridge and insert the next one. Trials showed it could fire 500
-rounds per minute, equivalent to the firepower of about 100 contemporary bolt-action rifles. The Maxim Gun was
-water-cooled (via a jacket around the barrel which held approximately one gallon) and fed from 250 round fabric
-belts compared to many modern machine guns, the Maxim was bulky and awkward, typically requiring a four to six man team
-to operate it. However, at the time it was the only alternative to slow firing bolt action rifles, and its extreme
-lethality was employed to devastating effect against obsolete charging tactics. Surprisingly, the Maxim was rejected
-by the British but was eagerly adopted under license by the rest of the world, large countries and small.
+^马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一挺自动机枪。
+与加特林和加德纳机枪使用摇把不同,马克沁机枪利用每发子弹的后坐力
+完成退壳与装填。试验表明,它每分钟可发射 ５００ 发子弹,火力约相当于
+１００ 支当时的栓动步枪。马克沁机枪采用水冷方式(通过包裹枪管的约一加仑
+容量的水套),由 ２５０ 发织物弹带供弹。相比现代机枪,马克沁机枪笨重且不便
+操作,通常需要 ４ 至 ６ 人小组操作。然而,在当时,它是唯一能取代缓慢发射的
+栓动步枪的武器,其极端致命性对过时的冲锋战术具有毁灭性的打击效果。
+令人惊讶的是,马克沁机枪被英国拒之门外,但却受到世界各国的热情引进和仿制,
+无论大国还是小国。
 ^
-^{General Specifications:}
+{一般参数:}
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７mm
+^射速:每分钟 ４００ 发
+^初速:９００ 米／秒（２９５３ 英尺／秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
 
 
 
-#PRTO_Maschinengewehr_08
-^{Germany}: The Maschinengewehr 08, known as the MG 08, is a first generation German machine gun, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Maschinengewehr 08/15 Machine Gun=PRTO_Maschinengewehr_0815>.
+#PRTO_Maschinengewehr_０８
+{德国}:ＭＧ ０８ 是德国第一代机枪,可$LINK<升级=GCON_Upgrade>为 $LINK<ＭＧ ０８／１５ 机枪营=PRTO_Maschinengewehr_０８１５>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>加成
 ^
-^Click $LINK<here=GCON_Ground_German> to learn more about machine gun units for Germany. 
+^点击$LINK<此处=GCON_Ground_German>了解德国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
-#DESC_PRTO_Maschinengewehr_08
-^{Germany}: The Maschinengewehr 08 was the German army's standard heavy machine gun upon the outbreak of war in 1914 and remained in use for the duration of the war, and its popularity was well deserved. It proved a consistently reliable weapon, firing approximately 300 rounds per minute in practice. 12,000 of the guns were initially distributed to frontline infantry at the start of the war, a figure that ultimately grew to around 100,000 front-line service by 1942. Pre-war production was by Deutsche Waffen und Munitions Fabriken (DWM) in Berlin and the government arsenal at Spandau (so that the gun was often referred to as a Spandau MG08). By 1914 some 200 fresh MG08s were produced each month; by 1916 - once the device had established itself as the pre-eminent defensive battlefield weapon - the number had increased to 3,000; and a year later to a remarkable 14,400 per month.
+#DESC_PRTO_Maschinengewehr_０８
+{德国}:ＭＧ ０８ 是德军在一战爆发时的制式重机枪,在整个战争期间持续使用,其受欢迎程度实至名归。它被证明是一种稳定可靠的武器,实战射速约为每分钟 ３００ 发。战争开始时,有 １２０００ 挺该型机枪装备前线步兵,到 １９４２ 年时前线装备数量已增至约 １０００００ 挺。战前生产由位于柏林的德国武器弹药制造厂(DWM)以及斯潘道兵工厂(因此该枪常被称为斯潘道ＭＧ ０８)负责。到 １９１４ 年,每月生产约 ２００ 挺新ＭＧ ０８;到 １９１６ 年——该枪已确立其作为卓越防御性战场武器的地位之后——月产量增至 ３０００ 挺;而一年后更达到了惊人的 １４４００ 挺。
 ^
-^{Ottoman Empire}: The Maschinengewehr 08 was the Ottoman Empire's standard heavy machine gun upon the outbreak of war in 1914 and remained in use for the duration. It was used to devastating effect against British Commonwealth troops at Gallipoli and elsewhere and helped to make up for the Ottoman Empire's disadvantages in numbers and training.
+{奥斯曼帝国}:ＭＧ ０８ 是奥斯曼帝国在一战爆发时的制式重机枪,并在整个战争期间持续使用。它对英联邦部队在加里波利及其他地区造成了毁灭性的打击,弥补了奥斯曼帝国在兵员与训练上的劣势。
 ^
-^{Both}:The MG 08 was water-cooled (via a jacket around the barrel that held approximately one gallon) and could reach a
-firing rate of up to 400 7.92mm rounds from a 250-round fabric belt per minute, although sustained firing would lead
-to over-heating. The MG08, like the Maxim Gun, operated on the basis of a toggle lock; once cocked and fired the MG08
-would continue firing rounds until the trigger was released. Its practical range was estimated at some 2,200 yards up
-to an extreme range of 4,000 yards.
+{两方}:ＭＧ ０８ 采用水冷方式(通过包裹枪管的约一加仑容量的水套),每分钟可发射
+高达 ４００ 发 ７.９２ 毫米口径子弹,使用 ２５０ 发织物弹带供弹,但持续射击会
+导致过热。与马克沁机枪一样,ＭＧ ０８ 采用肘节式闭锁原理;一旦上膛并击发,
+ＭＧ ０８ 会持续发射子弹直至松开扳机。其实际射程约为 ２２００ 码,最大
+射程可达 ４０００ 码。
 ^
-^{General Specifications:}
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
-
-
-
-#PRTO_Maschinengewehr_0815
-^The Maschinengewehr 08/15, known as the MG 15, is a third generation German machine gun, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Maschinengewehr 08/18 Machine Gun=PRTO_Maschinengewehr_0818>.
-^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
-^
-^Click $LINK<here=GCON_Ground_German> to learn more about machine gun units for Germany. 
-^
-^{Total Hit Points @ Regular:} 4 (More...)
-
-#DESC_PRTO_Maschinengewehr_0815
-^The Maschinengewehr 08/15 was a lighter version of the original and successful $LINK<Maschinengewehr 08 MG=PRTO_Maschinengewehr_08> which incorporated a pistol butt and a bipod. At 18 kg, it was lighter and less
-cumbersome and was intended to demonstrate better mobility on the battlefield; it nevertheless remained a bulky
-weapon. It was not however a particularly successful assault weapon, certainly no more so than the Allied equivalents.
-Rather, the 08/15 proved of greater use when fitted to aircraft. Aside from this, the 08/15 was largely used in a
-defensive capacity towards the close of the war on the Western Front to guard the by-then retreating German army.
-^
-^{General Specifications:}
-^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm Mauser, 13mm(TuF Variant)
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+{一般参数:}
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７mm
+^射速:每分钟 ４００ 发
+^初速:９００ 米／秒（２９５３ 英尺／秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
 
 
-#PRTO_Maschinengewehr_0818
-^The Maschinengewehr 08/18, known as the MG 18, is a fourth and final generation German machine gun unit. It cannot be upgraded.
-^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
-^
-^Click $LINK<here=GCON_Ground_German> to learn more about machine gun units for Germany. 
-^
-^{Total Hit Points @ Regular:} 4 (More...)
 
-#DESC_PRTO_Maschinengewehr_0818
-^The conditions on the Western Front in World War I necessitated the increasing need for a truly mobile machine gun. The MG 18, although derived from the earlier MG 08, was one of the first genuinely mobile machine guns. It formed the basis for the later MG 34 which was one of the most successful weapons of all time. The MG 18, introduced in 1918, was air-cooled and weighed 15 kg. It was intended for use by advancing infantrymen, that is, as an offensive rather than simply a defensive weapon. The MG 18 was one of the weapons of choice of the German $LINK<Sturmtruppen=PRTO_Sturmtruppen>.
+#PRTO_Maschinengewehr_０８１５
+^ＭＧ ０８／１５ 是德国第三代机枪,可$LINK<升级=GCON_Upgrade>为 $LINK<ＭＧ ０８／１８ 机枪营=PRTO_Maschinengewehr_０８１８>。
 ^
-^{General Specifications:}
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>加成
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm Mauser, 13mm(TuF Variant)
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^点击$LINK<此处=GCON_Ground_German>了解德国机枪单位的更多信息。
+^
+{常规总生命值:}４ (More...)
+
+#DESC_PRTO_Maschinengewehr_０８１５
+^ＭＧ ０８／１５ 是原始且成功的 $LINK<ＭＧ ０８ 机枪=PRTO_Maschinengewehr_０８> 的轻量化版本,
+加入了枪托与两脚架。重 １８ 公斤,更轻便且不笨重,旨在展现更好的战场机动性;但它仍是
+一支笨重的武器。它并非特别成功的突击武器,至少不会比盟军的同类武器更好。相反,０８／１５
+在装上飞机时发挥了更大的作用。除此之外,０８／１５ 主要用于战争末期西线防御,掩护
+节节败退的德军。
+^
+{一般参数:}
+^
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７mm 毛瑟,１３mm(TuF 变型)
+^射速:每分钟 ４００ 发
+^初速:９００ 米／秒（２９５３ 英尺／秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
+
+
+#PRTO_Maschinengewehr_０８１８
+^ＭＧ ０８／１８ 是德国第四代也是最后一代机枪单位。无法升级。
+^
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>加成
+^
+^点击$LINK<此处=GCON_Ground_German>了解德国机枪单位的更多信息。
+^
+{常规总生命值:}４ (More...)
+
+#DESC_PRTO_Maschinengewehr_０８１８
+^一战西线的战况需要一种真正可机动的机枪。ＭＧ １８ 虽然衍生自早期的ＭＧ ０８,但却是首批真正意义上的机动机枪之一。它是后来ＭＧ ３４ 的基础,ＭＧ ３４ 是有史以来最成功的武器之一。ＭＧ １８ 于 １９１８ 年问世,采用气冷式,重 １５ 公斤。它是为进攻中的步兵设计的,即作为进攻性而非仅仅防御性的武器。ＭＧ １８ 是德国 $LINK<暴风突击队=PRTO_Sturmtruppen> 的首选武器之一。
+^
+{一般参数:}
+^
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７mm 毛瑟,１３mm(TuF 变型)
+^射速:每分钟 ４００ 发
+^初速:９００ 米／秒（２９５３ 英尺／秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
 
 ; _________________________________________ ITALIAN MG UNITS __________________________________
 
 
 
 #PRTO_Maxim_Italy
-^The Maxim is the Italy's first generation machine gun unit, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Fiat Rivelli M1914 Machine Gun Battalion=PRTO_Fiat>.
+^马克沁机枪是意大利第一代机枪单位,可$LINK<升级=GCON_Upgrade>为 $LINK<菲亚特-里维利Ｍ１９１４机枪营=PRTO_Fiat>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>加成
 ^
-^Click $LINK<here=GCON_Ground_Italian> to learn more about machine gun units for Italy. 
+^点击$LINK<此处=GCON_Ground_Italian>了解意大利机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Maxim_Italy
-^Invented by American-born Briton Sir Hiram Maxim in 1885, the Maxim gun was the first self-powered machine gun.
-Instead of using a crank handle like the Gatling and Gardner guns, the mechanism of the Maxim gun used the energy of
-each bullet's recoil force to eject the spent cartridge and insert the next one. Trials showed it could fire 500
-rounds per minute, equivalent to the firepower of about 100 contemporary bolt-action rifles. The Maxim Gun was
-water-cooled (via a jacket around the barrel which held approximately one gallon) and fed from 250 round fabric
-belts compared to many modern machine guns, the Maxim was bulky and awkward, typically requiring a four to six man team
-to operate it. However, at the time it was the only alternative to slow firing bolt action rifles, and its extreme
-lethality was employed to devastating effect against obsolete charging tactics. Surprisingly, the Maxim was rejected
-by the British but was eagerly adopted under license by the rest of the world, large countries and small.
+^马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一挺自动机枪。
+与加特林和加德纳机枪使用摇把不同,马克沁机枪利用每发子弹的后坐力
+完成退壳与装填。试验表明,它每分钟可发射 ５００ 发子弹,火力约相当于
+１００ 支当时的栓动步枪。马克沁机枪采用水冷方式(通过包裹枪管的约一加仑
+容量的水套),由 ２５０ 发织物弹带供弹。相比现代机枪,马克沁机枪笨重且不便
+操作,通常需要 ４ 至 ６ 人小组操作。然而,在当时,它是唯一能取代缓慢发射的
+栓动步枪的武器,其极端致命性对过时的冲锋战术具有毁灭性的打击效果。
+令人惊讶的是,马克沁机枪被英国拒之门外,但却受到世界各国的热情引进和仿制,
+无论大国还是小国。
 ^
-^{General Specifications:}
+{一般参数:}
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７mm
+^射速:每分钟 ４００ 发
+^初速:９００ 米／秒（２９５３ 英尺／秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
 
 
 
 #PRTO_Fiat
-^The Fiat Rivelli M1914 Machine Gun Battalion is Italy's second generation machine gun, and cannot be upgraded.
+^菲亚特-里维利Ｍ１９１４机枪营是意大利第二代机枪,无法升级。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>加成
 ^
-^Click $LINK<here=GCON_Ground_Italian> to learn more about machine gun units for Italy. 
+^点击$LINK<此处=GCON_Ground_Italian>了解意大利机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Fiat
-^Produced in Italy, the Fiat-Revelli M1914 was the country's first mass produced machine gun. It was designed in 1908 and bought for use by the Italian army in 1914 as Army Chief of Staff Luigi Cadorna worked to prepare the Italian Army for eventual war, Italy having started the conflict as a neutral power. Weighing 17kg, the 6.5mm calibre Fiat-Revelli was water-cooled and utilised a 50-round magazine (later 100) comprised of ten columns of five rounds loaded via the gun's left side. Unsurprisingly, given such a loading method, the Fiat-Revelli suffered from frequent jamming; nevertheless it remained the Italian army's standard weapon for the duration of the war. Although bearing superficial resemblance to both the Maxim and Vickers machine guns, the Fiat-Revelli was produced to an entirely separate design. Utilising a delayed blow-back mechanism the barrel and bolt recoiled a short distance, held in place by a swinging wedge. As the latter opened the bolt was released so that it could be blown back by the spent case's recoil. Considered an overly complex design this mechanism led to cartridge extraction difficulties; consequently an oil reservoir was used to lubricate cartridges before they were loaded into the gun. The Fiat-Revelli was theoretically capable of firing some 400-500 rounds per minute and was accurate to 1,500 metres; in practice it fired approximately 150-200 rounds per minute. It was modified for use in aircraft in 1915, although in the event its use was displaced by two British models, the Vickers and Lewis guns, in 1917.
+^菲亚特-里维利Ｍ１９１４在意大利生产,是该国首款量产机枪。该枪于 １９０８ 年设计,于 １９１１ 年为意大利陆军所采购,当时陆军参谋长路易吉·卡多纳正致力于为意大利陆军备战可能的战争,意大利起初以中立国身份参战。该枪重 １７ 公斤,口径 ６.５ 毫米,水冷式,使用 ５０ 发弹匣(后改为 １００ 发),由十列每列五发子弹组成,从枪的左侧装填。不出所料,这种装填方式导致频繁卡壳;但它在整个战争期间仍是意大利陆军的标准武器。虽然外形与马克沁和维克斯机枪有相似之处,但菲亚特-里维利采用了完全独立的设计。它采用延迟后坐原理,枪管与枪机短距离后坐,由摆动楔块固定。当楔块打开时,枪机释放,以便被弹壳的后坐力推回。该机构设计过于复杂,导致抽壳困难;因此需使用油壶在子弹装入枪膛前进行润滑。菲亚特-里维利理论上每分钟可发射 ４００ 至 ５００ 发子弹,有效射程 １５００ 米;实际射速约为每分钟 １５０ 至 ２００ 发。它于 １９１５ 年被改装用于飞机,但在 １９１１ 年其用途被英国的维克斯和路易斯机枪取代。
 ^
-^{General Specifications:}
+{一般参数:}
 ^
-^Country Of Origin: Italy
-^Designation: Machine Gun
-^Cartridge: 6.5 x 52 mm Carcano
-^Production Date: 1914-1918 		
-^Length: 1180 mm
-^Barrel: 654 mm
-^Weight: 17.00 kg
-^Rifling: 4 grooves, rh
-^Feed System: 50 round strip-feed box
-^Rate Of Fire: 400 rds/min
+^原产国:意大利
+^类型:机枪
+^弹药:６.５ × ５２ 毫米 卡尔卡诺
+^生产年份:１９１４－１９１８
+^长度:１１８０ 毫米
+^枪管:６５４ 毫米
+^重量:１７.００ 公斤
+^膛线:４ 条,右旋
+^供弹系统:５０ 发横排弹匣
+^射速:每分钟 ４００ 发
 
 
 ; ____________________________________ JAPANESE MG UNITS __________________________________
@@ -20972,50 +21033,50 @@ by the British but was eagerly adopted under license by the rest of the world, l
 
 
 #PRTO_Maxim_Japan
-^The Maxim Japan is Japan's first generation machine gun unit, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Japanese Type 3 Machine Gun Battalion=PRTO_Type_3>.
+^马克沁机枪是日本第一代机枪单位,可$LINK<升级=GCON_Upgrade>为 $LINK<日本三年式机枪营=PRTO_Type_３>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>加成
 ^
-^Click $LINK<here=GCON_Ground_Japanese> to learn more about machine gun units for Japan. 
+^点击$LINK<此处=GCON_Ground_Japanese>了解日本机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Maxim_Japan
-^Japan used the the British Maxim Machine Gun to devastating effect. It is said that fifty percent of all Russian casualties during the Russo-Japanese War were attributable to the Japanese Maxim Machine Guns. Invented by American-born Briton Sir Hiram Maxim in 1885, the Maxim gun was the first self-powered machine gun. Instead of using a crank handle like the Gatling and Gardner guns, the mechanism of the Maxim gun used the energy of each bullet's recoil force to eject the spent cartridge and insert the next one. Trials showed it could fire 500 rounds per minute, equivalent to the firepower of about 100 contemporary bolt-action rifles. The Maxim Gun was water-cooled (via a jacket around the barrel which held approximately one gallon) and fed from 250 round fabric belts compared to many modern machine guns, the Maxim was bulky and awkward, typically requiring a four to six man team to operate it. However, at the time it was the only alternative to slow firing bolt action rifles, and its extreme lethality was employed to devastating effect against obsolete charging tactics. Surprisingly, the Maxim was rejected by the British but was eagerly adopted under license by the rest of the world, large countries and small.
+^日本使用英国马克沁机枪取得了毁灭性的效果。据称日俄战争中俄军伤亡的 ５０％ 都可归因于日本马克沁机枪。马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一挺自动机枪。与加特林和加德纳机枪使用摇把不同,马克沁机枪利用每发子弹的后坐力完成退壳与装填。试验表明,它每分钟可发射 ５００ 发子弹,火力约相当于 １００ 支当时的栓动步枪。马克沁机枪采用水冷方式(通过包裹枪管的约一加仑容量的水套),由 ２５０ 发织物弹带供弹。相比现代机枪,马克沁机枪笨重且不便操作,通常需要 ４ 至 ６ 人小组操作。然而,在当时,它是唯一能取代缓慢发射的栓动步枪的武器,其极端致命性对过时的冲锋战术具有毁灭性的打击效果。令人惊讶的是,马克沁机枪被英国拒之门外,但却受到世界各国的热情引进和仿制,无论大国还是小国。
 ^
-^{General Specifications:}
+{一般参数:}
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７mm
+^射速:每分钟 ４００ 发
+^初速:９００ 米／秒（２９５３ 英尺／秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
 
 
 
-#PRTO_TYPE_3
-^The Japanese Type 3 Machine Gun is Japan's second generation machine gun, and does not upgrade.
+#PRTO_TYPE_３
+^日本三年式机枪是日本第二代机枪,无法升级。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>加成
 ^
-^Click $LINK<here=GCON_Ground_Japanese> to learn more about machine gun units for Japan. 
+^点击$LINK<此处=GCON_Ground_Japanese>了解日本机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
-#DESC_PRTO_Type_3
-^The Type 3 Heavy Machine Gun was a Japanese designed and built air-cooled heavy machine gun introduced in 1914. It used an ammo strip for loading rounds. Its tripod could be used as an anti-aircraft mounting.
+#DESC_PRTO_Type_３
+^三年式重机枪是日本自行设计与制造的气冷式重机枪,于 １９１４ 年推出。它使用弹药条装填子弹。其三脚架可用作防空支架。
 ^
-^{General Characteristics}:
+{总体特性}:
 ^
-^Caliber: 6.5 mm
-^Barrel length: 737 mm
-^Ammunition strip: 30 rounds
-^Weight: 55 kg
-^Rate of fire: 450 round/min maximum: 200 round/min (Practical)
-^Muzzle velocity: 740 m/s
-^Effective range: 4,000 m
+^口径:６.５ 毫米
+^枪管长度:７３７ 毫米
+^弹药条:３０ 发
+^重量:５５ 公斤
+^射速:每分钟 ４５０ 发最大:每分钟 ２００ 发（实际）
+^初速:７４０ 米／秒
+^有效射程:４０００ 米
 
 
 
@@ -21023,821 +21084,821 @@ by the British but was eagerly adopted under license by the rest of the world, l
 
 
 #PRTO_Maxim_Turkish
-^The Maxim is the Ottoman Empire's first generation machine gun unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Turkish Maschinengewehr Battalion=PRTO_Maschinengewehr_08>.
+^马克沁机枪是奥斯曼帝国第一代机枪单位,可$LINK<升级=GCON_Upgrade>为 $LINK<土耳其ＭＧ ０８ 机枪营=PRTO_Maschinengewehr_０８>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>加成
 ^
-^Click $LINK<here=GCON_Ground_Ottoman> to learn more about machine gun units for the Ottoman Empire. 
+^点击$LINK<此处=GCON_Ground_Ottoman>了解奥斯曼帝国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Maxim_Turkish
-^Invented by American-born Briton Sir Hiram Maxim in 1885, the Maxim gun was the first self-powered machine gun.
-Instead of using a crank handle like the Gatling and Gardner guns, the mechanism of the Maxim gun used the energy of
-each bullet's recoil force to eject the spent cartridge and insert the next one. Trials showed it could fire 500
-rounds per minute, equivalent to the firepower of about 100 contemporary bolt-action rifles. The Maxim Gun was
-water-cooled (via a jacket around the barrel which held approximately one gallon) and fed from 250 round fabric
-belts compared to many modern machine guns, the Maxim was bulky and awkward, typically requiring a four to six man team
-to operate it. However, at the time it was the only alternative to slow firing bolt action rifles, and its extreme
-lethality was employed to devastating effect against obsolete charging tactics. Surprisingly, the Maxim was rejected
-by the British but was eagerly adopted under license by the rest of the world, large countries and small.
+^马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一挺自动机枪。
+与加特林和加德纳机枪使用摇把不同,马克沁机枪利用每发子弹的后坐力
+完成退壳与装填。试验表明,它每分钟可发射 ５００ 发子弹,火力约相当于
+１００ 支当时的栓动步枪。马克沁机枪采用水冷方式(通过包裹枪管的约一加仑
+容量的水套),由 ２５０ 发织物弹带供弹。相比现代机枪,马克沁机枪笨重且不便
+操作,通常需要 ４ 至 ６ 人小组操作。然而,在当时,它是唯一能取代缓慢发射的
+栓动步枪的武器,其极端致命性对过时的冲锋战术具有毁灭性的打击效果。
+令人惊讶的是,马克沁机枪被英国拒之门外,但却受到世界各国的热情引进和仿制,
+无论大国还是小国。
 ^
-^{General Specifications:}
+{一般参数:}
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７mm
+^射速:每分钟 ４００ 发
+^初速:９００ 米／秒（２９５３ 英尺／秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
+
 
 
 
 ; ______________________________________ RUSSIAN MG UNITS ______________________________
 
 
-
 #PRTO_Maxim_Russian
-^The Maxim is Russia's first generation machine gun unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Sokolov PM1910 MG Btln=PRTO_Sokolov>.
+^马克沁机枪是俄国第一代机枪单位,可$LINK<升级=GCON_Upgrade>为 $LINK<索科洛夫Ｍ１９１０机枪营=PRTO_Sokolov>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>加成
 ^
-^Click $LINK<here=GCON_Ground_Russian> to learn more about machine gun units for Russia. 
+^点击$LINK<此处=GCON_Ground_Russian>了解俄国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Maxim_Russian
-^Invented by American-born Briton Sir Hiram Maxim in 1885, the Maxim gun was the first self-powered machine gun.
-Instead of using a crank handle like the Gatling and Gardner guns, the mechanism of the Maxim gun used the energy of
-each bullet's recoil force to eject the spent cartridge and insert the next one. Trials showed it could fire 500
-rounds per minute, equivalent to the firepower of about 100 contemporary bolt-action rifles. The Maxim Gun was
-water-cooled (via a jacket around the barrel which held approximately one gallon) and fed from 250 round fabric
-belts compared to many modern machine guns, the Maxim was bulky and awkward, typically requiring a four to six man team
-to operate it. However, at the time it was the only alternative to slow firing bolt action rifles, and its extreme
-lethality was employed to devastating effect against obsolete charging tactics. Surprisingly, the Maxim was rejected
-by the British but was eagerly adopted under license by the rest of the world, large countries and small.
+^马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一种自驱动机枪。
+与加特林机枪与加德纳机枪的手摇把式设计不同,马克沁机枪利用每发子弹的后坐力,
+将弹壳抛出并装入下一发子弹。试验显示其射速可达每分钟 ５００ 发,
+火力约相当于 １００ 支同时代的栓动步枪。该枪采用水冷方式,
+水冷套筒包裹枪管,可容纳约 １ 加仑水,以 ２５０ 发布质弹带供弹。
+与现代机枪相比,马克沁机枪显得笨重而难以操作,通常需要 ４ 至 ６ 人组成炮组方能使用。
+然而在当时,它是唯一可替代射速缓慢的栓动步枪的武器,
+其恐怖的杀伤力被用于对抗过时的冲锋战术,效果惊人。出乎意料的是,马克沁机枪被英国拒之门外,
+但世界其余各国--无论大国小国--皆争相通过授权引进生产。
 ^
-^{General Specifications:}
+{总体规格:}
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２x５７mm
+^射速:每分钟 ４００ 发
+^初速:９００ 米／秒（２９５３ 英尺／秒）
+^有效射程:２,２００ 码（２０１２ 米）
+^最大射程:４,０００ 码（３６５８ 米）
+^供弹方式:２５０ 发布质弹带
 
 
 
 #PRTO_Sokolov
-^The Sokolov Pulemyot Maxima is Russia's third generation machine gun, and it does not upgrade.
+^索科洛夫机枪（PM 马克沁机枪）是俄军第三代机枪单位,无法升级。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Ground_Russian> to learn more about machine gun units for Russia. 
+^点击 $LINK<此处=GCON_Ground_Russian> 了解俄军机枪单位详情。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Sokolov
-^The Sokolov Pulemyot Maxima (also known as the Pulemyot Maxima PM1910 "Maxim machine gun 1910") was a heavy machine gun used by the Russian Army during World War I and later. It was adopted in 1910 and was a variant of Hiram Maxim's Maxim gun, chambered for the standard Russian 7.62 x 54 mm R ammunition. The M1910 was mounted on a cumbersome wheeled mount with a gun shield.
+^索科洛夫摩普式马克沁机枪（又称 PM 马克沁机枪 １９１０ 型「Maxim machine gun １９１０」）是俄国陆军在一战及之后使用的一款重机枪。该枪于 １９１０ 年列装,是海勒姆·马克沁所设计的马克沁机枪的变型版本,使用俄制标准 ７.６２x５４mmR 弹药。M１９１０ 安装于一个笨重的带枪盾轮式枪架之上。
 ^
-^{General Characteristics}:
+{总体特性:}
 ^
-^Date of design: 1910
-^Caliber: 7.62 mm
-^Barrel length: 721 mm
-^Ammunition: 7.62 x 54 mm R
-^Feed System: 250 round belt
-^Action: recoil
-^Length: 1067 mm
-^Weight: 64,3 kg
-^Rate of fire: 600 round/min
-^Muzzle velocity: 740 m/s
+^设计年代:１９１０
+^口径:７.６２ 毫米
+^枪管长度:７２１ 毫米
+^弹药:７.６２x５４mmR
+^供弹方式:２５０ 发弹带
+^动作方式:后坐式
+^全长:１０６７ 毫米
+^重量:６４.３ 公斤
+^射速:每分钟 ６００ 发
+^初速:７４０ 米／秒
 
 
 
-; _____________________________________ SCANDAVANIAN MG UNITS _________________________________
+; _____________________________________ 斯堪的纳维亚机枪单位 _________________________________
 
 
 
 #PRTO_Maxim_Scand
-^The Maxim is the Scandinavia's first generation machine gun unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Hotchkiss M1914 Machine Gun Battalion=PRTO_Hotchkiss_M1914>.
+^马克沁机枪是斯堪的纳维亚的第一代机枪单位,可$LINK<升级=GCON_Upgrade>为 $LINK<哈奇开斯 M１９１４ 机枪营=PRTO_Hotchkiss_M１９１４>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Ground_Scandinavia> to learn more about machine gun units for Scandinavia. 
+^点击 $LINK<此处=GCON_Ground_Scandinavia> 了解斯堪的纳维亚机枪单位详情。 
 ^
-^{Total Hit Points @ Regular:} 4
+{常规总生命值:}４
 
 #DESC_PRTO_Maxim_Scand
-^Invented by American-born Briton Sir Hiram Maxim in 1885, the Maxim gun was the first self-powered machine gun.
-Instead of using a crank handle like the Gatling and Gardner guns, the mechanism of the Maxim gun used the energy of
-each bullet's recoil force to eject the spent cartridge and insert the next one. Trials showed it could fire 500
-rounds per minute, equivalent to the firepower of about 100 contemporary bolt-action rifles. The Maxim Gun was
-water-cooled (via a jacket around the barrel which held approximately one gallon) and fed from 250 round fabric
-belts compared to many modern machine guns, the Maxim was bulky and awkward, typically requiring a four to six man team
-to operate it. However, at the time it was the only alternative to slow firing bolt action rifles, and its extreme
-lethality was employed to devastating effect against obsolete charging tactics. Surprisingly, the Maxim was rejected
-by the British but was eagerly adopted under license by the rest of the world, large countries and small.
+^马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一种自驱动机枪。
+与加特林机枪与加德纳机枪的手摇把式设计不同,马克沁机枪利用每发子弹的后坐力,
+将弹壳抛出并装入下一发子弹。试验显示其射速可达每分钟 ５００ 发,
+火力约相当于 １００ 支同时代的栓动步枪。该枪采用水冷方式,
+水冷套筒包裹枪管,可容纳约 １ 加仑水,以 ２５０ 发布质弹带供弹。
+与现代机枪相比,马克沁机枪显得笨重而难以操作,通常需要 ４ 至 ６ 人组成炮组方能使用。
+然而在当时,它是唯一可替代射速缓慢的栓动步枪的武器,
+其恐怖的杀伤力被用于对抗过时的冲锋战术,效果惊人。出乎意料的是,马克沁机枪被英国拒之门外,
+但世界其余各国--无论大国小国--皆争相通过授权引进生产。
 ^
-^{General Specifications:}
+{总体规格:}
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２x５７mm
+^射速:每分钟 ４００ 发
+^初速:９００ 米／秒（２９５３ 英尺／秒）
+^有效射程:２,２００ 码（２０１２ 米）
+^最大射程:４,０００ 码（３６５８ 米）
+^供弹方式:２５０ 发布质弹带
 
 
 
 #PRTO_Madsen
-^The Madsen Light Machine Gun is a second generation MG unit developed in Denmark and used by $LINK<Scandinavia=GCON_Ground_Scandinavia> and $LINK<Russia=GCON_Ground_Russian>. This unit does not upgrade.
+^麦德森轻机枪是第二代机枪单位,由丹麦研制,装备于 $LINK<斯堪的纳维亚=GCON_Ground_Scandinavia> 与 $LINK<俄国=GCON_Ground_Russian>。该单位无法升级。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire> 加成 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Madsen
-^Developed in 1896 in Denmark by Captain W. O. Madsen of the Danish artillery, and adopted by Denmark in 1903, the
-Madsen was produced to an unusual design. Considered a reliable weapon, it was recoil operated and offered a theoretical cyclic rate of 450 rounds per minute, loaded via an overhead magazine. The weapon was extensively used by the Russian Army during the Russo-Japanese War of war. Produced to a number of varying calibres the Madsen, one of the first light machine guns, continued to be used by smaller nations in the post-war years, although it was considered expensive to produce.
+^麦德森机枪于 １８９６ 年由丹麦炮兵上尉 W. O. 麦德森研制,并于 １９０３ 年被丹麦军队采用。该枪采用一种与众不同的设计。
+作为一款可靠的武器,它采用后坐式动作,理论射速可达每分钟 ４５０ 发,通过顶部弹匣供弹。该枪在日俄战争期间被俄军大量使用。麦德森机枪生产有多种口径版本,作为最早的轻机枪之一,在战后岁月里仍被一些小国继续使用,尽管其生产成本较高。
 ^
-^{General Specifications:}
+{总体规格:}
 ^
-^Weight: 9.07 kg (20 lb)
-^Length: 1,143 mm (45 in)
-^Barrel length: 584 mm (23.0 in)
-^Cartridge: 7x57mm Mauser, 6.5x55mm, 7.92x57mm Mauser, 7.62x54mmR
-^Action: Long recoil-operated
-^Rate of fire: 450 rounds/min
-^Muzzle velocity: 870 m/s (2,854 ft/s) (6.5x55mm)
-^Feed system: 25, 30, 40-round detachable box magazine
-^Sights: Rear V-notch and front post
+^重量:９.０７ 公斤（２０ 磅）
+^全长:１１４３ 毫米（４５ 英寸）
+^枪管长度:５８４ 毫米（２３.０ 英寸）
+^弹药:７x５７mm 毛瑟、６.５x５５mm、７.９２x５７mm 毛瑟、７.６２x５４mmR
+^动作方式:长后坐式
+^射速:每分钟 ４５０ 发
+^初速:８７０ 米／秒（２８５４ 英尺／秒）（６.５x５５mm）
+^供弹方式:２５、３０、４０ 发可拆卸弹匣
+^瞄准具:V 型缺口照门与柱形准星
 
 
 
-; ____________________________________ SPAIN MG UNITS _______________________________________
+; ____________________________________ 西班牙机枪单位 _______________________________________
 
 
 
 #PRTO_Maxim_Spain
-^The Maxim is the Spain's first generation machine gun unit, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Hotchkiss M1914 Machine Gun Battalion=PRTO_Hotchkiss_M1914>.
+^马克沁机枪是西班牙的第一代机枪单位,可$LINK<升级=GCON_Upgrade>为 $LINK<哈奇开斯 M１９１４ 机枪营=PRTO_Hotchkiss_M１９１４>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Ground_Spain> to learn more about machine gun units for Spain. 
+^点击 $LINK<此处=GCON_Ground_Spain> 了解西班牙机枪单位详情。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Maxim_Spain
-^Invented by American-born Briton Sir Hiram Maxim in 1885, the Maxim gun was the first self-powered machine gun.
-Instead of using a crank handle like the Gatling and Gardner guns, the mechanism of the Maxim gun used the energy of
-each bullet's recoil force to eject the spent cartridge and insert the next one. Trials showed it could fire 500
-rounds per minute, equivalent to the firepower of about 100 contemporary bolt-action rifles. The Maxim Gun was
-water-cooled (via a jacket around the barrel which held approximately one gallon) and fed from 250 round fabric
-belts compared to many modern machine guns, the Maxim was bulky and awkward, typically requiring a four to six man team
-to operate it. However, at the time it was the only alternative to slow firing bolt action rifles, and its extreme
-lethality was employed to devastating effect against obsolete charging tactics. Surprisingly, the Maxim was rejected
-by the British but was eagerly adopted under license by the rest of the world, large countries and small.
+^马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一种自驱动机枪。
+与加特林机枪与加德纳机枪的手摇把式设计不同,马克沁机枪利用每发子弹的后坐力,
+将弹壳抛出并装入下一发子弹。试验显示其射速可达每分钟 ５００ 发,
+火力约相当于 １００ 支同时代的栓动步枪。该枪采用水冷方式,
+水冷套筒包裹枪管,可容纳约 １ 加仑水,以 ２５０ 发布质弹带供弹。
+与现代机枪相比,马克沁机枪显得笨重而难以操作,通常需要 ４ 至 ６ 人组成炮组方能使用。
+然而在当时,它是唯一可替代射速缓慢的栓动步枪的武器,
+其恐怖的杀伤力被用于对抗过时的冲锋战术,效果惊人。出乎意料的是,马克沁机枪被英国拒之门外,
+但世界其余各国--无论大国小国--皆争相通过授权引进生产。
 ^
-^{General Specifications:}
+{总体规格:}
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２x５７mm
+^射速:每分钟 ４００ 发
+^初速:９００ 米／秒（２９５３ 英尺／秒）
+^有效射程:２,２００ 码（２０１２ 米）
+^最大射程:４,０００ 码（３６５８ 米）
+^供弹方式:２５０ 发布质弹带
 
 
 
-; ____________________________________ USA MG UNITS _______________________________________
+; ____________________________________ 美国机枪单位 _______________________________________
 
 
 #PRTO_Gatling_Gun
-^The Gatling Gun is the first generation machine gun for the United States, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Colt M1985=PRTO_Colt_M1895>.
+^加特林机枪是美利坚合众国的第一代机枪单位,可$LINK<升级=GCON_Upgrade>为 $LINK<柯尔特 M１８９５=PRTO_Colt_M１８９５>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Ground_American> to learn more about machine gun units for the U.S. in AoI.
+^点击 $LINK<此处=GCON_Ground_American> 了解美国机枪单位详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Gatling_Gun
-^The Gatling gun was the first successful machine gun. Unlike previous devices it was the first to combine
-reliability, high firing rate and ease of loading into a single device. It was designed by the American inventor
-Richard J. Gatling in 1861 and patented in 1862. The design took advantage of the new brass bullet cartridge that had
-replaced the paper cartridge. The gun was a hand-driven rotary device, powered using a crank. A cylinder of ten
-barrels would be loaded and fired for each revolution. The loading was a simple gravity feed from a magazine mounted
-on top of the weapon. The maximum rate of fire was a possible 1,200 rounds per minute, although 400 was more
-reasonable. The gun was produced in calibres ranging from one inch down to 0.45 inch. It was operated by a crew of
-four.
+^加特林机枪是第一支成功的机枪。与此前的装置不同,它首次将可靠性、高射速与装填简便融为一体。
+该枪由美国发明家理查德·J·加特林于 １８６１ 年发明,并于 １８６２ 年获得专利。
+其设计得益于新式黄铜弹壳对纸质弹壳的取代。
+该枪为手摇式转轮装置,以曲柄提供动力,十管转轮在每次旋转中完成装填与击发。
+装填过程依靠重力供弹,弹匣置于武器顶部。
+理论最高射速可达每分钟 １,２００ 发,实际 ４００
+发已属较高水平。该枪生产的口径从 １ 英寸至 ０.４５ 英寸不等。操作人员需 ４ 人组成炮组
+炮组。
 ^
-^{General Specifications:}
+{总体规格:}
 ^
-^Caliber: 11x42R, 400-round drum magazine
-^Weight of barrel group and firing mechanism: 227kg
-^Weight of Gun carrier: 194kg
-^Barrel length: 837mm 4-rifled 
-^Muzzle velocity: approx 435 meter/sec
-^Theoretical firing rate: 400 rpm, actual 240-280
+^口径:１１x４２R,４００ 发弹鼓
+^枪管组件与击发机构重量:２２７ 公斤
+^枪架重量:１９４ 公斤
+^枪管长度:８３７ 毫米,４ 条膛线 
+^初速:约 ４３５ 米／秒
+^理论射速:每分钟 ４００ 发,实际 ２４０-２８０
 
 
 
-#PRTO_Colt_M1895
-^The Colt M1895 is the United States second generation machine gun. It does not upgrade, but it $LINK<disappears=GCON_Obsolete> from your build queue once you can produce the $LINK<Browning M1917 MG=PRTO_Browning_M1917>.
+#PRTO_Colt_M１８９５
+^柯尔特 M１８９５ 是美利坚合众国的第二代机枪。该枪无法升级,但当可生产 $LINK<勃朗宁 M１９１７ 机枪=PRTO_Browning_M１９１７> 时,该枪将从生产队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Ground_American> to learn more about machine gun units for the U.S. in AoI.
+^点击 $LINK<此处=GCON_Ground_American> 了解美国机枪单位详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
-#DESC_PRTO_Colt_M1895
-^The Colt M1895 was America's first effort to replace the venerable Gatling Gun. In the end the Army chose to continue with the Gatlings but the Navy and the Marine Corps picked up the M1895 for use both ashore and on ship. The "Colt" featured a unique action of operation that proved to be relatively robust and durable if not completely reliable. Gas that bled from near the end of the barrel would operate an exposed lever which moved in an 180 degree arc downward then upward to open the action, and then moving forward in the same arc by spring pressure to chamber a cartridge. This lever action gave the weapon a relatively slow rate of fire (less than 400 rounds a minute) as compared to its main design competitor, the Maxim gun. However, the Colt was simpler, lighter, and easier to handle, all important considerations for naval service that would require a varied and flexible use of the weapon. The action also gave the gun its later nickname, "Potato Digger", as the lever, when the weapon was emplaced, would often kick up lose dirt. Although there are numerous combat reports of action stoppages, most of these were easily cured by cycling the action, but they did tend to slow down the already slow effective rate of fire. The slower rate of fire decreased the problem of the weapon from becoming overheated, a common problem with non-water cooled guns. The Colt was fired in bursts rather than in continual and extended firing that would become a well known trait of water cooled machine guns.
+#DESC_PRTO_Colt_M１８９５
+^柯尔特 M１８９５ 是美国取代久负盛名的加特林机枪的首次尝试。最终,陆军选择继续使用加特林机枪,但海军与海军陆战队却选用了 M１８９５,供其岸上与舰上使用。「柯尔特」机枪采用一种独特的动作方式,虽不能完全保证可靠,但已被证明相当坚固耐用。从枪管末端附近泄漏的高压燃气可驱动一根外露的拉杆,该拉杆沿一个 １８０ 度的弧形先向下、后向上运动以打开枪机,然后再借助弹簧压力沿同一弧形向前运动以装填弹药。这一杠杆式动作使该枪射速较慢（每分钟不到 ４００ 发）,与其主要的设计对手--马克沁机枪相比处于下风。然而,柯尔特机枪更为简单、轻便且易于操作,对于需要多样化、灵活使用的海军服务而言,这些都是重要的考虑因素。该动作机制也为该枪赢得了「土豆挖掘机」（Potato Digger）的绰号,因为当武器架设完毕后,拉杆往往会扬起松散的泥土。尽管有大量关于枪机卡滞的战斗报告,但大多数问题只需通过空扳机循环即可解决,不过这确实降低了原本就不高的有效射速。较慢的射速缓解了武器过热的问题--这是非水冷机枪的通病。柯尔特机枪通常以短点射而非持续连射方式发射,这种持续连射后来成为水冷机枪的显著特征。
 ^
-^{General Characteristics}
-^Total Weight: 40 pounds (gun only)
-^Tripod: 28 pounds)
-^Mount: 28.5 pounds
-^Length: 40.75 inches
-^Range (based on sight): 3,000 yards
-^Feed Type: Canvas belt
-^Light Landing Carriage: 146 pounds
-^Light Landing Carriage w/ 1920 rounds of ammunition, boxed:  290 pounds
-^Light Landing Carriage with 1920 rounds of ammunition, gun and mount: 353 pounds
-^Calibers: 6mm Lee Navy and 7x57 Mauser
-
-
-
-#PRTO_Browning_M1917
-^The Browning Model M1917 Machine Gun is the United States third generation machine gun. It cannot be upgraded, but it $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Browning M1919 MG=PRTO_Browning_M1919>.
-^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
-^
-^Click $LINK<here=GCON_Ground_American> to learn more about machine gun units for the U.S. in AoI.
-^
-^{Total Hit Points @ Regular:} 4 (More...)
-
-#DESC_PRTO_Browning_M1917
-^The Browning Model 1917 Machine Gun is a heavy machine gun used by the United States armed forces in the latter days of World War I. It was a belt-fed water-cooled machine gun that served alongside the much lighter air-cooled Browning M1919. It was used at the battalion level, and often mounted on vehicles.Although the Model 1917 was intended to be the principle US Army heavy machine gun in the war, in fact the Army was forced to purchase many foreign weapons, and the French produced Hotchkiss 8 mm machine gun was actually the most numerous heavy machine gun used by the American Expeditionary Force. Because of production delays, only about 1,200 Model 1917s saw combat in the conflict, and then only in the last two and a half months of the war. Where the Model 1917 did see action, its rate of fire and reliability were highly effective.
-^
-^{General Characteristics}:
-^
-^Caliber: .300 (7.62 mm)
-^Barrel length: 24 in (609 mm)
-^Ammunition: .30-06
-^Feed System: 250 round fabric belt
-^Weight: 103 lb (47 kg) (gun, tripod, water, and ammunition)
-^Rate of fire: 450 round/min, 600 round/min for M1917A1
+{总体特性}
+^总重量:４０ 磅（仅枪身）
+^三脚架:２８ 磅
+^枪架:２８.５ 磅
+^全长:４０.７５ 英寸
+^射程（基于瞄准具）:３,０００ 码
+^供弹方式:帆布弹带
+^轻型着陆车:１４６ 磅
+^轻型着陆车（装载 １９２０ 发盒装弹药）:２９０ 磅
+^轻型着陆车（装载 １９２０ 发弹药、枪与枪架）:３５３ 磅
+^口径:６mm 李海军与 ７x５７ 毛瑟
 
 
 
-#PRTO_Browning_M1919
-^The Browning M1919 is a fourth generation U.S. heavy machine gun, and it cannot be upgraded.
+#PRTO_Browning_M１９１７
+^勃朗宁 M１９１７ 机枪是美利坚合众国的第三代机枪。该枪无法升级,但当可生产 $LINK<勃朗宁 M１９１９ 机枪=PRTO_Browning_M１９１９> 时,该枪将从生产队列中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Ground_American> to learn more about machine gun units for the U.S. in AoI.
+^点击 $LINK<此处=GCON_Ground_American> 了解美国机枪单位详情。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规总生命值:}４ (More...)
 
-#DESC_PRTO_Browning_M1919
-^The M1919 was an air-cooled development of the standard US machine gun of World War I, the Browning M1917, as designed by John M. Browning. The weapon originally fired the .30-06 M1, and later the M2 Ball cartridge contained in woven cloth or metallic link belts, feeding from left to right. As a company or battalion support weapon, the M1919 required at least a two-man machine gun team, but in practice, four men were normally involved; the gunner (who fired the gun), the assistant gunner (who helped feed the gun and carried either the gun or the tripod), and two ammunition carriers. The original idea was to allow the gun to be more easily packed for transport, and featured a light barrel and bipod when first introduced as the M1919A1. Unfortunately, it quickly became clear that the gun was too heavy to be easily moved, while at the same time too light for sustained fire. This led to the M1919A2, which included a heavier barrel and tripod, and could be continuously fired for longer durations. The M1919A4 weighed about 31 lb (14 kg), and was ordinarily mounted on a lightweight, low-slung tripod for infantry use. Fixed vehicle mounts were also employed. It saw wide use in World War II mounted on jeeps, armored personnel carriers, tanks, and amphibious vehicles. The M1919A4 played a key role in the firepower of the World War II US Army infantry company, which unlike other armies, normally had a weapons platoon in addition to its other organic units. The presence of M1919A4 weapons in the weapons platoon gave company commanders additional automatic fire support at the company level, whether in the assault or on defense.
+#DESC_PRTO_Browning_M１９１７
+^勃朗宁 M１９１７ 机枪是一款在一战后期由美军部队使用的重机枪。该枪采用水冷、弹带供弹,与更为轻便的气冷式勃朗宁 M１９１９ 机枪并肩服役。该枪在营一级使用,常被装在车辆上。尽管勃朗宁 M１９１７ 原本意图成为美军在一战中的主力重机枪,但事实上美军不得不采购大量外国武器,而法制的哈奇开斯 ８ 毫米机枪实际上是美军远征军中数量最多的重机枪。由于生产延误,仅有约 １,２００ 挺勃朗宁 M１９１７ 在战争中投入实战,且仅限于战争的最后两个半月。M１９１７ 在投入战斗之处,其射速与可靠性均表现得极为高效。
 ^
-^{General Characteristics}:
+{总体特性:}
 ^
-^Weight: 31 lb (14 kg) (M1919A4) 
-^Length: 37.94 in (964 mm) (M1919A4), 53 in (1346 mm) (M1919A6) 
-^Barrel: length 24 in (609 mm) 
-^Cartridge: .30-06 Springfield (U.S.), 7.62 x 51 mm NATO (U.S.), .303 British, 8 mm Mauser 
-^Action: Recoil-operated/short-recoil operation 
-^Rate of fire: 400-600 round/min 
-^Muzzle velocity: 2,800 ft/s (853.6 m/s) 
-^Effective range: 1,500 yd (1,370 m) (maximum) 
-^Feed system: 250-round belt
+^口径:.３００（７.６２ 毫米）
+^枪管长度:２４ 英寸（６０９ 毫米）
+^弹药:.３０-０６
+^供弹方式:２５０ 发布质弹带
+^重量:１０３ 磅（４７ 公斤）（枪身、三脚架、水与弹药）
+^射速:每分钟 ４５０ 发,M１９１７A１ 型每分钟 ６００ 发
+
+
+
+#PRTO_Browning_M１９１９
+^勃朗宁 M１９１９ 是第四代美制重机枪,该枪无法升级。
+^
+{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire> 加成 
+^
+^点击 $LINK<此处=GCON_Ground_American> 了解美国机枪单位详情。
+^
+{常规总生命值:}５ (More...)
+
+#DESC_PRTO_Browning_M１９１９
+^M１９１９ 是一战美军制式机枪--勃朗宁 M１９１７ 的气冷式改进型,由约翰·M·勃朗宁设计。该枪最初发射 .３０-０６ M１ 弹,后改发射 M２ 弹丸,弹链由布质或金属节组成,从左向右供弹。作为连或营级支援武器,M１９１９ 至少需要两人机枪组,但实际操作中通常涉及四人:射手（负责开火）,副射手（协助供弹并负责搬运枪身或三脚架）以及两名弹药手。最初的设计理念是让机机更易于搬运运输,初推出为 M１９１９A１ 时配有轻型枪管与两脚架。然而,事实证明该枪过重,不易搬运,同时又过轻,无法持续射击。这催生了 M１９１９A２,该型配有更重的枪管与三脚架,可实现更长时间的连续射击。M１９１９A４ 重约 ３１ 磅（１４ 公斤）,通常安装于一个轻型低位三脚架上,供步兵使用。固定式车载枪架亦有采用。该枪在二战中被广泛使用,装于吉普车、装甲运兵车、坦克与两栖车辆之上。M１９１９A４ 在二战美军步兵连的火力中扮演了关键角色--美军步兵连不同于其他国家的军队,通常在其建制内设有武器排。武器排中 M１９１９A４ 的存在,为连长在进攻与防御中提供了额外的连级自动火力支援。
+^
+{总体特性:}
+^
+^重量:３１ 磅（１４ 公斤）（M１９１９A４ ） 
+^全长:３７.９４ 英寸（９６４ 毫米）（M１９１９A４ ）,５３ 英寸（１３４６ 毫米）（M１９１９A６ ） 
+^枪管长度:２４ 英寸（６０９ 毫米） 
+^弹药:.３０-０６ 春田（美国）、７.６２x５１mm NATO（美国）、.３０３ 英制、８ 毫米毛瑟 
+^动作方式:后坐式／短后坐式 
+^射速:每分钟 ４００ 至 ６００ 发 
+^初速:２,８００ 英尺／秒（８５３.６ 米／秒） 
+^有效射程:１,５００ 码（１,３７０ 米）（最大） 
+^供弹方式:２５０ 发弹带
 
 
 
 #PRTO_US_Chauchat
-^The Chauchat is a French-designed machine gun available to the United States. It can't be built and cannot be upgraded. It's autoproduced by the $LINK<US LMG Mfg. Plant I=BLDG_US_LMG_I>; 
+^绍沙机枪是一款法制机枪,供美利坚合众国使用。该枪无法建造,也无法升级。它由 $LINK<美制轻机枪制造厂 I=BLDG_US_LMG_I> 自动生产; 
 ^
-^{Bonuses:} $LINK<attack multiple times during a turn=GCON_Blitz_Attack>; $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Infantry Support=GCON_Infantry_Support> bonus
+{加成:}$LINK<一回合内多次攻击=GCON_Blitz_Attack>;$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire> 加成;$LINK<步兵支援=GCON_Infantry_Support> 加成
 ^
-^Click $LINK<here=GCON_Ground_American> to learn more about machine gun units for the U.S. in AoI.
+^点击 $LINK<此处=GCON_Ground_American> 了解美国机枪单位详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 #DESC_PRTO_US_Chauchat
-^In 1917, after America had entered World War I, the American Expeditionary Force (AEF) was given Chauchat light machine guns bought from the French allies. They received a mix of ones chambered for 8 mm Lebel and ones designed for the US .30-06 caliber round. The idea was to simplify ammunition supply (they could share stocks of 8 mm), though it probably created more problems than it fixed since both types were still needed. The performance of the M1917 .30-06 Chauchat was even worse than the original Chauchat and not surprisingly it was soon unceremoniously dumped by the troops who used it.
+^１９１７ 年,美国加入一战之后,美国远征军（AEF）获得了从法国盟友那里购得的绍沙轻机枪。这些机枪中既有发射 ８ 毫米勒贝尔弹的版本,也有专为美制 .３０-０６ 口径弹药设计的版本。此举的初衷是为了简化弹药补给（它们可以共用 ８ 毫米弹药库存）,然而此举可能带来的问题比解决的问题更多--因为这两种弹药仍是必需的。M１９１７ 型 .３０-０６ 绍沙机枪的性能甚至比原版绍沙机枪还要糟糕,毫不奇怪,使用它的部队很快就将它毫不客气地抛弃了。
 ^
-^{General Characteristics}:
+{总体特性:}
 ^
-^Weight: 9.07 kilograms (20 lb)
-^Length: 1,143 millimeters (45 in)
-^Barrel length: 470 millimeters (18.5 in)
-^Cartridge: 8x50mmR Lebel, others
-^Action: Long recoil with gas assist
-^Rate of fire: 240 rounds/min
-^Muzzle velocity: 630 m/s
-^Effective range: 200 m
-^Maximum range: 2000 m
-^Feed system: 20-round magazine
+^重量:９.０７ 公斤（２０ 磅）
+^全长:１１４３ 毫米（４５ 英寸）
+^枪管长度:４７０ 毫米（１８.５ 英寸）
+^弹药:８x５０mmR 勒贝尔,以及其他
+^动作方式:长后坐式（带燃气辅助）
+^射速:每分钟 ２４０ 发
+^初速:６３０ 米／秒
+^有效射程:２００ 米
+^最大射程:２０００ 米
+^供弹方式:２０ 发弹匣
 
 
 #PRTO_BAR
-^The Browning Automatic Rifle LMG Btln (BAR) is an American-designed machine gun available to the United States. It can't be built and cannot be upgraded. It's autoproduced by the $LINK<US LMG Mfg. Plant II=BLDG_US_LMG_II>; 
+^勃朗宁自动步枪（BAR）轻机枪营是一款美制机枪,供美利坚合众国使用。该枪无法建造,也无法升级。它由 $LINK<美制轻机枪制造厂 II=BLDG_US_LMG_II> 自动生产; 
 ^
-^{Bonuses:} $LINK<attack multiple times during a turn=GCON_Blitz_Attack>; $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Infantry Support=GCON_Infantry_Support> bonus
+{加成:}$LINK<一回合内多次攻击=GCON_Blitz_Attack>;$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire> 加成;$LINK<步兵支援=GCON_Infantry_Support> 加成
 ^
-^Click $LINK<here=GCON_Ground_American> to learn more about machine gun units for the U.S. in AoI.
+^点击 $LINK<此处=GCON_Ground_American> 了解美国机枪单位详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{常规总生命值:}４ (More...)
 
 #DESC_PRTO_BAR
-^From its inception, the BAR was an automatic rifle in the tactical sense. First issued in September １９１８ to the AEF, it was based on the concept of "walking fire", a French practice in use since １９１６ for which the CSRG １９１５ (Chauchat) had been used accompanying advancing squads of riflemen toward the enemy trenches, since the machine guns were too heavy to follow the troops during an assault. In addition to shoulder-fired operation, BAR gunners were issued a belt with magazine pouches for the BAR and sidearm along with a "cup" to support the stock of the rifle when held at the hip. In theory, this allowed the soldier to lay suppressive fire while walking forward, keeping the enemy's head down, a practice known as "marching fire". The idea would resurface in the submachine gun and ultimately the assault rifle. It is not known if any of the belt-cup devices actually saw combat use. The BAR saw little action in World War I, in part due to the Armistice, and also because the U.S. Army was reluctant to have the BAR fall into enemy hands; the gun saw its first action in September １９１８. ８５,０００ BARs were built by the war's end. By July １９１８, the BAR began to arrive in France and the first unit to receive them was the U.S. Army鈥檚 ７９th Infantry Division, which took them into action for the first time on １３ September １９１８. The weapon was personally demonstrated against the enemy by ２nd Lieutenant Val Allen Browning, the inventor's son. Despite being introduced very late in the war, the BAR had made an impact disproportionate to its numbers; it was used extensively during the Meuse-Argonne Offensive and made a significant impression on the Allies.
+^从其诞生之初,BAR 在战术上就是一种自动步枪。１９１８ 年 ９ 月首批装备美国远征军,其概念源于「行进射击」----法军自 １９１６ 年起便采用的战术,当时使用 ＣＳＲＧ １９１５(绍沙)伴随步枪班组向敌方战壕推进,因为机枪太重无法随部队冲锋。除了肩射操作外,BAR 射手还配有装弹匣与手枪的腰带,以及一个「杯状托架」用于在腰际抵肩射击时支撑枪托。理论上,这允许士兵在向前推进的同时进行压制射击,使敌方无法抬头,这一做法被称为「行进射击」。这一理念后来在冲锋枪和最终的突击步枪中得以重现。尚不清楚这些腰带杯状装置是否真正在战斗中使用过。BAR 在一战中参战甚少,部分原因是停战协议,也是因为美军不愿让 BAR 落入敌手;该枪于 １９１８ 年 ９ 月首次参战。到战争结束时共生产了 ８５,０００ 挺 BAR。到 １９１８ 年 ７ 月,BAR 开始运抵法国,首批接收单位为美军第 ７９ 步兵師,该师于 １９１８ 年 ９ 月 １３ 日首次将其投入战斗。该武器由发明者的儿子瓦莱·艾伦·勃朗宁中尉亲自演示给敌方看。尽管投入战场很晚,但 BAR 的影响远超其数量;它在默兹-阿尔贡攻势中被广泛使用,给盟军留下了深刻印象。
 
 
-; _________________________________________________ ARTILLERY ___________________________________
+; _________________________________________________ 炮兵 ___________________________________
 
 
 
-; _________________________________________ GENERIC ARTILLERY UNITS ______________________________________
+; _________________________________________ 通用炮兵单位 ______________________________________
 
 
 
 #PRTO_AA_ARTILLERY
-^The 20mm Anti-Aircraft Artillery Battery is an early AAA weapon available to all civs. It does not upgrade.
+^２０ 毫米防空炮兵连是各文明可用的早期防空武器,无法升级。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<防空防御=GCON_AAA> 
 ^
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规总生命值:} ２ (More...)
 
 #DESC_PRTO_AA_ARTILLERY
-^Almost as soon as the airplane was adapted for a military role, the world's armies recognized the need for ground based forces to defend aerial targets by being able to shoot down the attacking aircraft. Adaptations of standard artillery systems were commonly used for most long-range anti-aircraft artillery, starting with standard pieces on new mountings, and evolving to custom guns with much higher performance prior to World War II. Their shells are usually fitted with different types of fuzes (barometric, time-delay, or proximity) to send exploding metal fragments into the area of the target. Nicknames for anti-aircraft guns include AAA or triple-A, an abbreviation for anti-aircraft artillery, ack-ack (from the World War I phonetic alphabet for AA). or archie (a WWI British term believed to derive via the Royal Flying Corps from the music-hall comedian George Robey's line "Archibald, certainly not!"), and flak (from the German Flugabwehrkanone, aircraft defense cannon). It was only in Germany that development of anti-aircraft guns was given serious consideration prior to the war's start. In 1909 a number of Krupp's designs were shown, including adaptations of their 65 mm 9-pounder, a 75 mm 12-pounder, and even a 105 mm gun. By the start of World War I the 75 mm had become the standard German weapon, and came mounted on a large traverse that could be easily picked up on a wagon for movement. Other countries seem to have largely ignored the possibility of aircraft being an important part of hostilities, but this soon changed when German spotter aircraft started calling down increasingly accurate artillery fire. All armies soon deployed a number of guns based on their smaller field pieces, notably the French 75 mm (0,295in) and Russian 76.2mm (0,3in), typically simply propped up on some sort of embankment to get the muzzle pointed skyward. The British Army decided on an entirely new weapon, and deployed a 3 inch (76 mm) gun that was perhaps the best of the bunch. In general these ad-hoc solutions proved largely useless. With little experience in the role, and no ability to spot the "fall" of their rounds with accuracy, gunners proved unable to get the altitude correct and most rounds fell well below their targets. The exception to this rule were the guns protecting spotting balloons, in which case the altitude could be accurately measured from the length of the cable holding the balloon. The Krupp guns were later supplied with an optical sighting system and soon improved their capabilities, but these sorts of systems were not deployed by other forces.
+^几乎在飞机被用于军事用途的同时,世界各国军队就认识到需要建立能够击落敌方来袭飞机的地面部队。在大多数远程防空炮兵中,通常使用标准火炮系统的改装型号,从新炮架上的标准火炮开始,到二战前发展为性能更高的定制火炮。其炮弹通常配装不同类型的引信(气压引信、延时引信或近炸引信),将爆炸的金属碎片抛向目标区域。防空炮的别称包括 AAA 或 triple-A,即防空炮兵的缩写,ack-ack(来自一战语音字母表中的 AA),archie(一战时英国的称呼,据信源自皇家飞行队转述综艺喜剧演员乔治·罗比的话「阿奇博尔德,当然不行!」),以及 flak(来自德语 Flugabwehrkanone,飞机防御炮)。只有德国在战争开始前认真考虑了防空炮的发展。１９０９ 年,克虏伯展示了多款设计,包括其 ６５ 毫米 ９ 磅炮、７５ 毫米 １２ 磅炮,甚至 １０５ 毫米炮的改装型号。到一战开始时,７５ 毫米炮已成为德军标准武器,安装在大型回转架上,可方便地用马车运输。其他国家似乎大多忽视了飞机成为战争重要部分的可能性,但当德军侦察机开始召唤越来越精确的炮火时,这种情况很快发生了变化。所有军队很快部署了基于其小型野战炮的多门火炮,尤其是法国 ７５ 毫米（０.２９５ 英寸）与俄国 ７６.２ 毫米（０.３ 英寸)炮,通常只是简单地架在某种土堤上以使炮口指天。英国陆军决定采用一种全新的武器,部署了 １ 门 ３ 英寸(７６ 毫米)炮,这可能是其中最好的炮。总的来说,这些临时方案被证明基本上是无用的。由于缺乏相关经验,也无法准确观察炮弹的「落点」,炮手们无法准确测得高度,大多数炮弹都落在目标下方很远。例外的是保护观测气球的高炮,这时可以通过气球缆绳的长度准确测得高度。克虏伯炮后来配备了光学瞄准系统,性能很快得到改善,但这类系统并未在其他部队中部署。
 
 
 #PRTO_Vickers_AA
-^This unit is an advanced and more effective form of the AA Artillery unit, and it does not upgrade.
+^该单位是防空炮兵单位的高阶且更有效形态,无法升级。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Anti-Aircraft Defense=GCON_AAA> 
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<防空防御=GCON_AAA> 
 ^
-^{Total Hit Points @ Regular:} 2
+^{常规总生命值:} ２
 
 
 #PRTO_Mt_Gun
-^The Mountain Gun is a light artillery unit available to the $LINK<non-colonial=GCON_Neutral_Powers> Civs (as well as a few others). It cannot be upgraded.
+^山地炮是$LINK<非殖民国=GCON_Neutral_Powers>可用的轻型炮兵单位(以及其他少数国家)。该单位无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Pack Gun=GCON_Pack_Gun> bonus
+^{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<驮载火炮=GCON_Pack_Gun>加成
 ^
-^Mountain guns are artillery pieces designed for use during mountain combat. They are similar to infantry support
-guns, and are generally capable of being broken down into smaller loads (for transport by horse, human, mule, tractor,
-and/or truck). Due to their ability to be broken down into smaller "packages", they are sometimes referred to as pack
-guns.
+^山地炮是为山地作战设计的火炮。它们与步兵支援炮类似,
+通常可分解为更小的载重(以便由马、人、骡子、拖拉机或
+卡车运输)。由于能分解为更小的「包裹」,它们有时也
+被称为驮载火炮。
 
 
 #PRTO_Field_Cannon
-^The Field Cannon is the first generation artillery unit for the $LINK<non-colonial=GCON_Neutral_Powers> civs (and a few others as well). The Field Cannon $LINK<upgrades=GCON_Upgrade> to the $LINK<Field Gun Battery=PRTO_Artillery>.
+^野战炮是$LINK<非殖民国=GCON_Neutral_Powers>(以及其他少数国家)的第一代炮兵单位。野战炮$LINK<升级=GCON_Upgrade>为$LINK<野战炮兵连=PRTO_Artillery>。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus (More...)
+^{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成 (More...)
 
 #DESC_PRTO_Field_Cannon
-^During the nineteenth century, artillery technology advanced at a very rapid rate, ensuring that by the beginning of
-the twentieth century, modern armies in Europe, America, and Japan were equipped with lethally accurate cannon.
-Artillery came to dominate the First World War, with approximately 7 million of the estimated 10 million worldwide
-casualties being caused by artillery shells. Artillery forced armies to construct elaborate trench systems, which
-became the enduring image of the war. A cannon is any large tubular firearm designed to fire a heavy projectile over a
-considerable distance. The term can apply to a modern day rifled machine gun with a calibre of 20 mm or more.
+^在十九世纪,火炮技术发展极为迅速,到二十世纪初,欧洲、美洲和日本的
+现代化军队已装备了致命精确的加农炮。在第一次世界大战中,炮兵占据主导地位,
+约 ７００ 万伤亡来自炮弹,占全球总伤亡约 １０００ 万的多数。炮兵迫使各军队构筑
+复杂的堑壕体系,这成为这场战争持久的象征。炮是指任何大型管状火器,设计
+用于将重型弹丸发射到相当距离以外。该术语也适用于口径在 ２０ 毫米或以上的
+现代线膛机枪。
 ^
-^Cannon also refers to a large, smooth-bored, muzzle-loading gun used before the advent of breech-loading, rifled guns
- firing explosive shells.
+^炮还指在出现后装线膛炮之前使用的大型滑膛前装炮,用于发射爆炸
+弹丸。
 
 
 #PRTO_Artillery
-The Field Gun Battery is the second generation artillery unit for the $LINK<non-colonial=GCON_Neutral_Powers> (and a few others) civs. It cannot be upgraded.
+^野战炮兵连是$LINK<非殖民国=GCON_Neutral_Powers>(以及其他少数国家)的第二代炮兵单位,无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus (More...)
+^{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成 (More...)
 
 #DESC_PRTO_Artillery
-^A field gun is an artillery piece. Originally the term referred to smaller cannons that could be carried into combat
-by a moving field army, and moved about the field of battle. This was as opposed to siege cannon or mortars which were
-too large to be moved quickly, and would be used only in a prolonged siege. Perhaps the most famous use of the field
-gun in terms of advanced tactics was Napoleon's use of very large wheels on the guns that allowed them to be moved
-quickly even during a battle. By moving the guns from point to point during the battle, enemy formations could be
-broken up to be handled by the infantry wherever they were massing, dramatically increasing the overall effectiveness
-of the infantry.
+^野战炮是火炮的一种。原本该术语指能够被野战部队携带并移动的小型火炮,在战场上移动。
+这与攻城炮或臼炮相反,后者过大不便快速移动,只能在长期围攻中使用。野战炮最著名的
+先进战术应用也许是拿破仑使用装有极大车轮的火炮,使它们即便在战斗中也能快速移动。
+通过在战斗中在不同地点移动火炮,可以打散敌方阵形,无论步兵在哪里集结都可以应对,
+显著提高了步兵的整体作战效能。
+
+
 ^
-^As the evolution of artillery continued, almost all guns of any size became capable of being moved at some speed.
-With few exceptions, even the largest siege weapons had become mobile by road or rail by the start of World War I, and
-evolution after that point tended to be towards smaller weapons with increased mobility.
+^随着火炮的发展,几乎所有尺寸的火炮都具备了某种机动能力。除了少数例外,即使最大的
+攻城武器到一战开始时也具备了公路或铁路运输能力,而此后火炮的演变趋势是更小、更具
+机动性的武器。
 
 
 #PRTO_Horse_Artillery
-^(Note: this entry covers multiple countries.) The Horse-drawn artillery battery is a light-weight first generation medium artillery unit.
+^(注:本条目涵盖多个国家)马拉炮兵连是轻型第一代中型炮兵单位。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成
 ^
-^ The upgrade paths are as follows:
-^- The $LINK<non-colonial civs=GCON_Neutral_Powers> (and others): This unit $LINK<upgrades=GCON_Upgrade> to the $LINK<Field Gun Battery=PRTO_Artillery>.
-^- British Empire: This unit $LINK<upgrades=GCON_Upgrade> to the $LINK<QF-13 battery=PRTO_13_Pounder>.
-^- France: This unit $LINK<upgrades=GCON_Upgrade> to the $LINK<75mm Mle 1897 Field Gun Battery=PRTO_75mm>. 
-^- Germany: This unit $LINK<upgrades=GCON_Upgrade> to the $LINK<C96 Field Gun Battery=PRTO_C96>.
-^- United States: This unit $LINK<upgrades=GCON_Upgrade> to the $LINK<SimsDudley Dynamite Gun Battery=PRTO_Dynamite_Gun>. (More...)
+^ 升级路径如下:
+^- $LINK<非殖民国=GCON_Neutral_Powers>(以及其他):该单位$LINK<升级=GCON_Upgrade>为$LINK<野战炮兵连=PRTO_Artillery>。
+^- 大英帝国:该单位$LINK<升级=GCON_Upgrade>为$LINK<QF-１３ 磅炮连=PRTO_１３_Pounder>。
+^- 法国:该单位$LINK<升级=GCON_Upgrade>为$LINK<７５mm Mle １８９７ 野战炮兵连=PRTO_７５mm>。
+^- 德国:该单位$LINK<升级=GCON_Upgrade>为$LINK<C９６ 野战炮兵连=PRTO_C９６>。
+^- 美国:该单位$LINK<升级=GCON_Upgrade>为$LINK<SimsDudley 炸药炮兵连=PRTO_Dynamite_Gun>。(More...)
 
 #DESC_PRTO_Horse_Artillery
-^Horse Artillery were light, fast moving and fast firing artillery units which provided fire support to the cavalry
-elements  of armies in the 18th and 19th centuries. The precursors of modern mobile or Self-propelled artillery, they
-consisted of light  cannons or howitzers, pulled by light but sturdy carriages, with their crews either riding on the
-horses or on the carriages  into battle. Once in position they were trained to quickly dismount, unlimber (deploy) and
-sight their guns, then fire rapid  barrages at the enemy. They could then quickly limber (undeploy) the guns, remount,
-and move on to a new position just behind  the cavalry (much like the modern "Shoot and Skoot" tactics of mobile
-artillery). Horse artillery were not only faster than the  more conventional Foot artillery, but their crews were
-better armed and trained for close quarters combat. This enabled them to  operate much closer to the front lines, where
-foot artillery would be in danger of being overrun or captured.
+^马拉炮兵是轻型、快速移动与快速射击的炮兵单位,为 １８ 与 １９ 世纪军队
+中的骑兵部队提供火力支援。它们是现代机动炮兵或自行火炮的前身,由轻型但坚
+固的炮架牵引轻型加农炮或榴弹炮,炮组要么骑马,要么坐在炮架上进入战斗。
+一旦就位,它们经过训练能够迅速卸马、解开挽具(部署)并瞄准火炮,然后
+向敌人发射快速弹幕。然后它们能够迅速装挽具(撤销部署),重新装填弹药,
+然后转移到骑兵后方的另一个位置(很像现代机动炮兵的「打打跑跑」战术)。
+马拉炮兵不仅比传统步炮更快,而且其炮组装备更好,受过更近距离作战的训练。
+这使它们能够更靠近前线作战,因为前线的步炮会有被包围或俘获
+的危险。
 
 
 #PRTO_Siege_Mortar
-^The Siege Mortar is a powerful generic artillery unit. It cannot be upgraded.
+^攻城白炮是威力强大的通用炮兵单位,无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus
+^{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成
 ^
-^A mortar is a smoothbore, muzzle-loading artillery piece that fires indirect shells (bombs in the UK) at low
-velocities, short ranges, and high-arcing ballistic trajectories. These attributes contrast with the mortar's larger
-siblings, rifled howitzers and field guns, which fire at higher velocities, longer ranges, and flatter arcs. Typically
-a modern mortar consists of a tube into which is dropped a mortar shell (bomb) onto a firing pin resulting in the
-detonation of the propellant and the firing of the shell. In the 19th and early 20th centuries very heavy immobile
-siege mortars were used, of up to one metre calibre.
+^白炮是一种滑膛、前装的火炮,以低初速、短射程与高弧弹道发射间接射击弹丸
+(英国称为炸弹)。这些特性与白炮更大型的同类--线膛榴弹炮和野战炮--形成
+对比,后者以更高的初速、更远的射程与更平的弹道发射。现代白炮通常由一根
+管子组成,弹丸(炸弹)从管口落入,撞到击针上,触发发射药起爆并发射
+弹丸。在 １９ 世纪与 ２０ 世纪初,使用过口径达 １ 米的极重型固定式
+攻城白炮。
 
 
 #PRTO_Howitzer
-^This is the generic howitzer artillery piece. It cannot be upgraded.
+^这是通用榴弹炮。无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成
 
 
 
-; ______________________________AUSTRO-HUNGARY ARTILLERY_____________________________
+; ______________________________奥匈帝国炮兵──────────────────────────────
 
 
-#PRTO_305mm
-^The Skoda 305mm model 1911 Heavy Mortar is a heavy siege weapon available to Austria-Hungary. It cannot be upgraded.
+#PRTO_３０５mm
+^斯柯达 ３０５ 毫米 １９１１ 型重型臼炮是奥匈帝国可用的重型攻城武器,无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Siege=GCON_Siege_Weapon> bonus
+^{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<攻城=GCON_Siege_Weapon>加成
 ^
-^Click $LINK<here=GCON_Arty_Austrian> to learn more about artillery units for Austria-Hungary.
+^点击$LINK<此处=GCON_Arty_Austrian>了解奥匈帝国炮兵单位的更多信息。
 ^
-^The Germans used Skoda 305's to reduce the Belgian forts in the opening days of World War I. (More...)
+^德国人在一战初期使用斯柯达 ３０５ 毫米臼炮攻克比利时要塞。(More...)
 
-#DESC_PRTO_305mm
-^{General Characteristics}:
+#DESC_PRTO_３０５mm
+^{总体特性}:
 ^
-^Manufacturer: Skoda
-^Range: 12.3 km
-^Shell weight: 380 kg
-^Weight: 23000 kg
+^制造商:斯柯达
+^射程:１２.３ 公里
+^弹重:３８０ 公斤
+^重量:２３０００ 公斤
 
 
 
-;   ____________________________________________ BRITISH ARTY UNITS _____________________________________________
+;   ____________________________________________ 英军炮兵单位 _____________________________________________
 
 
 
 #PRTO_Hotchkiss_Mtn_Gun
-^The 1.65 inch Hotchkiss Mountain Gun is a light artillery unit available to the British Empire, France, and the
-United States.
+^１.６５ 英寸哈奇开斯山地炮是大英帝国、法国和美国可用的轻型炮兵单位。
+
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Pack Gun=GCON_Pack_Gun> bonus
+^{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<驮载火炮=GCON_Pack_Gun>加成
 ^
-^Click $LINK<here=GCON_Arty_British> to learn more about artillery units for the British Empire. 
+^点击$LINK<此处=GCON_Arty_British>了解大英帝国炮兵单位的更多信息。 
 ^
-^Upgrade paths are as follows:
+^升级路径如下:
 ^
-^British Empire: $LINK<3.7" Mountain Howitzer Battery=PRTO_3.7>
-^France: $LINK<65mm Mle 1906 Mtn Gun Battery=PRTO_65mm>
-^USA: $LINK<3" Hotchkiss Mtn Gun Battery=PRTO_3_Inch>
+^大英帝国:$LINK<３.７" 山地榴弹炮连=PRTO_３.７>
+^法国:$LINK<６５mm Mle １９０６ 山地炮连=PRTO_６５mm>
+^美国:$LINK<３" 哈奇开斯山地炮连=PRTO_３_Inch>
 ^(More...)
 
 #DESC_PRTO_Hotchkiss_Mtn_Gun
-^Mountain guns are artillery pieces designed for use during mountain combat. They are similar to infantry support
-guns, and are generally capable of being broken down into smaller loads (for transport by horse, human, mule, tractor,
-and/or truck). Due to their ability to be broken down into smaller "packages", they are sometimes referred to as pack
-guns.
-^ The 1.65 Inch Hotchkiss Mountain Gun, developed in the 1870's was well liked by the troops who used it. Their light
-weight made them extremely portable. The gun was well built and simple to operate. It was also a very accurate gun.
+^山地炮是为山地作战设计的火炮。它们与步兵支援炮类似,通常可
+分解为更小的载重(以便由马、人、骡子、拖拉机或卡车运输)。由于
+能分解为更小的「包裹」,它们有时也被称为驮载火炮。
+^ １.６５ 英寸哈奇开斯山地炮于 １８７０ 年代研制,使用部队对其喜爱
+有加。其重量轻使其极为便携。该炮制造精良,操作简便。同时也是一款精度极高
+的火炮。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Total length of tube:  3.83 feet
-^Length of bore:  3.43 feet
-^Travel of projectile:  3.10 feet
-^Calibre:  1.65 inches
-^Weight:  121 pounds
-^Muzzle velocity:  1298 feet per second
-^Total Weight:  362 pounds
-^Range:  3500 yards (2miles)
+^炮管全长: ３.８３ 英尺
+^膛线长度: ３.４３ 英尺
+^弹丸行程: ３.１０ 英尺
+^口径: １.６５ 英寸
+^重量: １２１ 磅
+^初速: 每秒 １２９８ 英尺
+^总重: ３６２ 磅
+^射程: ３５００ 码（２ 英里）
 
 
 
-#PRTO_3.7
-^The 3.7 Inch Mountain Howitzer is the second generation mountain gun available to Great Britain, and it does not upgrade.
+#PRTO_３.７
+^３.７ 英寸山地榴弹炮是大不列颠可用的第二代山地炮,无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Pack Gun=GCON_Pack_Gun> bonus
+^{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<驮载火炮=GCON_Pack_Gun>加成
 ^
-^Click $LINK<here=GCON_Arty_British> to learn more about artillery units for the British Empire. 
+^点击$LINK<此处=GCON_Arty_British>了解大英帝国炮兵单位的更多信息。 
 ^
-^The Indian Army first requested a modern mountain gun in 1906, but financial constraints delayed production until
-1915. It was first introduced in 1917, and used in action in that year in Mesopotamia and East Africa. (More...)
+^印度陆军于 １９０６ 年首次提出需求一款现代山地炮,但财政困难导致生产推迟到 １９１５ 年。
+该炮于 １９１７ 年首次装备,并于同年在美索不达米亚和东非投入战斗。(More...)
 
-#DESC_PRTO_3.7
-^It was used by Mountain Artillery Regiments of the Royal Artillery and the (British) Indian Army, and saw much
-service on the North West Frontier of India between the wars. It was the first British gun to use a split trail, which
-allowed for the high elevation needed for fighting in mountainous terrain. It also used separate ammunition with
-different charge options  which gave further possibilities to adjusting the trajectory of the shot. All this gave the
-gun a well-deserved reputation for high accuracy. The gun could shoot a 9.08kg heavy projectile some 5.4km's. The 3.7
-inch mountain howitzer also had a very smart suspension system, which let the four points of the gun (two wheels and
-two trail ends) to rest at different terrain levels and still stand solid. It also had a hydropneumatic,
-variable-recoil recuperator plus a large shield - but it was often removed. The gun could be elevated between -5° and
-+40° and had a traverse of 40°.
+#DESC_PRTO_３.７
+^该炮装备于皇家炮兵与(英国)印度陆军的山地炮兵团,在战间期于印度西北边境执行了大量
+任务。它是首款采用分叉式炮架的英制火炮,可实现山地作战所需的高仰角。它还使用
+可分装的不同装药的弹药,从而进一步提供了调整弹道轨迹的可能性。所有这些为该炮赢
+得了高精度这一当之无愧的声誉。该炮可将一枚 ９.０８ 公斤的重弹丸发射至 ５.４ 公
+里外。
+该炮还配备了非常巧妙的悬挂系统,使火炮的四个支撑点(两个轮
+子和两个架尾)能够在不同地形高度上保持平衡稳固。它还配备了液压气动可变后坐复
+进机与一个大护盾--但后者经常被卸下。该炮仰角可在 －５° 至＋４０° 之间调整,
+方向射界 ４０°。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Weight in action: 1,856 lb (842 kg)
-^Length in action: 46.8 in (1.19 m)
-^Shell weight :20 lb (9 kg)
-^Ammunition: HE, Shrapnel, Smoke, Starshell, HEAT
-^Muzzle velocity:973 ft/s (297 m/s) shrapnel, 798 ft/s (243 m/s) HE
-^Max range: 6000 yd (5500 m) shrapnel, 4500 yd (4100 m) HE
+^战斗重量: １,８５６ 磅（８４２ 公斤）
+^战斗长度: ４６.８ 英寸（１.１９ 米）
+^弹重: ２０ 磅（９ 公斤）
+^弹药: 榴弹、榴霰弹、烟幕弹、照明弹、破甲弹
+^初速: 榴霰弹每秒 ９７３ 英尺（２９７ 米／秒）,榴弹每秒 ７９８ 英尺（２４３ 米／秒）
+^最大射程: 榴霰弹 ６０００ 码（５５００ 米）,榴弹 ４５００ 码（４１００ 米）
 
 
 #PRTO_Horse_Arty_GB
-^The Horse-drawn artillery battery is a light-weight first generation medium artillery unit available to the British Empire. It $LINK<upgrades=GCON_Upgrade> to the $LINK<QF 13 Pounder=PRTO_13_Pounder>.
+^马拉炮兵连是大英帝国可用的轻型第一代中型炮兵单位。$LINK<升级=GCON_Upgrade>为$LINK<QF １３ 磅炮=PRTO_１３_Pounder>。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成
 ^
-^Click $LINK<here=GCON_Arty_British> to learn more about artillery units for the British Empire. 
+^点击$LINK<此处=GCON_Arty_British>了解大英帝国炮兵单位的更多信息。 
 
 
-#PRTO_13_Pounder
-^The QF 13 Pounder is the second generation medium artillery unit available to Great Britain, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<QF 18 Pounder=PRTO_18_Pounder>.
+
+#PRTO_１３_Pounder
+^$LINK<QF １３磅炮=PRTO_１３_Pounder>是大英帝国的第二代中型炮兵单位,可$LINK<升级=GCON_Upgrade>为$LINK<QF １８磅炮=PRTO_１８_Pounder>。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成
 ^
-^Click $LINK<here=GCON_Arty_British> to learn more about artillery units for the British Empire. 
+^点击$LINK<此处=GCON_Arty_British>了解大英帝国炮兵单位的更多信息。
 ^
-^The QF 13 Pounder is very similar in design to the $LINK<QF 18 Pounder=PRTO_18_Pounder>.
+^$LINK<QF １３磅炮=PRTO_１３_Pounder>在设计上与$LINK<QF １８磅炮=PRTO_１８_Pounder>非常相似。
 
 #DESC_PRTO_１３_Pounder
-^{General Characteristics}:
+{通用规格:}
 ^
-^Weight Barrel & breech: ６８５ pounds (３１１ kg); Total ２,２３６ pounds (１,０１４ kg)
-^Barrel length Bore: ６８.９２ inches (１.７５１ m); Total ７３.２６ inches (１.８６１ m) 
-^Crew: ９
-^Shell: QF fixed round １２.５ pounds (５.６７ kg) Shrapnel, later HE 
-^Calibre: ３-inch (７６.２ mm) Recoil Hydro-spring, constant, ４１ inches (１,０４０ mm) 
-^Carriage: wheeled, pole trail 
-^Elevation: -５掳 - １６掳 
-^Traverse: ４掳 L & R 
-^Muzzle velocity: １,６７５ feet per second (５１１ m/s) 
-^Maximum range: ５,９００ yards (５,３９０ m)
+^重量（炮管与炮尾）:６８５ 磅（３１１ 公斤）;合计 ２,２３６ 磅（１,０１４ 公斤）
+^炮管长度 膛径:６８.９２ 英寸（１.７５１ 米）;合计 ７３.２６ 英寸（１.８６１ 米）
+^乘员:９
+^炮弹:QF 定装弹 １２.５ 磅（５.６７ 公斤）榴霰弹,后改为 HE
+^口径:３ 英寸（７６.２ 毫米）后坐 液压弹簧式,恒定后坐,４１ 英寸（１,０４０ 毫米）
+^炮架:轮式,单脚架式大架
+^射角:-５° - １６°
+^方向射界:４° 左右
+^初速:１,６７５ 英尺/秒（５１１ 米/秒）
+^最大射程:５,９００ 码（５,３９０ 米）
 
 
-#PRTO_18_Pounder
-^The QF 18 Pounder is the third generation medium artillery unit available to Great Britain and it $LINK<upgrades=GCON_Upgrade> to the $LINK<BL 60 Pounder=PRTO_60_Pounder>.
+#PRTO_１８_Pounder
+^$LINK<QF １８磅炮=PRTO_１８_Pounder>是大英帝国的第三代中型炮兵单位,可$LINK<升级=GCON_Upgrade>为$LINK<BL ６０磅炮=PRTO_６０_Pounder>。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成
 ^
-^Click $LINK<here=GCON_Arty_British> to learn more about artillery units for the British Empire. (More...)
+^点击$LINK<此处=GCON_Arty_British>了解大英帝国炮兵单位的更多信息。（更多...）
 
-#DESC_PRTO_18_Pounder
-^The Boer War showed that the Boers could outrange and outshoot anything the British Artillery could put into the field. Thus the British Army began to look for a replacement for their medium artillery pieces. The result was the 18 pounder QF (for "quick firing") gun which was accepted for service in 1904. As early as 1906 the barrel design was changed to the more modern convention of inserting the inner tube liner into the gun sleeve - this enabled worn barrels to be relatively easily re-lined, a fact that was to be of great advantage between 1914 and 1918. The gun used a hydro-spring recoil mechanism and a single-action interrupted-screw breech. The carriage used a single pole trail which, on the move, was hitched to a limber carrying 24 rounds of ammunition. The gun and limber were towed by six or eight horses. The 18pdr proved to be a sturdy and reliable workhorse and by the end of 1918, 8,393 had been produced.
+#DESC_PRTO_１８_Pounder
+^布尔战争表明,布尔人在射程与火力上均超过英军投入战场的任何火炮。因此英军开始寻求其中型火炮的替代品。其成果即为 １８ 磅 QF（即“速射”）炮,于 １９０４ 年正式列装。早在 １９０６ 年,炮管设计便改为将内管衬套嵌入炮身外套这一更现代的做法——这使磨损炮管能够较容易地重新衬套,这一优势在 １９１４ 至 １９１８ 年间发挥了重大作用。该炮采用液压弹簧式后坐机构和单动式断隔螺纹炮闩。炮架采用单脚架式大架,行进时挂载在前车上,前车装载 ２４ 发弹药。该炮与前车由 ６ 匹或 ８ 匹马拉曳。１８ 磅炮证明是坚固可靠的主力炮,截至 １９１８ 年底,共生产了 ８,３９３ 门。
 ^
-^{General Characteristics}:
+{通用规格:}
 ^
-^Range: 5,966 meters
-^Weight of gun: 1.282 tons (1279 kg)
-^Carriage: wheeled, fixed trail
-^Calibre: 3.3 inch, 84 mm
-^Ammunition: HE, Gas,
-^Shrapnel  Shell weight: 18 lb.
-^Range: 9,300 yards, 8.5 km  Rate of fire: 30 rpm (max)
-
-
-
-
-#PRTO_60_Pounder
-^The BL 60 Pounder is the third generation medium artillery unit available to the British Empire, and it cannot be upgraded.
-^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
-^
-^Click $LINK<here=GCON_Arty_British> to learn more about artillery units for the British Empire. (More...)
-
-#DESC_PRTO_60_Pounder
-^The British 60-pounder was a medium 5 inch (127 mm) artillery gun designed in 1904, after bitter experience during the Boer War had showed the British the need for a heavy, long-range support weapon. The design was fairly standard, except that the gun and cradle could be pulled back onto the box trail, to distribute the weight more evenly during transport. The 127mm gun could shoot a 27.3kg shell (shrapnel or HE) some 9.4km. The Divisional Heavy Batteries were armed with the 60-pounder. The performance of the 60-pounder was also improved over the years. This was done mainly by using better munitions, e.g. more aerodynamically shaped shell. This improved the range up to 11.2km. (In 1916 a new barrel was designed, that was both longer and could be elevated more. This was the Mk II. The alterations made the gun heavier, but increased the range even more, now up till 14.1km. This model did however not see service in World War One.) Also both the carriage and especially the wheels were altered during the war, improving the maneuverability of a pretty heavy gun (it's weight was 4.47 tons).
-^
-^{General Characteristics}:
-^
-^Carriage: Wheeled, fixed trail
-^Gun weight: 4 tons (4,470kg)
-^Calibre: 127 mm
-^Barrel length: 37 calibres
-^Weight: 5,400 kg
-^Ammunition: HE
-^Shell weight: 60 lb (27.3 kg)
-^Muzzle velocity: 648
-^Range: 15 km
+^射程:５,９６６ 米
+^火炮重量:１.２８２ 吨（１２７９ 公斤）
+^炮架:轮式,固定大架
+^口径:３.３ 英寸,８４ 毫米
+^弹药:HE,毒气弹,
+^榴霰弹 弹重:１８ 磅
+^射程:９,３００ 码，８.５ 公里 射速:３０ 发/分（最大）
 
 
 
-#PRTO_9.45
-^The 9.45-inch Heavy Siege Mortar is a heavy artillery unit available to the British Empire, and it does not upgrade.
+
+#PRTO_６０_Pounder
+^$LINK<BL ６０磅炮=PRTO_６０_Pounder>是大英帝国的第三代中型炮兵单位,无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Siege=GCON_Siege_Weapon> bonus 
+{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成
 ^
-^Click $LINK<here=GCON_Arty_British> to learn more about artillery units for the British Empire. (More...)
+^点击$LINK<此处=GCON_Arty_British>了解大英帝国炮兵单位的更多信息。（更多...）
+
+#DESC_PRTO_６０_Pounder
+^英制 ６０ 磅炮是一种中型 ５ 英寸（１２７ 毫米）火炮,于 １９０４ 年设计;布尔战争中的惨痛经历使英军意识到其对重型远程支援武器的需求。其设计相当常规,只是火炮与炮架可被拉回至箱形大架上,以便在运输过程中更均匀地分配重量。该 １２７ 毫米火炮可将一发 ２７.３ 公斤的炮弹（榴霰弹或 HE）发射至约 ９.４ 公里。师的远程炮兵连装备的便是 ６０ 磅炮。多年来,６０ 磅炮的性能也得到了改进,主要通过使用更佳的弹药,例如更具空气动力学形状的炮弹,使射程提高到 １１.２ 公里。（１９１６ 年设计了更长的炮管,可提供更高仰角,即 Mk II 型。改动使火炮更重,但射程进一步提升至 １４.１ 公里。然而该型号未在一战中使用。）炮架尤其是车轮也在战争中经过改进,提升了这门甚重火炮（其全重为 ４.４７ 吨）的机动性。
+^
+{通用规格:}
+^
+^炮架:轮式,固定大架
+^火炮重量:４ 吨（４,４７０ 公斤）
+^口径:１２７ 毫米
+^炮管长度:３７ 倍径
+^重量:５,４００ 公斤
+^弹药:HE
+^弹重:６０ 磅（２７.３ 公斤）
+^初速:６４８
+^射程:１５ 公里
+
+
+
+#PRTO_９.４５
+^$LINK<９.４５英寸重型攻城臼炮=PRTO_９.４５>是大英帝国的重型炮兵单位,无法升级。
+^
+{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<攻城=GCON_Siege_Weapon>加成
+^
+^点击$LINK<此处=GCON_Arty_British>了解大英帝国炮兵单位的更多信息。（更多...）
 
 #DESC_PRTO_９.４５
-^The first version of the ９.４５-Inch Mortar to reach the battlefields of France, was known as the Mark I. A formidable
-weapon, the Mark I bomb with No. ３１ time fuse fired from the ９.４５ Inch Heavy Mortar would demolish １０ yards of trench
-section and would produce a crater ten feet deep by thirty feet in diameter in fairly compacted earth. The bomb became
-affectionately known as the "The Flying Pig" in reference to its size, shape and flight visual. Heavy Trench Mortar
-Battery were organized at the Division or Corps Level.
+^首批抵达法国战场的 ９.４５ 英寸臼炮,称为 Mark I。作为一种威力巨大的武器,
+从 ９.４５ 英寸重型臼炮发射、配用 ３１ 号时间引信的 Mark I 炸弹可摧毁 １０ 码长的堑壕,
+并在中等密实度的土壤中炸出深 １０ 英尺、直径 ３０ 英尺的弹坑。这种炸弹因其体形、形状
+和飞行弹道特征而被昵称为「飞猪」。重型堑壕臼炮营在师或军一级组建。
 ^
-^{General Characteristics}:
+{通用规格:}
 ^
-^Caliber: ９.４５ Inch (２４０mm).
-^Ammunition Type(s): High Explosive, Chemical Filled (not fielded).
-^Bursting Charge: Amotol or Ammoal ８０/２０.
-^Bomb Weight: １７９ lbs.
-^Maximum Range: ２,２６５ yds.
-^Elevation: ８０掳 (?) Maximum, ４５掳 Minimum.
-^Traverse: +/-? mils from center.
-^Length of assembled steel barrel: ７９.３ in.
-^Weight with elevating gear (minus platform): ６４４ lbs.
-^Production Figures: ７０９
+^口径:９.４５ 英寸（２４０ 毫米）
+^弹药类型:高爆弹、化学弹（未列装）
+^装药:８０/２０ 阿莫托或阿莫纳尔
+^炸弹重量:１７９ 磅
+^最大射程:２,２６５ 码
+^射角:８０°（?）最大,４５° 最小
+^方向射界:中央 ±? 密位
+^组装钢制炮管长度:７９.３ 英寸
+^含升降机构重量（不含平台）:６４４ 磅
+^生产数量:７０９
 
 
 
-#PRTO_13.5
-^The 13.5 inch Railway Gun is a superheavy siege gun available to the British Empire, and it cannot be upgraded.
+
+#PRTO_１３.５
+^$LINK<１３.５英寸铁道炮=PRTO_１３.５>是大英帝国的超重型攻城炮,无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成
 ^
-^Click $LINK<here=GCON_Arty_British> to learn more about artillery units for the British Empire. 
+^点击$LINK<此处=GCON_Arty_British>了解大英帝国炮兵单位的更多信息。
 ^
-^{Negatives}: restricted to road and rail tiles (More...)
+{负面:}:仅可在道路与铁路地块上行动（更多...）
 
 #DESC_PRTO_１３.５
-^{General Characteristics}:
+{通用规格:}
 ^
-^Barrel length Bore: ６０７.５ inches (１５.４３０ m) (４５ cal) 
-^Shell: AP, HE １,４００ pounds (６３５.０３ kg) (H); １,２５０ pounds (５６６.９９ kg) (L) 
-^Calibre: １３.５-inch (３４２.９ mm) 
-^Elevation: ０ - ４０掳  
-^Muzzle velocity: ２,５８２ feet per second (７８７ m/s) (L); ２,４９１ feet per second (７５９ m/s) (H) 
-^Maximum range: ２３,８２０ yards (２１,７８０ m) at ２０掳 (L); ２３,７４０ yards (２１,７１０ m) at ２０掳 (H); ４０,６００ yards (３７,１２０ m) at ４０掳
+^炮管长度 膛径:６０７.５ 英寸（１５.４３０ 米）（４５ 倍径）
+^炮弹:穿甲弹,HE １,４００ 磅（６３５.０３ 公斤）（重）;１,２５０ 磅（５６６.９９ 公斤）（轻）
+^口径:１３.５ 英寸（３４２.９ 毫米）
+^射角:０ - ４０°
+^初速:２,５８２ 英尺/秒（７８７ 米/秒）（轻）;２,４９１ 英尺/秒（７５９ 米/秒）（重）
+^最大射程:２３,８２０ 码（２１,７８０ 米）于 ２０°（轻）;２３,７４０ 码（２１,７１０ 米）于 ２０°（重）;４０,６００ 码（３７,１２０ 米）于 ４０°
 
 
-#PRTO_5
-^The QF 4.5 inch Howitzer is an artillery unit available to the British Empire. This unit $LINK<upgrades=GCON_Upgrade> to the $LINK<QF 4.5 inch Howitzer=PRTO_4.5>.
+#PRTO_５
+^$LINK<QF ４.５英寸榴弹炮=PRTO_４.５>是大英帝国的炮兵单位。该单位可$LINK<升级=GCON_Upgrade>为$LINK<QF ４.５英寸榴弹炮=PRTO_４.５>。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成
 ^
-^Click $LINK<here=GCON_Arty_British> to learn more about artillery units for the British Empire. 
+^点击$LINK<此处=GCON_Arty_British>了解大英帝国炮兵单位的更多信息。
 ^
-^The Ordnance BL 5 inch Howitzer was initially introduced to provide the Royal Field Artillery with continuing explosive shell capability following the decision to concentrate on shrapnel for field guns in the 1890s. (More...)
+^军械 BL ５ 英寸榴弹炮最初是为皇家野战炮兵提供持续爆炸弹能力而引入的,缘起于 １８９０ 年代决定集中使用榴霰弹作为野战炮弹。（更多...）
 
 #DESC_PRTO_５
-^The weapon was used by the Royal Field Artillery and served successfully at the Battle of Omdurman in １８９８. During that campaign they gained the distinction of being the first British guns to fire the new lyddite shells in action. Major D Hall states that in the Second Boer War the Lyddite shells often failed to detonate; the gun was too heavy to be used as a field howitzer, and for siege use its range was too short and shell too light. However it achieved some success in Natal when able to get close enough to bombard Boers in trenches. By １９０８ it was obsolete and replaced in British Regular Army brigades by the modern QF ４.５ inch Howitzer. Territorial Force brigades however continued to use the howitzer in World War I into １９１６, including notably in the East African campaign. A lighter ４０ pound (１８.１４ kg) shell with Amatol filling replaced the original ５０ pound (２２.６８ kg) Lyddite shell early in World War I Together with an increase in cordite propellant from １１oz ７drams to １４oz ５ drams, this increased the maximum range from ４,８００ to ６,５００ yards (５,９００ m). Administrative error led to the new ４０ pound shells being sent to Gallipoli without range tables or fuze keys for the new pattern fuzes, rendering them useless.
+^该武器被皇家野战炮兵使用,并于 １８９８ 年在恩图曼之战中成功服役。在该战役中,它们获得了作为英军首批在实战中发射新式立德炸药炮弹的殊荣。哈勒少校指出,在第二次布尔战争中,立德炸药炮弹常无法起爆;该炮过重无法用作野战榴弹炮,而用于攻城其射程又过短、炮弹也过轻。但当其能够足够贴近堑壕中的布尔人时,在纳塔尔也曾取得一些战果。１９０８ 年该炮被淘汰,由英军正规旅装备的现代 QF ４.５ 英寸榴弹炮取代。然而本土防卫旅在一战期间一直使用该榴弹炮至 １９１６ 年,在东非战役中尤为显著。期间一战初期,使用阿马托装药的 ４０ 磅（１８.１４ 公斤）较轻弹取代了原本 ５０ 磅（２２.６８ 公斤）立德弹。无烟火药发射药由 １１ 盎司 ７ 打兰增加至 １４ 盎司 ５ 打兰,使最大射程由 ４,８００ 码增至 ６,５００ 码（５,９００ 米）。行政失误导致 ４０ 磅新弹被送往加里波利时未附带射程表或新式引信的引信键,致使其无法使用。
 ^
-^{Specifications:}
+{规格:}
 ^
-^Barrel length ４２ inches (１.０７ m) bore (８.４ calibres)
-^Shell ５０ pounds (２２.７ kg) Common shell; ５０ pounds (２２.７ kg) Lyddite shell; later ４０ pounds (１８.１ kg) Amatol shell 
-^Calibre ５-inch (１２７.０ mm) 
-^Breech ３-motion, interrupted screw 
-^Recoil ５.５ inches (１４０ mm), hydro-spring constant 
-^Carriage wheeled, box trail 
-^Elevation -５掳 - ４５掳 
-^Muzzle velocity ７８８ feet per second (２４０ m/s)
-^Effective range ４,８００ yards (４,４００ m) (５０ lb shell); ６,５００ yards (５,９００ m) (４０ lb shell) 
-^Filling weight ９ pounds １５ ounces (４.５１ kg) (Lyddite) ５ pounds (２.２７ kg) (Amatol)
+^炮管长度 ４２ 英寸（１.０７ 米）膛（８.４ 倍径）
+^炮弹 ５０ 磅（２２.７ 公斤）普通弹;５０ 磅（２２.７ 公斤）立德弹;后 ４０ 磅（１８.１ 公斤）阿马托弹
+^口径 ５ 英寸（１２７.０ 毫米）
+^炮闩 三动式,断隔螺纹
+^后坐 ５.５ 英寸（１４０ 毫米）,液压弹簧恒定
+^炮架 轮式,箱形大架
+^射角 -５° - ４５°
+^初速 ７８８ 英尺/秒（２４０ 米/秒）
+^有效射程 ４,８００ 码（４,４００ 米）（５０ 磅弹）;６,５００ 码（５,９００ 米）（４０ 磅弹）
+^装药重量 ９ 磅 １５ 盎司（４.５１ 公斤）（立德）５ 磅（２.２７ 公斤）（阿马托）
 
 
 
-#PRTO_4.5
-^The QF 4.5 inch Howitzer is an artillery unit available to the British Empire. This unit $LINK<upgrades=GCON_Upgrade> to the $LINK<6" Howitzer 30CTW Battery=PRTO_6>.
+#PRTO_４.５
+^$LINK<QF ４.５英寸榴弹炮=PRTO_４.５>是大英帝国的炮兵单位。该单位可$LINK<升级=GCON_Upgrade>为$LINK<６英寸 ３０英担榴弹炮连=PRTO_６>。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成
 ^
-^Click $LINK<here=GCON_Arty_British> to learn more about artillery units for the British Empire. 
+^点击$LINK<此处=GCON_Arty_British>了解大英帝国炮兵单位的更多信息。
 ^
-^The Ordnance QF 4.5 inch Howitzer was the standard British Empire field (or 'light') howitzer of the First World War era. It replaced the BL 5 inch Howitzer and equipped some 25% of the field artillery. It entered service in 1910 and remained in service through the interwar period and was last used in the field by British forces in early 1942. (More...)
+^军械 QF ４.５ 英寸榴弹炮是一战时期大英帝国的标准野战（或「轻型」）榴弹炮。它取代了 BL ５ 英寸榴弹炮,装备了约 ２５% 的野战炮兵。它于 １９１０ 年列装,服役至战间期,１９４２ 年初是英军最后一次在野外使用。（更多...）
 
 #DESC_PRTO_４.５
-^４.５-inch (４.５") howitzer Introduced into service in １９０９, the shell fired by this howitzer was ４.５-inch caliber (１１４mm); the shell weighed ３５-lb (１５.９ kg). It had a maximum range of ７,３００ yards (６.６７km), with this distance being covered in a little under ２２ seconds. The gun could elevate to ４５ degrees above horizontal, which meant that its shell plunged onto target - an ideal way of delivering high explosive onto a trench or fortification. Design Mark II came into service in １９１７, with a modification that improved wear against the actions of the sliding block breech. (This design stayed in service until withdrawn in １９４４). The howitzer weighed ３,０１０ pounds (１.３６２ tonnes). 
+^４.５ 英寸（４.５英寸）榴弹炮于 １９０９ 年列装,该榴弹炮发射的弹体为 ４.５ 英寸口径（１１４ 毫米）;弹重 ３５ 磅（１５.９ 公斤）。其最大射程为 ７,３００ 码（６.６７ 公里）,该距离在不到 ２２ 秒内完成。该炮可将射角提升至水平线以上 ４５ 度,即弹体可俯冲至目标——这是将高爆弹送入堑壕或工事的理想方式。Mark II 型于 １９１７ 年投入使用,改进了滑块式炮闩的耐磨损性。（此设计一直服役至 １９４４ 年退役。）该榴弹炮重 ３,０１０ 磅（１.３６２ 吨）。
 ^
-^{Specifications:}
+{规格:}
 ^
-^Weight Barrel & breech: ９７２ pounds (４４１ kg); Total ３,０１０ pounds (１,３６５ kg) 
-^Length: ９.１ ft Barrel length 
-^Bore: ６０.１１ inches (１.５２７ m); Total ７０ inches (１,７７８ mm) 
-^Width: ６.７ feet 
-^Crew: ６ 
-^Shell: separate QF. HE shell ３５ pounds (１５.８８ kg) 
-^Calibre: ４.５-inch (１１４.３ mm) 
-^Breech: Horizontal sliding block 
-^Recoil: hydro-spring 
-^Carriage: wheeled, box trail 
-^Elevation: -５掳 - ４５掳 
-^Traverse: ３掳 right and left 
-^Rate of fire: ４ round/min 
-^Muzzle velocity: １,０１０ feet per second (３０８ m/s) with maximum charge 
-^Maximum range: ７,３００ yards (６,６８０ m) 
+^重量（炮管与炮尾）:９７２ 磅（４４１ 公斤）;合计 ３,０１０ 磅（１,３６５ 公斤）
+^长度:９.１ 英尺 炮管长度
+^膛径:６０.１１ 英寸（１.５２７ 米）;合计 ７０ 英寸（１,７７８ 毫米）
+^宽度:６.７ 英尺
+^乘员:６
+^炮弹:分装 QF.HE 弹 ３５ 磅（１５.８８ 公斤）
+^口径:４.５ 英寸（１１４.３ 毫米）
+^炮闩:水平滑块式
+^后坐:液压弹簧式
+^炮架:轮式,箱形大架
+^射角:-５° - ４５°
+^方向射界:３° 左右
+^射速:４ 发/分
+^初速:１,０１０ 英尺/秒（３０８ 米/秒）使用最大装药
+^最大射程:７,３００ 码（６,６８０ 米）
 
 
 
-#PRTO_6
-^The Ordnance BL 6 Inch 26cwt Howitzer is an artillery unit available to the British Empire. It does not upgrade.
+#PRTO_６
+^军械 BL ６ 英寸 ２６英担榴弹炮是大英帝国的炮兵单位。无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成
 ^
-^Click $LINK<here=GCON_Arty_British> to learn more about artillery units for the British Empire. 
+^点击$LINK<此处=GCON_Arty_British>了解大英帝国炮兵单位的更多信息。
 ^
-^The qualifier "26cwt" refers to the weight of the barrel and breach together which weighed 26 hundredweight (cwt),
-approximately 1.3 tonnes. (More...)
+^２６英担是指炮管与炮闩合计的重量,即 ２６ 英担（cwt）,
+^约为 １.３ 吨。（更多...）
 
 #DESC_PRTO_６
-^The ６inch (１５２mm) ２６ cwt (１３２０kg) Howitzer was developed in １９１５, in order to replace two earlier British models of
-the same calibre, and soon it became the standard British medium howitzer: It had a simple and sturdy hydro-pneumatic
-recoil system, that varied the stroke according to the elevation. The traverse possible was ４掳 to the right and left,
-and the elevation was from ０掳 to +４５掳. The standard grenade used was first a ４５kg shrapnel shell, but this allowed
-only for a range of some ８.７km, but when a lighter shell was put into use (only ３９kg) the range was increased to
-１０.４km. A pure HE shell was also introduced.
+^６ 英寸（１５２ 毫米）２６ 英担（１,３２０ 公斤）榴弹炮于 １９１５ 年研制,旨在取代两种较早期的英制
+^同口径火炮,不久即成为英军制式中型榴弹炮:其采用简单而坚固的液压气压后坐系统,
+^后坐行程随仰角变化而变化。可方向射界为左右各 ４°,射角由 ０° 到 +４５°。所用标准榴弹
+^最初为 ４５ 公斤榴霰弹,但其射程仅约
+^８.７ 公里;改用较轻弹（仅 ３９ 公斤）后,射程提高至
+^１０.４ 公里。后又引入纯 HE 弹。
 ^
-^{General Characteristics}:
+{通用规格:}
 ^
-^Number built: ４,０００
-^Introduced: １９１５
-^Calibre: ６ in ( １５２ mm)
-^Barrel length: １３.３ calibres
-^Weight: ４.２ tons
-^Ammunition: HE, smoke, star
-^Shell weight: ３９.０１ kg
-^Muzzle velocity: ４２９ ft/s
-^Range: (８,７８４ m)
-^Crew: １０
+^建造数量:４,０００
+^列装年份:１９１５
+^口径:６ 英寸（ １５２ 毫米）
+^炮管长度:１３.３ 倍径
+^重量:４.２ 吨
+^弹药:HE、烟幕弹、照明弹
+^弹重:３９.０１ 公斤
+^初速:４２９ 英尺/秒
+^射程:（８,７８４ 米）
+^乘员:１０
 
 
 
-;   ____________________________________________ FRENCH ARTY UNITS _____________________________________________
+;   ____________________________________________ 法国炮兵单位 _____________________________________________
 
 
 
-#PRTO_65mm
-^65mm Mle 1906 Mtn Gun is France's second generation mountain gun. This unit $LINK<upgrades=GCON_Upgrade> to the $LINK<105mm Mle 1909 Mtn Gun Battery=PRTO_105mm>.
+#PRTO_６５mm
+^$LINK<６５毫米 Mle １９０６ 山地炮=PRTO_６５mm>是法国的第二代山地炮。该单位可$LINK<升级=GCON_Upgrade>为$LINK<１０５毫米 Mle １９０９ 山地炮连=PRTO_１０５mm>。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Pack Gun=GCON_Pack_Gun> bonus
+{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<驮载火炮=GCON_Pack_Gun>加成
 ^
-^Click $LINK<here=GCON_Arty_French> to learn more about artillery units for France. (More...) 
+^点击$LINK<此处=GCON_Arty_French>了解法国炮兵单位的更多信息。（更多...）
 
 #DESC_PRTO_６５mm
-^The Canon de ６５ M(montagne) modele １９０６ (６５mm mle.１９０６) was a mountain gun which entered the regiments d'artillerie de montagne in １９０６. By １９３９, the weapon was generally used as an infantry support gun. This was one of the first soft-recoil guns. After １９４０, the Germans would use these as ６.５cm GebK ２２１(f). The gun was also used by Albania, Greece, and Poland.
+^Canon de ６５ M（montagne）modèle １９０６（６５毫米 mle.１９０６）是一种山地炮,于 １９０６ 年 装备山地炮兵团（régiments d'artillerie de montagne）。至 １９３９ 年,该武器通常作为步兵支援炮使用。这是首批软后坐炮之一。１９４０ 年 后,德军将这些火炮编为 ６.５ 厘米 GebK ２２１(f)。该炮也被阿尔巴尼亚、希腊和波兰使用。
 ^
-^{General Characteristics}:
+{通用规格:}
 ^
-^Calibre: ６５ mm (２.５ in)
-^Elevation: ?９掳３０? to +３５掳 
-^Muzzle velocity: ３３０ m/s (１,０８２ ft/s) 
-^Range: ６.５ km (４ mi) 
-^Weight: ４００ kg (８８２ lbs) 
-^Shell weight: ４.４ kg (１０ lbs) 
+^口径:６５ 毫米（２.５ 英寸）
+^射角:?９°３０? 至 +３５°
+^初速:３３０ 米/秒（１,０８２ 英尺/秒）
+^射程:６.５ 公里（４ 英里）
+^重量:４００ 公斤（８８２ 磅）
+^弹重:４.４ 公斤（１０ 磅）
 
 
-#PRTO_105mm
-^The 105mm Mle 1909 Mtn Gun is the 3rd gen generation mountain gun available to France, and it does not upgrade.
+#PRTO_１０５mm
+^$LINK<１０５毫米 Mle １９０９ 山地炮=PRTO_１０５mm>是法国的第三代山地炮,无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Pack Gun=GCON_Pack_Gun> bonus
+{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<驮载火炮=GCON_Pack_Gun>加成
 ^
-^Click $LINK<here=GCON_Arty_French> to learn more about artillery units for France. 
+^点击$LINK<此处=GCON_Arty_French>了解法国炮兵单位的更多信息。
 ^
-^The Canon Court de 105 M(montagne) modele 1909 Schneider (105mm mle.1909) was a French mountain gun, manufactured by
-Schneider. The gun could be towed by a horse or mule. (More...)
+^Canon Court de １０５ M（montagne）modèle １９０９ Schneider（１０５毫米 mle.１９０９）是一款由施耐德制造的法式山地炮。
+^该炮可由马或骡子拖曳。（更多...）
 
 #DESC_PRTO_１０５mm
-^{General Characteristics}:
+{通用规格:}
 ^
-^Calibre: １０５mm
-^Elevation: ０掳 to ６０掳
-^Muzzle Velocity: ３００m/s
-^Range: ６０００m
-^Traverse: ５掳
-^Weight during Combat: ７３０kg
-^Weight during Transport: ７５０kg
-^Weight of Shell: １２kg
-
+^口径:１０５ 毫米
+^射角:０° 至 ６０°
+^初速:３００ 米/秒
+^射程:６０００ 米
+^方向射界:５°
+^战斗重量:７３０ 公斤
+^运输重量:７５０ 公斤
+^弹重:１２ 公斤
 
 #PRTO_Horse_Arty_France
 ^The Horse-drawn artillery battery is a light-weight first generation medium artillery unit available to France. It $LINK<upgrades=GCON_Upgrade> to the $LINK<75mm Mle 1897 Field Gun=PRTO_75mm>.
