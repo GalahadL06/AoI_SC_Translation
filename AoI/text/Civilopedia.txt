@@ -23869,6 +23869,7 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 ^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
 ^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^使本城市$LINK<奢侈品=GCON_Happy_Faces>产出提高 ５０％。(More...)
+
 #DESC_BLDG_Diamond_Mine
 ^钻石的生产与销售集中于少数主要参与者之手,并集中于传统钻石交易中心(其中最重要的是安特卫普)。
 戴比尔斯公司自 １８８８ 年成立后不久便在该行业中占据明显主导地位,并保持至今。
@@ -23879,6 +23880,9 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 但目前这一比例估计已降至 ５０％ 以下。
 戴比尔斯利用其垄断地位建立严格的价格管控。
 并通过其分销渠道在世界市场上直接向消费者销售钻石。
+
+
+
 #BLDG_Secret_Police_HQ
 ^{类型}:雅加达预置奇观
 ^
@@ -23886,10 +23890,14 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 ^每回合额外提供 １ 点$LINK<工业=GCON_Shields>与$LINK<文化=GCON_Culture>。
 ^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^降低附近城市的$LINK<腐败=GCON_Corruption>。(More...)
+
 #DESC_BLDG_Secret_Police_HQ
 ^荷属东印度群岛(荷兰语:Nederlands-Indie;印度尼西亚语:Hindia Belanda)是荷兰殖民地的名号,
 由荷兰东印度公司设立的殖民地。
 在 １９ 世纪,这些殖民地改由荷兰政府管辖。
+
+
+
 #BLDG_Egyptian_Exp_Force
 ^{类型}:奇观
 ^
@@ -23905,8 +23913,12 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 ^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^
 ^{自动生产:}:每 ６ 回合自动生产 １ 名$LINK<EEF 一战步兵=PRTO_EEF_Infantry>。(More...)
+
 #DESC_BLDG_Egyptian_Exp_Force
 ^埃及远征军于 １９１６ 年 ３ 月组建,旨在统一指挥一战期间在埃及日益壮大的英国及英联邦武装力量。其首任司令为阿奇博尔德·默里爵士,后由埃德蒙·艾伦比接任。该部队起初主要由英国与埃及军队组成,但其中大部于 １９１８ 年初被调往西线,以协助抵御德国的春季攻势。其间,由印度、澳大利亚与新西兰调来的新部队陆续抵达,澳新军团(Anzac)在该军中尤为庞大。尽管战前曾有人担心以穆斯林为主体的印度部队可能叛逃并加入土耳其(土耳其在战争初期曾对协约国发动圣战),事实证明这种担忧毫无根据——印度部队在大多数重大战役的前线都表现得极为英勇。该部队的角色由起初保卫埃及逐步演变为入侵巴勒斯坦,其作战包括:１９１７ 年 １０—１１ 月攻占贝尔谢巴与加沙、１９１７ 年 １２ 月 １１ 日进入耶路撒冷,以及 １９１８ 年艾伦比的胜利战役——大败土耳其于美吉多,并夺取大马士革、贝鲁特与阿勒颇,最终迫使土耳其退出战争。
+
+
+
 #BLDG_Prison
 ^{类型}:改良设施
 ^
@@ -23917,8 +23929,12 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 ^
 ^{效果:}
 ^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。(More...)
+
 #DESC_BLDG_Prison
 ^在历史的大部分时间里,监禁本身并非刑罚,而是在罪犯被执行体罚或死刑前用于关押的手段。在耶路撒冷的旧约时代便已有用于拘留的监牢。地牢用于关押囚犯;未被处死或任其自生自灭者往往成为划桨奴隶或被流放服苦役。此外,债务人常被投入债务监狱,直到向狱卒支付足够的赎金以换取一定程度的自由。
+
+
+
 #BLDG_Flamenwerfer_Akademie
 ^{类型}:奇观
 ^
@@ -23933,6 +23949,7 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 ^
 ^{自动生产:}:
 ^每 ７ 回合自动生产 １ 名$LINK<德国火焰喷射器兵=PRTO_Flammenwerfer>。(More...)
+
 #DESC_BLDG_Flamenwerfer_Akademie
 ^德军于 １９００ 年首次试验火焰喷射器,十一年后正式装备给特种营。
 火焰喷射器通过压缩空气、二氧化碳或氮气将燃油经喷嘴射出,由小型点火装置引燃,使油料化作烈焰。
@@ -23942,6 +23959,9 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 另一项难题是火焰喷射器难以移动,初期的油料也只够持续燃烧 ４０ 秒。
 操作火焰喷射器的士兵寿命通常极短,因为一旦使用,
 便立即成为步枪与机枪火力集火的目标。
+
+
+
 #BLDG_Ford_Factory
 ^{类型}:奇观
 ^
@@ -23954,8 +23974,12 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 ^每回合额外提供 ２ 点$LINK<工业=GCON_Shields>与$LINK<文化=GCON_Culture>。
 ^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^$LINK<伟大发明=GCON_Invention> 加成(More...)
+
 #DESC_BLDG_Ford_Factory
 ^装配线是一种制造工艺,通过预先优化的物流顺序将零部件(通常为可互换零件)依次添加到产品上,从而以远快于手工制造的速度完成成品。福特汽车公司于 １９０８ 至 １９１５ 年间发展出的装配线,在随后十年里因大规模生产带来的深远社会影响而闻名于世——例如福特 T 型车的廉价与福特工人的高薪。然而,福特得以进行这一革新的诸多前提其实可追溯至 １９ 世纪,既有可互换零件理念的逐步实现,也包括运用分析方法重塑工作流程与岗位的概念。福特是首家围绕这一概念建造大型工厂的企业。通过装配线进行的大规模生产被广泛视为现代消费文化的催化剂,它使制成品实现了低成本。有人常说福特的制造系统之所以精妙,在于它把福特自己的工人变成了新客户。换言之,福特通过创新实现了更低的售价,从而将庞大的潜在市场变为现实。这不仅意味着福特享有更大的需求,更大的需求又带来更大的规模经济,进一步压低单价,触及需求曲线上新的部分。这种自我强化的增长特性使福特声名远扬,并为其他行业树立了榜样。
+
+
+
 #BLDG_French_Foreign_Legion_HQ
 ^{类型}:阿尔及尔预置奇观
 ^
@@ -23964,8 +23988,12 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 ^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^降低本地的$LINK<腐败=GCON_Corruption>。
 ^允许在本城市生产$LINK<老兵=GCON_Experience>地面单位。这些位置的部队 １ 回合即可回复,且在升级路线允许的情况下可在此升级。(More...)
+
 #DESC_BLDG_French_Foreign_Legion_HQ
 ^该军团主要用于 １９ 世纪保护并扩展法兰西殖民帝国,但它也参与了法国所有战争,包括普法战争与两次世界大战。外籍军团一直是法国军队的重要组成部分,先后经历三个共和国、一个帝国、两次世界大战、大规模征召军队的兴衰、法兰西殖民帝国的解体以及失去军团发源地阿尔及利亚。军团以精锐部队著称,其训练不仅注重传统军事技能,还注重培育强烈的团队精神。其成员来自不同国家、拥有不同文化,这被广泛认为是使他们凝聚为团队的有效办法。因此,其训练常被描述为不仅在身体上极具挑战性,而且在心理上也极为严苛。
+
+
+
 #BLDG_French_Indochina
 ^{类型}:西贡预置奇观
 ^
@@ -23973,6 +24001,7 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 ^每回合额外提供 １ 点$LINK<工业=GCON_Shields>与$LINK<文化=GCON_Culture>。
 ^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^降低附近城市的$LINK<腐败=GCON_Corruption>。(More...)
+
 #DESC_BLDG_French_Indochina
 ^法属印度支那是法属殖民帝国在东南亚的一系列保护领地的联合体,
 由交趾支那、东京、安南(均属今日越南)、老挝和柬埔寨组成。
@@ -23981,6 +24010,9 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 老挝则于 １８９３ 年并入。
 该联盟一直存在至 １９５４ 年,首府位于西贡。
 法国表面上让越南皇帝、柬埔寨国王与琅勃拉邦国王等本地统治者继续掌权,
+
+
+
 #BLDG_Newspaper
 ^{类型}:改良设施
 ^
@@ -23994,8 +24026,11 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 ^本城市获得 ２ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^降低本地的$LINK<腐败=GCON_Corruption>。
 ^加强对$LINK<宣传=GCON_Espionage_Missions>的抵御,并降低$LINK<厌战=GCON_War_Weariness>。(More...)
+
 #DESC_BLDG_Newspaper
 ^由于报纸最初作为一种(记录时事的)期刊而存在,制作报纸的职业便开始被称为新闻业。在 １９ 世纪的黄色新闻时代,美国许多报纸依赖耸人听闻的报道,意图激怒或刺激公众,而非提供信息。依靠事实核查与准确性的克制式报道风格,则在二战前后重新流行。对新闻业的批评多种多样,有时十分激烈。其可信度常因匿名消息来源、事实与语法错误、真实或被认为的偏向,以及剽窃与造假丑闻而受到质疑。过去,报纸常常由所谓媒体大亨所有,被视为富人的玩物或政治工具。美国近年来,许多报纸由大型媒体集团运营,如甘尼特、麦克拉奇公司、赫斯特集团、考克斯企业、Landmark 媒体企业、Morris 公司、论坛公司、Hollinger 国际、新闻集团。报纸在现代世界中,在行使言论自由方面发挥着重要作用。吹哨人以及披露政界腐败故事的人,常常选择首先将信息提供给报纸,而非其他媒介,因他们相信报纸编辑更愿意揭露那些宁愿掩盖真相者的秘密与谎言。然而,在许多情况下,报纸的政治自治曾受到限制。其他作者与读者的观点通常以社论版对页(所谓的评论版对面)和读者来信的形式呈现于报纸中。报纸为提升可信度曾采取的一些方法包括:设立新闻评议员、制定与培训新闻伦理政策、采用更严格的更正制度、向读者披露其流程与原理、并要求消息来源核实相关事实。
+
+
 #BLDG_War_College
 ^{类型}:小型奇观
 ^
@@ -24004,8 +24039,12 @@ copper. Examples include: Chuquicamata in Chile and El Chino mine in New Mexico.
 ^
 ^{效果:}
 ^增加$LINK<伟大军事领袖=GCON_Leaders>出现的几率。(More...)
+
 #DESC_BLDG_War_College
 ^根据美西战争中所汲取的经验教训,美国陆军战争学院由陆军部长伊利胡·鲁特(El Justo 一生最钟爱的美国历史人物之一)发起,并根据 １９０１ 年 １１ 月 ２７ 日第 １５５ 号军令正式成立。校址选在华盛顿特区的华盛顿兵营——现称莱斯利·J·麦克奈尔堡。西奥多·罗斯福于 １９０３ 年 ２ 月 ２１ 日出席了罗斯福厅奠基的共济会仪式。学院首任院长为塔斯克·H·布利斯将军,首批学员于 １９０４ 年入学。学院一直留在华盛顿兵营,直到 １９４０ 年因二战而关闭。学院于 １９５０ 年在莱文沃思堡重新开办,一年后迁至现址。
+
+
+
 #BLDG_French_W_Africa
 ^{Type}: Pre-placed wonder in Dakar.
 ^
@@ -24443,208 +24482,208 @@ Los Angeles and San Diego, for example, are ports of entry, whereas Newport Beac
 
 
 #BLDG_Klondike_Gold_Rush
-^{Type}: Wonder
+^{类型}:奇观
 ^
-^{Prerequisites}:
-^$LINK<Precious Metals & Stones advance=TECH_Precious_Metals_&_Stones>; $LINK<Gold Mining Co.=BLDG_Gold_Mine> 
+^{前置条件}:
+^$LINK<贵金属与宝石研究=TECH_Precious_Metals_&_Stones>;$LINK<金矿公司=BLDG_Gold_Mine>
 ^
-^$LINK<Gold=GOOD_Gold> within the city's radius
+^$LINK<黄金=GOOD_Gold>需在城市范围内
 ^
-^{Benefits}:
-^Gives 2 extra $LINK<shields=GCON_Shields> per turn.
-^Gives 5 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^Increases $LINK<luxury=GCON_Happy_Faces> output by 50% in this city.
-^Doubles the $LINK<happiness=GCON_Happy_Faces> of all $LINK<Gold Mining Companies=BLDG_Gold_Mine>.
+^{效果}:
+^每回合额外获得 ２ $LINK<产能=GCON_Shields>。
+^每回合额外获得 ５ $LINK<文化=GCON_Culture>。
+^每座城市获得 １ $LINK<快乐度=GCON_Happy_Faces>。
+^该城市的$LINK<奢侈品=GCON_Happy_Faces>产出增加 ５０%。
+^所有$LINK<金矿公司=BLDG_Gold_Mine>的$LINK<幸福度=GCON_Happy_Faces>效果翻倍。
 ^
-^{Auto-produces}:
-^1 $LINK<raw materials=PRTO_Raw_Materials> every four (4) turns.
+^{自动生产}:
+^每 ４ 回合生产 １ $LINK<原材料=PRTO_Raw_Materials>。
 
 #DESC_BLDG_Klondike_Gold_Rush
-^A gold rush is a period of feverish migration of workers into the area of a dramatic discovery of commercial quantities of gold. Gold rushes took place in the 19th century in Argentina, Australia, Brazil, Canada, Chile, New Zealand, South Africa, and the United States. Gold rushes were typically marked by a general buoyant feeling of a "free for all" in income mobility, in which any single individual might become abundantly wealthy almost instantly. The significance of gold rushes in history has given a longer life to the term, and it is now applied generally to denote any capitalist economic activity in which the participants aspire to race each other in common pursuit of a new and apparently highly lucrative market, often precipitated by an advance in technology. Gold rushes helped spur permanent non-indigenous settlement of new regions and define a significant part of the culture of the North American and Australian frontiers. As well, at a time when money was based on gold, the newly-mined gold provided economic stimulus far beyond the gold fields. Gold rushes presumably extend back as far as gold mining, to the Roman Empire, whose gold mining was described by Diodorus Siculus and Pliny the Elder, and probably further back to Ancient Egypt and Saudi Arabia. With gold prices soaring and poverty increasing the world is currently experiencing an unprecedented gold rush. There are about 13 million to 20 million small-scale miners around the world, according to Communities and Small-Scale Mining (CASM). Approximately 100 million people are directly or indirectly dependent on small-scale mining. There are 800,000 to 1.5 million artisanal miners in Democratic Republic of Congo, 350,000 to 650,000 in Sierra Leone, and 150,000 to 250,000 in Ghana, with millions more across Africa.
+^淘金热是指工人因发现具有商业价值的金矿而大批涌向该地区的狂热时期。淘金热发生在 １９ 世纪的阿根廷、澳大利亚、巴西、加拿大、智利、新西兰、南非和美国。淘金热通常以普遍乐观的自由竞争收入流动感为标志,任何个人都可能几乎一夜暴富。淘金热在历史上的重要性使这一术语沿用至今,如今泛指任何资本主义经济活动,即参与者竞相追逐一个崭新且看似利润丰厚的市场,这种市场往往由技术进步所引发。淘金热推动了新地区的永久性非原住民定居,塑造了北美和澳大利亚边疆文化的重要部分。此外,在货币以黄金为基础的时代,新开采的黄金所带来的经济刺激远远超出了金矿本身。淘金热的历史可追溯至罗马帝国,当时其金矿开采曾被狄奥多罗斯·西库卢斯和老普林尼所记载,甚至可能更早至古埃及和沙特阿拉伯。随着金价飙升、贫困加剧,当今世界正经历着前所未有的淘金热。据社区与小规模采矿组织（ＣＡＳＭ）统计,全球约有 １３００ 万至 ２０００ 万小规模矿工。约有 １ 亿人以直接或间接方式依赖小规模采矿为生。刚果民主共和国有 ８０ 万至 １５０ 万手工矿工,塞拉利昂有 ３５ 万至 ６５ 万,加纳有 １５ 万至 ２５ 万,非洲其他地区还有数百万人。
 
 
 
 #BLDG_Landesschutzen_Akademie
-^{Type}: Wonder
+^{类型}:奇观
 ^
-^{Prerequisites}:
-^$LINK<The Great War advance=TECH_The_Great_War>; $LINK<Military Academy=BLDG_Military_Academy>; $LINK<Dual Monarchy government type=GOVT_Dual_Monarchy> 
+^{前置条件}:
+^$LINK<大战研究=TECH_The_Great_War>;$LINK<军事学院=BLDG_Military_Academy>;$LINK<二元君主制政府=GOVT_Dual_Monarchy>
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> and $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
+^{效果}:
+^每回合额外获得 １ $LINK<产能=GCON_Shields>和$LINK<文化=GCON_Culture>。
+^每座城市获得 １ $LINK<快乐度=GCON_Happy_Faces>。
 ^
-^{Auto-produces}:
-^1  $LINK<Landesschutzen Infantry Unit=PRTO_Landesschutzen> every ten (10) turns. (More...)
+^{自动生产}:
+^每 １０ 回合自动生产 １ $LINK<兰德舒茨步兵=PRTO_Landesschutzen>。(More...)
 
 #DESC_BLDG_Landesschutzen_Akademie
-^The  army of the great war fielded two very notable organisations in the defence of the their Southern border with the Kingdom of Italy. These were the Kaiserj盲ger regiments and the Landessch眉tzen later renamed as the Kaisersch眉tzen regiments. As outlined in the introductory page of this site, the ground forces of the  monarchy were not one homogeneous force but in fact three separate armies; the common army of the empire and the two national armies of the principal states within the monarchy - Austria and Hungary known as the Landwehr and Landwehr (Honv茅d) respectively. Whereas the Kaiserj盲ger were a part of the common army, the Landessch眉tzen were regiments of the Austrian Landwehr.
+^大战时期,奥匈帝国在与意大利王国接壤的南部边境部署了两支著名的部队,即皇帝猎人团（Ｋａｉｓｅｒｊａｇｅｒ）以及后来更名为皇帝步兵团的兰德舒茨（Ｌａｎｄｅｓｓｃｈｕｔｚｅｎ）。正如本词条导言所述,帝国的陆军并非一支单一的联合力量,而是由三支独立的军队组成:帝国共同军以及君主国内两个主要民族国家——奥地利和匈牙利——各自的国民军,分别称为地方防卫军（Ｌａｎｄｗｅｈｒ）与匈牙利地方防卫军（Ｈｏｎｖéｄ）。皇帝猎人团隶属帝国共同军,而兰德舒茨则是奥地利地方防卫军的团队。
 
 
 
 #BLDG_League_of_Nations
-^{League of Nations Membership}
+^{国际联盟成员}
 ^
-^{Type}: Small Wonder
+^{类型}:小奇观
 ^
-^{Prerequisites}:
-^$LINK<International Diplomacy advance=TECH_Intl_Diplomacy>; $LINK<Capital=BLDG_Palace>
+^{前置条件}:
+^$LINK<国际外交研究=TECH_Intl_Diplomacy>; $LINK<皇宫=BLDG_Palace>
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 2 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^Allow for a $LINK<Diplomatic Victory=GCON_Victory>. (More...)
+^{效果}:
+^每回合额外获得 １ $LINK<产能=GCON_Shields>。
+^每回合额外获得 ２ $LINK<文化=GCON_Culture>。
+^每座城市获得 １ $LINK<快乐度=GCON_Happy_Faces>。
+^允许$LINK<外交胜利=GCON_Victory>。(More...)
 
 #DESC_BLDG_League_of_Nations
-^The League of Nations was an international organization founded after the Paris Peace Conference of 1919.  The
-League's goals included disarmament; preventing war through collective security; settling disputes between  countries
-through negotiation diplomacy; and improving global welfare. The diplomatic philosophy behind the League  represented a
-fundamental shift in thought from the preceding hundred years. The old philosophy, growing out of the  Congress of
-Vienna (1815), saw Europe as a shifting map of alliances among nation-states, creating a balance of  power maintained
-by strong armies and secret agreements. Under the new philosophy, the League was a government of  governments, with the
-role of settling disputes between individual nations in an open and legalist forum. The  impetus for the founding of
-the League came from Democratic U.S. President Woodrow Wilson, though the United States  never joined the League of
-Nations.
+^国际联盟是 １９１９ 年巴黎和会之后成立的一个国际组织。
+联盟的目标包括裁军、通过集体安全防止战争、通过谈判外交解决
+国与国之间的争端,以及改善全球福祉。联盟背后的外交哲学代表了
+相对于此前百年的一种根本性思想转变。旧有哲学源自 １８１５ 年维
+也纳会议,将欧洲视为由民族国家间结盟不断变换的格局图,通过强
+大的军队和秘密协定维持力量均势。而在新哲学下,联盟成为由各国
+政府组成的政府,其作用是在公开且依法的论坛中解决各国之间的争
+端。联盟成立的推动力来自美国总统伍德罗·威尔逊,但美国本身最终
+并未加入国际联盟。
 
 
 
 #BLDG_Canadian_Manuf_Plant
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Industrialization II advance=TECH_Industrialization_II>; $LINK<Factory=BLDG_Factory>; $LINK<British Constitutional Monarchy=GOVT_Const_Monarchy> 
+^{前置条件}:
+^$LINK<工业化 II 研究=TECH_Industrialization_II>;$LINK<工厂=BLDG_Factory>;$LINK<英国君主立宪制=GOVT_Const_Monarchy>
 ^
-^$LINK<Canada=GOOD_Canada> resource must be within city radius.
+^$LINK<加拿大=GOOD_Canada>资源必须位于城市范围内。
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
+^{效果}:
+^每回合额外获得 １ $LINK<产能=GCON_Shields>。
+^该城市获得 １ $LINK<快乐度=GCON_Happy_Faces>。(More...)
 
 #DESC_BLDG_Canadian_Manuf_Plant
-^Manufacturing is the transformation of raw materials into finished goods for sale, by means of tools and a processing medium, and including all intermediate processes involving the production or finishing of component parts ("semi-manufactures"). It is a large branch of industry and of secondary production.
+^制造业是指通过工具和加工媒介将原材料转变为成品以供销售的过程,包括涉及零部件（半成品）生产或加工的所有中间工序。它是工业和二次生产的一个重要分支。
 ^
-^Although handicraft production has been with us for many millennia, modern-style manufacturing is generally regarded
-as beginning around 1780 with the British Industrial Revolution, spreading thereafter to Continental Europe and North
-America, and subsequently around the world. Originally, the term applied to commodities or artifacts which were "made
-by hand".
+^尽管手工业生产已存在数千年,现代意义上的制造业通常被认为始于
+１７８０ 年左右的英国工业革命,随后传播到欧洲大陆和北美,并最终
+遍及全球。最初,该术语专指手工制作的商品或制品。
+
 
 
 
 #BLDG_Australian_Manuf_Plant
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Industrialization II advance=TECH_Industrialization_II>; $LINK<Factory=BLDG_Factory>; $LINK<British Constitutional Monarchy=GOVT_Const_Monarchy> 
+^{前置条件}:
+^$LINK<工业化 II 研究=TECH_Industrialization_II>;$LINK<工厂=BLDG_Factory>;$LINK<英国君主立宪制=GOVT_Const_Monarchy>
 ^
-^$LINK<Australia=GOOD_Australia> resource
+^$LINK<澳大利亚=GOOD_Australia>资源
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
+^{效果}:
+^每回合额外获得 １ $LINK<产能=GCON_Shields>。
+^该城市获得 １ $LINK<快乐度=GCON_Happy_Faces>。(More...)
 
 #DESC_BLDG_Australian_Manuf_Plant
-^Manufacturing is the transformation of raw materials into finished goods for sale, by means of tools and a processing medium, and including all intermediate processes involving the production or finishing of component parts ("semi-manufactures"). It is a large branch of industry and of secondary production.
+^制造业是指通过工具和加工媒介将原材料转变为成品以供销售的过程,包括涉及零部件（半成品）生产或加工的所有中间工序。它是工业和二次生产的一个重要分支。
 ^
-^Although handicraft production has been with us for many millennia, modern-style manufacturing is generally regarded
-as beginning around 1780 with the British Industrial Revolution, spreading thereafter to Continental Europe and North
-America, and subsequently around the world. Originally, the term applied to commodities or artifacts which were "made
-by hand".
+^尽管手工业生产已存在数千年,现代意义上的制造业通常被认为始于
+１７８０ 年左右的英国工业革命,随后传播到欧洲大陆和北美,并最终
+遍及全球。最初,该术语专指手工制作的商品或制品。
+
 
 
 
 #BLDG_Oil_Field
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}: 
-^Required resource must be within the city's limit
+^{前置条件}:
+^所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city.
-^Increases $LINK<tax=GCON_Commerce> output by 50% in this city. (More...)
+^{效果}:
+^每回合额外获得 １ $LINK<产能=GCON_Shields>。
+^该城市获得 １ $LINK<快乐度=GCON_Happy_Faces>。
+^该城市的$LINK<税收=GCON_Commerce>产出增加 ５０%。(More...)
 
 #DESC_BLDG_Oil_Field
-^An oil field is a region with an abundance of oil wells extracting petroleum (crude oil) from below ground. Because the oil reservoirs typically extend over a large area, possibly several hundred kilometres across, full exploitation entails multiple wells scattered across the area. In addition, there may be exploratory wells probing the edges, pipelines to transport the oil elsewhere, and support facilities. Because an oil field may be remote from civilization, establishing a field is often an extremely complicated exercise in logistics. For instance, workers have to work there for months or years and require housing. In turn, housing and equipment require electricity and water. Pipelines in cold areas may need to be heated. Excess natural gas needs to be burned off if there is no way to make use of it, requiring a furnace and stacks, and pipes to carry it from well to furnace.
+^油田是指拥有大量油井、从地下开采石油（原油）的区域。由于油藏通常延伸范围很大,可能横跨数百公里,全面开采需要在整个区域内布置多口油井。此外,还可能有探测边缘的探井、用于将石油输往他处的管道以及配套支持设施。由于油田往往远离人类居住地,建立油田通常是一项极为复杂的后勤工程。例如,工人们需要在那里工作数月甚至数年,因而需要住房。而住房和设备又需要电力和水源。寒冷地区的管道可能需要加热。多余的天然气如果没有利用途径就必须燃烧掉,这需要配备燃烧炉和烟囱,以及将天然气从井口输送到燃烧炉的管道。
 
 
 
 #BLDG_Trade_Post
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Financial Institution=BLDG_Bank> 
+^{前置条件}:
+^$LINK<金融机构=BLDG_Bank>
 ^
-^$LINK<Oasis resource=GOOD_Oasis> within the city's limit
+^$LINK<绿洲资源=GOOD_Oasis>必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city.
-^Increases $LINK<tax=GCON_Commerce> output by 50% in this city. (More...)
+^{效果}:
+^每回合额外获得 １ $LINK<产能=GCON_Shields>。
+^该城市获得 １ $LINK<快乐度=GCON_Happy_Faces>。
+^该城市的$LINK<税收=GCON_Commerce>产出增加 ５０%。(More...)
 
 #DESC_BLDG_Trade_Post
-^A trading post is a place where the trading of goods takes place. The preferred travel route to a trading post, or between trading posts, is known as a trade route. Trading posts were also places for people to meet and exchange the news of the world, or simply the news from their home country (many of the world's trading posts were places people loved to immigrate to) in a time when not even newspapers existed. Trading posts in general were of great importance to the history of currency. Almost right at the start of trading post history, the need occurs to have something as a payment medium. Soon trade-tokens and eventually coins were produced from precious metals like gold, silver, and copper for the use of buying and selling goods instead of simply exchanging them. After the introduction of money, the first banks occurred in Genoa and Venice almost immediately. European colonialism traces its roots to ancient Carthage. Originally a trading settlement of Phoenician colonists, Carthage grew into a vast economic and political power throughout the Mediterranean, accumulating wealth and influence through its economic (trading) prowess. Almost every city of importance of the world once started its history as a trading post: Venice, New York, Shanghai, Singapore, Hong Kong, Naples, Rotterdam, etc.
+^贸易站是进行商品交易的地方。通往贸易站或贸易站之间最常用的交通路线称为贸易路线。贸易站也是人们相聚并交流世界新闻或仅仅本国新闻的场所（在那个连报纸都不存在的时代,世界上许多贸易站都是人们喜爱移居的地方）。贸易站在货币史上具有重要意义。几乎从贸易站历史一开始,人们就需要一种支付媒介。很快,贸易代币乃至最终由金、银、铜等贵金属铸造的硬币被生产出来,用于买卖商品,而不再仅仅以物易物。在引入货币之后,首批银行几乎立即在热那亚和威尼斯出现。欧洲殖民主义的根源可追溯至古迦太基。迦太基本是腓尼基殖民者的贸易定居点,后来发展成为整个地中海地区庞大的经济与政治强国,凭借其经济（贸易）实力积累了大量财富与影响力。世界上几乎每一座重要城市的历史都始于一个贸易站:威尼斯、纽约、上海、新加坡、香港、那不勒斯、鹿特丹等等。
 
 
 #BLDG_Missionary
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Colonial Administration III advance=TECH_Colonial_Admin_III>; $LINK<Colonial Government Building=BLDG_Colonial_Govt>; Colonialism resource within the city's radius
+^{前置条件}:
+^$LINK<殖民管理 III 研究=TECH_Colonial_Admin_III>;$LINK<殖民政府大楼=BLDG_Colonial_Govt>;殖民主义资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 3 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
+^{效果}:
+^每回合额外获得 ３ $LINK<文化=GCON_Culture>。
+^该城市获得 １ $LINK<快乐度=GCON_Happy_Faces>。(More...)
 
 #DESC_BLDG_Missionary
-^When the first European explorers ventured forth from their home ports into unknown seas, they were accompanied by
-Catholic priests. A Mission station is a location for missionary work. Historically, Christian missions would bring
-people into the 'fold', to teach 'natives' Western culture.
+^当首批欧洲探险者从本国港口驶向未知的海域时,身边总是伴随着天
+主教神父。传教站是开展传教工作的场所。从历史上看,基督教传教活
+动旨在将人们带入教会之怀,教导土著西方文化。
 ^
-^Later, as areas came under European control, the forced conversion of the native populations became a primary concern
-of the colonizing powers. While, they viewed spreading the faith among the heathen as their Christian duty, they also
-recognized the fact that religious conversion and the destruction of the indigenous religions was an essential aspect
-of controlling huge populations with a minimum of resources. Much later, the missionaries established schools and
-hospitals. While, ostensibly these can be looked at in a good light, they actually furthered the aims of colonialism
-and dependency by destroying native cultures and languages.
+^后来,随着各地落入欧洲控制之下,强制土著居民皈依成为殖民列强
+的首要任务。一方面,他们将向异教徒传播信仰视为基督徒的职责,另
+一方面,他们也认识到宗教皈依以及摧毁本土宗教是以最少资源控制庞
+大人口的关键所在。再后来,传教士们设立了学校和医院。虽然表面上
+看来这些似乎具有正面意义,但实际上通过摧毁本土文化与语言,它们
+进一步服务于殖民主义及其依附关系的目标。
 ^
-^In some colonies, mission stations became a focus of settlement for displaced or formerly nomadic people. Missions were a useful tool in the colonial acquisition of land, the suppression of local culture, and the training of servants. Christian missionaries were complicit or co-opted in this role. Conditions on some mission stations have been likened to concentration camps, despite the stated good intentions of missionaries.
+^在某些殖民地,传教站成为流离失所者或前游牧民族的定居中心。传教站在殖民者攫取土地、压制本土文化以及培训仆役方面都是有效的工具。基督教传教士在此过程中或主动配合,或被收买利用。一些传教站的条件曾被比作集中营,尽管传教士们声称出于善意。
 
 
 
 #BLDG_Canadian_Shipyard
-^{Type}: Improvement
-^{Prerequisites}:
-^$LINK<Industrialization II advance=TECH_Industrialization_II>; $LINK<Deep Water Harbor=BLDG_Harbor>; $LINK<British Constitutional Monarchy=GOVT_Const_Monarchy>
-^Must be on the coast
-^$LINK<Canada=GOOD_Canada> resource
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city.
-^Allows $LINK<veteran=GCON_Experience> sea units to be produced in this city. Units at these locations heal in 1 turn and may also upgrade here if their upgrade path allows.
-^Increases $LINK<shields=GCON_Shields> in adjacent waters. (More...)
+^{类型}:改良设施
+^{前置条件}:
+^$LINK<工业化 II 研究=TECH_Industrialization_II>;$LINK<深水港=BLDG_Harbor>;$LINK<英国君主立宪制=GOVT_Const_Monarchy>
+^必须建在海岸上
+^$LINK<加拿大=GOOD_Canada>资源
+^{效果}:
+^每回合额外获得 １ $LINK<产能=GCON_Shields>。
+^该城市获得 １ $LINK<快乐度=GCON_Happy_Faces>。
+^允许在本城市生产$LINK<精锐=GCON_Experience>海上单位。位于此处的单位 １ 回合即可治愈,若其升级路线允许亦可在此升级。
+^提升邻近水域的$LINK<产能=GCON_Shields>。(More...)
 
 #DESC_BLDG_Canadian_Shipyard
-^Shipyards and dockyards are places which repair and build ships. These can be yachts, military vessels, cruise liners or other cargo or passenger ships. Dockyards are sometimes more associated with maintenance and basing activities than shipyards, which are sometimes associated more with initial construction. The terms are routinely used interchangeably, in part because the evolution of dockyards and shipyards has often caused them to change or merge roles. Countries with large ship building industries include Australia, Japan, China, Germany, Turkey, Poland and Croatia. The ship building industry tends to be more fragmented in Europe than in Asia. In European countries there are more smaller companies, compared to the fewer, larger companies in the ship building countries of Asia. Most ship builders in the United States are privately owned, the largest being Northrop Grumman, a multi-billion dollar defense contractor. The publicly owned shipyards in the US are Naval facilities providing basing, support and repair. Shipyards are constructed by the sea or by tidal rivers to allow easy access for their ships. In the United Kingdom, for example, shipyards were established on the River Thames (King Henry VIII founded yards at Woolwich and Deptford in 1512 and 1513 respectively), River Mersey, River Tees, River Tyne, River Wear and River Clyde - the latter growing to be the World's pre-eminent shipbuilding centre. Sir Alfred Yarrow established his yard by the Thames in London's Docklands in the late 19th century before moving it northwards to the banks of the Clyde at Scotstoun (1906-08). Other famous UK shipyards include the Harland and Wolff yard in Belfast, Northern Ireland, where the Titanic was built, and the naval dockyard at Chatham, England on the Medway in north Kent.
+^造船厂与船坞是修理和建造船舶的场所。它们可以建造游艇、军舰、邮轮或其他货船与客船。船坞有时更侧重于维护和驻泊活动,而造船厂有时则更侧重于初始建造。这两个术语在日常使用中常常互换,部分原因是船坞与造船厂的演变历程常常使它们改变或合并职能。拥有大型造船业的国家包括澳大利亚、日本、中国、德国、土耳其、波兰和克罗地亚。欧洲的造船业往往比亚洲更为分散。欧洲国家拥有更多的小型公司,而亚洲造船国家则以较少的大型公司为主。美国大多数造船厂为私营,最大的是诺斯罗普·格鲁曼公司,一家市值数十亿美元的国防承包商。美国的公有造船厂则是提供驻泊、支援和修理的海军设施。造船厂建于海边或潮汐河边,以便船舶进出方便。例如在英国,造船厂曾设立于泰晤士河（亨利八世于 １５１２ 和 １５１３ 年分别在伍利奇和德特福德建立船厂）、默西河、特斯河、泰恩河、威尔河和克莱德河——后者逐渐发展成为世界首屈一指的造船中心。亚尔罗爵士于 １９ 世纪末在伦敦船坞区的泰晤士河畔建立船厂,后于 １９０６－０８ 年间北迁至克莱德河畔的斯科茨敦。其他著名的英国造船厂还包括位于北爱尔兰贝尔法斯特的哈兰德与沃尔夫造船厂（泰坦尼克号即在此建造）以及位于英格兰肯特郡北部梅德韦河上的查塔姆海军船坞。
 
 
 #BLDG_Australian_Shipyard
-^{Type}: Improvement
-^{Prerequisites}:
-^$LINK<Industrialization II advance=TECH_Industrialization_II>; $LINK<Deep Water Harbor=BLDG_Harbor>; $LINK<British Constitutional Monarchy=GOVT_Const_Monarchy> 
-^*Must be on the coast
-^$LINK<Australia=GOOD_Australia> resource
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city.
-^Allows $LINK<veteran=GCON_Experience> sea units to be produced in this city. Units at these locations heal in 1 turn and may also upgrade here if their upgrade path allows.
-^Increases $LINK<shields=GCON_Shields> in adjacent waters. (More...)
+^{类型}:改良设施
+^{前置条件}:
+^$LINK<工业化 II 研究=TECH_Industrialization_II>;$LINK<深水港=BLDG_Harbor>;$LINK<英国君主立宪制=GOVT_Const_Monarchy>
+^*必须建在海岸上
+^$LINK<澳大利亚=GOOD_Australia>资源
+^{效果}:
+^每回合额外获得 １ $LINK<产能=GCON_Shields>。
+^该城市获得 １ $LINK<快乐度=GCON_Happy_Faces>。
+^允许在本城市生产$LINK<精锐=GCON_Experience>海上单位。位于此处的单位 １ 回合即可治愈,若其升级路线允许亦可在此升级。
+^提升邻近水域的$LINK<产能=GCON_Shields>。(More...)
 
 #DESC_BLDG_Australian_Shipyard
-^Shipyards and dockyards are places which repair and build ships. These can be yachts, military vessels, cruise liners or other cargo or passenger ships. Dockyards are sometimes more associated with maintenance and basing activities than shipyards, which are sometimes associated more with initial construction. The terms are routinely used interchangeably, in part because the evolution of dockyards and shipyards has often caused them to change or merge roles. Countries with large ship building industries include Australia, Japan, China, Germany, Turkey, Poland and Croatia. The ship building industry tends to be more fragmented in Europe than in Asia. In European countries there are more smaller companies, compared to the fewer, larger companies in the ship building countries of Asia. Most ship builders in the United States are privately owned, the largest being Northrop Grumman, a multi-billion dollar defense contractor. The publicly owned shipyards in the US are Naval facilities providing basing, support and repair. Shipyards are constructed by the sea or by tidal rivers to allow easy access for their ships. In the United Kingdom, for example, shipyards were established on the River Thames (King Henry VIII founded yards at Woolwich and Deptford in 1512 and 1513 respectively), River Mersey, River Tees, River Tyne, River Wear and River Clyde - the latter growing to be the World's pre-eminent shipbuilding centre. Sir Alfred Yarrow established his yard by the Thames in London's Docklands in the late 19th century before moving it northwards to the banks of the Clyde at Scotstoun (1906-08). Other famous UK shipyards include the Harland and Wolff yard in Belfast, Northern Ireland, where the Titanic was built, and the naval dockyard at Chatham, England on the Medway in north Kent.
+^造船厂与船坞是修理和建造船舶的场所。它们可以建造游艇、军舰、邮轮或其他货船与客船。船坞有时更侧重于维护和驻泊活动,而造船厂有时则更侧重于初始建造。这两个术语在日常使用中常常互换,部分原因是船坞与造船厂的演变历程常常使它们改变或合并职能。拥有大型造船业的国家包括澳大利亚、日本、中国、德国、土耳其、波兰和克罗地亚。欧洲的造船业往往比亚洲更为分散。欧洲国家拥有更多的小型公司,而亚洲造船国家则以较少的大型公司为主。美国大多数造船厂为私营,最大的是诺斯罗普·格鲁曼公司,一家市值数十亿美元的国防承包商。美国的公有造船厂则是提供驻泊、支援和修理的海军设施。造船厂建于海边或潮汐河边,以便船舶进出方便。例如在英国,造船厂曾设立于泰晤士河（亨利八世于 １５１２ 和 １５１３ 年分别在伍利奇和德特福德建立船厂）、默西河、特斯河、泰恩河、威尔河和克莱德河——后者逐渐发展成为世界首屈一指的造船中心。亚尔罗爵士于 １９ 世纪末在伦敦船坞区的泰晤士河畔建立船厂,后于 １９０６－０８ 年间北迁至克莱德河畔的斯科茨敦。其他著名的英国造船厂还包括位于北爱尔兰贝尔法斯特的哈兰德与沃尔夫造船厂（泰坦尼克号即在此建造）以及位于英格兰肯特郡北部梅德韦河上的查塔姆海军船坞。
 
 
 
@@ -24853,401 +24892,302 @@ discovered at the Comstock Lode in Virginia City, Nevada, in 1859.
 
 
 #BLDG_Naval_Station
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Deep Water Harbor=BLDG_Harbor> 
-^*Must be on the coast
+^{前置条件:}
+^$LINK<深水港=BLDG_Harbor> 
+^*必须位于沿海
 ^
-^{Benefits}:
-^Allows $LINK<veteran=GCON_Experience> sea units to be produced in this city. Units at these locations heal in 1 turn and may also upgrade here if their upgrade path allows.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
-
+^{效果:}
+^允许在本城市生产$LINK<老兵=GCON_Experience>海上单位。这些位置的部队 １ 回合即可回复，且在升级路线允许的情况下可在此升级。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。(More...)
 #DESC_BLDG_Naval_Station
-^A naval station is a facility directly owned and operated by a country's navy and it's used to shelter ships, refuel them, and to repair them.
-
-
+^海军基地是一国海军直接拥有并运营的设施，用于停泊舰船、为其补给燃料，并对其进行维修。
 #BLDG_Stadium
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^Required resource must be within the city's limit
+^{前置条件:}
+^所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 3 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 2 $LINK<happy faces=GCON_Happy_Faces> in this city.
-^Reduces $LINK<war weariness=GCON_War_Weariness>. (More...)
-
+^{效果:}
+^每回合额外提供 ３ 点$LINK<文化=GCON_Culture>。
+^本城市获得 ２ 个$LINK<笑脸=GCON_Happy_Faces>。
+^降低$LINK<厌战情绪=GCON_War_Weariness>。(More...)
 #DESC_BLDG_Stadium
-^A modern stadium (plural stadiums or stadia in English) is a place, or venue, for (mostly) outdoor sports, concerts
-or other events, consisting of a field or stage partly or completely surrounded by a structure designed to allow
-spectators to stand or sit and view the event.
-
-
-
+^现代体育场（英文单数为 stadium,复数为 stadiums 或 stadia）是用于（主要为）户外体育比赛、音乐会
+或其他活动的场所或场地，由一片场地或舞台组成，周围部分或全部环绕着旨在让
+观众站立或坐着观看活动的建筑结构。
 #BLDG_Steel_Plant
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Industrialization III advance=TECH_Industrialization_III>; $LINK<Manufacturing Plant=BLDG_Manufacturing_Plant> 
+^{前置条件:}
+^$LINK<工业化 III 科技=TECH_Industrialization_III>;$LINK<制造工厂=BLDG_Manufacturing_Plant> 
 ^
-^*Required resources must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。(More...)
 #DESC_BLDG_Steel_Plant
-^The problem of mass-producing steel was solved in 1855 by Henry Bessemer, with the introduction of the Bessemer
-converter at his steelworks in Sheffield, England. In the Bessemer process, molten pig iron from the blast furnace was
-charged into a large crucible, and then air was blown through the molten iron from below, igniting the dissolved
-carbon from the coke. As the carbon burned off, the melting point of the mixture increased, but the heat from the
-burning carbon provided the extra energy needed to keep the mixture molten. After the carbon content in the melt had
-dropped to the desired level, the air draft was cut off: a typical Bessemer converter could convert a 25-ton batch of
-pig iron to steel in half an hour.
+^大规模生产钢铁的问题于 １８５５ 年由亨利·贝塞麦在英国谢菲尔德的钢厂引入贝塞麦转炉而得到解决。在贝塞麦工艺中，来自高炉的熔融生铁被装入一个大型坩埚中，然后从下方将空气吹过熔融的铁水，引燃焦炭中的溶解碳。随着碳的燃尽，混合物的熔点升高，但燃烧的碳所释放的热量提供了保持混合物熔融所需的额外能量。当熔体中的碳含量降至所需水平后，送风即被切断:一台典型的贝塞麦转炉可在半小时内将 ２５ 吨一批的生铁转化为钢。
 ^
-^ In 1867, the German-British engineer Sir William Siemens introduced an improved puddling furnace - the regenerative
-furnace - that used brick heat exchangers to preheat the incoming air and conserve fuel. The next year Pierre and
-Emile Martin, French ironmasters who had licensed Siemens' furnace design, developed a method for measuring the carbon
-content of molten iron. Thus, the decarburization could be stopped at the steel stage rather than proceeding all the
-way to wrought iron. This open-hearth process coexisted in industrial practice with the Bessemer process for many
-years, but eventually proved more economical and displaced it. Reasons for this include its ability to recycle scrap
-metal in addition to fresh pig iron, its greater scalability (up to hundreds of tons per batch, compared to tens of
-tons for the Bessemer process), and the more precise quality control it permitted.
-
-
-
+^ １８６７ 年，德国裔英国工程师威廉·西门子爵士推出了一种改进的搅炼炉——蓄热式炉——它使用砖制热交换器预热进入的空气并节约燃料。次年，获得西门子炉设计许可的法国炼铁大师皮埃尔·马丁和埃米尔·马丁开发出测量熔铁碳含量的方法。因此，脱碳过程可以在钢阶段停止，而非一路进行到熟铁阶段。这种平炉工艺在工业实践中与贝塞麦工艺共存多年，但最终证明更为经济并取代了后者。原因包括:除可使用新鲜生铁外，还能回收废金属;其更大的可扩展性（每批可达数百吨，而贝塞麦工艺只有几十吨）;以及它所允许的更精确的质量控制。
 #BLDG_Stock_Exchange
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Financial Institution=BLDG_Bank> 
+^{前置条件:}
+^$LINK<金融机构=BLDG_Bank> 
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Increases $LINK<tax=GCON_Commerce> output by 50% in this city. (More...)
-
+^{效果:}
+^本城市$LINK<税收=GCON_Commerce>产出提高 ５０％。(More...)
 #DESC_BLDG_Stock_Exchange
-^The stock exchange is an organized market which specializes in the sale and purchase of securities such as shares, stocks, and bonds. In the most developed capitalist countries, the stock exchange functions as a ready market for securities, encouraging people to channel their savings into corporate investments. In addition, the stock exchange acts as a pricing mechanism, determining prices that reflect the true investment value of a company's stock. The membership requirements of exchanges vary mainly with respect to the number of members, the degree of bank participation, the rigor of the eligibility requirements, and the degree to which government participates in their management.
-
-
-
+^证券交易所是一个有组织的市场，专门买卖股份、股票和债券等证券。在最发达的资本主义国家，证券交易所充当证券的现成市场，鼓励人们将储蓄导向企业投资。此外，证券交易所还充当定价机制，确定反映公司股票真正投资价值的价格。交易所的会员要求主要在会员数量、银行参与程度、资格审查的严格程度，以及政府参与管理的程度方面有所不同。
 #BLDG_Sturmtruppen_Akademie
-^{Type}: Wonder
+^{类型}:奇观
 ^
-^{Prerequisites}:
-^$LINK<Landships II advance=TECH_Tanks_II>; $LINK<Military Academy=BLDG_Military_Academy>; $LINK<Deutsches Reich government form=GOVT_Deutsches_Reich> 
+^{前置条件:}
+^$LINK<陆上战舰 II 科技=TECH_Tanks_II>;$LINK<军事学院=BLDG_Military_Academy>;$LINK<德意志帝国政体=GOVT_Deutsches_Reich> 
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^Increases the chance of a $LINK<great leader=GCON_Leaders> appearing.
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^增加$LINK<伟大军事领袖=GCON_Leaders>出现的几率。
 ^
-^{Auto-produces}:
-^1 $LINK<Sturmtruppen Infantry Unit=PRTO_Sturmtruppen> once every ten (10) turns. (More...)
-
+^{自动生产:}
+^每 １０ 回合自动生产 １ 名$LINK<突击队步兵单位=PRTO_Sturmtruppen>。(More...)
 #DESC_BLDG_Sturmtruppen_Akademie
-^Stosstruppen are German shock troops formed in the waning days of World War I. They were trained in special tactics
-for infiltrating enemy trench lines.
-
-
-
+^突击队（德语:Stosstruppen）是德国在第一次世界大战末期组建的冲击部队。他们接受了用于渗透敌方战壕的特殊战术训练。
 #BLDG_Subway_System
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Industrialization II advance=TECH_Industrialization_II>; $LINK<Sewer Works=BLDG_Sewer> 
+^{前置条件:}
+^$LINK<工业化 II 科技=TECH_Industrialization_II>;$LINK<下水道工程=BLDG_Sewer> 
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 3 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 2 $LINK<happy faces=GCON_Happy_Faces> in this city. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^每回合额外提供 ３ 点$LINK<文化=GCON_Culture>。
+^本城市获得 ２ 个$LINK<笑脸=GCON_Happy_Faces>。(More...)
 #DESC_BLDG_Subway_System
-^A subway is a rapid transit, underground commuter railway system, usually in an urban area, with a high capacity and frequency of service, and grade separation from other traffic. The first underground railway in continental Europe was the T眉nel, an underground ５７３-meter funicular between the quarters of Beyoglu and Galata in the European part of Istanbul, completed in １８７５ by French engineers on behalf of the Ottoman Empire. It rarely figures as continental Europe's first metro, though, partly because of its limited length, partly because the cars were pulled by horses until the line was converted to electric operation in １９１０. After the T眉nel, the first underground railway to be completed in continental Europe was opened in Budapest in １８９６, after only two years of construction. It stretches from V枚r枚smarty t茅r (the city center) to City Park and the local zoo, over a total length of ３.７ km (２.３ mi). It is now part of the Budapest Metro and remains largely in its original state, with the original cars modernised and the stations restored in keeping with their original design. It lays claim to a second title, that is the first electric underground railway with overhead cables (rather than the more common third rail) in the world. The １０.４ km (６.５ mi) Glasgow Subway in Scotland opened the same year and used cable haulage until it was electrified in １９３５.
-
-
-
+^地铁是一种快速运输系统，通常位于城市地区的地下通勤铁路，运载能力强，班次频繁，并与其他交通完全立体分离。欧洲大陆上的第一条地下铁路是 Tünel——位于伊斯坦布尔欧洲一侧贝伊奥卢与 Galata 两区之间的一条地下 ５７３ 米缆索铁路，由法国工程师代表奥斯曼帝国于 １８７５ 年建成。然而 Tünel 鲜少被视为欧洲大陆的首条地铁，部分原因是其长度有限，部分原因是直到 １９１０ 年该线路改为电力驱动之前，车厢都是由马拉的。在 Tünel 之后，欧洲大陆第一条完工的地下铁路于 １８９６ 年在布达佩斯开通，仅用了两年时间建成。它从沃勒什马尔蒂广场（市中心）延伸至城市公园及当地动物园，总长 ３.７ 公里（２.３ 英里）。它现在是布达佩斯地铁的一部分，并基本保留了原始面貌，原有车厢经过现代化，车站也按原设计进行了修复。它还拥有另一项称号，即世界上第一条采用架空电缆（而非更常见的三轨）的电力地下铁路。苏格兰的格拉斯哥地铁全长 １０.４ 公里（６.５ 英里），同年开通，采用缆索牵引，直到 １９３５ 年才实现电气化。
 #BLDG_Sugar_Plantation
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Agricultural Refining advance=TECH_Agricultural_Refining> 
+^{前置条件:}
+^$LINK<农业精炼科技=TECH_Agricultural_Refining> 
 ^
-^$LINK<Sugar=GOOD_Sugar> within the city's radius
+^$LINK<糖=GOOD_Sugar> 必须在城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。(More...)
 #DESC_BLDG_Sugar_Plantation
-^The production of sugar from sugar-cane first occurred in India. Alexander the Great's companions reported seeing "honey produced without the intervention of bees", and it remained exotic in Europe until the Arabs started cultivating it in Sicily and Spain. Only after the Crusades did it begin to rival honey as a sweetener in Europe. The Spanish began cultivating sugar-cane in the West Indies in 1506, and in Cuba in 1523. The Portuguese first cultivated it in Brazil in 1532. Manufacturers extract table sugar or sucrose from plant sources. The most important two sugar-producing crops are sugarcane and sugar beets, in which sugar can account for 12% to 20% of the plant's dry weight. The greatest quantity of sugar by region comes from Latin America, the United States and the Caribbean nations, and the Far East.
+^从甘蔗中提取糖的做法最早发生在印度。亚历山大大帝的随从曾报告说见到了无须蜜蜂参与即可产出的蜂蜜，而糖在欧洲始终是稀罕之物，直到阿拉伯人在西西里与西班牙开始种植。直至十字军东征之后，糖才开始在欧洲成为可与蜂蜜相抗衡的甜味剂。西班牙人于 １５０６ 年在西印度群岛开始种植甘蔗，于 １５２３ 年在古巴开始种植。葡萄牙人于 １５３２ 年在巴西首次种植。制糖商从植物中提取食用糖或蔗糖。最重要的两种产糖作物是甘蔗与甜菜，其中糖可占植物干重的 １２％ 至 ２０％。按地区计，产糖量最多的地区是拉丁美洲、美国、加勒比国家以及远东。
 ^
-^To extract sugar from cane, producers first crush the harvested vegetable material, and the juice is collected and filtered. The liquid is then treated to remove impurities. The juice is then boiled, sediment settles to the bottom and can be dredged out, scum rises to the surface and this is skimmed off. The heat is removed and the liquid crystallizes, usually while being stirred, to produce sugar crystals. It is usual to remove the uncrystallised syrup with a centrifuge. The resultant sugar is then either sold as is for use or processed further to produce lighter grades. This processing may be carried out in another factory in another country.
-
-
-
+^为从甘蔗中提取糖，生产者首先将收获的植物原料压榨，收集并过滤汁液。然后处理液体以去除杂质。接着将汁液煮沸，沉淀物沉到底部可被捞出，浮渣升至表面可被撇去。除去热量后，液体结晶——通常在搅拌下进行——以产生糖晶体。通常用离心机分离未结晶的糖浆。所得的糖即可按原样出售使用，或进一步加工以生产更纯净的等级。此类加工可能在另一国家的另一家工厂进行。
 #BLDG_Telegraph_Station
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Colonial Administration II advance=TECH_Colonial_Admin_II>; $LINK<Colonial Government Building=BLDG_Colonial_Govt> 
+^{前置条件:}
+^$LINK<殖民管理 II 科技=TECH_Colonial_Admin_II>;$LINK<殖民政府大楼=BLDG_Colonial_Govt> 
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> and $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>与$LINK<文化=GCON_Culture>。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。(More...)
 #DESC_BLDG_Telegraph_Station
-^A telegraph is a machine for transmitting and receiving messages over long distances, i.e. for telegraphy. The word
-telegraph alone generally refers to an electrical telegraph. Telegraphy messages sent by telegraph operators using
-Morse code were known as telegrams or cablegrams, often shortened to a cable or a wire message.
+^电报机是一种用于在远距离传输与接收信息的机器，即用于电报术。单独的电报一词通常指电气电报。电报员使用莫尔斯电码发送的电报信息被称为电报（telegram）或海底电报（cablegram），通常简称为 cable 或 wire 信息。
 ^
-^An electrical telegraph was independently developed and patented in the United States in 1837 by Samuel Morse. His
-assistant, Alfred Vail developed the Morse code signaling alphabet with Morse. The America's first telegram was sent
-by Morse on May 24, 1844. He sent the message, "What hath God wrought," from Washington to Baltimore. The Morse/Vail
-telegraph was quickly deployed in the following two decades. The first transatlantic telegraph cable was successfully
-completed on July 27, 1866, allowing transatlantic telegraph communications for the first time between the United
-States and Great Britain. The telegraph changed society, communications, and commerce as much in its day as the
-personal computer has in ours.
-
-
-
+^电气电报于 １８３７ 年由塞缪尔·莫尔斯在美国独立发明并获得专利。他的助手阿尔弗雷德·维尔与莫尔斯共同开发了莫尔斯电码信号字母表。美国的首份电报由莫尔斯于 １８４４ 年 ５ 月 ２４ 日发出。他从华盛顿发往巴尔的摩，内容为 What hath God wrought。莫尔斯／维尔电报在随后二十年间被迅速部署。第一条跨大西洋电报电缆于 １８６６ 年 ０７ 月 ２７ 日成功完成，使美国与英国之间首次实现了跨大西洋电报通信。电报在其时代对改变社会、通信和商业所产生的影响，与今日个人电脑所产生的影响相当。
 #BLDG_Telephone_Company
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Industrialization III advance=TECH_Industrialization_III> 
+^{前置条件:}
+^$LINK<工业化 III 科技=TECH_Industrialization_III> 
 ^
-^*Required resource must be within the city's limit
+^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 2 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 2 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^每回合额外提供 ２ 点$LINK<文化=GCON_Culture>。
+^本城市获得 ２ 个$LINK<笑脸=GCON_Happy_Faces>。(More...)
 #DESC_BLDG_Telephone_Company
-^Credit for inventing the electric telephone remains in dispute. As with other great inventions such as radio, television, light bulb, and computer, there were several inventors who did pioneer experimental work on voice transmission over a wire and improved on each other's ideas. Innocenzo Manzetti, Antonio Meucci, Johann Philipp Reis, Elisha Gray, Alexander Graham Bell, and Thomas Edison, among others, have all been credited with pioneer work on the telephone. A Hungarian engineer, Tivadar Pusk谩s invented the Telephone exchange in １８７６. The early history of the telephone is a confusing morass of claim and counterclaim, which was not clarified by the huge mass of lawsuits which hoped to resolve the patent claims of individuals. The Bell and Edison patents, however, were forensically victorious and commercially decisive.
-
-
-
+^电动电话的发明权仍存争议。与其他伟大发明（如无线电、电视、电灯和计算机）一样，有多位发明家对通过电线传输语音进行了先驱性的实验研究，并在彼此的想法上加以改进。伊诺琴佐·曼泽蒂、安东尼奥·梅乌奇、约翰·菲利普·赖斯、伊莱沙·格雷、亚历山大·格雷厄姆·贝尔，以及 Thomas Edison 等人，均被认为是电话的先驱者。匈牙利工程师蒂瓦达尔·普什卡什于 １８７６ 年发明了电话交换机。电话的早期历史是一片充满声明与反驳的混乱局面，而众多希望解决个人专利声明的诉讼也未能澄清这一局面。然而，贝尔与爱迪生的专利在法庭上获得了胜利，在商业上也具有决定性意义。
 #BLDG_Textile_Plant
-^{Type}: Wonder
-^{Prerequisites}:
-^$LINK<International Markets advance=TECH_Intl_Markets>; $LINK<Cotton Plantation=BLDG_Cotton_Plantation>
-^$LINK<Cotton=GOOD_Cotton> within the city's radius
-^{Benefits}:
-^Gives 2 extra $LINK<shields=GCON_Shields> per turn.
-^Gives 5 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^Increases $LINK<shields=GCON_Shields> and $LINK<trade=GCON_Trade> in adjacent waters.
-^Increases $LINK<luxury=GCON_Happy_Faces> and $LINK<tax=GCON_Commerce> output by 50% in this city.
-^Doubles the $LINK<happiness value=GCON_Happy_Faces> of all $LINK<Cotton Plantations=BLDG_Cotton_Plantation>.
-^{Auto-produces}:
-^1 $LINK<raw materials=PRTO_Raw_Materials> every four (4) turns. (More...)
-
+^{类型}:奇观
+^{前置条件:}
+^$LINK<国际市场科技=TECH_Intl_Markets>;$LINK<棉花种植园=BLDG_Cotton_Plantation>
+^$LINK<棉花=GOOD_Cotton> 必须在城市范围内
+^{效果:}
+^每回合额外提供 ２ 点$LINK<工业=GCON_Shields>。
+^每回合额外提供 ５ 点$LINK<文化=GCON_Culture>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^增加邻近水域的$LINK<工业=GCON_Shields>与$LINK<贸易=GCON_Trade>。
+^本城市$LINK<奢侈品=GCON_Happy_Faces>与$LINK<税收=GCON_Commerce>产出提高 ５０％。
+^使所有$LINK<棉花种植园=BLDG_Cotton_Plantation>的$LINK<快乐值=GCON_Happy_Faces>翻倍。
+^{自动生产:}
+^每 ４ 回合自动生产 １ 单位$LINK<原材料=PRTO_Raw_Materials>。(More...)
 #DESC_BLDG_Textile_Plant
-^The United States, with sales of $4.9 billion, and Africa, with sales of $2.1 billion, are the largest exporters of raw cotton. Total international trade is $12 billion. Africa's share of the cotton trade has doubled since 1980. Neither area has a significant domestic textile industry, textile manufacturing having moved to developing nations in Eastern and South Asia such as India and China. In Africa cotton is grown by numerous small holders. Dunavant Enterprises, based in Memphis, Tennessee, is the leading cotton broker in Africa with hundreds of purchasing agents. It operates cotton gins in Uganda, Mozambique, and Zambia. In Zambia it often offers loans for seed and expenses to the 180,000 small farmers who grow cotton for it, as well as advice on farming methods. Cargill also purchases cotton in Africa for export.
-
-
-
+^美国（销售额 ４９ 亿美元）与非洲（销售额 ２１ 亿美元）是最大的原棉出口国。国际贸易总额为 １２０ 亿美元。自 １９８０ 年以来，非洲在棉花贸易中所占份额已翻倍。但这两个地区都没有重要的国内纺织工业，纺织制造业已转移到南亚与东亚的发展中国家，如印度和中国。在非洲，棉花由众多小农户种植。总部位于田纳西州孟菲斯的杜纳文企业公司是非洲领先的棉花经纪商，拥有数百名采购代理。它在乌干达、莫桑比克和赞比亚运营轧棉厂。在赞比亚，它经常向为其种植棉花的 １８ 万名小农户提供种子和开支贷款，并提供耕作方法建议。嘉吉公司也在非洲采购棉花用于出口。
 #BLDG_Theory_of_Relativity
-^{Type}: Wonder
+^{类型}:奇观
 ^
-^{Prerequisites}:
-^$LINK<Advanced Physics advance=TECH_Adv_Physics>; $LINK<Research Lab=BLDG_Research_Lab> 
+^{前置条件:}
+^$LINK<高等物理科技=TECH_Adv_Physics>;$LINK<研究实验室=BLDG_Research_Lab> 
 ^
-^*Required resource must be within the city's limit
+^^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 2 extra $LINK<shields=GCON_Shields> per turn.
-^Gives 4 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^Increases $LINK<research=GCON_Research> output by 50% in this city.
-^$LINK<Great Discovery=GCON_Discovery> bonus (More...)
-
+^{效果:}
+^每回合额外提供 ２ 点$LINK<工业=GCON_Shields>。
+^每回合额外提供 ４ 点$LINK<文化=GCON_Culture>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^本城市$LINK<科研=GCON_Research>产出提高 ５０％。
+^$LINK<伟大发现=GCON_Discovery>加成(More...)
 #DESC_BLDG_Theory_of_Relativity
-^Albert Einstein in the years from 1905 to 1915 produced several ground breaking papers on the physics concepts known
-as the Special and  General Theories of Relativity. These theories deal with gravity, the speed of light, spacetime,
-and the movement of sub-atomic particles.
-
-
+^阿尔伯特·爱因斯坦于 １９０５ 至 １９１５ 年间发表了一系列关于相对论——即狭义相对论与广义相对论——这一物理概念的具有开创性的论文。这些理论涉及引力、光速、时空以及亚原子粒子的运动。
 
 #BLDG_Union_Defense_Force
-^{Type}: Wonder
+^{类型}:奇观
 ^
-^{Prerequisites}:
-^$LINK<The Great War advance=TECH_The_Great_War>; $LINK<British South Africa Co.=BLDG_British_South_Africa>; $LINK<British Constitutional Monarchy government form=GOVT_Const_Monarchy> 
+^{前置条件:}
+^$LINK<大战科技=TECH_The_Great_War>;$LINK<英国南非公司=BLDG_British_South_Africa>;$LINK<英国君主立宪政体=GOVT_Const_Monarchy> 
 ^
-^$LINK<British S. Africa=GOOD_S_Africa> resource within the city's radius.
+^$LINK<英国南非资源=GOOD_S_Africa> 必须在城市范围内。
 ^
-^{Benefits}:
-^Allows $LINK<veteran=GCON_Experience> ground units to be produced in this city. Troops at these locations heal in 1 turn and may also upgrade here if their upgrade path allows.
-^Gives 1 extra $LINK<shield=GCON_Shields> and $LINK<culture=GCON_Culture> per turn.
-^Increases chance of a $LINK<Great military leader=GCON_Leaders> appearing.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^Doubles city defenses. 
+^{效果:}
+^允许在本城市生产$LINK<老兵=GCON_Experience>地面单位。这些位置的部队 １ 回合即可回复,且在升级路线允许的情况下可在此升级。
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>和$LINK<文化=GCON_Culture>。
+^增加$LINK<伟大军事领袖=GCON_Leaders>出现的几率。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^本城市防御力翻倍。
 ^
-^{Autoproduces}: $LINK<British S African Inf WW1=PRTO_S_African_Infantry_WW1> every six (6) turns (More...)
-
+^{自动生产:}:每 ６ 回合自动生产 １ 名$LINK<英国南非一战步兵=PRTO_S_African_Infantry_WW１>(More...)
 #DESC_BLDG_Union_Defense_Force
-^After the Union of South Africa was formed in 1910, General Jan Smuts, the Union's first Minister of Defence, placed a high priority on creating a unified military out of the separate armies of the union's four provinces. The Defence Act (No. 13) of 1912 established a Union Defence Force (UDF) that included a Permanent Force (or standing army) of career soldiers, an Active Citizen Force (ACF) of temporary conscripts and volunteers as well as a Cadet organization. The 1912 law also obligated all white males between seventeen and sixty years of age to serve in the military, but the law was not strictly enforced as there were a large number of volunteers. Instead, half of the white males aged from 17 to 25 were drafted by lots into the ACF. Initially, the Permanent Force consisted of five regular mounted regiments and a small artillery section. In 1913 and 1914, the new 23,400-member Citizen Force was called on to suppress several industrial strikes on the Witwatersrand. When the First World War broke out in 1914, the South African government chose to join the war on the side of the Allies. General Louis Botha, the then prime minister, faced widespread Afrikaner opposition to fighting alongside Great Britain so soon after the Second Boer War and had to put down a revolt by some of the more militant elements before he could send an expeditionary force of some 67,000 troops to invade German South-West Africa (now Namibia). The German troops stationed there eventually surrendered to the South African forces in July 1915. (In 1920 South Africa received a League of Nations mandate to govern the former German colony and to prepare it for independence within a few years.)
-
-
+^南非联邦于 １９１０ 年成立后,联邦首任国防部长扬·史穆茨将军便将建立一支统一军队列为首要任务,以整合联邦四个省份原本各自独立的军队。１９１２ 年《国防法案》(第 １３ 号)建立了南非国防军(UDF),其成员包括一支由职业军人组成的常备军(Permanent Force,即常驻军)、一支由临时征召兵和志愿者组成的现役公民军(ACF),以及一个学员组织。该 １９１２ 年法律还规定所有 １７ 至 ６０ 岁之间的白人男性均有义务服兵役,但由于志愿者众多,该法并未被严格执行。取而代之的做法是,通过抽签方式将 １７ 至 ２５ 岁白人男性中的一半征召入现役公民军。最初,常备军由五个正规骑兵团和一个小型的炮兵连组成。１９１３ 至 １９１４ 年间,新成立的、拥有 ２３,４００ 名成员的公民军被调去镇压威特沃特斯兰德地区的数起工人罢工。１９１４ 年一战爆发后,南非政府选择加入协约国一方。时任总理路易斯·博塔将军面对广泛的阿非利卡人对与英国并肩作战的反对——毕竟距第二次布尔战争结束仅过了很短时间——他不得不先平定一些更为激进分子的叛乱,然后才得以派遣一支约 ６７,０００ 人的远征军入侵德属西南非洲(今纳米比亚)。驻守该地的德军最终于 １９１５ 年 ７ 月向南非部队投降。(于 １９２０ 年,南非获得国际联盟的授权托管前德国殖民地,并在数年内为其独立做准备。)
 
 #BLDG_US_Naval_Academy
-^{Type}: Pre-placed wonder in Washington
+^{类型}:华盛顿预置奇观
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> and $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>和$LINK<文化=GCON_Culture>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
 ^
-^{Negatives}:
-^Obsoletes with $LINK<The Great War advance=TECH_The_Great_War>.
+^{负面效果:}
+^随$LINK<大战科技=TECH_The_Great_War>而过时。
 ^
-^{Auto-produces}:
-^One $LINK<U.S. Marine unit=PRTO_US_Marine> every twenty (20) turns. (More...)
-
+^{自动生产:}
+^每 ２０ 回合自动生产 １ 名$LINK<美国海军陆战队=PRTO_US_Marine>。(More...)
 #DESC_BLDG_US_Naval_Academy
-^The United States Naval Academy (USNA), founded in 1845, is an institution for the undergraduate education of
-officers of the  United States Navy and Marine Corps and is located in Annapolis, Maryland. The Academy is often
-referred to simply as "Annapolis"  although naval officers normally refer to it in conversation as "the Academy," "the
-Yard," or "the Boat School." Navy enlisted  men and Cadets from the Air Force Academy and the U.S. Military Academy
-(West Point), USNA's traditional rivals, often refer to the  Naval Academy as "Canoe U" and "Shipwreck Tech." Prior to
-World War II almost all U.S. Naval Officers came from the Naval  Academy. The Academy's motto is [ex scientia tridens],
-which is Latin for "from knowledge, seapower".
+^美国海军学院(USNA)创立于 １８４５ 年,是培养美国海军及海军陆战队初级军官的本科教育机构,位于马里兰州安纳波利斯。该学院通常被简称为安纳波利斯,然而海军军官在交谈中通常称之为学院、院子或船校。海军士兵及来自空军学院与美国陆军学院(西点军校)——即海军学院传统上的竞争对手——的学员,常常戏称海军学院为独木舟大学和沉船技校。二战以前,几乎所有美国海军军官均出自海军学院。学院的格言是[ex scientia tridens],拉丁语意为源自知识,海上力量。
 ^
-
-
 
 #BLDG_Game_Reserve
-^{Type}: Wonder
+^{类型}:奇观
 ^
-^{Prerequisites}:
-^$LINK<Conservationism advance=TECH_Conservationism>; $LINK<Colonial Government Building=BLDG_Colonial_Govt> 
+^{前置条件:}
+^$LINK<自然保护主义科技=TECH_Conservationism>;$LINK<殖民政府大楼=BLDG_Colonial_Govt> 
 ^
-^$LINK<Big Game resource=GOOD_Lions> within the city's radius
+^$LINK<大猎物资源=GOOD_Lions> 必须在城市范围内
 ^
-^{Benefits}:
-^Gives 2 extra $LINK<shields=GCON_Shields> per turn.
-^Gives 5 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in every city.
-^Increases $LINK<luxury=GCON_Happy_Faces> output by 50% in this city.
-^Doubles happiness effect of all $LINK<Museum=BLDG_Museum>. (More...)
-
+^{效果:}
+^每回合额外提供 ２ 点$LINK<工业=GCON_Shields>。
+^每回合额外提供 ５ 点$LINK<文化=GCON_Culture>。
+^每座城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^本城市$LINK<奢侈品=GCON_Happy_Faces>产出提高 ５０％。
+^使所有$LINK<博物馆=BLDG_Museum>的快乐效果翻倍。(More...)
 #DESC_BLDG_Game_Reserve
-^A game reserve is an area of land set aside for maintenance of wildlife for tourism or hunting purposes. Many game reserves are located in Africa. Most are open to the public, and tourists commonly take sightseeing safaris or hunt wild game. A game reserve is more than just a piece of land or a place to keep wildlife; it is a place where ecosystems are protected and conservation is a key. Indigenous wildlife in its natural habitat makes for an ideal situation as this helps in providing an environment where growth in numbers at a natural rate can occur. Some game reserves boast more than one ecosystem, sometimes even five, ranging from valley bushveld, savannah grassland and fynbos to riverine forest and acacia woodland; this provides a dramatic improvement on the types of wildlife that are present and the numerous species of birds that thrive on in these environments. The biggest attraction is the Big Five game (Africa) - rhinoceros, elephant, buffalo, leopard and lion, named so because of the difficulty in hunting them and not their size[1], which is why the leopard is on the list and the hippopotamus is not. The Eastern Cape of South Africa is one of the most popular safari destinations in the world as it enjoys a malaria-free environment along with a vast variety of wildlife. Photo Safari is the term more commonly used for game reserves as it makes a point that no hunting is involved. Although there is a new game reserve opening in the Western Cape of South Africa, near Mossel Bay, Gondwana Game Reserve, which is a first with having free-roaming Big Five game in this area.
-
-
+^野生动物保护区是一片专门划拨用于维护野生动植物的土地,以供观光旅游或狩猎之用。许多野生动物保护区位于非洲。大多数向公众开放,游客通常乘坐观光狩猎之旅或狩猎野生动物。野生动物保护区不仅是一片土地或一个圈养野生动物的场所;它还是一个生态系统受到保护、保护工作是关键的地方。在自然栖息地的本土野生动植物构成了理想的环境,因为这有助于在自然增长率下实现数量的增长。一些野生动物保护区拥有不止一种生态系统,有时甚至达到五种之多,从山谷灌丛、稀树草原草地与凡波斯植被到河岸森林与金合欢林地皆有;这极大地丰富了当地野生动物的种类以及在这些环境中繁衍生息的众多鸟类品种。最吸引人的当属非洲五大兽——犀牛、大象、水牛、豹与狮子,它们因难以狩猎而得名,而非因体型庞大[１],这也解释了为何豹入选而河马未入选。南非东开普省是世界最受欢迎的狩猎旅游目的地之一,这里不仅无疟疾危害,还拥有种类繁多的野生动物。摄影狩猎是野生动物保护区更常用的术语,因为它强调了不涉及狩猎活动。尽管南非西开普省、莫塞尔湾附近新开设了一家野生动物保护区——冈瓦纳野生动物保护区——它首创了该地区拥有自由活动的五大兽的先例。
 
 #BLDG_Vineyard
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Agricultural Refining advance=TECH_Agricultural_Refining> 
+^{前置条件:}
+^$LINK<农业精炼科技=TECH_Agricultural_Refining> 
 ^
-^$LINK<Wine=GOOD_Wine> within the city's radius
+^$LINK<葡萄酒=GOOD_Wine> 必须在城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 3 extra $LINK<culture=GCON_Culture> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^每回合额外提供 ３ 点$LINK<文化=GCON_Culture>。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。(More...)
 #DESC_BLDG_Vineyard
-^A winery is a building or property that produces wine, or a business involved in the production of wine, such as a wine company. Some wine companies own many wineries. Besides wine making equipment, larger wineries may also feature warehouses, bottling lines, laboratories, and large expanses of tanks known as tank farms. Wineries typically employ winemakers to produce various wines from grapes by following the winemaking process. The grapes may be from vineyards owned by the winery or may be bought in from other locations. Many wineries also give tours and have cellar doors or tasting rooms where customers can taste wines before they make a purchase.
-
-
+^葡萄酒厂是指生产葡萄酒的建筑或场所,亦指从事葡萄酒生产的业务,如葡萄酒公司。一些葡萄酒公司拥有多家酒庄。除酿酒设备外,规模较大的酒庄还可能设有仓库、灌装线、实验室以及被称为罐区的大面积储罐。酒庄通常聘请酿酒师遵循酿酒工艺,利用葡萄酿制各类葡萄酒。所用葡萄可能来自酒庄自有的葡萄园,也可能从其他产地购入。许多酒庄还提供参观服务,并设有酒窖门或品酒室,顾客在购买前可先品尝葡萄酒。
 
 #BLDG_Research_Lab
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<University=BLDG_University> 
+^{前置条件:}
+^$LINK<大学=BLDG_University> 
 ^
-^*Required resource must be within the city's limit
+^^*所需资源必须位于城市范围内
 ^
-^{Benefits}:
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city.
-^Increases $LINK<research=GCON_Research> output by 50% in this city. (More...)
-
+^{效果:}
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
+^本城市$LINK<科研=GCON_Research>产出提高 ５０％。(More...)
 #DESC_BLDG_Research_Lab
-^A laboratory (informally, lab) is a facility that provides controlled conditions in which scientific research, experiments, and measurement may be performed. The title of laboratory is also used for certain other facilities where the processes or equipment used are similar to those in scientific laboratories.
-
-
+^实验室(口语中简称 lab)是提供受控条件的设施,可在其中进行科学研究、实验与测量。实验室一词也用于某些其他设施,这些设施中所使用的工艺或设备与科研实验室中使用的相类似。
 
 #BLDG_Coffee_Plantation
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Agricultural Refining advance=TECH_Agricultural_Refining> 
+^{前置条件:}
+^$LINK<农业精炼科技=TECH_Agricultural_Refining> 
 ^
-^$LINK<Coffee=GOOD_Coffee> within the city's radius
+^$LINK<咖啡=GOOD_Coffee> 必须在城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。(More...)
 #DESC_BLDG_Coffee_Plantation
-^Coffee is usually propagated by seeds. The traditional method of planting coffee is to put 20 seeds in each hole at the beginning of the rainy season; half are eliminated naturally. Coffee is often intercropped with food crops, such as corn, beans, or rice, during the first few years of cultivation. The two main cultivated species of the coffee plant are Coffea canephora and Coffea arabica. Arabica coffee (from C. arabica) is considered more suitable for drinking than robusta coffee (from C. canephora); robusta tends to be bitter and have less flavor than arabica. For this reason, about three-quarters of coffee cultivated worldwide is C. arabica. However, C. canephora is less susceptible to disease than C. arabica and can be cultivated in environments where C. arabica will not thrive. Robusta coffee also contains about 40-50% more caffeine than arabica. For this reason, it is used as an inexpensive substitute for arabica in many commercial coffee blends. Good quality robustas are used in some espresso blends to provide a better foam head and to lower the ingredient cost. Other cultivated species include Coffea liberica and Coffea esliaca, believed to be indigenous to Liberia and southern Sudan, respectively. Most arabica coffee beans originate from either Latin America, eastern Africa, Arabia, or Asia. Robusta coffee beans are grown in western and central Africa, throughout southeast Asia, and to some extent in Brazil. Beans from different countries or regions usually have distinctive characteristics such as flavor, aroma, body, and acidity. These taste characteristics are dependent not only on the coffee's growing region, but also on genetic subspecies (varietals) and processing. Varietals are generally known by the region in which they are grown, such as Colombian, Java or Kona.
-
-
+^咖啡通常以种子繁殖。传统的种植方法是在雨季初于每个穴中播下 ２０ 颗种子,其中一半会自然淘汰。在最初几年里,咖啡常与玉米、豆类或稻米等粮食作物间作。咖啡树主要的两个栽培品种为中果咖啡(Coffea canephora)与阿拉比卡种(Coffea arabica)。阿拉比卡咖啡(源自 C. arabica)被认为比罗布斯塔咖啡(源自 C. canephora)更适宜饮用;罗布斯塔往往味道较为苦涩,风味不及阿拉比卡。因此,全球栽培的咖啡约有四分之三为 C. arabica。然而,C. canephora 较 C. arabica 更不易感染病害,且能在 C. arabica 无法茁壮生长的环境中栽培。罗布斯塔咖啡所含咖啡因也比阿拉比卡多出约 ４０—５０％。因此,它在许多商用咖啡拼配中被用作阿拉比卡的廉价替代品。优质的罗布斯塔会被用于某些意式拼配中,以获得更佳的泡沫口感并降低原料成本。其他栽培品种包括大咖啡(Coffea liberica)和埃塞俄比亚咖啡(Coffea esliaca),分别被认为原产于利比里亚和苏丹南部。大部分阿拉比卡咖啡豆来自拉丁美洲、东非、阿拉伯半岛或亚洲。罗布斯塔咖啡豆则产于中西非、整个东南亚,并在巴西有少量种植。来自不同国家或地区的豆子通常具有独特的特征,如风味、香气、口感和酸度。这些口味特征不仅取决于咖啡的种植地区,还取决于基因亚种(品种)及加工工艺。品种通常以其产地命名,如哥伦比亚、爪哇或科纳。
 
 #BLDG_Tea_Plantation
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Agricultural Refining advance=TECH_Agricultural_Refining> 
+^{前置条件:}
+^$LINK<农业精炼科技=TECH_Agricultural_Refining> 
 ^
-^$LINK<Tea=GOOD_Tea> within the city's radius
+^$LINK<茶叶=GOOD_Tea> 必须在城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。(More...)
 #DESC_BLDG_Tea_Plantation
-^Camellia sinensis is an evergreen plant that grows mainly in tropical and sub-tropical climates. Nevertheless, some varieties can also tolerate marine climates and are cultivated as far north as Cornwall on the UK mainland and Seattle in the United States. In addition to a zone 8 climate or warmer, tea plants require at least 50 inches of rainfall a year and prefer acidic soils. Many high-quality tea plants are cultivated at elevations of up to 1500 meters (5,000 ft): at these heights, the plants grow more slowly and acquire a better flavour. Only the top 1-2 inches of the mature plant are picked. These buds and leaves are called flushes. A plant will grow a new flush every seven to ten days during the growing season. A tea plant will grow into a tree if left undisturbed, but cultivated plants are pruned to waist height for ease of plucking. Two principal varieties are used: the small-leaved China plant (C. sinensis sinensis), used for most Chinese, Formosan and Japanese teas (but not Pu-erh); and the large-leaved Assam plant (C. sinensis assamica), used in most Indian and other teas (but not Darjeeling). Within these botanical varieties, especially the small-leaved China plant, there are many traditional strains and modern clonal varieties. Leaf size is the chief criterion for the classification of tea plants:[12] tea is classified into (1) Assam type, characterized by the largest leaves; (2) China type, characterized by the smallest leaves; and (3) Cambod, characterized by leaves of intermediate size.
-
-
+^茶树(Camellia sinensis)是一种常绿植物,主要生长于热带及亚热带气候。然而,某些品种也能耐受海洋性气候,最北可在英国本土的康沃尔郡及美国的西雅图种植。除需要 ８ 区或更温暖的气候外,茶树每年至少需要 ５０ 英寸的降雨量,且偏好酸性土壤。许多高品质茶树种植在海拔最高 １５００ 米(５,０００ 英尺)的地区:在此高度,茶树生长较慢,风味更佳。采摘时只取成熟植株顶部的 １—２ 英寸。这些嫩芽和叶片被称为新梢。在生长季节,茶树每七到十天便会长出新梢。如不扰动,茶树会长成乔木,但栽培中通常将其修剪至齐腰高度以便采摘。主要使用两个品种:小叶的中国种(C. sinensis sinensis),用于大多数中国、台湾和日本茶(普洱除外);大叶的阿萨姆种(C. sinensis assamica),用于大多数印度及其他茶(大吉岭除外)。在这些植物学品种内,特别是小叶的中国种,有许多传统品系及现代无性繁殖品种。叶片大小是茶树分类的主要依据[１２]:茶可分为(１)阿萨姆型,以最大叶片为特征;(２)中国型,以最小叶片为特征;(３)柬埔型,以中等大小的叶片为特征。
 
 #BLDG_Tobacco_Plantation
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Agricultural Refining advance=TECH_Agricultural_Refining> 
+^{前置条件:}
+^$LINK<农业精炼科技=TECH_Agricultural_Refining> 
 ^
-^$LINK<Tobacco=GOOD_Tobacco> within the city's radius
+^$LINK<烟草=GOOD_Tobacco> 必须在城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。(More...)
 #DESC_BLDG_Tobacco_Plantation
-^Tobacco is cultivated similar to other agricultural products. Seeds were at first quickly scattered onto the soil. However, young plants came under increasing attack from flea beetles (Epitrix cucumeris or Epitrix pubescens), which caused destruction of half the tobacco crops in United States in 1876. By 1890 successful experiments were conducted that placed the plant in a frame covered by thin fabric. Today, tobacco is sown in cold frames or hotbeds, as their germination is activated by light. In the United States, tobacco is often fertilized with the mineral apatite, which partially starves the plant of nitrogen to produce a more desired flavor. Apatite, however, contains radium, lead 210, and polonium 210 - which are known radioactive carcinogens. After the plants have reached relative maturity, they are transplanted into the fields, in which a relatively large hole is created in the tilled earth with a tobacco peg. Various mechanical tobacco planters where invented in the nineteenth and twentieth to automate the process: making the hole, fertilizing it, guiding the plant in - all in one motion. Tobacco is cultivated annually, and can be harvested in several ways. In the oldest method, the entire plant is harvested at once by cutting off the stalk at the ground with a sickle. In the nineteenth century, bright tobacco began to be harvested by pulling individual leaves off the stalk as they ripened. The leaves ripen from the ground upwards, so a field of tobacco may go through several so-called "pullings," more commonly known as topping (topping always refers to the removal of the tobacco flower before the leaves are systematically removed and, eventually, entirely harvested. As the industrial revolution took hold, harvesting wagons used to transport leaves were equipped with man-powered stringers, an apparatus which used twine to attach leaves to a pole. In modern times large fields are harvested by a single piece of farm equipment, although topping the flower and in some cases the plucking of immature leaves is still done by hand.
-
-
+^烟草的种植与其他农产品类似。起初,种子被迅速撒播于土壤中。然而,幼苗日益受到跳甲(Epitrix cucumeris 或 Epitrix pubescens)的侵害,这些害虫于 １８７６ 年使美国一半的烟草作物遭受毁灭。到 １８９０ 年,人们成功进行了将植株置于覆盖薄布的框架中的实验。如今,烟草被播种于冷床或温床,因为它们的萌发需要光照激活。在美国,烟草常常施用矿物磷灰石作为肥料,这种做法部分地使植株氮素匮乏,从而产生更为理想的风味。然而,磷灰石含有镭、铅 ２１０ 和钋 ２１０——这些都是已知的放射性致癌物。当植株长到相对成熟后,便被移栽到大田中,在已耕作的土壤上用烟扦打出一个较大的洞穴。十九世纪和二十世纪发明了各种机械化烟草移栽机,使挖穴、施肥、引导植株栽入等流程一次性完成。烟草每年种植一次,可以多种方式采收。在最古老的方法中,整株烟草一次采收,即在地面用镰刀割断茎秆。在十九世纪,亮黄烟开始改为在叶片成熟时,逐片从茎秆上摘取。叶片自下而上成熟,因此一片烟田可能要经过数次所谓的采摘,通常被称为打顶(打顶始终指在叶片被系统采收并最终全部收获之前去除烟草花蕾)。随着工业革命的到来,用于运送叶片的采收车配备了人力穿叶机,这种装置使用麻绳将叶片绑在杆子上。在现代,大面积田地由一台农机完成采收,然而打顶仍……
 
 #BLDG_Tin_Mine
-^{Type}: Improvement
+^{类型}:改良设施
 ^
-^{Prerequisites}:
-^$LINK<Advanced Mining Techniques advance=TECH_Adv_Mining_Techniques>; $LINK<Financial Institution=BLDG_Bank> 
+^{前置条件:}
+^$LINK<先进采矿技术科技=TECH_Adv_Mining_Techniques>;$LINK<金融机构=BLDG_Bank> 
 ^
-^$LINK<Tin=GOOD_Tin> within the city's radius
+^$LINK<锡=GOOD_Tin> 必须在城市范围内
 ^
-^{Benefits}:
-^Gives 1 extra $LINK<shield=GCON_Shields> per turn.
-^Gives 1 $LINK<happy face=GCON_Happy_Faces> in this city. (More...)
-
+^{效果:}
+^每回合额外提供 １ 点$LINK<工业=GCON_Shields>。
+^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。(More...)
 #DESC_BLDG_Tin_Mine
-^Tin is produced by reducing the ore with coal in a reverberatory furnace. This metal is a relatively scarce element with an abundance in the Earth's crust of about 2 ppm, compared with 94 ppm for zinc, 63 ppm for copper, and 12 ppm for lead. Most of the world's tin is produced from placer deposits. The only mineral of commercial importance as a source of tin is cassiterite (SnO2), although small quantities of tin are recovered from complex sulfides such as stannite, cylindrite, franckeite, canfieldite, and teallite. Secondary, or scrap, tin is also an important source of the metal.
-
-
+^锡是通过在反射炉中用煤炭还原矿石而生产的。这种金属是一种相对稀少的元素,在地壳中的丰度约为 ２ ppm,而锌为 ９４ ppm,铜为 ６３ ppm,铅为 １２ ppm。世界上大部分锡产自砂矿床。唯一具有商业价值、可作为锡来源的矿物是锡石(SnO２),尽管也可从诸如黝锡矿、圆柱锡矿、辉锑锡铅矿、黑硫银锡矿和辉锑锡铅矿等复杂硫化物中回收少量锡。次级锡或废锡也是该金属的重要来源。
 
 #BLDG_Coffee_Trade
 ^{Type}: Wonder
