@@ -22139,249 +22139,249 @@ generators to power the gun and the tow.
 
 
 
-#PRTO_FK17
-^The 7.7cm FK 17 Field Gun is the third generation medium artillery unit available to Germany and Austro-Hungary. It cannot be upgraded.
+#PRTO_FK１７
+^７.７cm FK １７ 野战炮是德国与奥匈帝国可用的第三代中型火炮单位。无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成
 ^
-^Click $LINK<here=GCON_Arty_German> to learn more about artillery units for Germany. 
+^点击$LINK<此处=GCON_Arty_German>了解德国炮兵单位的更多信息。 
 ^
-^The 7.7cm Field Gun is an upgrade of the $LINK<7.7cm FK 96 Field Gun=PRTO_FK96>. (More...)
+^７.７cm 野战炮是$LINK<７.７cm FK ９６ 野战炮=PRTO_FK９６>的升级型号。(More...)
 
 #DESC_PRTO_FK１７
-^{General Characteristics}:
+^{总体规格:}
 ^
-^Weight: １,３１８ kilograms (２,９１０ lb) 
-^Barrel: length ２.６９５ metres (８.８４ ft) L/３５ 
-^Shell: separate loading, cased charge 
-^Caliber: ７７ mm (３ in) 
-^Breech: horizontal sliding block 
-^Recoil: hydro-spring 
-^Carriage: box trail 
-^Elevation: -１０掳 to +４０掳 
-^Muzzle velocity: ５４５ m/s (１,７８８ ft/s) 
-^Effective range: ９,１００ metres (１０,０００ yd) (HE shell) 
-^Maximum range: １０,７００ metres (１１,７００ yd) (gas shell)
+^重量:１,３１８ 千克（２,９１０ 磅） 
+^炮管:长度 ２.６９５ 米（８.８４ 英尺） L/３５ 
+^弹药:分装式,药包 
+^口径:７７ mm（３ 英寸） 
+^炮闩:水平滑动式 
+^后坐:液压弹簧式 
+^炮架:箱式炮架 
+^仰角:-１０° 至 +４０° 
+^初速:５４５ m/s（１,７８８ ft/s） 
+^有效射程:９,１００ 米（１０,０００ 码）（榴弹） 
+^最大射程:１０,７００ 米（１１,７００ 码）（毒气弹）
 
 
 
 
-#PRTO_10.5cm98
-^The 10.5 cm Light Field Howitzer Model 98 (abbreviated: 10.5 cm le FH 98) is a first generation, German designed heavy artillery
-unit. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Krupp M05 12cm Howitzer=PRTO_12cm>.
+#PRTO_１０.５cm９８
+^１０.５ cm 轻型野战榴弹炮 Model ９８（缩写:１０.５ cm le FH ９８）是德国设计的首款第一代重型火炮
+^单位。它$LINK<升级=GCON_Upgrade>为$LINK<克虏伯 M０５ １２cm 榴弹炮=PRTO_１２cm>。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成
 ^
-^Click $LINK<here=GCON_Arty_German> to learn more about artillery units for Germany. 
+^点击$LINK<此处=GCON_Arty_German>了解德国炮兵单位的更多信息。 
 ^
-^At the end of the 19th Century, the major powers were introducing field howitzers to provide a curved trajectory, high explosive shell, capability for their artillery. Initially, Germany was reluctant to take this line, believing that yet one more equipment would complicate her field artillery organisation. Consequently, an attempt was made to solve the problem by producing suitable ammunition for the field gun. This was not successful, so a new howitzer was rapidly produced. (More...)
+^十九世纪末,各大列强正在引入野战榴弹炮,以便为其炮兵提供曲线弹道和高爆弹药的射击能力。起初,德国不愿采纳这一路线,认为再添一种装备只会让其野战炮兵编制更加复杂。因此,曾尝试通过为野战炮生产合适的弹药来解决此问题,但未获成功,于是迅速研发了一款新型榴弹炮。(More...)
 
 #DESC_PRTO_１０.５cm９８
-^The breech action was of the single motion type, and so an improvement on the field gun, the ７,７ cm FK ９６, adopted a little earlier. Cocking, firing and cartridge extricating mechanisms were also included. The Model ９８ could not be traversed independently of the carriage. The rate of fire was slightly less than that of the field gun. Recoil arrangements were the same; i.e. a wire rope brake and a trail spade. There were seven charges and the muzzle velocity of ３００ m/sec was achieved when all seven were fired.
+^炮闩动作为单动式,因此是早前稍晚才采用的野战炮 ７,７ cm FK ９６ 的改进型号。还包括了击发、发射和药筒抽取机构。Model ９８ 无法独立于炮架进行方向射界。射速略低于野战炮。后坐装置相同;即钢丝绳制动器和尾犁。共有七级装药,全部使用时可达到 ３００ m/sec 的初速。
 ^
-^{General Characteristics}:
-^Weight of projectile: １５,７ kg (３４,６ lb)
-^Muzzle velocity: ３０２ m/sec (９９１ ft/sec)
-^Calibre: １０,５ cm (４,１３ in)
-^Maximum range: ５ ９００ m (６ ４５２ yds)
-^Traverse: Nil
-^Elevation: -１０掳 to +４０掳
-^Weight in action: １ ０９０ kg (１,１ tons). The design  of the １０.５cm field howitzer was pretty standard. The barrel was
-short - partly to keep the weight down. The recoil mechanism was based on a combination of springs and fluid
-(glycerin). The breech was of the single motion wedge block type. The aiming instruments were also standard, with an
-elevation drum, marked both in degrees, and with three different meter scales (for the three different types of
-ammunition: HE, Shrapnel and HE/Shrapnel) and a dial sight both for direct and indirect fire.
+^{总体规格:}
+^弹丸重量:１５,７ kg（３４,６ 磅）
+^初速:３０２ m/sec（９９１ ft/sec）
+^口径:１０,５ cm（４,１３ 英寸）
+^最大射程:５ ９００ m（６ ４５２ 码）
+^方向射界:无
+^仰角:-１０° 至 +４０°
+^战斗全重:１ ０９０ kg（１,１ 吨）。１０.５cm 野战榴弹炮的设计相当标准。炮管较短——部分目的是降低重量。后坐机构基于弹簧与流体
+（甘油）的组合。炮闩为单动式楔形块式。瞄准器具亦为标准配置,配有仰角鼓,以度为单位标记,并配有三种不同的米制刻度
+（对应三种不同弹药:榴弹、榴霰弹和榴霰/榴弹复合弹）以及用于直接和间接射击的表尺。
 
 
 
-#PRTO_10.5cm09
-^The 10.5 cm Light Field Howitzer Model 98/09 (abbreviated: 10.5 cm le FH 98/09) is the second generation heavy
-artillery unit available to Germany and Austro-Hungary. It does not upgrade.
+
+
+#PRTO_１０.５cm０９
+^１０.５ cm 轻型野战榴弹炮 Model ９８/０９（缩写:１０.５ cm le FH ９８/０９）是德国与奥匈帝国可用的第二代重型
+^火炮单位。无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus 
+^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成 
 ^
-^Click $LINK<here=GCON_Arty_German> to learn more about artillery units for Germany. 
+^点击$LINK<此处=GCON_Arty_German>了解德国炮兵单位的更多信息。 
 ^
-^Just as it was necessary to modernize the 7.7 cm FK 96, so also was it necessary to improve the 10.5 cm Model 98. This equipment was entirely re-modeled and appeared as the Model 98/09 in good time for World  War I. It was given a recoil system, the ability to traverse, a shield and a single motion breech mechanism. For much of the war, this was the main light field howitzer of German Field Artillery. It was prominent in the fighting on the Western Front. (More...)
+^正如现代化 ７.７ cm FK ９６ 十分必要,改进 １０.５ cm Model ９８ 同样不可或缺。该装备被全面重新设计,作为 Model ９８/０９ 及时问世,投入一战。它配备了后坐系统、方向射界能力、护盾和单动式炮闩机构。在大战的大部分时间里,它都是德军野战炮兵的主要轻型野战榴弹炮,在西线战场上表现突出。(More...)
 
 #DESC_PRTO_１０.５cm０９
-^{General Characteristics}:
+^{总体规格:}
 ^
-^Weight of projectile: １５.８ kg (３５ lb)
-^Muzzle velocity: ３０２ m/sec (９９１ ft/sec)
-^Calibre: １０.５ cm (４.１３ in)
-^Maximum range: ６３００ m (６８９０ yds)
-^Traverse: ２０ left and right
-^Elevation: -l０掳 to +４０掳
-^Weight in action: １２２５ kg (１.２ tons)
+^弹丸重量:１５.８ kg（３５ 磅）
+^初速:３０２ m/sec（９９１ ft/sec）
+^口径:１０.５ cm（４.１３ 英寸）
+^最大射程:６３００ m（６８９０ 码）
+^方向射界:左右各 ２０°
+^仰角:-l０° 至 +４０°
+^战斗全重:１２２５ kg（１.２ 吨）
 
 
 
-#PRTO_12cm
-^The Krupp M05 12cm Howitzer is a heavy artillery unit available to Germany (and several other nations). It $LINK<upgrades=GCON_Upgrade> to the $LINK<Krupp 15cm Field Howitzer=PRTO_15cm>.
+#PRTO_１２cm
+^克虏伯 M０５ １２cm 榴弹炮是德国（及其他数国）可用的重型火炮单位。它$LINK<升级=GCON_Upgrade>为$LINK<克虏伯 １５cm 野战榴弹炮=PRTO_１５cm>。
 ^
-^Click $LINK<here=GCON_Arty_German> to learn more about artillery units for Germany. 
+^点击$LINK<此处=GCON_Arty_German>了解德国炮兵单位的更多信息。 
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus (More...)
+^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成 (More...)
 
-#DESC_PRTO_12cm
-^{General Characteristics}:
+#DESC_PRTO_１２cm
+^{总体规格:}
 ^
-^Caliber: 120 mm )
-^Elevation Angle of Fire: -5 to +65 Degrees
-^Shell Weight: 20 Kg
-^Muzzle Velocity: 273 m/sec
-^Weight: 1.12 ton
-^Range: 5,680 m
+^口径:１２０ mm ）
+^射角:-５ 至 +６５ 度
+^弹丸重量:２０ 公斤
+^初速:２７３ m/sec
+^重量:１.１２ 吨
+^射程:５,６８０ m
 
 
 
-#PRTO_15cm
-^The Krupp 15cm Field Howitzer 13 is a heavy artillery unit available to Germany (and several others). It cannot be upgraded.
+#PRTO_１５cm
+^克虏伯 １５cm 野战榴弹炮 １３ 是德国（及其他数国）可用的重型火炮单位。无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus 
+^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成 
 ^
-^Click $LINK<here=GCON_Arty_German> to learn more about artillery units for Germany. 
+^点击$LINK<此处=GCON_Arty_German>了解德国炮兵单位的更多信息。 
 ^
-^The German 15cm M1913 howitzer, in view of its barrel, was known as the long howitzer and was a highly effective
-weapon used throughout the First World War. (More...)
+^德军 １５cm M１９１３ 榴弹炮因其炮管而被誉为长身管榴弹炮,是一款高效的武器,在整个一战期间广泛使用。
+^(More...)
 
-#DESC_PRTO_15cm
-^One of the most important pieces in the arsenal of the German Artillery, was the 150mm Heavy Howitzer. At the start of the war, most of them was of the type called sFH 02 (i.e. Schweres FeldHaubitze model 1902). This piece was upgraded in several stages. In 1913, a new model was introduced, the sFH 13, that had a modified carriage and lavette and a longer barrel (L/14). This new gun fired some 1000 meters longer than the old model 02. The first battery that was equipped with the sFH13 got their guns in August 1914. Until May 1915, 252 sFH 13 were delivered by Krupp.
+#DESC_PRTO_１５cm
+^德国炮兵武器库中最重要的武器之一是 １５０mm 重型榴弹炮。战争爆发时,大多数为 sFH ０２ 型（即 Schweres FeldHaubitze １９０２ 年型）。该炮经过多阶段改进。１９１３ 年推出了新型号 sFH １３,采用了改进的炮架与拖架,以及更长的炮管（L/１４）。这款新型火炮射程比旧式 ０２ 型远约 １０００ 米。首批装备 sFH１３ 的炮兵连于 １９１４ 年 ８ 月获得火炮。截至 １９１５ 年 ５ 月,克虏伯共交付 ２５２ 门 sFH １３。
 ^
-^{General Characteristics}:
+^{总体规格:}
 ^
-^Caliber: 149.1 mm
-^Barrel Length: 1.650 m (L11)
-^Elevation Angle of Fire: 0 to +65 Degrees
-^Shell Weight: 36 Kg
-^Muzzle Velocity: 275 m/sec
-^Weight: 2.035 ton
-^Range: 5,890 m
+^口径:１４９.１ mm
+^炮管长度:１.６５０ m（L１１）
+^射角:０ 至 +６５ 度
+^弹丸重量:３６ 公斤
+^初速:２７５ m/sec
+^重量:２.０３５ 吨
+^射程:５,８９０ m
 
 
 
 #PRTO_Big_Bertha
-^Big Bertha was a German seige mortar designed for battering enemy fortifications. It does not upgrade.
+^大贝尔莎是德国设计的攻城臼炮,用于轰击敌方要塞。无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Siege=GCON_Siege_Weapon> bonus
+^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<攻城=GCON_Siege_Weapon> 加成
 ^
-^Click $LINK<here=GCON_Arty_German> to learn more about artillery units for Germany. (More...)
+^点击$LINK<此处=GCON_Arty_German>了解德国炮兵单位的更多信息。(More...)
 
 #DESC_PRTO_Big_Bertha
-^This ４３ ton howitzer could fire a ２,２００ lb shell over ９ miles. Transported by Daimler-Benz tractors, it took its
-２００-man crew, over six hours to re-assemble it on the site. On the outbreak of the First World War, two Big Berthas
-and several Skoda ３０.５ howitzers were erected outside the fortress of Liege in Belgium. The first shells were fired on
-１２th August at the ring of １２ forts around the city. By the １５th August all the forts had either been destroyed or had
-surrendered. This was an extremely effective woman.
+^这款 ４３ 吨重的榴弹炮能够将 ２,２００ 磅的炮弹发射至 ９ 英里之外。由戴姆勒-奔驰拖拉机牵引,其
+２００ 人炮组需要六个多小时才能在阵地上将其重新组装完毕。一战爆发时,两门大贝尔莎炮
+与数门斯柯达 ３０.５ 榴弹炮在比利时列日要塞外围架设完毕。首轮炮击于 ８ 月 １２ 日发射,目标
+为城市周围 １２ 座堡垒的环形阵地。至 ８ 月 １５ 日,所有堡垒或被摧毁或已投降。这是非常有效的女人。
 ^
-^Big Bertha (German: Dicke Bertha; literal translation "Fat Bertha") is the name of the L/１４ model of heavy
-mortar-like howitzers built and used by Germany during World War I. Designed in １９０４ and produced by the Krupp factories
-in Essen, Germany, in １９１４, the L/１４ howitzer was a movable ４２ cm siege mortar with shells weighing ８２０ kg each and a
-maximum range of １５ km, with a maximum elevation grade of ８０ degrees. Only about ３０ of them were built, and were used
-during the German assault upon Verdun from February １９１６, along with other assaults. The howitzer was named after
-Gustav Krupp's wife, and the term has since been applied to any large woman.
+^大贝尔莎（德语:Dicke Bertha;直译为「胖贝尔莎」）是一战期间德国建造并使用的 L/１４ 型重型
+臼炮式榴弹炮的名称。该炮于 １９０４ 年设计,１９１４ 年由德国埃森的克虏伯工厂生产。L/１４ 榴弹炮是一门可移动的 ４２ cm 攻城臼炮,炮弹单发重 ８２０ 公斤,
+最大射程 １５ 公里,最大仰角达 ８０ 度。仅建造约 ３０ 门,１９１６ 年 ２ 月起在德军对凡尔登的进攻及其他攻势中使用。该炮以
+古斯塔夫·克虏伯的妻子命名,此后该术语被用于泛指任何大型女人。
 ^
-^{General Characteristics}:
+^{总体规格:}
 ^
-^Weight: ４３ tn (９６,０００ lb) 
-^Length: ５.８８ m (１９.３ ft) 
-^Shell: HE; ８２０ kg (１,８０７ lbs) 
-^Calibre: ４２０ mm (１６.５３ in) 
-^Elevation: +４０掳 - +７５掳 
-^Traverse: ４掳 
-^Muzzle velocity: ４００ m/s (１,３１２ ft/s) 
-^Effective range: １２.５ km (７.７ miles)
+^重量:４３ 吨（９６,０００ 磅） 
+^长度:５.８８ m（１９.３ 英尺） 
+^弹药:榴弹;８２０ kg（１,８０７ 磅） 
+^口径:４２０ mm（１６.５３ 英寸） 
+^仰角:+４０° - +７５° 
+^方向射界:４° 
+^初速:４００ m/s（１,３１２ ft/s） 
+^有效射程:１２.５ km（７.７ 英里）
+
+
+
 
 
 #PRTO_Paris_Gun
-^The Paris Gun was a German long range artillery piece used to shell enemy cities, and it does not upgrade.
+^巴黎大炮是德国使用的远程火炮,用于炮击敌方城市,且无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus (More...)
+^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成 (More...)
 ^
-^Click $LINK<here=GCON_Arty_German> to learn more about artillery units for Germany.
+^点击$LINK<此处=GCON_Arty_German>了解德国炮兵单位的更多信息。
 
 #DESC_PRTO_Paris_Gun
-^The Paris Gun was the name of an artillery piece with which the Germans bombarded Paris during World War I. This oversized railway gun was used from March to August １９１８. It was the largest gun used during the war, and is considered to be a supergun. Also called the "Kaiser Wilhelm Gesch眉tz" (Kaiser Wilhelm Gun), it is often confused with $LINK<Big Bertha=PRTO Big_Bertha>, the howitzer used by the Germans against the Li猫ge forts in １９１４. As a military weapon the gun was not a great success: the payload was minuscule, the barrel had to be regularly replaced, and the accuracy was only good enough for city-sized targets. However, the German objective was to build a psychological weapon to attack the morale of the Parisians; not to destroy the city itself. It was capable of hurling a ９４-kg shell to a range of １３０ km and a maximum altitude of ４０ km - the greatest height reached by a human-made  projectile until the first successful V-２ flight test in October １９４２. At the start of its １７０-second trajectory, each shell from the Paris  Gun reached a speed of １,６００ m/s (almost five times the speed of sound). The gun itself, which weighed ２５６ tons and was mounted on rails,  had a ２８-m-long, ２１０-mm-caliber rifled barrel with a ６-m-long smoothbore extension.
+^巴黎大炮是德军在一战期间炮击巴黎所用的火炮名称。这款超大型铁道炮于 １９１８ 年 ３ 月至 ８ 月投入使用。它是战争期间使用的最大口径火炮,被视为超级大炮。它也被称为「威廉皇帝炮」（Kaiser Wilhelm Geschütz）,常与$LINK<大贝尔莎=PRTO Big_Bertha>混淆——后者是德军于 １９１４ 年用于攻击列日要塞的榴弹炮。作为军事武器,该炮并不十分成功:载荷极小,炮管必须定期更换,精度仅足以命中城市规模的目标。然而,德军的目标是打造一种心理武器,以打击巴黎市民的士气;而非摧毁城市本身。它能够将 ９４ 公斤的炮弹发射至 １３０ 公里、最大高度达 ４０ 公里——这是人造投射物达到的最大高度,直到 １９４２ 年 １０ 月 V-２ 首次成功试飞。在其 １７０ 秒弹道起始时,每发巴黎大炮炮弹的速度达到 １,６００ m/s（接近音速的五倍）。这门炮本身重达 ２５６ 吨,安装在铁轨上,拥有一根 ２８ 米长、２１０ 毫米口径的有膛线炮管,并带有 ６ 米长的滑膛延伸段。
 ^
-^{General Characteristics}:
+^{总体规格:}
 ^
-^Weight: ２５６ tons 
-^Length: ２８ m 
-^Caliber: ２１０ mm 
-^Elevation: ５５ degrees 
-^Muzzle velocity: １,６００ m/s 
-^Effective range: １３０ km
+^重量:２５６ 吨 
+^长度:２８ m 
+^口径:２１０ mm 
+^仰角:５５ 度 
+^初速:１,６００ m/s 
+^有效射程:１３０ km
 
 
-;   ____________________________________________ ITALIAN ARTY UNITS _____________________________________________
+;   ____________________________________________ 意大利炮兵单位 _____________________________________________
 
 
 
 #PRTO_Horse_Arty_Italy
-^The Horse-drawn artillery battery is a light-weight first generation medium artillery unit available to Italy. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Ansaldo-Schneider 149A field gun=PRTO_Ansaldo>.
+^马拉炮兵连是意大利可用的轻型第一代中型火炮单位。它$LINK<升级=GCON_Upgrade>为$LINK<安萨尔多-施耐德 １４９A 野战炮=PRTO_Ansaldo>。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成
 ^
-^Click $LINK<here=GCON_Arty_Italian> to learn more about artillery units for Italy. 
+^点击$LINK<此处=GCON_Arty_Italian>了解意大利炮兵单位的更多信息。 
 
 
 #PRTO_Ansaldo
-^The Ansaldo-Schneider 149A field gun is a second-generation field gun for the Italians and it does not upgrade.
+^安萨尔多-施耐德 １４９A 野战炮是意大利使用的第二代野战炮,无法升级。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus (More...)
+^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成 (More...)
 ^
-^Click $LINK<here=GCON_Arty_Italian> to learn more about artillery units for Italy. 
+^点击$LINK<此处=GCON_Arty_Italian>了解意大利炮兵单位的更多信息。 
 
 #DESC_PRTO_Ansaldo
-^The Ansaldo-Schneider １４９A calibre field gun was Italy's most famous artillery piece during the Great War. It was an Armstrong designed, Italian built medium field gun that saw service in the Italian army; it was their primary medium-sized field gun. 
+^安萨尔多-施耐德 １４９A 口径野战炮是意大利在一战期间最负盛名的火炮。这是一款由阿姆斯特朗设计、意大利制造的中型野战炮,曾在意大利军队中服役;它是其主要的中型野战炮。 
 ^
-^{General Characteristics}:
+^{总体规格:}
 ^
-^Weight: １３,０００ kg (２８,６６０ lbs) (travelling) 
-^Barrel length: ５.９１５ m (１９.３５ ft) L/３８.２ 
-^Shell: separate-loading, cased charge ９５ lb (４３.１ kg) 
-^Caliber: １５５ mm (６.１０ in) 
-^Recoil: １.８m １０掳 to １.１ ２８掳 
-^Carriage: split trail 
-^Elevation: ０掳 to +３５掳 
-^Traverse: ６０掳 
-^Rate of fire: ２ rpm 
-^Muzzle velocity: ７３５ m/s (２,４１１ ft/s) 
-^Maximum range: １９,５００ m (２１,３２５ yds)
+^重量:１３,０００ kg（２８,６６０ 磅）（行军状态） 
+^炮管长度:５.９１５ m（１９.３５ 英尺） L/３８.２ 
+^弹药:分装式,药包 ９５ 磅（４３.１ kg） 
+^口径:１５５ mm（６.１０ 英寸） 
+^后坐:１.８m １０° 至 １.１ ２８° 
+^炮架:开脚式 
+^仰角:０° 至 +３５° 
+^方向射界:６０° 
+^射速:２ 发/分 
+^初速:７３５ m/s（２,４１１ ft/s） 
+^最大射程:１９,５００ m（２１,３２５ 码）
 
 
-;   ____________________________________________ JAPANESE ARTY UNITS _____________________________________________
+;   ____________________________________________ 日本炮兵单位 _____________________________________________
 
 
 
 #PRTO_Horse_Arty_Japan
-^The Horse-drawn artillery battery is a light-weight first generation medium artillery unit available to Japan. It $LINK<upgrades=GCON_Upgrade> to the $LINK<7.7cm FK 96 Field Gun Battery=PRTO_FK96>.
+^马拉炮兵连是日本可用的轻型第一代中型火炮单位。它$LINK<升级=GCON_Upgrade>为$LINK<７.７cm FK ９６ 野战炮连=PRTO_FK９６>。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成
 ^
-^Click $LINK<here=GCON_Arty_Japanese> to learn more about artillery units for Japan.
+^点击$LINK<此处=GCON_Arty_Japanese>了解日本炮兵单位的更多信息。
 
 
-;   ____________________________________________ RUSSIAN ARTY UNITS _____________________________________________
+;   ____________________________________________ 俄国炮兵单位 _____________________________________________
 
 
 #PRTO_Horse_Arty_Russia
-^The Horse-drawn artillery battery is a light-weight first generation medium artillery unit available to Russia. It $LINK<upgrades=GCON_Upgrade> to the $LINK<76.2mm Putilov M1900 FG Battery=PRTO_Putilov>.
+^马拉炮兵连是俄国可用的轻型第一代中型火炮单位。它$LINK<升级=GCON_Upgrade>为$LINK<７６.２mm 普蒂洛夫 M１９００ 野战炮连=PRTO_Putilov>。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成
 ^
-^Click $LINK<here=GCON_Arty_Russian> to learn more about artillery units for Russia. 
+^点击$LINK<此处=GCON_Arty_Russian>了解俄国炮兵单位的更多信息。 
 
 
 
 
 #PRTO_Putilov
-^It was a design born obsolete, and the relative backwardness of the gun was well demonstrated in the Russo-Japanese War. Some attempts were made by the Russian Army to update it: a shield was added, but this made the equipment heavier and thus less manoeuvrable. This unit $LINK<upgrades=GCON_Upgrade> to the $LINK<76.2mm Putilov M1902 FG Battery=PRTO_Putilov_1902>.
+^这款设计生来即已过时,其相对落后性在日俄战争中得到了充分体现。俄军曾尝试对其进行升级:加装了护盾,但这使装备更加笨重,机动性反而下降。该单位$LINK<升级=GCON_Upgrade>为$LINK<７６.２mm 普蒂洛夫 M１９０２ 野战炮连=PRTO_Putilov_１９０２>。
 ^
-^{Bonuses:} $LINK<Coastal Artillery=GCON_Coastal_Artillery> bonus & the $LINK<Infantry Support=GCON_Infantry_Support> bonus 
+^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成 
 ^
-^Click $LINK<here=GCON_Arty_Russian> to learn more about artillery units for Russia. (More...)
+^点击$LINK<此处=GCON_Arty_Russian>了解俄国炮兵单位的更多信息。(More...)
 
 #DESC_PRTO_Putilov
 ^{General Characteristics}:
@@ -22577,567 +22577,543 @@ very enthusiastic about it and accomplished results the French thought impossibl
 ; ___________________________________________  ARMOURED CAR _________________________
 
 #PRTO_Romfell
-^The Austro Daimler Romfell Arm. Car is Austro-Hungary's only armoured car class, and it does not upgrade.
+^奥匈帝国的罗姆费尔装甲车是奥匈帝国唯一的装甲车单位,无法升级。
 ^
-^{Bonuses:} $LINK<Armored Reconnaissance=GCON_Armored_Recon>; $LINK<Return Fire=GCON_Return_Fire> bonus  
+^{加成:} $LINK<装甲侦察=GCON_Armored_Recon>; $LINK<还击=GCON_Return_Fire> 加成  
 ^
-^Click $LINK<here=GCON_Mech_Austrian> to learn more about mechanized units for Austria-Hungary. 
+^点击 $LINK<此处=GCON_Mech_Austrian> 了解更多奥匈帝国机械化单位详情。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
-
+^{常规总生命值:}５ (More...)
 #DESC_PRTO_Romfell
-^Before the war, the  Army had actually been offered several armoured fighting vehicle designs. First the Daimler armoured car, built already in 1905, and tested by them but rejected. One of the reason was a failed demonstration, ending in scandal because the vehicle scared off the horses of several of the high potentates attending the demonstration, and making the old emperor Franz Joseph himself very indignant, stating emphatically to his entourage that this thing was henceforth "not to be used for military purposes". That very first Romfell was built during the summer of 1915 in Budapest, and should actually be viewed as an Hungarian initiative. The actual building was done in and by the Armies Automobil Ersatzdepot in Budapest, also using resouces of private firms when necessary. The vehicle was finished in the final weeks of August 1915. It was a remarkably modern and even elegant design, with curved sides. It sported a low turret with all-around traverse, fourwheel-drive and solid rubber wheels. The armament was one Schwarzlose M07/12 HMG, with an ammo supply of 3.000 rounds. The Schwarzlose was primarily intended for land targets, but could be elevated very freely as well, also giving the vehicle Anti-Aircraft capablity. The range of the Romfell was between 100 and 150km's. The max speed 26km/h. Another modern feature was that it had a wireless, in form of a morse telegraph from the firm of Siemens & Halske. The armour was 6mm thick, and the overall weight of the Romfell was around 3 tons. It was 5.67m long, 2.48m high and 1.8m wide. 
+^战前,奥匈帝国军队曾被推荐过几种装甲战车设计方案。首先是戴姆勒装甲车,早在 １９０５ 年便已建造,并由厂商自行测试但被军方拒绝。拒绝的原因之一是一场失败的演示,场面闹出丑闻——这辆车惊散了多位观演的高官们的马匹,老皇帝弗朗茨·约瑟夫本人也大为恼火,郑重地对随从表示这种东西今后不得再用于军事用途。真正建造出的第一辆罗姆费尔装甲车是在 １９１５ 年夏于布达佩斯完成的,实际上应被视为一项匈牙利人的创举。实际建造工作由布达佩斯的陆军汽车应急库（Armees Automobil Ersatzdepot）承担,必要时也调用了私人企业的资源。该车于 １９１５ 年 ８ 月最后几周完工。其外形设计极为现代,甚至相当优雅,两侧呈曲线形。配备一座可全周旋转的低矮炮塔,采用四轮驱动,装用实心橡胶轮胎。武器为一挺 Schwarzlose M０７/１２ 重机枪,备弹 ３０００ 发。Schwarzlose 主要用于对地射击,但射界仰角也相当自由,赋予该车一定的防空能力。罗姆费尔的行程在 １００ 至 １５０ 公里之间,最大时速 ２６ 公里。其另一现代特征是装备了无线电台,采用西门子公司制造的莫尔斯电报机。装甲厚度为 ６ 毫米,整车重量约 ３ 吨。车长 ５.６７ 米,高 ２.４８ 米,宽 １.８ 米。 
 
 
 ; ______________________________________________ BRITISH EMPIRE ARMOURED CARS _____________________________
 
 
-
-#PRTO_Austin_Mk2_Armoured_Car
-^The Austin Mk1 Armored Car is the first generation armored car available to the British Empire, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Austin Mk 3 Armored Car=PRTO_Mk3>.
+#PRTO_Austin_Mk２_Armoured_Car
+^奥斯汀 Mk２ 装甲车是大英帝国第一代装甲车,可 $LINK<升级=GCON_Upgrade> 为 $LINK<奥斯汀 Mk３ 装甲车=PRTO_Mk３>。
 ^
-^{Bonuses:} $LINK<Armored Reconnaissance=GCON_Armored_Recon>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:} $LINK<装甲侦察=GCON_Armored_Recon>; $LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Mech_British> to learn more about the generational evolution of British mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_British> 了解帝国时代(AoI)中英军机械化单位的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
-#DESC_PRTO_Austin_Mk2_Armoured_Car
-^Armoured cars were first used by the British Army for the policing of distant colonial outposts. By the outbreak of First World War the allies in Europe were using armour-plated, open-topped vehicles with machine guns or other light guns or artillery pieces. The design consisted of a number of alternative bodies which enabled the chassis to be adapted quickly for different roles.
+^{常规总生命值:}４ (More...)
+#DESC_PRTO_Austin_Mk２_Armoured_Car
+^装甲车最初由英军用于偏远殖民前哨的警务。直至一战爆发时,欧洲的盟军已开始使用加装护甲的敞篷车辆,车上架设机枪或其他轻型火炮。其设计由多种可选车身组成,可使底盘迅速改装以适应不同任务。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^{Place of Origin}: England
-^{Weight}: 5.2 t Length 4.9 m (16 ft) 
-^{Width}: 2 m (6.6 ft) 
-^{Height}: 2.58 m (8.5 ft) 
-^{Crew}: 5 
-^{Armour}: 4-7.5 mm Primary
-^{Armament}: 2 x Maxim machine gun Engine Austin 4-cylinder inline, 4 stroke, water cooled gasoline engine 50 hp (37 kW)
-^{Power/weight}: 9.6 hp/tonne 
-^{Suspension}: 4x2 wheel Operational
-^{Range}: 200 km (120 mi)
-^{Speed}: 55 km/h (34 mph)
-
-#PRTO_Mk3
-^Modified rear section and in the driver's cab, rear driver post, MG side shields, bulletproof glass in front vision slots, no big side windows, no rear hatch. Weight 5.3 ton. Road speed about 60 km/h. Road range 200 km. Crew of 4-5. 60 units built. 
+^{原产地}:英格兰
+^{重量}:５.２ 吨　全长 ４.９ 米（１６ 英尺） 
+^{宽度}:２ 米（６.６ 英尺） 
+^{高度}:２.５８ 米（８.５ 英尺） 
+^{乘员}:５ 
+^{装甲}:４-７.５ 毫米 主装甲
+^{武器}:２ × 马克沁机枪　发动机 奥斯汀 ４ 缸直列、４ 冲程、水冷汽油机,５０ 马力（３７ 千瓦）
+^{功率／重量}:９.６ 马力／吨 
+^{悬挂}:４×２ 轮　作战
+^{行程}:２００ 公里（１２０ 英里）
+^{速度}:５５ 公里／小时（３４ 英里／小时）
+#PRTO_Mk３
+^车体后部与驾驶舱经过改装,后部设有副驾驶位,机枪加装侧护板,前方观察缝采用防弹玻璃,不再设大型侧窗,亦无后舱门。重量 ５.３ 吨。公路时速约 ６０ 公里／小时,公路行程 ２００ 公里。乘员 ４-５ 人。共建造 ６０ 辆。
 ^
-^{Bonuses:} $LINK<Armored Reconnaissance=GCON_Armored_Recon>; $LINK<Return Fire=GCON_Return_Fire> bonus; {Total Hit Points @ Regular:} 5
+^{加成:} $LINK<装甲侦察=GCON_Armored_Recon>; $LINK<还击=GCON_Return_Fire> 加成; {常规总生命值:}５
 ^
-^Click $LINK<here=GCON_Mech_British> to learn more about the generational evolution of British mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_British> 了解帝国时代(AoI)中英军机械化单位的代际演进。
 ^
-^This unit does not upgrade; but it $LINK<disappears=GCON_Obsolete> from the British build queue after discovering $LINK<Advanced Motorized Transportation=TECH_Armoured_Cars_II>.
-
-#DESC_PRTO_Mk3
-^{General Characteristics}:
+^本单位无法升级;但英国在研发出 $LINK<高级机动化运输=TECH_Armoured_Cars_II> 后,它便会从英国建造队列中 $LINK<消失=GCON_Obsolete>。
+#DESC_PRTO_Mk３
+^{总体特性}:
 ^
-^{Place of Origin}: England
-^{Weight}: 5.2 t 
-^{Length}: 4.9 m (16 ft) 
-^{Width}: 2 m (6.6 ft) 
-^{Height}: 2.58 m (8.5 ft) 
-^{Crew}: 5 
-^{Armour}: 4-7.5 mm Primary
-^{Armament}: 2 x Maxim machine gun Engine Austin 4-cylinder inline, 4 stroke, water cooled gasoline engine 50 hp (37 kW)
-^{Power/weight}: 9.6 hp/tonne 
-^{Suspension}: 4x2 wheel Operational
-^{Range}: 200 km (120 mi)
-^{Speed}: 55 km/h (34 mph)
-
+^{原产地}:英格兰
+^{重量}:５.２ 吨 
+^{全长}:４.９ 米（１６ 英尺） 
+^{宽度}:２ 米（６.６ 英尺） 
+^{高度}:２.５８ 米（８.５ 英尺） 
+^{乘员}:５ 
+^{装甲}:４-７.５ 毫米 主装甲
+^{武器}:２ × 马克沁机枪　发动机 奥斯汀 ４ 缸直列、４ 冲程、水冷汽油机,５０ 马力（３７ 千瓦）
+^{功率／重量}:９.６ 马力／吨 
+^{悬挂}:４×２ 轮　作战
+^{行程}:２００ 公里（１２０ 英里）
+^{速度}:５５ 公里／小时（３４ 英里／小时）
 
 #PRTO_Rolls_Royce
-^The Rolls Royce Armoured Car is the third (and final) generation of armoured cars available to the British Empire, and it does not upgrade.
+^劳斯莱斯装甲车是大英帝国第三代（也是最后一代）装甲车,无法升级。
 ^
-^{Bonuses:} $LINK<Armored Reconnaissance=GCON_Armored_Recon>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:} $LINK<装甲侦察=GCON_Armored_Recon>; $LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Mech_British> to learn more about the generational evolution of British mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_British> 了解帝国时代(AoI)中英军机械化单位的代际演进。
 ^
-^{Total Hit Points @ Regular:} 5
-
+^{常规总生命值:}５
 #DESC_PRTO_Rolls_Royce
-^{General Characteristics}:
+^{总体特性}:
 ^
-^{Place of Origin}: England
-^{Weight}: 4.7 tonnes
-^{Length}: 4.93 m (194 in) 
-^{Width}: 1.93 m (76 in) 
-^{Height}: 2.54 m (100 in) 
-^{Crew}: 3
-^{Armor}: 12 mm (0.47 in) 
-^{Primary Armament}: .303 Vickers machine gun 
-^{Secondary Armament}: none 
-^{Engine}: 6 cylinder petrol, water cooled 80 hp (60 kW) 
-^{Power/weight}: 19 hp/tonne 
-^{Suspension}: 4x2 wheel (double rear wheels), leaf spring 
-^{Operational Range}: 240 km or 150 miles
-^{Speed}: 72 km/h (45 mph)
+^{原产地}:英格兰
+^{重量}:４.７ 吨
+^{全长}:４.９３ 米（１９４ 英寸） 
+^{宽度}:１.９３ 米（７６ 英寸） 
+^{高度}:２.５４ 米（１００ 英寸） 
+^{乘员}:３
+^{装甲}:１２ 毫米（０.４７ 英寸） 
+^{主武器}:.３０３ 维克斯机枪 
+^{副武器}:无 
+^{发动机}:６ 缸汽油机,水冷,８０ 马力（６０ 千瓦） 
+^{功率／重量}:１９ 马力／吨 
+^{悬挂}:４×２ 轮（后双轮）,钢板弹簧 
+^{作战行程}:２４０ 公里或 １５０ 英里
+^{速度}:７２ 公里／小时（４５ 英里／小时）
 
 
 ; _____________________________________________ FRENCH ARMOURED CARS ____________________________
 
 
-
 #PRTO_Renault
-^The White Armoured Car is France's only amoured car design, and it does not upgrade.
+^怀特装甲车是法国唯一的装甲车设计,无法升级。
 ^
-^{Bonuses:} $LINK<Armored Reconnaissance=GCON_Armored_Recon>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:} $LINK<装甲侦察=GCON_Armored_Recon>; $LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Mech_French> to learn more about the generational evolution of French mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_French> 了解帝国时代(AoI)中法军机械化单位的代际演进。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
-
+^{常规总生命值:}５ (More...)
 #DESC_Renault
-^{General Characteristics}:
+^{总体特性}:
 ^
-^{Place of Origin}: France
-^{Weight}: 6 tonnes 
-^{Crew}: 4
-^{Armor}: 11 mm (0.4 in) 
-^{Primary Armament}: 8mm machine gun x 2
-^{Secondary Armament}: some models had a 37mm cannon in place of the machine guns 
-^{Engine}: 35 hp
-^{Speed}: 45 km/h
+^{原产地}:法国
+^{重量}:６ 吨 
+^{乘员}:４
+^{装甲}:１１ 毫米（０.４ 英寸） 
+^{主武器}:８ 毫米机枪 × ２
+^{副武器}:某些型号以 ３７ 毫米炮取代机枪 
+^{发动机}:３５ 马力
+^{速度}:４５ 公里／小时
 
 
 ; ________________________________________ GERMAN ARMOURED CARS ___________________________________
 
 
-
 #PRTO_Ehrhardt
-^The Ehrhardt Strassenpanzerwagen is Germany's only armored car unit, and it cannot be upgraded.
+^埃尔哈特 Strassenpanzerwagen 是德国唯一的装甲车单位,无法升级。
 ^
-^{Bonuses:} $LINK<Armored Reconnaissance=GCON_Armored_Recon>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:} $LINK<装甲侦察=GCON_Armored_Recon>; $LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Mech_German> to learn more about the generational evolution of German mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_German> 了解帝国时代(AoI)中德军机械化单位的代际演进。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
-
+^{常规总生命值:}５ (More...)
 #DESC_PRTO_Ehrhardt
-^When it was decided to form further German armoured car units a production order for new cars was given to the Ehrhardt firm alone because both Daimler and B眉ssing were fully engaged with other war work. The first twelve Ehrhardt armoured cars built in １９１７ were used to create Panzer Kraftwagen MG Z眉ge ２, ３, ４, ５ and ６ - smaller units than the first experimental one, each equipped with two armoured cars and supporting transport. Twenty more Ehrhardt armoured cars were ordered later in １９１７. These new cars were very similar to the １９１５ prototype, but incorporated some of the lessons learned from operational use of all three makes of experimental vehicle. Most important was that the weight was reduced by nearly １.７５ tons. Underneath protection was added, provision was made for the turret to rotate instead of being fixed; and the vision ports were better protected. The radiator armour was revised, with horizontal grilles similar to those of the Daimler １９１５ model, adjusted by a lever from the driver's seat, and the headlamps were enclosed in armoured boxes. The rear wheels also were enclosed. Wireless equipment with a tall extensible aerial was included. This apparatus, which could only be used when the car was stationary, was generally unpopular with the crews because it took up valuable space inside. Although large cars, the interior was rather cramped when carrying the normal crew of ８-９ men. Some of the cars were used with success first against Romania in １９１７ and then on the Ukranian front in １９１８. After the war, with internal unrest and danger on the Eastern frontiers, twenty more cars of this type were constructed in Germany in １９１９  These were almost identical to the １９１７ model, with only minor external changes, but the rundown German steel industry could only provide armour of poor quality which offered inferior protection.
+^当德军决定组建更多装甲车部队时,新型装甲车的生产订单只下给了埃尔哈特公司一家,因为戴姆勒和比辛均忙于其他战时任务。首批 １２ 辆于 [年份缺失] 年制造的埃尔哈特装甲车被用于组建装甲机动车机枪排 [队号缺失]——比首支实验部队规模更小,每排装备两辆装甲车和若干运输车辆。此后又订购了 ２０ 辆埃尔哈特装甲车。这些新车与 [年份缺失] 年的原型车十分相似,但吸取了三款实验车辆的使用经验作了若干改进。最重要的是整车重量减轻了近 Ｘ.Ｘ 吨。增装了底部防护,炮塔改为可旋转而非固定,观察孔防护也得到加强。散热器装甲经过改良,采用与戴姆勒 [年份缺失] 年型号类似的水平格栅,可由驾驶员通过手柄调节,前大灯也加装了装甲护罩,后轮同样包入护罩内。还装有带可伸缩高天线的无线电台。由于该设备仅在车辆停驶时使用,加上占用车内宝贵空间,因此普遍不受乘员欢迎。尽管车身较大,在搭载正常 Ｘ-Ｘ 名乘员时内部仍相当局促。部分车辆先于 [年份缺失] 年在罗马尼亚方向首次成功使用,随后于 [年份缺失] 年投入乌克兰战线。战后,因东部边境局势动荡,德国又于 [年份缺失] 年制造了 ２０ 辆同型车。该车与 [年份缺失] 年型号几乎完全相同,仅有外观上的细微变化;但当时德国钢铁工业凋敝,只能提供品质低劣的装甲,防护能力明显不足。
 ^
-^{General Characteristics}:
-^{Place of Origin}: Germany
-^{Weight}: ７.１２ tonnes 
-^{Crew}: ８-９
-^{Armor}: ７ mm
-^{Primary Armament}: ６ x ７.７ mm machine guns 
-^{Secondary Armament}: none
-^{Engine}: ４０ hp
-^{Speed}: ６０ km/h
-
+^{总体特性}:
+^{原产地}:德国
+^{重量}:Ｘ.Ｘ 吨 
+^{乘员}:Ｘ-Ｘ
+^{装甲}:Ｘ 毫米
+^{主武器}:Ｘ × Ｘ.Ｘ 毫米机枪 
+^{副武器}:无
+^{发动机}:ＸＸＸ 马力
+^{速度}:ＸＸ 公里／小时
 
 
 ; _____________________________________________ ITALIAN ARMOURED CARS ______________________________
 
 
-
 #PRTO_Lancia
-^The Lancia-Ansaldo IZ is Italy's only armored car unit, and it does not upgrade.
+^兰西亚-安萨尔多 IZ 是意大利唯一的装甲车单位,无法升级。
 ^
-^{Bonuses:} $LINK<Armored Reconnaissance=GCON_Armored_Recon>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:} $LINK<装甲侦察=GCON_Armored_Recon>; $LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Mech_Italian> to learn more about the generational evolution of Italian mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_Italian> 了解帝国时代(AoI)中意大利机械化单位的代际演进。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
-
+^{常规总生命值:}５ (More...)
 #DESC_PRTO_Lancia
-^Based on the Lancia IZ Truck, the Lancia Ansaldo IZM armored car was an advanced design for its day. For firepower the vehicle was equipped with a turret mounted machine gun and a further small turret on top with another, giving this car considerable firepower. Steel rails were added over the top for cutting wire. Little used in World War I due to the terrain on which the Italians fought, many were sent to North Africa for police work. Total production by 1918 was 120. After World War I some were sent to Albania where they formed the sole armored force of the country for many years. Some were sent to Spain and used by the Italians during the Spanish Civil War. At this point they performed poorly due to being outmoded.
+^兰西亚-安萨尔多 IZM 装甲车以兰西亚 IZ 卡车为基础,在当时属于相当先进的设计。火力方面,该车装有一挺炮塔机枪和顶部小炮塔上的另一挺机枪,使其火力颇为可观。车顶加装钢轨,可用于切割铁丝网。因意大利作战地形所限,一战中该车使用较少,有许多被送往北非执行警察任务。截至 １９１８ 年总产量为 １２０ 辆。一战结束后部分车辆被送往阿尔巴尼亚,在那里多年间成为该国唯一的装甲力量。另有部分送往西班牙,在西班牙内战期间被意大利军队使用。此时因车型已显陈旧,表现不佳。
 ^
-^{General Characteristics}:
-^{Place of Origin}: Italy
-^{Crew}: 6
-^{Weight}: 8140 lb (3690 kg)
-^{Length}: 17 ft 8.66 in (5.4 m)
-^{Width}: 6 ft (1.8 m)
-^{Height}: 7 ft 10 in (2.4 m) early model
-^{Range}: 186 miles (200 km)
-^{Armor}: 9 mm
-^{Armament}: 2 x MG
-^{Engine}: 35 or 40 hp (26 or 30 kW)
-^{Performance}: 37 mph (60 km/h)
-
+^{总体特性}:
+^{原产地}:意大利
+^{乘员}:６
+^{重量}:８１４０ 磅（３６９０ 千克）
+^{全长}:１７ 英尺 ８.６６ 英寸（５.４ 米）
+^{宽度}:６ 英尺（１.８ 米）
+^{高度}:７ 英尺 １０ 英寸（２.４ 米） 早期型号
+^{行程}:１８６ 英里（２００ 公里）
+^{装甲}:９ 毫米
+^{武器}:２ × 机枪
+^{发动机}:３５ 或 ４０ 马力（２６ 或 ３０ 千瓦）
+^{性能}:３７ 英里／小时（６０ 公里／小时）
 
 
 ; _______________________________________ LOWLANDS ARMOURED CARS ___________________________
 
 
-
 #PRTO_Minerva
-^The Minerva is the only armoured car unit for Belgium, and the Netherlands; it does not upgrade.
+^密涅瓦装甲车是比利时和荷兰唯一的装甲车单位,无法升级。
 ^
-^{Bonuses:} $LINK<Armored Reconnaissance=GCON_Armored_Recon>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:} $LINK<装甲侦察=GCON_Armored_Recon>; $LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Mech_Lowlands> to learn more about mechanized units for the Dutch and $LINK<here=GCON_Mech_Belgium> for Belgium. 
+^点击 $LINK<此处=GCON_Mech_Lowlands> 了解荷兰机械化单位,或 $LINK<此处=GCON_Mech_Belgium> 了解比利时机械化单位。 
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Minerva
-^The Army of Belgium was quite to the forefront when it came to motorization before 1914, and they were the first to field Armoured Cars in any quantity. From the beginning of the war they used Machine Gun equipped motor cars in combat, and already from mid-august many of them were equipped with armour plating, of some 5mm thickness. Most of these were based on a standard motor car, model 38CV with a 4 cylinder engine, manufactured by the Antwerp firm of Minerva. (The only modification was that the standard single back wheels were substituted for double ones.) The vehicle was open-topped, lacked entry doors - the crew had to climb in and out over the sides. Later marks -produced from 1916 - had the fighting compartment fully enclosed. The total weight was some 4 tons, the maximum speed some 40 km/h. Some 25-30 vehicles of model 1914 were built, until the Minerva Factory was overrun by the Germans in October 1914. This AFV was basically sound, and the last vehicles were not withdrawn from the Belgian Army until 1935! The German Army used four captured Minervas, and some of them were employed in the invasion of Rumania.
+^比利时军队在 １９１４ 年之前的摩托化进程中走在前列,是首批大规模装备装甲车的国家。从战争伊始,比利时军队便在实战中使用装备机枪的机动车,自 ８ 月中旬起,这些车辆中的许多已加装了约 ５ 毫米厚的装甲板。大部分车辆基于标准汽车改装——其底盘为安特卫普的密涅瓦公司生产的 ３８CV 型 ４ 缸发动机汽车。（唯一的改装是将原本的单后轮改为双后轮。）该车为敞篷式,没有车门——乘员须从两侧翻越车体上下。１９１６ 年起生产的后期型号将战斗舱完全封闭。总重约 ４ 吨,最高时速约 ４０ 公里／小时。１９１４ 年型共建造 ２５-３０ 辆,直到 １９１４ 年 １０ 月密涅瓦工厂被德军占领为止。这款装甲车设计基本可靠,最后一批车辆直到 １９３５ 年才从比利时军队退役。德军缴获了 ４ 辆密涅瓦装甲车,其中部分被用于入侵罗马尼亚。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^{Place of Origin}: Belgium
-^{Crew}: 3 - 6
-^{Length}: 16' 1"
-^{Width}: 5' 9"
-^{Height}: 9' 4" or 7' 6.5" depending on the source
-^{Weight}: 4 tons
-^{Armament}: 1 x Hotchkiss Machine Gun
-^{Engine}: Minerva - gasoline
-^{Speed}: 25mph
-
+^{原产地}:比利时
+^{乘员}:３ - ６
+^{全长}:１６ 英尺 １ 英寸
+^{宽度}:５ 英尺 ９ 英寸
+^{高度}:９ 英尺 ４ 英寸 或 ７ 英尺 ６.５ 英寸（来源不同）
+^{重量}:４ 吨
+^{武器}:１ × 哈奇开斯机枪
+^{发动机}:密涅瓦 - 汽油
+^{速度}:２５ 英里／小时
 
 
 ; ______________________________________ RUSSIAN ARMOURED CARS ______________________________
 
 
-
 #PRTO_Russo-Balt_Armoured_Car
-^The Russo-Balt Armored Car is Russia's first armoured car class, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Austin Mk 4 armored car=PRTO_Mk4>.
+^罗斯索-巴尔特装甲车是俄军第一代装甲车,可 $LINK<升级=GCON_Upgrade> 为 $LINK<奥斯汀 Mk４ 装甲车=PRTO_Mk４>。
 ^
-^{Bonuses:} $LINK<Armored Reconnaissance=GCON_Armored_Recon>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:} $LINK<装甲侦察=GCON_Armored_Recon>; $LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Mech_Russian> to learn more about the generational evolution of Russian mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_Russian> 了解帝国时代(AoI)中俄军机械化单位的代际演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
+^{常规总生命值:}４ (More...)
 #DESC_Russo-Balt_Armoured_Car
-^Russo-Balt (sometimes Russobalt or Russo-Baltique) was the first Russian automobile manufacturer, producing cars between 1909 and 1923. Armoured cars were first used by the British Army for the policing of distant colonial outposts. By the outbreak of First World War the allies in Europe were using armour-plated, open-topped vehicles with machine guns or other light guns or artillery pieces. The most popular British car was the Napier and was first produced in 1912. The design consisted of a number of alternative bodies which enabled the chassis to be adapted quickly for different roles.
+^罗斯索-巴尔特（Russo-Balt,亦作 Russobalt 或 Russo-Baltique）是俄国的第一家汽车制造商,于 １９０９ 至 １９２３ 年间生产汽车。装甲车最初由英军用于偏远殖民前哨的警务。直至一战爆发时,欧洲的盟军已开始使用加装护甲的敞篷车辆,车上架设机枪或其他轻型火炮或火炮部件。其中最受欢迎的英制装甲车是纳皮尔,最早于 １９１２ 年投产。其设计由多种可选车身组成,可使底盘迅速改装以适应不同任务。
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^{Place of Origin}: Russia
-^{Weight}: 4.3 tonnes 
-^{Crew}: 6
-^{Armor}: 3-5 mm
-^{Primary Armament}: 3 x 7.62 mm machine guns 
-^{Secondary Armament}: some models had a 37mm auto-cannon in place of the machine guns 
-^{Engine}: 65 hp
-^{Speed}: 30 km/h
-
-
-#PRTO_Mk4
-^The Austin Mk4 Armored Car is the second generation armored car available to the Russians. It does not upgrade.
+^{原产地}:俄国
+^{重量}:４.３ 吨 
+^{乘员}:６
+^{装甲}:３-５ 毫米
+^{主武器}:３ × ７.６２ 毫米机枪 
+^{副武器}:某些型号以 ３７ 毫米自动炮取代机枪 
+^{发动机}:６５ 马力
+^{速度}:３０ 公里／小时
+#PRTO_Mk４
+^奥斯汀 Mk４ 装甲车是俄军第二代装甲车,无法升级。
 ^
-^{Bonuses:} $LINK<Armored Reconnaissance=GCON_Armored_Recon>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:} $LINK<装甲侦察=GCON_Armored_Recon>; $LINK<还击=GCON_Return_Fire> 加成 
 ^
-^Click $LINK<here=GCON_Mech_Russian> to learn more about the generational evolution of Russian mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_Russian> 了解帝国时代(AoI)中俄军机械化单位的代际演进。
 ^
-^{Total Hit Points @ Regular:} 5
-
-#DESC_PRTO_Mk4
-^{General Characteristics}:
+^{常规总生命值:}５
+#DESC_PRTO_Mk４
+^{总体特性}:
 ^
-^{Place of Origin}: England
-^{Weight}: 5.2 t Length 4.9 m (16 ft) 
-^{Width}: 2 m (6.6 ft) 
-^{Height}: 2.58 m (8.5 ft) 
-^{Crew}: 5 
-^{Armour}: 4-7.5 mm Primary
-^{Armament}: 2 x Maxim machine gun Engine Austin 4-cylinder inline, 4 stroke, water cooled gasoline engine 50 hp (37 kW)
-^{Power/weight}: 9.6 hp/tonne 
-^{Suspension}: 4x2 wheel Operational
-^{Range}: 200 km (120 mi)
-^{Speed}: 55 km/h (34 mph)
-
+^{原产地}:英格兰
+^{重量}:５.２ 吨　全长 ４.９ 米（１６ 英尺） 
+^{宽度}:２ 米（６.６ 英尺） 
+^{高度}:２.５８ 米（８.５ 英尺） 
+^{乘员}:５ 
+^{装甲}:４-７.５ 毫米 主装甲
+^{武器}:２ × 马克沁机枪　发动机 奥斯汀 ４ 缸直列、４ 冲程、水冷汽油机,５０ 马力（３７ 千瓦）
+^{功率／重量}:９.６ 马力／吨 
+^{悬挂}:４×２ 轮　作战
+^{行程}:２００ 公里（１２０ 英里）
+^{速度}:５５ 公里／小时（３４ 英里／小时）
 #PRTO_Austin-Putilov
-^The Austin-Putilov is Russia's third generation amoured car, and it does not upgrade.
+^奥斯汀-普蒂洛夫是俄国的第三代装甲车,且无法升级。
 ^
-^{Bonuses:} $LINK<Armored Reconnaissance=GCON_Armored_Recon>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:} $LINK<装甲侦察=GCON_Armored_Recon>; $LINK<还击=GCON_Return_Fire>加成 
 ^
-^Click $LINK<here=GCON_Mech_Russian> to learn more about the generational evolution of Russian mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_Russian> 了解帝国时代(AoI)中俄国机械化部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 5
+{常规总生命值:}５
 
 #DESC_PRTO_Austin-Putilov
-^{General Characteristics}:
+{总体特征}:
 ^
-^{Place of Origin}: Russia
-^{Weight}: 5.2 t Length 4.9 m (16 ft) 
-^{Width}: 2 m (6.6 ft) 
-^{Height}: 2.58 m (8.5 ft) 
-^{Crew}: 5 
-^{Armour}: 5-8.5 mm Primary
-^{Armament}: 2 x Maxim machine gun Engine Austin 4-cylinder inline, 4 stroke, water cooled gasoline engine 50 hp (37 kW)
-^{Power/weight}: 9.6 hp/tonne 
-^{Suspension}: 4x2 wheel Operational
-^{Range}: 200 km (120 mi)
-^{Speed}: 55 km/h (34 mph)
+{产地}: 俄国
+{重量}: ５.２ 吨 长度 ４.９ 米（１６ 英尺） 
+{宽度}: ２ 米（６.６ 英尺） 
+{高度}: ２.５８ 米（８.５ 英尺） 
+{乘员}: ５ 
+{装甲}: ５-８.５ 毫米 主要武器
+{武器}: ２ 挺马克沁机枪 发动机 奥斯汀４缸直列、４冲程水冷汽油机 ５０ 马力（３７ 千瓦）
+{功率/重量}: ９.６ 马力/吨 
+{悬挂}: ４×２ 轮式 作战
+{射程}: ２００ 公里（１２０ 英里）
+{速度}: ５５ 公里/小时（３４ 英里/小时）
 
 
 
-; ___________________________________________ USA ARMOURED CARS ________________________________
+; ___________________________________________ 美国装甲车 ________________________________
 
 
 
 #PRTO_Model_T
-^The Ford Model T is the USA's only armoured car unit, and it does not upgrade.
+^福特 T 型车是美国唯一的装甲车单位,且无法升级。
 ^
-^{Bonuses:} $LINK<Armored Reconnaissance=GCON_Armored_Recon>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:} $LINK<装甲侦察=GCON_Armored_Recon>; $LINK<还击=GCON_Return_Fire>加成 
 ^
-^Click $LINK<here=GCON_Mech_American> to learn more about the generational evolution of American mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_American> 了解帝国时代(AoI)中美国机械化部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{常规总生命值:}５ (More...)
 
 #DESC_PRTO_Model_T
-^Virtually all early armored cars were civilian commercial vehicles militarized by the addition of steel plating. The Ford Motor Company's Model T was inexpensive, readily available in large numbers, and thus a natural choice for early armored car builders. Several countries used the Model T as the basis for their armored cars.
+^几乎所有早期装甲车都是由民用商用车辆加装钢板而成的军用车辆。福特汽车公司的 T 型车价格便宜、可大量供应,因此自然成为早期装甲车制造商的首选。多个国家以 T 型车为基础改装其装甲车。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^{Place of Origin}: USA
-^{Weight}: 1.35 tonnes 
-^{Crew}: 2
-^{Armor}: .8 mm
-^{Primary Armament}: 1 x 7.92mm machine gun
-^{Secondary Armament}: none
-^{Engine}: 22.5 hp
-^{Speed}: 50 km/h
+{产地}: 美国
+{重量}: １.３５ 吨 
+{乘员}: ２
+{装甲}: ０.８ 毫米
+{主武器}: １ × ７.９２ 毫米机枪
+{副武器}: 无
+{发动机}: ２２.５ 马力
+{速度}: ５０ 公里/小时
 
 
 
-; ___________________________________________________________ TANKS ____________________________-___________________
+; ___________________________________________________________ 坦克 ____________________________-___________________
 
 
 
-; _______________________________________________ BRITISH EMPIRE TANKS __________________________
+; _______________________________________________ 大英帝国坦克 __________________________
 
 
 
 #PRTO_MkI
-^The British Mark I is the first generation tank available to the British Empire, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<MkIV tank=PRTO_MkIV>.
+^英国 Mark I 是大英帝国的第一代坦克,可$LINK<升级=GCON_Upgrade>为 $LINK<MkIV 坦克=PRTO_MkIV>。
 ^
-^{Bonuses:} $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Landship=GCON_Landship> bonus
+{加成:} $LINK<还击=GCON_Return_Fire>加成; $LINK<陆地战舰=GCON_Landship>加成
 ^
-^Click $LINK<here=GCON_Mech_British> to learn more about the generational evolution of British mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_British> 了解帝国时代(AoI)中英国机械化部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+{常规总生命值:}６ (More...)
 
 #DESC_PRTO_MkI
-^The Mark I was the first tank, entering service in World War I, born of the need to break the domination of trenches and machine guns over the battlefields of the Western Front in World War One. It and subsequent variations were the most successful heavy tanks of the war. A requirement was found for two types of armament, so Mark I's were armed either with 6 pounder guns and four machine guns and called "Male" (75) or two Vickers machine guns instead of the 6 pounders and called "Female". The Mark I was a rhomboid-shaped vehicle with a low centre of gravity and long track length able to grip muddy ground and cross trenches. Sponsons (also called "barbettes") on the hull sides carried two Naval 6-pounder guns. There were two Hotchkiss machine guns in the sponsons and two removable guns for the front and back. The hull was undivided internally; the crew shared the same space as the engine.
+^Mark I 是第一辆坦克,于一战期间服役,源于打破一战西线战场上堑壕与机枪主导局面的需要。它及其后续改进型是战争中最成功的重型坦克。当时需要两种武器配置,因此 Mark I 分为两种:装备 ６ 磅炮和 ４ 挺机枪的称为 "Male"（雄性,共 ７５ 辆）;或以 ２ 挺维克斯机枪取代 ６ 磅炮的称为 "Female"（雌性）。Mark I 呈菱形车体,重心低、履带长,能在泥泞地面上抓地并跨越堑壕。炮廓（亦称 "barbettes"）位于车体两侧,搭载两门海军 ６ 磅炮。炮廓内还有 ２ 挺霍奇基斯机枪,以及 ２ 挺可拆卸机枪用于前后。车体内部未隔断,乘员与发动机共用同一空间。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Weight: Male - 28 tons; Female - 27.4 tonnes
-^Length: 32 ft 6 in (9.94 m) with tail
-^Width: 13 ft 9 in (4.33 m) [male]
-^Height: 8 ft 0.5 in (2.44 m)
-^Crew: 8 (commander, driver, two gearsmen and four gunners)
-^Armour: 0.23-0.47 in (6-12 mm)
-^Primary Armament: Male: Two 6 pdr QF or 6 pdr 6 cwt QF
-^Female: Four .303 Vickers machine guns
-^Secondary armament: Male: Four .303 in Hotchkiss Machine Guns; Female: Two .303 in Hotchkiss machine guns
-^Engine: Daimler-Knight 6 cylinder sleeve valve petrol engine 105 hp
-^Power/weight: Male: 3.7 hp/tonne; Female: 3.8 hp/tonne
-^Transmission: primary gearbox: 2 forward and 1 reverse; secondary: 2 speeds
-^Operational Range: 6.2 hours endurance
-^Speed: 4 miles per hour maximum
+^重量: Male - ２８ 吨; Female - ２７.４ 吨
+^长度: ３２ 英尺 ６ 英寸（９.９４ 米）含尾舵
+^宽度: １３ 英尺 ９ 英寸（４.３３ 米）[雄性]
+^高度: ８ 英尺 ０.５ 英寸（２.４４ 米）
+^乘员: ８（车长、驾驶员、２ 名齿轮手和 ４ 名炮手）
+^装甲: ０.２３–０.４７ 英寸（６–１２ 毫米）
+^主武器: 雄性: 两门 ６ 磅 QF 或 ６ 磅 ６ cwt QF
+^雌性: ４ 挺 .３０３ 维克斯机枪
+^副武器: 雄性: ４ 挺 .３０３ 英寸霍奇基斯机枪; 雌性: ２ 挺 .３０３ 英寸霍奇基斯机枪
+^发动机: 戴姆勒-奈特 ６ 缸套筒阀汽油机 １０５ 马力
+^功率/重量: 雄性: ３.７ 马力/吨; 雌性: ３.８ 马力/吨
+^传动: 主变速箱: ２ 前进 １ 后退; 副变速箱: ２ 档
+^作战半径: ６.２ 小时续航
+^速度: 最大 ４ 英里/小时
 
 
 
 #PRTO_MkIV
-^The British Mark IV is the second generation tank available to the British Empire. It $LINK<upgrades=GCON_Upgrade> to the $LINK<MkV tank=PRTO_MkV>.
+^英国 Mark IV 是大英帝国的第二代坦克。可$LINK<升级=GCON_Upgrade>为 $LINK<MkV 坦克=PRTO_MkV>。
 ^
-^{Bonuses:} $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Landship=GCON_Landship> bonus 
+{加成:} $LINK<还击=GCON_Return_Fire>加成; $LINK<陆地战舰=GCON_Landship>加成 
 ^
-^Click $LINK<here=GCON_Mech_British> to learn more about the generational evolution of British mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_British> 了解帝国时代(AoI)中英国机械化部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+{常规总生命值:}６ (More...)
 
 #DESC_PRTO_MkIV
-^The Mark IV tank was an up-armoured version of the Mark I with the external fuel tank moved to the back. The sponsons could be pushed in to reduce the width on rail transport. Rails on the roof carried an unditching beam. 1220 built: 420 Males, 595 Females and 205 Tank Tenders which were supply tanks. The director of the Tank Supply Department, Albert Gerald Stern, first intended to fit the Mark IV with a new engine and transmission. Production of battle tanks was halted until the new design was ready, necessitating the Mark II and III as interim training tanks. He failed however to complete development soon enough to start production in time to have 200 tanks ready for the promised date of 1 April 1917. He was ultimately forced to take a Mark IV in production in May 1917 that was only slightly different from the Mark I.
+^Mark IV 坦克是 Mark I 的增厚装甲版本,外部油箱移至车尾。炮廓可推入以减少铁路运输时的宽度。车顶轨道携带脱困梁。共制造 １２２０ 辆: ４２０ 辆雄性、５９５ 辆雌性和 ２０５ 辆补给坦克。坦克供应部主任 Albert Gerald Stern 最初打算为 Mark IV 装配新发动机和变速箱。新型号就绪前战斗坦克停产,Mark II 和 III 因此作为过渡训练坦克。然而他未能及时完成研发,无法在承诺的 １９１７ 年 ４ 月 １ 日前交付 ２００ 辆坦克。最终他只能在 １９１７ 年 ５ 月采用了一款与 Mark I 仅略有不同的 Mark IV 进行生产。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Weight: 28 tons (28.4 tonnes), Female: 27 tons (27.4 tonnes)
-^Length: 8.05 m
-^Crew: 8
-^Armour: 0.25 - 0.47 inches (6.1-12 mm)
-^Primary Armament: Male - Two 6 pdr 6 cwt QF with 332 rounds; Femal - six .303 Lewis guns
-^Secondary Armament: Male - Four .303 inch Lewis guns
-^Engine: Daimler, 6-cylinder in-line 105 bhp at 1,000 rpm
-^Transmission: Primary - 2 Forward, 1 Reverse; Secondary - 2 speed
-^Fuel capacity: 70 Imperial gallons
-^Operational Range: 35 miles
-^Speed: 3.7 mph
+^重量: ２８ 吨（２８.４ 吨）; 雌性: ２７ 吨（２７.４ 吨）
+^长度: ８.０５ 米
+^乘员: ８
+^装甲: ０.２５ – ０.４７ 英寸（６.１–１２ 毫米）
+^主武器: 雄性 - 两门 ６ 磅 ６ cwt QF 配 ３３２ 发; 雌性 - 六挺 .３０３ 刘易斯机枪
+^副武器: 雄性 - 四挺 .３０３ 英寸刘易斯机枪
+^发动机: 戴姆勒 ６ 缸直列 １０５ 马力 @ １０００ 转/分
+^传动: 主 - ２ 前进 １ 后退; 副 - ２ 档
+^油箱容量: ７０ 英制加仑
+^作战半径: ３５ 英里
+^速度: ３.７ 英里/小时
 
 
 
 #PRTO_MkV
-^The British Mark V is the third generation tank available to the British Empire, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Mark VIII tank=PRTO_MkVIII>.
+^英国 Mark V 是大英帝国的第三代坦克,可$LINK<升级=GCON_Upgrade>为 $LINK<Mark VIII 坦克=PRTO_MkVIII>。
 ^
-^The $LINK<United States=GCON_Mech_American> can also build this unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<MkVIII "Liberty" Tank=PRTO_MkVIII>. 
+^$LINK<美国=GCON_Mech_American> 也可建造此单位,可$LINK<升级=GCON_Upgrade>为 $LINK<MkVIII "自由" 坦克=PRTO_MkVIII>。 
 ^
-^{Bonuses:} $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Landship=GCON_Landship> bonus 
+{加成:} $LINK<还击=GCON_Return_Fire>加成; $LINK<陆地战舰=GCON_Landship>加成 
 ^
-^Click $LINK<here=GCON_Mech_British> to learn more about the generational evolution of British mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_British> 了解帝国时代(AoI)中英国机械化部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 7
+{常规总生命值:}７
 
 #DESC_PRTO_MkV
-^The Mark V was first to be a completely new design. When however in December 1917 the desired new engine and transmission became at last available, this design was abandoned and the designation switched to an improved version of the Mark IV, in fact a Mark IV as it was originally intended: more power (150 bhp) with a new Ricardo engine, improved steering mechanism and epicyclical transmission, one driver only needed. Cabin for machine-gunner on the roof. 400 were built, 200 each of Males and Females. Several were converted to Hermaphrodites by swapping sponsons to give a single 6 pounder gun for each.
+^Mark V 原计划是全新设计。然而 １９１７ 年 １２ 月,所期望的新发动机和变速箱终于到位,这一设计被放弃,编号转为 Mark IV 的改进版本——事实上就是原计划的 Mark IV: 采用新型 Ricardo 发动机提供更大功率（１５０ 马力）,改进了转向机构与行星齿轮变速箱,仅需一名驾驶员。车顶设有机枪手舱。共建造 ４００ 辆,雄性与雌性各 ２００ 辆。其中数辆通过互换炮廓改装为 "雌雄同体",每辆装一门 ６ 磅炮。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Weight: Male: 29 tons; Female: 28 tons
-^Length: 26 ft 5 in (8.5 m)
-^Width: Male: 13 ft 6 inch (4.19 m); Female: 10 ft 6 in
-^Height: 2.64 m (8 ft 8 in)[15]
-^Crew: 8 (commander, driver, two gearsmen and four gunners)
-^Armour: 14 mm (0.55 in) maximum
-^Primary Armament: Male - Two 6 pdr 6 cwt QF with 207 rounds; Female - Four .303 Vickers machine guns
-^Secondary Armament: Male - Four .303 in Hotchkiss Mk 1 Machine Gun; Female - Two .303 in Hotchkiss machine guns
-^Engine: 19 litre six cylinder in-line Ricardo petrol engine 150 hp (110 kW)
-^Power/weight: Male - 5.2 hp/ton
-^Transmission: 4 forward 1 reverse, Wilson epicyclic in final drive
-^Fuel Capacity: 100 imperial gallons (450 l)
-^Operational Range: 45 mi (72 km) about 10 hours endurance
-^Speed: 5 mph (8.0 km/h) maximum
-^Steering System: Wilson epicyclic steering
+^重量: 雄性: ２９ 吨; 雌性: ２８ 吨
+^长度: ２６ 英尺 ５ 英寸（８.５ 米）
+^宽度: 雄性: １３ 英尺 ６ 英寸（４.１９ 米）; 雌性: １０ 英尺 ６ 英寸
+^高度: ２.６４ 米（８ 英尺 ８ 英寸）
+^乘员: ８（车长、驾驶员、２ 名齿轮手和 ４ 名炮手）
+^装甲: 最大 １４ 毫米（０.５５ 英寸）
+^主武器: 雄性 - 两门 ６ 磅 ６ cwt QF 配 ２０７ 发; 雌性 - 四挺 .３０３ 维克斯机枪
+^副武器: 雄性 - 四挺 .３０３ 英寸霍奇基斯 Mk １ 机枪; 雌性 - 两挺 .３０３ 英寸霍奇基斯机枪
+^发动机: １９ 升 ６ 缸直列 Ricardo 汽油机 １５０ 马力（１１０ 千瓦）
+^功率/重量: 雄性 - ５.２ 马力/吨
+^传动: ４ 前进 １ 后退,Wilson 行星齿轮终传
+^油箱容量: １００ 英制加仑（４５０ 升）
+^作战半径: ４５ 英里（７２ 公里）约 １０ 小时续航
+^速度: 最大 ５ 英里/小时（８.０ 公里/小时）
+^转向系统: Wilson 行星齿轮转向
 
 #PRTO_MkVIII
-^The Mark VIII is the fourth generation tank available to the British Empire. This unit does not upgrade; however, it $LINK<disappears=GCON_Obsolete> from the build queue when the $LINK<Vickers Mk1 Medium tank=PRTO_Vickers_Mk1> becomes available.
+^Mark VIII 是大英帝国的第四代坦克。本单位无法升级,但当 $LINK<维克斯 Mk１ 中型坦克=PRTO_Vickers_Mk１> 可生产时,它将从建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Landship=GCON_Landship> bonus 
+{加成:} $LINK<还击=GCON_Return_Fire>加成; $LINK<陆地战舰=GCON_Landship>加成 
 ^
-^Click $LINK<here=GCON_Mech_British> to learn more about the generational evolution of British mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_British> 了解帝国时代(AoI)中英国机械化部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 7
+{常规总生命值:}７
 
 #DESC_PRTO_MkVIII
-^American involvement in the development of the tank design led to the Mark VIII, also known as 'Liberty' or Anglo-American tank (though initially the French were partially involved). The engine was compartmentalised from the crew, and the turret structure included forward and rear firing machine guns. Of a planned (shared production) 1500 each, 24 were built by the British before they pulled out of the project and 100 completed by the Americans. The 100 were produced between September 1918 - 1920, at the Rock Island Arsenal at a cost of $35,000 apiece. The tank itself was over 34 feet long. Crew: 12 (later 10); Weight 37 tons to 40 tons.
+^美国参与坦克设计促成了 Mark VIII,亦称 "自由" 坦克或英美坦克（最初法国也曾部分参与）。发动机与乘员舱分隔,炮塔结构含前后射击机枪。原计划（共享生产）各 １５００ 辆,英国在退出项目前建成 ２４ 辆,美国完成 １００ 辆。这 １００ 辆于 １９１８ 年 ９ 月至 １９２０ 年间在岩岛兵工厂生产,每辆成本 ３５０００ 美元。坦克本体长 ３４ 英尺以上。乘员: １２ 人（后期 １０ 人）; 重量 ３７ 至 ４０ 吨。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Weight: 37 t
-^Length: 34 ft 2 in (10.42 m)
-^Width: 12 ft 4 in (3.76 m)
-^Height: 10 ft 3 in (3.13 m)
-^Crew: 12 or 10
-^Armor: 16 mm
-^Primary Armament: two QF 6 pdr 6 cwt Hotchkiss (57 mm) guns
-^Secondary Armament: seven 7.92 mm Hotchkiss machine guns or five M1917 Browning machine guns
-^Engine: V-12 Liberty, 300 hp (US version) or V-12 Ricardo, 330 hp (British version)
-^Power/weight: 8.1 hp/tonne
-^Suspension: unsprung
-^Operational Range: 89 km
-^Speed: 5.25 mph (8.45 km/h)
+^重量: ３７ 吨
+^长度: ３４ 英尺 ２ 英寸（１０.４２ 米）
+^宽度: １２ 英尺 ４ 英寸（３.７６ 米）
+^高度: １０ 英尺 ３ 英寸（３.１３ 米）
+^乘员: １２ 或 １０
+^装甲: １６ 毫米
+^主武器: 两门 QF ６ 磅 ６ cwt 霍奇基斯（５７ 毫米）炮
+^副武器: 七挺 ７.９２ 毫米霍奇基斯机枪或五挺 M１９１７ 勃朗宁机枪
+^发动机: V-１２ 自由发动机 ３００ 马力（美版）或 V-１２ Ricardo ３３０ 马力（英版）
+^功率/重量: ８.１ 马力/吨
+^悬挂: 无悬挂
+^作战半径: ８９ 公里
+^速度: ５.２５ 英里/小时（８.４５ 公里/小时）
 
 
-#PRTO_Vickers_Mk1
-^The Vickers Mk1 Medium tank is the British Empire's heaviest tank unit in this scenario, and it does not upgrade.
+#PRTO_Vickers_Mk１
+^维克斯 Mk１ 中型坦克是大英帝国在本剧本中最重的坦克单位,且无法升级。
 ^
-^{Bonuses:} $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Landship=GCON_Landship> bonus 
+{加成:} $LINK<还击=GCON_Return_Fire>加成; $LINK<陆地战舰=GCON_Landship>加成 
 ^
-^Click $LINK<here=GCON_Mech_British> to learn more about the generational evolution of British mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_British> 了解帝国时代(AoI)中英国机械化部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 7
+{常规总生命值:}７
 
-#DESC_PRTO_Vickers_Mk1
-^{General Characteristics}:
+#DESC_PRTO_Vickers_Mk１
+{总体特征}:
 ^
-^Weight: 11.7 tons
-^Length: 17 feet 6 inches
-^Width: 9 feet 1.5 inches
-^Height: 9 feet 3 inches
-^Crew: 5
-^Armour: 6.25 mm
-^Primary Armament: QF 3 pounder gun (47 mm)
-^Secondary Armament: four 0.303 (7.7 mm) Hotchkiss M1914 machine guns, two 0.303 Vickers machine guns
-^Engine: Armstrong Siddeley V-8 air-cooled petrol engine, 90 hp (67 kW)
-^Suspension: helical spring
-^Operational Range: 190 km
-^Speed: 15 mph
-
-
-
-; _______________________________________________ FRENCH TANK UNITS ______________________________
+^重量: １１.７ 吨
+^长度: １７ 英尺 ６ 英寸
+^宽度: ９ 英尺 １.５ 英寸
+^高度: ９ 英尺 ３ 英寸
+^乘员: ５
+^装甲: ６.２５ 毫米
+^主武器: QF ３ 磅炮（４７ 毫米）
+^副武器: 四挺 ０.３０３（７.７ 毫米）霍奇基斯 M１９１４ 机枪,两挺 ０.３０３ 维克斯机枪
+^发动机: Armstrong Siddeley V-８ 风冷汽油机 ９０ 马力（６７ 千瓦）
+^悬挂: 螺旋弹簧
+^作战半径: １９０ 公里
+^速度: １５ 英里/小时
 
 
 
-#PRTO_CA1
-^The Schneider CA1 is the first generation tank available to the French. It does not upgrade, but it $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Renault FT-17 tank=PRTO_FT17>.
+; _______________________________________________ 法国坦克单位 ______________________________
+
+
+
+#PRTO_CA１
+^施耐德 CA１ 是法国的第一代坦克。它无法升级,但当可建造 $LINK<雷诺 FT-１７ 坦克=PRTO_FT１７> 时,它将从建造队列中 $LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Landship=GCON_Landship> bonus 
+{加成:} $LINK<还击=GCON_Return_Fire>加成; $LINK<陆地战舰=GCON_Landship>加成 
 ^
-^Click $LINK<here=GCON_Mech_French> to learn more about the generational evolution of French mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_French> 了解帝国时代(AoI)中法国机械化部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+{常规总生命值:}６ (More...)
 
 #DESC_PRTO_CA１
-^The Schneider CA１ was the first French tank. It was inspired by the need to break the stalemate of trench warfare on the Western Front which had killed millions of soldiers in futile assaults. To the modern eye, the tank is hardly recognizable as such. It has no turret, and only with some difficulty can we discover the location of its main armament, a ７５ mm petard, placed in a sponson in the right front corner. Two ７.９２ mm Hotchkiss machine guns, projecting from both flanks in ballmounts, complement the small gun. Another awkward feature is the overhang of the frontal part of the chassis, causing the tank to ditch itself whenever the smallest bump was met. The fighting compartment is extremely cramped: the crew of six was mostly flat on its belly in a ９０ cm space between the roof and the ６０ hp (４５ kW) engine. Luckily, top speed was only ８ km/h. All this was protected by １１ mm steel plate, later improved by a spaced armour of ５.５ mm, raising the weight to １３.５ tons. As their production numbers were more ambitious the French lagged behind the British somewhat - it simply takes more time to build larger factories - deploying their tanks for the first time on １６ April １９１７ at Berry-au-Bac during the infamous Nivelle Offensive. Their first use was a complete disaster, many of the roughly １３０ tanks were cut to pieces by German artillery. In １９１８ these "old" tanks were gradually phased out in favour of the new Renault FT-１７, but production only ended in August １９１８, when exactly ４００ had been built including the prototype.
+^施耐德 CA１ 是法国第一辆坦克。它的设计灵感来自于打破西线堑壕战僵局的需要——这场战争在徒劳的进攻中夺去了数百万士兵的生命。以现代的眼光看,这种坦克几乎认不出是坦克。它没有炮塔,要费力才能找到主武器的位置——一门 ７５ 毫米短管榴弹炮,装在右前角的一个炮廓内。两挺 ７.９２ 毫米霍奇基斯机枪从两侧的球形枪座伸出,作为小炮的补充。另一个笨拙之处是底盘前部突出,稍遇颠簸便会陷车。战斗舱极其狭窄: ６ 名乘员大多平躺在车顶与 ６０ 马力（４５ 千瓦）发动机之间 ９０ 厘米的空间中。幸运的是,最高时速仅 ８ 公里/小时。所有这一切由 １１ 毫米钢板保护,后来通过加装 ５.５ 毫米间隙装甲提升至 １３.５ 吨。由于生产数量目标更宏大,法国人在进度上略落后于英国——建大厂需时更长——他们的坦克于 １９１７ 年 ４ 月 １６ 日在贝里-欧-巴克首次投入实战,正值声名狼藉的尼维尔攻势。首次使用是一场彻底的灾难,约 １３０ 辆坦克中许多被德国炮火摧毁。１９１８ 年,这些 "老式" 坦克逐渐被新型雷诺 FT-１７ 取代,但生产到 １９１８ 年 ８ 月才停止,共建造了恰好 ４００ 辆（含原型）。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Weight: １３.６ tonnes
-^Length: ６.３２ m
-^Width: ２.０５ m
-^Height: ２.３０ m
-^Crew: ６
-^Armor: １１+５.５ mm spaced
-^Primary Armament: ７５mm Blockhaus Schneider
-^Secondary Armament: ２脳８mm Hotchkiss M１９１４ machine guns
-^Engine: Schneider ４-cyl., ６０ hp (４５ kW)
-^Power/weight: ４ hp/tonne
-^Suspension: Coil spring
-^Operational Range: ３０/８０ km
-^Speed: ８.１ km/h
+^重量: １３.６ 吨
+^长度: ６.３２ 米
+^宽度: ２.０５ 米
+^高度: ２.３０ 米
+^乘员: ６
+^装甲: １１+５.５ 毫米间隙装甲
+^主武器: ７５ 毫米施耐德 Blockhaus
+^副武器: ２×８ 毫米霍奇基斯 M１９１４ 机枪
+^发动机: 施耐德 ４ 缸 ６０ 马力（４５ 千瓦）
+^功率/重量: ４ 马力/吨
+^悬挂: 螺旋弹簧
+^作战半径: ３０/８０ 公里
+^速度: ８.１ 公里/小时
 
 
-#PRTO_FT17
-^The Renault FT-17 is a French light tank design, and it does not upgrade. It $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Renault NC Tank=PRTO_Renault_NC>. Various other nations use export models of this unit. Some require the [Colonialism] while others require [Industry].
+#PRTO_FT１７
+^雷诺 FT-１７ 是法国轻型坦克设计,且无法升级。当可建造 $LINK<雷诺 NC 坦克=PRTO_Renault_NC> 时,它将从建造队列中 $LINK<消失=GCON_Obsolete>。其他国家使用本单位的出口型号,部分国家需要[殖民主义],其他国家需要[工业]。
 ^
-^{Bonuses:} $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Landship=GCON_Landship> bonus 
+{加成:} $LINK<还击=GCON_Return_Fire>加成; $LINK<陆地战舰=GCON_Landship>加成 
 ^
-^Click $LINK<here=GCON_Mech_French> to learn more about the generational evolution of French mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_French> 了解帝国时代(AoI)中法国机械化部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 6 (Covers all versions) (More...)
+{常规总生命值:}６（涵盖所有型号） (More...)
 
 #DESC_PRTO_FT１７
-^The Renault FT-１７ (Automitrailleuse 脿 chenilles Renault FT mod猫le １９１７) was a French light tank; it is among the most revolutionary and influential tank designs in history. FT-１７ was the first tank with an armament in a fully rotating turret, and its configuration with the turret on top, engine in the back and the driver in front became the classic one, repeated in most tanks until today. Studies on the production of a new light tank were started in May １９１６ by the famous car producer Louis Renault. Though the project was far more advanced than the two first French tanks about to enter production, the Schneider CA１ and the heavy St. Chamond, Renault had at first great trouble getting it accepted. Even after the first British use of tanks, on １５ September １９１６, when the French people called for the deployment of their own chars, the production of the light tank was almost cancelled in favour of that of a superheavy tank (the later Char ２C). However, with the undiminishing support of brigadier Jean-Baptiste Eug猫ne Estienne (１８６０-１９３６), the "Father of  the Tanks", and the successive French CinC's, who saw light tanks as a more feasible and realistic option, Renault was at last able to proceed with the design. However the competition with the Char ２C was to last until the very end of the war, １１ November １９１８.
+^雷诺 FT-１７（Automitrailleuse à chenilles Renault FT modèle １９１７）是法国轻型坦克;它是历史上最具革命性和影响力的坦克设计之一。FT-１７ 是首款配备全旋转炮塔武器的坦克,其炮塔在上、发动机在后、驾驶员在前的布局成为经典,沿用至今。新型轻型坦克的研制由著名汽车制造商路易·雷诺于 １９１６ 年 ５ 月启动。尽管该项目比即将投产的两款法国早期坦克——施耐德 CA１ 和重型圣沙蒙——更为先进,但雷诺起初难以让其获得认可。即使在 １９１６ 年 ９ 月 １５ 日英军首次使用坦克之后,法国民众呼吁部署自己的战车,轻型坦克的生产也几乎被超级重型坦克（即后来的 Char ２C）所取代。然而,在 "坦克之父" 让-巴蒂斯特·欧仁·埃斯蒂安（１８６０-１９３６）准将以及历任法国总司令不遗余力的支持下——他们认为轻型坦克更为可行——雷诺终于得以推进设计。然而与 Char ２C 的竞争一直持续到战争结束（１９１８ 年 １１ 月 １１ 日）。
 ^
-^{General Characteristics}:
+{总体特征}:
 ^
-^Weight: ６.５ tonnes
-^Length: ５.００ m
-^Width: １.４７ m
-^Height: ２.１４ m
-^Crew: ２ (commander, driver)
-^Armor: ２２ mm
-^Primary Armament: ３７ mm gun or ７.９２ mm machine gun
-^Engine: Renault ４-cyl petrol, ３９ hp (２９ kW)
-^Power/weight: ６ hp/tonne
-^Transmission: sliding
-^Suspension: vertical springs
-^Operational Range: ６５ km
-^Speed: ７ km/h
+^重量: ６.５ 吨
+^长度: ５.００ 米
+^宽度: １.４７ 米
+^高度: ２.１４ 米
+^乘员: ２（车长、驾驶员）
+^装甲: ２２ 毫米
+^主武器: ３７ 毫米炮或 ７.９２ 毫米机枪
+^发动机: 雷诺 ４ 缸汽油机 ３９ 马力（２９ 千瓦）
+^功率/重量: ６ 马力/吨
+^传动: 滑动
+^悬挂: 立式弹簧
+^作战半径: ６５ 公里
+^速度: ７ 公里/小时
 
 
 #PRTO_Renault_NC
-^The Renault NC light tank is a French light tank design, and it does not upgrade. Various other nations use export models of this unit. Some require the [Colonialism] while others require [Industry].
+^雷诺 NC 轻型坦克是法国轻型坦克设计,且无法升级。多个国家使用本单位的出口型号,部分国家需要[殖民主义],其他国家需要[工业]。
 ^
-^{Bonuses:} $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Landship=GCON_Landship> bonus 
+{加成:} $LINK<还击=GCON_Return_Fire>加成; $LINK<陆地战舰=GCON_Landship>加成 
 ^
-^Click $LINK<here=GCON_Mech_French> to learn more about the generational evolution of French mechanized units in AoI.
+^点击 $LINK<此处=GCON_Mech_French> 了解帝国时代(AoI)中法国机械化部队的代际演进。
 ^
-^{Total Hit Points @ Regular:} 6 (Covers all versions)
+{常规总生命值:}６（涵盖所有型号）
 
 #DESC_PRTO_Renault_NC
-^{General Characteristics}:
+{总体特征}:
 ^
-^Weight: 7.6 tonnes
-^Length: 5.69 m
-^Width: 1.54 m
-^Height: 2.24 m
-^Crew: 2 (commander, driver)
-^Armor: 24 mm
-^Primary Armament: 37 mm gun or 7.92 mm machine gun
-^Engine: Renault 4-cyl petrol, 39 hp (29 kW)
-^Power/weight: 6 hp/tonne
-^Transmission: sliding
-^Suspension: vertical springs
-^Operational Range: 65 km
-^Speed: 7 km/h
+^重量: ７.６ 吨
+^长度: ５.６９ 米
+^宽度: １.５４ 米
+^高度: ２.２４ 米
+^乘员: ２（车长、驾驶员）
+^装甲: ２４ 毫米
+^主武器: ３７ 毫米炮或 ７.９２ 毫米机枪
+^发动机: 雷诺 ４ 缸汽油机 ３９ 马力（２９ 千瓦）
+^功率/重量: ６ 马力/吨
+^传动: 滑动
+^悬挂: 立式弹簧
+^作战半径: ６５ 公里
+^速度: ７ 公里/小时
 
 #PRTO_Char2C
 ^The Char 2C is the third generation tank available to the French. It cannot be upgraded, but it $LINK<disappears=GCON_Obsolete> from your build queue when you can build the $LINK<Renault NC tank=PRTO_Renault_NC>.
