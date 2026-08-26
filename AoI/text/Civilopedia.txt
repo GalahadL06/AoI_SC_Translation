@@ -19416,195 +19416,195 @@ concept "to serve" was deeply ingrained in all the soldiers culture.
 
 
 #PRTO_Peruvian_Rifleman
-^This is the first generation infantry unit for the Peruvian component of La Plata (C. South America). It $LINK<upgrades=GCON_Upgrade> to the $LINK<Peruvian Infantry Unit=PRTO_Peruvian_Infantry>.
+^这是秘鲁的第一代步兵单位,属拉普拉塔阵营（中南美洲）,可$LINK<升级=GCON_Upgrade>为 $LINK<秘鲁步兵=PRTO_Peruvian_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_La_Plata> to learn more about ground units for La Plata. 
+^点击 $LINK<此处=GCON_Ground_La_Plata> 了解拉普拉塔陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 
 
 
 #PRTO_Peruvian_Infantry
-^This is the second generation infantry unit for the Peruvian component of La Plata (C. South America). It does not upgrade.
+^这是秘鲁的第二代步兵单位,属拉普拉塔阵营（中南美洲）,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_La_Plata> to learn more about ground units for La Plata. 
+^点击 $LINK<此处=GCON_Ground_La_Plata> 了解拉普拉塔陆军详情。
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
+;   ____________________________________________ 尼德兰陆军 _____________________________________________
 
-;   ____________________________________________ LOWLANDS GROUND UNITS _____________________________________________
 
 
 
 #PRTO_Dutch_Infantry
-^This is the first generation infantry unit for the Netherlands. It can only be built in areas with access to the [Industry] resource. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Dutch Infantry WW1 Unit=PRTO_Dutch_Infantry_WW1>.
+^这是荷兰的第一代步兵单位。仅可在拥有 [工业] 资源的地区建造,可$LINK<升级=GCON_Upgrade>为 $LINK<一战荷兰步兵=PRTO_Dutch_Infantry_WW1>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Lowlands> to learn more about ground units for the Dutch. 
+^点击 $LINK<此处=GCON_Ground_Lowlands> 了解荷兰陆军详情。
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
 #PRTO_Dutch_Infantry_WW1
-^This is the second generation infantry unit for the Netherlands. It must be built in areas with access to the [Industry] resource and cannot be upgraded.
+^这是荷兰的第二代步兵单位。仅可在拥有 [工业] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Lowlands> to learn more about ground units for the Dutch. 
+^点击 $LINK<此处=GCON_Ground_Lowlands> 了解荷兰陆军详情。
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
 #PRTO_Belgian_Congo_Infantry
-^The Belgian Colonial Infantry can only be built by Belgium in areas that have access to the [Colonialism] resource. It cannot be upgraded.
+^比利时殖民地步兵仅可由比利时在拥有 [殖民主义] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about ground units for the Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 
 
 #PRTO_Belgian_Infantry
-^This is the first generation infantry unit for Belgium. It can only be built
-in areas with access to the [Industry] resource and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Belgian Infantry WW1 Unit=PRTO_Belgian_Infantry_WW1>.
+^这是比利时的第一代步兵单位。仅可在拥有 [工业] 资源的地区建造,可$LINK<升级=GCON_Upgrade>为 $LINK<一战比利时步兵=PRTO_Belgian_Infantry_WW1>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about ground units for the Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时陆军详情。
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
+
 
 
 
 #PRTO_Lewis_Gun_Belgian
-^This model of the Lewis Machine Gun is available to the British Empire in $LINK<Australia=GOOD_Australia>. It does not upgrade.
+^这款路易斯机枪型号供大英帝国在 $LINK<澳大利亚=GOOD_Australia> 使用。它无法升级。
 ^
-^{Bonuses:} $LINK<attack multiple times during a turn=GCON_Blitz_Attack>; $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:} $LINK<一回合内多次攻击=GCON_Blitz_Attack>; $LINK<控制范围=GCON_ZOC>; $LINK<还击=GCON_Return_Fire> 加成; $LINK<步兵支援=GCON_Infantry_Support> 加成
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about machine gun units for Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时机枪单位详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Lewis_Gun_Belgian
-^The Lewis Gun was a pre-WWI era American design of machine gun most widely used by the British and Imperial armies  that continued to see service all the way through to WWII. It is visually distinctive because of the wide tubular  cooling shroud around the barrel, and the top mounted drum magazines. The Lewis gun or Lewis Automatic Machine Rifle was invented by US Army Colonel Isaac Newton Lewis in 1911 but was not instantly adopted by the Americans. This may have been due to a clash of personalities with the American selection officer. It could fire 550 .303 rounds per minute. The gun weighed 12 kg (28 lb), only about half as much as a typical machine gun of the era such as the Vickers machine gun, and was primarily chosen because it could be carried and used by a single soldier. It was also relatively cheap at about one sixth the cost of a Vickers, and was issued in droves to soldiers on the Western Front. In total only 62 parts made up the gun. (Six Lewis guns could be produced in the same time as a Vickers gun.)
+^路易斯机枪是一战前由美国设计的机枪,被英国及帝国军队广泛使用,一直服役到二战时期。其外观特征显著:枪管外包裹着宽大的管状散热套筒,并采用顶置的弹鼓供弹。路易斯机枪（又称路易斯自动机枪）由美国陆军上校艾萨克·牛顿·路易斯于 １９１１ 年发明,但并未立即被美军采纳,这可能源于其与美国选型官员之间的人事冲突。该枪每分钟可发射 ５５０ 发 .３０３ 子弹。全枪重 １２ 公斤（２８ 磅）,仅约为同时期典型机枪（如维克斯机枪）重量的一半,其主要优势在于可由单兵携带使用。此外,该枪价格相对低廉,约为维克斯机枪的六分之一,在西线战场上被大量配发给士兵。整枪总共仅由 ６２ 个部件组成。（生产六挺路易斯机枪的时间仅能造出一挺维克斯机枪。）
 ^
-^{General Characteristics}:
+^{总体特性}:
 ^
-^Weight: 28 pounds (13 kg)
-^Length: 50.5 inches (1,280 mm)
-^Barrel length: 26.5 inches (670 mm)
-^Width: 4.5 inches (110 mm)
-^Cartridge: .303 British, .30-06 Springfield
-^Action: Gas operated
-^Rate of fire: 500-600 rounds/min
-^Muzzle velocity: 2440 ft/s
-^Effective range: 880 yards (800 m)
-^Maximum range: 3,500 yards (3,200 m)
-^Feed system: 47 or 97-round drum magazine
-^Sights: Blade and Tangent Leaf
+^重量:２８ 磅（１３ 公斤）
+^全长:５０.５ 英寸（１,２８０ 毫米）
+^枪管长度:２６.５ 英寸（６７０ 毫米）
+^宽度:４.５ 英寸（１１０ 毫米）
+^弹药:.３０３ 英制、.３０-０６ 春田
+^动作方式:导气式
+^射速:５００-６００ 发／分
+^初速:２,４４０ 英尺／秒
+^有效射程:８８０ 码（８００ 米）
+^最大射程:３,５００ 码（３,２００ 米）
+^供弹方式:４７ 或 ９７ 发弹鼓
+^瞄准具:刀形与切线式觇孔
 
 
 
 #PRTO_Belgian_Infantry_WW1
-^This is the second generation infantry unit for Belgium. It can only be built in areas with access to the [Industry] resource and cannot be upgraded.
+^这是比利时的第二代步兵单位。仅可在拥有 [工业] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about ground units for the Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时陆军详情。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值:}５ (More...)
 
 #DESC_PRTO_Belgian_Infantry_WW1
-^In 1914 the Belgian Army had six infantry divisions (43,000 men), with 115,000 in reserve. This did not provide enough men to staff Belgium's fortresses on the country's border and the German Army quickly overwhelmed these defences in August 1914. As Belgium occupied the only wide open space between France and Germany, its neutrality was a vital component of the  European balance of power. The foreign policy of King Albert I, who had ruled the country since 1909, was to maintain a  neutral stance between its two powerful and antagonistic neighbors and did not join either the Triple Alliance or the  Triple Entente.
+^１９１４ 年时,比利时陆军拥有六个步兵师（４３,０００ 人）,另有 １１５,０００ 人的预备役部队。这一兵力不足以守卫比利时边境的各要塞,德军于 １９１４ 年 ８ 月迅速突破了这些防线。由于比利时地处法、德之间唯一一片开阔地带,它的中立是欧洲势力均衡的关键要素。自 １９０９ 年起执政的国王阿尔贝一世的外交政策是在两大对立强邻之间保持中立,不加入三国同盟,也不加入三国协约。
 ^
-^King Albert I, the commander-in-chief of the Belgian Army, withdrew his forces and with the help of the British
-Expeditionary Army and the French Army, was able to hold a line just inside western Belgium. Conscription of men in
-the small part of Belgium under Allied control raised the average strength of the Belgian Army to 170,000 men. A total
-of 267,000 men served in the army in the First World War, of whom about 54,000 were wounded and 14,000 killed.
+^比利时陆军总司令阿尔贝一世国王在英军远征军与法军的支援下,率部撤退至比利时西部边境一带构筑防线。在盟军控制下的比利时狭小领土内征召兵员,使比利时陆军的平均兵力扩充至 １７０,０００ 人。第一次世界大战期间,共有 ２６７,０００ 人在比利时陆军中服役,其中约 ５４,０００ 人负伤,１４,０００ 人阵亡。
+
+
+
 
 #PRTO_Force_Publique
-^These units cannot be built, but are auto-produced by the $LINK<Force Publique HQ=BLDG_Force_Publique> every 10 turns.
+^该单位无法建造,由 $LINK<公共部队总部=BLDG_Force_Publique> 每 １０ 回合自动生产。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about ground units for Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_Force_Publique
-^The "Public Force" or Force Publique (FP) was the official armed force for what is now the Democratic Republic of the Congo from １８８５, (when the territory was known as the Congo Free State), through the period of direct Belgian rule (１９０８ to １９６０). Immediately following independence, the FP was retitled as the Congo National Army (ANC). The FP was initially conceived in １８８５ when King L茅opold II of Belgium, who held the Congo Free State as his private property, ordered his Secretary of the Interior to create military and police forces for the State. Soon afterwards, in １８８６, Leopold dispatched a number of Belgian officers and non- commissioned officers to the territory to create this military force. The officer corps of the Force Publique consisted entirely of whites. They comprised a mixture of Belgian regular soldiers and mercenaries from other countries who were drawn by the prospect of wealth or simply attracted to the adventure of service in Africa.
+^「公共部队」（Force Publique,简称 FP）是刚果民主共和国（其前身为刚果自由邦）的官方武装力量,自 １８８５ 年起存续至比利时直接统治时期（１９０８ 至 １９６０ 年）。独立后,FP 即更名为刚果国民军（ANC）。FP 最早于 １８８５ 年由将刚果自由邦视为私人领地的比利时国王利奥波德二世下令设立,命其内政大臣组建国家军事与警察力量。随后于 １８８６ 年,利奥波德派遣一批比利时军官与士官前往该地,创建这支军事力量。公共部队的军官团完全由白人组成,既有比利时正规军士兵,也包含来自其他国家、为财富或为非洲服役冒险经历所吸引的雇佣兵。
 ^
-^Click $LINK<here=DESC_BLDG_Force_Publique> tp learn more about the Force Publique.
+^点击 $LINK<此处=DESC_BLDG_Force_Publique> 了解公共部队的更多详情。
 
 
 #PRTO_Force_Publique_1895
-^These units cannot be built and are pre-placed.
+^该单位无法建造,为预设单位。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about ground units for Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
-#DESC_PRTO_Force_Publique_１８９５
-^The "Public Force" or Force Publique (FP) was the official armed force for what is now the Democratic Republic of the Congo from １８８５, (when the territory was known as the Congo Free State), through the period of direct Belgian rule (１９０８ to １９６０). Immediately following independence, the FP was retitled as the Congo National Army (ANC). The FP was initially conceived in １８８５ when King L茅opold II of Belgium, who held the Congo Free State as his private property, ordered his Secretary of the Interior to create military and police forces for the State. Soon afterwards, in １８８６, Leopold dispatched a number of Belgian officers and non- commissioned officers to the territory to create this military force. The officer corps of the Force Publique consisted entirely of whites. They comprised a mixture of Belgian regular soldiers and mercenaries from other countries who were drawn by the prospect of wealth or simply attracted to the adventure of service in Africa.
+#DESC_PRTO_Force_Publique_1895
+^「公共部队」（Force Publique,简称 FP）是刚果民主共和国（其前身为刚果自由邦）的官方武装力量,自 １８８５ 年起存续至比利时直接统治时期（１９０８ 至 １９６０ 年）。独立后,FP 即更名为刚果国民军（ANC）。FP 最早于 １８８５ 年由将刚果自由邦视为私人领地的比利时国王利奥波德二世下令设立,命其内政大臣组建国家军事与警察力量。随后于 １８８６ 年,利奥波德派遣一批比利时军官与士官前往该地,创建这支军事力量。公共部队的军官团完全由白人组成,既有比利时正规军士兵,也包含来自其他国家、为财富或为非洲服役冒险经历所吸引的雇佣兵。
 ^
-^Click $LINK<here=DESC_BLDG_Force_Publique> to learn more about the Force Publique.
+^点击 $LINK<此处=DESC_BLDG_Force_Publique> 了解公共部队的更多详情。
 
 
 #PRTO_Dutch_Colonial_Infantry
-^The Dutch Colonial Infantry can only be built by Lowland $LINK<colonies=GCON_Colony>. It cannot be upgraded.
+^荷兰殖民地步兵仅可由低地国家的 $LINK<殖民地=GCON_Colony> 建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Lowlands> to learn more about ground units for the Dutch. 
+^点击 $LINK<此处=GCON_Ground_Lowlands> 了解荷兰陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 
 
 #PRTO_KNIL_Infantry_1895
-^These units cannot be built but are auto-produced by the
-$LINK<Dutch East Indies=BLDG_Dutch_East_Indies> wonder in Batavia every 43 turns.
+^该单位无法建造,由位于雅加达的
+$LINK<荷属东印度奇观=BLDG_Dutch_East_Indies> 每 ４３ 回合自动生产。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Lowlands> to learn more about ground units for the Netherlands. 
+^点击 $LINK<此处=GCON_Ground_Lowlands> 了解荷兰陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_KNIL_Infantry_1895
 ^
 
 #PRTO_KNIL_Infantry
-^These units cannot be built, but are auto-produced by the
-$LINK<KNIL HQ=BLDG_KNIL> every 10 turns.
+^该单位无法建造,由
+$LINK<KNIL 总部=BLDG_KNIL> 每 １０ 回合自动生产。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Lowlands> to learn more about ground units for the Netherlands. 
+^点击 $LINK<此处=GCON_Ground_Lowlands> 了解荷兰陆军详情。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
 #DESC_PRTO_KNIL_Infantry
 ^
 
 #PRTO_Dutch_Cavalry
-^{Dutch Cavalry:} It can only be built in areas with access to the [Industry] resource. It does not upgrade.
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack>
-^{Total Hit Points @ Regular:} 4
+^{荷兰骑兵:}仅可在拥有 [工业] 资源的地区建造,无法升级。
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>
+^{常规总生命值:}４
 ^
-^Click $LINK<here=GCON_Ground_Lowlands> to learn more about mounted units for the Dutch. 
+^点击 $LINK<此处=GCON_Ground_Lowlands> 了解荷兰骑乘单位详情。
 ^
-^{Dutch Colonial Cavalry:} This unit is buildable only in the Dutch $LINK<colonies=GCON_Colony>. It does not upgrade.
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
-^{Total Hit Points @ Regular:} 3
+^{荷兰殖民地骑兵:}该单位仅可在荷兰 $LINK<殖民地=GCON_Colony> 建造,无法升级。
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>
+^{常规总生命值:}３
 
 
 
