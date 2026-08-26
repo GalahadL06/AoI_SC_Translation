@@ -19609,126 +19609,126 @@ $LINK<KNIL HQ=BLDG_KNIL> every 10 turns.
 
 
 #PRTO_Belgian_Cavalry
-^The 'regular' Belgian Cavalry unit: It can only be built in areas with access to the [Industry] resource. It does not upgrade. 
+^比利时常规骑兵单位:仅能在拥有 [工业] 资源的地区建造,且无法升级。
 ^
-^This entry also details the $LINK<colonial=GCON_Colony> cavalry unit for Belgium. It can only be built in areas with access to the [Colonialism]resource. It does not upgrade and it shares the exact same stats as the 'regular' with the exception of a one (1) point HP penalty.
+^此条目还详述了比利时的$LINK<殖民地=GCON_Colony>骑兵单位。仅能在拥有 [殖民主义] 资源的地区建造,且无法升级。除生命值有 １ 点的惩罚外,其各项数据与常规单位完全一致。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+{加成:}$LINK<闪电攻击=GCON_Blitz_Attack>
 ^
-^Click $LINK<here=GCON_Ground_Belgium> to learn more about mounted units for Belgium. 
+^点击 $LINK<此处=GCON_Ground_Belgium> 了解更多比利时骑乘单位的信息。
 ^
-^{Total Hit Points for Regular Cav @ Regular:} 4
-^{Total Hit Points for Colonial Cav @ Regular:} 3
+{常规骑兵总生命值 @ 常规:} ４
+{殖民地骑兵总生命值 @ 常规:} ３
 
 
 ; ______________________________________ MEXICAN GROUND UNITS _______________________________
 
 
 #PRTO_Mexican_Rifleman
-^This the first generation Infantry unit for Mexico, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Mexican Infantry Unit=PRTO_Mexican_Infantry>.
+^这是墨西哥的第一代步兵单位,且可$LINK<升级=GCON_Upgrade>为 $LINK<墨西哥步兵单位=PRTO_Mexican_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Mexico> to learn more about ground units for Mexico. 
+^点击 $LINK<此处=GCON_Ground_Mexico> 了解更多墨西哥地面单位的信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值 @ 常规:} ４ (More...)
 
 #DESC_PRTO_Mexican_Rifleman
-^Mexican riflemen were brave troops, but were usually poorly led, poorly paid, and often ill equipped. Despite
-overwhelming numbers they were never able to defeat a Mayan rebellion in the south (The Caste War of Yucutan) which
-dragged on from 1847 until 1901 finally ending with a negotiated settlement. They were defeated by a revolutionary army
-in 1911 which ended the corrupt regime of President Porfirio Diaz.
+^墨西哥步枪兵虽为勇敢的部队,但通常指挥不力、军饷拖欠、装备简陋。尽管人数众多,他们始终无法击败南方的玛雅起义（尤卡坦种姓战争）,该战争自 １８４７ 年一直延续至 １９０１ 年,最终以谈判和解告终。１９１１ 年,他们又被革命军击败,结束了腐败的波菲里奥·迪亚斯总统的统治。
+
+
+
 
 
 
 #PRTO_Mexican_Infantry
-^This is the second generation Mexican infantry unit, and it does not upgrade.
+^这是墨西哥的第二代步兵单位,且无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Mexico> to learn more about ground units for Mexico. 
+^点击 $LINK<此处=GCON_Ground_Mexico> 了解更多墨西哥地面单位的信息。
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 常规:} ５
 
 #DESC_PRTO_Mexican_Infantry
-^The Zimmermann Telegram (or Zimmermann Note; German: Zimmermann-Depesche; Spanish: Telegrama Zimmermann) was a coded telegram dispatched by the Foreign Secretary of the German Empire, Arthur Zimmermann, on January 16, 1917, to the German ambassador in Washington, Johann von Bernstorff, at the height of World War I. On January 19, Bernstorff, per Zimmermann's request, forwarded the Telegram to the German ambassador in Mexico, Heinrich von Eckardt. Zimmermann sent the Telegram in anticipation of the resumption of unrestricted submarine warfare by the German Empire on February 1, an act which German chancellor Bethmann-Hollweg feared would draw the neutral United States into war on the side of the Allies. The Telegram instructed Ambassador Eckardt that if the United States appeared likely to enter the war he was to approach the Mexican government with a proposal for military alliance. He was to offer Mexico material aid in the reclamation of territory lost during the Mexican-American War, specifically the American states of Texas, New Mexico, and Arizona. Eckardt was also instructed to urge Mexico to help broker an alliance between Germany and Japan. The Zimmermann Telegram was intercepted and decoded by the British cryptographers of Room 40. The revelation of its contents in the American press on March 1 caused public outrage that contributed to the United States' declaration of war against Germany and its allies on April 6.
+^齐默尔曼电报(或称齐默尔曼照会;德语:Zimmermann-Depesche;西班牙语:Telegrama Zimmermann)是德意志帝国外交大臣阿图尔·齐默尔曼于 １９１７ 年 １ 月 １６ 日,在第一次世界大战高潮之际,发给德国驻华盛顿大使约翰·冯·伯恩斯托夫的一份加密电报。１ 月 １９ 日,伯恩斯托夫应齐默尔曼要求,将该电报转发给德国驻墨西哥大使海因里希·冯·埃卡特。齐默尔曼发出此电报,是预见到德意志帝国将于 ２ 月 １ 日恢复无限制潜艇战——德国总理贝特曼·霍尔威担心此举会将中立国美国拖入协约国一方。该电报指示埃卡特大使:若美国似乎可能参战,他应向墨西哥政府提出军事结盟的提议。他须向墨西哥提供物质援助,以协助收复在美墨战争中失去的领土——具体包括美国的得克萨斯、新墨西哥和亚利桑那三州。埃卡特还受令敦促墨西哥协助撮合德国与日本之间的同盟。齐默尔曼电报被英国海军部 ４０ 号房间的密码学家截获并破译。３ 月 １ 日,其内容在美国报界曝光,激起美国公众愤慨,促成美国于 ４ 月 ６ 日对德国及其盟国宣战。
 
 
 #PRTO_Maxim_Mexico
-^The Maxim Machine Gun is a first generation Mexican machine gun unit. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Hotchkiss M1914 MG=PRTO_Hotchkiss_M1914>.
+^马克沁机枪是墨西哥的第一代机枪单位。它可$LINK<升级=GCON_Upgrade>为 $LINK<哈奇开斯Ｍ１９１４机枪=PRTO_Hotchkiss_M１９１４>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+{加成:}$LINK<控制范围=GCON_ZOC>; $LINK<还击=GCON_Return_Fire>
 ^
-^Click $LINK<here=GCON_Ground_Mexico> to learn more about ground units for Mexico. 
+^点击 $LINK<此处=GCON_Ground_Mexico> 了解更多墨西哥地面单位的信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值 @ 常规:} ４ (More...)
 
 #DESC_PRTO_Maxim_Mexico
-^Invented by American-born Briton Sir Hiram Maxim in 1885, the Maxim gun was the first self-powered machine gun.
-Instead of using a crank handle like the Gatling and Gardner guns, the mechanism of the Maxim gun used the energy of
-each bullet's recoil force to eject the spent cartridge and insert the next one. Trials showed it could fire 500
-rounds per minute, equivalent to the firepower of about 100 contemporary bolt-action rifles. The Maxim Gun was
-water-cooled (via a jacket around the barrel which held approximately one gallon) and fed from 250 round fabric
-belts compared to many modern machine guns, the Maxim was bulky and awkward, typically requiring a four to six man team
-to operate it. However, at the time it was the only alternative to slow firing bolt action rifles, and its extreme
-lethality was employed to devastating effect against obsolete charging tactics. Surprisingly, the Maxim was rejected
-by the British but was eagerly adopted under license by the rest of the world, large countries and small.
+^马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一挺自动机枪。与加特林和加德纳机枪使用摇把不同,马克沁机枪利用每发子弹的后坐力完成退壳与装填。试验表明,它每分钟可发射 ５００ 发子弹,火力约相当于 １００ 支当时的栓动步枪。马克沁机枪采用水冷方式(通过包裹枪管的约一加仑容量的水套),由 ２５０ 发织物弹带供弹。相比现代机枪,马克沁机枪笨重且不便操作,通常需要 ４ 至 ６ 人小组操作。然而,在当时,它是唯一能取代缓慢发射的栓动步枪的武器,其极端致命性对过时的冲锋战术具有毁灭性的打击效果。令人惊讶的是,马克沁机枪被英国拒之门外,但却受到世界各国的热情引进和仿制,无论大国还是小国。
 ^
-^{General Specifications:}
+{通用规格:}
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７ 毫米
+^射速:每分钟 ４００ 发
+^初速:９００ 米/秒（２９５３ 英尺/秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
 
 
 ;   ___________________________________ NEW GRANADA (N. South America) [Neogrenadian] GROUND UNITS ________________________________
 
 
 
+
+
+
+
+
+
+
+
 #PRTO_Colombian_Rifleman
-^This is the first generation infantry unit for the Columbian component of New Granada (Neogrenadian). It $LINK<upgrades=GCON_Upgrade> to the $LINK<Colombian Infantry=PRTO_Colombian_Infantry>.
+^这是新格拉纳达(新格林纳达)的哥伦比亚组成部分的第一代步兵单位。它可$LINK<升级=GCON_Upgrade>为 $LINK<哥伦比亚步兵=PRTO_Colombian_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_New_Granada> to learn more about ground units for New Granada. 
+^点击 $LINK<此处=GCON_Ground_New_Granada> 了解更多新格拉纳达地面单位的信息。
 ^
-^{Total Hit Points @ Regular:} 4
+{总生命值 @ 常规:} ４
 
 
 
 #PRTO_Colombian_Infantry
-^This is the second generation infantry unit for the Columbian component of New Granada (Neogrenadian). It does not upgrade.
+^这是新格拉纳达(新格林纳达)的哥伦比亚组成部分的第二代步兵单位,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_New_Granada> to learn more about ground units for New Granada. 
+^点击 $LINK<此处=GCON_Ground_New_Granada> 了解更多新格拉纳达地面单位的信息。
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 常规:} ５
 
 
 #PRTO_Venezuelan_Rifleman
-^This is the first generation infantry unit for the Venezuelan component of New Granada (Neogrenadian). It $LINK<upgrades=GCON_Upgrade> to the $LINK<Venezuelan Infantry=PRTO_Venezuelan_Infantry>.
+^这是新格拉纳达(新格林纳达)的委内瑞拉组成部分的第一代步兵单位。它可$LINK<升级=GCON_Upgrade>为 $LINK<委内瑞拉步兵=PRTO_Venezuelan_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_New_Granada> to learn more about ground units for New Granada. 
+^点击 $LINK<此处=GCON_Ground_New_Granada> 了解更多新格拉纳达地面单位的信息。
 ^
-^{Total Hit Points @ Regular:} 4
+{总生命值 @ 常规:} ４
 
 
 
 #PRTO_Venezuelan_Infantry
-^This is the second generation infantry unit for the Venezuelan component of New Granada (Neogrenadian). It cannot be upgraded.
+^这是新格拉纳达(新格林纳达)的委内瑞拉组成部分的第二代步兵单位,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_New_Granada> to learn more about ground units for New Granada. 
+^点击 $LINK<此处=GCON_Ground_New_Granada> 了解更多新格拉纳达地面单位的信息。
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 常规:} ５
 
 
 
@@ -19736,131 +19736,131 @@ by the British but was eagerly adopted under license by the rest of the world, l
 
 
 #PRTO_Arab_Militia
-^This is the Ottoman Empire's first generation militia unit. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Arab Militia WW1 unit=PRTO_Arab_Militia_WW1>.
+^这是奥斯曼帝国的第一代民兵单位。它可$LINK<升级=GCON_Upgrade>为 $LINK<阿拉伯民兵一战单位=PRTO_Arab_Militia_WW１>。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft> 
+{加成:}$LINK<可征召=GCON_Draft>
 ^
-^Click $LINK<here=GCON_Ground_Ottoman> to learn more about ground units for the Ottoman Empire. 
+^点击 $LINK<此处=GCON_Ground_Ottoman> 了解更多奥斯曼帝国地面单位的信息。
 ^
-^{Total Hit Points @ Regular:} 2
+{总生命值 @ 常规:} ２
 
 
-#PRTO_Arab_Militia_WW1
-^This is the Ottoman Empire's second generation militia unit. It doesn't upgrade.
+#PRTO_Arab_Militia_WW１
+^这是奥斯曼帝国的第二代民兵单位,且无法升级。
 ^
-^{Bonuses:} $LINK<Draft Eligible=GCON_Draft> 
+{加成:}$LINK<可征召=GCON_Draft>
 ^
-^Click $LINK<here=GCON_Ground_Ottoman> to learn more about ground units for the Ottoman Empire. 
+^点击 $LINK<此处=GCON_Ground_Ottoman> 了解更多奥斯曼帝国地面单位的信息。
 ^
-^{Total Hit Points @ Regular:} 3
+{总生命值 @ 常规:} ３
 
 
 
 
 #PRTO_Ottoman_Infantry
-^This is the Ottoman Empire's first generation infantry unit. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Ottoman Infantry WW1 unit=PRTO_Ottoman_Infantry_WW1>.
+^这是奥斯曼帝国的第一代步兵单位。它可$LINK<升级=GCON_Upgrade>为 $LINK<奥斯曼步兵一战单位=PRTO_Ottoman_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Ottoman> to learn more about ground units for the Ottoman Empire. 
+^点击 $LINK<此处=GCON_Ground_Ottoman> 了解更多奥斯曼帝国地面单位的信息。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 常规:} ５ (More...)
 
 #DESC_PRTO_Ottoman_Infantry
-^The Turkish (or Ottoman) Army was made up of Anatolian Turks, Arabs, Armenians, Kurds and Syrians. The army performed
-badly during the Balkan Wars (1912-13) and it was clear that there was great need for reform. In 1913 Turkish
-government invited the German Liman von Sanders to help modernize its army.
+^土耳其(即奥斯曼)军队由安纳托利亚土耳其人、阿拉伯人、亚美尼亚人、库尔德人和叙利亚人组成。该军队在巴尔干战争（１９１２-１３ 年）期间表现糟糕,显然亟需改革。１９１３ 年,土耳其政府邀请德国人利曼·冯·桑德斯协助其军队实现现代化。
 
 
-#PRTO_Ottoman_Infantry_WW1
-^This is the Ottoman Empire's second generation infantry unit. It cannot be upgraded.
-^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
-^
-^Click $LINK<here=GCON_Ground_Ottoman> to learn more about ground units for the Ottoman Empire. 
-^
-^{Total Hit Points @ Regular:} 5 (More...)
 
-#DESC_PRTO_Ottoman_Infantry_WW1
-^On the outbreak of the First World War, 36 divisions were organised into three armies. Each division had three
-battalions, a machine gun detachment and 36 field guns. Although attempts were made to dramatically increase the size
-of the army, desertions meant that full strength was never above 43 divisions.
+
+#PRTO_Ottoman_Infantry_WW１
+^这是奥斯曼帝国的第二代步兵单位,无法升级。
 ^
-^Enver Pasha, the War Minister, held overall control over the Turkish armed forces, but the influence of the German
-Army increased during the war. The army's greatest success was at Gallipoli but it was less successful fighting
-against the British Army on the Mespotamian Front.
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible>
 ^
-^The Turkish government did not keep accurate records of its wartime losses so estimates of battle deaths varies from
-470,000 to 530,000. Another 770,000 were wounded and another 100,000 probably died from illness.
+^点击 $LINK<此处=GCON_Ground_Ottoman> 了解更多奥斯曼帝国地面单位的信息。
+^
+{总生命值 @ 常规:} ５ (More...)
+
+#DESC_PRTO_Ottoman_Infantry_WW１
+^第一次世界大战爆发时,共 ３６ 个师被编成三个军团。每个师下辖三个营、一个机枪分队和 ３６ 门野战炮。尽管当局试图大幅扩充军队规模,但因逃亡严重,满编兵力从未超过 ４３ 个师。
+^
+^战争部长恩维尔帕夏对土耳其武装力量拥有最高指挥权,但德军的影响在整个战争期间不断增强。土耳其军队最大的战功是加里波利战役,但在美索不达米亚战线对英军的作战则不太成功。
+^
+^土耳其政府未对战时损失作精确记录,因此战斗死亡人数的估计从 ４ 七 万到 ５ 三 万不等。另 ７七 万人受伤,约 １０ 万人可能死于疾病。
+
+
+
+
+
 
 
 #PRTO_Ottoman_Colonial_Infantry
-^This is the Ottoman Empire's colonial infantry unit. It does not upgrade.
+^这是奥斯曼帝国的殖民地步兵单位,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Ottoman> to learn more about ground units for the Ottoman Empire. 
+^点击 $LINK<此处=GCON_Ground_Ottoman> 了解更多奥斯曼帝国地面单位的信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+{总生命值 @ 常规:} ４ (More...)
 
 #DESC_PRTO_Ottoman_Colonial_Infantry
-^The Turkish (or Ottoman) Army was made up of Anatolian Turks, Arabs, Armenians, Kurds and Syrians. The army performed
-badly during the Balkan Wars (1912-13) and it was clear that there was great need for reform. In 1913 Turkish
-government invited the German Liman von Sanders to help modernize its army.
+^土耳其(即奥斯曼)军队由安纳托利亚土耳其人、阿拉伯人、亚美尼亚人、库尔德人和叙利亚人组成。该军队在巴尔干战争（１９１２-１３ 年）期间表现糟糕,显然亟需改革。１９１３ 年,土耳其政府邀请德国人利曼·冯·桑德斯协助其军队实现现代化。
+
+
 
 
 #PRTO_Turkish_Cavalry
-^This is the Cavalry unit available to the Ottoman Empire, and it may only be produced in areas with access to the [Industry] resource. It does not upgrade.
+^这是奥斯曼帝国可用的骑兵单位,仅能在拥有 [工业] 资源的地区建造,且无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+{加成:}$LINK<闪电攻击=GCON_Blitz_Attack>
 ^
-^Click $LINK<here=GCON_Ground_Ottoman> to learn more about mounted units for the Ottoman Empire. 
+^点击 $LINK<此处=GCON_Ground_Ottoman> 了解更多奥斯曼帝国骑乘单位的信息。
 ^
-^{Total Hit Points @ Regular:} 3
+{总生命值 @ 常规:} ３
 
 
 #PRTO_Arab_Raider
-^The Camel Cavalry is a cheap camel-mounted Ottoman unit, and it may only be produced in the $LINK<non-industrialzed areas=GCON_Colony> of the Ottoman Empire. It cannot be upgraded.
+^骆驼骑兵是奥斯曼帝国的廉价骆驼骑乘单位,只能在奥斯曼帝国的$LINK<非工业化地区=GCON_Colony>建造,且无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+{加成:}$LINK<闪电攻击=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Ottoman> to learn more about mounted units for the Ottoman Empire. 
+^点击 $LINK<此处=GCON_Ground_Ottoman> 了解更多奥斯曼帝国骑乘单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 3
+{总生命值 @ 常规:} ３
 
 
 ;   ____________________________________________ PERSIAN GROUND UNITS _____________________________________________
 
 
 #PRTO_Persian_Cavalry
-^The Persian Cossack is a single generation mounted unit. It cannot be upgraded.
+^波斯哥萨克是单代骑乘单位,且无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+{加成:}$LINK<闪电攻击=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Persia> to learn more about mounted units for the Persia. 
+^点击 $LINK<此处=GCON_Ground_Persia> 了解更多波斯骑乘单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 3
+{总生命值 @ 常规:} ３
 
 
 #PRTO_Persian_Rifleman
-^This is the first generation Persian infantry unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Persian Infantry unit=PRTO_Persian_Infantry>.
+^这是波斯的第一代步兵单位,且可$LINK<升级=GCON_Upgrade>为 $LINK<波斯步兵单位=PRTO_Persian_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Persia> to learn more about ground units for Persia. 
+^点击 $LINK<此处=GCON_Ground_Persia> 了解更多波斯地面单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 4
+{总生命值 @ 常规:} ４
 
 
 
 #PRTO_Persian_Infantry
-^This is the second generation Persian infantry unit, and it does not upgrade.
+^这是波斯的第二代步兵单位,且无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Persia> to learn more about ground units for Persia. 
+^点击 $LINK<此处=GCON_Ground_Persia> 了解更多波斯地面单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 常规:} ５
 
 
 
@@ -19868,59 +19868,59 @@ government invited the German Liman von Sanders to help modernize its army.
 
 
 #PRTO_Portuguese_Infantry
-^This is Portugal's first generation infantry unit, and it can only be built in areas with access to the [Industry] resource. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Portuguese Infantry WW1 Unit=PRTO_Portuguese_Infantry_WW1>.
+^这是葡萄牙的第一代步兵单位,仅能在拥有 [工业] 资源的地区建造。它可$LINK<升级=GCON_Upgrade>为 $LINK<葡萄牙一战步兵单位=PRTO_Portuguese_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Portugal> to learn more about ground units for Portugal. 
+^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙地面单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 常规:} ５
 
 
 
-#PRTO_Portuguese_Infantry_WW1
-^This is Portugal's second generation infantry unit, and it can only be built in areas with access to the [Industry] resource. It doesn't upgrade.
+#PRTO_Portuguese_Infantry_WW１
+^这是葡萄牙的第二代步兵单位,仅能在拥有 [工业] 资源的地区建造,且无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Portugal> to learn more about ground units for Portugal. 
+^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙地面单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 常规:} ５ (More...)
 
-#DESC_PRTO_Portuguese_Infantry_WW1
-^On 7th August, 1914, President de Arriaga of Portugal declared his support for the Allies. At this time, Portugal had over 33,000 men in its army. By November, 1914, Portuguese troops were involved in skirmishes with German troops on the frontier between Mozambique and German East Africa. However, this did not provoke a full-scale declaration of war.
+#DESC_PRTO_Portuguese_Infantry_WW１
+^１９１４ 年 ８ 月 ７ 日,葡萄牙总统阿里亚加宣布支持协约国。此时,葡萄牙军队拥有超过 ３.３ 万人。到 １９１４ 年 １１ 月,葡萄牙军队已在莫桑比克与德属东非的边境与德军发生小规模冲突。然而,此事件并未引发全面宣战。
 
 
 
 #PRTO_Portuguese_Cavalry
-^This is the Portuguese Cavalry unit, which can only be built in areas with access to the [Industry] resource. It cannot be upgraded.
+^这是葡萄牙骑兵单位,仅能在拥有 [工业] 资源的地区建造,且无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+{加成:}$LINK<闪电攻击=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Portugal> to learn more about ground units for Portugal. 
+^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙地面单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 4
+{总生命值 @ 常规:} ４
 
 
 #PRTO_Portuguese_Colonial_Inf
-^This is Portugal's $LINK<colonial holdings=GCON_Colony> infantry troops. They cannot be upgraded.
+^这是葡萄牙的$LINK<殖民地=GCON_Colony>步兵部队,且无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Portugal> to learn more about ground units for Portugal. 
+^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙地面单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 4
+{总生命值 @ 常规:} ４
 
 
 
 #PRTO_Portuguese_Colonial_Cav
-^This is Portugal's $LINK<colonial holdings=GCON_Colony> cavalry units, and they cannot be upgraded.
+^这是葡萄牙的$LINK<殖民地=GCON_Colony>骑兵单位,且无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+{加成:}$LINK<闪电攻击=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Portugal> to learn more about ground units for Portugal. 
+^点击 $LINK<此处=GCON_Ground_Portugal> 了解更多葡萄牙地面单位的信息。 
 ^
-^{Total Hit Points @ Regular:} 3
+{总生命值 @ 常规:} ３
 
 
 
@@ -19928,881 +19928,836 @@ government invited the German Liman von Sanders to help modernize its army.
 
 
 #PRTO_Russian_Infantry
-^{Russian Infantry:} This is the first generation infantry unit. It can only be built in areas with access to the [Industry] resource and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Russian Infantry WW1 Unit=PRTO_Russian_Inf_WW1>.
+{俄军步兵:} 这是第一代步兵单位,仅能在拥有 [工业] 资源的地区建造,且可$LINK<升级=GCON_Upgrade>为 $LINK<俄军一战步兵单位=PRTO_Russian_Inf_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
-^{Total Hit Points @ Regular:} 5
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
+{总生命值 @ 常规:} ５
 ^
-^{Russian Colonial Infantry:} It can only be built in $LINK<imperial locations controlled by Russia=GCON_Colony> and it cannot be upgraded.
+{俄军殖民地步兵:} 仅能在$LINK<俄国控制的帝国领地=GCON_Colony>建造,且无法升级。
 ^ 
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
-^{Total Hit Points @ Regular:} 4 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
+{总生命值 @ 常规:} ４ 
 ^
-^Click $LINK<here=GCON_Ground_Russian> to learn more about ground units for Russia in AoI. (More...)
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多俄国在帝国时代(AoI)的地面单位信息。 (More...)
 
 #DESC_PRTO_Russian_Infantry
-^In 1914 Russia had the largest army in the world. However, Russia's poor roads and railways made the effective deployment of these soldiers difficult. The standard infantry weapon in 1914 was the Mosin-Nagant rifle and machine-gun units used modern Maxims manufactured in Russia.
+^１９１４ 年,俄国拥有世界上规模最大的军队。然而,俄国落后的公路和铁路网络使这些士兵的有效部署十分困难。１９１４ 年俄军步兵的标准武器是莫辛-纳甘步枪,机枪部队则装备了在俄国本土制造的现代马克沁机枪。
 
 
 #PRTO_Imperial_Guard
-^This unit can not be built. It's autoproduced by the $LINK<St. Petersburg city wonder=BLDG_St_Pete> in Russia.
+^该单位无法建造。它由俄国的$LINK<圣彼得堡城市奇观=BLDG_St_Pete>自动生产。
 ^
-^{Total Hit Points @ Regular:} 5
+{总生命值 @ 常规:} ５
 ^
-^Click $LINK<here=GCON_Ground_Russian> to learn more about ground units for Russia in AoI. (More...)
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多俄国在帝国时代(AoI)的地面单位信息。 (More...)
 
 #DESC_PRTO_Imperial_Guard
-^In the Russian Empire, Imperial Russian Guard units ("Leib-Guards") derived from German 'Leibwaechter' (body-guards), and were intended to provide for the security of the sovereign, initially that of Peter the Great in 1690s based on the Prussian practice. At the beginning of the twentieth century it consisted of 13 infantry, 4 rifles and 14 cavalry regiments and some other units. They were abolished in 1918. The Imperial Russian Guard units did not consist exclusively of troops recruited from Russian population, but also included Lithuanian, Finnish and Ukrainian personnel.
+^在俄罗斯帝国中,帝国近卫军("Leib-Guards")源于德语 "Leibwaechter"(侍卫),其职责是保障君主安全,最初由彼得大帝于 １６９０ 年代参照普鲁士惯例组建。二十世纪初,该部队包括 １３ 个步兵团、４ 个步枪团、１４ 个骑兵团以及其他一些单位。这些部队于 １９１８ 年被撤销。帝国近卫军部队并非完全由俄族人组成,其中也包括立陶宛、芬兰和乌克兰籍官兵。
 
 
 
 #PRTO_Russian_Colonial_Infantry
-^{Russian Infantry:} This is the first generation infantry unit. It can only be built in areas with access to the [Industry] resource and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Russian Infantry WW1 Unit=PRTO_Russian_Inf_WW1>.
+{俄军步兵:} 这是第一代步兵单位,仅能在拥有 [工业] 资源的地区建造,且可$LINK<升级=GCON_Upgrade>为 $LINK<俄军一战步兵单位=PRTO_Russian_Inf_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
-^{Total Hit Points @ Regular:} 5
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
+{总生命值 @ 常规:} ５
 ^
-^{Russian Colonial Infantry:} It can only be built in $LINK<imperial locations controlled by Russia=GCON_Colony> and it cannot be upgraded.
+{俄军殖民地步兵:} 仅能在$LINK<俄国控制的帝国领地=GCON_Colony>建造,且无法升级。
 ^ 
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
-^{Total Hit Points @ Regular:} 4 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
+{总生命值 @ 常规:} ４ 
 ^
-^Click $LINK<here=GCON_Ground_Russian> to learn more about ground units for Russia in AoI. (More...)
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多俄国在帝国时代(AoI)的地面单位信息。 (More...)
 
 #DESC_PRTO_Russian_Colonial_Infantry
-^The Russian Empire (Pre-reform Russian orthography: ?????????? ???????, Modern Russian: ?????????? ???????, translit: Rossiyskaya Imperiya) was a state that existed from 1721 until the Russian Revolution of 1917. It was the successor to the Tsardom of Russia and the predecessor of the Soviet Union. It was one of the largest empires in world history, surpassed in landmass only by the British and Mongolian empires: at one point in 1866, it stretched from eastern Europe across Asia and into North America. At the beginning of the 19th century, Russia was the largest country in the world, extending from the Arctic Ocean to the north to the Black Sea on the south, from the Baltic Sea on the west to the Pacific Ocean on the east. With 176.4 million subjects, it had the third largest population of the world at the time, after Qing China and the British Empire. It represented a large disparity in economic, ethnic, and religious positions. Its government, ruled by the Emperor, was one of the last absolute monarchies in Europe. Prior to the outbreak of World War I in August 1914 Russia was one of the five major Great Powers of Europe.
+^俄罗斯帝国(改革前俄文拼写:Rossiyskaya Imperiya,现代俄文:Rossiyskaya Imperiya,音译:Rossiyskaya Imperiya)是存在于 １７２１ 年至 １９１７ 年俄国革命之间的国家。它是俄罗斯沙皇国的继承者,也是苏联的前身。它是世界历史上最大的帝国之一,陆地面积仅次于大英帝国和蒙古帝国:在 １８６６ 年的某一时期,其疆域从东欧横跨亚洲延伸至北美洲。１９ 世纪初,俄国是世界上最大的国家,北起北冰洋,南至黑海,西临波罗的海,东达太平洋。其拥有 １.７６４ 亿臣民,是当时世界第三人口大国,仅次于清朝中国和大英帝国。它在经济、民族和宗教方面存在巨大差异。其由皇帝统治的政府是欧洲最后的绝对君主制政权之一。在 １９１４ 年 ８ 月第一次世界大战爆发前,俄国是欧洲五大强国之一。
 
 
-#PRTO_Russian_Inf_WW1
-^This is the second generation Russian infantry unit. The Russian Infantry WW1 unit can only be built in areas with access to the [Industry] resource and
-cannot be upgraded.
+#PRTO_Russian_Inf_WW１
+^这是第二代俄军步兵单位。俄军一战步兵单位仅能在拥有 [工业] 资源的地区建造,且
+无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+{加成:}$LINK<适建军团单位=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Russian> to learn more about ground units for Russia in AoI. 
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多俄国在帝国时代(AoI)的地面单位信息。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+{总生命值 @ 常规:} ５ (More...)
 
-#DESC_PRTO_Russian_Inf_WW1
-^During the early stages of the First World War, the Russian Army was mainly concentrated on the Eastern Front but
-some detachments also served on the Balkan Front and the Western Front. Early defeats at the Battle of Tanneberg and
-at Lodz, inflicted heavy casualties and by the summer of 1916, the Russian Army had lost nearly 3 million men.
+#DESC_PRTO_Russian_Inf_WW１
+^在第一次世界大战初期,俄军主要集中于东线,但
+也有部分分遣队服役于巴尔干战线和西线。在坦能堡战役和
+罗兹战役中的早期失败造成了惨重伤亡,到 １９１６ 年夏,俄军已损失近 ３００ 万人。
 ^
-^The high death-rate made conscription more difficult. There were conscription riots in several cities and with
-soldiers refusing to fire on demonstrators, the government fell in February, 1917. In an attempt to prevent defeat on
-the Eastern Front, Aleksandr Kerenski, encouraged the formation of the Women's Death Battalion.
+^高死亡率使得征兵愈发困难。多座城市爆发了征兵暴动,且由于
+士兵拒绝向示威者开枪,政府于 １９１７ 年 ２ 月垮台。为阻止东线的战败,
+亚历山大·克伦斯基推动了"妇女敢死营"的组建。
 ^
-^The failed Russian Kerenski Offensive in July, 1917, broke both the army and the will of the government. The October
-Revolution brought Lenin to power in Russia. The Bolshevik government immediately entered into negotiations and
-fighting on the Eastern Front officially ended on 16th December, 1917.
+^１９１７ 年 ７ 月俄军克伦斯基攻势的失败,既摧毁了军队,也摧毁了政府的意志。十月
+革命使列宁在俄国掌权。布尔什维克政府立即开始谈判,
+东线的战斗最终于 １９１７ 年 １２ 月 １６ 日正式结束。
 ^
-^Almost 15 million served in the Russian Army during the First World War. Casualties totalled an estimated 1.8
-million killed,  2.8 million wounded and 2.4 million taken prisoner
+^第一次世界大战期间,约有 １５００ 万人曾在俄军中服役。伤亡总数估计为 １８０
+万阵亡、２８０ 万负伤、２４０ 万被俘。
 
 
 
 #PRTO_Russian_Cavalry
-^Russian Cavalry, also known as "Cossacks", can only be built in areas with access to the [Industry] resource, and they do not upgrade. They're replaced in the build queue by $LINK<Russian Mounted Infantry=PRTO_Russian_Mtd_Infantry> when the unit $LINK<obsoletes=GCON_Obsolete> with $LINK<The Great War advance=TECH_The_Great_War>.
+^俄军骑兵(亦称"哥萨克")仅能在拥有 [工业] 资源的地区建造,且无法升级。当该单位随着$LINK<大战科技=TECH_The_Great_War>$LINK<过时=GCON_Obsolete>时,将被$LINK<俄军骑乘步兵=PRTO_Russian_Mtd_Infantry>在建造队列中取代。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+{加成:}$LINK<闪电攻击=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Russian> to learn more about ground units for Russia in AoI. 
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多俄国在帝国时代(AoI)的地面单位信息。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+{总生命值 @ 常规:} ３ (More...)
 
 #DESC_PRTO_Russian_Cavalry
-^Russian Cavalry, especially their elite Cossack troops, were particularly effective in patrolling and screening the
-vast distances of the Russian countryside. They were often the only troops useable in areas devoid of roads or
-railroads.
+^俄军骑兵(尤其是其精锐的哥萨克部队)在俄国广袤乡村的巡逻与侦察中尤为有效。在缺少道路或铁路的地区,他们往往是唯一可用的
+部队。
+
 ^
-^There were around thirty Cossack regiments. Each Host (Cossack geographical community) had its own distinctive
-uniform of either grey, blue or green with red, crimson, yellow or light blue facings. While most Cossacks served as
-cavalry, there were infantry and artillery units in several of the Hosts. Three regiments of Cossacks formed part of
-the Imperial Guard, as well as the {Konvoi} - the Tsar's mounted escort.
+^哥萨克团约有 ３０ 个。每个扎营地(哥萨克地域共同体)都拥有独特的军服,颜色为灰色、蓝色或绿色,搭配红色、深红、黄色或
+浅蓝色镶边。虽然大多数哥萨克担任骑兵,但部分扎营地中也有步兵和炮兵单位。三个哥萨克团连同
+帝国近卫军的一部分,以及 {Konvoi}——沙皇的骑乘卫队。
 ^
-^The Cossack sense of being a separate and elite community gave them a strong sense of loyalty to the Tsarist
-government and Cossack units were frequently used to suppress domestic disorder, especially during the widespread
-worker and peasant unrest of 1905-06. The Imperial Government depended heavily on the perceived reliability of the
-Cossacks, although by the early twentieth century their separate communities and semi-feudal military service were
-increasingly being seen as obsolete. The Cossacks were not highly regarded by the Russian Army, who saw them as
-lacking the discipline and training of regular troops. As a result, Cossack units were frequently broken up into small
-detachments for use as scouts, messengers or picturesque escorts. When revolution came in February 1917, the Cossacks
-appear to have shared the general disillusionment with Tsarist leadership and the Cossack regiments in Saint
-Petersburg joined the uprising. While only a few units were involved, their defection (and that of the Konvoi) came as
-a stunning psychological blow to the Government of Nicholas II and speeded his abdication.
+^哥萨克人作为独立而精锐的群体意识,赋予了他们对沙皇政府的强烈忠诚。在 １９０５-０６ 年广泛的工人和农民动乱期间,
+哥萨克部队经常被用于镇压国内骚乱。帝国政府高度依赖哥萨克人的所谓可靠性,然而到二十世纪初,他们独立的社区和半封建的兵役制度
+日益被视为过时。俄军并不特别看重哥萨克人,
+认为他们缺乏正规军的纪律与训练。因此,哥萨克部队常被拆分成小分队,
+用作侦察兵、通信员或仪仗护卫。１９１７ 年 ２ 月革命爆发时,哥萨克人
+似乎同样对沙皇的统治心怀失望,驻圣彼得堡的哥萨克团加入了起义。尽管只有少数部队参与,但他们的叛变(以及
+Konvoi 的叛变)对尼古拉二世的政府造成了巨大的心理打击,加速了他的退位。
+
+
+
+
 
 
 #PRTO_Russian_Colonial_Cavalry
-^Russian Cavalry, also known as "Cossacks", can only be built in areas with access to the [Industry] resource, and they do not upgrade. They're replaced in the build queue by $LINK<Russian Mounted Infantry=PRTO_Russian_Mtd_Infantry> when the unit $LINK<obsoletes=GCON_Obsolete> with $LINK<The Great War advance=TECH_The_Great_War>.
+^俄军殖民骑兵,亦称「哥萨克」,仅可在拥有 [工业] 资源的地区建造,无法升级。当该单位因 $LINK<大战科技=TECH_The_Great_War> 而$LINK<过时=GCON_Obsolete>时,将在生产队列中被 $LINK<俄军骑乘步兵=PRTO_Russian_Mtd_Infantry> 替换。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Russian> to learn more about ground units for Russia in AoI. 
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多帝国时代(AoI)中俄军陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 3 (More...)
+^{常规总生命值:}３ (More...)
 
 #DESC_PRTO_Russian_Colonial_Cavalry
-^Russian Cavalry, especially their elite Cossack troops, were particularly effective in patrolling and screening the
-vast distances of the Russian countryside. They were often the only troops useable in areas devoid of roads or
-railroads.
+^俄军骑兵,尤其是其精锐的哥萨克部队,在俄国广袤国土的巡逻与侦察任务中表现得格外高效。在那些道路与
+铁路皆付阙如的偏远地区,他们往往是唯一
+可用的兵力。
 ^
-^There were around thirty Cossack regiments. Each Host (Cossack geographical community) had its own distinctive
-uniform of either grey, blue or green with red, crimson, yellow or light blue facings. While most Cossacks served as
-cavalry, there were infantry and artillery units in several of the Hosts. Three regiments of Cossacks formed part of
-the Imperial Guard, as well as the {Konvoi} - the Tsar's mounted escort.
+^哥萨克约有三十个团。每个「扎莫日」（Host,即哥萨克地域性社团）都拥有独特的军服,
+颜色包括灰色、蓝色或绿色,镶边则为红色、深红、黄色或浅蓝色。多数哥萨克担任骑兵,
+但部分「扎莫日」中亦有步兵与炮兵部队。三个哥萨克团连同{Konvoi}
+（沙皇的骑乘卫队）共同构成了帝国近卫军的一部分。
 ^
-^The Cossack sense of being a separate and elite community gave them a strong sense of loyalty to the Tsarist
-government and Cossack units were frequently used to suppress domestic disorder, especially during the widespread
-worker and peasant unrest of 1905-06. The Imperial Government depended heavily on the perceived reliability of the
-Cossacks, although by the early twentieth century their separate communities and semi-feudal military service were
-increasingly being seen as obsolete. The Cossacks were not highly regarded by the Russian Army, who saw them as
-lacking the discipline and training of regular troops. As a result, Cossack units were frequently broken up into small
-detachments for use as scouts, messengers or picturesque escorts. When revolution came in February 1917, the Cossacks
-appear to have shared the general disillusionment with Tsarist leadership and the Cossack regiments in Saint
-Petersburg joined the uprising. While only a few units were involved, their defection (and that of the Konvoi) came as
-a stunning psychological blow to the Government of Nicholas II and speeded his abdication.
+^哥萨克人作为一个独立而精英化的群体,
+对沙皇政府怀有强烈的忠诚感。哥萨克部队常被用于镇压国内动乱,
+尤见于 １９０５ 至 １９０６ 年间广泛的工人与农民骚乱。帝国政府高度依赖哥萨克人所具备的
+「可靠性」,然而至 ２０ 世纪初,这些独立社区及其半封建式的兵役制度
+日益被视为过时。俄军本身对哥萨克评价不高,认为他们缺乏正规军的纪律与训练。
+因此,哥萨克部队常被拆散为小队,充任侦察兵、通信员或仪仗护卫。
+当 １９１７ 年 ２ 月革命到来之际,哥萨克人对沙皇领导普遍感到失望,
+驻圣彼得堡的哥萨克团加入了起义。虽说仅有少数部队参与其中,
+但他们（连同 Konvoi）的倒戈给尼古拉二世政府带来了沉重的心理打击,
+加速了他的退位。
 
 
 #PRTO_Russian_Mtd_Infantry
-^The Russian Mounted Infantry is the most powerful Cavalry unit in the game, and cannot be upgraded.
+^俄军骑乘步兵是游戏中最强大的骑乘单位,无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack>
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 ^
-^Click $LINK<here=GCON_Ground_Russian> to learn more about ground units for Russia in AoI. 
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多帝国时代(AoI)中俄军陆军单位详情。 
 ^
-^Mounted infantry were soldiers who rode horses instead of marching, but actually fought on foot with muskets or
-rifles.
+^骑乘步兵即以马匹代步、徒步作战的士兵,
+他们使用火枪或步枪在地面上交战。
 
 
 #PRTO_Russian_Assault
-^These units, also known as "udarnye chasti" in Anglicized Russian, are special Russian infantry units. They cannot be built, but are produced instead by the $LINK<Russian Assault Troop Academy=BLDG_Russian_Assault> every 12 turns. These units are one of the most powerful infantry units in the scenario.
+^该单位亦称「乌达尔涅部队」（udarnye chasti 的英译名）,是俄军精锐步兵。无法建造,由 $LINK<俄军突击队学院=BLDG_Russian_Assault> 每 １２ 回合生产 １ 个。该单位为剧本中最强的步兵之一。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Russian> to learn more about ground units for Russia in AoI. 
+^点击 $LINK<此处=GCON_Ground_Russian> 了解更多帝国时代(AoI)中俄军陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规总生命值:}５ (More...)
 
 #DESC_PRTO_Russian_Assault
-^Russian WWI elite assault units (companies and battalions) were organized in 1916 and named udarnye chasti, ("assault units") or chasti smerti, ("death units"). The most famous unit of this type was First Kornilov Assault Regiment, generated in August 1917. The first Russian serial MP - Fedorov submachine-gun (Fedorov avtomat) was created for this units including. But the Russian Revolution defeated plans to re-equip Russian infantry units with the Fedorov avtomat, and only some infantry units had it by October 1917. These units completely overwhelmed Austrian forces in Galicia during the famous Brusilov Offensive in the summer of 1916.
+^俄军一战时期的精锐突击部队（连、营级）于 １９１６ 年组建,称为 udarnye chasti（突击部队）或 chasti smerti（死亡部队）。其中最著名的部队是 １９１７ 年 ８ 月组建的「第一科尔尼洛夫突击团」。俄制首款量产冲锋枪——费德洛夫冲锋枪（Fedorov avtomat）——正是为该部队研制。然而俄国革命的爆发打断了以费德洛夫冲锋枪重整步兵的计划,到 １９１７ 年 １０ 月仅有少数步兵单位列装该枪。该部队在 １９１６ 年夏季著名的布鲁西洛夫攻势中彻底击溃了奥匈加利西亚战线上的敌军。
 
 
 
 
-;   ____________________________________________ SCANDINAVIAN GROUND UNITS _____________________________________________
+;   ____________________________________________ 斯堪的纳维亚陆军 _____________________________________________
 
 
 #PRTO_Scandinavian_Cavalry
-^The Scandinavian Cavalry is the regular Cavalry for this civ, and it cannot be upgraded.
+^斯堪的纳维亚骑兵是该阵营的常规骑乘单位,无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack>
+^{加成:} $LINK<急袭=GCON_Blitz_Attack>
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 ^
-^Click $LINK<here=GCON_Ground_Scandinavia> to learn more about ground units for Scandinavia in AoI.
+^点击 $LINK<此处=GCON_Ground_Scandinavia> 了解更多帝国时代(AoI)中斯堪的纳维亚陆军单位详情。
 
 
 #PRTO_Swedish_Infantry
-^This is the first generation Swedish infantry unit for the Scandinavian countries, and it can only be built in areas with access to the [Industry] resource. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Swedish Infantry Unit WW1=PRTO_Swedish_Infantry_WW1>.
+^这是斯堪的纳维亚国家的第一代瑞典步兵,仅可在拥有 [工业] 资源的地区建造。可$LINK<升级=GCON_Upgrade>为 $LINK<一战瑞典步兵=PRTO_Swedish_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Scandinavia> to learn more about ground units for Scandinavia in AoI. 
+^点击 $LINK<此处=GCON_Ground_Scandinavia> 了解更多帝国时代(AoI)中斯堪的纳维亚陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
 
-#PRTO_Swedish_Infantry_WW1
-^This is the second generation Swedish infantry unit for the Scandinavian countries, and it can only be built in areas with access to the [Industry] resource. It cannot be upgraded.
+#PRTO_Swedish_Infantry_WW１
+^这是斯堪的纳维亚国家的第二代瑞典步兵,仅可在拥有 [工业] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Scandinavia> to learn more about ground units for Scandinavia in AoI. 
+^点击 $LINK<此处=GCON_Ground_Scandinavia> 了解更多帝国时代(AoI)中斯堪的纳维亚陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
 #PRTO_Norwegian_Infantry
-^This is the first generation Norwegian infantry unit for the Scandinavian countries, and it can only be built in areas with access to the [Industry] resource. It $LINK<upgrades=GCON_Upgrade> to the $LINK<Norwegian Infantry Unit WW1=PRTO_Norwegian_Infantry_WW1>.
+^这是斯堪的纳维亚国家的第一代挪威步兵,仅可在拥有 [工业] 资源的地区建造。可$LINK<升级=GCON_Upgrade>为 $LINK<一战挪威步兵=PRTO_Norwegian_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Scandinavia> to learn more about ground units for Scandinavia in AoI. 
+^点击 $LINK<此处=GCON_Ground_Scandinavia> 了解更多帝国时代(AoI)中斯堪的纳维亚陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
 
-#PRTO_Norwegian_Infantry_WW1
-^This is the second generation Norwegian infantry unit for the Scandinavian countries, and it can only be built in areas with access to the [Industry] resource. It cannot be upgraded.
+#PRTO_Norwegian_Infantry_WW１
+^这是斯堪的纳维亚国家的第二代挪威步兵,仅可在拥有 [工业] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Scandinavia> to learn more about ground units for Scandinavia in AoI. 
+^点击 $LINK<此处=GCON_Ground_Scandinavia> 了解更多帝国时代(AoI)中斯堪的纳维亚陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
 
 #PRTO_Icelandic_Infantry
-^This is the Icelandic home guard unit for the Scandinavian countries. This unit can only be built in Iceland and it cannot be upgraded.
+^这是斯堪的纳维亚国家的冰岛民兵部队,仅可在冰岛建造,无法升级。
 ^
-^{Bonuses:} None; {Total Hit Points @ Regular:} 3
+^{加成:} 无;{常规总生命值:}３
 
 
 #PRTO_Danish_Infantry
-^This is the first generation Danish infantry unit for the Scandinavian countries. It can only be built in Denmark. It cannot be upgraded, and it $LINK<disappears=GCON_Obsolete> from the build queue when the $LINK<Danish Infantry WW1=PRTO_Danish_Infantry_WW1> becomes available.
+^这是斯堪的纳维亚国家的第一代丹麦步兵,仅可在丹麦建造,无法升级。当 $LINK<一战丹麦步兵=PRTO_Danish_Infantry_WW１> 出现后,该单位即从建造列表中$LINK<消失=GCON_Obsolete>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Scandinavia> to learn more about ground units for Scandinavia in AoI. 
+^点击 $LINK<此处=GCON_Ground_Scandinavia> 了解更多帝国时代(AoI)中斯堪的纳维亚陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
-#PRTO_Danish_Infantry_WW1
-^This is the second generation Danish infantry unit for the Scandinavian countries. It can only be built in Denmark and cannot be upgraded.
+#PRTO_Danish_Infantry_WW１
+^这是斯堪的纳维亚国家的第二代丹麦步兵,仅可在丹麦建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Scandinavia> to learn more about ground units for Scandinavia in AoI. 
+^点击 $LINK<此处=GCON_Ground_Scandinavia> 了解更多帝国时代(AoI)中斯堪的纳维亚陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 
 
 
-;   ____________________________________________ SIAMESE GROUND UNITS _____________________________________________
+;   ____________________________________________ 暹罗陆军 _____________________________________________
 
 
 
 #PRTO_Siamese_Rifleman
-^This is Siam's first generation infantry unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Siamese Infantry=PRTO_Siamese_Infantry>.
+^这是暹罗的第一代步兵,可$LINK<升级=GCON_Upgrade>为 $LINK<暹罗步兵=PRTO_Siamese_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Siam> to learn more about ground units for Siam in AoI. 
+^点击 $LINK<此处=GCON_Ground_Siam> 了解更多帝国时代(AoI)中暹罗陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 3
+^{常规总生命值:}３
 
 
 
 #PRTO_Siamese_Infantry
-^This is Siam's second generation infantry unit, and it cannot be upgraded.
+^这是暹罗的第二代步兵,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Siam> to learn more about ground units for Siam in AoI. 
+^点击 $LINK<此处=GCON_Ground_Siam> 了解更多帝国时代(AoI)中暹罗陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
 
-; _________________________________________ SPANISH GROUND UNITS _______________________________________
+; _________________________________________ 西班牙陆军 _______________________________________
 
 
 
 #PRTO_Spanish_Infantry
-^This is the first generation Spanish infantry unit. It can only be built in areas with access to the [Industry] resource and $LINK<upgrades=GCON_Upgrade> to the $LINK<Spanish Infantry WW1 Unit=PRTO_Spanish_Infantry_WW1>.
+^这是西班牙的第一代步兵,仅可在拥有 [工业] 资源的地区建造,可$LINK<升级=GCON_Upgrade>为 $LINK<一战西班牙步兵=PRTO_Spanish_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Spain> to learn more about ground units for Spain. 
+^点击 $LINK<此处=GCON_Ground_Spain> 了解更多西班牙陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
 
-#PRTO_Spanish_Infantry_WW1
-^This is Spain's second generation infantry unit. It can only be built in areas with access to the [Industry] resource and cannot be upgraded.
+#PRTO_Spanish_Infantry_WW１
+^这是西班牙的第二代步兵,仅可在拥有 [工业] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Spain> to learn more about ground units for Spain. 
+^点击 $LINK<此处=GCON_Ground_Spain> 了解更多西班牙陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
 
 
 #PRTO_Spanish_Cavalry
-^This is the Spanish Cavalry unit, and it can only be built in areas with access to the [Industry] resource. It does not upgrade.
+^这是西班牙骑兵,仅可在拥有 [工业] 资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Spain> to learn more about ground units for Spain. 
+^点击 $LINK<此处=GCON_Ground_Spain> 了解更多西班牙陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 
 
 
 #PRTO_Spanish_Colonial_Infantry
-^Spanish Colonial Infantry can only be built in Spain's $LINK<colonies=GCON_Colony>. It can not be upgraded.
+^西班牙殖民地步兵仅可在西班牙 $LINK<殖民地=GCON_Colony> 建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:} $LINK<可加入军团=GCON_Army_Eligible> 
 ^
-^Click $LINK<here=GCON_Ground_Spain> to learn more about ground units for Spain. 
+^点击 $LINK<此处=GCON_Ground_Spain> 了解更多西班牙陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 
 
 
 #PRTO_Spanish_Colonial_Cavalry
-^Spanish Colonial Cavalry can only be built in Spain's $LINK<colonies=GCON_Colony>. It does not upgrade.
+^西班牙殖民骑兵仅可在西班牙 $LINK<殖民地=GCON_Colony> 建造,无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:} $LINK<急袭=GCON_Blitz_Attack> 
 ^
-^Click $LINK<here=GCON_Ground_Spain> to learn more about ground units for Spain. 
+^点击 $LINK<此处=GCON_Ground_Spain> 了解更多西班牙陆军单位详情。 
 ^
-^{Total Hit Points @ Regular:} 3
+^{常规总生命值:}３
 
 
 
-;   ___________________________________________ TIBETIAN GROUND UNITS _____________________________________________
+;   ___________________________________________ 西藏陆军 _____________________________________________
 
 
 
 #PRTO_Tibetan_Rifleman
-^This is the first generation infantry unit for Tibet, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Tibetan Infantry=PRTO_Tibetan_Infantry>.
+^这是西藏的第一代步兵单位,可$LINK<升级=GCON_Upgrade>为$LINK<西藏步兵=PRTO_Tibetan_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:}$LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Tibet> to learn more about ground units for Tibet in AoI. 
+^点击$LINK<此处=GCON_Ground_Tibet>了解帝国时代(AoI)中西藏陆军单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 3
+^{常规总生命值:}３
 
 
 
 #PRTO_Tibetan_Infantry
-^This is the second generation infantry unit for Tibet, and it does not upgrade.
+^这是西藏的第二代步兵单位,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:}$LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Tibet> to learn more about ground units for Tibet in AoI. 
+^点击$LINK<此处=GCON_Ground_Tibet>了解帝国时代(AoI)中西藏陆军单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 5
-
+^{常规总生命值:}５
 
 
 ;   ____________________________________________ URUGUAYAN GROUND UNITS _____________________________________________
 
 
-
 #PRTO_Uruguayan_Rifleman
-^This is the first generation Uruguayuan Infantry unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Uruguayan Infantry unit=PRTO_Uruguayan_Infantry>.
+^这是乌拉圭的第一代步兵单位,可$LINK<升级=GCON_Upgrade>为$LINK<乌拉圭步兵=PRTO_Uruguayan_Infantry>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:}$LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Uruguay> to learn more about ground units for Uruguay in AoI. 
+^点击$LINK<此处=GCON_Ground_Uruguay>了解帝国时代(AoI)中乌拉圭陆军单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 
 
 
 #PRTO_Uruguayan_Infantry
-^This is the second generation Uruguayan Infantry unit, and it does not upgrade.
+^这是乌拉圭的第二代步兵单位,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:}$LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_Uruguay> to learn more about ground units for Uruguay in AoI. 
+^点击$LINK<此处=GCON_Ground_Uruguay>了解帝国时代(AoI)中乌拉圭陆军单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 5
-
+^{常规总生命值:}５
 
 
 ;   ____________________________________________ USA GROUND UNITS _____________________________________________
 
 
-
 #PRTO_US_Infantry
-^Click $LINK<here=GCON_US_Vol_Infantry> for details regarding U.S. Volunteer Infantry.
+^点击$LINK<此处=GCON_US_Vol_Infantry>了解美利坚志愿步兵的详细信息。
 ^
-^{U.S. Infantry:} This is America's first generation infantry unit. It can only be produced in areas with access to the [Industry] resource, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<U.S. Infantry WW1 Unit=PRTO_US_Infantry_WW1>.
+^{美国步兵:}这是美国的第一代步兵单位。仅可在拥有[工业]资源的地区建造,可$LINK<升级=GCON_Upgrade>为$LINK<美国一战步兵=PRTO_US_Infantry_WW１>。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:}$LINK<可加入军团=GCON_Army_Eligible>
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+^{常规总生命值:}６ (More...)
+
 
 #DESC_PRTO_US_Infantry
-^Between 1775 and August 7, 1789, the established Federal Army was the Continental Army. On the latter date, the
-Continental Army was replaced by the United States Army under the newly-established War Department. The structure of
-the US Army was constitutionally established as the Regular Army, the units of the State Militias when called to
-federal service, and units of Volunteers that were established for the duration of the emergency. This remained the
-normal scheme of things until the Civil War, when the first Conscription took place. The concept of the National Army
-as a Conscript Army was thus established in all but name, since units were established to accommodate the use of the
-conscripts in combat. The last time that the Volunteer Units were utilized was during the Philippine-American War from
-1899 until roughly 1902. The Volunteers served with very high distinction during the Philippine War. From that time
-forward, the Regular Army, the State Militias, and the National Army were codified as standard. In 1908,the Organized
-Reserve Corps was established to provide trained Officers and Enlisted Men for immediate use in time of war.
+^１７７５ 年至 １７８９ 年 ８ 月 ７ 日期间,已建立的联邦军队为大陆军。在后一日期,大陆军被新设立的战争部下属的美国陆军取代。美国陆军的结构按宪法确立为正规军、被召至联邦服役的州民兵部队,以及为应对紧急情况而设立的志愿兵部队。这种编制一直持续到内战爆发,即首次实施征兵之时。由于设立了专门接纳征召兵作战的单位,国民军作为征兵部队的概念已名实俱备。志愿兵部队最后一次使用是在 １８９９ 年至约 １９０２ 年的美菲战争期间。志愿兵在菲律宾战争中表现卓越。此后,正规军、州民兵和国民军作为标准被编纂入典。１９０８ 年,组建了组织预备役军团,以便在战时提供训练有素的军官和士兵。
 ^
-^During the First World War, the "National Army" was organized to fight the conflict. It was demobilized at the end of
-World  War I, and was replaced by the Regular Army, the Organized Reserve Corps, and the State Militias.
+^第一次世界大战期间,组建了国民军参与作战。战后,国民军被解散,由正规军、组织预备役军团及州民兵取代。
 ^
 
 
 
-#PRTO_US_Infantry_WW1
-^This is the USA's second generation infantry unit. It can be built only in areas with access to the [Industry] resource, and cannot be upgraded.
+#PRTO_US_Infantry_WW１
+^这是美国的第二代步兵单位。仅可在拥有[工业]资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Army Eligible=GCON_Army_Eligible> 
+^{加成:}$LINK<可加入军团=GCON_Army_Eligible>
 ^
-^Click $LINK<here=GCON_Ground_American> to learn more about ground units for the U.S. in AoI. 
+^点击$LINK<此处=GCON_Ground_American>了解帝国时代(AoI)中美国陆军单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 6 (More...)
+^{常规总生命值:}６ (More...)
 
-#DESC_PRTO_US_Infantry_WW1
-^In 1914 the United States Army comprised 98,000 men, of whom some 45,000 were stationed overseas. The regular army
-was backed up by the 27,000 troops in the National Guard. In December 1914 General Leonard Wood helped to form the
-National Security League and began arguing for conscription as a means of increasing the size of the US Army. President Woodrow Wilson responded by increasing the standing army to 140,000 men.
+
+#DESC_PRTO_US_Infantry_WW１
+^１９１４ 年,美国陆军共有 ９８,０００ 人,其中约 ４５,０００ 人驻扎海外。正规军由 ２７,０００ 人的国民警卫队作为后备。１９１４ 年 １２ 月,伦纳德·伍德将军协助成立了国家安全联盟,并开始主张通过征兵扩大美国陆军规模。伍德罗·威尔逊总统将常备军扩编至 １４０,０００ 人作为回应。
 ^
-^When the USA declared war in April 1917, Wilson sent the American Expeditionary Force (AEF) under the command of
-General John Pershing to the Western Front. The Selective Service Act, drafted by Brigadier General Hugh Johnson, was
-quickly passed by Congress. The law authorized President Woodrow Wilson to raise a volunteer infantry force of not
-more than four divisions.
+^１９１７ 年 ４ 月美国对德宣战,威尔逊派遣由约翰·潘兴将军指挥的美国远征军(AEF)前往西线。由休·约翰逊准将起草的《选征兵役法》很快在国会通过。该法授权威尔逊总统征召不超过 ４ 个师的志愿步兵部队。
 ^
-^All males between the ages of 21 and 30 were required to register for military service. By 12th September 1918,
-23,908,566 men had registered. Around 4,000,000 men were ultimately drafted into the armed services. Of these, 50 per
-cent served overseas during the war. By July 1918 there were over a million US soldiers in France. General John
-Pershing deployed US troops to help the French defend the Western Front during the 3rd Battle of the Aisne in May and
-at the Marne in June. US troops also took part in the Allied attacks at Le Hamel and Canal du Nord before Pershing
-launched his own offensive at St Mihiel and Meuse-Argonne. More than 2 million troops eventually reached Europe but a
-large number arrived too late to see any action. The American Expeditionary Force suffered 264,000 casualties during
-the war. It has been calculated that 112,432 Americans died. Of these, around 50 per cent died from disease (mainly
-influenza).
+^所有 ２１ 至 ２１ 周岁之间的男性均须登记服兵役。截至 １９１８ 年 ９ 月 １２ 日,共有 ２３,９０８,５６６ 人登记,最终约 ４,０００,０００ 人被征入武装部队,其中 ５０% 在战争期间部署海外。到 １９１８ 年 ７ 月,在法美军士兵已超过 １００ 万。约翰·潘兴将军部署美军部队,于 ５ 月和 ６ 月分别协助法军防守第三次埃纳河战役和马恩河战役中的西线。美军还参加了勒阿梅尔和北运河的盟军攻势,随后潘兴在圣米耶尔和默兹-阿尔贡发动了自己的攻势。最终共有 ２００ 多万部队抵达欧洲,但很多人到得太晚未能参战。美国远征军在战争期间伤亡达 ２６４,０００ 人。据统计共有 １１２,４３２ 名美国人阵亡,其中约 ５０% 死于疾病(主要是流感)。
 
 
 
 #PRTO_US_Cavalry
-^Click $LINK<here=GCON_US_Vol_Cavalry> for details regarding U.S. Volunteer Cavalry.
+^点击$LINK<此处=GCON_US_Vol_Cavalry>了解美利坚志愿骑兵的详细信息。
 ^
-^{U.S. Cavalry:} It can only be built in areas with access to the [Industry] resource, and it does not upgrade.
+^{美国骑兵:}仅可在拥有[工业]资源的地区建造,无法升级。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack> 
+^{加成:}$LINK<闪电攻击=GCON_Blitz_Attack>
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
+
 
 #DESC_PRTO_US_Cavalry
-^The United States Cavalry was a horse-mounted cavalry force that existed in various forms between 1775 and 1942. The plains cavalry played an important role in extending American power into western North America. From the end of the American Civil War in 1865 until the end of the Nineteenth Century, the U.S. Cavalry was frequently at war with native Americans. In 1898 both the U.S. Army cavalry [and] the Volunteer cavalry played a prominent role in the Spanish American War during the campaign in Cuba. Teddy Roosevelt resigned his post as Assistant Secretary of the Navy just to enlist as a Lieutenant Colonel in the Volunteer Cavalry.
+^美国骑兵是一支骑马骑兵部队,存在于 １７７５ 年至 １９４２ 年的各个时期。平原骑兵在将美国势力扩展至北美西部地区方面发挥了重要作用。从 １８６５ 年美国内战结束至 １９ 世纪末,美国骑兵频繁与美洲原住民作战。１８９８ 年,美国陆军骑兵和志愿骑兵在美西战争古巴战役中发挥了重要作用。西奥多·罗斯福辞去海军助理部长职务,以中校军衔加入志愿骑兵。
 
 
 
 #PRTO_US_Marine
-^The United States Marine is a powerful specialized infantry unit. It cannot be built, but is auto-produced every 20 turns by the $LINK<U.S. Naval Academy=BLDG_US_Naval_Academy>. America's first generation infantry unit. It $LINK<upgrades=GCON_Upgrade> to the $LINK<U.S. Marine WW1=PRTO_US_Marine_WW1>.
+^美国海军陆战队是一支强大的专业化步兵单位。无法建造,但每 ２０ 回合由$LINK<美国海军学院=BLDG_US_Naval_Academy>自动产出。美国的第一代步兵单位。可$LINK<升级=GCON_Upgrade>为$LINK<美国一战海军陆战队=PRTO_US_Marine_WW１>。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack>; $LINK<Amphibious=GCON_Amphibious_Attack>; $LINK<Pillage=GCON_Pillage>; 
-^$LINK<Ignore movement costs=GCON_Ignore> for desert, plains, grassland, tundra, floodplains, mountains, hills, forest, and jungle 
+^{加成:}$LINK<闪电攻击=GCON_Blitz_Attack>;$LINK<两栖攻击=GCON_Amphibious_Attack>;$LINK<劫掠=GCON_Pillage>;
+^$LINK<忽略地形移动消耗=GCON_Ignore>(沙漠、平原、草原、苔原、河漫滩、山脉、丘陵、森林、丛林)
 ^
-^Click $LINK<here=GCON_Ground_American> to learn more about ground units for the U.S. in AoI. 
+^点击$LINK<此处=GCON_Ground_American>了解帝国时代(AoI)中美国陆军单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
+
 
 #DESC_PRTO_US_Marine
-^By the early 20th Century, the Marine Corps had grown both institutionally and organizationally into the major advocate for amphibious warfare as well as its key component. During the latter half of the 19th century, the Marines saw action in Korea, Cuba (1899), the Philippines (1899-1913), and the Boxer Rebellion in China. During the years before and after World War I, the Marines saw action throughout the Caribbean in places such as Haiti (1915-1934) and Nicaragua. These actions became known as "The Banana Wars", and the experiences gained in counter-insurgency and guerrilla operations during this period were consolidated into Marine Corps doctrine. The United States Marine Corps (USMC) is a branch of the U.S. military originally organized in 1775 for ship-to-ship fighting, shipboard security and to assist in landing forces.
+^至 ２０ 世纪初,海军陆战队无论在制度层面还是组织层面都已成长为两栖作战的主要倡导者和核心组成部分。１９ 世纪后半叶,海军陆战队在朝鲜、１８９９ 年古巴、１８９９—１９１３ 年菲律宾和中国的义和团运动中均有作战行动。一战前后,海军陆战队在加勒比海地区如 １９１５—１９３４ 年的海地和尼加拉瓜执行任务。这些行动被称为香蕉战争,此期间在反叛乱和游击作战中获得的经验被归纳整理进海军陆战队作战条令。美国海军陆战队(USMC)是美国军队的一个分支,最初于 １７７５ 年组建,负责舰对舰作战、舰上安保,并协助登陆部队作战。
 
 
 
-#PRTO_US_Marine_WW1
-^The United States Marine WW1 unit is an improvement over the $LINK<U.S. Marine=PRTO_US_Marine>, and can only be built in the United States.
+#PRTO_US_Marine_WW１
+^美国一战海军陆战队单位是$LINK<美国海军陆战队=PRTO_US_Marine>的升级版,仅可在美国本土建造。
 ^
-^{Bonuses:} $LINK<Blitz=GCON_Blitz_Attack>; $LINK<Amphibious=GCON_Amphibious_Attack>; $LINK<Pillage=GCON_Pillage>; 
-^$LINK<Ignore movement costs=GCON_Ignore> for desert, plains, grassland, tundra, floodplains, mountains, hills, forest, and jungle  
+^{加成:}$LINK<闪电攻击=GCON_Blitz_Attack>;$LINK<两栖攻击=GCON_Amphibious_Attack>;$LINK<劫掠=GCON_Pillage>;
+^$LINK<忽略地形移动消耗=GCON_Ignore>(沙漠、平原、草原、苔原、河漫滩、山脉、丘陵、森林、丛林)
 ^
-^Click $LINK<here=GCON_Ground_American> to learn more about ground units for the U.S. in AoI. 
+^点击$LINK<此处=GCON_Ground_American>了解帝国时代(AoI)中美国陆军单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 5
+^{常规总生命值:}５
 
-#DESC_PRTO_US_Marine_WW1
-^In World War I, the battle-tested, veteran Marines served a central role in the U.S. entry into the conflict, and at
-the Battle of Belleau Wood, Marine units were in the front, earning the Marines a reputation as the "First to Fight".
-This battle marked the creation of the Marines' reputation in modern history. Rallying under the battle cries of
-"Retreat? Hell, we just got here!" (Captain Lloyd Williams) and "Come on, you sons of bitches, do you want to live
-forever?" (then Gunnery  Sergeant, later Sergeant Major Dan Daly, two time Medal of Honor recipient), the Marines drove
-German forces from the area.
+
+#DESC_PRTO_US_Marine_WW１
+^一战中,久经沙场的老兵海军陆战队员在美国参战中发挥了核心作用。在贝洛森林之战中,海军陆战队部队冲锋在前,赢得了首战先锋的声誉。此战确立了海军陆战队在现代历史中的声誉。在战斗呐喊「撤退?见鬼,我们刚到!」(威廉斯上尉)和「冲啊,你们这些混蛋,你们想永生吗?」(时为军士长、后来的军士长丹·戴利,两度荣誉勋章获得者)的鼓舞下,海军陆战队将德军逐出该地区。
 ^
-^The Germans referred to the Marines as "Teufelhunden", or "Devil Dogs", a nickname Marines proudly hold to this day. The Marine Corps had entered the war with 511 officers and 13,214 enlisted personnel and, by November 11, 1918, had reached a strength of 2,400 officers and 70,000 men.
+^德军称海军陆战队为「Teufelhunden」(魔鬼犬),这一绰号海军陆战队至今仍引以为豪。海军陆战队参战时拥有 ５１１ 名军官和 １３,２１４ 名士兵,至 １９１８ 年 １１ 月 １１ 日,兵力已达到 ２,４００ 名军官和 ７０,０００ 名士兵。
 
 
 ;   ____________________________________________ MACHINE GUN UNITS _____________________________________________
-
 
 
 ; _____________________________________ NON-COLONIAL MG UNITS __________________________
 
 
 #PRTO_Maxim_Export
-^The Maxim Machine Gun is the only machine gun available to the $LINK<minor countries=GCON_Neutral_Powers>.
+^马克沁机枪是$LINK<次要国家=GCON_Neutral_Powers>唯一可用的机枪。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
+
 
 #DESC_PRTO_Maxim_Export
-^Invented by American-born Briton Sir Hiram Maxim in 1885, the Maxim gun was the first self-powered machine gun.
-Instead of using a crank handle like the Gatling and Gardner guns, the mechanism of the Maxim gun used the energy of
-each bullet's recoil force to eject the spent cartridge and insert the next one. Trials showed it could fire 500
-rounds per minute, equivalent to the firepower of about 100 contemporary bolt-action rifles. The Maxim Gun was
-water-cooled (via a jacket around the barrel which held approximately one gallon) and fed from 250 round fabric
-belts compared to many modern machine guns, the Maxim was bulky and awkward, typically requiring a four to six man team
-to operate it. However, at the time it was the only alternative to slow firing bolt action rifles, and its extreme
-lethality was employed to devastating effect against obsolete charging tactics. Surprisingly, the Maxim was rejected
-by the British but was eagerly adopted under license by the rest of the world, large countries and small.
+^马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一挺自动机枪。与加特林和加德纳机枪使用摇把不同,马克沁机枪利用每发子弹的后坐力完成退壳与装填。试验表明,它每分钟可发射 ５００ 发子弹,火力约相当于 １００ 支当时的栓动步枪。马克沁机枪采用水冷方式(通过包裹枪管的约一加仑容量的水套),由 ２５０ 发织物弹带供弹。相比现代机枪,马克沁机枪笨重且不便操作,通常需要 ４ 至 ６ 人小组操作。然而,在当时,它是唯一能取代缓慢发射的栓动步枪的武器,其极端致命性对过时的冲锋战术具有毁灭性的打击效果。令人惊讶的是,马克沁机枪被英国拒之门外,但却受到世界各国的热情引进和仿制,无论大国还是小国。
 ^
-^{General Specifications:}
+^{通用规格:}
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
-
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７ 毫米
+^射速:每分钟 ４００ 发
+^初速:９００ 米/秒（２９５３ 英尺/秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
 
 
 ; ________________________________AUSTRO-HUNGARY MG UNITS _______________________________
 
 
-
 #PRTO_Maxim_Austria
-^This is Austria-Hungary's first generation MG unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Schwarzloze MG=PRTO_Schwarzloze>.
+^这是奥匈帝国的第一代机枪单位,可$LINK<升级=GCON_Upgrade>为$LINK<施瓦茨洛泽机枪=PRTO_Schwarzloze>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
 ^
-^Click $LINK<here=GCON_Ground_Austrian> to learn more about machine gun units for Austria-Hungary. 
+^点击$LINK<此处=GCON_Ground_Austrian>了解奥匈帝国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
+
 
 #DESC_PRTO_Maxim_Austria
-^Invented by American-born Briton Sir Hiram Maxim in 1885, the Maxim gun was the first self-powered machine gun.
-Instead of using a crank handle like the Gatling and Gardner guns, the mechanism of the Maxim gun used the energy of
-each bullet's recoil force to eject the spent cartridge and insert the next one. Trials showed it could fire 500
-rounds per minute, equivalent to the firepower of about 100 contemporary bolt-action rifles. The Maxim Gun was
-water-cooled (via a jacket around the barrel which held approximately one gallon) and fed from 250 round fabric
-belts compared to many modern machine guns, the Maxim was bulky and awkward, typically requiring a four to six man team
-to operate it. However, at the time it was the only alternative to slow firing bolt action rifles, and its extreme
-lethality was employed to devastating effect against obsolete charging tactics. Surprisingly, the Maxim was rejected
-by the British but was eagerly adopted under license by the rest of the world, large countries and small.
+^马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一挺自动机枪。与加特林和加德纳机枪使用摇把不同,马克沁机枪利用每发子弹的后坐力完成退壳与装填。试验表明,它每分钟可发射 ５００ 发子弹,火力约相当于 １００ 支当时的栓动步枪。马克沁机枪采用水冷方式(通过包裹枪管的约一加仑容量的水套),由 ２５０ 发织物弹带供弹。相比现代机枪,马克沁机枪笨重且不便操作,通常需要 ４ 至 ６ 人小组操作。然而,在当时,它是唯一能取代缓慢发射的栓动步枪的武器,其极端致命性对过时的冲锋战术具有毁灭性的打击效果。令人惊讶的是,马克沁机枪被英国拒之门外,但却受到世界各国的热情引进和仿制,无论大国还是小国。
 ^
-^{General Specifications:}
+^{通用规格:}
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７ 毫米
+^射速:每分钟 ４００ 发
+^初速:９００ 米/秒（２９５３ 英尺/秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
 
 
 
 #PRTO_Schwarzloze
-^The 1912 Schwarzlose M7/12 Machinegun Battalion is the machinegun unit available to Austria-Hungary, and it cannot be upgraded.
+^１９１２ 年施瓦茨洛泽 Ｍ７／１２ 机枪营是奥匈帝国可用的机枪单位,无法升级。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
 ^
-^Click $LINK<here=GCON_Ground_Austrian> to learn more about machine gun units for Austria-Hungary. 
+^点击$LINK<此处=GCON_Ground_Austrian>了解奥匈帝国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
+
 
 #DESC_PRTO_Schwarzloze
-^The Schwarzlose was the  army's standard machine gun. Developed in Austria by the German Andreas Wilhelm  Schwarzlose the weapon, which weighed 24kg (44kg with its mounting) and was water cooled, possessed a relatively short barrel. It was fed via a 250-round magazine fabric belt which could fire up to 520 rounds per minute, although rather less in practice.
+^施瓦茨洛泽机枪是奥匈帝国陆军的标准机枪。该武器由德国人安德烈亚斯·威廉·施瓦茨洛泽在奥地利研制,重 ２４ 公斤(含枪架 ４４ 公斤),采用水冷,枪管较短。它由 ２５０ 发弹匣织物弹带供弹,每分钟最高可发射 ５２０ 发子弹,实际射速略低。
 ^
-^{General Specifications:}
+^{通用规格:}
 ^
-^Weight: 41.4 kg (gun & tripod)
-^Length: 945 mm
-^Barrel length: 530 mm
-^Cartridge 	8x50mmR, 8x56mmR
-^Action: Toggle-delayed blowback
-^Rate of fire: 400-580 round/min (M.07/12)
-^Feed system: 250 round belt
+^重量:４１.４ 公斤（枪身与三脚架）
+^长度:９４５ 毫米
+^枪管长度:５３０ 毫米
+^弹药:８×５０ 毫米 R,８×５６ 毫米 R
+^动作方式:肘节延迟后坐
+^射速:每分钟 ４００—５８０ 发（Ｍ.０７/１２）
+^供弹系统:２５０ 发弹带
 
 
 ; ________________________________BOER MG UNITS _______________________________
 
 
-#PRTO_MG_08_Boer
-^{Boers}: The Maschinengewehr 08, known as the MG 08, is a first generation German machine gun, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Maschinengewehr 08/15 Machine Gun=PRTO_MG_15_Boer>.
+#PRTO_MG_０８_Boer
+^{布尔人:}ＭＧ ０８(Maschinengewehr ０８)是德制第一代机枪,可$LINK<升级=GCON_Upgrade>为$LINK<ＭＧ ０８／１５ 机枪=PRTO_MG_１５_Boer>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
 ^
-^Click $LINK<here=GCON_Ground_Boer> to learn more about machine gun units for the Boers Republics. 
+^点击$LINK<此处=GCON_Ground_Boer>了解布尔共和国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
 
-#DESC_PRTO_MG_08_Boer
-^{Boers}: This is a what-if unit for the Boers, assuming they can survive long enough to discover the technology.
+
+#DESC_PRTO_MG_０８_Boer
+^{布尔人:}这是一款布尔人使用的假设性单位,假设其能存活足够长时间以发现该技术。
 ^
-^The MG 08 was water-cooled (via a jacket around the barrel that held approximately one gallon) and could reach a
-firing rate of up to 400 7.92mm rounds from a 250-round fabric belt per minute, although sustained firing would lead
-to over-heating. The MG08, like the Maxim Gun, operated on the basis of a toggle lock; once cocked and fired the MG08
-would continue firing rounds until the trigger was released. Its practical range was estimated at some 2,200 yards up
-to an extreme range of 4,000 yards.
+^ＭＧ ０８ 采用水冷(通过包裹枪管的约一加仑容量的水套),每分钟可发射高达 ４００ 发 ７.９２ 毫米子弹(由 ２５０ 发织物弹带供弹),但持续射击会导致过热。ＭＧ ０８ 与马克沁机枪一样,基于肘节锁原理工作:一旦击发,在松开扳机前ＭＧ ０８ 将持续射击。其有效射程估计约 ２２００ 码,最大射程 ４０００ 码。
 ^
-^{General Specifications:}
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^{通用规格:}
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７ 毫米
+^射速:每分钟 ４００ 发
+^初速:９００ 米/秒（２９５３ 英尺/秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
 
 
 
-#PRTO_MG_15_Boer
-^The Maschinengewehr 08/15, known as the MG 15, is a third generation German machine gun, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Maschinengewehr 08/18 Machine Gun=PRTO_MG_18_Boer>.
+#PRTO_MG_１５_Boer
+^ＭＧ ０８／１５(Maschinengewehr ０８／１５,即ＭＧ １５)是德制第三代机枪,可$LINK<升级=GCON_Upgrade>为$LINK<ＭＧ ０８／１８ 机枪=PRTO_MG_１８_Boer>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
 ^
-^Click $LINK<here=GCON_Ground_Boer> to learn more about machine gun units for the Boer Republics. 
+^点击$LINK<此处=GCON_Ground_Boer>了解布尔共和国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
-
-#DESC_PRTO_MG_15_Boer
-^{Boers}: This is a what-if unit for the Boers, assuming they can survive long enough to discover the technology.
-^
-^The Maschinengewehr 08/15 was a lighter version of the original and successful $LINK<Maschinengewehr 08 MG=PRTO_MG_08_Boer> which incorporated a pistol butt and a bipod. At 18 kg, it was lighter and less
-cumbersome and was intended to demonstrate better mobility on the battlefield; it nevertheless remained a bulky
-weapon. It was not however a particularly successful assault weapon, certainly no more so than the Allied equivalents.
-Rather, the 08/15 proved of greater use when fitted to aircraft. Aside from this, the 08/15 was largely used in a
-defensive capacity towards the close of the war on the Western Front to guard the by-then retreating German army.
-^
-^{General Specifications:}
-^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm Mauser, 13mm(TuF Variant)
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^{常规总生命值:}４ (More...)
 
 
-#PRTO_MG_18_Boer
-^The Maschinengewehr 08/18, known as the MG 18, is a fourth and final generation German machine gun unit. It cannot be upgraded.
+#DESC_PRTO_MG_１５_Boer
+^{布尔人:}这是一款布尔人使用的假设性单位,假设其能存活足够长时间以发现该技术。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^ＭＧ ０８／１５ 是早期成功型号$LINK<ＭＧ ０８ 机枪=PRTO_MG_０８_Boer>的轻量化版本,加装了手枪式枪托和两脚架。重 １８ 公斤,更轻便、不那么笨重,旨在提高战场机动性;但它仍然是一种笨重的武器。然而,它并非特别成功的突击武器,至少不比盟军同类武器更成功。相反,在西线战争末期,０８/１５ 更多被装备用于防御,以保护正在撤退的德军。
 ^
-^Click $LINK<here=GCON_Ground_oer> to learn more about machine gun units for the Boer Republics. 
+^{通用规格:}
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７ 毫米毛瑟,１３ 毫米(TuF 变体)
+^射速:每分钟 ４００ 发
+^初速:９００ 米/秒（２９５３ 英尺/秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
 
-#DESC_PRTO_MG_18_Boer
-^{Boers}: This is a what-if unit for the Boers, assuming they can survive long enough to discover the technology.
+
+#PRTO_MG_１８_Boer
+^ＭＧ ０８／１８(Maschinengewehr ０８／１８,即ＭＧ １８)是德制第四代也是最后一代机枪单位。无法升级。
 ^
-^The conditions on the Western Front in World War I necessitated the increasing need for a truly mobile machine gun. The MG 18, although derived from the earlier MG 08, was one of the first genuinely mobile machine guns. It formed the basis for the later MG 34 which was one of the most successful weapons of all time. The MG 18, introduced in 1918, was air-cooled and weighed 15 kg. It was intended for use by advancing infantrymen, that is, as an offensive rather than simply a defensive weapon. The MG 18 was one of the weapons of choice of the German $LINK<Sturmtruppen=PRTO_Sturmtruppen>.
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
 ^
-^{General Specifications:}
+^点击$LINK<此处=GCON_Ground_oer>了解布尔共和国机枪单位的更多信息。
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm Mauser, 13mm(TuF Variant)
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^{常规总生命值:}４ (More...)
+
+
+#DESC_PRTO_MG_１８_Boer
+^{布尔人:}这是一款布尔人使用的假设性单位,假设其能存活足够长时间以发现该技术。
+^
+^一战西线的作战条件使真正机动化机枪的需求日益增加。ＭＧ １８ 虽然脱胎于早期的ＭＧ ０８,但属于首批真正的机动机枪之一。它为后来的ＭＧ ３４ 奠定了基础,而ＭＧ ３４ 是有史以来最成功的武器之一。ＭＧ １８ 于 １９１８ 年推出,采用气冷,重 １５ 公斤,供步兵进攻使用,即作为进攻性武器而非单纯的防御性武器。ＭＧ １８ 是德国$LINK<突击部队=PRTO_Sturmtruppen>的首选武器之一。
+^
+^{通用规格:}
+^
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７ 毫米毛瑟,１３ 毫米(TuF 变体)
+^射速:每分钟 ４００ 发
+^初速:９００ 米/秒（２９５３ 英尺/秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
 
 
 ; ____________________________________ BRITISH EMPIRE MG UNITS __________________
 
 
-
 #PRTO_Maxim_GB
-^The Maxim is the British Empire's first generation machine gun unit, and $LINK<upgrades=GCON_Upgrade> to the $LINK<Vickers Machine Gun Battalion=PRTO_Vickers>.
+^马克沁机枪是大英帝国的第一代机枪单位,可$LINK<升级=GCON_Upgrade>为$LINK<维克斯机枪营=PRTO_Vickers>。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
 ^
-^Click $LINK<here=GCON_Ground_British_Contd_2> to learn more about machine gun units for the British Empire. 
+^点击$LINK<此处=GCON_Ground_British_Contd_２>了解大英帝国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
+
 
 #DESC_PRTO_Maxim_GB
-^Invented by American-born Briton Sir Hiram Maxim in 1885, the Maxim gun was the first self-powered machine gun.
-Instead of using a crank handle like the Gatling and Gardner guns, the mechanism of the Maxim gun used the energy of
-each bullet's recoil force to eject the spent cartridge and insert the next one. Trials showed it could fire 500
-rounds per minute, equivalent to the firepower of about 100 contemporary bolt-action rifles. The Maxim Gun was
-water-cooled (via a jacket around the barrel which held approximately one gallon) and fed from 250 round fabric
-belts compared to many modern machine guns, the Maxim was bulky and awkward, typically requiring a four to six man team
-to operate it. However, at the time it was the only alternative to slow firing bolt action rifles, and its extreme
-lethality was employed to devastating effect against obsolete charging tactics. Surprisingly, the Maxim was rejected
-by the British but was eagerly adopted under license by the rest of the world, large countries and small.
+^马克沁机枪由美籍英国人海勒姆·马克沁爵士于 １８８５ 年发明,是第一挺自动机枪。与加特林和加德纳机枪使用摇把不同,马克沁机枪利用每发子弹的后坐力完成退壳与装填。试验表明,它每分钟可发射 ５００ 发子弹,火力约相当于 １００ 支当时的栓动步枪。马克沁机枪采用水冷方式(通过包裹枪管的约一加仑容量的水套),由 ２５０ 发织物弹带供弹。相比现代机枪,马克沁机枪笨重且不便操作,通常需要 ４ 至 ６ 人小组操作。然而,在当时,它是唯一能取代缓慢发射的栓动步枪的武器,其极端致命性对过时的冲锋战术具有毁灭性的打击效果。令人惊讶的是,马克沁机枪被英国拒之门外,但却受到世界各国的热情引进和仿制,无论大国还是小国。
 ^
-^{General Specifications:}
+^{通用规格:}
 ^
-^Weight: 62 kg (136.7 lb)
-^Cartridge: 7.92x57mm
-^Rate of fire: 400 rounds/min
-^Muzzle velocity: 900 m/s (2953 ft/s)
-^Effective range: 2,200 yards (2,012 meters)
-^Maximum range: 4,000 yards (3,658 meters)
-^Feed system: 250-round fabric belt
+^重量:６２ 公斤（１３６.７ 磅）
+^弹药:７.９２×５７ 毫米
+^射速:每分钟 ４００ 发
+^初速:９００ 米/秒（２９５３ 英尺/秒）
+^有效射程:２２００ 码（２０１２ 米）
+^最大射程:４０００ 码（３６５８ 米）
+^供弹系统:２５０ 发织物弹带
 
 
 
 #PRTO_Vickers
-^The Vickers Machine Gun is the British Empire's second generation machine gun unit, and it does not upgrade.
+^维克斯机枪是大英帝国的第二代机枪单位,无法升级。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
 ^
-^Click $LINK<here=GCON_Ground_British_Contd_2> to learn more about machine gun units for the British Empire. 
+^点击$LINK<此处=GCON_Ground_British_Contd_２>了解大英帝国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4
+^{常规总生命值:}４
 ^
-^Note: Some of the Empire's $LINK<colonial holdings=GCON_Colony> upgrade to this version from the Maxim. (More...)
+^注:部分帝国的$LINK<殖民地=GCON_Colony>可从马克沁升级到此版本。(More...)
+
 
 #DESC_PRTO_Vickers
-^Vickers Machine Gun or Vickers gun is a name primarily used to refer to the water-cooled .303 inch (7.7 mm) machine gun produced by the Vickers company, originally for the British Army, but also produced for export and licensed for foreign manufacture. Vickers produced the original Maxim guns and therefore had an unrivalled knowledge of its operation and manufacture. After purchasing the Maxim company Vickers took the design of the Maxim gun and improved it, mainly in reducing weight. The British Army formally adopted it on 26 November 1912 and it remained in service until 30 March 1968. The weapon typically required a six to eight-man team to operate: one to fire, one to feed the ammunition, and the rest to help carry the weapon, its ammunition and spare parts. The gun had a reputation for great solidity and reliability, and many of its gun crews became very devoted to the machine, spending off-hours lovingly maintaining each piece at highest efficiency. The weight of the gun itself varied based on the gear attached, but was generally between 25 and 30 pounds (11 and 13 kg), with a 40 to 50 pound (18 to 23 kg) tripod. The ammunition boxes for the 250 round ammunition belts weighed 22 pounds (10 kg) each. In addition, it required about 7.5 imperial pints (4.3 litres) of water in its evaporative cooling system to prevent overheating. The heat of the barrel boiled the water in the jacket surrounding it. The resulting steam was taken off by flexible tube to a condenser container - this had the dual benefits of avoiding giving away the gun's location, and also enabling reuse of the water which was very important in desert environments.
+^维克斯机枪(Vickers Machine Gun)或维克斯枪主要指维克斯公司生产的水冷式 ０.３０３ 英寸(７.７ 毫米)机枪,最初为英军生产,亦用于出口并被授权外国制造。维克斯公司曾生产马克沁机枪,因此对其操作和制造拥有无与伦比的知识。在收购马克沁公司后,维克斯公司沿用马克沁机枪的设计并加以改进,主要是减重。英军于 １９１２ 年 １１ 月 ２６ 日正式列装该枪,一直服役至 １９６８ 年 ３ 月 ３０ 日。该武器通常需要 ６ 至 ８ 人小组操作:一人射击、一人供弹、其他人协助搬运武器、其弹药及备件。该枪以坚固可靠著称,许多机枪组对其钟爱有加,业余时间精心保养以维持最佳性能。枪身重量因附加装备而异,通常在 ２５ 至 ３０ 磅(１１ 至 １３ 公斤)之间,三脚架 ４０ 至 ５０ 磅(１８ 至 ２３ 公斤)。装 ２５０ 发弹带的弹药箱每个重 ２２ 磅(１０ 公斤)。此外,其蒸发冷却系统需要约 ７.５ 英制品脱(４.３ 升)水以防止过热。枪管产生的热量使周围水套中的水沸腾。蒸汽通过软管导入冷凝容器——这既能避免暴露枪位,又能在沙漠环境中重复使用宝贵的水。
 ^
-^{General Specifications:}
+^{通用规格:}
 ^
-^Weight: 15 kg (33.07 lb) to 23 kg (50.71 lb) all-up
-^Length: 1,100 mm (43.31 in.)
-^Barrel length: 720 mm (28.35 in.)
-^Cartridge: .303 British
-^Action: recoil with gas boost
-^Rate of fire: 450 to 600 round/min
-^Effective range: 810 yd (740 m)
-^Maximum range: 4,500 yd (4,100 m) indirect fire
-^Feed system: 250-round canvas belt
+^重量:全套 １５ 公斤(３３.０７ 磅)至 ２３ 公斤(５０.７１ 磅)
+^长度:１,１００ 毫米（４３.３１ 英寸）
+^枪管长度:７２０ 毫米（２８.３５ 英寸）
+^弹药:０.３０３ 英制
+^动作方式:后坐加气体助推
+^射速:每分钟 ４５０ 至 ６００ 发
+^有效射程:８１０ 码（７４０ 米）
+^最大射程:４,５００ 码（４,１００ 米）间接射击
+^供弹系统:２５０ 发帆布弹带
+
 
 
 #PRTO_Lewis_Gun_Aussie
-^This model of the Lewis Machine Gun is available to the British Empire in $LINK<Australia=GOOD_Australia>. It does not upgrade.
+^此型号路易斯机枪由大英帝国在$LINK<澳大利亚=GOOD_Australia>使用。无法升级。
 ^
-^{Bonuses:} $LINK<attack multiple times during a turn=GCON_Blitz_Attack>; $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:}$LINK<每回合多次攻击=GCON_Blitz_Attack>;$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>;$LINK<步兵支援=GCON_Infantry_Support>
 ^
-^Click $LINK<here=GCON_Ground_British_Contd_2> to learn more about machine gun units for the British Empire. 
+^点击$LINK<此处=GCON_Ground_British_Contd_２>了解大英帝国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
+
 
 #DESC_PRTO_Lewis_Gun_Aussie
-^The Lewis Gun was a pre-WWI era American design of machine gun most widely used by the British and Imperial armies  that continued to see service all the way through to WWII. It is visually distinctive because of the wide tubular  cooling shroud around the barrel, and the top mounted drum magazines. The Lewis gun or Lewis Automatic Machine Rifle was invented by US Army Colonel Isaac Newton Lewis in 1911 but was not instantly adopted by the Americans. This may have been due to a clash of personalities with the American selection officer. It could fire 550 .303 rounds per minute. The gun weighed 12 kg (28 lb), only about half as much as a typical machine gun of the era such as the Vickers machine gun, and was primarily chosen because it could be carried and used by a single soldier. It was also relatively cheap at about one sixth the cost of a Vickers, and was issued in droves to soldiers on the Western Front. In total only 62 parts made up the gun. (Six Lewis guns could be produced in the same time as a Vickers gun.)
+^路易斯机枪是一战前由美国设计的机枪,最广泛地被英国和帝国军队使用,一直服役至二战。其外观特征明显:枪管周围宽大的管状散热罩以及顶置弹鼓。路易斯机枪或称路易斯自动机枪,由美国陆军上校艾萨克·牛顿·路易斯于 １９１１ 年发明,但并未立即被美军采用。这可能与美国选型官员性格冲突有关。它每分钟可发射 ５５０ 发 ０.３０３ 子弹。该枪重 １２ 公斤(２８ 磅),约为当时典型机枪(如维克斯机枪)重量的一半,主要被选用是因为它可由一名士兵携带使用。其成本也相对低廉,约为维克斯机枪的六分之一,因此在西线大量装备给士兵。整个机枪总共只有 ６２ 个零件。(制造六挺路易斯机枪的时间与造一挺维克斯机枪相同。)
 ^
-^{General Characteristics}:
+^{通用规格}:
 ^
-^Weight: 28 pounds (13 kg)
-^Length: 50.5 inches (1,280 mm)
-^Barrel length: 26.5 inches (670 mm)
-^Width: 4.5 inches (110 mm)
-^Cartridge: .303 British, .30-06 Springfield
-^Action: Gas operated
-^Rate of fire: 500-600 rounds/min
-^Muzzle velocity: 2440 ft/s
-^Effective range: 880 yards (800 m)
-^Maximum range: 3,500 yards (3,200 m)
-^Feed system: 47 or 97-round drum magazine
-^Sights: Blade and Tangent Leaf
+^重量:２８ 磅（１３ 公斤）
+^长度:５０.５ 英寸（１,２８０ 毫米）
+^枪管长度:２６.５ 英寸（６７０ 毫米）
+^宽度:４.５ 英寸（１１０ 毫米）
+^弹药:０.３０３ 英制,０.３０—０ ６ 春田
+^动作方式:导气式
+^射速:每分钟 ５００—６００ 发
+^初速:２４４０ 英尺/秒
+^有效射程:８８０ 码（８００ 米）
+^最大射程:３,５００ 码（３,２００ 米）
+^供弹系统:４７ 或 ９７ 发弹鼓
+^瞄准具:刀片式与正切式表尺
+
 
 
 #PRTO_Lewis_Gun_Canada
-^This model of the Lewis Machine Gun is available to the British Empire in $LINK<Canada=GOOD_Canada>. It does not upgrade.
+^此型号路易斯机枪由大英帝国在$LINK<加拿大=GOOD_Canada>使用。无法升级。
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>;$LINK<步兵支援=GCON_Infantry_Support>
 ^
-^Click $LINK<here=GCON_Ground_British_Contd_2> to learn more about machine gun units for the British Empire. 
+^点击$LINK<此处=GCON_Ground_British_Contd_２>了解大英帝国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
+
 
 #DESC_PRTO_Lewis_Gun_Canada
-^The Lewis Gun was a pre-WWI era American design of machine gun most widely used by the British and Imperial armies  that continued to see service all the way through to WWII. It is visually distinctive because of the wide tubular  cooling shroud around the barrel, and the top mounted drum magazines. The Lewis gun or Lewis Automatic Machine Rifle was invented by US Army Colonel Isaac Newton Lewis in 1911 but was not instantly adopted by the Americans. This may have been due to a clash of personalities with the American selection officer. It could fire 550 .303 rounds per minute. The gun weighed 12 kg (28 lb), only about half as much as a typical machine gun of the era such as the Vickers machine gun, and was primarily chosen because it could be carried and used by a single soldier. It was also relatively cheap at about one sixth the cost of a Vickers, and was issued in droves to soldiers on the Western Front. In total only 62 parts made up the gun. (Six Lewis guns could be produced in the same time as a Vickers gun.)
+^路易斯机枪是一战前由美国设计的机枪,最广泛地被英国和帝国军队使用,一直服役至二战。其外观特征明显:枪管周围宽大的管状散热罩以及顶置弹鼓。路易斯机枪或称路易斯自动机枪,由美国陆军上校艾萨克·牛顿·路易斯于 １９１１ 年发明,但并未立即被美军采用。这可能与美国选型官员性格冲突有关。它每分钟可发射 ５５０ 发 ０.３０３ 子弹。该枪重 １２ 公斤(２８ 磅),约为当时典型机枪(如维克斯机枪)重量的一半,主要被选用是因为它可由一名士兵携带使用。其成本也相对低廉,约为维克斯机枪的六分之一,因此在西线大量装备给士兵。整个机枪总共只有 ６２ 个零件。(制造六挺路易斯机枪的时间与造一挺维克斯机枪相同。)
 ^
-^{General Characteristics}:
+^{通用规格}:
 ^
-^Weight: 28 pounds (13 kg)
-^Length: 50.5 inches (1,280 mm)
-^Barrel length: 26.5 inches (670 mm)
-^Width: 4.5 inches (110 mm)
-^Cartridge: .303 British, .30-06 Springfield
-^Action: Gas operated
-^Rate of fire: 500-600 rounds/min
-^Muzzle velocity: 2440 ft/s
-^Effective range: 880 yards (800 m)
-^Maximum range: 3,500 yards (3,200 m)
-^Feed system: 47 or 97-round drum magazine
-^Sights: Blade and Tangent Leaf
+^重量:２８ 磅（１３ 公斤）
+^长度:５０.５ 英寸（１,２８０ 毫米）
+^枪管长度:２６.５ 英寸（６７０ 毫米）
+^宽度:４.５ 英寸（１１０ 毫米）
+^弹药:０.３０３ 英制,０.３０—０ ６ 春田
+^动作方式:导气式
+^射速:每分钟 ５００—６００ 发
+^初速:２４４０ 英尺/秒
+^有效射程:８８０ 码（８００ 米）
+^最大射程:３,５００ 码（３,２００ 米）
+^供弹系统:４７ 或 ９７ 发弹鼓
+^瞄准具:刀片式与正切式表尺
+
 
 
 #PRTO_Lewis_Gun_British
-^This is a single generation light machine gun unit available to the British. It can't be built but is autoproduced by the $LINK<British LMG Mfg Plant=BLDG_British_LMG>
+^这是英国可用的单代轻型机枪单位。无法建造,由$LINK<英国轻机枪制造厂=BLDG_British_LMG>自动产出
 ^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus; $LINK<Infantry Support=GCON_Infantry_Support> bonus
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>;$LINK<步兵支援=GCON_Infantry_Support>
 ^
-^Click $LINK<here=GCON_Ground_British_Contd_2> to learn more about machine gun units for the British Empire. 
+^点击$LINK<此处=GCON_Ground_British_Contd_２>了解大英帝国机枪单位的更多信息。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规总生命值:}４ (More...)
+
 
 #DESC_PRTO_Lewis_Gun_British
-^The Lewis Gun was a pre-WWI era American design of machine gun most widely used by the British and Imperial armies  that continued to see service all the way through to WWII. It is visually distinctive because of the wide tubular  cooling shroud around the barrel, and the top mounted drum magazines. The Lewis gun or Lewis Automatic Machine Rifle was invented by US Army Colonel Isaac Newton Lewis in 1911 but was not instantly adopted by the Americans. This may have been due to a clash of personalities with the American selection officer. It could fire 550 .303 rounds per minute. The gun weighed 12 kg (28 lb), only about half as much as a typical machine gun of the era such as the Vickers machine gun, and was primarily chosen because it could be carried and used by a single soldier. It was also relatively cheap at about one sixth the cost of a Vickers, and was issued in droves to soldiers on the Western Front. In total only 62 parts made up the gun. (Six Lewis guns could be produced in the same time as a Vickers gun.)
+^路易斯机枪是一战前由美国设计的机枪,最广泛地被英国和帝国军队使用,一直服役至二战。其外观特征明显:枪管周围宽大的管状散热罩以及顶置弹鼓。路易斯机枪或称路易斯自动机枪,由美国陆军上校艾萨克·牛顿·路易斯于 １９１１ 年发明,但并未立即被美军采用。这可能与美国选型官员性格冲突有关。它每分钟可发射 ５５０ 发 ０.３０３ 子弹。该枪重 １２ 公斤(２８ 磅),约为当时典型机枪(如维克斯机枪)重量的一半,主要被选用是因为它可由一名士兵携带使用。其成本也相对低廉,约为维克斯机枪的六分之一,因此在西线大量装备给士兵。整个机枪总共只有 ６２ 个零件。(制造六挺路易斯机枪的时间与造一挺维克斯机枪相同。)
 ^
-^{General Characteristics}:
+^{通用规格}:
 ^
-^Weight: 28 pounds (13 kg)
-^Length: 50.5 inches (1,280 mm)
-^Barrel length: 26.5 inches (670 mm)
-^Width: 4.5 inches (110 mm)
-^Cartridge: .303 British, .30-06 Springfield
-^Action: Gas operated
-^Rate of fire: 500-600 rounds/min
-^Muzzle velocity: 2440 ft/s
-^Effective range: 880 yards (800 m)
-^Maximum range: 3,500 yards (3,200 m)
-^Feed system: 47 or 97-round drum magazine
-^Sights: Blade and Tangent Leaf
+^重量:２８ 磅（１３ 公斤）
+^长度:５０.５ 英寸（１,２８０ 毫米）
+^枪管长度:２６.５ 英寸（６７０ 毫米）
+^宽度:４.５ 英寸（１１０ 毫米）
+^弹药:０.３０３ 英制,０.３０—０ ６ 春田
+^动作方式:导气式
+^射速:每分钟 ５００—６００ 发
+^初速:２４４０ 英尺/秒
+^有效射程:８８０ 码（８００ 米）
+^最大射程:３,５００ 码（３,２００ 米）
+^供弹系统:４７ 或 ９７ 发弹鼓
+^瞄准具:刀片式与正切式表尺
 
 
 ; ____________________________________ FRENCH MG UNITS _____________________________________
 
 
+#PRTO_Hotchkiss_M１８９７
+^哈奇开斯Ｍ１８９７机枪营是法国第一代机枪单位,可$LINK<升级=GCON_Upgrade>为$LINK<哈奇开斯Ｍ１９１４机枪营=PRTO_Hotchkiss_M１９１４>。
+^
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
+^
+^点击$LINK<此处=GCON_Ground_French>了解法国机枪单位的更多信息。
+^
+^{常规总生命值:}４ (More...)
 
-#PRTO_Hotchkiss_M1897
-^The Hotchkiss M1897 Machine Gun Battalion is a first generation French machine gun unit, and it $LINK<upgrades=GCON_Upgrade> to the $LINK<Hotchkiss M1914 Machine Gun Battalion=PRTO_Hotchkiss_M1914>.
-^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
-^
-^Click $LINK<here=GCON_Ground_French> to learn more about machine gun units for France. 
-^
-^{Total Hit Points @ Regular:} 4 (More...)
 
-#DESC_PRTO_Hotchkiss_M1897
-^After failing to interest the U.S. Army in his weapon designs, American Benjamin Hotchkiss emigrated to France where he found ready acceptance for his innovations. The M1897 was a very reliable gun which introduced Hotchkiss's proven gas actuated and air cooled designs.
+#DESC_PRTO_Hotchkiss_M１８９７
+^美国发明家本杰明·哈奇开斯在未能说服美军采用其武器设计后,移居法国,在那里其创新得到了广泛的认可。Ｍ１８９７ 是一款非常可靠的机枪,首次采用了哈奇开斯经过验证的气动与气冷原理。
 ^
-^{General Characteristics}:
+^{通用规格}:
 ^
-^Weight: 53 lb 11 oz (24.4 kg)
-^Length: 1390 mm
-^Barrel length: 31 inches
-^Cartridge: 8 x 50 mm R Lebel, 7 x 57 mm Mauser, 6.5 x 50 mm SR Arisaka, 11 mm Gras
-^Caliber: 8 mm
-^Action: gas actuation
-^Rate of fire: 450 round/min
-^Muzzle velocity: 2,375 ft/s (724 m/s)
-^Feed system: 24 round strip, 250 round articulated metal belt
+^重量:５３ 磅 １１ 盎司（２４.４ 公斤）
+^长度:１３９０ 毫米
+^枪管长度:３１ 英寸
+^弹药:８×５０ 毫米 R 勒贝尔,７×５７ 毫米毛瑟,６.５×５０ 毫米 SR 有坂,１１ 毫米格拉斯
+^口径:８ 毫米
+^动作方式:气动
+^射速:每分钟 ４５０ 发
+^初速:２,３７５ 英尺/秒（７２４ 米/秒）
+^供弹系统:２４ 发弹板,２５０ 发铰接金属弹带
 
-#PRTO_Hotchkiss_M1914
-^The Hotchkiss M1914 Machine Gun Battalion is a second generation French machine gun unit, and cannot be upgraded. Scandinavia, Netherlans, Belgium, and Portugal also used this weapon.
-^
-^{Bonuses:} $LINK<Zone of control=GCON_ZOC>; $LINK<Return Fire=GCON_Return_Fire> bonus 
-^
-^Click $LINK<here=GCON_Ground_French> to learn more about machine gun units for France. 
-^
-^{Total Hit Points @ Regular:} 4 (More...)
 
-#DESC_PRTO_Hotchkiss_M1914
-^The Hotchkiss machine gun was the standard machine gun of the French Army during World War I. It was made by the French arms company Hotchkiss et Cie and was a development of the earlier Hotchkiss M1897 machine gun. The model saw its greatest use with France during WWI, with notable use by Allies in the same time frame. However, the types first major combat use was with Japan at the turn of the century. It remained in many fortifications throughout France, especially secondary and rear lines where it was not replaced with newer designs, and as a result saw some use during World War II. The Hotchkiss was based on work by Captain Baron A Odkolek von Augeza of Vienna. The basic design had a slow development in the 1890s as developmental issues were worked out, leading to adoption by the French in 1897. In 1898 an export model was offered, the 1898. With some more changes same basic design lead to the M1900, and, much later, the M1914. It was gas actuated and air cooled, in contrast to the popular Maxim gun and its derivatives (which was recoil operated and water cooled). Although reliable, the feed mechanism at first used metal strips which could only hold 30 rounds of ammunition. While this worked, it was clear that the capacity was too small, so a 249 rounds belt was introduced later. The Hotchkiss had rate of fire of 600 rounds per minute, and a maximum efficient range of 3,800 meters (4,150 yards). Though often referred to as the "8 mm" machine gun, it had in fact a calibre of 7.92 mm.
+
+#PRTO_Hotchkiss_M１９１４
+^哈奇开斯Ｍ１９１４机枪营是法国第二代机枪单位,无法升级。斯堪的纳维亚、荷兰、比利时和葡萄牙也使用该武器。
 ^
-^{General Characteristics}:
+^{加成:}$LINK<控制范围=GCON_ZOC>;$LINK<还击=GCON_Return_Fire>
 ^
-^Weight: 53 lb 11 oz (24.4 kg)
-^Length: 1390 mm
-^Barrel length: 31 inches
-^Cartridge: 8 x 50 mm R Lebel, 7 x 57 mm Mauser, 6.5 x 50 mm SR Arisaka, 11 mm Gras
-^Caliber: 8 mm
-^Action: gas actuation
-^Rate of fire: 450 round/min
-^Muzzle velocity: 2,375 ft/s (724 m/s)
-^Feed system: 24 round strip, 250 round articulated metal belt
+^点击$LINK<此处=GCON_Ground_French>了解法国机枪单位的更多信息。
+^
+^{常规总生命值:}４ (More...)
+
+
+#DESC_PRTO_Hotchkiss_M１９１４
+^哈奇开斯机枪是一战期间法军的标准机枪。由法国武器公司哈奇开斯公司制造,是早期哈奇开斯Ｍ１８９７机枪的发展型号。该型号在一战期间被法国大量使用,同时期盟军也有显著使用。不过,该枪的首次主要战斗使用是在世纪之交与日本。它仍留在法国众多防御工事中,尤其是二级和后方防线,这些地方未用新型号取代,故在二战期间仍有所使用。哈奇开斯机枪基于维也纳的奥德科莱克·冯·奥格扎男爵上尉的工作。该基本设计在 １８９０ 年代经历了一段缓慢的发展,以解决开发中的问题,最终在 １８９７ 年被法国采用。１８９８ 年推出了出口型,即 １８９８ 年型。经过更多改进,同一基本设计衍生出Ｍ１９００,以及更晚的Ｍ１９１４。它采用气动与气冷,与流行的马克沁机枪及其衍生型号(后坐操作与水冷)形成对比。尽管可靠,其供弹机构最初使用金属弹板,只能装 ３０ 发子弹。虽然可行,但容量明显太小,因此后来引入了 ２４９ 发弹带。哈奇开斯机枪射速为每分钟 ６００ 发,最大有效射程 ３,８００ 米(４,１５０ 码)。尽管常被称为「８ mm」机枪,其实际口径为 ７.９２ 毫米。
+^
+^{通用规格}:
+^
+^重量:５３ 磅 １１ 盎司（２４.４ 公斤）
+^长度:１３９０ 毫米
+^枪管长度:３１ 英寸
+^弹药:８×５０ 毫米 R 勒贝尔,７×５７ 毫米毛瑟,６.５×５０ 毫米 SR 有坂,１１ 毫米格拉斯
+^口径:８ 毫米
+^动作方式:气动
+^射速:每分钟 ４５０ 发
+^初速:２,３７５ 英尺/秒（７２４ 米/秒）
+^供弹系统:２４ 发弹板,２５０ 发铰接金属弹带
+
 
 
 
