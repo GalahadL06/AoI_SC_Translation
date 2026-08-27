@@ -21946,25 +21946,25 @@ DESC_PRTO_Maxim_Germany
 ^Click $LINK<here=GCON_Arty_French> to learn more about artillery units for France. (More...)
 
 #DESC_PRTO_155mm1914
-^The 155mm Howitzer by Schneider, was the principal heavy howitzer piece of the French Army during the Great War. It
-started as a private enterprise, the design being made by Schneider to get a contract to equip the Russian Imperial
-Army with artillery. The gun itself proved to be an excellent piece, and when the War broke out in 1914 it was soon
-accepted by the French Army as well, who needed these types of modern, heavy howitzers - they had put too much faith
-in their cherished "75".
+^施耐德 １５５ 毫米榴弹炮是法国炮兵的主要重型榴弹炮。该项目最初作为私营企业启动,由施耐德为从竞争激烈的「７５」火炮合同中胜出而设计。
+火炮本身性能出色,战争爆发后也被急需现代化重型榴弹炮的法军采用。
 ^
-^{General Characteristics}:
+{一般参数}:
 ^
-^Weight: 13,000 kg (28,660 lbs) (travelling) 
-^Barrel length: 5.915 m (19.35 ft) L/38.2 
-^Shell: separate-loading, cased charge 95 lb (43.1 kg) 
-^Caliber: 155 mm (6.10 in) 
-^Recoil: 1.8m 10掳 to 1.1 28掳 
-^Carriage: split trail 
-^Elevation: 0掳 to +35掳 
-^Traverse: 60掳 
-^Rate of fire: 2 rpm 
-^Muzzle velocity: 735 m/s (2,411 ft/s) 
-^Maximum range: 19,500 m (21,325 yds)
+^重量: １３,０００ 公斤(２８,６６０ 磅)(行军状态) 
+^炮管长度: ５．９１５ 米(１９．３５ 英尺) Ｌ／３８．２ 
+^弹药: 分装式,定装药包 ９５ 磅(４３．１ 公斤) 
+^口径: １５５ 毫米(６．１０ 英寸) 
+^后座距离: １．８ 米 １０° 到 １．１ ２８° 
+^炮架: 分离式开脚式 
+^射角: ０° 到 +３５° 
+^方向射界: ６０° 
+^射速: ２ 发/分 
+^初速: ７３５ 米/秒(２,４１１ 英尺/秒) 
+^最大射程: １９,５００ 米(２１,３２５ 码)
+
+
+
 
 
 
@@ -21995,24 +21995,24 @@ generators to power the gun and the tow.
 ^The 320mm Canon Mle 1870/93 was designed to be transported via railway.
 
 #DESC_PRTO_320mm
-^The Mle 1870/93 was born out of necessity: due to a shortage of heavy field artillery, the French High Command decided to use coastal artillery and super fortifications for railroad carriages. This task was undertaken by Schneider's weapon factory. The resulting gun was used from 1914 until the end of the war in 1918 and scrapped in 1920.
-^
-^Schneider renounced in its construction on a pipe return system. The pipe hung on reinforced trunnions. The recoil was intercepted by the brakes on the gun carriage. After a few shots the gun had to be pulled back to its starting position. The weapon had no side-facing area, so the track system was created in a curve to adjust the firing direction.
-^
-^{General Characteristics}:
-^Weight: 163,000 kg 
-^Shell's mass: 500
-^Total Length: 25.90 m
-^Barrel length: 10.40 m
-^Caliber: 320 mm
-^Muzzle velocity: 640 m/s
-^Elevation: +22掳 to +40掳
-^Rate of fire: 0.25 rpm
-^
+^Ｍｌｅ １８７０／９３ 型火炮源于战时需求:由于一战中重型野战炮的短缺。
+
+^施耐德在其结构上放弃了管状复进系统。该炮采用管状复进系统:悬挂于上方,与火炮炮架两侧的板簧相连。
+
+{一般参数}:
+^重量: １６３,０００ 公斤 
+^弹药质量: ５００ 公斤
+^全长: ２５．９０ 米 
+^炮管长度: １０．４０ 米 
+^口径: ３２０ 毫米 
+^初速: ６４０ 米/秒 
+^射角: +２２° 到 +４０° 
+^射速: ０．２５ 发/分 
+
 ^http://basart.artillerie.asso.fr/article.php3?id_article=1389
 
 
-;   ____________________________________________ GERMAN ARTY UNITS _____________________________________________
+;   ____________________________________________ GERMAN ARTY UNITS _____________
 
 
 
