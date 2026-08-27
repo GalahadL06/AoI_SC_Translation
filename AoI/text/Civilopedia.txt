@@ -2510,7 +2510,7 @@ $LINK<商业=GCON_Commerce> 的某种组合,劳作的同时也养活了自己。
 ^   粮食产出从根本上取决于城市范围内的地形,因为
 在此劳作的市民会生产粮食。打开[城市显示]后,即可查看市民的产出。
 ^
-{市民劳作的地块			产粮量}
+^{市民劳作的地块			产粮量}
 ^泛滥平原				３	若灌溉则为５。
 ^草原						３	若灌溉则为６。
 ^平原						２	若灌溉则为５。
@@ -2550,10 +2550,10 @@ Vuldacon 的问候
 ^
 ^我谨代表 El Justo 及整个团队,希望你能像我们享受开发过程一样,尽情享受 AoI v４ :)
 ^
-{祝你好运,也记得享受生活中的乐趣……:)}
+^{祝你好运,也记得享受生活中的乐趣……:)}
 ^
-{干杯,}
-{Vuldacon}
+^{干杯,}
+^{Vuldacon}
 
 
 #GCON_Governments
@@ -2595,7 +2595,7 @@ $LINK<拨款维持=GCON_Unit_Support> 之前,你所能拥有的军事单位数量。
 地面单位:阿比西尼亚
 ^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-{步兵单位:}
+^{步兵单位:}
 ^$LINK<阿比西尼亚步枪兵=PRTO_Abyssinian_Rifleman> | $LINK<阿比西尼亚步兵=PRTO_Abyssinian_Infantry>
 ^
 ^$LINK<民兵=PRTO_Militia> | $LINK<一战民兵=PRTO_Militia_WW1>
@@ -2608,10 +2608,10 @@ $LINK<拨款维持=GCON_Unit_Support> 之前,你所能拥有的军事单位数量。
 ^{海外:需要[工业]资源。}
 ^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-{机枪单位:}
+^{机枪单位:}
 ^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-{装甲车:}
+^{装甲车:}
 ^$LINK<奥斯汀 Mk３=PRTO_Mk3>
 ^
 ^{坦克:此类单位需要[殖民主义]资源。}
@@ -2654,7 +2654,7 @@ $LINK<拨款维持=GCON_Unit_Support> 之前,你所能拥有的军事单位数量。
 地面单位:阿根廷
 ^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-{步兵单位:}
+^{步兵单位:}
 ^$LINK<阿根廷步枪兵=PRTO_Argentinian_Rifleman> | $LINK<阿根廷步兵=PRTO_Argentinian_Infantry>
 ^$LINK<民兵=PRTO_Militia> | $LINK<一战民兵=PRTO_Militia_WW1>
 ^$LINK<轻骑兵=PRTO_Light_Cavalry>
@@ -2665,10 +2665,10 @@ $LINK<拨款维持=GCON_Unit_Support> 之前,你所能拥有的军事单位数量。
 ^{海外:需要[工业]资源。}
 ^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-{机枪单位:}
+^{机枪单位:}
 ^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-{装甲车:}
+^{装甲车:}
 ^$LINK<奥斯汀 Mk３=PRTO_Mk3>
 ^
 ^{坦克:此类单位需要[殖民主义]资源。}
@@ -2729,7 +2729,7 @@ $LINK<拨款维持=GCON_Unit_Support> 之前,你所能拥有的军事单位数量。
 ^
 ^$LINK<殖民地哨兵=PRTO_Colonial_Sentry> | $LINK<殖民地步枪旅=PRTO_Colonial_Rifle>
 ^
-{机枪单位:}
+^{机枪单位:}
 ^
 ^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 
@@ -2796,7 +2796,7 @@ $LINK<拨款维持=GCON_Unit_Support> 之前,你所能拥有的军事单位数量。
 地面单位:布尔共和国
 ^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-{步兵单位:}
+^{步兵单位:}
 ^$LINK<布尔步枪兵=PRTO_Boer_Rifleman> | $LINK<布尔步兵=PRTO_Boer_Infantry>
 ^
 ^$LINK<布尔突击队=PRTO_Boer_Commando>
@@ -2811,13 +2811,13 @@ $LINK<拨款维持=GCON_Unit_Support> 之前,你所能拥有的军事单位数量。
 ^{海外:需要[工业]资源。}
 ^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-{机枪单位:}
+^{机枪单位:}
 ^*$LINK<马克沁机枪=PRTO_Maxim_Export>
 ^*$LINK<MG ０８ 机枪=PRTO_MG_08_Boer>
 ^*$LINK<MG ０８/１５ 机枪=PRTO_MG_15_Boer>
 ^*$LINK<MG ０８/１８ 机枪=PRTO_MG_18_Boer>
 ^
-{装甲车:}
+^{装甲车:}
 ^$LINK<密涅瓦装甲车=PRTO_Minerva>
 ^
 ^{坦克:此类单位需要[殖民主义]资源。}
@@ -2830,7 +2830,7 @@ $LINK<拨款维持=GCON_Unit_Support> 之前,你所能拥有的军事单位数量。
 地面单位:巴西
 ^凡在逻辑上适用的情况下,以下单位均可直接相互 $LINK<升级=GCON_Upgrade>。点击各项可查看详情。
 ^
-{步兵单位:}
+^{步兵单位:}
 ^$LINK<巴西步枪兵=PRTO_Brazilian_Rifleman> | $LINK<巴西步兵=PRTO_Brazilian_Infantry>
 ^$LINK<民兵=PRTO_Militia> | $LINK<一战民兵=PRTO_Militia_WW1>
 ^$LINK<轻骑兵=PRTO_Light_Cavalry>
@@ -2841,10 +2841,10 @@ $LINK<拨款维持=GCON_Unit_Support> 之前,你所能拥有的军事单位数量。
 ^{海外:需要[工业]资源。}
 ^$LINK<通用海外步兵=PRTO_Overseas_Rifle> | $LINK<通用远征步兵=PRTO_Expeditionary_Rifle>
 ^
-{机枪单位:}
+^{机枪单位:}
 ^$LINK<马克沁机枪营=PRTO_Maxim_Export>
 ^
-{装甲车:}
+^{装甲车:}
 ^$LINK<奥斯汀 Mk３=PRTO_Mk3>
 ^
 ^{坦克:此类单位需要[殖民主义]资源。}
@@ -11662,7 +11662,7 @@ designs, which were generally much larger.
 ^意大利将该舰归类为侦察舰。
 
 #DESC_PRTO_Bixio
-{规格:}
+^{规格:}
 ^
 ^排水量:３,５７５吨,４,１４１吨满载
 ^全长:４２９英尺
@@ -15488,7 +15488,7 @@ Porpoise A-６ (SS-６)、USS Shark A-７ (SS-７)
 #DESC_PRTO_Langley
 ^USS Jupiter 号原为一艘运煤船,被改装为美国首艘航空母舰,旨在实验海上航空这一全新概念。为纪念美国天文学家、物理学家、航空先驱与飞机工程师塞缪尔·皮尔庞特·兰利,该舰更名为兰利号,舰船分类符号 CV-１,于１９２２年３月２０日重新服役。作为美国首艘航空母舰,兰利号见证了众多重大历史时刻。１９２２年１０月１７日,Virgil C. Griffin 中尉驾驶首架飞机 Vought VE-７ 从其甲板上起飞。虽然这并非飞机首次从舰上起飞,兰利号也并非首艘设有飞行甲板的舰艇,但此次起飞对美国现代海军具有划时代意义——航空母舰时代由此诞生,海军未来力量的先锋由此开启。
 ^
-{一般参数:}
+^{一般参数:}
 ^
 ^排水量:１９,３６０吨(Jupiter 时期);１１,５００吨(Langley 时期);１３,０００吨(Langley 时期正常)
 ^全长:５４２．３英尺(１６５．３米)
@@ -20508,7 +20508,7 @@ influenza).
 #DESC_PRTO_Schwarzloze
 ^施瓦茨洛泽机枪是奥军的制式机枪。该枪由德国人安德烈亚斯·威廉·施瓦茨洛泽在奥地利研发,重 ２４ 公斤（连同枪架共 ４４ 公斤）,采用水冷方式,枪管相对较短。它通过 ２５０ 发布制弹带供弹,理论上每分钟可发射最多 ５２０ 发子弹,但实际射速略低。
 ^
-{总体规格:}
+^{总体规格:}
 ^
 ^重量: ４１．４ 公斤（枪身与三脚架）
 ^长度: ９４５ 毫米
@@ -20594,7 +20594,7 @@ influenza).
 ^
 ^一战西线的作战条件使真正机动化机枪的需求日益增加。ＭＧ １８ 虽然脱胎于早期的ＭＧ ０８,但属于首批真正的机动机枪之一。它为后来的ＭＧ ３４ 奠定了基础,而ＭＧ ３４ 是有史以来最成功的武器之一。ＭＧ １８ 于 １９１８ 年推出,采用气冷,重 １５ 公斤,供步兵进攻使用,即作为进攻性武器而非单纯的防御性武器。ＭＧ １８ 是德国$LINK<突击部队=PRTO_Sturmtruppen>的首选武器之一。
 ^
-{通用规格:}
+^{通用规格:}
 ^
 ^重量:６２ 公斤（１３６．７ 磅）
 ^弹药:７．９２×５７ 毫米毛瑟,１３ 毫米(TuF 变体)
@@ -20655,7 +20655,7 @@ influenza).
 #DESC_PRTO_Vickers
 ^维克斯机枪(Vickers Machine Gun)或维克斯枪主要指维克斯公司生产的水冷式 ０．３０３ 英寸(７．７ 毫米)机枪,最初为英军生产,亦用于出口并被授权外国制造。维克斯公司曾生产马克沁机枪,因此对其操作和制造拥有无与伦比的知识。在收购马克沁公司后,维克斯公司沿用马克沁机枪的设计并加以改进,主要是减重。英军于 １９１２ 年 １１ 月 ２６ 日正式列装该枪,一直服役至 １９６８ 年 ３ 月 ３０ 日。该武器通常需要 ６ 至 ８ 人小组操作:一人射击、一人供弹、其他人协助搬运武器、其弹药及备件。该枪以坚固可靠著称,许多机枪组对其钟爱有加,业余时间精心保养以维持最佳性能。枪身重量因附加装备而异,通常在 ２５ 至 ３０ 磅(１１ 至 １３ 公斤)之间,三脚架 ４０ 至 ５０ 磅(１８ 至 ２３ 公斤)。装 ２５０ 发弹带的弹药箱每个重 ２２ 磅(１０ 公斤)。此外,其蒸发冷却系统需要约 ７．５ 英制品脱(４．３ 升)水以防止过热。枪管产生的热量使周围水套中的水沸腾。蒸汽通过软管导入冷凝容器——这既能避免暴露枪位,又能在沙漠环境中重复使用宝贵的水。
 ^
-{通用规格:}
+^{通用规格:}
 ^
 ^重量:全套 １５ 公斤(３３．０７ 磅)至 ２３ 公斤(５０．７１ 磅)
 ^长度:１,１００ 毫米（４３．３１ 英寸）
@@ -24509,7 +24509,7 @@ Los Angeles and San Diego, for example, are ports of entry, whereas Newport Beac
 
 
 #BLDG_League_of_Nations
-{国际联盟成员}
+^{国际联盟成员}
 ^
 ^{类型}:小奇观
 ^
@@ -25086,7 +25086,7 @@ personal computer has in ours.
 ^{前置条件:}
 ^$LINK<高等物理科技=TECH_Adv_Physics>;$LINK<研究实验室=BLDG_Research_Lab> 
 ^
-^*所需资源必须位于城市范围内
+^^*所需资源必须位于城市范围内
 ^
 ^{效果:}
 ^每回合额外提供 ２ 点$LINK<工业=GCON_Shields>。
@@ -25193,7 +25193,7 @@ which is Latin for "from knowledge, seapower".
 ^{前置条件:}
 ^$LINK<大学=BLDG_University> 
 ^
-^*所需资源必须位于城市范围内
+^^*所需资源必须位于城市范围内
 ^
 ^{效果:}
 ^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
@@ -26394,7 +26394,7 @@ artillerymen have been trained at Fort Sill since the inception of the School.
 ^*Must be a coastal installation
 ^*Industry resource
 ^
-{Benefits}
+^{Benefits}
 ^Increases your navy's ship movement by 1.
 ^Increases chances of a $LINK<Military Great Leader=GCON_Leaders> appearing. (More...)
 
@@ -27613,7 +27613,7 @@ native populations.
 ^请点击右侧{描述}标签继续阅读关于殖民主义以及英国各殖民地在大战期间所作努力的介绍。
 
 #DESC_TECH_Colonial_Admin_VI
-{一战期间的英帝国}
+^{一战期间的英帝国}
 ^
 ^英国对德开战的担忧于１９１４年第一次世界大战爆发时成为现实。英国对德国及其盟国的宣战同时也将各殖民地与自治领卷入战争,后者提供了宝贵的军事、财政与物资支持。超过２５０万人在各自治领的陆军中服役,此外还有来自直辖殖民地的成千上万名志愿者。德国在非洲的大部分海外殖民地很快被入侵并占领;在太平洋地区,澳大利亚与新西兰分别占领了德属新几内亚与萨摩亚。澳新军队在１９１５年针对奥斯曼帝国的加里波利战役中的贡献对两国的民族意识产生了重大影响,并标志着澳大利亚与新西兰从殖民地转变为独立国家的分水岭。两国至今仍在澳新军团日纪念这一事件。加拿大人则以维米岭战役视作类似的转折点。[９４] 自治领对战争努力的重要贡献于１９１７年得到英国首相大卫·劳合·乔治的承认,他邀请各自治领首相加入帝国战时内阁以协调帝国政策。根据１９１９年签署的《凡尔赛和约》的条款,帝国版图达到鼎盛,新增１８０万平方英里（４６６．２万平方公里）的土地与１３００万新臣民。德国与奥斯曼帝国的殖民地被作为国际联盟委任统治地分配给协约国。英国获得了巴勒斯坦、外约旦、伊拉克、喀麦隆与多哥的部分以及坦噶尼喀的统治权。各自治领自身也获得了各自的委任统治地:西南非洲（今纳米比亚）被交给南非联邦,澳大利亚获得德属新几内亚,新西兰获得西萨摩亚。瑙鲁则成为英国与这两个太平洋自治领的共同委任统治地。
 ^
@@ -27624,7 +27624,7 @@ native populations.
 ^请点击右侧{描述}标签继续阅读关于殖民主义与帝国主义时代法国殖民主义演变的介绍。
 
 #DESC_TECH_Colonial_Admin_VII
-{第二法兰西殖民帝国的演变}
+^{第二法兰西殖民帝国的演变}
 ^
 ^直到１８７０—１８７１年的普法战争之后以及第三共和国（１８７１—１９４０年）建立之时,法国才获得其大部分后来的殖民地。以交趾支那为基地,法国于１８８４—１８８５年接管了东京（今越南北部）和安南（今越南中部）。这些地区连同柬埔寨与交趾支那于１８８７年组成法属印度支那（老挝于１８９３年并入,广州湾于１９００年并入）。１８４９年,法国在上海建立租界,持续至１９４６年。其影响力亦扩展至北非,于１８８１年签订《巴尔杜条约》在突尼斯建立保护国。到世纪之交时,法国逐渐在西非、西非和中非大部分地区建立起控制（包括今毛里塔尼亚、塞内加尔、几内亚、马里、科特迪瓦、贝宁、尼日尔、乍得、中非共和国、刚果共和国）,以及东非沿海飞地吉布提（法属索马里兰）。武勒—沙努安使团作为一支军事远征,于１８８９年从塞内加尔出发,旨在征服乍得盆地并统一法属西非的所有领土。该远征与另外两支远征——富罗—拉米远征与让蒂尔远征——协同行动,后两支分别从阿尔及利亚与中刚果推进。随着该地区最伟大的统治者、穆斯林军阀拉比赫·祖拜尔之死,以及１９００年乍得军事领地的设立,武勒—沙努安使团完成了其所有目标。该使团的残暴行径在巴黎引发丑闻。作为瓜分非洲的一部分,法国以建立横贯非洲大陆的东西向连续轴线为目标,与英国的南北向轴线相对。这导致了法绍达事件:一支由让—巴蒂斯特·马尔尚率领的远征队与基钦纳勋爵指挥的部队发生对峙。该危机的解决对促成英法协约起了部分作用。在１９１１年的阿加迪尔危机中,英国支持法国,摩洛哥成为法国保护国。此时,法国还在南太平洋建立了殖民地,包括新喀里多尼亚、组成法属波利尼西亚的各个群岛（包括社会群岛、马克萨斯群岛、土阿莫土群岛）,并与英国对新赫布里底群岛实行共管。前往$LINK<此处=TECH_Colonial_Admin_VIII>了解１８９９—１９０３年美菲战争的开场。
 
@@ -27633,7 +27633,7 @@ native populations.
 ^请点击右侧{描述}标签了解１８９９—１９０３年美菲战争的开场。
 
 #DESC_TECH_Colonial_Admin_VIII
-{聚焦美菲战争}
+^{聚焦美菲战争}
 ^
 ^冲突始于１８９９年２月４日夜,当时一名菲律宾士兵被一名美国士兵威廉·Ｗ·格雷森（一名于１９００年获得美国公民身份的英国移民）开枪射杀。位于今天马尼拉都会区圣胡安市内的圣胡安桥曾被认为是事件发生地,直至２００３年菲律宾国家历史学会将其迁至马尼拉圣梅萨的索西戈街与西伦西奥街（并迁移了纪念碑）。枪击发生前,格雷森等人目睹了一系列哨所发出的信号。格雷森本人的事后陈述称:
 ^
@@ -27647,7 +27647,7 @@ native populations.
 ^请点击右侧{描述}标签了解德意志殖民帝国。
 
 #DESC_TECH_Colonial_Admin_IX
-{The Genesis of the German colonial empire}
+^{The Genesis of the German colonial empire}
 ^
 ^Many Germans in the late 19th century viewed colonial acquisitions as a true indication of having achieved nationhood. Public opinion eventually arrived at an understanding that prestigious African and Pacific colonies went hand-in-hand with dreams of a High Seas Fleet. Both aspirations would become reality, nurtured by a press replete with Kolonialfreunde [supporters of colonial acquisitions] and by a myriad of geographical associations and colonial societies. Bismarck and many deputies in the Reichstag had no interest in colonial conquests merely to acquire square miles of territory. In essence, Bismarck's motives were obscure as he had said repeatedly "... I am no man for colonies." However, in 1884 he consented to the acquisition of colonies by Germany, in order to protect trade, to safeguard raw materials and export markets and to take opportunities for capital investment, among other reasons. The rise of German imperialism coincided with the latter stages of the "scramble for Africa" during which Germany competed with other European powers by joining the race for the last unexplored territories that had not yet been carved up. Bismarck's successor in 1890, Leo von Caprivi, was willing to maintain what existed but opposed all new colonial ventures.[6] Others who followed, especially Bernhard von Bulow, as foreign minister and chancellor, sanctioned the acquisition of the Pacific Ocean colonies. Kaiser Wilhelm II understood and lamented the nation's position as followers rather than leaders; in an interview with Cecil Rhodes in March 1899 he stated the alleged dilemma clearly; "... Germany has begun her colonial enterprise very late, and was, therefore, at the disadvantage of finding all the desirable places already occupied." Nonetheless, Germany did assemble an overseas empire in Africa and the Pacific Ocean (see List of former German colonies) in the final two decades of the 19th century; "the creation of Germany's colonial empire proceeded with the minimum of friction." Acquisitions and the growth of the colonies was accomplished in a variety of ways, but principally through mercantile domination and pretexts that always were economic. Agreements and treaties with other colonial powers or interests followed, and fee simple purchases of land or island groups. Only Togoland and German Samoa became self-sufficient; the balance sheet for the colonies as a whole revealed a fiscal net loss for the empire. Go $LINK<here=TECH_Colonial_Admin_X> for the final chapter in the story about colonialism.
 
