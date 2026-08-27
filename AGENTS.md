@@ -76,6 +76,180 @@
 - **不强制空行规则**——由 Phase 2 应用
 - 子代理只管"忠实翻译"
 
+### Phase 1.2:全文件行对行校验(Civilopedia.txt 必须)
+
+**Phase 1.2 是 Phase 1 和 Phase 2 之间的强制校验阶段**,确保:
+- 块行数严格对齐(`blocks_index.json` 的 `line_count` 与 src 一致)
+- 块标记(`#XXX_YY`)逐字节匹配(src 啥样 dst 啥样)
+- 注释行(`;`)保持英文不译
+- `^*` 列表项前缀保留(`^` 不能丢)
+- `^{X}` 段落标题去 `^` 正确(单独 `^{X}` 去 `^` 后变成 `{X}`)
+- 不允许 subagent 压缩长段(严重不忠实:`src > 100 字符,dst < 25 字符`)
+- 不允许截断(`dst 末尾 ... 而 src 无 ...`)
+- 不允许 `^{X}` 误判为段落标题(`^A {X}...` 不是段落标题,整行应保留 `^`)
+- 不允许 `^(空行)` → `(内容行)`(空行错位)
+
+### Phase 1.2 经验教训(AOI Civilopedia.txt 实践)
+
+**A. subagent 输出文件路径必须严格指定**
+
+✅ **正确做法**:要求 subagent 用 **Python `open(path, 'wb')` 写入 `/tmp/opencode/civ_blocks/block_<NNNN>__<KEY>.txt`**(GBK + CRLF),**不**写到其他目录(否则会丢失)
+- subagent 经常默认写到 `AoI/tmp/blocks/` 或 `AoI/text/Civilopedia.txt`(绕过块文件,导致 reassemble 无法包含)
+- 报告"完成 20/20"不等于实际写入 20 个块,**必须用 `ls` 或读文件验证**
+
+✅ **正确做法**:要求 subagent 输出 `Verified: N/N` 数字,主代理**强制检查实际写入情况**
+
+❌ **错误**:subagent 报告"完成"但实际只写了 N/20
+
+**B. subagent 易错的 ^ 符号处理**
+
+1. **`^*` 列表项**:`^* Rival...` → subagent 易写成 `*$LINK...`(丢了 `^`)
+2. **`^{X}` 段落标题**:subagent 易把 `^A {Military leader}` 误判为段落标题,导致 `^` 丢失
+3. **`^` 续行**:src `^A B C`(段落标题+内容)应保留 `^`,但 subagent 可能误去 `^` 只翻译内容
+
+**修复方法**:
+```python
+# 检查 src 是 ^X 但 dst 不是 ^Y
+# 修复:在 dst 行首加 ^
+if src_line.startswith('^') and not dst_line.startswith('^'):
+    if src_line.startswith('^{') and dst_line.startswith('{'): continue  # 段落标题,去 ^ 正确
+    if src_line.strip() == '^' and dst_line.strip() == '': continue  # 单独 ^ 行,应是空行
+    dst_line = '^' + dst_line  # 修复
+```
+
+**C. extract_blocks.py 的 BLOCK_RE BUG**
+
+❌ **问题**:`BLOCK_RE = r'^#(...)[A-Za-z0-9_]+'` 不允许空格
+- `#GCON_Phony Wonders_NN` 被截断为 `#GCON_Phony`
+- 28 个 Phony Wonders 块全部被错误归类
+
+✅ **修复**:
+```python
+BLOCK_RE = re.compile(r'^#(PRTO|BLDG|GCON|TECH|TERR|GOVT|RACE|GOOD|RULE|ERAS|DIFF|ESPN|EXPR|CULT|LEAD|DESC_|GAME_)[A-Za-z0-9_ ]+')
+```
+
+**D. extract_blocks.py 的 KEY_RE BUG**
+
+❌ **问题**:`KEY_RE = r'^(#[A-Za-z0-9_]+)'` 在 CRLF 文件中不匹配(`lstrip()` 不去 `\r`)
+
+✅ **修复**:
+```python
+stripped = line.lstrip().rstrip('\r\n')
+key_match = re.match(r'^(#[A-Za-z0-9_ ]+?) *$', stripped)
+```
+
+**E. reassemble.py 的编码 BUG**
+
+❌ **问题**:`reassemble.py` 用 `open(path, 'r', encoding='utf-8')` 读块文件,但块文件是 GBK 编码,导致 UnicodeDecodeError
+
+✅ **修复**:
+```python
+with open(path, 'rb') as f:
+    raw = f.read()
+try:
+    content = raw.decode('gbk')
+except UnicodeDecodeError:
+    content = raw.decode('utf-8', errors='replace')
+```
+
+**F. 行数膨胀问题**
+
+❌ **问题**:subagent 把 1 行 src 内容拆成多行 dst(如 `^A B C` 拆成 `^A` + `B` + `C`),导致 dst 行数 > src
+
+✅ **修复方法 1**(在子代理 prompt 中强调):
+```
+**严格保持 src 行结构**!不要把 1 行拆成多行!
+```
+
+✅ **修复方法 2**(行数压缩):
+```python
+# 如果 dst > src,从后向前合并多余行
+while len(dst) > src_count:
+    if dst[-1].strip():
+        dst[-2] += dst[-1]  # 合并到上一行
+    dst.pop()
+```
+
+**G. GBK 字符兼容性**
+
+❌ **问题**:subagent 输出含 UTF-8 字符(如 `"" '' — …`、西班牙语 `ñ`、德语 `ö/ä/ü`),GBK 不能编码
+
+✅ **修复**(在写入前替换):
+```python
+replacements = {'“': '"', '”': '"', '‘': "'", '’': "'", '—': '-', '–': '-', '…': '...', 'ñ': '尼', 'ö': '欧', 'ü': 'u', 'ä': 'a', 'ß': 'β', '²': '2', '³': '3', 'é': 'e', 'É': 'E', 'â': 'a', 'í': 'i', 'ó': 'o', 'ú': 'u', 'Á': 'A', 'Ó': 'O', 'Ú': 'U', 'ô': 'o', '·': '·', '°': '°'}
+for c, r in replacements.items():
+    text = text.replace(c, r)
+```
+
+**H. 全角数字一致性**
+
+✅ **postprocess 必须做**:
+- 中文文本中 0-9 → ０-９
+- 数字之间的 . → ．(中文上下文)
+- 跳过 `$LINK<...=KEY>`(KEY 必须是英文标识符)
+
+```python
+def to_fullwidth_digits_and_punct(text: str) -> str:
+    has_chinese = any('一' <= c <= '鿿' for c in text)
+    if not has_chinese: return text
+    # 行内含中文: 所有 0-9 → ０-９,数字间的 . → ．
+    ...
+```
+
+❌ **注意**:不要改 `#XXX_YY` 中的数字(应该保留半角)
+
+**I. 子代理报告与实际不符问题**
+
+❌ **问题**:subagent 报告"Wrote 20, Verified 20/20"但实际只写了 5 个块到正确位置
+
+✅ **修复**:
+1. 每个 subagent prompt 末尾要求输出 `ls` 或具体文件路径验证
+2. 主代理**必须自己跑检测**(`verify_translation_progress()`),不依赖 subagent 报告
+
+### Phase 1.2 必做检测清单
+
+完成 Civilopedia.txt Phase 1 后,**主代理必跑以下检测**:
+
+```bash
+# 1. validate.py
+python3 tools/validate.py AoI/text/Civilopedia.txt --phase=translate
+# 期望:Errors: 0, Warnings: 0
+
+# 2. diagnose.py
+python3 tools/diagnose.py /home/galahadl/文件/Civ3Mods/AOI/AoI/text/Civilopedia.txt AoI/text/Civilopedia.txt
+# 期望:总问题 < 100(主要是索引列表的"英文残留"误报)
+
+# 3. 行数对齐
+# 期望:src 行数 = dst 行数
+
+# 4. 块行数对齐(每个 idx 的 line_count)
+python3 -c "
+import json, os
+src_lines = open('/home/galahadl/.../Civilopedia.txt','rb').read().decode('windows-1252').splitlines()
+with open('/tmp/opencode/civ_blocks/blocks_index.json') as f: idx_data = json.load(f)
+for b in idx_data:
+    idx = b['idx']
+    src_count = b['line_count']
+    for f in os.listdir('/tmp/opencode/civ_blocks'):
+        if f.startswith(f'block_{idx:04d}_'):
+            text = open(f'/tmp/opencode/civ_blocks/{f}','rb').read().decode('gbk', errors='replace')
+            if len(text.splitlines()) != src_count:
+                print(f'idx={idx}: 不一致')
+"
+```
+
+### Phase 1.2 失败模式与修复模式速查
+
+| 失败模式 | 检测 | 修复 |
+|---|---|---|
+| 行数差 1-几十 | `len(dst_lines) != len(src_lines)` | 重新跑 `civ_fix_trailing_blanks.py` 补齐末尾空行 |
+| `^*` 丢 `^` | `text.startswith('*') and not '^*'` | 行首加 `^` |
+| `^X` 丢 `^` | `text starts with { without ^` | 行首加 `^` |
+| `#XXX_YY` 全角数字 | `digit in (０-９)` | 替换为半角 |
+| 段落被截断(`dst ends with ...`) | regex `\.\.\.$` | 重新翻译整段 |
+| 段被合并(空行变内容) | regex `空行 → 内容` | 恢复空行 |
+| GBK 字符失败 | `UnicodeDecodeError` | 替换 UTF-8 字符为 ASCII |
+
 ### Phase 2:分行(仅 Civilopedia.txt 需要)
 
 - 仅 `Civilopedia.txt` 需要 Phase 2 分行(官方汉化证据:31-40 字区间有 2588 行集中分布)
@@ -381,7 +555,7 @@ python3 tools/extract_blocks.py <MOD>/<file> [--preview]
 
 ## 15. 文档维护
 
-- **当前版本**:v3 · 2026-08-24
+- **当前版本**:v4 · 2026-08-25(Phase 1.2 经验教训整合)
 - **变更记录**:
   - v3 · 整合工作流讨论,加两阶段方案、5 层防御、子代理规范
   - v2 · 历史版本(详见 仅供参考.md)
