@@ -36,6 +36,7 @@ def main():
     # 加载块索引(若存在)
     idx_path = os.path.join(args.blocks_dir, 'blocks_index.json')
     if os.path.exists(idx_path):
+        # blocks_index.json 是 UTF-8,块文件是 GBK
         with open(idx_path, 'r', encoding='utf-8') as f:
             index = json.load(f)
     else:
@@ -53,8 +54,13 @@ def main():
         if not os.path.exists(path):
             print(f'Block missing: {path}', file=sys.stderr)
             sys.exit(1)
-        with open(path, 'r', encoding='utf-8') as f:
-            content = f.read()
+        # 先尝试 GBK,失败用 UTF-8
+        with open(path, 'rb') as f:
+            raw = f.read()
+        try:
+            content = raw.decode('gbk')
+        except UnicodeDecodeError:
+            content = raw.decode('utf-8', errors='replace')
         block_text[entry['idx']] = content
 
     # 重组(基于块索引的 start_line/end_line)
