@@ -25086,7 +25086,7 @@ personal computer has in ours.
 ^{前置条件:}
 ^$LINK<高等物理科技=TECH_Adv_Physics>;$LINK<研究实验室=BLDG_Research_Lab> 
 ^
-^^*所需资源必须位于城市范围内
+^*所需资源必须位于城市范围内
 ^
 ^{效果:}
 ^每回合额外提供 ２ 点$LINK<工业=GCON_Shields>。
@@ -25193,7 +25193,7 @@ which is Latin for "from knowledge, seapower".
 ^{前置条件:}
 ^$LINK<大学=BLDG_University> 
 ^
-^^*所需资源必须位于城市范围内
+^*所需资源必须位于城市范围内
 ^
 ^{效果:}
 ^本城市获得 １ 个$LINK<笑脸=GCON_Happy_Faces>。
