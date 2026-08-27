@@ -23,7 +23,7 @@
 ; 8. Terrain Improvements [TFRM]
 ; 9. Civilizations (countries) [RACE]
 ;------------------------------------------------------------------------------
-; This Civilopedia was written by CivAgamemon and El Justo, with Klyden providing research assistance.
+; This Civilopedia was written by CivAgamemon and El Justo, with 克莱登 providing research assistance.
 ; Vuldacon also contributed with link assembly and quality control issues.
 ; It's based on previous versions done by El Justo, 7ronin, Savas_Cafe, and Simpathy.
 ; Measurement conversions and consistency checks were performed by Savas Cafe, who
@@ -395,7 +395,7 @@ GCON_Queen_Wilhelmina
 下方是所有为这个宏大项目贡献时间、精力、热情和技能的人员名单:
 ^
 {Vuldacon}:才华横溢的美术师,不辞辛劳地无偿奉献时间和精力,不问回报。
-{Klyden}:行走的知识百科全书,杰出的文明玩家,优秀的人。
+{克莱登}:行走的知识百科全书,杰出的文明玩家,优秀的人。
 {Tank_Guy#３}:帝国时代(AoI)的忠实粉丝之一,我最喜爱的文明玩家之一。
 {Adler１７}:杰出的文明玩家,他的建议、努力和反馈价值百万德国马克!
 {cubsfan}:睿智的文明玩家,眼光敏锐,机智过人。
@@ -3842,184 +3842,184 @@ $LINK<拨款维持=GCON_Unit_Support> 之前,你所能拥有的军事单位数量。
 
 
 #GCON_Kly_Two_City_Civs
-Klyden 战略总览:双城文明
+克莱登 战略总览:双城文明
 ^本条目涵盖中美洲、暹罗、乌拉圭、西藏和阿比西尼亚。这些位置对喜欢挑战的玩家而言是绝佳之选,因为从常规意义上讲,他们几乎没有任何获胜机会。它们适用的基本策略相同:首先必须通过建造具有文化效益的改良设施,尽力最大化可用领土,然后组建一支精良军队,以发动一场可乘之机的战争。一般而言,它们不敢对未被牵制的对手发动侵略战争,因军事力量上往往处于劣势。首场战役可能会因试图夺取一两个额外的移民中心而伤亡惨重,但这些额外中心能带来巨大助力,因其代表着实力的飞跃。善用其更低廉的单位快速重建,并消耗对手更昂贵的单位。开局宜发动短暂而迅猛的战争,继而议和求和。游戏后期,可将己方服务租借给那些乐于接纳你为盟友的国家,共同对付你正在交战的对手,虽然你实际帮不了太多,但它们愿意为此付费。你应挑选那些实际上无法对你造成威胁的对手（例如,西藏对阿比西尼亚宣战毫无问题）,或者去帮助攻击你本就打算进攻的势力（例如,帮助大英帝国对抗中国），并从中谋取利益。你应推进科技树中的殖民行政分支,以获得军事传统,继而建造小型奇观军事学院,大量生产经验丰富的精锐部队。 
 
 
 
 #GCON_Kly_American
-Klyden 战略总览:美国
+克莱登 战略总览:美国
 ^第三位二号位的有力候选者,美国开局拥有大量胜利点位置,但殖民地产出匮乏,且无法从殖民部队获得太多助力。如今美国已拥有阿拉斯加作为殖民地,可充当你的额外工人来源。在筹划对美作战时,你会发现早期难以攻取墨西哥或加拿大,虽然美军开局就拥有一流部队,但其炮兵在很长一段时间内都相当糟糕。这使得你难以将内陆防御者轰击到足够低的水平,让你的部队完成任务而无需承受惨重伤亡。避免与英格兰过早开战的另一个原因是,虽然你大西洋海军实力相当不俗,但太平洋方面就捉襟见肘了,且太平洋沿岸的移民中心在发展和产能方面都落后于大西洋一侧。对于寻求早期作战的激进美国玩家,我建议你去加勒比海方向一探究竟。早期可执行的一次冒险（取决于难度设置）是南下消灭古巴本地人。这是非常富庶的单城位置,有助于殖民地产出部队和工人。你可能需要与西班牙签订军事通行条约,但这并不难达成。之后,伊斯帕尼奥拉在向你招手,你最终也可以考虑清除该地区的西班牙殖民地。攻击他们可发挥美国的优势（海军实力）,且你无需担心早期炮兵不给力的问题。 
 ^
 ^点击 $LINK<此处=GCON_Kly_American_Contd> 以继续。
 
 
 #GCON_Kly_American_Contd
-Klyden 战略总览:美国（续）
+克莱登 战略总览:美国（续）
 ^美国还应推进"舰船线"科技,并尽快利用工业１的诸多进步,因为殖民线在游戏早期对其影响甚微。在某一时点,美国会希望扫清加拿大,以获得该位置的额外工业基地,同时消除其在国防方面对美国的威胁。一旦完成此事（连同征服墨西哥）,美国在胜利点方面就有了选择:要么进军南美的胜利点位置,要么夺取欧洲列强的殖民地,把战利品运回国内。两种方式各有优势,美国玩家可自行决定走哪条路以求胜利,但总体而言,玩家应利用美国强大的海军资产来达成目标。 
 
 #GCON_Kly_S_America
-Klyden's Strategy Overview: South America
-^Most of these can be lumped together because everyone is pretty close to each other in terms of economic power, unit quality and potential. Each position is well served to work hard on the ground troops and artillery. Casualties will be heavy. The cavalry is a good offensive tool, but they are expensive to produce, so don鈥檛 get too carried away building them and then use what you have carefully. Again, you will want to pursue the colonial side of the tech tree to start with to get Military Tradition and get that Military Academy small wonder done so you can get started on vet troops that much sooner. Your objective is to get started on a neighbor that you can hit pretty well, but minimize your exposure to counter attacks. The narrower the front, likely the better for you. Don鈥檛 wait too long because once machine gun units start getting built, it is going to be that much harder for your infantry to dig out defenders. Your troops just about match the colonial troops in terms of quality, so you can get someplace a lot easier than trying to have it out with a continental first rank power like France for example. Don鈥檛 neglect your navy either. While you can鈥檛 match the capital ships of the naval powers, you can build enough small stuff to give them headaches and protect yourself. Should you find yourself in it with another South American power that has some of those unique naval units they can鈥檛 replace and you get a chance to sink them, then by all means get the job done on them because once gone, they will never come back. Depending on what position you select to play, either Central America or Uruguay could be interesting early game targets in a bid to keep a war short and take advantage of your economic power over these two small positions. Given how the border works for Chile, they are likely stuck with trying a campaign with Argentina. The good news is if that is successful, it puts Chile in a pretty strong position. One other thing to watch for is most of these positions only have １ source of coal and iron. Knock that out and you can have a temporary advantage in what they can and can鈥檛 build until they can fix it. Most are pretty well protected, but Brazil is particularly vulnerable from the standpoint that all of these resources are on the coast and in a position to be bombarded to break the connections to them. Of course, that is one of the reasons the Brazilian navy is one of the biggest in South America, so plan accordingly. 
+克莱登战略总览:南美洲
+^这些国家大多可归为一类,因为它们在经济实力、部队质量和潜力方面彼此接近。每个位置都适合大力发展地面部队和炮兵。伤亡会相当惨重。骑兵是良好的进攻工具,但生产昂贵,所以不要过度建造,然后谨慎使用你所拥有的。再次提醒,你需要先推进殖民侧的科技树以获得军事传统,并尽快完成军事学院这一奇观,以便尽早开始训练老兵部队。你的目标是从一个你能够顺利进攻的邻国入手,同时尽量减少自己遭受反击的可能。战线越窄,对你就越有利。不要等待太久,因为一旦机枪单位开始出现,你的步兵要挖出战壕防御者将变得更加困难。你的部队在质量上与殖民部队大致相当,所以你比与法国等大陆一流强国硬拼要容易得多。不要忽视海军。虽然你无法与海军列强的战列舰匹敌,但你可以建造足够多的小型舰艇来给他们制造麻烦并保护自己。如果发现你卷入了与另一个拥有某些独特海军单位的南美列强的冲突,而你又有机会击沉它们,那么一定要完成这项任务,因为一旦沉没,它们就再也不会回来。根据你选择的位置,中美洲或乌拉圭都可以作为开局早期的有趣目标,以求缩短战争并利用你对这两个小位置的经济优势。考虑到智利的边境特点,他们很可能不得不尝试对阿根廷发动战役。好消息是如果成功,这将使智利处于相当强势的位置。另一件需要注意的事情是,这些位置大多数只有１处煤炭和铁矿来源。敲掉它,你就可以在它们能够和不能建造的东西上获得临时优势,直到它们能够修复。大多数位置都受到良好保护,但巴西尤其脆弱,因为所有这些资源都位于海岸上,处于可以被轰炸以切断它们之间的连接的位置。当然,这也是巴西海军成为南美洲最大海军之一的原因之一,所以请相应地制定计划。
 
 
 #GCON_Kly_Austrian
-Klyden 战略总览:奥匈帝国
+克莱登 战略总览:奥匈帝国
 ^有人可能质疑,为何我能把一个开局城市如此稀少、胜利点形势如此糟糕的位置放到此位,答案很简单:潜力。兵种线与"大哥"德国的支持让一切都不一样。奥匈帝国开局看起来并不强大,确实如此,但他们有巨大潜力。虽然他们在城市或胜利点位置方面规模不大,但相比南美一些位置甚至斯堪的纳维亚,他们有几个重要优势。首先,虽然其步兵比不上法国或德国,但其海军单位非常出色,炮兵也同样精良。第二个原因是他们有"大哥"德国,可在应对最大威胁——俄国时助一臂之力。从另一个角度看,德国人也可能令人头疼,因为他们可能把你拖入你不想打的战争。通常而言,你面临的唯一另一个威胁是英国,在的里雅斯特保持强大的海军存在应足以应对英国可能派来的一切。开始走向胜利之路可能稍显艰难,因为你的近邻在移民中心数量上至少与你相当,甚至更多。此外,你无法在初期使用你最大的资产之一（重机枪手或海军）,因为米兰（意大利）和贝尔格莱德（巴尔干）都不临海。在地面部队质量方面你没有优势,因此若你选择进攻意大利或巴尔干国家,必须依靠炮兵轰击防御者。虽然你对俄军在兵员质量上有优势,但他们通常有机枪防御或人数上超过你可用兵力的优势,若你决定攻击他们。对俄作战的最佳策略是:当德国人把你拖入对俄战争时,你采取守势,让他们在你的防御面前耗尽兵力,然后发动反攻进入乌克兰和克里米亚,获得一些额外的移民中心。若由你自主决断,对巴尔干或意大利的战役都可能获利。一旦你在任一方向取得重大进展（或征服之）,事情就会变得轻松一些,因为你拥有了额外的生产/经济中心,可在其中建造更多部队,以对未最先攻击的邻国（意大利或巴尔干）发起新战役,大多数情况下之后便是奥斯曼或俄国。你的大部分分数将来自胜利点位置,而非资源收集,虽然（以奥斯曼为代价）在非洲建立势力完全可行。 
 
 
 #GCON_Kly_Balcan
-Klyden 战略总览:巴尔干国家
+克莱登 战略总览:巴尔干国家
 ^这是另一个值得一玩的小位置,尤其是如果你只想不停地按"下一回合"按钮。开局虽慢,但你应该早期在建造方向上冒一些风险,推进城市生产并大力建设城市改良设施。你完全有可能追赶上来,在奇观方面与"大玩家们"同台竞技。你应在边境大力推动文化产出型城市改良,既守住现有领土,也有机会不开战就获得更多领土。雅典应是你的工业中心,这样你最终可大量生产精锐部队。巴尔干是为数不多的可利用多条步兵线位置之一。你可以专精防御型步兵、进攻型步兵,以及中庸型步兵。幸运的是,防御型步兵比其他类型更便宜,因此很可能成为你的首选建造目标。你的炮兵在相当长一段时间内会很弱,但至少大多数情况下非常便宜。对你来说好消息是,你的邻国中没有任何一个在地面部队方面对你有明显优势,且你实际上强于奥斯曼人。海军则是质量上的另一回事,因为你几乎全面逊色于邻国,而且更糟的是,几乎没有可升级之处。好在数量相当可观,所以你可慢慢蚕食对手,并真正应警惕对手的战舰/无畏舰。后期的兵种线基本上把你限制在巡洋舰/驱逐舰级别,但你有两艘预置的战舰,随着大战科技的出现可投入使用。你的首个征服目标会很艰难,但与斯堪的纳维亚人不同,你确实有更好的选择。在俄国深陷对德、对奥匈战争时,或许可尝试潜入敖德萨。奥斯曼在工业化城市方面多出１座,不算多,但你必须拿下君士坦丁堡才值得,且它将受到重兵防御。幸运的是,巴尔干国家在防御上对奥斯曼享有质量优势。意大利是另一个潜在目标,但其海军更难以对付。 
 ^
 ^点击 $LINK<此处=GCON_Kly_Balcan_Contd> 以继续。
 
 
 #GCON_Kly_Balcan_Contd
-Klyden 战略总览:巴尔干国家（续）
+克莱登 战略总览:巴尔干国家（续）
 ^在工业化城市方面你与他们旗鼓相当,但他们的海军兵种线更佳。最佳进攻时机是等他们卷入对法国或德国-奥匈的战争,然后夺取一座南方城市。你的步兵线对位有优势,若你能把防御轰击得足够低,你应能抢下一两座城市。对这些战役的中间目标是获得足够经济优势,以建立足够军事力量,最终在欧洲消灭奥斯曼。一旦你通过此途径拥有至少１０座城市（并将其重建完毕）,你就应能生产足够单位,进而攻击欧洲任何你想要的对手。由于你并非真正的帝国主义强国,你必须依赖夺取胜利点位置,这意味着你基本上应忽略殖民地区,集中精力在大陆上夺取各种胜利点位置。
 
 
 #GCON_Kly_Belgium
-Klyden 战略总览:比利时
+克莱登 战略总览:比利时
 ^比利时虽不视为"大国",但大体上开局胜利点形势不错。不幸的是,他们拥有广袤的海外领地,易遭其他大国入侵,且在欧陆上陷入"一城"困境。比利时与法国和德国接壤,还面临英国炮击其港口城市的威胁。比利时在中非拥有五（５）座城市的根据地。不幸的是,你苦于缺少一流海军,且在质量上也无法与大多数其他欧洲军事强国相比。你可以说,从地面和海军角度,你在殖民军力方面接近他们。你必须认清欧洲军力的局限,尤其在海军方面,并据此制定计划。你不想在欧洲发生军事冲突,但并不介意开展海外扩张计划。比利时的经济/财力表现比你想象的要好,所以利用此优势快速建造一些东西。 
 ^
 ^点击 $LINK<此处=GCON_Kly_Belgium_Contd> 以继续。
 
 #GCON_Kly_Belgium_Contd
-Klyden 战略总览:尼德兰（续）
+克莱登 战略总览:尼德兰（续）
 ^比利时理论上可在海外对法国、德国或英国扩张,但应谨慎行事,否则本土可能遭受重创。还应记住,将"欧洲"部队运往海外可能效果不佳,因为从数据上看,他们并不占多大优势（攻防数值大致相当,只是欧洲部队一般而言在血量方面占优）。当然,引进殖民部队对本土大有裨益,因为他们有大量建设事项要做,特别是奇观和具有大量文化的改良设施。抗登陆措施（每个陆地块上的地面单位）尤为重要,可成为欧洲的有效路障。若你能从欧陆夺到一些移民中心,那就更好了。这很可能发生于对德国或法国的进攻,尤其是当你能逮到他们卷入对俄战争时。然而时机必须把握好,因为你不仅要逮到他们无暇他顾,还要让德国海军基本覆灭。请记住,总体而言你在军事质量上（尤其在海军方面）弱于列强,需据此规划。良好的首次战役可能在加勒比海,你可从本土和中非运出单位,协助对伊斯帕尼奥拉或更好的是中美洲发动战争。
 
 
 
 #GCON_Kly_Boer
-Klyden 战略总览:布尔共和国
+克莱登 战略总览:布尔共和国
 ^啊,为那些喜欢真正挑战的人而来。布尔共和国是位于非洲南部的小型３城文明。虽然你开局因城防部队而处于相当安全的地位,但仍需小心,切勿让英国人比开局时更加恼火,否则你可能会被英军淹没。早期策略包括通过建造一些文化改良设施从邻近殖民地手中夺取一些关键地块,以获得喘息空间。最终,你应建立一支由炮兵、骑兵、突击队和步兵组成的打击力量,并寻找邻国陷入战争时的可乘之机。不要把自己局限在与英国人的战斗中,而应在邻国中寻找最佳机会,这包括德国和葡萄牙。你需要更多移民中心,无论从谁那里获得都无所谓。最终,若一切顺利,你将能够建立良好的实力基础,逐步扩张以征服大部分非洲。在兵员和海军单位质量方面你将始终处于劣势,因此需据此规划。对你来说好消息是,你的地面单位,尤其是骑兵,相对便宜。对布尔人的另一个奖励是他们可获得德制机枪和飞机。若你想立即发起早期推进,我建议对葡萄牙一试。还应提及 Hikaro Takayama 在 v３．０ 版本下对布尔共和国的史诗级操作。他表面上用他们征服了世界;可在 cfc 查阅他的"故事"帖子。
 
 
 #GCON_Kly_British
-Klyden 战略总览:大英帝国
+克莱登 战略总览:大英帝国
 ^这是开局面板上的头号强国。俗话说日不落帝国,在这个剧本中确为如此——英国人的存在几乎遍及全球每个角落。除此之外,他们在海军单位和地面单位质量方面也都属于一流。此优势还延伸至他们的殖民部队,因为没有任何人能比得上。英国还拥有五大主要经济区:本土、加拿大、澳大利亚、印度和非洲。次优者大概只有３个,所以即便英国遭受重大挫折,他们也能东山再起。显而易见,任何以殖民主义为重心的发展,都将是英国的极大兴趣所在。英国人最简单的取胜方式就是单纯地执行这场后勤演练:将所有海外资源运回本土,不断累积分数。在你认为玩英国就是如此简单之前,他们确实有一些难以很好解决的问题。首先是本土有限的工业生产中心。利用这些,你必须建造主力舰队以保本土安全（并投射力量）,同时建造英国步兵以在欧陆竞争。英国人最应忌惮的位置可能是美国。 
 ^
 ^点击 $LINK<此处=GCON_Kly_British_Contd> 以继续。
 
 
 #GCON_Kly_British_Contd
-Klyden 战略总览:大英帝国(续)
+克莱登 战略总览:大英帝国(续)
 ^除非向加拿大大量输送英国一线部队,否则若美国执意要攻,加拿大必将沦陷。虽然这并非世界末日,但也于事无补。这同时也凸显出英国的一个问题——本土岛屿所能产出的部队数量,通常难以与欧陆列强的兵力相匹敌。(否则,英国人就是在拿自己的海军建造计划冒险。)殖民地的部队在试图突破欧陆(法国、德国等)的本土防御时,会显得力不从心。英国在非洲和亚洲则能大放异彩,因为他们的殖民部队足以击败对手。首发战役的进攻方向总是一个值得深思的问题,但我通常倾向于先巩固较小的据点(例如占领暹罗,可实现陆路通行至新加坡与仰光),或设法确保交通线的安全。资金不应成为问题,您可以通过在殖民地周边修建额外道路,并努力修建铁路来连接各个殖民地,以便更轻松地调动军队发动入侵或击退愚蠢的进攻者。若您选择英国进行游戏,建议您选择更高的游戏难度。
 
 #GCON_Kly_China
-Klyden 战略总览:中国
+克莱登 战略总览:中国
 ^中国虽未被归类为"帝国主义强国",但体量足以在合适的条件下掀起一些波澜。制约中国的因素包括其武装力量的质量（相比一、二流强国普遍较弱）,以及国内通信（铁路网络）的匮乏。中国开局较慢,但玩起来颇有成就感,正所谓"我是怎么带这帮人走到这一步的?"中国玩家首先必须关注的是保卫国家免受帝国主义列强——尤其是英国——的进一步入侵。虽然英国看似可以尽早踢出去,但要考虑到他们在印度和澳大利亚拥有众多邻近城市可调兵遣将,加之皇家海军还会现身,将你的沿海城市轰成碎片。对英作战的最佳策略是伺机而动,因为你需要大量部队和炮兵才能攻克任何一座英国城市。更佳的初始目标是青岛或澳门,因为德国人/葡萄牙人在该地区实力不强,如果你决定将其赶走。勿误判——要赶走他们需要付出巨大代价,但一旦他们消失,你的主要港口城市就翻了一番。之后,你必须等待英国人卷入对法战争,然后再对其余港口城市采取行动。对于真正勇敢的中国玩家,可在太平洋对各列强（美国、俄国、荷兰、英国、西班牙）发动两栖作战,有效获取一些海外领地。这些目标的大目标是尽可能获得一座工业城市。若能获得,你在那里能建造的部队将远超你的普通部队,并助力进一步征服。 
 
 #GCON_Kly_French
-Klyden 战略总览:法国
+克莱登 战略总览:法国
 ^虽然第一的位置相当明确,但第二并不那么明确。过去,我曾把法国放在这里,这次亦然。在海外领地等方面,法国基本上就是"穷人的英国"。虽然他们的数量上居第二,在非洲和亚洲都拥有强大的集群,但他们也必须应对大陆方面的入侵问题。除此之外,法国海军单位,尤其是主力舰,姗姗来迟,且在质量上与若干潜在对手相比并不占优。小型舰艇尚可,你也可对敌方海军单位进行打了就跑的炮击以完成任务,但你必须明智地使用海军,并认识到这是你难以控制的问题——在质量上,你将弱于英国、美国和德国。法国殖民部队与任何对手相比都旗鼓相当,法国在游戏早期同时拥有本土和海外最优秀的炮兵。虽然看着消灭英国（尤其在非洲）或许诱人,但你在东南亚的领地就会面临风险。早期目标应是与德国和英国保持友好关系。你实在承受不起与其中任何一方的战争,否则可能在某处丧失领土。 
 ^
 ^点击 $LINK<此处=GCON_Kly_French_Contd> 以继续。
 
 
 #GCON_Kly_French_Contd
-Klyden 战略总览:法国（续）
+克莱登 战略总览:法国（续）
 ^一次良好的早期战役是消灭暹罗,以增强你在东南亚的势力范围。更大规模的总体战役则是攻击西班牙,但你必须在三大战场（本土、非洲、东南亚）做好充分准备。将西班牙逐出大陆将提升你的工业基础,为大陆的进一步征服提供燃料,同时增加你的殖民地。派遣一些法国部队至海外非常有益,因为他们对殖民部队拥有明显优势。只是不要派得太多,以至于当你在非洲忙得不可开交时,大陆法国却沦陷。精明的法国玩家还会注意到,他的殖民炮兵与本土可获得的炮兵并无实质差异,因此在向海外派遣步兵的同时,他们会从殖民地进口炮兵用于本土,这样本土城市就无需操心炮兵建造,可集中精力大量生产部队。另一项早期策略是把你的战列舰派往海外,因为它们无法升级。需要一段时间才能抵达目的地,虽然它们在本土水域相当逊色于德国和英国的战列舰,但在海外绝对能派上大用场。 
 
 
 #GCON_Kly_German
-Klyden 战略总览:德国
+克莱登 战略总览:德国
 ^另一个二号种子候选,德国在开局时既有诸多优势,也有不少问题。首先,您能在欧洲享受一流的部队质量。您的殖民部队也非常出色。不幸的是,您很难同时建造足够所需的设施并保护本土。这是另一个受益于向殖民地派遣本土部队的局面。虽然您在海外拥有相当数量的殖民地,但问题在于它们被分割成若干小块,难以防守。您的目标之一是建立殖民地之间的陆地交通线。不幸的是,这就意味着您可能不得不先对英国动手,这将是一个艰巨的任务。一旦/若您真的对英国开战,您需要一场短促而迅捷的战争,以夺取战果并巩固阵地,然后在英国的全部经济实力对您施压之前休养生息。这也意味着您需要进行大量的准备工作来保护您已拥有的东西,尤其是在太平洋地区。您也可以效仿法国的策略,将部分战列舰舰队派往殖民地,以提供早期保护和进攻支援。当涉及到您在欧洲大陆上的邻国时,可以考虑攻击荷兰或比利时,但同样需要谨慎,因为他们拥有相当多的海外领土,来自这些地方的军队会给您自己的殖民地带来麻烦。法国是一个强大的邻国,您可能希望稍后再与其交锋。斯堪的纳维亚是一个可能的对手,但要攻克它将非常困难。好的收益包括获得额外的工业生产中心,有助于为后来的战役建立陆军和海军。早晚,您将不得不面对俄国人。
 ^
 ^点击$LINK<此处=GCON_Kly_German_Contd>继续阅读。
 
 
 #GCON_Kly_German_Contd
-Klyden 战略总览:德国（续）
+克莱登 战略总览:德国（续）
 ^由于哥萨克因素,他们在攻击上比在防御上更强。诀窍是先顶住俄军攻势的风暴,然后转守为攻,把他们城市的防御者轰平,再用步兵收拾残局。小心不要让自己被过多卷入俄国。俄国幅员辽阔,但其大量土地未开发,需要大量工人来修复并使其运转。关于深入俄国的另一个问题是,那里的胜利点位置机会有限,所以你做了大量工作,却对胜利点帮助不大。一旦开战,我建议你不要在早期战役中推进到圣彼得堡-莫斯科以远。若能运来一些殖民工人帮助新获地区,将会大有裨益。最后一点是,你的盟友奥匈帝国可能左右你的早期走向,因为他们会把你拖入你不想打的战争,并可能妨碍你在俄国的战役。过去,我曾用征召单位来组建一道"墙",把奥匈帝国挡在南面,使其远离我的主要交通线（尤其在与俄国交战时）。
 
 #GCON_Kly_Hispaniola
-Klyden 战略总览:伊斯帕尼奥拉
+克莱登 战略总览:伊斯帕尼奥拉
 ^这个２城位置有其独立条目,因为与陆基同类相比,它是基于海岛的。与所有２城位置一样,你任务太多而资源过少。首先是尽可能让自己的经济状况步入正轨,并对局势有清醒认识。你必须利用建造大量文化改良设施的优势,尽可能从邻国那里获取"领土"。快速审视一下你的可用军事单位,情况不容乐观,但你的步兵相当便宜。骑兵单位有不错的攻击值,但考虑到相比１个骑兵单位你能造２又１/２个步兵单位,你应首先大量建造步兵。四处寻找扩张之地相当艰难,因为几乎任何对手看过去都可能比你强大许多,拥有比你更多的资源,即便在最佳条件下。中美洲可能是一个例外,那里或许就是你开启扩张之路的地方。 
 
 
 
 #GCON_Kly_Italian
-Klyden 战略总览:意大利
+克莱登 战略总览:意大利
 ^你是欧洲列强中"主要"国家中最小的一个,不幸的是,你的经济和军事实力也反映了这一点。你在东非拥有一个小海外王国,你所需要做的只是消灭一座法国城市,就能让它们彼此相连。（祝你好运,尤其在初期）。虽然意大利表面上似乎毫无希望,但他们确实有潜力。首先,你必须与一些邻国打文化"战争",尤其是法国和奥匈帝国位置。重要的是你必须从防御和文化角度守住的里雅斯特旁边的那一格,将其视为"你的"。虽然法国、德国和奥匈都是重要的军事对手,但对你来说,好消息是你只需在欧陆上防守１座城市（米兰）,以应对这些对手的任何入侵。你不必费心建造大量地面部队来防守意大利大陆其余地区。不幸的是,从质量角度而言,你的部队弱于这些对手中的任何一个,虽然奥匈对你并没有多大优势。重机枪手是该地区唯一能给你的海军带来麻烦的海上力量。那么,鉴于意大利人的所有这些劣势,他们可以采取什么真正能改善其处境的合法策略?答案并不容易,但本质上他们必须伺机而动,趁他国"无暇他顾"时占便宜。若奥匈和德国位置正忙于对俄战争,那么你也动起来,看看能否设法夺取的里雅斯特。这样做可消除重机枪手的一个基地,并让你无可争议地控制地中海中部。若法国正忙于对英战争,那么试着让你在非洲的殖民地彼此相连。占领科西嘉又何妨?若这些都未能实现,对于发动侵略战争的意大利玩家,那么对非洲的战役（对奥斯曼）或许值得一试。 
 
 
 #GCON_Kly_Japanese
-Klyden 战略总览:日本
+克莱登 战略总览:日本
 ^这是游戏中"区域强国"中最强者之一。啊,只需操心自己世界一隅的能力实在令人耳目一新,玩日本就能拥有这种体验。日本真正需要担心的只有美国、英国和俄国,这些是可能威胁到它的位置;而说到能实际投入军事力量,俄国是最大的威胁。另两个位置必须从海军力量角度来击败你,而你应该能够轻松建立局部优势。日本开局胜利点形势欠佳,在胜利点产出方面少得可怜。他们必须决定对谁发动何种战役,从战略全局看,潜在对手众多。最明显的选择是进攻俄国人,获得一些喘息空间。虽千真万确,问题在于推进多远、何时推进。若听其自然,俄国亚洲舰队很可能被英国消灭,因为在大多数游戏中,英国喜欢在某一时点与俄国人开战,且俄国的多数沿海地区会被英国两栖登陆,俄国舰队被击沉。至少,日本人会乐意接管海参崴、旅顺港及远东其他一些移民中心。  
 ^
 ^点击 $LINK<此处=GCON_Kly_Japanese_Contd> 以继续。
 
 
 #GCON_Kly_Japanese_Contd
-Klyden 战略总览:日本（续）
+克莱登 战略总览:日本（续）
 ^这是日本真正能够扩张以获得额外『工业化』产出的唯一地区,但就胜利点数（VP）影响而言却相当贫瘠。日本也可以选择进入殖民事业,如果选择的话,主要针对西班牙在菲律宾的属地。你可以以较小的反击风险拿下这些区域,因为即便是一场精心协调的战役也有许多目标可抢。西班牙在舰船质量上无法与你匹敌,但马尼拉尤其难以攻克。此外,请考虑你可能会继承西班牙在菲律宾起义军方面的一些麻烦。还应注意,日本的地面部队略逊于顶级欧洲部队。虽然日本早期海军单位与任何对手相比都不落下风,但中期的主力舰相当逊色,而后期的海军单位则可与任何潜在对手相媲美。 
 
 
 #GCON_Kly_Lowlands
-Klyden 战略总览:尼德兰
+克莱登 战略总览:尼德兰
 ^虽然不被视为『大国』,但尼德兰在大多数情况下开局胜利点数（VP）形势良好。不幸的是,他们拥有广袤的海外领地,容易受到其他大国的侵扰,且困于『１城』的欧洲大陆局面。尼德兰与法国和德国接壤,还面临英国轰击其港口城市的威胁。尼德兰在加勒比拥有有限的基地,在印尼则有庞大的根据地。不幸的是,你缺乏一流海军,质量上也无法与大多数其他欧洲军事强国匹敌。你可以从地面和海军的角度声称在殖民地军事能力上接近这些强国。你必须认清其欧洲军事局限性,尤其在海军方面,并据此规划。你不希望发生欧洲军事冲突,但不介意海外扩张计划。荷兰在经济／现金方面比你想象的要好,所以请利用这一优势进行一些快速建造。 
 ^
 ^点击 $LINK<此处=GCON_Kly_Lowlands_Contd> 继续。
 
 #GCON_Kly_Lowlands_Contd
-Klyden 战略总览:尼德兰（续）
+克莱登 战略总览:尼德兰（续）
 ^荷兰理论上可以向法国、德国或英国的海外属地扩张,但应谨慎行事,否则本土可能遭受重创。另请注意,将『欧洲』部队海运至海外可能不如统计上那么有效,因为他们并不占据太大优势（攻防数值大致相同,欧洲的优势主要在生命值上）。当然,输入殖民地部队有助于本土,因为本土在建设方面有大量工作要做,尤其是奇观和文化类设施。反入侵措施（每块陆地部署地面部队）对荷兰在印尼而言尤其重要和有效。如果你能从欧洲大陆夺下一些人口中心,那就更好了。这种情况很可能发生在对德作战时,尤其是当你发现德国卷入与俄国的战事时。然而时机必须把握好,因为你不仅需要让德国忙于作战,还需要让德国海军基本被消灭。请记住,从军事质量角度（尤其是海军）来看,你通常逊于各大国,应据此规划。一个不错的首次战役可以在加勒比地区展开,从本土运输部队以发动对伊斯帕尼奥拉岛的战争,或者更好的选择是对中美洲开战,这样你还可以得到印尼殖民地的支援。这还有个附带好处:能大幅缩短将资源运回本土的航程。 
 
 #GCON_Kly_Mexico
-Klyden 战略总览:墨西哥
+克莱登 战略总览:墨西哥
 ^看似一个不错的８城文明实际上存在一些问题。首先,你的海岸线是割裂的,你很难轻易解决这一问题。这倒也无所谓,因为你的海军单位在质量上是最差的。另一个问题是,你的国家被分割:下加利福尼亚有２座城市,另外６座集中在一起。这凸显了墨西哥的一个问题:你只能在美国的庇护下存活。如果美国决定对你动手,你将真正陷入绝境。你需要防守的正面很宽,将完全受制于游戏中最强海军强国之一。好消息是,你的陆军单位并不比该地区大多数其他小国差,而且他们没有你那样的经济潜力,所以你确实有机会大干一番。一个变化是南部边境有一道不可翻越的山脉,所以如果你想拿下中美洲,你将不得不发动两栖登陆作战。完成后,你可能会想进一步推进到南美以获取更多领土。就美国而言,击败他们并非不可能,但可能性极低。你需要大量炮兵和地面部队才能完成,还需要许多小型舰艇来抵挡美国海军的威力。时机是关键,如果能让美国卷入一场对加拿大的大规模入侵,你或许能趁机夺取南部城市以改善你的处境。无论如何,战斗会很艰难,你将付出惨重伤亡。你可能希望将骑兵建造量控制在小规模,尽管他们是不错的进攻单位,但与步兵相比价格高昂,所以看来大量步兵才是当务之急。开局时,你可能希望沿着科技树的殖民路线一路发展到军事传
 
 #GCON_Kly_Natives
-Klyden 战略总览:土著
+克莱登 战略总览:土著
 ^嗯,如果说有比２城局面更难取胜的位置,那就是土著的１城局面。菲律宾土著可能更有潜力,因为该地区的西班牙属地距离本土更远,西班牙更难直接提供支援。此外,西班牙对其岛屿属地的保护往往不到位,你可以把握时机登陆部队,在西班牙仅以一支哨兵部队守城的情况下抓住机会。你应避免在两地立即发起进攻,以便让该地区的西班牙海军单位有机会撤离到别处。理想情况是:你希望与西班牙打一场短暂而迅捷的战争,获取一些人口中心作为运作基础并进一步发展。你拥有游戏中一些最便宜的地面单位,所以尽管他们不算优秀,但请利用你可以大量建造他们的优势。你也不会是早期科技强国,所以最好将科研滑杆拉到最低,用最长的时间来发展。沿殖民行政路线发展,以便尽快到达军事传统及其小型奇观军事学院,从而批量产出资深单位。请注意,与古巴土著相比,菲律宾土著拥有更完整的单位体系。 
 
 #GCON_Kly_Ottoman
-Klyden 战略总览:奥斯曼帝国
+克莱登 战略总览:奥斯曼帝国
 ^虽然名义上是『帝国级强国』,但你开局面临相当严重的劣势:你的领土分为两大部分,且无法通过陆路相连;此外,你的单位体系较弱,海军潜力有限——虽然你能建造一些强大的主力舰,但无法补充。v４．０ 中的一项变更是奥斯曼帝国在欧洲一侧可以扩张进入巴尔干地区并与本土相连。这一机会不应错过,尤其是当巴尔干陷入与奥匈（A／H）的战争时。如果你对巴尔干取得重大战果,这将使你牢固控制东地中海。此后,你可以考虑对奥匈（可能性不大）或英国在非洲（可能艰难）的扩张。在某个时候,你可能会希望同时在非洲和阿拉伯地区对英国扩张。控制这些地区有助于巩固你的势力基础。你还可以考虑通过对高加索的战役来扩张对抗俄国人。务必确保你拥有充足的炮兵和部队以应对哥萨克反击。在发动侵略战争时,对波斯的战役将有助于增加你的非工业化领土,并打开对里海附近俄国城市进行偷袭式两栖登陆的可能性。你的一大优势是步兵可以在任何地点建造。 
 
 #GCON_Kly_Persia
-Klyden 战略总览:波斯
+克莱登 战略总览:波斯
 ^好消息是,你开局是一个不错的６城局面。坏消息是,贪得无厌的英国人就在你的边境一侧。这实际上凸显了波斯人的困境:他们在初期真的没有容易扩张的方向。其他一些让日子难过的问题包括:你无法建造除运输船之外的任何海军单位,而且你的地面单位建造成本相当高昂。如果这还不够,你还有一些早期的快乐度问题,迫使你分散现金去解决,或者因为使用大量娱乐设施而损失产能。其中一些问题相对容易解决,你可以立即采取的措施之一就是派工人到有铜矿的地块建造道路,以便将奢侈品资源输送至你的城市。你最初的城市改进应着眼于提升文化或／以及解决快乐度问题。在某个时候,你能够建立起军队,之后就要决定前进方向。显然,在英国玩家未分心时对其采取行动可能导致灾难,因为你的部队很可能被淹没;但若英国恰好与法国开战,一次把握好时机的突袭可能会带来一些战果。这将为你增加纵深,并削弱英国在印度的势力。奥斯曼人的势力基础也比你强,但如果你把握好时机,也许能从他们那里获得一些地盘。一个可能带来长期回报的真正出其不意的行动是尝试跨越里海对俄国发动两栖登陆。这同样需要你把握好时机,但可以为你赢得一些人口中心,即使你无法与它们建立直接陆地连接。 
 
 
 #GCON_Kly_Portugal
-Klyden 战略总览:葡萄牙
+克莱登 战略总览:葡萄牙
 ^虽然不被视为『大国』,但葡萄牙在大多数情况下开局胜利点数（VP）形势良好。你拥有广袤的海外领地,但遗憾的是它们容易受到其他大国的侵扰,而且你困于『２城』的欧洲大陆局面。葡萄牙在非洲拥有强大的根据地,并有多个邻近本土的殖民地。你缺乏一流海军,质量上也无法与大多数其他欧洲军事强国匹敌。你的殖民地部队可以从地面和海军的角度声称在殖民地军事能力上接近这些强国。你必须认清其欧洲军事局限性,尤其在海军方面,并据此规划。你真的不希望发生欧洲军事冲突,但不介意海外扩张计划。如果你确实计划一场欧洲战争,那么目标很可能就是西班牙。 
 ^
 ^点击 $LINK<此处=GCON_Kly_Portugal_Contd> 继续。
 
 #GCON_Kly_Portugal_Contd
-Klyden 战略总览:葡萄牙（续）
+克莱登 战略总览:葡萄牙（续）
 ^另请注意,对葡萄牙而言,将『欧洲』部队海运海外可能不如统计上那么有效,因为你的部队并不占据太大优势（攻防数值大致相同,欧洲的优势主要在生命值上）。当然,输入殖民地部队有助于本土,因为本土在建设方面有大量工作要做,尤其是奇观和文化类设施。我不太会对某些单一的海外城市（特别是果阿和澳门）大量投资,因为这些地方扩张前景渺茫,且遭入侵而被歼灭的风险很高。请将主要精力放在本土和非洲。请记住,从军事质量角度（尤其是海军）来看,你通常逊于各大国,应据此规划。
 
 
 
 #GCON_Kly_Russian
-Klyden 战略总览:俄国
+克莱登 战略总览:俄国
 ^帝国俄国虽然是一个潜在强大的位置,但也存在大量问题。你在经济方面面临许多问题,而且许多位置都会试图利用你的弱点。这一位置有许多不利之处,但也有一些优势,虽然起初可能并不明显。必须首先解决的是你的经济——一言以蔽之,很糟糕,尤其在现金和腐败方面。幸运的是,有一些反腐败类设施建造成本相对低廉,会有所帮助。你还有一个优势:你比其他任何位置都生产更多的常规工人。如何使用这些工人,效果天差地别。首先,为了改善现金,应在人口中心周围尽可能多地修建道路。我建议只使用１名工人来修建道路。虽然可能需要３回合,但从长远来看这是最有效率的。设想一下:１名工人修建一条道路需要４个有效回合（１回合进入位置,然后３回合修建道路）;而２名工人则需要３回合（２名工人进入位置,然后２回合修建道路）。使用１名工人绝对比双倍或三倍配置多名工人更好。当然,早期完成道路会有现金上的权衡,但你有太多道路要建。尽可能快地在城市周围修建道路,以改善现金状况。你还需要尽快组织一支工人队伍开始修建横跨西伯利亚的铁路线,以便在与日本的战争中有效地将军事单位运送到远东。你还希望尽可能多地接入资源,以改善快乐度并与其他国家进行贸易,获取所需的黄金收入。 
 ^
 ^点击 $LINK<此处=GCON_Kly_Russian_Contd> 继续。
 
 
 #GCON_Kly_Russian_Contd
-Klyden 战略总览:俄国（续）
+克莱登 战略总览:俄国（续）
 ^此外,你应尽快改善远东城市的军事态势（将一些机动部队调往太平洋港口城市）,因为英国 AI 喜欢向俄国宣战,并在帝国东部发动两栖入侵。早期向英国支付一些小额进贡有助于让他们不再骚扰你。从军事角度看,与大多数邻国相比,你的步兵在攻防两方面都会糟糕透顶。哥萨克是你最好的进攻单位,机枪单位是你最好的防御单位,但两者建造成本都非常高昂。这并不意味着你应该忽视步兵的建造,因为他们日后可以升级。你还需要在西部边境城市铺设铁路与修建新路以获取最大现金之间取得平衡。不幸的是,你在炮兵部门也会有一段疲软期,所以游戏初期在炮兵方面先按兵不动。你可能获得优势的一个领域是海军。虽然海军在黑海对抗强大攻势时帮不上什么忙,但在波罗的海和太平洋则绝对能发挥作用,所以不要忽视廉价的海军建造。一旦你的内务理顺（可能需要一段时间你才会觉得足够安全,能够发动侵略战役）,你就可以寻找发动良好战役的地点。这些机会可能并不明显（我怀疑俄国是否想与德国／奥匈开战）,但跳出常规思维确实可行,目标包括波斯（跨越里海的两栖登陆）、太平洋（各种对手）或斯堪的纳维亚（希望得到波罗的海和北海的强大海军支援）。总体而言,俄国是最难驾驭的『主要』强国之一。 
 
 #GCON_Kly_Romania
-Klyden 战略总览:罗马尼亚
+克莱登 战略总览:罗马尼亚
 ^哇,如果你选择这个文明来玩,你将面临相当大的挑战。罗马尼亚是一座单城文明,选择有限,四面八方都有大量潜在敌人。该派系无法出海。对罗马尼亚来说,唯一的亮点大概是她拥有一些相当不错的炮兵单位（一些德式背包炮、英式野战炮和法式榴弹炮）。除此之外,单位库存相当寒酸。哦,祝你好运:）
 
 
 #GCON_Kly_Scandinavia
-Klyden 战略总览:斯堪的纳维亚
+克莱登 战略总览:斯堪的纳维亚
 ^作为顶级的『非帝国级』强国之一,你是一个地区性强国,在适当条件下可以掀起波澜。首先,你必须认清自己的局限:除了俄国之外,你在部队质量上对所有邻国都毫无胜算;在经济上和海军质量上,你被包括俄国在内的所有邻国压制。不过,v４．０ 单位库中你拥有一些不错的海岸战列舰,有助于海军前线。鉴于这些局限,你能做什么?嗯,你可以做的一件事是发动机会性战争,尽管其中大多数是针对俄国的。在波罗的海很难与俄国或德国的海军实力匹敌,但这并非不可能,特别是借助后期型号的驱逐舰和鱼雷艇。你应做好准备,保护沿海城市免遭报复。下一步是建立一支由炮兵、骑兵和步兵组成的远征部队。从质量角度看,你无法击败任何邻国,但你应能在数量上取得局部优势,尤其是针对俄国人。你需要做的是等待时机,让俄国卷入与某方（通常是德国／奥匈或英国）的战争,等待几个回合,然后伺机发动入侵,尽可能快地夺取尽可能多的地盘。德国人要难对付得多,因为你必须等他们卷入与俄国或法国的战争,而且他们的部队比俄国人强得多,所以你需要大量炮兵来对付他们。在 v４．０ 中,汉堡更加难以攻取,因为从丹麦没有陆路可达。请注意,要在新城市中生产步兵,你必须与本土保持通信线路畅通。 
 
 
 #GCON_Kly_Spain
-Klyden 战略总览:西班牙
+克莱登 战略总览:西班牙
 ^欧洲最后一个帝国级强国,面前是一场极其艰难的攀爬。他们在许多方面都受到掣肘:单位体系根本无法与第一梯队强国（甚至第二梯队强国）竞争。他们在军事单位方面会表现糟糕——欧洲单位仅勉强与殖民地部队持平,在海军体系方面也表现不佳。此外,他们是唯一一个开局就有麻烦的帝国级强国,而且不止一个,而是两个『叛军』位置——古巴和菲律宾。西班牙人也许是任何位置中『文化战』的典型代表,他们有许多不同的场所可以与众多不同对手进行这种战争。西班牙的行动方针可能首先是设法让『大佬们』满意,同时建立部队以应对古巴和菲律宾的固有问题。在这两个地区,他们面临的难题是:若没有本土的大量支援,他们很可能在军事上都无法取得上风。古巴显然是地理上更容易处理的地区,因为它离本土很近。清除那里的古巴叛军可以让他们获得一个４城的小区块,从经济角度看具有产出能力,而且不用担心陆路进攻,对古巴的防御非常有帮助。菲律宾的情况则更为棘手。虽然马尼拉是一个出色的工业中心,但它不可能成为该地区防务的唯一答案。该地区需要本土协助清理叛军问题。一旦局势得到控制并设好反入侵防御,才有可能在该地区有所作为,但请注意,这很可能以『机会性战争』的形式发生,而且你在海军方面对大多数对手都处于双重劣势,在该地区
 
 
@@ -5708,11 +5708,11 @@ $LINK<商业区=BLDG_Marketplace> 是否存在。
 情景开发资料(续)
 ^我还大量参考了美西战争特别是随后菲律宾-美国战争的一手资料。Brian M. Linn 撰写了多部关于在 ７，０００ 多个菲律宾群岛进行美国反叛乱行动的书籍,他提供了关于美军武器、战术及赢得民心行动的宝贵信息。James Parker 的《老军队》记述了他在漫长的骑兵生涯中的成长,涵盖古巴、菲律宾、再之前的美国西部以及第一次世界大战。
 ^
-{地图:} 德克萨斯大学收藏了相当不错的地图集,虽然这些年来我也使用过多个网站。Klyden 与 savas_cafe 在 v３．０ 期间协助进行了部分额外的城市对齐。
+{地图:} 德克萨斯大学收藏了相当不错的地图集,虽然这些年来我也使用过多个网站。克莱登 与 savas_cafe 在 v３．０ 期间协助进行了部分额外的城市对齐。
 ^
 {资料:} cia.gov - 一个很棒的网站,提供丰富信息,尤其在自然资源和农业方面。
 ^
-{单位:} 大多数资料来自维基百科;我也使用了多个相当不错的 WW１ 网站。Klyden 经常查阅他的《简氏》和《康威氏》海军年鉴,特别是用于事实核查。www.battleships-cruisers.co.uk 常被用于查阅代际问题与部分事实核查。Adler１７ 提供了一些相当不错的德语资料,Civinator/Blue Lion 也有贡献。
+{单位:} 大多数资料来自维基百科;我也使用了多个相当不错的 WW１ 网站。克莱登 经常查阅他的《简氏》和《康威氏》海军年鉴,特别是用于事实核查。www.battleships-cruisers.co.uk 常被用于查阅代际问题与部分事实核查。Adler１７ 提供了一些相当不错的德语资料,Civinator/Blue Lion 也有贡献。
 ^
 {科技与建筑:} 同样,大部分来自维基百科,并夹杂其他网站。
 ^
@@ -5750,7 +5750,7 @@ $LINK<商业区=BLDG_Marketplace> 是否存在。
 
 
 #GCON_Strat_Overview
-Klyden 战略总览
+克莱登 战略总览
 ^为了一般说明,也为了那些玩帝国时代(AoI)还不算多的玩家,这里提供一个战略总览。本情景有数种获胜方式。第一种是积累足够的胜利点以获得 VP 胜利。胜利点有两个来源;位置(通常是首都及主要战略中心)以及将资源运回胜利点位置以同时获得现金与点数。你也可以获得征服胜利,但需要 ６６% 的人口与 ６６% 的疆域面积,这难度很大。最后,你还可以让其他国家在游戏后期的国际联盟中投票选你为获胜者。  
 
 
@@ -29925,9 +29925,9 @@ player who created them.  If an Outpost falls within the territory of any other 
 ^
 ^布尔共和国的领袖为$LINK<保罗·克鲁格总统=GCON_President_Paul_Kruger>。(More...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Klyden 布尔共和国战略总览=GCON_Kly_Boer> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
+^$LINK<克莱登 布尔共和国战略总览=GCON_Kly_Boer> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 版基础战略总览=GCON_Strat_Overview> | $LINK<十九世纪末至二十世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -29957,9 +29957,9 @@ player who created them.  If an Outpost falls within the territory of any other 
 ^
 ^其领袖为$LINK<孟尼利克二世国王=GCON_King_Menelek_II>。(More...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Kly 的阿比西尼亚策略总览=GCON_Kly_Two_City_Civs> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
+^$LINK<克莱登的阿比西尼亚策略总览=GCON_Kly_Two_City_Civs> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<十九世纪末二十世纪初的历史背景=GCON_Historical_Realities>
 ^
@@ -29988,9 +29988,9 @@ $LINK<殖民国家=GCON_Colonial_Powers>。
 ^
 ^美国的领袖是$LINK<格罗弗·克利夫兰总统=GCON_President_Grover_Cleveland>。
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Kly 的美国策略总览=GCON_Kly_American> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
+^$LINK<克莱登的美国策略总览=GCON_Kly_American> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<十九世纪末二十世纪初的历史背景=GCON_Historical_Realities>
 ^
@@ -30028,9 +30028,9 @@ $LINK<殖民国家=GCON_Colonial_Powers>。
 ^
 ^阿根廷的领袖是$LINK<何塞·埃瓦里斯托·德·乌里武鲁=GCON_President_Jose_Uriburu>。(More...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Kly 的阿根廷策略总览=GCON_Kly_S_America> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
+^$LINK<克莱登的阿根廷策略总览=GCON_Kly_S_America> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<十九世纪末二十世纪初的历史背景=GCON_Historical_Realities>
 ^
@@ -30060,9 +30060,9 @@ $LINK<殖民国家=GCON_Colonial_Powers>。
 ^
 ^奥匈帝国的领袖是$LINK<弗朗茨·约瑟夫一世皇帝=GCON_Emperor_Franz_Josef_I>。(More...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Kly 的奥匈策略总览=GCON_Kly_Austrian> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
+^$LINK<克莱登的奥匈策略总览=GCON_Kly_Austrian> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<十九世纪末二十世纪初的历史背景=GCON_Historical_Realities>
 ^
@@ -30107,9 +30107,9 @@ $LINK<殖民国家=GCON_Colonial_Powers>。
 ^
 ^巴西人的领袖是$LINK<若泽·德·莫赖斯·巴罗斯=GCON_Prudente_Jose_Barros>。(More...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Kly 的巴西策略总览=GCON_Kly_S_America> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
+^$LINK<克莱登的巴西策略总览=GCON_Kly_S_America> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<十九世纪末二十世纪初的历史背景=GCON_Historical_Realities>
 ^
@@ -30140,9 +30140,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^中美洲人的领袖是$LINK<何塞·塞拉亚总统=GCON_President_Jose_Zelaya>。(More...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Kly 的中美洲策略总览=GCON_Kly_Two_City_Civs> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
+^$LINK<克莱登的中美洲策略总览=GCON_Kly_Two_City_Civs> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<十九世纪末二十世纪初的历史背景=GCON_Historical_Realities>
 ^
@@ -30173,9 +30173,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^智利人的领袖是$LINK<赫尔曼·列斯科总统=GCON_President_German_Riesco>。(More...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Kly 的智利策略总览=GCON_Kly_S_America> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
+^$LINK<克莱登的智利策略总览=GCON_Kly_S_America> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<十九世纪末二十世纪初的历史背景=GCON_Historical_Realities>
 ^
@@ -30206,9 +30206,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^中国人的领袖是$LINK<慈禧太后=GCON_Dowager_Empress_Cixi>。(More...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Kly 的中国策略总览=GCON_Kly_China> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
+^$LINK<克莱登的中国策略总览=GCON_Kly_China> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<十九世纪末二十世纪初的历史背景=GCON_Historical_Realities>
 ^
@@ -30237,9 +30237,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^古巴土著的领袖是$LINK<何塞·马蒂将军=GCON_General_Jose_Marti>。(More...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Kly 的古巴策略总览=GCON_Kly_Natives> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
+^$LINK<克莱登的古巴策略总览=GCON_Kly_Natives> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<十九世纪末二十世纪初的历史背景=GCON_Historical_Realities>
 ^
@@ -30270,9 +30270,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^英国人的领袖是$LINK<维多利亚女王=GCON_Queen_Victoria>。
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Kly 的英国策略总览=GCON_Kly_British> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
+^$LINK<克莱登的英国策略总览=GCON_Kly_British> | $LINK<v４.０ 生产建议=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<十九世纪末二十世纪初的历史背景=GCON_Historical_Realities>
 ^
@@ -30314,9 +30314,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^法国的领袖为$LINK<费利克斯·福尔总统=GCON_President_Felix_Faure>。
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Klyden 法国战略总览=GCON_Kly_French> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
+^$LINK<克莱登 法国战略总览=GCON_Kly_French> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 版基础战略总览=GCON_Strat_Overview> | $LINK<十九世纪末至二十世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30356,9 +30356,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^德国的领袖为$LINK<威廉二世皇帝=GCON_Kaiser_Wilhelm_II>。
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Klyden 德国战略总览=GCON_Kly_German> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
+^$LINK<克莱登 德国战略总览=GCON_Kly_German> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 版基础战略总览=GCON_Strat_Overview> | $LINK<十九世纪末至二十世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30401,9 +30401,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^巴尔干国家的领袖为$LINK<乔治一世国王=GCON_King_George_I>。(更多...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Klyden 巴尔干国家战略总览=GCON_Kly_Balcan> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
+^$LINK<克莱登 巴尔干国家战略总览=GCON_Kly_Balcan> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 版基础战略总览=GCON_Strat_Overview> | $LINK<十九世纪末至二十世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30439,9 +30439,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^罗马尼亚的领袖为$LINK<卡罗尔一世国王=GCON_King_Carol_I>。(更多...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Klyden 罗马尼亚战略总览=GCON_Kly_Romania> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
+^$LINK<克莱登 罗马尼亚战略总览=GCON_Kly_Romania> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 版基础战略总览=GCON_Strat_Overview> | $LINK<十九世纪末至二十世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30473,9 +30473,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^伊斯帕尼奥拉的领袖为$LINK<乌利塞斯·厄罗总统=GCON_President_Ulises_Heureaux>。(更多...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Klyden 伊斯帕尼奥拉战略总览=GCON_Kly_Hispaniola> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
+^$LINK<克莱登 伊斯帕尼奥拉战略总览=GCON_Kly_Hispaniola> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 版基础战略总览=GCON_Strat_Overview> | $LINK<十九世纪末至二十世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30507,9 +30507,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^意大利的领袖为$LINK<翁贝托一世国王=GCON_King_Umberto_I>。(更多...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Klyden 意大利战略总览=GCON_Kly_Italian> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
+^$LINK<克莱登 意大利战略总览=GCON_Kly_Italian> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 版基础战略总览=GCON_Strat_Overview> | $LINK<十九世纪末至二十世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30548,9 +30548,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^日本的领袖为$LINK<睦仁天皇=GCON_Emperor_Mutsuhito>。
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Klyden 日本战略总览=GCON_Kly_Japanese> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
+^$LINK<克莱登 日本战略总览=GCON_Kly_Japanese> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 版基础战略总览=GCON_Strat_Overview> | $LINK<十九世纪末至二十世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30584,9 +30584,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^尼德兰的领袖为$LINK<威廉敏娜女王=GCON_Queen_Wilhelmina>。(更多...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Klyden 荷兰战略总览=GCON_Kly_Lowlands> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
+^$LINK<克莱登 荷兰战略总览=GCON_Kly_Lowlands> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 版基础战略总览=GCON_Strat_Overview> | $LINK<十九世纪末至二十世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30620,9 +30620,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^比利时的领袖为$LINK<利奥波德二世国王=GCON_King_Leopold_II>。(更多...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Klyden 比利时战略总览=GCON_Kly_Belgium> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
+^$LINK<克莱登 比利时战略总览=GCON_Kly_Belgium> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 版基础战略总览=GCON_Strat_Overview> | $LINK<十九世纪末至二十世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30652,9 +30652,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^墨西哥的领袖为$LINK<波菲里奥·迪亚斯总统=GCON_Presidente_Porfiro_Diaz>。(更多...)
 ^
-{Klyden 专栏:}
+{克莱登的战略角:}
 ^
-^$LINK<Klyden 墨西哥战略总览=GCON_Kly_Mexico> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
+^$LINK<克莱登 墨西哥战略总览=GCON_Kly_Mexico> | $LINK<v４.０ 版生产要点=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 版基础战略总览=GCON_Strat_Overview> | $LINK<十九世纪末至二十世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30684,9 +30684,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^奥斯曼的领袖是$LINK<苏丹阿卜杜勒·哈米德=GCON_Sultan_Abdulhamid>。(More...)
 ^
-{克里德的角落:}
+{克莱登的战略角:}
 ^
-^$LINK<克里德的土耳其战略概述=GCON_Kly_Ottoman> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
+^$LINK<克莱登的土耳其战略概述=GCON_Kly_Ottoman> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<１９ 世纪末至２０ 世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30725,9 +30725,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^波斯的领袖是$LINK<沙阿·纳赛尔丁=GCON_Shah_Nasser_al_Din>。(More...)
 ^
-{克里德的角落:}
+{克莱登的战略角:}
 ^
-^$LINK<克里德的波斯战略概述=GCON_Kly_Persia> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
+^$LINK<克莱登的波斯战略概述=GCON_Kly_Persia> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<１９ 世纪末至２０ 世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30761,9 +30761,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^拉普拉塔的领袖是$LINK<马里亚诺·巴普蒂斯塔总统=GCON_President_Mariano_Baptista>。(More...)
 ^
-{克里德的角落:}
+{克莱登的战略角:}
 ^
-^$LINK<克里德的拉普拉塔战略概述=GCON_Kly_S_America> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
+^$LINK<克莱登的拉普拉塔战略概述=GCON_Kly_S_America> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<１９ 世纪末至２０ 世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30796,9 +30796,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^其领袖是$LINK<埃米利奥·阿吉纳尔多总统=GCON_President_Emilio_Aguinaldo>。(More...)
 ^
-{克里德的角落:}
+{克莱登的战略角:}
 ^
-^$LINK<克里德的菲律宾原住民战略概述=GCON_Kly_Natives> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
+^$LINK<克莱登的菲律宾原住民战略概述=GCON_Kly_Natives> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<１９ 世纪末至２０ 世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30827,9 +30827,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^葡萄牙的领袖是$LINK<卡洛斯一世国王=GCON_King_Carlos_I>。(More...)
 ^
-{克里德的角落:}
+{克莱登的战略角:}
 ^
-^$LINK<克里德的葡萄牙战略概述=GCON_Kly_Portugal> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
+^$LINK<克莱登的葡萄牙战略概述=GCON_Kly_Portugal> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<１９ 世纪末至２０ 世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30865,9 +30865,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^俄罗斯的领袖是$LINK<沙皇尼古拉二世=GCON_Tsar_Nicholas_II>。(More...)
 ^
-{克里德的角落:}
+{克莱登的战略角:}
 ^
-^$LINK<克里德的俄罗斯战略概述=GCON_Kly_Russian> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
+^$LINK<克莱登的俄罗斯战略概述=GCON_Kly_Russian> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<１９ 世纪末至２０ 世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30903,9 +30903,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^其领袖是$LINK<朱拉隆功国王=GCON_King_Chulalongkorn>。(More...)
 ^
-{克里德的角落:}
+{克莱登的战略角:}
 ^
-^$LINK<克里德的双城文明战略概述=GCON_Kly_Two_City_Civs> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
+^$LINK<克莱登的双城文明战略概述=GCON_Kly_Two_City_Civs> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<１９ 世纪末至２０ 世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30933,9 +30933,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^西班牙的领袖是$LINK<阿方索十三世国王=GCON_King_Alfonso_XIII>。(More...)
 ^
-{克里德的角落:}
+{克莱登的战略角:}
 ^
-^$LINK<克里德的西班牙战略概述=GCON_Kly_Spain> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
+^$LINK<克莱登的西班牙战略概述=GCON_Kly_Spain> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<１９ 世纪末至２０ 世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -30972,9 +30972,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^西藏的领袖是$LINK<达赖喇嘛土登嘉措=GCON_Dalai_Lama_Thubten_Gyatso>。(More...)
 ^
-{克里德的角落:}
+{克莱登的战略角:}
 ^
-^$LINK<克里德的西藏战略概述=GCON_Kly_Two_City_Civs> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
+^$LINK<克莱登的西藏战略概述=GCON_Kly_Two_City_Civs> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<１９ 世纪末至２０ 世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -31002,9 +31002,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^乌拉圭的领袖是$LINK<胡安·伊迪亚尔特·博尔达总统=GCON_President_Juan_Idiarte_Borda>。(More...)
 ^
-{克里德的角落:}
+{克莱登的战略角:}
 ^
-^$LINK<克里德的乌拉圭战略概述=GCON_Kly_S_America> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
+^$LINK<克莱登的乌拉圭战略概述=GCON_Kly_S_America> | $LINK<v４.０ 版本生产说明=GCON_Prod_Notes>
 ^
 ^$LINK<v４.０ 基础战略概述=GCON_Strat_Overview> | $LINK<１９ 世纪末至２０ 世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -31038,9 +31038,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^新格拉纳达的领袖是$LINK<安东尼奥·卡罗总统=GCON_President_Antonio_Caro>。(More...)
 ^
-{Klyden 的策略角:}
+{克莱登的战略角:}
 ^
-^$LINK<Kly 的新格拉纳达战略总览=GCON_Kly_S_America> | $LINK<v４．０的生产说明=GCON_Prod_Notes>
+^$LINK<克莱登的新格拉纳达战略总览=GCON_Kly_S_America> | $LINK<v４．０的生产说明=GCON_Prod_Notes>
 ^
 ^$LINK<v４．０基础战略总览=GCON_Strat_Overview> | $LINK<１９世纪末至２０世纪初的历史现实=GCON_Historical_Realities>
 ^
@@ -31073,9 +31073,9 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 ^
 ^斯堪的纳维亚人的领袖是$LINK<奥斯卡二世国王=GCON_King_Oskar_II>。(更多...)
 ^
-{Klyden 的策略角:}
+{克莱登的战略角:}
 ^
-^$LINK<Kly 的斯堪的纳维亚战略总览=GCON_Kly_Scandinavia> | $LINK<v4.0 生产说明=GCON_Prod_Notes>
+^$LINK<克莱登的斯堪的纳维亚战略总览=GCON_Kly_Scandinavia> | $LINK<v4.0 生产说明=GCON_Prod_Notes>
 ^
 ^$LINK<v4.0 基础战略总览=GCON_Strat_Overview> | $LINK<19世纪末至20世纪初的历史现实=GCON_Historical_Realities>
 ^
