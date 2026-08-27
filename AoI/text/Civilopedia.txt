@@ -31068,34 +31068,34 @@ $LINK<中立国家=GCON_Neutral_Powers>。
 
 ; Scandinavia
 #RACE_Vikings
-^在游戏中,斯堪的纳维亚国家由现今的挪威、丹麦、瑞典以及丹麦属地冰岛组成。斯堪的纳维亚人是$LINK<勤劳且崇尚科学=GCON_Strengths>的$LINK<中立国=GCON_Neutral_Powers>。
-占有冰岛。斯堪的纳维亚人$LINK<勤勉且崇尚科学=GCON_Strengths>,是$LINK<中立强国=GCON_Neutral_Powers>。
-^斯堪的纳维亚人的领袖是$LINK<奥斯卡二世国王=GCON_King_Oskar_II>。(More...)
+^在游戏中,斯堪的纳维亚国家由现今的挪威、丹麦、瑞典以及丹麦属地冰岛组成。斯堪的纳维亚人是$LINK<勤勉且崇尚科学=GCON_Strengths>,
+占有丹麦属地冰岛,也是$LINK<中立强国=GCON_Neutral_Powers>。
 ^
-^{Klyden 的策略角:}
+^斯堪的纳维亚人的领袖是$LINK<奥斯卡二世国王=GCON_King_Oskar_II>。(更多...)
 ^
-^$LINK<Kly 的斯堪的纳维亚战略总览=GCON_Kly_Scandinavia> | $LINK<v４．０的生产说明=GCON_Prod_Notes>
-^$LINK<克利的斯堪的纳维亚战略概览=GCON_Kly_Scandinavia> | $LINK<v4.0 生产要点=GCON_Prod_Notes>
-^$LINK<v４．０基础战略总览=GCON_Strat_Overview> | $LINK<１９世纪末至２０世纪初的历史现实=GCON_Historical_Realities>
-^$LINK<v4.0 基础战略概览=GCON_Strat_Overview> | $LINK<１９世纪末２０世纪初的历史现实=GCON_Historical_Realities>
-^$LINK<扮演帝国主义列强!=GCON_Imperial_Powers> | $LINK<科技繁多,该走哪条路线?=GCON_Science_Route>
-^$LINK<扮演帝国列强！=GCON_Imperial_Powers> | $LINK<科技如此之多,我该走哪条路线?=GCON_Science_Route>
-^$LINK<应采用何种军事战术?=GCON_Tactics> | $LINK<是否应制定升级策略?=GCON_Upgrade_Strategy>
-^$LINK<我应采用何种军事战术?=GCON_Tactics> | $LINK<我是否应有升级策略?=GCON_Upgrade_Strategy>
-^$LINK<悉心经营你的都城!=GCON_Capital_Importance> | $LINK<一些至关重要的游戏信息=GCON_VII>
+{Klyden 的策略角:}
+^
+^$LINK<Kly 的斯堪的纳维亚战略总览=GCON_Kly_Scandinavia> | $LINK<v4.0 生产说明=GCON_Prod_Notes>
+^
+^$LINK<v4.0 基础战略总览=GCON_Strat_Overview> | $LINK<19世纪末至20世纪初的历史现实=GCON_Historical_Realities>
+^
+^$LINK<扮演帝国主义列强！=GCON_Imperial_Powers> | $LINK<如此之多的科技,我该走哪条路线?=GCON_Science_Route>
+^
+^$LINK<我应采用何种军事战术?=GCON_Tactics> | $LINK<我是否应制定升级策略?=GCON_Upgrade_Strategy>
+^
 ^$LINK<经营好你的首都！=GCON_Capital_Importance> | $LINK<此处提供一些非常重要的游戏相关信息=GCON_VII>
-^{斯堪的纳维亚单位清单:}
 ^
-^$LINK<斯堪的纳维亚步兵=GCON_Ground_Scandinavia> | $LINK<斯堪的纳维亚骑兵与机枪=GCON_Ground_Scandinavia>
+{斯堪的纳维亚单位清单:}
+^
 ^$LINK<斯堪的纳维亚步兵单位=GCON_Ground_Scandinavia> | $LINK<斯堪的纳维亚骑乘与机枪单位=GCON_Ground_Scandinavia>
-^$LINK<斯堪的纳维亚炮兵=GCON_Arty_Scandinavia> | $LINK<斯堪的纳维亚机械化部队=GCON_Mech_Scandinavia>
+^
 ^$LINK<斯堪的纳维亚炮兵单位=GCON_Arty_Scandinavia> | $LINK<斯堪的纳维亚机械化单位=GCON_Mech_Scandinavia>
+^
 ^$LINK<斯堪的纳维亚海军=GCON_Sea_Scandinavia>
 ^
 ^$LINK<斯堪的纳维亚空军=GCON_Air_Scandinavia>
 ^
 ^$LINK<斯堪的纳维亚海军航空兵=GCON_Naval_Aviation_Generic>
-^$LINK<Scandinavian Naval Air Units=GCON_Naval_Aviation_Generic>
 
 #DESC_RACE_Vikings
 ^三个斯堪的纳维亚国家在第一次世界大战期间始终保持中立。战争确实对该地区经济产生了重大影响,主要是英国对德国实施封锁的结果。然而,他们通过与英国的贸易协定设法绕开了封锁。丹麦征召了大量军队,但德国仍在一定程度上侵犯了丹麦主权,例如在厄勒海峡布设水雷。南日德兰地区有相当数量的德意志族裔人士在德军中作战。
