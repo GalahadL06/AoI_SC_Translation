@@ -15686,7 +15686,7 @@ Porpoise A-６ (SS-６)、USS Shark A-７ (SS-７)
 ^航程：３００ 英里（４８３ 公里）
 ^升限：１７,０００ 英尺（５,１８５ 米）
 ^武器：１挺 .３０３ 英寸（７．７ 毫米）前射维克斯机枪,配 Constantinesco 协调器
-^（７．７ 毫米）刘易斯机枪,装于上翼 Foster 支架。
+（７．７ 毫米）刘易斯机枪,装于上翼 Foster 支架。
 
 
 #PRTO_Sopwith_Camel
@@ -21869,7 +21869,7 @@ United States.
 ^
 ^点击$LINK<此处=GCON_Arty_French>了解法国炮兵单位的更多信息。
 ^Canon Court de 105 M(山地)modele 1909 Schneider 型(105mm mle.1909)是法国的山地炮,由
-^Canon Court de １０５ M（montagne）modèle １９０９ Schneider（１０５毫米 mle.１９０９）是一款由施耐德制造的法式山地炮。
+Canon Court de １０５ M（montagne）modèle １９０９ Schneider（１０５毫米 mle.１９０９）是一款由施耐德制造的法式山地炮。
 
 #DESC_PRTO_105mm
 ^{General Characteristics}#DESC_PRTO_１０５mm
@@ -22152,7 +22152,7 @@ generators to power the gun and the tow.
 
 #PRTO_10.5cm98
 ^１０．５ cm 轻型野战榴弹炮 Model ９８（缩写:１０．５ cm le FH ９８）是德国设计的首款第一代重型火炮
-^单位。它$LINK<升级=GCON_Upgrade>为$LINK<克虏伯 M０５ １２cm 榴弹炮=PRTO_12cm>。
+单位。它$LINK<升级=GCON_Upgrade>为$LINK<克虏伯 M０５ １２cm 榴弹炮=PRTO_12cm>。
 ^
 ^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成
 ^
@@ -22180,7 +22180,7 @@ generators to power the gun and the tow.
 
 #PRTO_10.5cm09
 ^１０．５ cm 轻型野战榴弹炮 Model ９８/０９（缩写:１０．５ cm le FH ９８/０９）是德国与奥匈帝国可用的第二代重型
-^火炮单位。无法升级。
+火炮单位。无法升级。
 ^
 ^{加成:} $LINK<海岸炮兵=GCON_Coastal_Artillery> 加成与$LINK<步兵支援=GCON_Infantry_Support> 加成 
 ^
@@ -22228,7 +22228,7 @@ generators to power the gun and the tow.
 ^点击$LINK<此处=GCON_Arty_German>了解德国炮兵单位的更多信息。 
 ^
 ^德军 １５cm M１９１３ 榴弹炮因其炮管而被誉为长身管榴弹炮,是一款高效的武器,在整个一战期间广泛使用。
-^(More...)
+(More...)
 
 #DESC_PRTO_15cm
 ^德国炮兵武器库中最重要的武器之一是 １５０mm 重型榴弹炮。战争爆发时,大多数为 sFH ０２ 型（即 Schweres FeldHaubitze １９０２ 年型）。该炮经过多阶段改进。１９１３ 年推出了新型号 sFH １３,采用了改进的炮架与拖架,以及更长的炮管（L/１４）。这款新型火炮射程比旧式 ０２ 型远约 １０００ 米。首批装备 sFH１３ 的炮兵连于 １９１４ 年 ８ 月获得火炮。截至 １９１５ 年 ５ 月,克虏伯共交付 ２５２ 门 sFH １３。
@@ -23514,7 +23514,7 @@ very enthusiastic about it and accomplished results the French thought impossibl
 新法兰西其余部分由大英帝国 １７６３ 年《巴黎条约》获得,
 ^魁北克省由此设立,新不伦瑞克则被并入新斯科舍。
 ^加拿大联邦,即加拿大邦联化,是组建一个联邦自治领——
-^加拿大联邦,或称加拿大邦联,是 １８６７ 年 ７ 月 １ 日由英属北美的各省份、殖民地与领地合并形成联邦自治领——
+加拿大联邦,或称加拿大邦联,是 １８６７ 年 ７ 月 １ 日由英属北美的各省份、殖民地与领地合并形成联邦自治领——
 即加拿大自治领——的过程。
 ^
 ^１８６７ 年以前,英属北美是六个独立殖民地的集合:新斯科舍、新不伦瑞克、加拿大省(今魁北克与安大略)、
@@ -28154,7 +28154,7 @@ bigger shell  means a bigger gun and a bigger gun results in decreased mobility.
 *击发机构,用于击发子弹。*抽壳机构,用于抛出发射后或未响的弹壳。
 ^
 ^
-^[动力]这些部件构成一个必须提供动力的机构:
+[动力]这些部件构成一个必须提供动力的机构:
 *若动力来自吸收射击后坐力的弹簧,则称为后坐式。
 *若动力来自发射弹药产生的膨胀燃气,则称为气动式。
 ^
