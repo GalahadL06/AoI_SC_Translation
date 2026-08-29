@@ -19782,16 +19782,16 @@ government invited the German Liman von Sanders to help modernize its army.
 ^{总生命值 @ 常规:} ５ (More...)
 
 #DESC_PRTO_Ottoman_Infantry_WW1
-^第一次世界大战爆发时,共 ３６ 个师被编成三个军团。每个师下辖三个营、一个机枪分队和 ３６ 门野战炮。尽管当局试图大幅扩充军队规模,但因逃亡严重,满编兵力从未超过 ４３ 个师。
+^第一次世界大战爆发时,共 ３６ 个师被编成三个军团。每个师下辖三个营、一个机枪分队和 ３６ 门野战炮。
 个营、一个机枪分队及 ３６ 门野战炮。尽管各方曾尝试大幅扩充军队规模,
-^战争部长恩维尔帕夏对土耳其武装力量拥有最高指挥权,但德军的影响在整个战争期间不断增强。土耳其军队最大的战功是加里波利战役,但在美索不达米亚战线对英军的作战则不太成功。
+但因逃亡严重,满编兵力从未超过 ４３ 个师。
 ^
-^土耳其政府未对战时损失作精确记录,因此战斗死亡人数的估计从 ４ 七 万到 ５ 三 万不等。另 ７七 万人受伤,约 １０ 万人可能死于疾病。
-Army increased during the war. The army's greatest success was at Gallipoli but it was less successful fighting
-against the British Army on the Mespotamian Front.
+^战争部长恩维尔帕夏对土耳其武装力量拥有最高指挥权,但德军的影响在整个战争期间不断增强。
+土耳其军队最大的战功是加里波利战役,但在美索不达米亚战线对英军的作战则不那么成功。
+
 ^
-^The Turkish government did not keep accurate records of its wartime losses so estimates of battle deaths varies from
-470,000 to 530,000. Another 770,000 were wounded and another 100,000 probably died from illness.
+^土耳其政府未对战时损失作精确记录,因此战斗死亡人数的估计从 ４７ 万到 ５３ 万不等。
+另有 ７７ 万人受伤,约 １０ 万人可能死于疾病。
 
 
 #PRTO_Ottoman_Colonial_Infantry
