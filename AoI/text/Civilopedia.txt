@@ -21462,7 +21462,7 @@ DESC_PRTO_Maxim_Germany
 
 
 #PRTO_Artillery
-^野战炮兵连是$LINK<非殖民国=GCON_Neutral_Powers>(以及其他少数国家)的第二代炮兵单位,无法升级。
+野战炮兵连是$LINK<非殖民国=GCON_Neutral_Powers>(以及其他少数国家)的第二代炮兵单位,无法升级。
 ^
 ^{加成:}$LINK<海岸炮兵=GCON_Coastal_Artillery>加成与$LINK<步兵支援=GCON_Infantry_Support>加成 (More...)
 
