@@ -21,3 +21,5 @@ work/
 .idea/
 *.swp
 .DS_Store
+
+LOW_CONFIDENCE_REPORT.md
