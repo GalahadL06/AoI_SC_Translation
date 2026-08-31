@@ -23,7 +23,7 @@
 ; 8. Terrain Improvements [TFRM]
 ; 9. Civilizations (countries) [RACE]
 ;------------------------------------------------------------------------------
-; This Civilopedia was written by CivAgamemon and El Justo, with 克莱登 providing research assistance.
+; This Civilopedia was written by CivAgamemon and El Justo, with Klyden providing research assistance.
 ; Vuldacon also contributed with link assembly and quality control issues.
 ; It's based on previous versions done by El Justo, 7ronin, Savas_Cafe, and Simpathy.
 ; Measurement conversions and consistency checks were performed by Savas Cafe, who
@@ -22286,7 +22286,7 @@ L/１４ 榴弹炮是一门可移动的 ４２ cm 攻城臼炮,炮弹单发重 ８２０ kg,射程
 ^点击$LINK<此处=GCON_Arty_German>了解德国炮兵单位的更多信息。
 
 #DESC_PRTO_Paris_Gun
-^巴黎大炮是德军在一战期间炮击巴黎所用的火炮名称。这款超大型铁道炮于 １９１８ 年 ３ 月至 ８ 月投入使用。它是战争期间使用的最大口径火炮,被视为超级大炮。它也被称为「威廉皇帝炮」（Kaiser Wilhelm Geschütz）,常与$LINK<大贝尔莎=PRTO Big_Bertha>混淆——后者是德军于 １９１４ 年用于攻击列日要塞的榴弹炮。作为军事武器,该炮并不十分成功:载荷极小,炮管必须定期更换,精度仅足以命中城市规模的目标。然而,德军的目标是打造一种心理武器,以打击巴黎市民的士气;而非摧毁城市本身。它能够将 ９４ 公斤的炮弹发射至 １３０ 公里、最大高度达 ４０ 公里——这是人造投射物达到的最大高度,直到 １９４２ 年 １０ 月 V-２ 首次成功试飞。在其 １７０ 秒弹道起始时,每发巴黎大炮炮弹的速度达到 １,６００ m/s（接近音速的五倍）。这门炮本身重达 ２５６ 吨,安装在铁轨上,拥有一根 ２８ 米长、２１０ 毫米口径的有膛线炮管,并带有 ６ 米长的滑膛延伸段。
+^巴黎大炮是德军在一战期间炮击巴黎所用的火炮名称。这款超大型铁道炮于 １９１８ 年 ３ 月至 ８ 月投入使用。它是战争期间使用的最大口径火炮,被视为超级大炮。它也被称为「威廉皇帝炮」（Kaiser Wilhelm Geschütz）,常与$LINK<大贝尔莎=PRTO_Big_Bertha>混淆——后者是德军于 １９１４ 年用于攻击列日要塞的榴弹炮。作为军事武器,该炮并不十分成功:载荷极小,炮管必须定期更换,精度仅足以命中城市规模的目标。然而,德军的目标是打造一种心理武器,以打击巴黎市民的士气;而非摧毁城市本身。它能够将 ９４ 公斤的炮弹发射至 １３０ 公里、最大高度达 ４０ 公里——这是人造投射物达到的最大高度,直到 １９４２ 年 １０ 月 V-２ 首次成功试飞。在其 １７０ 秒弹道起始时,每发巴黎大炮炮弹的速度达到 １,６００ m/s（接近音速的五倍）。这门炮本身重达 ２５６ 吨,安装在铁轨上,拥有一根 ２８ 米长、２１０ 毫米口径的有膛线炮管,并带有 ６ 米长的滑膛延伸段。
 ^
 ^{总体规格:}
 ^
@@ -28157,7 +28157,7 @@ bigger shell  means a bigger gun and a bigger gun results in decreased mobility.
 *若动力来自吸收射击后坐力的弹簧,则称为后坐式。
 *若动力来自发射弹药产生的膨胀燃气,则称为气动式。
 ^
-^机枪的故事详见$LINK<此处=TECH_Machine_Guns_3>。
+^机枪的故事详见$LINK<此处=TECH_Machine_Guns_III>。
 
 
 
