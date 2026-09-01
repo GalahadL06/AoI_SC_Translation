@@ -72,8 +72,6 @@
 ### Phase 1:翻译
 
 - **一源 `^` 行 → 一译 `^` 行**(严格行数对齐源块)
-- **不强制 30 字换行**——行长自由发挥
-- **不强制空行规则**——由 Phase 2 应用
 - 子代理只管"忠实翻译"
 
 ### Phase 1.2:全文件行对行校验(Civilopedia.txt 必须)
@@ -83,7 +81,6 @@
 - 块标记(`#XXX_YY`)逐字节匹配(src 啥样 dst 啥样)
 - 注释行(`;`)保持英文不译
 - `^*` 列表项前缀保留(`^` 不能丢)
-- `^{X}` 段落标题去 `^` 正确(单独 `^{X}` 去 `^` 后变成 `{X}`)
 - 不允许 subagent 压缩长段(严重不忠实:`src > 100 字符,dst < 25 字符`)
 - 不允许截断(`dst 末尾 ... 而 src 无 ...`)
 - 不允许 `^{X}` 误判为段落标题(`^A {X}...` 不是段落标题,整行应保留 `^`)
@@ -206,6 +203,95 @@ def to_fullwidth_digits_and_punct(text: str) -> str:
 1. 每个 subagent prompt 末尾要求输出 `ls` 或具体文件路径验证
 2. 主代理**必须自己跑检测**(`verify_translation_progress()`),不依赖 subagent 报告
 
+**J. 英文残留扫描算法**(2026-09-01 新增)
+
+❌ **问题**:Phase 1+1.2 后,dst 中仍残留 622 行英文(涉及 390 个块). 之前的扫描只看 `^` 开头的行,漏掉了:
+- continuation 行(无 `^` 前缀但属于 src 同一逻辑行)
+- 中英混合行(中文段中嵌入英文短语,扫描算法只看纯英文行)
+
+✅ **正确扫描算法**:
+```python
+url_re = re.compile(r'https?://|\.com|\.net|\.org|\.php|\.html|\.fr', re.IGNORECASE)
+ident_re = re.compile(r'^(GCON|BLDG|PRTO|TECH|TERR|GOVT|RACE|GOOD|TFRM|RULE|DESC)[A-Z_a-z]+')
+
+for i, l in enumerate(dst_lines, 1):
+    s = l.lstrip()
+    if not s or s.startswith(('#', ';')) or ident_re.match(s) or url_re.search(s):
+        continue
+    if not re.search(r'[a-zA-Z]{3,}', s):
+        continue
+    
+    content = re.sub(r'\$LINK<[^>]*>', '', s)
+    has_chinese = any('一' <= c <= '鿿' for c in content)
+    
+    if not has_chinese:
+        # 纯英文行 (≥ 5 字符)
+        if len(content.strip()) >= 5:
+            yield (i, l, 'pure')
+    else:
+        # 中英混合: 含 10+ 字符连续英文段落 (真英文残留)
+        if re.findall(r'[a-zA-Z][a-zA-Z\s,\.\-\'&]{9,}', content):
+            yield (i, l, 'mixed_long')
+```
+
+排除项:
+- `#XXX` 块标识符
+- `;` 注释 (英文, 不译)
+- `GCON_/BLDG_/PRTO_/...` 引擎标识符 (索引列表)
+- URL
+- 短缩写 (< 4 字符)
+
+**K. 直引号删除**(2026-09-01 巩固)
+
+✅ Phase 1 翻译时, 删除原文中的直引号 `"..."`. 例:
+- 原文: `Click $LINK<here=GCON_X>` to learn more.
+- 译文: `点击 $LINK<此处=GCON_X>` 了解详情。
+- 错误: 保留 `"..."` → `点击 "此处"` (多了引号)
+
+### Phase 1.3: 英文残留批量修复 (新增阶段, 2026-09-01)
+
+**Phase 1.3 是 Phase 1.2 之后的可选修复阶段**,针对 Phase 1+1.2 残留的英文行.
+
+**触发条件**:
+- Phase 1.2 完成后, 运行英文残留扫描算法(§ J), 得到 `en_residue_report.md`
+- 总英文残留 > 50 行: 触发 Phase 1.3
+- 总英文残留 < 50 行: 主代理手动修复
+
+**Workflow**:
+
+1. **扫描**: 运行 § J 算法, 输出 `en_residue_report.md`
+2. **按块分组**: 根据 dst 行号, 找出每个英文行所属的 `#XXX_YY` 块
+3. **抽取块**: 对每个含英文残留的块, 抽取 src + dst 到工作目录
+   ```
+   工作目录/
+     #BLOCK_KEY_src.txt  (Windows-1252)
+     #BLOCK_KEY_dst.txt  (GBK, 已有中文翻译)
+     tasks.json          (块清单 + 行号映射)
+   ```
+4. **生成 batch prompts**: 每 6 个块一个 batch prompt, 包含关键规则 + src/dst 路径 + 输出路径
+5. **分发 subagent** (6 个并发): 每个 subagent 处理 1 个 batch (6 个块)
+   - 输入: src + dst 块文件
+   - 任务: 保留已有中文翻译, 修复英文残留 (整行英文 / 段中嵌入英文)
+   - 输出: `<BLOCK_KEY>_out.txt` (GBK + CRLF, 行数与 dst 严格一致)
+   - 严格规则:
+     - `$LINK<...=KEY>` KEY 不变
+     - `#XXX` 标识符不变
+     - `^` 行前缀保留
+     - 中文数字 0-9 → ０-９
+     - 专有名词保留英文 (人名, 地名, 武器型号)
+     - 半角括号 → 全角
+6. **主代理验证**:
+   - 用 `ls` 确认所有 `_out.txt` 存在
+   - 抽样验证内容正确性
+7. **Reassemble**: 用 Python 脚本把 `_out.txt` 按块位置合并回 `Civilopedia.txt`
+   - 按 `dst_start` 降序排序 (从后往前替换避免行号偏移)
+   - 处理行数变化: subagent 可能合并/拆分行
+
+**性能数据** (AOI 2026-09-01 实践):
+- 622 行英文残留 → 390 块 → 65 batch → 11 轮 6 并发
+- 总耗时: ~30 分钟
+- 最终英文残留: 2 行 (合法: 舰名, 段标题)
+
 ### Phase 1.2 必做检测清单
 
 完成 Civilopedia.txt Phase 1 后,**主代理必跑以下检测**:
@@ -257,6 +343,7 @@ for b in idx_data:
   - `diplomacy.txt`:官方汉化行长分布均匀(11-50 字都很多),无 30 字集中现象,行长自由
   - `script.txt`:官方汉化行长也自由
   - `labels.txt`:本来就短行
+- **用户规则(2026-09-01 实际采用)**:全文件一次性跑 `apply_linebreak_v9.py`, 新行行首加 `^`
 - 跑 `apply_linebreak.py <block>` 机械 30 字中点断行
 - 应用空行规则、块首 6 空格缩进、段间空行
 
@@ -291,12 +378,6 @@ Name                     ← 块标题(译 2-6 字中文)
 - `=` 后目标标识(`GCON_*`、`PRTO_*`、`BLDG_*`、`TECH_*`、`TERR_*`、`GOVT_*`)**原样保留**
 - 例:`$LINK<Lewis Gun=PRTO_Lewis_Gun>` → `$LINK<路易斯机枪=PRTO_Lewis_Gun>`
 
-### 4.4 段落标题 `^{...}`
-
-- 源中 `^{段落标题}` → `{段落标题}`(去掉 `^` 前缀)
-- 例:`^{Settler / Worker Actions}` → `{移民/工人指令}`
-- **注意**:`{...}` 必须是 ASCII 半角(粗体标记),不是全角
-
 ---
 
 ## 5. 符号处理(强制)
@@ -315,7 +396,6 @@ Name                     ← 块标题(译 2-6 字中文)
 | `<...>` | 性别/复数替换 | ❌ 必须同行 |
 | `#` 后第一个词 | 标识符 | ❌ 翻译标识符 |
 
-**`[xxx]` 斜体规则**:翻译时**保留为 ASCII**(斜体汉字游戏内可读性差,但既有汉化实测 0/313,100% 保留原样)。例:`Only [ground] units...` → `只有[地面]部队...`。
 
 ### 5.2 必须转换
 
@@ -363,6 +443,56 @@ Name                     ← 块标题(译 2-6 字中文)
 - **按 #块 独立分行**:每个块一次 `apply_linebreak.py` + 一次 commit
 - 分行方式:机械 30 字中点断行(优先句末标点 `。！？` `,` `;` `:`)
 - 不可复现性 = 0:每次分行结果确定
+
+### 6.4 Phase 2 工具迭代与必避坑 (2026-09-01 实践)
+
+| 版本 | 问题 | 修复 |
+|------|------|------|
+| v5/v6 | `^` 双写 (`^^`) | 重新设计: `prefix + '^' + chunk` |
+| v7 | 硬切英文单词 ("The" → "he", "Victoria Eugenia" → "Victoria Eug") | find_break_point 跳过 `[a-zA-Z]` 中间 |
+| v8 | 硬切 `\x00LINK{idx}\x00` 占位符 (orphan `LINK7`) | find_break_point 跳过占位符中间 |
+| **v9** | 全部修复, 当前推荐 | `/tmp/opencode/apply_linebreak_v9.py` |
+
+**v9 核心逻辑**:
+```python
+def find_break_point(line, target=30):
+    # 1. 句末标点 (>20<=35)
+    # 2. 逗号 (>25<=35)
+    # 3. 硬断 (跳过英文单词中间 + 占位符中间)
+    if best < 0:
+        best = min(target, len(line))
+        while best > 0 and best < len(line):
+            in_english = (re.match(r'[a-zA-Z]', line[best]) and 
+                           best > 0 and re.match(r'[a-zA-Z]', line[best-1]))
+            in_placeholder = False
+            for m in PLACEHOLDER_RE.finditer(line):
+                if m.start() < best < m.end():
+                    in_placeholder = True
+                    break
+            if in_english or in_placeholder:
+                best -= 1
+                continue
+            break
+    return best
+```
+
+**用户规则(2026-09-01)**:
+- **只分中文行** (含中文且 count_chars > 30)
+- **分行后新行行首加 `^`** (无论原行是否带 `^`)
+- 不切: `# 块标记`, `; 注释`, `^* 列表`, `^{段标题}$` (无后续), 纯英文行
+- 不切: `$LINK<...>` 内部, `\x00LINK{idx}\x00` 占位符, 英文单词中间
+
+### 6.5 subagent 批量分发规则 (2026-09-01 实践)
+
+- **Phase 1.3** (英文残留修复): 6 个 subagent 并发, 每 agent 处理 6 个块
+- **Phase 2** (分行): 全文件一次性, 不分发 subagent (主代理直接跑 `apply_linebreak_v9.py`)
+- 总耗时: Phase 1.3 约 30 分钟 (65 个 batch × 6 并发), Phase 2 几秒
+
+### 6.6 linebreak 验证标准
+
+- `validate.py --phase=translate`: 0 errors, 0 warnings
+- `validate.py --phase=linebreak`: 0 errors, warnings 数 < 2000 (按设计: 注释 + 段标题 + 标识符)
+- 英文残留扫描 (§ J): 行数显著下降 (>50%) 或保持低值
 
 ---
 
@@ -424,6 +554,24 @@ Name                     ← 块标题(译 2-6 字中文)
 ## 8. 子代理使用规范
 
 每个 #块 = 一个独立子代理调用。**绝对禁止**子代理跨块上下文。
+
+### 8.0 并发规则 (2026-09-01 实践)
+
+- **批量分发时必须并发**: 用户要求 6 个 subagent 并发时, 必须在**单次消息**内发起 6 个 task 调用
+- ❌ 顺序发起: 每次返回结果后再发下一个 (低效, 实际只跑了 1 个并发)
+- ✅ 单消息并发: 在一个 message 中包含 6 个 task 调用 (系统并行处理)
+
+示例 (6 并发):
+```python
+# 单条消息内同时发起 6 个 task
+task(batch_001)
+task(batch_002)
+task(batch_003)
+task(batch_004)
+task(batch_005)
+task(batch_006)
+# 一次性返回所有结果
+```
 
 ### 8.1 子代理输入模板
 
@@ -555,8 +703,11 @@ python3 tools/extract_blocks.py <MOD>/<file> [--preview]
 
 ## 15. 文档维护
 
-- **当前版本**:v4 · 2026-08-25(Phase 1.2 经验教训整合)
+- **当前版本**:v5 · 2026-09-01(Phase 1.3 英文残留修复 + Phase 2 v9 工具整合)
 - **变更记录**:
+  - v4 · 2026-08-25 Phase 1.2 经验教训整合 (308 块补漏)
+  - v4 · 2026-09-01 增补 § J (英文残留扫描算法), § K (直引号删除)
+  - v4 → v5 · 2026-09-01 新增 Phase 1.3 阶段 (§ 3), Phase 2 v9 工具迭代 (§ 6.4), 子代理并发规则 (§ 8.0)
   - v3 · 整合工作流讨论,加两阶段方案、5 层防御、子代理规范
   - v2 · 历史版本(详见 仅供参考.md)
 - **同步策略**:每 mod 仓库初始化时从本文档复制
@@ -570,7 +721,8 @@ python3 tools/extract_blocks.py <MOD>/<file> [--preview]
 ✅ 译前  :查术语表 (GLOSSARY.md)
 ✅ 译中  :子代理,只译本块,不分行
 ✅ 译后  :validate --phase=translate → commit
-✅ 分行  :apply_linebreak → validate --phase=linebreak → commit
+✅ 分行  :apply_linebreak_v9.py (新行加 ^) → validate --phase=linebreak → commit
+✅ 残留  :Phase 1.3 - 扫描英文残留 → 6 并发 subagent 修复
 ✅ 每50  :refresher + consistency_check + 抽查
 ✅ 低置信:写 LOW_CONFIDENCE_REPORT.md
 
@@ -580,4 +732,5 @@ python3 tools/extract_blocks.py <MOD>/<file> [--preview]
 ❌ 不改  :#XXX_YY 标识符
 ❌ 不改  :数字 → 半角
 ❌ 不改  :源 mod 文件
+❌ 不硬切:$LINK<...> / 英文单词 / 占位符
 ```
