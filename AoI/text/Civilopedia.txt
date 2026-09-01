@@ -11152,7 +11152,7 @@ UB III 级 U 型潜艇=PRTO_UB100。
 ^点击$LINK<此处=GCON_DD_and_SS_German>了解帝国时代(AoI)中德意志帝国海军鱼雷艇、驱逐舰和潜艇的代际演进。
 ^
 ^{常规总生命值:}２ (More...)
-^{Total Hit Points @ Regular:} 2 (More...)
+^{常规生命值:} ２ （更多...）
 
 #DESC_PRTO_U50
 ^U-５０ 级潜艇（实为 U-５１ 级）延续了德国潜艇设计的稳步改进。多搭载两枚鱼雷,使总数达 ８ 枚,并装有两门 ３．４６ 英寸（８８ 毫米）甲板炮。此外,舰体增大可携带更多柴油燃料,航程也随之增加。三个后续改进级通过更大马力的柴油机提升功率,并将鱼雷搭载量增至 １２ 枚。
@@ -16482,7 +16482,7 @@ Porpoise A-６ (SS-６)、USS Shark A-７ (SS-７)
 ^
 ^点击 $LINK<此处=GCON_Air_German> 了解帝国时代(AoI)中德国空军的世代演进。
 ^
-^{Total Hit Points @ Regular:} 4 (More...)
+^{常规生命值:} ４ （更多...）
 
 #DESC_PRTO_E3
 ^福克 E.III 是第一次世界大战中荷兰福克单翼机（Eendekker）战斗机的主要改型,也是首批以足够数量编成专业战斗机部队——单座战斗机指挥部（Kampfeinsitzer Kommandos,缩写 KEK）——的机型,时间为 １９１６ 年初。在此之前,单翼机均以单机形式配给前线野战航空队（Feldflieger Abteilungen）执行侦察任务。１９１６ 年 ８ 月 １０ 日,德国首批狩猎中队（Jagdstaffeln,单座战斗机中队）成立,即装备 E.III。E.III 基本上是在 E.II 上换装更大、新设计的机翼,远比 E.II 成功。它保留了相同的 １００ 马力 Oberursel U.I 发动机,但配备了更大的 ２１．５ 加仑主油箱,将单翼机的续航延长至约 ２．５ 小时,比 E.II 多一小时。多数 E.III 装有一挺 Spandau lMG ０８ 机枪,备弹 ５００ 发。然而,在双枪型福克 E.IV 作为后继型号失败后,部分 E.III 也改装为双枪配置。
@@ -16508,7 +16508,7 @@ Porpoise A-６ (SS-６)、USS Shark A-７ (SS-７)
 ^
 ^点击 $LINK<此处=GCON_Air_German> 了解帝国时代(AoI)中德国空军的世代演进。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规生命值:} ５ （更多...）
 
 #DESC_PRTO_D2
 ^信天翁 D.II 由特伦、舒伯特和格纳迪希设计，旨在改善早期 D.I 视野不佳的问题。为此，D.I 的上翼被降低并略微错开。这使飞机高度降低了 １４ 英寸（３６ 厘米），也是 D.I 与 D.II 之间的主要差别。首批 １００ 架于 １９１６ 年 ８ 月订购。标准型 D.II 使用 １６０ 马力的梅赛德斯 D.III 六缸直列发动机，并在飞行员前方的整流罩上装有两挺同步的 LMG ０８/１５ 机枪。D.II 是 １９１６ 年世界上第一支专业战斗机中队——第 ２ 战斗机中队（Jasta ２）最青睐的飞机。其飞行员中包括奥斯瓦尔德·波尔克和曼弗雷德·冯·里希特霍芬等著名王牌。该型号的服役数量在 １９１７ 年 １ 月达到峰值，共 ２１４ 架。
@@ -16536,7 +16536,7 @@ Porpoise A-６ (SS-６)、USS Shark A-７ (SS-７)
 ^
 ^点击 $LINK<此处=GCON_Air_German> 了解帝国时代(AoI)中德国空军的世代演进。
 ^
-^{Total Hit Points @ Regular:} 5 (More...)
+^{常规生命值:} ５ （更多...）
 
 #DESC_PRTO_D3
 ^信天翁 D.III 是第一次世界大战中德国航空队使用的极为成功的单座双翼战斗机,由信天翁飞机制造厂及其子公司东德意志信天翁工厂（OAW）制造,于 １９１６ 年 １２ 月投入使用。尽管 １９１７ 年中期生产逐渐被 D.V 取代,D.III 仍服役至战争结束。D.III 为众多德国顶级王牌所使用——曼弗雷德·冯·里希特霍芬、埃里克·洛文哈特、库尔特·沃尔夫、卡尔·埃米尔·谢弗等人在驾驶 D.III 时大幅提升了战绩。该机是 １９１７ 年德国空中优势期「血腥四月」期间最杰出的战斗机。D.III 由 Robert Thelen 与 Dipl-Ing Schubert 设计,采用直列六缸 １６０ 马力梅赛德斯 D.III 发动机,最高速度 １６５ 公里/小时（１０３ 英里/小时）。后期生产型换装升级的 １７０ 马力梅赛德斯发动机。武器为两挺 LMG ０８/１５ 机枪,口径 ７．９２ 毫米（０．３１ 英寸）,经协调器通过螺旋桨同步射击。
@@ -19479,7 +19479,7 @@ $LINK<贝瑟尔格里耶里学院奇观=BLDG_Bersaglieri> 每 １０ 回合自动生产。
 ^点击 $LINK<此处=GCON_Ground_Belgium> 了解比利时陆军详情。
 ^
 ^{常规总生命值:}５
-^{Total Hit Points @ Regular:} 5
+^{常规生命值:} ５
 
 
 
@@ -21635,7 +21635,7 @@ United States.
 ^
 
 #DESC_PRTO_13_Pounder
-^{General Characteristics}#DESC_PRTO_１３_Pounder
+^{通用规格:}
 ^{通用规格:}
 ^
 ^重量（炮管与炮尾）:６８５ 磅（３１１ 公斤）;合计 ２,２３６ 磅（１,０１４ 公斤）
@@ -21872,7 +21872,7 @@ United States.
 Canon Court de １０５ M（montagne）modèle １９０９ Schneider（１０５毫米 mle.１９０９）是一款由施耐德制造的法式山地炮。
 
 #DESC_PRTO_105mm
-^{General Characteristics}#DESC_PRTO_１０５mm
+^{通用规格:}
 ^{通用规格:}
 ^
 ^口径:１０５ 毫米
@@ -21930,11 +21930,11 @@ Canon Court de １０５ M（montagne）modèle １９０９ Schneider（１０５毫米 mle.１
 ^１５５毫米Ｍｌｅ１８７７／１４型火炮是对早期火炮设计的改进。（更多...）
 
 #DESC_PRTO_155mm
-^{General Characteristics}:
+^{通用规格:}
 ^
-^Caliber: 155 mm L/27
-^Total weight: 5700.0 kg
-^Production Total: 1,500
+^口径: １５５ 毫米 L/２７
+^全重: ５７００ 公斤
+^总产量: １,５００
 
 
 
@@ -22368,13 +22368,13 @@ Canon Court de １０５ M（montagne）modèle １９０９ Schneider（１０５毫米 mle.１
 ^点击$LINK<此处=GCON_Arty_Russian>了解俄国炮兵单位的更多信息。(More...)
 
 #DESC_PRTO_Putilov
-^{General Characteristics}:
+^{通用规格:}
 ^
 ^Caliber: 76.2 mm
-^Shell Weight: 6.4 Kg
-^Muzzle Velocity: 590 m/sec
+^弹重: ６．４ 公斤
+^初速: ５９０ 米/秒
 ^Weight: 1.003 tons
-^Maximum Range: 6.7 km
+^最大射程: ６．７ 公里
 
 
 #PRTO_Putilov_1902
@@ -22385,13 +22385,13 @@ Canon Court de １０５ M（montagne）modèle １９０９ Schneider（１０５毫米 mle.１
 ^点击$LINK<此处=GCON_Arty_Russian>了解俄罗斯更多火炮单位的信息。（更多...）
 
 #DESC_PRTO_Putilov_1902
-^{General Characteristics}:
+^{通用规格:}
 ^
 ^Caliber: 76.2 mm
-^Shell Weight: 7.45 Kg
-^Muzzle Velocity: 590 m/sec
+^弹重: ７．４５ 公斤
+^初速: ５９０ 米/秒
 ^Weight: 1965 kg
-^Maximum Range: 11000 m
+^最大射程: １１０００ 米
 
 
 
@@ -26576,12 +26576,12 @@ $LINK<奢侈品=GCON_ResourcesL>,具体如下:
 ^{Type}: Improvement
 ^
 ^{Prerequisites}:
-^Must be on the coast
+^必须位于海岸
 ^
 ^{Benefits}:
 ^[Combat Values]
-^{Naval:} 350 out of 1,000 - this is the bombardment no. against passing enemy ships
-^{Naval Bombardment Def:} 350 out of 1,000 (More...)
+^{海军:} ３５０ ／１０００ —  对通过敌方舰艇的轰炸数值
+^{海军轰炸防御:} ３５０ ／１０００ （更多...）
 
 #DESC_BLDG_Coastal_Fortress
 ^城墙与堡垒城堡等防御工事的建造可追溯至古代。城墙主要用于抵御地面部队的进攻,
@@ -28698,7 +28698,7 @@ $LINK<奢侈品=GCON_ResourcesL>,具体如下:
 
 
 #GOOD_SW_Africa
-^This resource is available only in German Southwest Africa and it's there to isolate a wonder build, the $LINK<S眉dwester Military Acedemy=BLDG_German_SW_Africa>.
+^该资源仅在德属西南非洲可用,旨在孤立一项奇观建造,即$LINK<德属西南非洲军事学院=BLDG_German_SW_Africa>。
 
 
 #GOOD_E_Africa
