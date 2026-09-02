@@ -219,8 +219,8 @@ def parse_field(data, off, spec, parsed_so_far, num_eras):
             return data[off:off+array_total], off + array_total, array_total
     else:
         # Single field
-        if translatable and actual_size >= 32:
-            # String field
+        if translatable and actual_size >= 1:
+            # String field (any size, including leaderTitle 24 bytes, pluralName 32 bytes, etc.)
             return read_str(data, off, actual_size), off + actual_size, actual_size
         elif not translatable and actual_size >= 4:
             # int field, store as int (NOT bytes) so count_field references work
@@ -322,7 +322,8 @@ def parse_record(data, off, num_eras, section_spec):
                 parsed[name] = data[cur:cur+array_total]
             cur += array_total
         else:
-            if translatable and actual_size >= 32:
+            if translatable and actual_size >= 1:
+                # String field (any size >= 1, including leaderTitle 24 bytes, pluralName 32 bytes, etc.)
                 parsed[name] = read_str(data, cur, actual_size)
                 cur += actual_size
             elif actual_size == 1:
@@ -382,8 +383,10 @@ def extract_to_json(input_biq_path, output_json_path):
         'header': {
             'major': header['major'],
             'minor': header['minor'],
-            'description': header['description'].rstrip(b'\x00').decode('cp1252', errors='replace'),
-            'title': header['title'].rstrip(b'\x00').decode('cp1252', errors='replace'),
+            'description_raw': base64.b64encode(header['description']).decode('ascii'),
+            'description': header['description'].rstrip(b'\x00\xcc').decode('cp1252', errors='replace'),
+            'title_raw': base64.b64encode(header['title']).decode('ascii'),
+            'title': header['title'].rstrip(b'\x00\xcc').decode('cp1252', errors='replace'),
         },
         'sections': {},
     }
@@ -523,7 +526,7 @@ def rebuild_record(original_data, off, parsed_values, num_eras, section_spec):
             # Either way, advance
             cur += array_total
         else:
-            if translatable and name in parsed and actual_size >= 32:
+            if translatable and name in parsed and actual_size >= 1:
                 value = parsed[name]
                 new_record[cur:cur+actual_size] = encode_field(value, actual_size)
                 cur += actual_size
@@ -549,6 +552,31 @@ def rebuild_from_json(input_biq_path, translations_path, output_biq_path):
     num_eras = find_num_eras(data, sections)
 
     trans_sections = trans.get('sections', {})
+    trans_header = trans.get('header', {})
+
+    # Rebuild header description and title if translated
+    desc_off = 32  # description starts at offset 0x20 (after verString + extra + 4 misc ints + major + minor)
+    title_off = desc_off + DESCRIPTION_LEN  # 32 + 640 = 672 = 0x2A0
+    if 'description' in trans_header and trans_header['description']:
+        desc_zh = trans_header['description']
+        try:
+            encoded = desc_zh.encode('gbk', errors='replace')
+            if len(encoded) <= DESCRIPTION_LEN:
+                data[desc_off:desc_off+DESCRIPTION_LEN] = encoded + b'\x00' * (DESCRIPTION_LEN - len(encoded))
+            else:
+                print(f"WARN: header description too long ({len(encoded)} > {DESCRIPTION_LEN})", file=sys.stderr)
+        except Exception as e:
+            print(f"WARN: header description encode failed: {e}", file=sys.stderr)
+    if 'title' in trans_header and trans_header['title']:
+        title_zh = trans_header['title']
+        try:
+            encoded = title_zh.encode('gbk', errors='replace')
+            if len(encoded) <= TITLE_LEN:
+                data[title_off:title_off+TITLE_LEN] = encoded + b'\x00' * (TITLE_LEN - len(encoded))
+            else:
+                print(f"WARN: header title too long ({len(encoded)} > {TITLE_LEN})", file=sys.stderr)
+        except Exception as e:
+            print(f"WARN: header title encode failed: {e}", file=sys.stderr)
 
     for sec in sections:
         sec_name = sec['name']

@@ -673,6 +673,130 @@ python3 tools/build_glossary.py --mod <MOD>
 python3 tools/extract_blocks.py <MOD>/<file> [--preview]
 ```
 
+### 12.1 BIQ 翻译工具 (新增)
+
+```bash
+# 抽取 BIQ 所有可翻译字段为 JSON
+python3 tools/biq/biq_patch.py extract <input.biq> <output.json>
+
+# 从翻译 JSON 重建 BIQ (字段宽度不变, 只改字符串内容)
+python3 tools/biq/biq_patch.py rebuild <input.biq> <translations.json> <output.biq>
+
+# 字段级对比两个 BIQ (用于 Conquests 汉化样本验证)
+python3 tools/biq/biq_patch.py validate <biq1.biq> <biq2.biq>
+```
+
+BIQ 工具基于 ConquestsEditor1.51 decompiled source (IO.java) 精确字段定义,
+支持 BLDG/CTZN/CULT/DIFF/ERAS/ESPN/EXPR/GOOD/GOVT/RULE/PRTO/RACE/TECH/TFRM/TERR/WSIZ/GAME/LEAD 等所有 sections。
+
+详见 `tools/biq/README.md` (如存在) 或源码。
+
+---
+
+## 12.2 BIQ 翻译工作流(新增)
+
+### BIQ 文件格式 (基于 ConquestsEditor1.51 decompiled source)
+
+**文件结构**:
+```
+文件头 (736 bytes):
+  0x00-0x03: verString (4 bytes "BICX")
+  0x04-0x07: "VER#" (4 bytes)
+  0x08-0x1B: 4 misc ints (16 bytes)
+  0x1C-0x1F: majorVersion (4 bytes)
+  0x20-0x23: minorVersion (4 bytes)
+  0x24-0x2A3: description (640 bytes string)
+  0x2A4-0x2DF: title (64 bytes string)
+  0x2E0 起:sections
+
+每 section:
+  magic (4 bytes) - 'BLDG', 'PRTO', etc.
+  numRecords (4 bytes)
+  records: numRecords 个, 每 record 格式:
+    fileDataLength (4 bytes int) - record 总字节数 (不含 fileDataLength 本身)
+    data[fileDataLength bytes] - 固定/变长字段
+```
+
+**关键约定**:
+- `civilopediaEntry` / `civ` 字段(32 bytes)是**内部 KEY**, **永不翻译**
+- 所有 int 字段(**数值**)、bytes 字段、文件名等**永不翻译**
+- 字符串字段:`name`, `description`, `eraName`, `cityName[]`, `leaderName`, `leaderTitle`,
+  `adjective`, `civilizationName`, `noun`, `pluralName`, `landmarkName`, `order`,
+  `maleRulerTitle1-4`, `femaleRulerTitle1-4`, `researcher1-5` 需翻译
+
+### BIQ 翻译步骤
+
+**Step 1 — 抽取**:
+```bash
+python3 tools/biq/biq_patch.py extract <input.biq> <fields.json>
+```
+输出 JSON 结构:
+```json
+{
+  "header": {...},
+  "sections": {
+    "BLDG": {
+      "num_records": 256,
+      "records": {
+        "0": {"name": "Capital", "_ints_v1": "...", ...},
+        ...
+      }
+    },
+    "RACE": {
+      "num_records": 32,
+      "records": {
+        "0": {
+          "cityName": ["...", "..."],
+          "leaderName": "...",
+          "adjective": "...",
+          ...
+        }
+      }
+    }
+  }
+}
+```
+
+**Step 2 — 翻译 (并发 subagent)**:
+1. 按 section + chunk_size 拆分 JSON 为 batches (建议每个 batch 50-80 records)
+2. **单条消息内并发 6 个 subagent** (AGENTS.md § 8.0),每个 subagent:
+   - 读 `/tmp/opencode/biq_batches/batch_NNN_<SEC>.json`
+   - 翻译所有可翻译字段为简体中文
+   - 写回 `/tmp/opencode/biq_batches/batch_NNN_<SEC>_zh.json` (**UTF-8**)
+3. 主代理**必须用 `ls` 验证** _zh.json 存在, 不能只信 subagent 报告
+4. 字段宽度限制 (GBK 2 bytes/汉字):
+   - name/civName(32 bytes): 最多 16 汉字
+   - adjective/noun(40 bytes): 最多 20 汉字
+   - description/eraName(64 bytes): 最多 32 汉字
+   - cityName(24 bytes): 最多 12 汉字
+
+**Step 3 — 合并 + rebuild**:
+```bash
+python3 tools/biq/biq_patch.py rebuild <input.biq> <merged_translations.json> <output.biq>
+```
+输出 BIQ 文件 (uncompressed) 写入 `Translated/<MOD>/<MOD>/<file>_zh.biq`
+
+**Step 4 — 验证**:
+- GBK decode 所有翻译字段成功
+- 字段宽度 ≤ 原始宽度 (中文 GBK 2 字节/字, 32 bytes 字段最多 16 汉字)
+- `civilopediaEntry` 字段值不变(应与 `Civilopedia.txt` 的 `#XXX_YY` 块一一对应)
+- 抽样: 解析 rebuilt BIQ, 确认关键字段(name, civName, leaderName)已翻译
+
+### BIQ 翻译经验教训 (2026-09-02 AOI 实践)
+
+1. **GBK 编码兼容**:parser 先尝试 GBK decode,失败 fallback cp1252。
+   混合 GBK/latin1 的 mod 文件常见(尤其末尾有 0xa3 0x80 等无效序列)。
+2. **padding garbage**: 字符串字段尾部 0x00 和 0xCC (MSVC debug heap) 都应 rstrip。
+3. **array count 字段**: `_ints_vXXX` 字段聚合时, 后续 array 引用会失败, 应单独提取。
+4. **int → int signed**: numCities 等用 `int.from_bytes(..., signed=True)`,否则
+   -1 会被读为 4294967295 导致 array size 灾难。
+5. **array size mismatch**: 官方汉化可能改 numCities (e.g. Conquests Chinese 加了 23 个城市),
+   rebuild 时需截断到 EN 实际数组大小, 否则记录错位。
+6. **AoI MOD 中 RACE 字段翻译** (AOI 实例):
+   - `leaderName`, `leaderTitle`, `adjective`, `civilizationName`, `noun`, `cityName[]`,
+     `militaryLeader[]`, `scientificLeader[]` 都需翻译
+   - `civ` 字段保持英文 (内部 KEY)
+
 ---
 
 ## 13. 禁止行为(终极清单)
@@ -703,8 +827,10 @@ python3 tools/extract_blocks.py <MOD>/<file> [--preview]
 
 ## 15. 文档维护
 
-- **当前版本**:v5 · 2026-09-01(Phase 1.3 英文残留修复 + Phase 2 v9 工具整合)
+- **当前版本**:v6 · 2026-09-02(BIQ 翻译工具链 + BIQ 工作流)
 - **变更记录**:
+  - v6 · 2026-09-02 新增 § 12.1 BIQ 翻译工具脚本入口, § 12.2 BIQ 翻译工作流 (基于 ConquestsEditor source 字段定义, AOI mod 验证通过)
+  - v5 · 2026-09-01(Phase 1.3 英文残留修复 + Phase 2 v9 工具整合)
   - v4 · 2026-08-25 Phase 1.2 经验教训整合 (308 块补漏)
   - v4 · 2026-09-01 增补 § J (英文残留扫描算法), § K (直引号删除)
   - v4 → v5 · 2026-09-01 新增 Phase 1.3 阶段 (§ 3), Phase 2 v9 工具迭代 (§ 6.4), 子代理并发规则 (§ 8.0)
