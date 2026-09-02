@@ -559,7 +559,7 @@ $ZOOM0 [(Z)]
 #xs 400
 #y 10
 ^现在是 $YEARTIME5。您的国家拥有以下特质：{$STRENGTHS4}。帝国主义时代正处于巅峰！
-and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination.  
+管理您的海外殖民地,建立强大的海军,或抵御您的邻邦以获取世界霸权。  
 ^
 ^人民已将[绝对权力]托付于您,相信您能维护帝国的全球声誉！
 
@@ -569,7 +569,7 @@ and manage her overseas holdings, build a massive navy, or fend off your neighbo
 #x -5
 #y -5
 ^现在是 $YEARTIME5。您的国家拥有以下特质：{$STRENGTHS4}。帝国主义时代正处于巅峰！
-and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination.  
+管理您的海外殖民地,建立强大的海军,或抵御您的邻邦以获取世界霸权。  
 ^
 ^人民已将[绝对权力]托付于您,相信您能维护帝国的全球声誉！
 
@@ -579,7 +579,7 @@ and manage her overseas holdings, build a massive navy, or fend off your neighbo
 #x -5
 #y -5
 ^现在是 $YEARTIME5。您的国家拥有以下特质：{$STRENGTHS4}。帝国主义时代正处于巅峰！
-and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination.  
+管理您的海外殖民地,建立强大的海军,或抵御您的邻邦以获取世界霸权。  
 ^
 ^人民已将[绝对权力]托付于您,相信您能维护帝国的全球声誉！
 
@@ -589,7 +589,7 @@ and manage her overseas holdings, build a massive navy, or fend off your neighbo
 #x -5
 #y -5
 ^现在是 $YEARTIME5。您的国家拥有以下特质：{$STRENGTHS4}。帝国主义时代正处于巅峰！
-and manage her overseas holdings, build a massive navy, or fend off your neighbors to attain world domination.  
+管理您的海外殖民地,建立强大的海军,或抵御您的邻邦以获取世界霸权。  
 ^
 ^人民已将[绝对权力]托付于您,相信您能维护帝国的全球声誉！
 
