@@ -82,7 +82,7 @@ AoI v4.0 由 El Justo 与朋友们制作...
 模式
 状态
 玩家
-延迟
+PING
 主机
 加入
 刷新
@@ -191,7 +191,7 @@ $CITY0 于 $DATE1 被摧毁
 $CITY0 于 $DATE1 建立
 查看历史图,方式：
 出售
-回放摘要
+SUMMARY REPLAY
 当前日期：
 创建间谍
 建立大使馆
@@ -948,7 +948,7 @@ $TYPE0($CIV1)
 条约
 交易
 详情
-外交顾问
+FOREIGN ADVISOR
 活跃
 潜在
 禁运
@@ -1004,7 +1004,7 @@ $TYPE0($CIV1)
 .
 （
 ）
-内政顾问
+DOMESTIC ADVISOR
 ：科技
 +
 -
@@ -1063,7 +1063,7 @@ $TYPE0($CIV1)
 单位总数
       限额单位
 军团维护费
-军事顾问
+MILITARY ADVISOR
 可用领袖
 *
 = 军事／工业中心
@@ -1113,7 +1113,7 @@ $TYPE0($CIV1)
 我方文化总值：
 值：
 /回合
-文化顾问
+CULTURAL ADVISOR
 文化值：
 当前日期：
 ，
@@ -1126,7 +1126,7 @@ $TYPE0($CIV1)
 那边
 
 #TRADE_ADVISOR
-贸易顾问
+TRADE ADVISOR
 贸易协议
 本地
 进口
@@ -1179,14 +1179,14 @@ $TYPE0($CIV1)
 上一个
 
 #WONDER_WIN
-世界奇观
+WONDERS OF THE WORLD
 拥有者：
 建造于：
 位于：
 正在建造者：
 
 #CAMPAIGN_RECORD
-战役
+CAMPAIGNS
 名人堂
 退出
 战役
@@ -1273,8 +1273,8 @@ $TYPE0($CIV1)
 是
 
 #DEMO_WIN
-前 ５ 城市
-人口数据
+TOP 5 CITIES
+DEMOGRAPHICS
 支持率
 人口
 GNP
