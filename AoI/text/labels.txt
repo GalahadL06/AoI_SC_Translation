@@ -916,13 +916,13 @@ $TYPE0($CIV1)
 "另一座城市的某些改良设施令人厌烦"
 
 #ADVISORS
-内政
-贸易
-军事
-外交
-文化
-科技
-顾问
+Domestic
+Trade
+Military
+Foreign
+Cultural
+Science
+Advisor
 
 #ADVISOR_MOODS
 高兴
