@@ -387,6 +387,43 @@ SECTION_SPECS = {
         ('plagueMovie', 260, False),
         ('_ints_remaining', 'rest', False),
     ],
+
+    # ============ CITY ============
+    # IO.java line 3144-3212
+    # 已存在城市 (mod 开局地图的 455 个城市名)
+    'CITY': [
+        ('hasWalls', 1, False),
+        ('hasPalace', 1, False),
+        ('name', 24, True),  # 城市名 (24 字节, 最多 12 汉字)
+        ('ownerType', 4, False),
+        ('numBuildings', 4, False),
+        ('buildingIDs', 4, False, 'array', 'numBuildings'),
+        ('culture', 4, False),
+        ('owner', 4, False),
+        ('size', 4, False),
+        ('x', 4, False),
+        ('y', 4, False),
+        ('cityLevel', 4, False),
+        ('borderLevel', 4, False),
+        ('useAutoName', 4, False),
+    ],
+
+    # ============ UNIT ============
+    # IO.java line 3213-3272
+    # 已存在单位 (mod 开局地图的 1360 个单位, 含 PTWCustomName 627 个非空)
+    'UNIT': [
+        ('name', 32, True),  # vanilla 单位名 (32 字节, 最多 16 汉字)
+        ('ownerType', 4, False),
+        ('experienceLevel', 4, False),
+        ('owner', 4, False),
+        ('PRTONumber', 4, False),
+        ('AIStrategy', 4, False),
+        ('x', 4, False),
+        ('y', 4, False),
+        # if PTW+ (Conquests 12.8):
+        ('PTWCustomName', 57, True),  # PTW+ 自定义单位名 (57 字节, 最多 28 汉字)
+        ('useCivilizationKing', 4, False),
+    ],
 }
 
 # Sections in order
@@ -400,4 +437,15 @@ SECTION_ORDER = [
 # Sections with no translatable strings
 NON_TRANSLATABLE_SECTIONS = {'FLAV', 'WCHR', 'WMAP', 'TILE', 'CONT', 'SLOC', 'CITY', 'UNIT', 'CLNY'}
 
-SKIP_SECTIONS = NON_TRANSLATABLE_SECTIONS
+SKIP_SECTIONS = {'FLAV', 'WCHR', 'WMAP', 'TILE', 'CONT', 'SLOC', 'CLNY'}
+
+# CITY 和 UNIT 包含可翻译字符串 (mod 开局地图已有城市名/单位名)
+# IO.java line 3144-3212 (CITY), 3213-3272 (UNIT)
+# ConquestsEditor section 顺序: TILE → CONT → SLOC → CITY → UNIT → CLNY → GAME
+# CITY 字段 (fileDataLength 之后):
+#   hasWalls(1) + hasPalace(1) + name(24) + ownerType(4) + numBuildings(4) +
+#   buildingIDs(4*numBuildings) + culture(4) + owner(4) + size(4) + x(4) + y(4) +
+#   cityLevel(4) + borderLevel(4) + useAutoName(4) = 66+4*numBuildings
+# UNIT 字段 (fileDataLength 之后):
+#   name(32) + ownerType(4) + experience(4) + owner(4) + PRTO(4) + AIStrategy(4) +
+#   x(4) + y(4) + [PTWCustomName(57) + useKing(4)] (PTW+) = 56 (vanilla) / 121 (PTW+)
