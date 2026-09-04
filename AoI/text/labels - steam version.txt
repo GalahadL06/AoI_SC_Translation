@@ -169,7 +169,7 @@ PING
 继续
 唤醒所有
 唤醒运输中
-全体堡垒
+全体驻防
 执行间谍
 内乱报告
 更改生产
@@ -1056,7 +1056,7 @@ DOMESTIC ADVISOR
 单位
 金币/回合
 解散单位
-强化单位
+驻防单位
 升级单位至
 （
 金币
@@ -1353,7 +1353,7 @@ I
 #UNIT_ACTIONS
 保持（空格）：跳过回合
 （W)ait 等待
-（F)ortify 强化
+（F)ortify 驻防
 （D)isband 解散
 （G)o to：选择目的地
 （E)xplore 探索
@@ -1440,7 +1440,7 @@ Re(n)ame 重命名单位（Shift-N）
 #CS_GARRISON
 {卫戍}
 激活
-强化
+驻防
 解散
 升级为
 
