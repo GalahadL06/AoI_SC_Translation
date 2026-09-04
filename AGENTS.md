@@ -395,6 +395,34 @@ Name                     ← 块标题(译 2-6 字中文)
 | `$PLAYERNAME1` `$NAME1` | 玩家名 | ❌ 翻译前缀 |
 | `<...>` | 性别/复数替换 | ❌ 必须同行 |
 | `#` 后第一个词 | 标识符 | ❌ 翻译标识符 |
+| **窗口标题字符串** | advisor/UI 窗口标题 | ❌ 译中文 → 显示 ？？  |
+
+#### 5.1.1 窗口标题保留 EN (2026-09-04 新增)
+
+Civ3 advisor 视图窗口标题(如 #DOMESTIC_ADVISOR 块第 1 行)被 civ3Conquests.exe
+用作 advisor 视图的窗口标题。该字符串不支持中文 DBCS 渲染,译为中文后游戏显示
+8 个 ？？(或 7 个,取决于具体 advisor)。
+
+**Conquests 汉化 (文明3汉化补丁/汉化/Conquests/Text/labels.txt) 保留 EN 的窗口标题**:
+
+| 块 | 保留的 EN 字符串 |
+|---|---|
+| `#FOREIGN_ADVISOR` L951 | `FOREIGN ADVISOR` |
+| `#DOMESTIC_ADVISOR` L1007 | `DOMESTIC ADVISOR` |
+| `#MILITARY_ADVISOR` L1066 | `MILITARY ADVISOR` |
+| `#CULTURE_ADVISOR` L1116 | `CULTURAL ADVISOR` |
+| `#TRADE_ADVISOR` L1129 | `TRADE ADVISOR` |
+| `#WONDER_WIN` L1182 | `WONDERS OF THE WORLD` |
+| `#CAMPAIGN_RECORD` L1189 | `CAMPAIGNS` |
+| `#DEMO_WIN` L1276 | `TOP 5 CITIES` |
+| `#DEMO_WIN` L1277 | `DEMOGRAPHICS` |
+| `#SCENARIO_WINDOW_LABELS` L1481 | `LOAD SCENARIO` |
+| 无块 (UI 标签) | `PING` / `SUMMARY REPLAY` |
+
+**mod 翻译必须**:
+- AOI 译后 `AoI/text/labels.txt` 11 个被错译的行改回 EN (a4bef10 commit)
+- 翻译新 mod 前必须扫描 Conquests 汉化 labels.txt 所有 EN 大写保留行,在 dst 中保持
+- advisor 块内其他字段(如 "收入:" / "贸易情况")正常译中文
 
 
 ### 5.2 必须转换
