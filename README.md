@@ -1,7 +1,7 @@
 # AOI(Age of Imperialism)汉化仓库
 
-源 mod 路径:`/home/galahadl/文件/Civ3Mods/AOI/`
-参考汉化:`/home/galahadl/文件/Civ3Mods/文明3汉化补丁/`
+源 mod 路径:`<项目根>/AOI/`
+参考汉化:`<项目根>/文明3汉化补丁/`
 
 ## 简介
 
@@ -21,9 +21,9 @@ AoI/
 │   ├── Tutorial.txt
 │   ├── PediaIcons.txt      ← 原样复制(引擎依赖)
 │   └── Music.txt           ← 原样复制(MP3 列表)
-└── AOI_MOD.biq             ← 主 biq(用户偏好版本)
-├── AoI5.0.biq              ← 原版(待确认是否译)
-├── AoI5.0_fixOnly.biq      ← 修复版(待确认是否译)
+├── AOI_V5.6.biq            ← AOI_MOD 译后(GBK 编码,CRLF)
+├── AOI_V5.1.biq            ← AoI5.0_fixOnly 译后
+└── AOI_V4.0.biq            ← AoI5.0 译后
 ```
 
 ## 翻译工作流
