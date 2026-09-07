@@ -10,22 +10,16 @@
 
 | 项 | 路径 |
 |---|---|
-| 源 mod(只读) | `/home/galahadl/文件/Civ3Mods/<MOD>/` |
-| 参考汉化(只读) | `/home/galahadl/文件/Civ3Mods/文明3汉化补丁/` |
-| 翻译产物 | `/home/galahadl/文件/Civ3Mods/Translated/<MOD>/`(git 仓库) |
-| 历史参考 | `/home/galahadl/文件/Civ3Mods/仅供参考.md` |
-| BIQ 工具 | `/home/galahadl/文件/Civ3Mods/ConquestsEditor1.51/` |
+| 源 mod(只读) | `<项目根>/<MOD>/` |
+| 参考汉化(只读) | `<项目根>/文明3汉化补丁/` |
+| 翻译产物 | `<项目根>/Translated/<MOD>/`(git 仓库) |
+| 历史参考 | `<项目根>/仅供参考.md` |
+| BIQ 工具 | `<项目根>/ConquestsEditor1.51/` |
 
 ### 目标 mod 清单
 
-| Mod | 源路径 | 备注 |
 |---|---|---|
 | AOI | `AOI/AoI` + `AOI/*.biq` | 殖民主义题材,3 个 biq |
-| CCM3 | `CCM3/CCM3` | 扩展百科,75K 行 Civilopedia |
-| HOF V4 | `CCM3/HOF/HOF_V4.00` | 仅 4 个 biq 变体 |
-| RARR 1.8 | `CCM3/RARR` | 3 个 biq |
-| WW2-Global Gold | `CCM3/WW2-Global Gold/...` | 注意目录名有双空格 |
-| WWII_the World at War | `CCM3/WWII_the World at War` | |
 
 ---
 
@@ -302,7 +296,7 @@ python3 tools/validate.py AoI/text/Civilopedia.txt --phase=translate
 # 期望:Errors: 0, Warnings: 0
 
 # 2. diagnose.py
-python3 tools/diagnose.py /home/galahadl/文件/Civ3Mods/AOI/AoI/text/Civilopedia.txt AoI/text/Civilopedia.txt
+python3 tools/diagnose.py <项目根>/AOI/AoI/text/Civilopedia.txt AoI/text/Civilopedia.txt
 # 期望:总问题 < 100(主要是索引列表的"英文残留"误报)
 
 # 3. 行数对齐
@@ -311,7 +305,7 @@ python3 tools/diagnose.py /home/galahadl/文件/Civ3Mods/AOI/AoI/text/Civilopedi
 # 4. 块行数对齐(每个 idx 的 line_count)
 python3 -c "
 import json, os
-src_lines = open('/home/galahadl/.../Civilopedia.txt','rb').read().decode('windows-1252').splitlines()
+src_lines = open('<项目根>/<MOD>/text/Civilopedia.txt','rb').read().decode('windows-1252').splitlines()
 with open('/tmp/opencode/civ_blocks/blocks_index.json') as f: idx_data = json.load(f)
 for b in idx_data:
     idx = b['idx']
